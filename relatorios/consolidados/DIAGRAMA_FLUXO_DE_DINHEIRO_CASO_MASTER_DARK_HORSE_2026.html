@@ -1,0 +1,766 @@
+<!DOCTYPE html><html><head>
+      <title>DIAGRAMA_FLUXO_DE_DINHEIRO_CASO_MASTER_DARK_HORSE_2026</title>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      
+      
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.47/dist/katex.min.css">
+      
+      
+      
+      <script src="https://cdn.jsdelivr.net/npm/mermaid@11.17.2/dist/mermaid.min.js"></script>
+      
+      
+      
+      <style>
+      code[class*=language-],pre[class*=language-]{color:#000;background:0 0;text-shadow:0 1px #fff;font-family:Consolas,Monaco,'Andale Mono','Ubuntu Mono',monospace;text-align:left;white-space:pre;word-spacing:normal;word-break:normal;word-wrap:normal;line-height:1.5;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-hyphens:none;-moz-hyphens:none;-ms-hyphens:none;hyphens:none}code[class*=language-] ::-moz-selection,code[class*=language-]::-moz-selection,pre[class*=language-] ::-moz-selection,pre[class*=language-]::-moz-selection{text-shadow:none;background:#b3d4fc}code[class*=language-] ::selection,code[class*=language-]::selection,pre[class*=language-] ::selection,pre[class*=language-]::selection{text-shadow:none;background:#b3d4fc}@media print{code[class*=language-],pre[class*=language-]{text-shadow:none}}pre[class*=language-]{padding:1em;margin:.5em 0;overflow:auto}:not(pre)>code[class*=language-],pre[class*=language-]{background:#f5f2f0}:not(pre)>code[class*=language-]{padding:.1em;border-radius:.3em;white-space:normal}.token.cdata,.token.comment,.token.doctype,.token.prolog{color:#708090}.token.punctuation{color:#999}.namespace{opacity:.7}.token.boolean,.token.constant,.token.deleted,.token.number,.token.property,.token.symbol,.token.tag{color:#905}.token.attr-name,.token.builtin,.token.char,.token.inserted,.token.selector,.token.string{color:#690}.language-css .token.string,.style .token.string,.token.entity,.token.operator,.token.url{color:#a67f59;background:hsla(0,0%,100%,.5)}.token.atrule,.token.attr-value,.token.keyword{color:#07a}.token.function{color:#dd4a68}.token.important,.token.regex,.token.variable{color:#e90}.token.bold,.token.important{font-weight:700}.token.italic{font-style:italic}.token.entity{cursor:help}pre[data-line]{position:relative;padding:1em 0 1em 3em}pre[data-line] .line-highlight-wrapper{position:absolute;top:0;left:0;background-color:transparent;display:block;width:100%}pre[data-line] .line-highlight{position:absolute;left:0;right:0;padding:inherit 0;margin-top:1em;background:hsla(24,20%,50%,.08);background:linear-gradient(to right,hsla(24,20%,50%,.1) 70%,hsla(24,20%,50%,0));pointer-events:none;line-height:inherit;white-space:pre}pre[data-line] .line-highlight:before,pre[data-line] .line-highlight[data-end]:after{content:attr(data-start);position:absolute;top:.4em;left:.6em;min-width:1em;padding:0 .5em;background-color:hsla(24,20%,50%,.4);color:#f4f1ef;font:bold 65%/1.5 sans-serif;text-align:center;vertical-align:.3em;border-radius:999px;text-shadow:none;box-shadow:0 1px #fff}pre[data-line] .line-highlight[data-end]:after{content:attr(data-end);top:auto;bottom:.4em}html body{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,freesans,sans-serif;font-size:16px;line-height:1.6;color:#333;background-color:#fff;overflow:initial;box-sizing:border-box;word-wrap:break-word}html body>:first-child{margin-top:0}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{line-height:1.2;margin-top:1em;margin-bottom:16px;color:#000}html body h1{font-size:2.25em;font-weight:300;padding-bottom:.3em}html body h2{font-size:1.75em;font-weight:400;padding-bottom:.3em}html body h3{font-size:1.5em;font-weight:500}html body h4{font-size:1.25em;font-weight:600}html body h5{font-size:1.1em;font-weight:600}html body h6{font-size:1em;font-weight:600}html body h1,html body h2,html body h3,html body h4,html body h5{font-weight:600}html body h5{font-size:1em}html body h6{color:#5c5c5c}html body strong{color:#000}html body del{color:#5c5c5c}html body a:not([href]){color:inherit;text-decoration:none}html body a{color:#08c;text-decoration:none}html body a:hover{color:#00a3f5;text-decoration:none}html body img{max-width:100%}html body>p{margin-top:0;margin-bottom:16px;word-wrap:break-word}html body>ol,html body>ul{margin-bottom:16px}html body ol,html body ul{padding-left:2em}html body ol.no-list,html body ul.no-list{padding:0;list-style-type:none}html body ol ol,html body ol ul,html body ul ol,html body ul ul{margin-top:0;margin-bottom:0}html body li{margin-bottom:0}html body li.task-list-item{list-style:none}html body li>p{margin-top:0;margin-bottom:0}html body .task-list-item-checkbox{margin:0 .2em .25em -1.8em;vertical-align:middle}html body .task-list-item-checkbox:hover{cursor:pointer}html body blockquote{margin:16px 0;font-size:inherit;padding:0 15px;color:#5c5c5c;background-color:#f0f0f0;border-left:4px solid #d6d6d6}html body blockquote>:first-child{margin-top:0}html body blockquote>:last-child{margin-bottom:0}html body hr{height:4px;margin:32px 0;background-color:#d6d6d6;border:0 none}html body table{margin:10px 0 15px 0;border-collapse:collapse;border-spacing:0;display:block;width:100%;overflow:auto;word-break:normal;word-break:keep-all}html body table th{font-weight:700;color:#000}html body table td,html body table th{border:1px solid #d6d6d6;padding:6px 13px}html body dl{padding:0}html body dl dt{padding:0;margin-top:16px;font-size:1em;font-style:italic;font-weight:700}html body dl dd{padding:0 16px;margin-bottom:16px}html body code{font-family:Menlo,Monaco,Consolas,'Courier New',monospace;font-size:.85em;color:#000;background-color:#f0f0f0;border-radius:3px;padding:.2em 0}html body code::after,html body code::before{letter-spacing:-.2em;content:'\00a0'}html body pre>code{padding:0;margin:0;word-break:normal;white-space:pre;background:0 0;border:0}html body .highlight{margin-bottom:16px}html body .highlight pre,html body pre{padding:1em;overflow:auto;line-height:1.45;border:#d6d6d6;border-radius:3px}html body .highlight pre{margin-bottom:0;word-break:normal}html body pre code,html body pre tt{display:inline;max-width:initial;padding:0;margin:0;overflow:initial;line-height:inherit;word-wrap:normal;background-color:transparent;border:0}html body pre code:after,html body pre code:before,html body pre tt:after,html body pre tt:before{content:normal}html body blockquote,html body dl,html body ol,html body p,html body pre,html body ul{margin-top:0;margin-bottom:16px}html body kbd{color:#000;border:1px solid #d6d6d6;border-bottom:2px solid #c7c7c7;padding:2px 4px;background-color:#f0f0f0;border-radius:3px}@media print{html body{background-color:#fff}html body h1,html body h2,html body h3,html body h4,html body h5,html body h6{color:#000;page-break-after:avoid}html body blockquote{color:#5c5c5c}html body pre{page-break-inside:avoid}html body table{display:table}html body img{display:block;max-width:100%;max-height:100%}html body code,html body pre{word-wrap:break-word;white-space:pre}}.markdown-preview{width:100%;height:100%;box-sizing:border-box}.markdown-preview ul{list-style:disc}.markdown-preview ul ul{list-style:circle}.markdown-preview ul ul ul{list-style:square}.markdown-preview ol{list-style:decimal}.markdown-preview ol ol,.markdown-preview ul ol{list-style-type:lower-roman}.markdown-preview ol ol ol,.markdown-preview ol ul ol,.markdown-preview ul ol ol,.markdown-preview ul ul ol{list-style-type:lower-alpha}.markdown-preview .newpage,.markdown-preview .pagebreak{page-break-before:always}.markdown-preview pre.line-numbers{position:relative;padding-left:3.8em;counter-reset:linenumber}.markdown-preview pre.line-numbers>code{position:relative}.markdown-preview pre.line-numbers .line-numbers-rows{position:absolute;pointer-events:none;top:1em;font-size:100%;left:0;width:3em;letter-spacing:-1px;border-right:1px solid #999;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none}.markdown-preview pre.line-numbers .line-numbers-rows>span{pointer-events:none;display:block;counter-increment:linenumber}.markdown-preview pre.line-numbers .line-numbers-rows>span:before{content:counter(linenumber);color:#999;display:block;padding-right:.8em;text-align:right}.markdown-preview pre[data-line]{position:relative;padding:1em 0 1em 3em!important}.markdown-preview pre[data-line] .line-highlight-wrapper{position:absolute;top:0;left:0;background-color:transparent;display:block;width:100%}.markdown-preview pre[data-line] .line-highlight{position:absolute;left:0;right:0;padding:inherit 0;margin-top:1em;background:hsla(24,20%,50%,.08);background:var(--line-highlight-background,linear-gradient(to right,hsla(24,20%,50%,.1) 70%,hsla(24,20%,50%,0)));pointer-events:none;line-height:inherit;white-space:pre}.markdown-preview pre[data-line] .line-highlight:before,.markdown-preview pre[data-line] .line-highlight[data-end]:after{content:attr(data-start);position:absolute;top:.4em;left:.6em;min-width:1em;padding:0 .5em;background-color:hsla(24,20%,50%,.4);color:#f4f1ef;font:bold 65%/1.5 sans-serif;text-align:center;vertical-align:.3em;border-radius:999px;text-shadow:none}.markdown-preview pre[data-line] .line-highlight[data-end]:after{content:attr(data-end);top:auto;bottom:.4em}.markdown-preview .mathjax-exps .MathJax_Display{text-align:center!important}.markdown-preview:not([data-for=preview]) .code-chunk .code-chunk-btn-group{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .status{display:none}.markdown-preview:not([data-for=preview]) .code-chunk .output-div{margin-bottom:16px}.markdown-preview .md-toc{padding:0}.markdown-preview .md-toc .md-toc-details{margin:0;padding:0;border:none}.markdown-preview .md-toc ol.md-toc-ol{margin:0;padding-left:1.6em}.markdown-preview .md-toc summary.md-toc-link-wrapper{cursor:pointer;list-style-position:outside}.markdown-preview .md-toc summary.md-toc-link-wrapper::marker{font-size:.85em}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link div,.markdown-preview .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}.markdown-preview .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='0']{margin-left:12px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='1']{margin-left:28px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='2']{margin-left:44px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='3']{margin-left:60px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='4']{margin-left:76px}.markdown-preview .md-toc .md-toc-link-wrapper[data-level='5']{margin-left:80px}.markdown-preview a.tag,.markdown-preview a.tag:active,.markdown-preview a.tag:link,.markdown-preview a.tag:visited,.markdown-preview span.tag:not(.token){display:inline-block;background-color:var(--vscode-badge-background,rgba(127,127,127,.18));color:var(--vscode-badge-foreground,currentColor);border-radius:2em;font-size:.85em;font-weight:500;padding:.05em .55em;line-height:1.5;white-space:nowrap;text-decoration:none;text-shadow:none;box-shadow:none;transition:background-color .12s ease,opacity .12s ease}.markdown-preview a.tag{cursor:pointer}.markdown-preview a.tag:focus,.markdown-preview a.tag:hover{background-color:var(--vscode-badge-background,rgba(127,127,127,.32));color:var(--vscode-badge-foreground,currentColor);opacity:.85;text-decoration:none;outline:0}.markdown-preview .wikilink-embed-content{border-left:3px solid var(--vscode-textBlockQuote-border,rgba(128,128,128,.3));background:var(--vscode-textBlockQuote-background,rgba(128,128,128,.05));margin:.5em 0;padding:.5em .75em;border-radius:0 3px 3px 0}.markdown-preview .wikilink-embed-content.wikilink-embed-error{border-left-color:var(--vscode-errorForeground,#cf222e);color:var(--vscode-errorForeground,#cf222e);font-style:italic;opacity:.8}.markdown-preview .wikilink-embed-content h1:first-child,.markdown-preview .wikilink-embed-content h2:first-child,.markdown-preview .wikilink-embed-content h3:first-child,.markdown-preview .wikilink-embed-content h4:first-child,.markdown-preview .wikilink-embed-content h5:first-child,.markdown-preview .wikilink-embed-content h6:first-child{margin-top:.25em}.markdown-preview .wikilink-embed-content .wikilink-embed-content{margin:.25em 0;padding:.25em .5em}.markdown-preview .block-id{display:none}.scrollbar-style::-webkit-scrollbar{width:8px}.scrollbar-style::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}.scrollbar-style::-webkit-scrollbar-thumb{border-radius:5px;background-color:var(--vscode-scrollbarSlider-background,rgba(150,150,150,.66));border:4px solid var(--vscode-scrollbarSlider-background,rgba(150,150,150,.66));background-clip:content-box}.scrollbar-style::-webkit-scrollbar-thumb:hover{background-color:var(--vscode-scrollbarSlider-hoverBackground,rgba(120,120,120,.66))}html body[for=html-export]:not([data-presentation-mode]){position:relative;width:100%;height:100%;top:0;left:0;margin:0;padding:0;overflow:auto}html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{position:relative;top:0;min-height:100vh}@media screen and (min-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em calc(50% - 457px + 2em)}}@media screen and (max-width:914px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode]) .markdown-preview{font-size:14px!important;padding:1em}}@media print{html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{display:none}}html body[for=html-export]:not([data-presentation-mode]) #sidebar-toc-btn{position:fixed;bottom:8px;left:8px;font-size:28px;cursor:pointer;color:inherit;z-index:99;width:32px;text-align:center;opacity:.4}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] #sidebar-toc-btn{opacity:1}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc{position:fixed;top:0;left:0;width:300px;height:100%;padding:32px 0 48px 0;font-size:14px;box-shadow:0 0 4px rgba(150,150,150,.33);box-sizing:border-box;overflow:auto;background-color:inherit}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar{width:8px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-track{border-radius:10px;background-color:transparent}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-thumb{border-radius:5px;background-color:var(--vscode-scrollbarSlider-background,rgba(150,150,150,.66));border:4px solid var(--vscode-scrollbarSlider-background,rgba(150,150,150,.66));background-clip:content-box}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc::-webkit-scrollbar-thumb:hover{background-color:var(--vscode-scrollbarSlider-hoverBackground,rgba(120,120,120,.66))}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc a{text-decoration:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc{padding:0 16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-details{margin:0;padding:0;border:none}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc ol.md-toc-ol{margin:0;padding-left:1.6em}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link{display:inline;padding:.25rem 0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link div,html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper .md-toc-link p{display:inline}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper.highlighted .md-toc-link{font-weight:800}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='0']{padding-left:0}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='1']{padding-left:16px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='2']{padding-left:32px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='3']{padding-left:48px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='4']{padding-left:64px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .md-sidebar-toc .md-toc .md-toc-link-wrapper[data-level='5']{padding-left:80px}html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{left:300px;width:calc(100% - 300px);padding:2em calc(50% - 457px - 300px / 2);margin:0;box-sizing:border-box}@media screen and (max-width:1274px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{padding:2em}}@media screen and (max-width:450px){html body[for=html-export]:not([data-presentation-mode])[html-show-sidebar-toc] .markdown-preview{width:100%}}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .markdown-preview{left:50%;transform:translateX(-50%)}html body[for=html-export]:not([data-presentation-mode]):not([html-show-sidebar-toc]) .md-sidebar-toc{display:none}
+/* Estilização Moderna e Avançada do Observatório (Dark Theme & Legibilidade Máxima) */
+html,
+body {
+  background-color: #0b0f19 !important;
+  color: #e2e8f0 !important;
+}
+.markdown-preview.markdown-preview {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #e2e8f0 !important;
+  background-color: #0b0f19 !important;
+  line-height: 1.7;
+  /* Hierarquia Tipográfica e Cores das Letras / Títulos */
+  /* Parágrafos, Listas e Texto Geral */
+  /* Destaques e Ênfase */
+  /* Links */
+  /* Divisores */
+  /* Código Inline */
+  /* Blocos de Código (Pre) */
+  /* Tabelas Avançadas / DataTables Style */
+  /* Blockquotes & Citações */
+  /* Callouts */
+  /* Table of Contents (TOC) */
+}
+.markdown-preview.markdown-preview h1,
+.markdown-preview.markdown-preview h2,
+.markdown-preview.markdown-preview h3,
+.markdown-preview.markdown-preview h4,
+.markdown-preview.markdown-preview h5,
+.markdown-preview.markdown-preview h6 {
+  font-weight: 700 !important;
+  line-height: 1.3 !important;
+}
+.markdown-preview.markdown-preview h1 {
+  color: #38bdf8 !important;
+  /* Azul Céu / Ciano Luminoso */
+  border-bottom: 2px solid rgba(56, 189, 248, 0.3) !important;
+  padding-bottom: 0.4em !important;
+  margin-top: 0.8em !important;
+}
+.markdown-preview.markdown-preview h2 {
+  color: #60a5fa !important;
+  /* Azul Real Claro */
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+  padding-bottom: 0.3em !important;
+  margin-top: 1.4em !important;
+}
+.markdown-preview.markdown-preview h3 {
+  color: #93c5fd !important;
+  /* Azul Pastel Suave */
+  margin-top: 1.2em !important;
+}
+.markdown-preview.markdown-preview h4,
+.markdown-preview.markdown-preview h5,
+.markdown-preview.markdown-preview h6 {
+  color: #cbd5e1 !important;
+}
+.markdown-preview.markdown-preview p,
+.markdown-preview.markdown-preview li,
+.markdown-preview.markdown-preview div {
+  color: #e2e8f0 !important;
+}
+.markdown-preview.markdown-preview strong,
+.markdown-preview.markdown-preview b {
+  color: #ffffff !important;
+  /* Branco Puro com Alto Contraste */
+  font-weight: 700 !important;
+}
+.markdown-preview.markdown-preview em,
+.markdown-preview.markdown-preview i {
+  color: #94a3b8 !important;
+  /* Cinza Prata Suave */
+}
+.markdown-preview.markdown-preview a {
+  color: #38bdf8 !important;
+  text-decoration: none !important;
+  transition: color 0.15s ease !important;
+}
+.markdown-preview.markdown-preview a:hover {
+  color: #7dd3fc !important;
+  text-decoration: underline !important;
+}
+.markdown-preview.markdown-preview hr {
+  background-color: rgba(255, 255, 255, 0.1) !important;
+  border: none !important;
+  height: 1px !important;
+  margin: 28px 0 !important;
+}
+.markdown-preview.markdown-preview code {
+  background-color: rgba(56, 189, 248, 0.12) !important;
+  color: #38bdf8 !important;
+  padding: 2px 6px !important;
+  border-radius: 4px !important;
+  border: 1px solid rgba(56, 189, 248, 0.25) !important;
+  font-size: 0.9em !important;
+}
+.markdown-preview.markdown-preview pre {
+  background-color: #0f172a !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 8px !important;
+  padding: 14px !important;
+}
+.markdown-preview.markdown-preview pre code {
+  color: #e2e8f0 !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+}
+.markdown-preview.markdown-preview table {
+  display: table !important;
+  width: 100% !important;
+  border-collapse: separate !important;
+  border-spacing: 0 !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 8px !important;
+  overflow: hidden !important;
+  margin: 20px 0 !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4) !important;
+  background-color: #0f172a !important;
+}
+.markdown-preview.markdown-preview table thead th {
+  position: sticky !important;
+  top: 0 !important;
+  background: #1e293b !important;
+  color: #38bdf8 !important;
+  font-weight: 700 !important;
+  font-size: 13px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.5px !important;
+  padding: 12px 14px !important;
+  border-bottom: 2px solid rgba(56, 189, 248, 0.4) !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.05) !important;
+  z-index: 10 !important;
+  cursor: pointer !important;
+  user-select: none !important;
+  transition: all 0.2s ease !important;
+}
+.markdown-preview.markdown-preview table thead th:hover {
+  background: #334155 !important;
+  color: #ffffff !important;
+}
+.markdown-preview.markdown-preview table thead th:last-child {
+  border-right: none !important;
+}
+.markdown-preview.markdown-preview table tbody tr {
+  transition: background-color 0.15s ease !important;
+}
+.markdown-preview.markdown-preview table tbody tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.02) !important;
+}
+.markdown-preview.markdown-preview table tbody tr:hover {
+  background-color: rgba(56, 189, 248, 0.08) !important;
+}
+.markdown-preview.markdown-preview table tbody tr td {
+  padding: 10px 14px !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.06) !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.04) !important;
+  color: #e2e8f0 !important;
+  font-size: 13px !important;
+  vertical-align: middle !important;
+  /* Code and badges inside tables */
+}
+.markdown-preview.markdown-preview table tbody tr td:last-child {
+  border-right: none !important;
+}
+.markdown-preview.markdown-preview table tbody tr td code {
+  background-color: rgba(56, 189, 248, 0.15) !important;
+  color: #38bdf8 !important;
+  padding: 2px 6px !important;
+  border-radius: 4px !important;
+  font-size: 12px !important;
+  border: 1px solid rgba(56, 189, 248, 0.2) !important;
+}
+.markdown-preview.markdown-preview table tbody tr td strong {
+  color: #ffffff !important;
+}
+.markdown-preview.markdown-preview blockquote {
+  border-left: 4px solid #38bdf8 !important;
+  background: rgba(56, 189, 248, 0.06) !important;
+  padding: 12px 16px !important;
+  border-radius: 0 8px 8px 0 !important;
+  color: #cbd5e1 !important;
+}
+.markdown-preview.markdown-preview blockquote p {
+  color: #cbd5e1 !important;
+}
+.markdown-preview.markdown-preview blockquote strong {
+  color: #ffffff !important;
+}
+.markdown-preview.markdown-preview blockquote em {
+  color: #94a3b8 !important;
+}
+.markdown-preview.markdown-preview .callout {
+  background: rgba(15, 23, 42, 0.8) !important;
+  border: 1px solid rgba(56, 189, 248, 0.3) !important;
+  color: #e2e8f0 !important;
+}
+.markdown-preview.markdown-preview .callout p,
+.markdown-preview.markdown-preview .callout li {
+  color: #e2e8f0 !important;
+}
+.markdown-preview.markdown-preview .callout strong {
+  color: #ffffff !important;
+}
+.markdown-preview.markdown-preview .md-toc a {
+  color: #94a3b8 !important;
+}
+.markdown-preview.markdown-preview .md-toc a:hover {
+  color: #38bdf8 !important;
+}
+/* Sidebar TOC */
+.md-sidebar-toc {
+  background-color: #0b0f19 !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+.md-sidebar-toc a {
+  color: #94a3b8 !important;
+}
+.md-sidebar-toc a:hover {
+  color: #38bdf8 !important;
+}
+
+      </style>
+      <style>
+  /* Floating Find Widget */
+  .mpe-find-widget {
+    position: fixed;
+    top: 16px;
+    right: 24px;
+    z-index: 99999;
+    display: none;
+    align-items: center;
+    gap: 8px;
+    background: rgba(15, 23, 42, 0.95);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(56, 189, 248, 0.4);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7), 0 0 15px rgba(56, 189, 248, 0.2);
+    border-radius: 8px;
+    padding: 6px 10px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #f8fafc;
+    font-size: 13px;
+    animation: mpeFadeIn 0.2s ease-out;
+  }
+  @keyframes mpeFadeIn {
+    from { opacity: 0; transform: translateY(-8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .mpe-find-widget input {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 4px;
+    color: #ffffff;
+    padding: 4px 8px;
+    font-size: 12px;
+    outline: none;
+    width: 220px;
+    transition: all 0.2s;
+  }
+  .mpe-find-widget input:focus {
+    border-color: #38bdf8;
+    background: rgba(255, 255, 255, 0.12);
+    box-shadow: 0 0 8px rgba(56, 189, 248, 0.3);
+  }
+  .mpe-find-count {
+    font-size: 11px;
+    color: #94a3b8;
+    font-weight: 600;
+    min-width: 45px;
+    text-align: center;
+  }
+  .mpe-find-btn {
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #cbd5e1;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    width: 26px;
+    height: 26px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.15s;
+  }
+  .mpe-find-btn:hover {
+    background: rgba(56, 189, 248, 0.2);
+    border-color: #38bdf8;
+    color: #ffffff;
+  }
+  .mpe-find-close {
+    font-size: 16px;
+    color: #94a3b8;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0 4px;
+  }
+  .mpe-find-close:hover { color: #f87171; }
+
+  /* Match Highlights */
+  mark.mpe-find-match {
+    background-color: rgba(250, 204, 21, 0.4);
+    color: #ffffff;
+    border-radius: 2px;
+    padding: 1px 2px;
+  }
+  mark.mpe-find-active {
+    background-color: #f59e0b !important;
+    color: #000000 !important;
+    font-weight: bold;
+    outline: 2px solid #38bdf8;
+    box-shadow: 0 0 10px rgba(245, 158, 11, 0.8);
+  }
+
+  /* Floating Trigger Pill */
+  .mpe-find-pill {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    z-index: 99998;
+    background: rgba(15, 23, 42, 0.85);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(56, 189, 248, 0.3);
+    border-radius: 20px;
+    padding: 6px 14px;
+    color: #38bdf8;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    user-select: none;
+  }
+  .mpe-find-pill:hover {
+    background: #0284c7;
+    color: #ffffff;
+    box-shadow: 0 6px 16px rgba(56, 189, 248, 0.4);
+    transform: translateY(-1px);
+  }
+
+  /* Enhanced Tables in MPE */
+  .markdown-preview table {
+    border-collapse: separate !important;
+    border-spacing: 0 !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 8px !important;
+    overflow: hidden !important;
+    width: 100% !important;
+    margin: 16px 0 !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3) !important;
+  }
+  .markdown-preview table thead th {
+    position: sticky !important;
+    top: 0 !important;
+    background-color: #1e293b !important;
+    color: #f1f5f9 !important;
+    font-weight: 700 !important;
+    border-bottom: 2px solid rgba(56, 189, 248, 0.4) !important;
+    padding: 10px 12px !important;
+    z-index: 5 !important;
+    cursor: pointer !important;
+    user-select: none !important;
+    transition: background-color 0.2s !important;
+  }
+  .markdown-preview table thead th:hover {
+    background-color: #334155 !important;
+    color: #38bdf8 !important;
+  }
+  .markdown-preview table tbody tr:nth-child(even) {
+    background-color: rgba(255, 255, 255, 0.02) !important;
+  }
+  .markdown-preview table tbody tr:hover {
+    background-color: rgba(56, 189, 248, 0.08) !important;
+  }
+  .markdown-preview table td {
+    padding: 8px 12px !important;
+    border-top: 1px solid rgba(255, 255, 255, 0.05) !important;
+    border-bottom: none !important;
+    border-left: none !important;
+    border-right: none !important;
+    font-size: 13px !important;
+  }
+  .mpe-sort-arrow {
+    display: inline-block;
+    margin-left: 6px;
+    font-size: 10px;
+    opacity: 0.6;
+  }
+</style>
+
+
+
+    </head>
+    <body for="html-export">
+      <div class="crossnote markdown-preview  ">
+      
+<h1 id="-dossiê-consolidado-diagrama-do-fluxo-global-de-capitais--o-caso-banco-master-a-operação-make-up-e-a-rede-dark-horse-2026">💸 Dossiê Consolidado: Diagrama do Fluxo Global de Capitais — O Caso Banco Master, a Operação Make Up e a Rede Dark Horse (2026) </h1>
+<hr>
+<h2 id="️-metadados-oficiais--código-admiralty-de-inteligência">🏛️ Metadados Oficiais &amp; Código Admiralty de Inteligência </h2>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">Parâmetro Técnico</th>
+<th style="text-align:left">Especificação Documental</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><strong>Identificador do Dossiê</strong></td>
+<td style="text-align:left"><code>DOSSIE-FLUXO-FINANCEIRO-GLOBAL-MASTER-DARK-HORSE-2026</code></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Operações Judiciais Mapeadas</strong></td>
+<td style="text-align:left">• <em>Operação Compliance Zero</em> (STF / André Mendonça — Banco Master)<br>• <em>Operação Make Up</em> (STF / Flávio Dino — Emendas &amp; Dark Horse)<br>• Delação Homologada de Antônio Carlos Freixo Jr. ("Mineiro")</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Autoridades Relatoras</strong></td>
+<td style="text-align:left">Ministro André Mendonça (STF) e Ministro Flávio Dino (STF)</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Volume Total Rastreado</strong></td>
+<td style="text-align:left">Mais de <strong>R$ 2,68 Bilhões</strong> em ativos públicos, emendas, contratos e movimentações offshore</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Classificação Admiralty</strong></td>
+<td style="text-align:left"><strong>A1</strong> (Fonte: <em>Completamente Autêntica / Decisões do STF de Flávio Dino e André Mendonça, Laudos da CGU e Rastreamentos do COAF</em>; Informação: <em>Fato Provado nos Autos / Quebras de Sigilo Bancário e Registros de Câmbio</em>)</td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Natureza Metodológica</strong></td>
+<td style="text-align:left">Rastreamento Financeiro Forense (<em>Follow the Money</em>), Engenharia Reversa de Lavagem de Capitais (<em>Smurfing</em> &amp; Triangulação Clandestina), Direito Financeiro e Constitucional</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="-1-resumo-estrutural-das-4-rotas-do-dinheiro">🧭 1. Resumo Estrutural das 4 Rotas do Dinheiro </h2>
+<p>A integração das apurações do <strong>Escândalo Banco Master</strong> com a <strong>Operação Make Up</strong> (deflagrada pela Polícia Federal em 10 de setembro de 2026) demonstra que o financiamento da cinebiografia <em>Dark Horse</em> e a sustentação do ecossistema de poder em Brasília operavam mediante <strong>quatro grandes circuitos financeiros articulados</strong>:</p>
+<ol>
+<li><strong>Circuito I: A Pilhagem das Previdências Públicas (R<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo separator="true">,</mo><mn>4</mn><mi>B</mi><mi>i</mi><mi>l</mi><mi>h</mi><mover accent="true"><mi>o</mi><mo>~</mo></mover><mi>e</mi><mi>s</mi><mo stretchy="false">)</mo><mo>:</mo><mo>∗</mo><mo>∗</mo><mi>A</mi><mi>l</mi><mi>o</mi><mi>c</mi><mi>a</mi><mover accent="true"><mi>c</mi><mo>\c</mo></mover><mover accent="true"><mi>a</mi><mo>~</mo></mover><mi>o</mi><mi>f</mi><mi>r</mi><mi>a</mi><mi>u</mi><mi>d</mi><mi>u</mi><mi>l</mi><mi>e</mi><mi>n</mi><mi>t</mi><mi>a</mi><mi>d</mi><mi>e</mi><mi>r</mi><mi>e</mi><mi>s</mi><mi>e</mi><mi>r</mi><mi>v</mi><mi>a</mi><mi>s</mi><mi>p</mi><mi>r</mi><mi>e</mi><mi>v</mi><mi>i</mi><mi>d</mi><mi>e</mi><mi>n</mi><mi>c</mi><mi>i</mi><mover accent="true"><mi>a</mi><mo>ˊ</mo></mover><mi>r</mi><mi>i</mi><mi>a</mi><mi>s</mi><mi>d</mi><mi>e</mi><mi>s</mi><mi>e</mi><mi>r</mi><mi>v</mi><mi>i</mi><mi>d</mi><mi>o</mi><mi>r</mi><mi>e</mi><mi>s</mi><mi>p</mi><mover accent="true"><mi>u</mi><mo>ˊ</mo></mover><mi>b</mi><mi>l</mi><mi>i</mi><mi>c</mi><mi>o</mi><mi>s</mi><mi>n</mi><mi>o</mi><mi>B</mi><mi>a</mi><mi>n</mi><mi>c</mi><mi>o</mi><mi>M</mi><mi>a</mi><mi>s</mi><mi>t</mi><mi>e</mi><mi>r</mi><mtext>—</mtext><mi>d</mi><mi>e</mi><mi>s</mi><mi>t</mi><mi>a</mi><mi>c</mi><mi>a</mi><mi>n</mi><mi>d</mi><mi>o</mi><mo>−</mo><mi>s</mi><mi>e</mi><mo>∗</mo><mo>∗</mo><mi>R</mi></mrow><annotation encoding="application/x-tex">2,4 Bilhões):**  
+Alocação fraudulenta de reservas previdenciárias de servidores públicos no Banco Master — destacando-se **R</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">4</span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mord mathnormal">i</span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mord mathnormal">h</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">o</span></span><span style="top:-3.35em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1944em;"><span class="mord">~</span></span></span></span></span></span></span><span class="mord mathnormal">es</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">:</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.4653em;"></span><span class="mord">∗</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∗</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">A</span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mord mathnormal">oc</span><span class="mord mathnormal">a</span><span class="mord accent"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.75em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">c</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1944em;"><span class="mord">\c</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.25em;"><span></span></span></span></span></span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">a</span></span><span style="top:-3.35em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">~</span></span></span></span></span></span></span><span class="mord mathnormal">o</span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mord mathnormal">a</span><span class="mord mathnormal">u</span><span class="mord mathnormal">d</span><span class="mord mathnormal">u</span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mord mathnormal">e</span><span class="mord mathnormal">n</span><span class="mord mathnormal">t</span><span class="mord mathnormal">a</span><span class="mord mathnormal">d</span><span class="mord mathnormal" style="margin-right:0.0278em;">er</span><span class="mord mathnormal" style="margin-right:0.0278em;">eser</span><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="mord mathnormal">a</span><span class="mord mathnormal">s</span><span class="mord mathnormal">p</span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mord mathnormal">e</span><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="mord mathnormal">i</span><span class="mord mathnormal">d</span><span class="mord mathnormal">e</span><span class="mord mathnormal">n</span><span class="mord mathnormal">c</span><span class="mord mathnormal">i</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">a</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˊ</span></span></span></span></span></span></span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mord mathnormal">ia</span><span class="mord mathnormal">s</span><span class="mord mathnormal">d</span><span class="mord mathnormal" style="margin-right:0.0278em;">eser</span><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="mord mathnormal">i</span><span class="mord mathnormal">d</span><span class="mord mathnormal" style="margin-right:0.0278em;">or</span><span class="mord mathnormal">es</span><span class="mord mathnormal">p</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">u</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.2222em;"><span class="mord">ˊ</span></span></span></span></span></span></span><span class="mord mathnormal">b</span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mord mathnormal">i</span><span class="mord mathnormal">cos</span><span class="mord mathnormal">n</span><span class="mord mathnormal">o</span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mord mathnormal">an</span><span class="mord mathnormal">co</span><span class="mord mathnormal" style="margin-right:0.109em;">M</span><span class="mord mathnormal">a</span><span class="mord mathnormal">s</span><span class="mord mathnormal">t</span><span class="mord mathnormal" style="margin-right:0.0278em;">er</span><span class="mord">—</span><span class="mord mathnormal">d</span><span class="mord mathnormal">es</span><span class="mord mathnormal">t</span><span class="mord mathnormal">a</span><span class="mord mathnormal">c</span><span class="mord mathnormal">an</span><span class="mord mathnormal">d</span><span class="mord mathnormal">o</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">−</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.4653em;"></span><span class="mord mathnormal">se</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∗</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">∗</span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span></span></span></span> 2 Bilhões do RioPrevidência</strong> (governo Cláudio Castro/PL) e **R<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>400</mn><mi>M</mi><mi>i</mi><mi>l</mi><mi>h</mi><mover accent="true"><mi>o</mi><mo>~</mo></mover><mi>e</mi><mi>s</mi><mi>d</mi><mi>o</mi><mi>A</mi><mi>m</mi><mi>a</mi><mi>p</mi><mover accent="true"><mi>a</mi><mo>ˊ</mo></mover><mi>P</mi><mi>r</mi><mi>e</mi><mi>v</mi><mi>i</mi><mi>d</mi><mover accent="true"><mi>e</mi><mo>^</mo></mover><mi>n</mi><mi>c</mi><mi>i</mi><mi>a</mi><mo>∗</mo><mo>∗</mo><mo stretchy="false">(</mo><mi>i</mi><mi>n</mi><mi>d</mi><mi>i</mi><mi>c</mi><mi>a</mi><mi>d</mi><mi>o</mi><mi>d</mi><mi>e</mi><mi>D</mi><mi>a</mi><mi>v</mi><mi>i</mi><mi>A</mi><mi>l</mi><mi>c</mi><mi>o</mi><mi>l</mi><mi>u</mi><mi>m</mi><mi>b</mi><mi>r</mi><mi>e</mi><mo stretchy="false">)</mo><mtext>—</mtext><mo separator="true">,</mo><mi>c</mi><mi>u</mi><mi>j</mi><mi>o</mi><mi>c</mi><mi>a</mi><mi>p</mi><mi>i</mi><mi>t</mi><mi>a</mi><mi>l</mi><mi>c</mi><mi>i</mi><mi>r</mi><mi>c</mi><mi>u</mi><mi>l</mi><mi>o</mi><mi>u</mi><mi>p</mi><mi>a</mi><mi>r</mi><mi>a</mi><mi>s</mi><mi>u</mi><mi>s</mi><mi>t</mi><mi>e</mi><mi>n</mi><mi>t</mi><mi>a</mi><mi>r</mi><mi>a</mi><mi>s</mi><mi>f</mi><mi>r</mi><mi>a</mi><mi>u</mi><mi>d</mi><mi>e</mi><mi>s</mi><mi>d</mi><mi>e</mi><mi>D</mi><mi>a</mi><mi>n</mi><mi>i</mi><mi>e</mi><mi>l</mi><mi>V</mi><mi>o</mi><mi>r</mi><mi>c</mi><mi>a</mi><mi>r</mi><mi>o</mi><mi>e</mi><mi>l</mi><mi>e</mi><mi>s</mi><mi>a</mi><mi>r</mi><mi>m</mi><mi>a</mi><mi>i</mi><mi>s</mi><mi>d</mi><mi>e</mi><mn>1</mn><mo separator="true">,</mo><mn>6</mn><mi>m</mi><mi>i</mi><mi>l</mi><mi>h</mi><mover accent="true"><mi>a</mi><mo>~</mo></mover><mi>o</mi><mi>d</mi><mi>e</mi><mi>c</mi><mi>o</mi><mi>r</mi><mi>r</mi><mi>e</mi><mi>n</mi><mi>t</mi><mi>i</mi><mi>s</mi><mi>t</mi><mi>a</mi><mi>s</mi><mi>e</mi><mi>i</mi><mi>n</mi><mi>v</mi><mi>e</mi><mi>s</mi><mi>t</mi><mi>i</mi><mi>d</mi><mi>o</mi><mi>r</mi><mi>e</mi><mi>s</mi><mi>a</mi><mi>c</mi><mi>i</mi><mi>m</mi><mi>a</mi><mi>d</mi><mi>o</mi><mi>t</mi><mi>e</mi><mi>t</mi><mi>o</mi><mi>d</mi><mi>e</mi><mi>R</mi></mrow><annotation encoding="application/x-tex">400 Milhões do Amapá Previdência** (indicado de Davi Alcolumbre) —, cujo capital circulou para sustentar as fraudes de Daniel Vorcaro e lesar mais de 1,6 milhão de correntistas e investidores acima do teto de R</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">400</span><span class="mord mathnormal" style="margin-right:0.109em;">M</span><span class="mord mathnormal">i</span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mord mathnormal">h</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">o</span></span><span style="top:-3.35em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1944em;"><span class="mord">~</span></span></span></span></span></span></span><span class="mord mathnormal">es</span><span class="mord mathnormal">d</span><span class="mord mathnormal">o</span><span class="mord mathnormal">A</span><span class="mord mathnormal">ma</span><span class="mord mathnormal">p</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">a</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">ˊ</span></span></span></span></span></span></span><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mord mathnormal">e</span><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="mord mathnormal">i</span><span class="mord mathnormal">d</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">e</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1944em;"><span class="mord">^</span></span></span></span></span></span></span><span class="mord mathnormal">n</span><span class="mord mathnormal">c</span><span class="mord mathnormal">ia</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∗</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∗</span><span class="mopen">(</span><span class="mord mathnormal">in</span><span class="mord mathnormal">d</span><span class="mord mathnormal">i</span><span class="mord mathnormal">c</span><span class="mord mathnormal">a</span><span class="mord mathnormal">d</span><span class="mord mathnormal">o</span><span class="mord mathnormal">d</span><span class="mord mathnormal" style="margin-right:0.0278em;">eD</span><span class="mord mathnormal">a</span><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="mord mathnormal">i</span><span class="mord mathnormal">A</span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mord mathnormal">co</span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mord mathnormal">u</span><span class="mord mathnormal">mb</span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mord mathnormal">e</span><span class="mclose">)</span><span class="mord">—</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">c</span><span class="mord mathnormal">u</span><span class="mord mathnormal" style="margin-right:0.0572em;">j</span><span class="mord mathnormal">oc</span><span class="mord mathnormal">a</span><span class="mord mathnormal">p</span><span class="mord mathnormal">i</span><span class="mord mathnormal">t</span><span class="mord mathnormal">a</span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mord mathnormal">c</span><span class="mord mathnormal">i</span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mord mathnormal">c</span><span class="mord mathnormal">u</span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mord mathnormal">o</span><span class="mord mathnormal">u</span><span class="mord mathnormal">p</span><span class="mord mathnormal">a</span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mord mathnormal">a</span><span class="mord mathnormal">s</span><span class="mord mathnormal">u</span><span class="mord mathnormal">s</span><span class="mord mathnormal">t</span><span class="mord mathnormal">e</span><span class="mord mathnormal">n</span><span class="mord mathnormal">t</span><span class="mord mathnormal">a</span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mord mathnormal">a</span><span class="mord mathnormal">s</span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mord mathnormal">a</span><span class="mord mathnormal">u</span><span class="mord mathnormal">d</span><span class="mord mathnormal">es</span><span class="mord mathnormal">d</span><span class="mord mathnormal" style="margin-right:0.0278em;">eD</span><span class="mord mathnormal">ani</span><span class="mord mathnormal">e</span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mord mathnormal" style="margin-right:0.2222em;">V</span><span class="mord mathnormal" style="margin-right:0.0278em;">or</span><span class="mord mathnormal">c</span><span class="mord mathnormal">a</span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mord mathnormal">oe</span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mord mathnormal">es</span><span class="mord mathnormal">a</span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mord mathnormal">mai</span><span class="mord mathnormal">s</span><span class="mord mathnormal">d</span><span class="mord mathnormal">e</span><span class="mord">1</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">6</span><span class="mord mathnormal">mi</span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mord mathnormal">h</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">a</span></span><span style="top:-3.35em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">~</span></span></span></span></span></span></span><span class="mord mathnormal">o</span><span class="mord mathnormal">d</span><span class="mord mathnormal" style="margin-right:0.0278em;">ecor</span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mord mathnormal">e</span><span class="mord mathnormal">n</span><span class="mord mathnormal">t</span><span class="mord mathnormal">i</span><span class="mord mathnormal">s</span><span class="mord mathnormal">t</span><span class="mord mathnormal">a</span><span class="mord mathnormal">se</span><span class="mord mathnormal">in</span><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="mord mathnormal">es</span><span class="mord mathnormal">t</span><span class="mord mathnormal">i</span><span class="mord mathnormal">d</span><span class="mord mathnormal" style="margin-right:0.0278em;">or</span><span class="mord mathnormal">es</span><span class="mord mathnormal">a</span><span class="mord mathnormal">c</span><span class="mord mathnormal">ima</span><span class="mord mathnormal">d</span><span class="mord mathnormal">o</span><span class="mord mathnormal">t</span><span class="mord mathnormal">e</span><span class="mord mathnormal">t</span><span class="mord mathnormal">o</span><span class="mord mathnormal">d</span><span class="mord mathnormal">e</span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span></span></span></span> 250 mil do FGC.</li>
+<li><strong>Circuito II: A Rota Internacional Texas / Delaware (US<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12</mn><mi>M</mi><mi>i</mi><mi>l</mi><mi>h</mi><mover accent="true"><mi>o</mi><mo>~</mo></mover><mi>e</mi><mi>s</mi><mi>a</mi><mi>U</mi><mi>S</mi></mrow><annotation encoding="application/x-tex">12 Milhões a US</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord">12</span><span class="mord mathnormal" style="margin-right:0.109em;">M</span><span class="mord mathnormal">i</span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mord mathnormal">h</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">o</span></span><span style="top:-3.35em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1944em;"><span class="mord">~</span></span></span></span></span></span></span><span class="mord mathnormal">es</span><span class="mord mathnormal">a</span><span class="mord mathnormal" style="margin-right:0.109em;">U</span><span class="mord mathnormal" style="margin-right:0.0576em;">S</span></span></span></span> 25 Milhões):</strong><br>
+Remessa ilegal de divisas operacionalizada pelo doleiro Antônio Carlos Freixo Júnior ("Mineiro") para o fundo offshore <strong>Ravengate</strong> (Texas, EUA), gerido pelo sócio do escritório de Eduardo Bolsonaro, custeando despesas no exterior, lobby político internacional e a produção cinematográfica negociada por Flávio Bolsonaro.</li>
+<li><strong>Circuito III: A Triangulação de Emendas e Contratos de Karina Gama (R<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>131</mn><mi>M</mi><mi>i</mi><mi>l</mi><mi>h</mi><mover accent="true"><mi>o</mi><mo>~</mo></mover><mi>e</mi><mi>s</mi><mo stretchy="false">)</mo><mo>:</mo><mo>∗</mo><mo>∗</mo><mi>C</mi><mi>a</mi><mi>p</mi><mi>t</mi><mi>a</mi><mover accent="true"><mi>c</mi><mo>\c</mo></mover><mover accent="true"><mi>a</mi><mo>~</mo></mover><mi>o</mi><mi>d</mi><mi>e</mi><mo>∗</mo><mo>∗</mo><mi>R</mi></mrow><annotation encoding="application/x-tex">131 Milhões):**  
+Captação de **R</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">131</span><span class="mord mathnormal" style="margin-right:0.109em;">M</span><span class="mord mathnormal">i</span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mord mathnormal">h</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">o</span></span><span style="top:-3.35em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1944em;"><span class="mord">~</span></span></span></span></span></span></span><span class="mord mathnormal">es</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">:</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.4653em;"></span><span class="mord">∗</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∗</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mord mathnormal">a</span><span class="mord mathnormal">pt</span><span class="mord mathnormal">a</span><span class="mord accent"><span class="vlist-t vlist-t2"><span class="vlist-r"><span class="vlist" style="height:0.75em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">c</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1944em;"><span class="mord">\c</span></span></span></span><span class="vlist-s">​</span></span><span class="vlist-r"><span class="vlist" style="height:0.25em;"><span></span></span></span></span></span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">a</span></span><span style="top:-3.35em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">~</span></span></span></span></span></span></span><span class="mord mathnormal">o</span><span class="mord mathnormal">d</span><span class="mord mathnormal">e</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∗</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">∗</span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span></span></span></span> 2 Milhões em emendas individuais de Mário Frias</strong> (projetos fantasmas em Piraçununga/SP atestados pela CGU), <strong>R<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2</mn><mo separator="true">,</mo><mn>6</mn><mi>M</mi><mi>i</mi><mi>l</mi><mi>h</mi><mover accent="true"><mi>o</mi><mo>~</mo></mover><mi>e</mi><mi>s</mi><mi>e</mi><mi>m</mi><mi>e</mi><mi>m</mi><mi>e</mi><mi>n</mi><mi>d</mi><mi>a</mi><mi>s</mi><mi>P</mi><mi>I</mi><mi>X</mi><mi>d</mi><mi>o</mi><mi>P</mi><mi>L</mi><mo>∗</mo><mo>∗</mo><mo separator="true">,</mo><mo>∗</mo><mo>∗</mo><mi>R</mi></mrow><annotation encoding="application/x-tex">2,6 Milhões em emendas PIX do PL**, **R</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord">2</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">6</span><span class="mord mathnormal" style="margin-right:0.109em;">M</span><span class="mord mathnormal">i</span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mord mathnormal">h</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">o</span></span><span style="top:-3.35em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1944em;"><span class="mord">~</span></span></span></span></span></span></span><span class="mord mathnormal">ese</span><span class="mord mathnormal">m</span><span class="mord mathnormal">e</span><span class="mord mathnormal">m</span><span class="mord mathnormal">e</span><span class="mord mathnormal">n</span><span class="mord mathnormal">d</span><span class="mord mathnormal">a</span><span class="mord mathnormal">s</span><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="mord mathnormal" style="margin-right:0.0785em;">I</span><span class="mord mathnormal" style="margin-right:0.0785em;">X</span><span class="mord mathnormal">d</span><span class="mord mathnormal">o</span><span class="mord mathnormal" style="margin-right:0.1389em;">P</span><span class="mord mathnormal">L</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∗</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6597em;vertical-align:-0.1944em;"></span><span class="mord">∗</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">∗</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∗</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span></span></span></span> 108 Milhões de contrato de Wi-Fi da Prefeitura de SP</strong> (Ricardo Nunes) e **R<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>5</mn><mi>M</mi><mi>i</mi><mi>l</mi><mi>h</mi><mover accent="true"><mi>o</mi><mo>~</mo></mover><mi>e</mi><mi>s</mi><mi>d</mi><mi>o</mi><mi>D</mi><mi>F</mi><mo>∗</mo><mo>∗</mo><mo stretchy="false">(</mo><mi>I</mi><mi>b</mi><mi>a</mi><mi>n</mi><mi>e</mi><mi>i</mi><mi>s</mi><mi>R</mi><mi>o</mi><mi>c</mi><mi>h</mi><mi>a</mi><mo stretchy="false">)</mo><mi mathvariant="normal">.</mi><mi>O</mi><mi>d</mi><mi>i</mi><mi>n</mi><mi>h</mi><mi>e</mi><mi>i</mi><mi>r</mi><mi>o</mi><mi>t</mi><mi>r</mi><mi>a</mi><mi>n</mi><mi>s</mi><mi>i</mi><mi>t</mi><mi>a</mi><mi>v</mi><mi>a</mi><mi>p</mi><mi>e</mi><mi>l</mi><mi>o</mi><mi>I</mi><mi>n</mi><mi>s</mi><mi>t</mi><mi>i</mi><mi>t</mi><mi>u</mi><mi>t</mi><mi>o</mi><mi>C</mi><mi>o</mi><mi>n</mi><mi>h</mi><mi>e</mi><mi>c</mi><mi>e</mi><mi>r</mi><mi>B</mi><mi>r</mi><mi>a</mi><mi>s</mi><mi>i</mi><mi>l</mi><mo stretchy="false">(</mo><mi>I</mi><mi>C</mi><mi>B</mi><mo stretchy="false">)</mo><mi>e</mi><mi>e</mi><mi>m</mi><mi>p</mi><mi>r</mi><mi>e</mi><mi>s</mi><mi>a</mi><mi>s</mi><mi>d</mi><mi>e</mi><mi>E</mi><mi>r</mi><mi>i</mi><mi>c</mi><mi>D</mi><mi>i</mi><mi>a</mi><mi>s</mi><mo stretchy="false">(</mo><mi>D</mi><mi>i</mi><mi>n</mi><mover accent="true"><mi>a</mi><mo>^</mo></mover><mi>m</mi><mi>i</mi><mi>c</mi><mi>a</mi><mi>E</mi><mi>d</mi><mi>i</mi><mi>t</mi><mi>o</mi><mi>r</mi><mi>a</mi><mi mathvariant="normal">/</mi><mi>N</mi><mi>T</mi><mi>T</mi><mi>B</mi><mi>r</mi><mi>a</mi><mi>s</mi><mi>i</mi><mi>l</mi><mo stretchy="false">)</mo><mi>a</mi><mi>t</mi><mover accent="true"><mi>e</mi><mo>ˊ</mo></mover><mi>d</mi><mi>e</mi><mi>s</mi><mi>a</mi><mi>g</mi><mi>u</mi><mi>a</mi><mi>r</mi><mi>n</mi><mi>a</mi><mo>∗</mo><mo>∗</mo><mi>G</mi><mi>o</mi><mi>U</mi><mi>p</mi><mi>E</mi><mi>n</mi><mi>t</mi><mi>e</mi><mi>r</mi><mi>t</mi><mi>a</mi><mi>i</mi><mi>n</mi><mi>m</mi><mi>e</mi><mi>n</mi><mi>t</mi><mo>∗</mo><mo>∗</mo><mo stretchy="false">(</mo><mi>q</mi><mi>u</mi><mi>e</mi><mi>m</mi><mi>o</mi><mi>v</mi><mi>i</mi><mi>m</mi><mi>e</mi><mi>n</mi><mi>t</mi><mi>o</mi><mi>u</mi><mi>R</mi></mrow><annotation encoding="application/x-tex">5 Milhões do DF** (Ibaneis Rocha). O dinheiro transitava pelo Instituto Conhecer Brasil (ICB) e empresas de Eric Dias (Dinâmica Editora / NTT Brasil) até desaguar na **GoUp Entertainment** (que movimentou R</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.6944em;"></span><span class="mord">5</span><span class="mord mathnormal" style="margin-right:0.109em;">M</span><span class="mord mathnormal">i</span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mord mathnormal">h</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">o</span></span><span style="top:-3.35em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1944em;"><span class="mord">~</span></span></span></span></span></span></span><span class="mord mathnormal">es</span><span class="mord mathnormal">d</span><span class="mord mathnormal" style="margin-right:0.0278em;">oD</span><span class="mord mathnormal" style="margin-right:0.1389em;">F</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∗</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∗</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0785em;">I</span><span class="mord mathnormal">ban</span><span class="mord mathnormal">e</span><span class="mord mathnormal">i</span><span class="mord mathnormal">s</span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span><span class="mord mathnormal">oc</span><span class="mord mathnormal">ha</span><span class="mclose">)</span><span class="mord">.</span><span class="mord mathnormal" style="margin-right:0.0278em;">O</span><span class="mord mathnormal">d</span><span class="mord mathnormal">inh</span><span class="mord mathnormal">e</span><span class="mord mathnormal">i</span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mord mathnormal">o</span><span class="mord mathnormal">t</span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mord mathnormal">an</span><span class="mord mathnormal">s</span><span class="mord mathnormal">i</span><span class="mord mathnormal">t</span><span class="mord mathnormal">a</span><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="mord mathnormal">a</span><span class="mord mathnormal">p</span><span class="mord mathnormal">e</span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mord mathnormal">o</span><span class="mord mathnormal" style="margin-right:0.0785em;">I</span><span class="mord mathnormal">n</span><span class="mord mathnormal">s</span><span class="mord mathnormal">t</span><span class="mord mathnormal">i</span><span class="mord mathnormal">t</span><span class="mord mathnormal">u</span><span class="mord mathnormal">t</span><span class="mord mathnormal">o</span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mord mathnormal">o</span><span class="mord mathnormal">nh</span><span class="mord mathnormal" style="margin-right:0.0278em;">ecer</span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mord mathnormal">a</span><span class="mord mathnormal">s</span><span class="mord mathnormal">i</span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0785em;">I</span><span class="mord mathnormal" style="margin-right:0.0715em;">C</span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mclose">)</span><span class="mord mathnormal">ee</span><span class="mord mathnormal">m</span><span class="mord mathnormal">p</span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mord mathnormal">es</span><span class="mord mathnormal">a</span><span class="mord mathnormal">s</span><span class="mord mathnormal">d</span><span class="mord mathnormal">e</span><span class="mord mathnormal" style="margin-right:0.0576em;">E</span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mord mathnormal">i</span><span class="mord mathnormal" style="margin-right:0.0278em;">cD</span><span class="mord mathnormal">ia</span><span class="mord mathnormal">s</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0278em;">D</span><span class="mord mathnormal">in</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">a</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.25em;"><span class="mord">^</span></span></span></span></span></span></span><span class="mord mathnormal">mi</span><span class="mord mathnormal">c</span><span class="mord mathnormal">a</span><span class="mord mathnormal" style="margin-right:0.0576em;">E</span><span class="mord mathnormal">d</span><span class="mord mathnormal">i</span><span class="mord mathnormal">t</span><span class="mord mathnormal" style="margin-right:0.0278em;">or</span><span class="mord mathnormal">a</span><span class="mord">/</span><span class="mord mathnormal" style="margin-right:0.109em;">N</span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="mord mathnormal" style="margin-right:0.0502em;">B</span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mord mathnormal">a</span><span class="mord mathnormal">s</span><span class="mord mathnormal">i</span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mclose">)</span><span class="mord mathnormal">a</span><span class="mord mathnormal">t</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">e</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1944em;"><span class="mord">ˊ</span></span></span></span></span></span></span><span class="mord mathnormal">d</span><span class="mord mathnormal">es</span><span class="mord mathnormal">a</span><span class="mord mathnormal" style="margin-right:0.0359em;">g</span><span class="mord mathnormal">u</span><span class="mord mathnormal">a</span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mord mathnormal">na</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∗</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8778em;vertical-align:-0.1944em;"></span><span class="mord">∗</span><span class="mord mathnormal">G</span><span class="mord mathnormal">o</span><span class="mord mathnormal" style="margin-right:0.109em;">U</span><span class="mord mathnormal" style="margin-right:0.0576em;">pE</span><span class="mord mathnormal">n</span><span class="mord mathnormal">t</span><span class="mord mathnormal" style="margin-right:0.0278em;">er</span><span class="mord mathnormal">t</span><span class="mord mathnormal">ainm</span><span class="mord mathnormal">e</span><span class="mord mathnormal">n</span><span class="mord mathnormal">t</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∗</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∗</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0359em;">q</span><span class="mord mathnormal">u</span><span class="mord mathnormal">e</span><span class="mord mathnormal">m</span><span class="mord mathnormal">o</span><span class="mord mathnormal" style="margin-right:0.0359em;">v</span><span class="mord mathnormal">im</span><span class="mord mathnormal">e</span><span class="mord mathnormal">n</span><span class="mord mathnormal">t</span><span class="mord mathnormal">o</span><span class="mord mathnormal">u</span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span></span></span></span> 19 milhões em apenas 30 dias durante as filmagens).</li>
+<li><strong>Circuito IV: A Blindagem e os Honorários da Família Moraes (R<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>80</mn><mo separator="true">,</mo><mn>2</mn><mi>M</mi><mi>i</mi><mi>l</mi><mi>h</mi><mover accent="true"><mi>o</mi><mo>~</mo></mover><mi>e</mi><mi>s</mi><mo stretchy="false">)</mo><mo>:</mo><mo>∗</mo><mo>∗</mo><mi>T</mi><mi>r</mi><mi>a</mi><mi>n</mi><mi>s</mi><mi>f</mi><mi>e</mi><mi>r</mi><mover accent="true"><mi>e</mi><mo>^</mo></mover><mi>n</mi><mi>c</mi><mi>i</mi><mi>a</mi><mi>d</mi><mi>e</mi><mo>∗</mo><mo>∗</mo><mi>R</mi></mrow><annotation encoding="application/x-tex">80,2 Milhões):**  
+Transferência de **R</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">80</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">2</span><span class="mord mathnormal" style="margin-right:0.109em;">M</span><span class="mord mathnormal">i</span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mord mathnormal">h</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">o</span></span><span style="top:-3.35em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1944em;"><span class="mord">~</span></span></span></span></span></span></span><span class="mord mathnormal">es</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">:</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.4653em;"></span><span class="mord">∗</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∗</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.8889em;vertical-align:-0.1944em;"></span><span class="mord mathnormal" style="margin-right:0.1389em;">T</span><span class="mord mathnormal" style="margin-right:0.0278em;">r</span><span class="mord mathnormal">an</span><span class="mord mathnormal">s</span><span class="mord mathnormal" style="margin-right:0.1076em;">f</span><span class="mord mathnormal" style="margin-right:0.0278em;">er</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6944em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">e</span></span><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1944em;"><span class="mord">^</span></span></span></span></span></span></span><span class="mord mathnormal">n</span><span class="mord mathnormal">c</span><span class="mord mathnormal">ia</span><span class="mord mathnormal">d</span><span class="mord mathnormal">e</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∗</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.6833em;"></span><span class="mord">∗</span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span></span></span></span> 80,2 Milhões</strong> da conta do Banco Master para a sociedade <em>Barci de Moraes</em> (Viviane Barci de Moraes e filhos), sob o manto de contrato de prestação de serviços de R<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>131</mn><mi>M</mi><mi>i</mi><mi>l</mi><mi>h</mi><mover accent="true"><mi>o</mi><mo>~</mo></mover><mi>e</mi><mi>s</mi><mo stretchy="false">(</mo><mi>R</mi></mrow><annotation encoding="application/x-tex">131 Milhões (R</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">131</span><span class="mord mathnormal" style="margin-right:0.109em;">M</span><span class="mord mathnormal">i</span><span class="mord mathnormal" style="margin-right:0.0197em;">l</span><span class="mord mathnormal">h</span><span class="mord accent"><span class="vlist-t"><span class="vlist-r"><span class="vlist" style="height:0.6679em;"><span style="top:-3em;"><span class="pstrut" style="height:3em;"></span><span class="mord mathnormal">o</span></span><span style="top:-3.35em;"><span class="pstrut" style="height:3em;"></span><span class="accent-body" style="left:-0.1944em;"><span class="mord">~</span></span></span></span></span></span></span><span class="mord mathnormal">es</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span></span></span></span> 3,67 milhões mensais), coincidindo com pedidos de blindagem institucional e consultas de fuga dirigidas ao ministro Alexandre de Moraes via mensagens autodestrutivas no WhatsApp.</li>
+</ol>
+<hr>
+<h2 id="-2-diagrama-mestre-do-fluxo-financeiro-mermaid-flowchart">📊 2. Diagrama Mestre do Fluxo Financeiro (Mermaid Flowchart) </h2>
+<div class="mermaid">flowchart TD
+    %% ESTILOS VISUAIS
+    classDef publico fill:#1e3a8a,stroke:#3b82f6,stroke-width:2px,color:#ffffff;
+    classDef banco fill:#b45309,stroke:#f59e0b,stroke-width:2px,color:#ffffff;
+    classDef ong fill:#065f46,stroke:#10b981,stroke-width:2px,color:#ffffff;
+    classDef exterior fill:#581c87,stroke:#a855f7,stroke-width:2px,color:#ffffff;
+    classDef politico fill:#831843,stroke:#ec4899,stroke-width:2px,color:#ffffff;
+    classDef luxo fill:#374151,stroke:#9ca3af,stroke-width:2px,color:#ffffff;
+
+    %% 1. FONTES PÚBLICAS &amp; ENTRADA DE RECURSOS
+    subgraph ORIGEM["🏛️ 1. ORIGEM DOS RECURSOS (PÚBLICOS &amp; PREVIDÊNCIA)"]
+        RPPS_RJ["🏛️ RioPrevidência (Gov. Cláudio Castro - PL)&lt;br/&gt;&lt;b&gt;R$ 2.000.000.000,00&lt;/b&gt;"]:::publico
+        RPPS_AP["🏛️ Amapá Previdência (Indicação Davi Alcolumbre)&lt;br/&gt;&lt;b&gt;R$ 400.000.000,00&lt;/b&gt;"]:::publico
+        PMSP_WIFI["🏙️ Prefeitura de SP (Ricardo Nunes - MDB)&lt;br/&gt;Contrato Wi-Fi sem Concorrência: &lt;b&gt;R$ 108.000.000,00&lt;/b&gt;"]:::publico
+        GDF_CONV["🏛️ Governo do DF (Ibaneis Rocha - MDB)&lt;br/&gt;Convênio ICB: &lt;b&gt;R$ 5.000.000,00&lt;/b&gt;"]:::publico
+        EMENDAS_FRIAS["📜 Emendas Mário Frias (PL-SP)&lt;br/&gt;Projetos 'Jovem Empreendedor' &amp; 'Lutando pela Vida':&lt;br/&gt;&lt;b&gt;R$ 2.000.000,00&lt;/b&gt; (Fantasmas / CGU)"]:::publico
+        EMENDAS_PL["📜 Emendas PIX do PL (Bancada Federal)&lt;br/&gt;Repasses Diretos: &lt;b&gt;R$ 2.600.000,00&lt;/b&gt;"]:::publico
+        EMENDAS_FED["📜 Emendas Fora de Vínculo Federativo&lt;br/&gt;Marcos Pollon (MS - R$ 1M) &amp; Bia Kicis (DF - R$ 150k)&lt;br/&gt;Projeto 'Heróis Nacionais' em SP"]:::publico
+        POVO_FGC["👥 1,6 Milhão de Investidores / Correntistas&lt;br/&gt;Perdas acima do teto de R$ 250k do FGC"]:::publico
+    end
+
+    %% 2. OPERADORES CENTRAIS &amp; BANCO MASTER
+    subgraph OPERADORES["🏦 2. HUBS DE OPERAÇÃO, CÂMBIO &amp; INTERPOSTAS PESSOAS"]
+        MASTER["🏦 BANCO MASTER&lt;br/&gt;&lt;b&gt;Daniel Vorcaro&lt;/b&gt; (Controlador)&lt;br/&gt;Gestão de Caixa &amp; Fraude Bilionária"]:::banco
+        DOLEIRO["💼 Antônio Carlos Freixo Jr. ('Mineiro')&lt;br/&gt;Doleiro Operador de Câmbio Paralelo&lt;br/&gt;(Delação Homologada por Mendonça)"]:::banco
+        ZETTEL["⛪ Pastor Fabiano Zettel (Cunhado de Vorcaro)&lt;br/&gt;Maior Doador PF de Bolsonaro &amp; Tarcísio (2022)"]:::banco
+        ICB["🏢 Instituto Conhecer Brasil (ICB)&lt;br/&gt;&amp; Academia Nacional de Cultura&lt;br/&gt;&lt;b&gt;Karina Ferreira da Gama&lt;/b&gt;"]:::ong
+        ERIC_DIAS["🔄 Empresas do Grupo Eric Dias:&lt;br/&gt;Dinâmica Editora (~R$ 700k) &amp; Instituto Super Poder"]:::ong
+        NTT_BRASIL["🚚 NTT Brasil (Eric Dias)&lt;br/&gt;Veículo de Repasse Final"]:::ong
+    end
+
+    %% 3. ENTIDADE PRODUTORA &amp; NÚCLEO EXECUTIVO
+    subgraph PRODUTORA["🎬 3. CAIXA DA PRODUÇÃO CINEMATOGRÁFICA"]
+        GOUP["🎥 GoUp Entertainment Ltda.&lt;br/&gt;(Karina Ferreira da Gama)&lt;br/&gt;&lt;b&gt;Movimentou R$ 19 Milhões em 30 Dias&lt;/b&gt;&lt;br/&gt;(Novembro a Dezembro de 2025)"]:::ong
+        FRIAS_DIRETO["👤 Mário Frias (Aporte Pessoal Direto)&lt;br/&gt;&lt;b&gt;R$ 645.000,00&lt;/b&gt;"]:::politico
+    end
+
+    %% 4. DESTINOS &amp; BENEFICIÁRIOS DOS RECURSOS
+    subgraph DESTINOS["🎯 4. DESTINATÁRIOS, BLINDAGEM &amp; APLICAÇÕES FINAIS"]
+        BARCI_MORAES["⚖️ Barci de Moraes Sociedade de Advogados&lt;br/&gt;(Viviane Barci de Moraes e Filhos)&lt;br/&gt;Contrato: R$ 131 Mi | &lt;b&gt;R$ 80.200.000,00 Recebidos&lt;/b&gt;"]:::politico
+        
+        RAVENGATE["🇺🇸 Fundo Ravengate (Texas, EUA)&lt;br/&gt;Gerido por Sócio de Eduardo Bolsonaro&lt;br/&gt;&lt;b&gt;US$ 12.000.000,00 a US$ 25.000.000,00&lt;/b&gt;&lt;br/&gt;(Custeio no Exterior &amp; Lobby Internacional)"]:::exterior
+        
+        HOTEL_UNIQUE["🏨 Hotel Unique (São Paulo)&lt;br/&gt;Diárias de Luxo (Jim Caviezel &amp; Equipe):&lt;br/&gt;&lt;b&gt;R$ 906.000,00&lt;/b&gt;"]:::luxo
+        
+        FOODFIX["🍽️ Foodfix Alimentação Ltda.&lt;br/&gt;Serviços de Catering Suntuoso:&lt;br/&gt;&lt;b&gt;R$ 653.000,00&lt;/b&gt;"]:::luxo
+        
+        LFP_LAW["👨‍⚖️ LFP Consulting (Advogado de Mário Frias)&lt;br/&gt;Honorários da Defesa Pessoal:&lt;br/&gt;&lt;b&gt;R$ 450.000,00&lt;/b&gt;"]:::luxo
+        
+        AUDIOVISUAL["🎞️ Produtoras Técnicas Terceirizadas&lt;br/&gt;JD Silva Produções &amp; Mazal"]:::luxo
+        
+        MIMOS_POLITICOS["✈️ Jatinhos Executivos &amp; Mimos&lt;br/&gt;Voos de Nikolas Ferreira e Líderes do PL&lt;br/&gt;Caixas de Whisky Macallan &amp; Charutos"]:::politico
+    end
+
+    %% CONEXÕES DE FLUXO (FOLLOW THE MONEY)
+    %% Conexões do Circuito Previdenciário para o Master
+    RPPS_RJ -- "Aportes em Fundos do Master" --&gt; MASTER
+    RPPS_AP -- "Aportes Previdenciários" --&gt; MASTER
+    POVO_FGC -- "Depósitos e CDBs Fraudados" --&gt; MASTER
+
+    %% Conexões do Master para Blindagem Judiciária
+    MASTER -- "Honorários Mensais (R$ 3,67 Mi/mês)" --&gt; BARCI_MORAES
+
+    %% Conexões do Master para a Rota Internacional (Doleiro)
+    MASTER -- "Remessas Ilegais de Divisas" --&gt; DOLEIRO
+    DOLEIRO -- "Contratos de Câmbio / Delaware &amp; Texas" --&gt; RAVENGATE
+
+    %% Conexões de Emendas e Contratos para o Instituto Conhecer Brasil
+    EMENDAS_FRIAS -- "Emendas Impositivas (Piraçununga)" --&gt; ICB
+    EMENDAS_PL -- "Emendas PIX Federais" --&gt; ICB
+    EMENDAS_FED -- "Termo de Fomento 'Heróis Nacionais'" --&gt; ICB
+    PMSP_WIFI -- "Contrato 108 Mi (Wi-Fi Periférico)" --&gt; ICB
+    GDF_CONV -- "Convênio 5 Mi (Cultura/DF)" --&gt; ICB
+
+    %% A Ciranda Interna de Karina Gama e Eric Dias
+    ICB -- "Subcontratações Fraudulentas (~R$ 700k)" --&gt; ERIC_DIAS
+    ERIC_DIAS -- "Transferência entre Contas Irmãs" --&gt; NTT_BRASIL
+    NTT_BRASIL -- "Aporte Triangulado: R$ 750.000,00" --&gt; GOUP
+    ICB -- "Pagamento de Advocacia Pessoal" --&gt; LFP_LAW
+
+    %% Abastecimento da GoUp Entertainment
+    FRIAS_DIRETO -- "Aporte de Capital Próprio" --&gt; GOUP
+    RAVENGATE -.-&gt; |"Custeio de Atores &amp; Roteiro Americano"| GOUP
+    ZETTEL -.-&gt; |"Articulação de Doações &amp; Proteção Política"| MASTER
+
+    %% Gastos da GoUp no Filme Dark Horse
+    GOUP -- "Hospedagem de Alto Padrão" --&gt; HOTEL_UNIQUE
+    GOUP -- "Alimentação de Elenco" --&gt; FOODFIX
+    GOUP -- "Serviços Técnicos Audiovisuais" --&gt; AUDIOVISUAL
+    MASTER -- "Disponibilização de Aeronaves &amp; Luxo" --&gt; MIMOS_POLITICOS
+
+    %% Link de Retorno: O Produto Final
+    GOUP ==&gt; FILME["🎬 FILME 'DARK HORSE'&lt;br/&gt;(Cinebiografia de Jair Bolsonaro)&lt;br/&gt;Roteiro &amp; Produção: Mário Frias | Ator: Jim Caviezel"]
+</div><hr>
+<h2 id="-3-matriz-analítica-do-rastreamento-financeiro">📑 3. Matriz Analítica do Rastreamento Financeiro </h2>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">Fluxo / Circuito</th>
+<th style="text-align:left">Entidade de Origem</th>
+<th style="text-align:left">Operador / Intermediário</th>
+<th style="text-align:left">Destinatário Final</th>
+<th style="text-align:center">Valor Rastreado</th>
+<th style="text-align:center">Status Probatório</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left"><strong>Pilhagem Previdenciária</strong></td>
+<td style="text-align:left"><em>RioPrevidência</em> (RJ) e <em>AmapáPrevi</em> (AP)</td>
+<td style="text-align:left">Daniel Vorcaro / Banco Master</td>
+<td style="text-align:left">Caixa Central do Banco Master</td>
+<td style="text-align:center"><strong>R$ 2.400.000.000,00</strong></td>
+<td style="text-align:center">🟢 <strong>Fato Provado nos Autos</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Honorários Advocatícios</strong></td>
+<td style="text-align:left">Banco Master (Daniel Vorcaro)</td>
+<td style="text-align:left">Transferências Bancárias Diretas</td>
+<td style="text-align:left"><em>Barci de Moraes Sociedade de Advogados</em></td>
+<td style="text-align:center">**R<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>80.200.000</mn><mo separator="true">,</mo><mn>00</mn><mo>∗</mo><mo>∗</mo><mo stretchy="false">(</mo><mi>d</mi><mi>e</mi><mi>R</mi></mrow><annotation encoding="application/x-tex">80.200.000,00** (de R</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">80.200.000</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">00</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∗</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∗</span><span class="mopen">(</span><span class="mord mathnormal">d</span><span class="mord mathnormal">e</span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span></span></span></span> 131 Mi)</td>
+<td style="text-align:center">🟢 <strong>Fato Provado nos Autos</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Remessa Offshore (EUA)</strong></td>
+<td style="text-align:left">Banco Master / Daniel Vorcaro</td>
+<td style="text-align:left">Doleiro Antônio Carlos Freixo Jr. ("Mineiro")</td>
+<td style="text-align:left">Fundo <em>Ravengate</em> (Texas/Delaware)</td>
+<td style="text-align:center">**US<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>12.000.000</mn><mo separator="true">,</mo><mn>00</mn><mo>∗</mo><mo>∗</mo><mo stretchy="false">(</mo><mtext>&nbsp;</mtext><mi>R</mi></mrow><annotation encoding="application/x-tex">12.000.000,00** (~R</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">12.000.000</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">00</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∗</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∗</span><span class="mopen">(</span><span class="mspace nobreak">&nbsp;</span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span></span></span></span> 69 Mi)</td>
+<td style="text-align:center">🟢 <strong>Delação Homologada</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Contrato Wi-Fi Municipal</strong></td>
+<td style="text-align:left">Prefeitura de São Paulo (Ricardo Nunes)</td>
+<td style="text-align:left">Chamamento Público sem Concorrentes</td>
+<td style="text-align:left"><em>Instituto Conhecer Brasil (ICB)</em></td>
+<td style="text-align:center"><strong>R$ 108.000.000,00</strong></td>
+<td style="text-align:center">🟢 <strong>Documento Oficial PMSP</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Emendas de Piraçununga</strong></td>
+<td style="text-align:left">Orçamento Federal (Mário Frias)</td>
+<td style="text-align:left">ICB <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span> Dinâmica Editora <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mo>→</mo></mrow><annotation encoding="application/x-tex">\rightarrow</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.3669em;"></span><span class="mrel">→</span></span></span></span> NTT Brasil</td>
+<td style="text-align:left"><em>GoUp Entertainment Ltda.</em></td>
+<td style="text-align:center">**R<span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>2.000.000</mn><mo separator="true">,</mo><mn>00</mn><mo>∗</mo><mo>∗</mo><mo stretchy="false">(</mo><mi>R</mi></mrow><annotation encoding="application/x-tex">2.000.000,00** (R</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.8389em;vertical-align:-0.1944em;"></span><span class="mord">2.000.000</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord">00</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">∗</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord">∗</span><span class="mopen">(</span><span class="mord mathnormal" style="margin-right:0.0077em;">R</span></span></span></span> 750k na GoUp)</td>
+<td style="text-align:center">🟢 <strong>Laudo Pericial CGU / PF</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Pico de Filmagem GoUp</strong></td>
+<td style="text-align:left">Múltiplos Remetentes Triangulados</td>
+<td style="text-align:left">Karina Ferreira da Gama</td>
+<td style="text-align:left">Hotel Unique, Foodfix e LFP Consulting</td>
+<td style="text-align:center"><strong>R$ 19.000.000,00</strong> (em 30 dias)</td>
+<td style="text-align:center">🟢 <strong>Quebra de Sigilo COAF</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Hospedagem Jim Caviezel</strong></td>
+<td style="text-align:left">GoUp Entertainment</td>
+<td style="text-align:left">Cartões e Transferências Corporativas</td>
+<td style="text-align:left"><em>Hotel Unique</em> (São Paulo/SP)</td>
+<td style="text-align:center"><strong>R$ 906.000,00</strong></td>
+<td style="text-align:center">🟢 <strong>Nota Fiscal nos Autos</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Alimentação da Produção</strong></td>
+<td style="text-align:left">GoUp Entertainment</td>
+<td style="text-align:left">Pagamentos a Fornecedores</td>
+<td style="text-align:left"><em>Foodfix Alimentação Ltda.</em></td>
+<td style="text-align:center"><strong>R$ 653.000,00</strong></td>
+<td style="text-align:center">🟢 <strong>Nota Fiscal nos Autos</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Advocacia Pessoal Frias</strong></td>
+<td style="text-align:left">Instituto Conhecer Brasil (ICB)</td>
+<td style="text-align:left">Subcontratação Jurídica Clandestina</td>
+<td style="text-align:left"><em>LFP Consulting</em> (Banca de Mário Frias)</td>
+<td style="text-align:center"><strong>R$ 450.000,00</strong></td>
+<td style="text-align:center">🟢 <strong>Extrato Bancário na PF</strong></td>
+</tr>
+<tr>
+<td style="text-align:left"><strong>Aporte Pessoal de Frias</strong></td>
+<td style="text-align:left">Conta Corrente Pessoal de Mário Frias</td>
+<td style="text-align:left">TED Direta</td>
+<td style="text-align:left"><em>GoUp Entertainment Ltda.</em></td>
+<td style="text-align:center"><strong>R$ 645.000,00</strong></td>
+<td style="text-align:center">🟢 <strong>Quebra de Sigilo Fiscal</strong></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2 id="️-4-conexões-jurídicas--tipificações-penais-da-teia">⚖️ 4. Conexões Jurídicas &amp; Tipificações Penais da Teia </h2>
+<pre data-role="codeBlock" data-info="" class="language-text"><code>┌──────────────────────────────────────────────────────────────────────────────────────────┐
+│ QUADRO DEMONSTRATIVO DAS CONDUTAS TÍPICAS IDENTIFICADAS                                  │
+├──────────────────────────────────────────────────────────────────────────────────────────┤
+│ 1. Smurfing &amp; Dissimulação Clandestina (Lei nº 9.613/1998, Art. 1º):                     │
+│    Fracionamento do repasse de emendas públicas entre ICB, Dinâmica Editora e NTT Brasil │
+│    antes de ingressar na GoUp Entertainment para custear hotelaria de atores de cinema. │
+│                                                                                          │
+│ 2. Peculato-Desvio (Código Penal, Art. 312):                                            │
+│    Desvio de verbas parlamentares carimbadas para inclusão social de jovens para bancar  │
+│    cinebiografia partidária e honorários da banca advocatícia do próprio parlamentar.   │
+│                                                                                          │
+│ 3. Evasão de Divisas &amp; Lavagem Transnacional (Lei nº 7.492/1986, Art. 22):              │
+│    Envio de mais de US$ 12 milhões ao Fundo Ravengate no Texas via doleiro não autorizado│
+│    pelo Banco Central, sob coordenação da cúpula do Banco Master.                        │
+│                                                                                          │
+│ 4. Advocacia Administrativa &amp; Corrupção Passiva (CP, Arts. 321 e 317):                  │
+│    Pagamento continuado de R$ 3,67 milhões mensais a escritório de parente de magistrado │
+│    em troca de blindagem procedimental perante órgãos de fiscalização e controle.        │
+└──────────────────────────────────────────────────────────────────────────────────────────┘
+</code></pre><hr>
+<h2 id="-5-síntese-de-inteligência-para-o-observatório">🎯 5. Síntese de Inteligência para o Observatório </h2>
+<p>O diagrama financeiro consolida de forma definitiva que o caso <em>Dark Horse</em> não é um escândalo isolado de prestação de contas culturais, mas o <strong>subproduto audiovisual de uma megaestrutura de captura de recursos públicos</strong>. O mesmo banqueiro que fraudou previdências estaduais abasteceu o fundo norte-americano que mantinha conexões com a família Bolsonaro, enquanto parlamentares do PL irrigavam as empresas de fachada da produtora Karina Gama com emendas públicas e contratos municipais para fechar a conta da superprodução.</p>
+
+      </div>
+      <div class="md-sidebar-toc"><div class="md-toc">
+<details open="" class="md-toc-details">
+<summary class="md-toc-link-wrapper" data-level="0">
+  <a href="#-dossiê-consolidado-diagrama-do-fluxo-global-de-capitais--o-caso-banco-master-a-operação-make-up-e-a-rede-dark-horse-2026" class="md-toc-link">💸 Dossiê Consolidado: Diagrama do Fluxo Global de Capitais — O Caso Banco Master, a Operação Make Up e a Rede Dark Horse (2026)</a>
+</summary>
+<div class="md-toc-link-wrapper" data-level="1">
+  <a href="#️-metadados-oficiais--código-admiralty-de-inteligência" class="md-toc-link">🏛️ Metadados Oficiais &amp; Código Admiralty de Inteligência</a>
+</div>
+<div class="md-toc-link-wrapper" data-level="1">
+  <a href="#-1-resumo-estrutural-das-4-rotas-do-dinheiro" class="md-toc-link">🧭 1. Resumo Estrutural das 4 Rotas do Dinheiro</a>
+</div>
+<div class="md-toc-link-wrapper" data-level="1">
+  <a href="#-2-diagrama-mestre-do-fluxo-financeiro-mermaid-flowchart" class="md-toc-link">📊 2. Diagrama Mestre do Fluxo Financeiro (Mermaid Flowchart)</a>
+</div>
+<div class="md-toc-link-wrapper" data-level="1">
+  <a href="#-3-matriz-analítica-do-rastreamento-financeiro" class="md-toc-link">📑 3. Matriz Analítica do Rastreamento Financeiro</a>
+</div>
+<div class="md-toc-link-wrapper" data-level="1">
+  <a href="#️-4-conexões-jurídicas--tipificações-penais-da-teia" class="md-toc-link">⚖️ 4. Conexões Jurídicas &amp; Tipificações Penais da Teia</a>
+</div>
+<div class="md-toc-link-wrapper" data-level="1">
+  <a href="#-5-síntese-de-inteligência-para-o-observatório" class="md-toc-link">🎯 5. Síntese de Inteligência para o Observatório</a>
+</div>
+</details>
+</div>
+</div>
+      <a id="sidebar-toc-btn">≡</a>
+    
+    
+    <script type="module">
+// TODO: If ZenUML gets integrated into mermaid in the future,
+//      we can remove the following lines.
+
+
+var MERMAID_CONFIG = ({"startOnLoad":false});
+if (typeof MERMAID_CONFIG !== 'undefined') {
+  MERMAID_CONFIG.startOnLoad = false
+  MERMAID_CONFIG.cloneCssStyles = false
+  MERMAID_CONFIG.theme = "dark"
+}
+
+mermaid.initialize(MERMAID_CONFIG || {})
+if (typeof(window['Reveal']) !== 'undefined') {
+  function mermaidRevealHelper(event) {
+    var currentSlide = event.currentSlide
+    var diagrams = currentSlide.querySelectorAll('div.mermaid')
+    for (var i = 0; i < diagrams.length; i++) {
+      var diagram = diagrams[i]
+      if (!diagram.hasAttribute('data-processed')) {
+        mermaid.init(null, diagram, ()=> {
+          Reveal.slide(event.indexh, event.indexv)
+        })
+      }
+    }
+  }
+  Reveal.addEventListener('slidetransitionend', mermaidRevealHelper)
+  Reveal.addEventListener('ready', mermaidRevealHelper)
+  await mermaid.run({
+    nodes: document.querySelectorAll('div.mermaid')
+  })
+} else {
+  await mermaid.run({
+    nodes: document.querySelectorAll('div.mermaid')
+  })
+}
+</script>
+    
+    
+    
+<script>
+
+var sidebarTOCBtn = document.getElementById('sidebar-toc-btn')
+sidebarTOCBtn.addEventListener('click', function(event) {
+  event.stopPropagation()
+  if (document.body.hasAttribute('html-show-sidebar-toc')) {
+    document.body.removeAttribute('html-show-sidebar-toc')
+  } else {
+    document.body.setAttribute('html-show-sidebar-toc', true)
+  }
+})
+</script>
+      
+  
+    </body></html>

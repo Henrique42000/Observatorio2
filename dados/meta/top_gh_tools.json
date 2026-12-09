@@ -1,0 +1,133 @@
+[
+  {
+    "name": "SYSTRAN/faster-whisper",
+    "stars": 25302,
+    "description": "Faster Whisper transcription with CTranslate2",
+    "topics": [
+      "deep-learning",
+      "inference",
+      "openai",
+      "quantization",
+      "speech-recognition",
+      "speech-to-text",
+      "transformer",
+      "whisper"
+    ],
+    "url": "https://github.com/SYSTRAN/faster-whisper"
+  },
+  {
+    "name": "m-bain/whisperX",
+    "stars": 23946,
+    "description": "WhisperX:  Automatic Speech Recognition with Word-level Timestamps (& Diarization)",
+    "topics": [
+      "asr",
+      "speech",
+      "speech-recognition",
+      "speech-to-text",
+      "whisper"
+    ],
+    "url": "https://github.com/m-bain/whisperX"
+  },
+  {
+    "name": "pyannote/pyannote-audio",
+    "stars": 10522,
+    "description": "Neural building blocks for speaker diarization: speech activity detection, speaker change detection, overlapped speech detection, speaker embedding ",
+    "topics": [
+      "overlapped-speech-detection",
+      "pretrained-models",
+      "pytorch",
+      "speaker-change-detection",
+      "speaker-diarization",
+      "speaker-embedding",
+      "speaker-recognition",
+      "speaker-verification",
+      "speech-activity-detection",
+      "speech-processing",
+      "voice-activity-detection"
+    ],
+    "url": "https://github.com/pyannote/pyannote-audio"
+  },
+  {
+    "name": "MaartenGr/BERTopic",
+    "stars": 7828,
+    "description": "Leveraging BERT and c-TF-IDF to create easily interpretable topics. ",
+    "topics": [
+      "bert",
+      "ldavis",
+      "machine-learning",
+      "nlp",
+      "sentence-embeddings",
+      "topic",
+      "topic-modeling",
+      "topic-modelling",
+      "topic-models",
+      "transformers"
+    ],
+    "url": "https://github.com/MaartenGr/BERTopic"
+  },
+  {
+    "name": "WestHealth/pyvis",
+    "stars": 1204,
+    "description": "Python package for creating and visualizing interactive network graphs.",
+    "topics": [
+      "network-visualization",
+      "networkx",
+      "python"
+    ],
+    "url": "https://github.com/WestHealth/pyvis"
+  },
+  {
+    "repo": "jackyzhao0/quartz",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "name": "squidfunk/mkdocs-material",
+    "stars": 27408,
+    "description": "Documentation that simply works",
+    "topics": [
+      "documentation",
+      "framework",
+      "material-design",
+      "mkdocs",
+      "plugins",
+      "theme"
+    ],
+    "url": "https://github.com/squidfunk/mkdocs-material"
+  },
+  {
+    "name": "streamlit/streamlit",
+    "stars": 45718,
+    "description": "Streamlit — A faster way to build and share data apps.",
+    "topics": [
+      "data-analysis",
+      "data-science",
+      "data-visualization",
+      "deep-learning",
+      "developer-tools",
+      "machine-learning",
+      "python",
+      "streamlit"
+    ],
+    "url": "https://github.com/streamlit/streamlit"
+  },
+  {
+    "name": "koala73/worldmonitor",
+    "stars": 85878,
+    "description": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",
+    "topics": [
+      "agent",
+      "ai",
+      "dashboard",
+      "geopolitics",
+      "mcp",
+      "mcp-server",
+      "monitoring",
+      "news",
+      "opensource",
+      "osint",
+      "palantir",
+      "situation"
+    ],
+    "url": "https://github.com/koala73/worldmonitor"
+  }
+]

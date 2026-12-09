@@ -1,0 +1,1414 @@
+{
+  "wireMagic": "pb3",
+  "pens": [
+    {}
+  ],
+  "wsWinStyles": [
+    {},
+    {
+      "mhModeHint": 2,
+      "juJustifCode": 0,
+      "sdScrollDir": 3
+    }
+  ],
+  "wpWinPositions": [
+    {},
+    {
+      "apPoint": 6,
+      "ahHorPos": 20,
+      "avVerPos": 100,
+      "rcRows": 2,
+      "ccCols": 40
+    }
+  ],
+  "events": [
+    {
+      "tStartMs": 0,
+      "dDurationMs": 75960,
+      "id": 1,
+      "wpWinPosId": 1,
+      "wsWinStyleId": 1
+    },
+    {
+      "tStartMs": 199,
+      "dDurationMs": 4560,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "O",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " ministro",
+          "tOffsetMs": 121,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " do",
+          "tOffsetMs": 481,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " STF,",
+          "tOffsetMs": 681,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " André",
+          "tOffsetMs": 1161,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " Mendonça,",
+          "tOffsetMs": 1441,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 2230,
+      "dDurationMs": 2529,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 2240,
+      "dDurationMs": 4599,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "liberou",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " neste",
+          "tOffsetMs": 399,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " domingo,",
+          "tOffsetMs": 720,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " 6",
+          "tOffsetMs": 1320,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " de",
+          "tOffsetMs": 1560,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " setembro,",
+          "tOffsetMs": 1760,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 4749,
+      "dDurationMs": 2090,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 4759,
+      "dDurationMs": 4121,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "para",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " o",
+          "tOffsetMs": 121,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " plenário",
+          "tOffsetMs": 241,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " a",
+          "tOffsetMs": 841,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " investigação",
+          "tOffsetMs": 1040,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " sobre",
+          "tOffsetMs": 1721,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 6829,
+      "dDurationMs": 2051,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 6839,
+      "dDurationMs": 4321,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "trocas",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " de",
+          "tOffsetMs": 401,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " mensagens",
+          "tOffsetMs": 600,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " entre",
+          "tOffsetMs": 1321,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " o",
+          "tOffsetMs": 1561,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " ministro",
+          "tOffsetMs": 1720,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 8870,
+      "dDurationMs": 2290,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 8880,
+      "dDurationMs": 4719,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "Alexandre",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " Moraes",
+          "tOffsetMs": 480,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " e",
+          "tOffsetMs": 1000,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " o",
+          "tOffsetMs": 1160,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " ex-banqueiro",
+          "tOffsetMs": 1280,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " Daniel",
+          "tOffsetMs": 1920,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 11150,
+      "dDurationMs": 2449,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 11160,
+      "dDurationMs": 5720,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "Vorcaro.",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " Cabe",
+          "tOffsetMs": 880,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " ao",
+          "tOffsetMs": 1080,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " presidente",
+          "tOffsetMs": 1280,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " da",
+          "tOffsetMs": 1680,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " corte,",
+          "tOffsetMs": 1920,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 13589,
+      "dDurationMs": 3291,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 13599,
+      "dDurationMs": 5760,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "Edson",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " Faquim,",
+          "tOffsetMs": 401,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " decidir",
+          "tOffsetMs": 1080,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " o",
+          "tOffsetMs": 1521,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " rito.",
+          "tOffsetMs": 1681,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " Faquim",
+          "tOffsetMs": 2721,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " deu",
+          "tOffsetMs": 3121,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 16870,
+      "dDurationMs": 2489,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 16880,
+      "dDurationMs": 4360,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "até",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " sexta-feira,",
+          "tOffsetMs": 280,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " dia",
+          "tOffsetMs": 920,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " 11,",
+          "tOffsetMs": 1159,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " para",
+          "tOffsetMs": 1800,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " que",
+          "tOffsetMs": 1960,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " tanto",
+          "tOffsetMs": 2159,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 19349,
+      "dDurationMs": 1891,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 19359,
+      "dDurationMs": 3760,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "Mendonça",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " e",
+          "tOffsetMs": 601,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " Morais,",
+          "tOffsetMs": 760,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " quanto",
+          "tOffsetMs": 1321,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " o",
+          "tOffsetMs": 1680,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 21230,
+      "dDurationMs": 1889,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 21240,
+      "dDurationMs": 3879,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "procurador-geral",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " da",
+          "tOffsetMs": 840,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " República,",
+          "tOffsetMs": 1039,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " Paulo",
+          "tOffsetMs": 1560,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 23109,
+      "dDurationMs": 2010,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 23119,
+      "dDurationMs": 4160,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "Gonê,",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " e",
+          "tOffsetMs": 480,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " o",
+          "tOffsetMs": 641,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " diretor",
+          "tOffsetMs": 801,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " geral",
+          "tOffsetMs": 1281,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " da",
+          "tOffsetMs": 1480,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " Polícia",
+          "tOffsetMs": 1641,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 25109,
+      "dDurationMs": 2170,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 25119,
+      "dDurationMs": 4240,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "Federal,",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " Andrei",
+          "tOffsetMs": 681,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " Rodrigues,",
+          "tOffsetMs": 961,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " prestem",
+          "tOffsetMs": 1761,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 27269,
+      "dDurationMs": 2090,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 27279,
+      "dDurationMs": 4921,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "esclarecimentos",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " sobre",
+          "tOffsetMs": 1160,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " as",
+          "tOffsetMs": 1441,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " crises",
+          "tOffsetMs": 1601,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 29349,
+      "dDurationMs": 2851,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 29359,
+      "dDurationMs": 5641,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "instauradas",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " nas",
+          "tOffsetMs": 680,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " instituições.",
+          "tOffsetMs": 1000,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " O",
+          "tOffsetMs": 2400,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " atual",
+          "tOffsetMs": 2521,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 32190,
+      "dDurationMs": 2810,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 32200,
+      "dDurationMs": 5600,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "presidente",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " do",
+          "tOffsetMs": 440,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " STF",
+          "tOffsetMs": 640,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " pode",
+          "tOffsetMs": 1160,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " optar",
+          "tOffsetMs": 1440,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " por",
+          "tOffsetMs": 2160,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " sessão",
+          "tOffsetMs": 2400,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 34990,
+      "dDurationMs": 2810,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 35000,
+      "dDurationMs": 4680,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "aberta,",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " fechada,",
+          "tOffsetMs": 680,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " reunião",
+          "tOffsetMs": 1399,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " reservada",
+          "tOffsetMs": 1920,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " ou",
+          "tOffsetMs": 2559,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 37790,
+      "dDurationMs": 1890,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 37800,
+      "dDurationMs": 4840,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "decisão",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " individual",
+          "tOffsetMs": 439,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " para",
+          "tOffsetMs": 1040,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " abrir",
+          "tOffsetMs": 1279,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 39670,
+      "dDurationMs": 2970,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 39680,
+      "dDurationMs": 5960,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "investigação",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " ou",
+          "tOffsetMs": 1039,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " arquivar",
+          "tOffsetMs": 1680,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " apurações",
+          "tOffsetMs": 2199,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " que",
+          "tOffsetMs": 2760,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 42630,
+      "dDurationMs": 3010,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 42640,
+      "dDurationMs": 5120,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "implicam",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " morais.",
+          "tOffsetMs": 399,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " Faquim",
+          "tOffsetMs": 1280,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " sinalizou",
+          "tOffsetMs": 1759,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " a",
+          "tOffsetMs": 2239,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " Lula",
+          "tOffsetMs": 2360,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 45630,
+      "dDurationMs": 2130,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 45640,
+      "dDurationMs": 4960,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "a",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " preferência",
+          "tOffsetMs": 160,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " por",
+          "tOffsetMs": 680,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " levar",
+          "tOffsetMs": 919,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " o",
+          "tOffsetMs": 1239,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " caso",
+          "tOffsetMs": 1399,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " ao",
+          "tOffsetMs": 1880,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 47750,
+      "dDurationMs": 2850,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 47760,
+      "dDurationMs": 5119,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "colegiado.",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " A",
+          "tOffsetMs": 1000,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " PGR",
+          "tOffsetMs": 1119,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " pediu",
+          "tOffsetMs": 1720,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " a",
+          "tOffsetMs": 2040,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " nulidade",
+          "tOffsetMs": 2119,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " da",
+          "tOffsetMs": 2600,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 50590,
+      "dDurationMs": 2289,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 50600,
+      "dDurationMs": 4200,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "investigação",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " comandada",
+          "tOffsetMs": 840,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " por",
+          "tOffsetMs": 1360,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " Mendonça,",
+          "tOffsetMs": 1560,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 52869,
+      "dDurationMs": 1931,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 52879,
+      "dDurationMs": 4160,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "alegando",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " falta",
+          "tOffsetMs": 480,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " de",
+          "tOffsetMs": 801,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " pedido",
+          "tOffsetMs": 961,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " do",
+          "tOffsetMs": 1320,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " Ministério",
+          "tOffsetMs": 1520,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 54790,
+      "dDurationMs": 2249,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 54800,
+      "dDurationMs": 4640,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "Público",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " ou",
+          "tOffsetMs": 599,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " da",
+          "tOffsetMs": 840,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " Polícia",
+          "tOffsetMs": 1000,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " Federal",
+          "tOffsetMs": 1320,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " para",
+          "tOffsetMs": 1960,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 57029,
+      "dDurationMs": 2411,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 57039,
+      "dDurationMs": 4360,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "apurar",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " destinatários",
+          "tOffsetMs": 481,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " de",
+          "tOffsetMs": 1241,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " mensagens.",
+          "tOffsetMs": 1441,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 59430,
+      "dDurationMs": 1969,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 59440,
+      "dDurationMs": 5240,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "Mendonça",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " defendeu",
+          "tOffsetMs": 680,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " a",
+          "tOffsetMs": 1160,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " análise",
+          "tOffsetMs": 1279,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " pelo",
+          "tOffsetMs": 1680,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 61389,
+      "dDurationMs": 3291,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 61399,
+      "dDurationMs": 5441,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "plenário",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " como",
+          "tOffsetMs": 680,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " instância",
+          "tOffsetMs": 960,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " soberana.",
+          "tOffsetMs": 1640,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " Morais",
+          "tOffsetMs": 2480,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 64670,
+      "dDurationMs": 2170,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 64680,
+      "dDurationMs": 4320,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "pediu",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " investigação",
+          "tOffsetMs": 439,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " contra",
+          "tOffsetMs": 1040,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " a",
+          "tOffsetMs": 1280,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " Mendonça",
+          "tOffsetMs": 1360,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " no",
+          "tOffsetMs": 1920,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 66830,
+      "dDurationMs": 2170,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 66840,
+      "dDurationMs": 5599,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "inquérito",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " das",
+          "tOffsetMs": 520,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " fake",
+          "tOffsetMs": 720,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " news",
+          "tOffsetMs": 959,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " por",
+          "tOffsetMs": 1440,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " abusos",
+          "tOffsetMs": 1639,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " de",
+          "tOffsetMs": 2000,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 68990,
+      "dDurationMs": 3449,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 69000,
+      "dDurationMs": 6960,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "autoridade",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " e",
+          "tOffsetMs": 880,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " improbidade,",
+          "tOffsetMs": 1280,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " mas",
+          "tOffsetMs": 2439,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " Faquim",
+          "tOffsetMs": 2720,
+          "acAsrConf": 0
+        }
+      ]
+    },
+    {
+      "tStartMs": 72429,
+      "dDurationMs": 3531,
+      "wWinId": 1,
+      "aAppend": 1,
+      "segs": [
+        {
+          "utf8": "\n"
+        }
+      ]
+    },
+    {
+      "tStartMs": 72439,
+      "dDurationMs": 3521,
+      "wWinId": 1,
+      "segs": [
+        {
+          "utf8": "retirou",
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " o",
+          "tOffsetMs": 441,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " pedido",
+          "tOffsetMs": 561,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " dessa",
+          "tOffsetMs": 961,
+          "acAsrConf": 0
+        },
+        {
+          "utf8": " ação.",
+          "tOffsetMs": 1281,
+          "acAsrConf": 0
+        }
+      ]
+    }
+  ]
+}

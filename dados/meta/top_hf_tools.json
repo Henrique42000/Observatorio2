@@ -1,0 +1,92 @@
+[
+  {
+    "id": "neuralmind/bert-base-portuguese-cased",
+    "downloads": 215882,
+    "likes": 235,
+    "pipeline_tag": "fill-mask",
+    "tags": [
+      "transformers",
+      "pytorch",
+      "tf",
+      "jax",
+      "bert",
+      "fill-mask"
+    ],
+    "url": "https://huggingface.co/neuralmind/bert-base-portuguese-cased"
+  },
+  {
+    "id": "lfcc/bert-portuguese-ner",
+    "downloads": 842652,
+    "likes": 9,
+    "pipeline_tag": "token-classification",
+    "tags": [
+      "transformers",
+      "pytorch",
+      "tensorboard",
+      "bert",
+      "token-classification",
+      "generated_from_trainer"
+    ],
+    "url": "https://huggingface.co/lfcc/bert-portuguese-ner"
+  },
+  {
+    "id": "ruanchaves/bert-base-portuguese-cased-hatebr",
+    "downloads": 2867,
+    "likes": 4,
+    "pipeline_tag": "text-classification",
+    "tags": [
+      "transformers",
+      "pytorch",
+      "bert",
+      "text-classification",
+      "pt",
+      "dataset:ruanchaves/hatebr"
+    ],
+    "url": "https://huggingface.co/ruanchaves/bert-base-portuguese-cased-hatebr"
+  },
+  {
+    "id": "Luciano/bert-base-portuguese-cased-finetuned-tcu-acordaos",
+    "downloads": 20,
+    "likes": 1,
+    "pipeline_tag": "fill-mask",
+    "tags": [
+      "transformers",
+      "pytorch",
+      "tensorboard",
+      "safetensors",
+      "bert",
+      "fill-mask"
+    ],
+    "url": "https://huggingface.co/Luciano/bert-base-portuguese-cased-finetuned-tcu-acordaos"
+  },
+  {
+    "id": "rhaymison/transcription-portuguese-legal-whisper-peft",
+    "downloads": 0,
+    "likes": 5,
+    "pipeline_tag": null,
+    "tags": [
+      "transformers",
+      "safetensors",
+      "Automatic Speech Recognition",
+      "ASR",
+      "whisper",
+      "pt"
+    ],
+    "url": "https://huggingface.co/rhaymison/transcription-portuguese-legal-whisper-peft"
+  },
+  {
+    "id": "pierreguillou/whisper-medium-portuguese",
+    "downloads": 109,
+    "likes": 32,
+    "pipeline_tag": "automatic-speech-recognition",
+    "tags": [
+      "transformers",
+      "pytorch",
+      "tensorboard",
+      "whisper",
+      "automatic-speech-recognition",
+      "generated_from_trainer"
+    ],
+    "url": "https://huggingface.co/pierreguillou/whisper-medium-portuguese"
+  }
+]

@@ -1,0 +1,2954 @@
+{
+  "gerado_em": "2026-09-26T15:47:24.949434",
+  "total_contas_analisadas": 1325,
+  "canais_impactados": 64,
+  "total_bandos_migratorios": 185,
+  "top_canais_infiltrados": [
+    {
+      "canal": "Flow Podcast",
+      "videos": 16,
+      "comentarios": 22963,
+      "contas_watchlist": 783,
+      "taxa_fidelidade": 70.2
+    },
+    {
+      "canal": "3 Irmãos Podcast",
+      "videos": 14,
+      "comentarios": 48995,
+      "contas_watchlist": 604,
+      "taxa_fidelidade": 77.0
+    },
+    {
+      "canal": "Inteligência Ltda",
+      "videos": 1,
+      "comentarios": 5234,
+      "contas_watchlist": 306,
+      "taxa_fidelidade": 42.3
+    },
+    {
+      "canal": "Nando Moura",
+      "videos": 12,
+      "comentarios": 7550,
+      "contas_watchlist": 279,
+      "taxa_fidelidade": 76.3
+    },
+    {
+      "canal": "MBL - Movimento Brasil Livre",
+      "videos": 2,
+      "comentarios": 2378,
+      "contas_watchlist": 154,
+      "taxa_fidelidade": 45.8
+    },
+    {
+      "canal": "Arthur do Val - Mamaefalei",
+      "videos": 2,
+      "comentarios": 1092,
+      "contas_watchlist": 130,
+      "taxa_fidelidade": 66.9
+    },
+    {
+      "canal": "New York Treta",
+      "videos": 4,
+      "comentarios": 890,
+      "contas_watchlist": 111,
+      "taxa_fidelidade": 47.7
+    },
+    {
+      "canal": "Livre Circulação",
+      "videos": 2,
+      "comentarios": 890,
+      "contas_watchlist": 101,
+      "taxa_fidelidade": 49.4
+    },
+    {
+      "canal": "Sobreviva ao Brasil",
+      "videos": 1,
+      "comentarios": 2300,
+      "contas_watchlist": 94,
+      "taxa_fidelidade": 66.3
+    },
+    {
+      "canal": "Arthur Petry",
+      "videos": 3,
+      "comentarios": 3147,
+      "contas_watchlist": 79,
+      "taxa_fidelidade": 76.2
+    },
+    {
+      "canal": "NPC OPINIÃO",
+      "videos": 1,
+      "comentarios": 464,
+      "contas_watchlist": 79,
+      "taxa_fidelidade": 42.1
+    },
+    {
+      "canal": "Marcelo Brigadeiro",
+      "videos": 2,
+      "comentarios": 382,
+      "contas_watchlist": 76,
+      "taxa_fidelidade": 42.3
+    },
+    {
+      "canal": "CNN Brasil",
+      "videos": 11,
+      "comentarios": 5943,
+      "contas_watchlist": 75,
+      "taxa_fidelidade": 82.0
+    },
+    {
+      "canal": "Humberto Matos",
+      "videos": 1,
+      "comentarios": 676,
+      "contas_watchlist": 47,
+      "taxa_fidelidade": 64.8
+    },
+    {
+      "canal": "Maicon Küster News [OFICIAL]",
+      "videos": 1,
+      "comentarios": 908,
+      "contas_watchlist": 39,
+      "taxa_fidelidade": 64.2
+    },
+    {
+      "canal": "g1",
+      "videos": 7,
+      "comentarios": 10393,
+      "contas_watchlist": 37,
+      "taxa_fidelidade": 92.4
+    },
+    {
+      "canal": "Meteoro Brasil",
+      "videos": 3,
+      "comentarios": 325,
+      "contas_watchlist": 31,
+      "taxa_fidelidade": 51.3
+    },
+    {
+      "canal": "ZEZO - O Anti-Herói",
+      "videos": 5,
+      "comentarios": 317,
+      "contas_watchlist": 29,
+      "taxa_fidelidade": 44.7
+    },
+    {
+      "canal": "História Cabeluda (Gaiofato)",
+      "videos": 4,
+      "comentarios": 1012,
+      "contas_watchlist": 27,
+      "taxa_fidelidade": 74.7
+    },
+    {
+      "canal": "Outros",
+      "videos": 4,
+      "comentarios": 391,
+      "contas_watchlist": 25,
+      "taxa_fidelidade": 65.4
+    },
+    {
+      "canal": "Legião das Ideias",
+      "videos": 1,
+      "comentarios": 452,
+      "contas_watchlist": 25,
+      "taxa_fidelidade": 64.7
+    },
+    {
+      "canal": "luideverso",
+      "videos": 7,
+      "comentarios": 745,
+      "contas_watchlist": 20,
+      "taxa_fidelidade": 68.1
+    },
+    {
+      "canal": "TV Coiote",
+      "videos": 15,
+      "comentarios": 1500,
+      "contas_watchlist": 20,
+      "taxa_fidelidade": 83.2
+    },
+    {
+      "canal": "CHIEF ™️",
+      "videos": 1,
+      "comentarios": 377,
+      "contas_watchlist": 20,
+      "taxa_fidelidade": 60.5
+    },
+    {
+      "canal": "Cortes do Inteligência [OFICIAL]",
+      "videos": 1,
+      "comentarios": 110,
+      "contas_watchlist": 19,
+      "taxa_fidelidade": 55.0
+    },
+    {
+      "canal": "Ação Horizontal",
+      "videos": 1,
+      "comentarios": 224,
+      "contas_watchlist": 15,
+      "taxa_fidelidade": 57.5
+    },
+    {
+      "canal": "MathiasTV",
+      "videos": 1,
+      "comentarios": 377,
+      "contas_watchlist": 15,
+      "taxa_fidelidade": 56.9
+    },
+    {
+      "canal": "Misa e Maria",
+      "videos": 2,
+      "comentarios": 86,
+      "contas_watchlist": 13,
+      "taxa_fidelidade": 50.9
+    },
+    {
+      "canal": "UOL",
+      "videos": 4,
+      "comentarios": 3443,
+      "contas_watchlist": 9,
+      "taxa_fidelidade": 88.5
+    },
+    {
+      "canal": "ChoruLover",
+      "videos": 1,
+      "comentarios": 628,
+      "contas_watchlist": 9,
+      "taxa_fidelidade": 80.2
+    },
+    {
+      "canal": "croezinha",
+      "videos": 2,
+      "comentarios": 101,
+      "contas_watchlist": 8,
+      "taxa_fidelidade": 70.5
+    },
+    {
+      "canal": "SBT News",
+      "videos": 2,
+      "comentarios": 3767,
+      "contas_watchlist": 7,
+      "taxa_fidelidade": 94.5
+    },
+    {
+      "canal": "Galãs Feios",
+      "videos": 3,
+      "comentarios": 639,
+      "contas_watchlist": 7,
+      "taxa_fidelidade": 85.4
+    },
+    {
+      "canal": "Jones Manoel",
+      "videos": 1,
+      "comentarios": 300,
+      "contas_watchlist": 6,
+      "taxa_fidelidade": 76.3
+    },
+    {
+      "canal": "Desculpa Qualquer Coisa",
+      "videos": 3,
+      "comentarios": 1078,
+      "contas_watchlist": 6,
+      "taxa_fidelidade": 87.5
+    },
+    {
+      "canal": "Tamir Felipe",
+      "videos": 4,
+      "comentarios": 157,
+      "contas_watchlist": 6,
+      "taxa_fidelidade": 62.4
+    },
+    {
+      "canal": "Rodrigo Pimentel",
+      "videos": 1,
+      "comentarios": 500,
+      "contas_watchlist": 5,
+      "taxa_fidelidade": 82.6
+    },
+    {
+      "canal": "Maicon Küster",
+      "videos": 2,
+      "comentarios": 1139,
+      "contas_watchlist": 4,
+      "taxa_fidelidade": 92.0
+    },
+    {
+      "canal": "Cortes da Iconografia da História [OFICIAL]",
+      "videos": 3,
+      "comentarios": 716,
+      "contas_watchlist": 4,
+      "taxa_fidelidade": 84.6
+    },
+    {
+      "canal": "News Adivinho",
+      "videos": 1,
+      "comentarios": 338,
+      "contas_watchlist": 4,
+      "taxa_fidelidade": 86.2
+    },
+    {
+      "canal": "Edson Castro [Oficial]",
+      "videos": 1,
+      "comentarios": 311,
+      "contas_watchlist": 3,
+      "taxa_fidelidade": 83.8
+    },
+    {
+      "canal": "GORGONOID",
+      "videos": 1,
+      "comentarios": 100,
+      "contas_watchlist": 3,
+      "taxa_fidelidade": 74.7
+    },
+    {
+      "canal": "ESPECTRO CINZA",
+      "videos": 2,
+      "comentarios": 33,
+      "contas_watchlist": 3,
+      "taxa_fidelidade": 45.2
+    },
+    {
+      "canal": "Kim Kataguiri",
+      "videos": 1,
+      "comentarios": 100,
+      "contas_watchlist": 3,
+      "taxa_fidelidade": 64.9
+    },
+    {
+      "canal": "Felipe Durante",
+      "videos": 2,
+      "comentarios": 418,
+      "contas_watchlist": 2,
+      "taxa_fidelidade": 86.0
+    },
+    {
+      "canal": "Opera Mundi",
+      "videos": 1,
+      "comentarios": 370,
+      "contas_watchlist": 2,
+      "taxa_fidelidade": 87.8
+    },
+    {
+      "canal": "Iconografia da História",
+      "videos": 2,
+      "comentarios": 255,
+      "contas_watchlist": 2,
+      "taxa_fidelidade": 84.2
+    },
+    {
+      "canal": "Metrópoles",
+      "videos": 3,
+      "comentarios": 729,
+      "contas_watchlist": 2,
+      "taxa_fidelidade": 86.9
+    },
+    {
+      "canal": "Rubão Geopolítica",
+      "videos": 2,
+      "comentarios": 218,
+      "contas_watchlist": 2,
+      "taxa_fidelidade": 76.7
+    },
+    {
+      "canal": "RedCast [Oficial]",
+      "videos": 1,
+      "comentarios": 159,
+      "contas_watchlist": 2,
+      "taxa_fidelidade": 80.8
+    },
+    {
+      "canal": "Broxada Sinistra",
+      "videos": 1,
+      "comentarios": 120,
+      "contas_watchlist": 2,
+      "taxa_fidelidade": 89.8
+    },
+    {
+      "canal": "Desce a Letra Show",
+      "videos": 6,
+      "comentarios": 273,
+      "contas_watchlist": 1,
+      "taxa_fidelidade": 85.5
+    },
+    {
+      "canal": "Não Adivinho",
+      "videos": 1,
+      "comentarios": 51,
+      "contas_watchlist": 1,
+      "taxa_fidelidade": 89.1
+    },
+    {
+      "canal": "Matando Robôs Gigantes",
+      "videos": 1,
+      "comentarios": 143,
+      "contas_watchlist": 1,
+      "taxa_fidelidade": 91.5
+    },
+    {
+      "canal": "Lives do Francisco",
+      "videos": 2,
+      "comentarios": 48,
+      "contas_watchlist": 1,
+      "taxa_fidelidade": 74.4
+    },
+    {
+      "canal": "Iron Studios",
+      "videos": 1,
+      "comentarios": 150,
+      "contas_watchlist": 1,
+      "taxa_fidelidade": 79.4
+    },
+    {
+      "canal": "Itatiaia",
+      "videos": 1,
+      "comentarios": 34,
+      "contas_watchlist": 1,
+      "taxa_fidelidade": 78.8
+    },
+    {
+      "canal": "Fabio Chocolate - CORTES",
+      "videos": 1,
+      "comentarios": 38,
+      "contas_watchlist": 1,
+      "taxa_fidelidade": 66.7
+    },
+    {
+      "canal": "Kritikê Podcast",
+      "videos": 1,
+      "comentarios": 273,
+      "contas_watchlist": 1,
+      "taxa_fidelidade": 85.6
+    },
+    {
+      "canal": "Quadrinhos na Sarjeta",
+      "videos": 1,
+      "comentarios": 300,
+      "contas_watchlist": 1,
+      "taxa_fidelidade": 91.0
+    },
+    {
+      "canal": "O POVO",
+      "videos": 1,
+      "comentarios": 259,
+      "contas_watchlist": 1,
+      "taxa_fidelidade": 86.7
+    },
+    {
+      "canal": "Kyll na Voz",
+      "videos": 1,
+      "comentarios": 100,
+      "contas_watchlist": 1,
+      "taxa_fidelidade": 88.0
+    },
+    {
+      "canal": "Talk Cortes",
+      "videos": 1,
+      "comentarios": 189,
+      "contas_watchlist": 1,
+      "taxa_fidelidade": 88.6
+    },
+    {
+      "canal": "Cortes da Sarjeta",
+      "videos": 1,
+      "comentarios": 94,
+      "contas_watchlist": 1,
+      "taxa_fidelidade": 85.0
+    }
+  ],
+  "bandos_migratorios": [
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "Flow Podcast",
+      "qtd_contas_em_comum": 313,
+      "imc_medio": 58.0,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@lucasdev18",
+        "@covinhas137",
+        "@Leandro97Silva28",
+        "@As-Caretas-do-Nando",
+        "@nilrac777xp"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "Inteligência Ltda",
+      "qtd_contas_em_comum": 220,
+      "imc_medio": 46.2,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@vnc428",
+        "@zezinbacana",
+        "@love_minus_zero",
+        "@felipegomes2030",
+        "@vicoturo2"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "Nando Moura",
+      "qtd_contas_em_comum": 171,
+      "imc_medio": 66.7,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@guilherme_pato",
+        "@Andradeubt",
+        "@ANCOprime",
+        "@aninhaXibiu-h9o",
+        "@lucasmatos7550"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "Nando Moura",
+      "qtd_contas_em_comum": 152,
+      "imc_medio": 60.7,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@aninhaXibiu-h9o",
+        "@Mao1949s",
+        "@Johnny_peter_lime",
+        "@Leandro97Silva28",
+        "@valdipghistórias"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "Inteligência Ltda",
+      "qtd_contas_em_comum": 116,
+      "imc_medio": 55.3,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@guilherme_pato",
+        "@gui_marcelino_pãoevinho",
+        "@ganheidocoringa7987",
+        "@felipegomes2030",
+        "@animesonsupreme"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "MBL - Movimento Brasil Livre",
+      "qtd_contas_em_comum": 105,
+      "imc_medio": 58.6,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@lucasdev18",
+        "@jejdbishsusnsbns",
+        "@SocratesAurelio",
+        "@juliaverissimo55597",
+        "@luanfreitas2303"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "MBL - Movimento Brasil Livre",
+      "qtd_contas_em_comum": 82,
+      "imc_medio": 65.2,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@lucasdev18",
+        "@SocratesAurelio",
+        "@elfoamigo",
+        "@miltonscire1978",
+        "@FOUR_K2"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "Arthur do Val - Mamaefalei",
+      "qtd_contas_em_comum": 75,
+      "imc_medio": 36.2,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@TiagoMafraPIRULITO",
+        "@R3N4RO",
+        "@Nacgt",
+        "@ILoveBoobs_ofc",
+        "@DJpaman"
+      ]
+    },
+    {
+      "canal_origem": "Nando Moura",
+      "canal_alvo": "Inteligência Ltda",
+      "qtd_contas_em_comum": 59,
+      "imc_medio": 58.7,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@Gabriela-ds3ki",
+        "@guilherme_pato",
+        "@AdolfoNeto-s3l",
+        "@maxhotta",
+        "@marllomcouto3763"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "New York Treta",
+      "qtd_contas_em_comum": 59,
+      "imc_medio": 51.9,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@Joseph.Gomes63",
+        "@Jean_Roger10",
+        "@RuanSilva",
+        "@vicoturo2",
+        "@FabioLauer"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "Sobreviva ao Brasil",
+      "qtd_contas_em_comum": 58,
+      "imc_medio": 61.7,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@Joseph.Gomes63",
+        "@henryslashinglosers",
+        "@jejdbishsusnsbns",
+        "@noobzinhobr2880",
+        "@fabricio__a.s46"
+      ]
+    },
+    {
+      "canal_origem": "Inteligência Ltda",
+      "canal_alvo": "MBL - Movimento Brasil Livre",
+      "qtd_contas_em_comum": 53,
+      "imc_medio": 58.4,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@juniorjunior1337",
+        "@helderoliveira1021",
+        "@AdolfoNeto-s3l",
+        "@maxhotta",
+        "@IzzyT.N"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "CNN Brasil",
+      "qtd_contas_em_comum": 52,
+      "imc_medio": 53.6,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@Joseph.Gomes63",
+        "@TiagoMafraPIRULITO",
+        "@gustavoenrique3377",
+        "@AnônimoBotafoguense",
+        "@darko3409"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "Marcelo Brigadeiro",
+      "qtd_contas_em_comum": 50,
+      "imc_medio": 39.7,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@leonardodelimacortesbarbos2994",
+        "@TiagoMafraPIRULITO",
+        "@youtub-fj8mu",
+        "@Augusto-HS",
+        "@rafaelthesir"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "NPC OPINIÃO",
+      "qtd_contas_em_comum": 45,
+      "imc_medio": 38.0,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@jackson31294",
+        "@deividluz",
+        "@mrcs99",
+        "@jejdbishsusnsbns",
+        "@julianorcosta7308"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "Sobreviva ao Brasil",
+      "qtd_contas_em_comum": 42,
+      "imc_medio": 63.8,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@Joseph.Gomes63",
+        "@henryslashinglosers",
+        "@lucasalves-u4p",
+        "@almeida1430",
+        "@elfoamigo"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "New York Treta",
+      "qtd_contas_em_comum": 40,
+      "imc_medio": 57.9,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@denysoliveira2498",
+        "@Joseph.Gomes63",
+        "@animesonsupreme",
+        "@apolloica7009",
+        "@KeillaBispo"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "Arthur Petry",
+      "qtd_contas_em_comum": 39,
+      "imc_medio": 63.6,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@pedroamaral5139",
+        "@diogomarchetti6295",
+        "@ikolaic",
+        "@natamisantiago6008",
+        "@portaldiogoalvino"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "Livre Circulação",
+      "qtd_contas_em_comum": 38,
+      "imc_medio": 49.6,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@lucasdev18",
+        "@Jean_Roger10",
+        "@noobzinhobr2880",
+        "@eduardotorres8399",
+        "@SouOUsuário39"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "Arthur Petry",
+      "qtd_contas_em_comum": 36,
+      "imc_medio": 59.2,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@edilaniobarbosa3488",
+        "@ikolaic",
+        "@mais_1_Luis",
+        "@LUTTIERO-3",
+        "@Abraham-i7i8e"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "CNN Brasil",
+      "qtd_contas_em_comum": 36,
+      "imc_medio": 58.8,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@Joseph.Gomes63",
+        "@TiagoMafraPIRULITO",
+        "@victoroliveira3704",
+        "@rodriguesrodrigues6278",
+        "@gustavoenrique3377"
+      ]
+    },
+    {
+      "canal_origem": "Nando Moura",
+      "canal_alvo": "MBL - Movimento Brasil Livre",
+      "qtd_contas_em_comum": 34,
+      "imc_medio": 68.0,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@Matheuzi_n",
+        "@AdolfoNeto-s3l",
+        "@ovictorpontel",
+        "@maxhotta",
+        "@Williamctb2"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "Livre Circulação",
+      "qtd_contas_em_comum": 30,
+      "imc_medio": 63.4,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@lucasdev18",
+        "@pedrohenriquetemistoclessi3273",
+        "@Samanosuke97D",
+        "@lucasggp",
+        "@marllonabreu7759"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "Arthur do Val - Mamaefalei",
+      "qtd_contas_em_comum": 29,
+      "imc_medio": 50.4,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@TiagoMafraPIRULITO",
+        "@LeonardoOliveira0210",
+        "@angeloamn",
+        "@terapiacentro",
+        "@PedroHenriqueSPN"
+      ]
+    },
+    {
+      "canal_origem": "Inteligência Ltda",
+      "canal_alvo": "Arthur do Val - Mamaefalei",
+      "qtd_contas_em_comum": 29,
+      "imc_medio": 34.4,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@DJpaman",
+        "@fsoociety",
+        "@terapiacentro",
+        "@darkvin3032",
+        "@gustavonunes8038"
+      ]
+    },
+    {
+      "canal_origem": "Nando Moura",
+      "canal_alvo": "Arthur Petry",
+      "qtd_contas_em_comum": 28,
+      "imc_medio": 63.3,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@ikolaic",
+        "@natamisantiago6008",
+        "@geovanalemos5822",
+        "@DRK_0s",
+        "@amBIULAivabou"
+      ]
+    },
+    {
+      "canal_origem": "Inteligência Ltda",
+      "canal_alvo": "CNN Brasil",
+      "qtd_contas_em_comum": 27,
+      "imc_medio": 50.2,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@dneves80",
+        "@murillophillipe4223",
+        "@karinacarvalho5541",
+        "@SrTubaina",
+        "@guilhermefratin9532"
+      ]
+    },
+    {
+      "canal_origem": "Inteligência Ltda",
+      "canal_alvo": "New York Treta",
+      "qtd_contas_em_comum": 26,
+      "imc_medio": 53.0,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@tonyneto6228",
+        "@animesonsupreme",
+        "@vicoturo2",
+        "@apolloica7009",
+        "@pandinha312"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "Maicon Küster News [OFICIAL]",
+      "qtd_contas_em_comum": 25,
+      "imc_medio": 62.8,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@Joseph.Gomes63",
+        "@Ronan_8684",
+        "@neialves6409",
+        "@gustavoenrique3377",
+        "@ODeposito-je1cr"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "Marcelo Brigadeiro",
+      "qtd_contas_em_comum": 24,
+      "imc_medio": 43.2,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@leonardodelimacortesbarbos2994",
+        "@TiagoMafraPIRULITO",
+        "@rafaelthesir",
+        "@oblivionbw815",
+        "@PedroHenriqueSPN"
+      ]
+    },
+    {
+      "canal_origem": "Inteligência Ltda",
+      "canal_alvo": "Sobreviva ao Brasil",
+      "qtd_contas_em_comum": 22,
+      "imc_medio": 60.1,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@henryslashinglosers",
+        "@FOUR_K2",
+        "@jacareganancioso7728",
+        "@Pensador1995",
+        "@douglascastellobranco"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "NPC OPINIÃO",
+      "qtd_contas_em_comum": 22,
+      "imc_medio": 45.7,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@deividluz",
+        "@julianorcosta7308",
+        "@ruanc.3256",
+        "@rafaelthesir",
+        "@nikcholasvasconcelos1238"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "Maicon Küster News [OFICIAL]",
+      "qtd_contas_em_comum": 19,
+      "imc_medio": 67.5,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@Joseph.Gomes63",
+        "@pedroamaral5139",
+        "@Ronan_8684",
+        "@gustavoenrique3377",
+        "@gabriels0005"
+      ]
+    },
+    {
+      "canal_origem": "MBL - Movimento Brasil Livre",
+      "canal_alvo": "Sobreviva ao Brasil",
+      "qtd_contas_em_comum": 19,
+      "imc_medio": 66.2,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@jejdbishsusnsbns",
+        "@elfoamigo",
+        "@FOUR_K2",
+        "@Pensador1995",
+        "@phillipimurta6392"
+      ]
+    },
+    {
+      "canal_origem": "Nando Moura",
+      "canal_alvo": "Livre Circulação",
+      "qtd_contas_em_comum": 19,
+      "imc_medio": 55.4,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@SouOUsuário39",
+        "@marllonabreu7759",
+        "@EliteForexBR",
+        "@joaovitorvaladao8",
+        "@Luís_Santos-x8d"
+      ]
+    },
+    {
+      "canal_origem": "Inteligência Ltda",
+      "canal_alvo": "Marcelo Brigadeiro",
+      "qtd_contas_em_comum": 19,
+      "imc_medio": 48.3,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@Negator8",
+        "@joaomarcos-ri7jc",
+        "@DionatanBauer1987",
+        "@XDanRJ",
+        "@lucas.menezes"
+      ]
+    },
+    {
+      "canal_origem": "Nando Moura",
+      "canal_alvo": "Sobreviva ao Brasil",
+      "qtd_contas_em_comum": 18,
+      "imc_medio": 66.6,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@crislanelyra9460",
+        "@CYPERTRON20500",
+        "@paufurioso6692",
+        "@lucasalves-u4p",
+        "@PedroGomes-mp1my"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "g1",
+      "qtd_contas_em_comum": 18,
+      "imc_medio": 56.8,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@tavernadogarry4348",
+        "@bruno601",
+        "@hudson3586",
+        "@gabrielcorrea8825",
+        "@felipegomes2030"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "Humberto Matos",
+      "qtd_contas_em_comum": 18,
+      "imc_medio": 52.8,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@leonardodelimacortesbarbos2994",
+        "@artursouto8525",
+        "@Alucard-Barcadi",
+        "@edsonramos9997",
+        "@meatxudjvinilbh29"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "História Cabeluda (Gaiofato)",
+      "qtd_contas_em_comum": 16,
+      "imc_medio": 71.8,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@leandrodeveloper2162",
+        "@Alucard-Barcadi",
+        "@bimgandaia9529",
+        "@marcos1910f",
+        "@matheusmelo1947"
+      ]
+    },
+    {
+      "canal_origem": "MBL - Movimento Brasil Livre",
+      "canal_alvo": "New York Treta",
+      "qtd_contas_em_comum": 16,
+      "imc_medio": 65.7,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@AlphaNERD-c8o",
+        "@edufreitas6530",
+        "@implantandomoura2089",
+        "@KeillaBispo",
+        "@GustavoASM"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "Legião das Ideias",
+      "qtd_contas_em_comum": 16,
+      "imc_medio": 52.1,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@Alucard-Barcadi",
+        "@wndesigner4995",
+        "@andrethunderstudiosbr3783",
+        "@Ronan_8684",
+        "@gabrielangelo.z"
+      ]
+    },
+    {
+      "canal_origem": "CNN Brasil",
+      "canal_alvo": "MBL - Movimento Brasil Livre",
+      "qtd_contas_em_comum": 15,
+      "imc_medio": 59.7,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@murillophillipe4223",
+        "@mauriciojsantana",
+        "@GIUSEPPE_KHADURA",
+        "@Fabriciooberon",
+        "@dantredogborsa7048"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "Outros",
+      "qtd_contas_em_comum": 15,
+      "imc_medio": 58.7,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@thibarreto0103",
+        "@jaderZK",
+        "@victorrfraga8794",
+        "@aninhaXibiu-h9o",
+        "@victorartuzi"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "Meteoro Brasil",
+      "qtd_contas_em_comum": 15,
+      "imc_medio": 55.4,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@TCODESERTSTORM",
+        "@bruno601",
+        "@pedrohenriquetemistoclessi3273",
+        "@anap-oli-s",
+        "@LucasVinicius-dp5gd"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "Humberto Matos",
+      "qtd_contas_em_comum": 15,
+      "imc_medio": 47.2,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@leonardodelimacortesbarbos2994",
+        "@TCODESERTSTORM",
+        "@jack25811",
+        "@edsonramos9997",
+        "@renatogonzaga1481"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "História Cabeluda (Gaiofato)",
+      "qtd_contas_em_comum": 14,
+      "imc_medio": 73.5,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@Jowie10",
+        "@VictorGuterres-kl9im",
+        "@marcos1910f",
+        "@plinioferozz",
+        "@AvozDoPensar"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "g1",
+      "qtd_contas_em_comum": 14,
+      "imc_medio": 63.2,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@bruno601",
+        "@umnome9397",
+        "@felipegomes2030",
+        "@Felipekimst",
+        "@noturnosoturno369"
+      ]
+    },
+    {
+      "canal_origem": "New York Treta",
+      "canal_alvo": "Marcelo Brigadeiro",
+      "qtd_contas_em_comum": 14,
+      "imc_medio": 49.3,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@Luizpinho-b2w",
+        "@RodrigoOliveira-r2q",
+        "@felipelira3186",
+        "@HanrryMG42",
+        "@oalfa01"
+      ]
+    },
+    {
+      "canal_origem": "New York Treta",
+      "canal_alvo": "NPC OPINIÃO",
+      "qtd_contas_em_comum": 14,
+      "imc_medio": 47.3,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@MatheusSilva-qh7sr",
+        "@andreluizx",
+        "@Thiagoventura12",
+        "@brianflausinos",
+        "@EfsunDoVelhoTestamento"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "Meteoro Brasil",
+      "qtd_contas_em_comum": 14,
+      "imc_medio": 41.7,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@carolpd20",
+        "@bruno601",
+        "@vitor-hs6fi",
+        "@Hsimonaio",
+        "@anap-oli-s"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "CHIEF ™️",
+      "qtd_contas_em_comum": 13,
+      "imc_medio": 63.4,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@jaderZK",
+        "@m.jsouza2782",
+        "@AvozDoPensar",
+        "@popcornenglishonline9548",
+        "@SouOUsuário39"
+      ]
+    },
+    {
+      "canal_origem": "Arthur Petry",
+      "canal_alvo": "Outros",
+      "qtd_contas_em_comum": 13,
+      "imc_medio": 63.1,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@jaderZK",
+        "@gabrielbohrer8826",
+        "@edilaniobarbosa3488",
+        "@Aberinkula9",
+        "@bansheedg7990"
+      ]
+    },
+    {
+      "canal_origem": "Nando Moura",
+      "canal_alvo": "ZEZO - O Anti-Herói",
+      "qtd_contas_em_comum": 13,
+      "imc_medio": 59.3,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@jaderZK",
+        "@immany5562",
+        "@ANCOprime",
+        "@fredbarradas4606",
+        "@LucreziaCacciatore"
+      ]
+    },
+    {
+      "canal_origem": "Inteligência Ltda",
+      "canal_alvo": "NPC OPINIÃO",
+      "qtd_contas_em_comum": 13,
+      "imc_medio": 44.5,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@elinaldo.ribeiro",
+        "@deividluz",
+        "@andreluizx",
+        "@GirafaCorinthianoo",
+        "@brianflausinos"
+      ]
+    },
+    {
+      "canal_origem": "MBL - Movimento Brasil Livre",
+      "canal_alvo": "Maicon Küster News [OFICIAL]",
+      "qtd_contas_em_comum": 12,
+      "imc_medio": 67.2,
+      "polo_predominante": "Neutro / Misto",
+      "exemplos_contas": [
+        "@AlphaNERD-c8o",
+        "@dantredogborsa7048",
+        "@gabrielniimi6476",
+        "@phillipimurta6392",
+        "@elizianenogueira179"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "Cortes do Inteligência [OFICIAL]",
+      "qtd_contas_em_comum": 12,
+      "imc_medio": 65.7,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@Bigode-q2j",
+        "@alvaromelquiades268",
+        "@rafaelmarques6648",
+        "@LUBRAX15W40",
+        "@robsonrbj2907"
+      ]
+    },
+    {
+      "canal_origem": "New York Treta",
+      "canal_alvo": "Arthur do Val - Mamaefalei",
+      "qtd_contas_em_comum": 12,
+      "imc_medio": 63.6,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@joaopedroalexandre8873",
+        "@ericmetal",
+        "@CandyPoison5554",
+        "@Thiagoventura12",
+        "@Charlesbirgoline"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "Legião das Ideias",
+      "qtd_contas_em_comum": 12,
+      "imc_medio": 57.8,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@Ruiv-zf2zy",
+        "@wndesigner4995",
+        "@andrethunderstudiosbr3783",
+        "@Ronan_8684",
+        "@gabrielangelo.z"
+      ]
+    },
+    {
+      "canal_origem": "CNN Brasil",
+      "canal_alvo": "New York Treta",
+      "qtd_contas_em_comum": 12,
+      "imc_medio": 56.7,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@Joseph.Gomes63",
+        "@joaopedroalexandre8873",
+        "@RodrigoOliveira-r2q",
+        "@noctrabot",
+        "@matheusmonsores"
+      ]
+    },
+    {
+      "canal_origem": "Nando Moura",
+      "canal_alvo": "NPC OPINIÃO",
+      "qtd_contas_em_comum": 12,
+      "imc_medio": 49.4,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@gabrielbatista5854",
+        "@EfsunDoVelhoTestamento",
+        "@Yanlin707",
+        "@Bashar-Essassani",
+        "@geraldo209"
+      ]
+    },
+    {
+      "canal_origem": "MBL - Movimento Brasil Livre",
+      "canal_alvo": "Marcelo Brigadeiro",
+      "qtd_contas_em_comum": 12,
+      "imc_medio": 43.2,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@esteticaalema",
+        "@BRUNOROCHA7",
+        "@lucas.menezes",
+        "@elvissantos3821",
+        "@danilocavalcanti3564"
+      ]
+    },
+    {
+      "canal_origem": "Arthur do Val - Mamaefalei",
+      "canal_alvo": "Marcelo Brigadeiro",
+      "qtd_contas_em_comum": 12,
+      "imc_medio": 38.7,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@TiagoMafraPIRULITO",
+        "@simaocesar167",
+        "@JohnnWiller",
+        "@Jayonofc",
+        "@PedroHenriqueSPN"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "luideverso",
+      "qtd_contas_em_comum": 11,
+      "imc_medio": 72.5,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@fa.de.crystal.beastx",
+        "@edsonramos9997",
+        "@geovanalemos5822",
+        "@anap-oli-s",
+        "@frajol444"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "CHIEF ™️",
+      "qtd_contas_em_comum": 11,
+      "imc_medio": 71.2,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@ivancarlossl",
+        "@m.jsouza2782",
+        "@AvozDoPensar",
+        "@RenanMendes-zd8hj",
+        "@kraftmorrison"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "Ação Horizontal",
+      "qtd_contas_em_comum": 11,
+      "imc_medio": 69.9,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@militvmseparatistpavlistarvm",
+        "@vicoturo2",
+        "@Peter65000-t",
+        "@perrykkjj",
+        "@Diegoodyyma"
+      ]
+    },
+    {
+      "canal_origem": "Sobreviva ao Brasil",
+      "canal_alvo": "New York Treta",
+      "qtd_contas_em_comum": 11,
+      "imc_medio": 64.5,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@edimarip",
+        "@Joseph.Gomes63",
+        "@andreluizx",
+        "@pfoxir",
+        "@GauchoGaucho-ed5mr"
+      ]
+    },
+    {
+      "canal_origem": "Inteligência Ltda",
+      "canal_alvo": "Arthur Petry",
+      "qtd_contas_em_comum": 11,
+      "imc_medio": 57.3,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@jaderZK",
+        "@felipeguedes7515",
+        "@bimgandaia9529",
+        "@Thoughtspotslz",
+        "@Matheuspalma"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "ZEZO - O Anti-Herói",
+      "qtd_contas_em_comum": 11,
+      "imc_medio": 46.6,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@jaderZK",
+        "@lukas-s4v6t",
+        "@CanalCoruja",
+        "@Diegoodyyma",
+        "@marcaopenas7329"
+      ]
+    },
+    {
+      "canal_origem": "Nando Moura",
+      "canal_alvo": "Outros",
+      "qtd_contas_em_comum": 10,
+      "imc_medio": 70.3,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@jaderZK",
+        "@aninhaXibiu-h9o",
+        "@Aberinkula9",
+        "@bansheedg7990",
+        "@perrykkjj"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "Outros",
+      "qtd_contas_em_comum": 10,
+      "imc_medio": 67.6,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@gabrielbohrer8826",
+        "@aninhaXibiu-h9o",
+        "@victorartuzi",
+        "@perrykkjj",
+        "@brekekekex"
+      ]
+    },
+    {
+      "canal_origem": "Nando Moura",
+      "canal_alvo": "New York Treta",
+      "qtd_contas_em_comum": 10,
+      "imc_medio": 65.7,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@denysoliveira2498",
+        "@acnoonca",
+        "@EfsunDoVelhoTestamento",
+        "@GustavoASM",
+        "@gabrielaalves5746"
+      ]
+    },
+    {
+      "canal_origem": "Livre Circulação",
+      "canal_alvo": "MBL - Movimento Brasil Livre",
+      "qtd_contas_em_comum": 10,
+      "imc_medio": 65.6,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@Pensador1995",
+        "@lucasdev18",
+        "@elizianenogueira179",
+        "@Ayon-p1l",
+        "@mthzzslv"
+      ]
+    },
+    {
+      "canal_origem": "Livre Circulação",
+      "canal_alvo": "Sobreviva ao Brasil",
+      "qtd_contas_em_comum": 10,
+      "imc_medio": 60.2,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@dreyneg4937",
+        "@Pensador1995",
+        "@noobzinhobr2880",
+        "@Ayon-p1l",
+        "@SouOUsuário39"
+      ]
+    },
+    {
+      "canal_origem": "MBL - Movimento Brasil Livre",
+      "canal_alvo": "Arthur do Val - Mamaefalei",
+      "qtd_contas_em_comum": 10,
+      "imc_medio": 54.5,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@brunotsuboi367",
+        "@CircuitoAlternativo763",
+        "@flavioaveraldo2280",
+        "@franciscomoraes8464",
+        "@MaxLimaGamer"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "TV Coiote",
+      "qtd_contas_em_comum": 10,
+      "imc_medio": 51.7,
+      "polo_predominante": "Neutro / Misto",
+      "exemplos_contas": [
+        "@saooran7364",
+        "@noturnosoturno369",
+        "@elfoamigo",
+        "@mepsal",
+        "@geraldo209"
+      ]
+    },
+    {
+      "canal_origem": "Nando Moura",
+      "canal_alvo": "Meteoro Brasil",
+      "qtd_contas_em_comum": 10,
+      "imc_medio": 46.9,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@carolpd20",
+        "@Hsimonaio",
+        "@anap-oli-s",
+        "@futebolsubterraneo",
+        "@EfsunDoVelhoTestamento"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "Ação Horizontal",
+      "qtd_contas_em_comum": 9,
+      "imc_medio": 80.3,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@nathancarneiro6895",
+        "@militvmseparatistpavlistarvm",
+        "@umnome9397",
+        "@Peter65000-t",
+        "@perrykkjj"
+      ]
+    },
+    {
+      "canal_origem": "CNN Brasil",
+      "canal_alvo": "Sobreviva ao Brasil",
+      "qtd_contas_em_comum": 9,
+      "imc_medio": 68.7,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@Joseph.Gomes63",
+        "@phillipimurta6392",
+        "@fabricio__a.s46",
+        "@ricardovieira5550",
+        "@ElizeuKorreia_14"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "ZEZO - O Anti-Herói",
+      "qtd_contas_em_comum": 9,
+      "imc_medio": 62.1,
+      "polo_predominante": "Neutro / Misto",
+      "exemplos_contas": [
+        "@ernanigiovanihoffmannboeir9948",
+        "@leandrotavares8195",
+        "@ANCOprime",
+        "@CanalCoruja",
+        "@Alex-d1f5e"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "luideverso",
+      "qtd_contas_em_comum": 9,
+      "imc_medio": 61.1,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@leandrodeveloper2162",
+        "@fa.de.crystal.beastx",
+        "@edsonramos9997",
+        "@anap-oli-s",
+        "@AdolfoNeto-s3l"
+      ]
+    },
+    {
+      "canal_origem": "Inteligência Ltda",
+      "canal_alvo": "Livre Circulação",
+      "qtd_contas_em_comum": 9,
+      "imc_medio": 48.1,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@Pensador1995",
+        "@historiasdabibliagod",
+        "@darkvin3032",
+        "@Lloyd·Water·GooÐ",
+        "@ChristosVogel"
+      ]
+    },
+    {
+      "canal_origem": "CNN Brasil",
+      "canal_alvo": "Arthur do Val - Mamaefalei",
+      "qtd_contas_em_comum": 9,
+      "imc_medio": 47.4,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@TiagoMafraPIRULITO",
+        "@joaopedroalexandre8873",
+        "@CorretorAlecbauer",
+        "@paulohenriquesantos6505",
+        "@valeriarodrigues344"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "MathiasTV",
+      "qtd_contas_em_comum": 9,
+      "imc_medio": 45.6,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@annacarolinazanin",
+        "@josue111",
+        "@viabespazzi",
+        "@Negator8",
+        "@caiomarastoni1031"
+      ]
+    },
+    {
+      "canal_origem": "Marcelo Brigadeiro",
+      "canal_alvo": "NPC OPINIÃO",
+      "qtd_contas_em_comum": 9,
+      "imc_medio": 35.7,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@esteticaalema",
+        "@INTENSEBEDROOMMUSIC",
+        "@rafaelthesir",
+        "@brianflausinos",
+        "@katianomoraes2362"
+      ]
+    },
+    {
+      "canal_origem": "Nando Moura",
+      "canal_alvo": "Ação Horizontal",
+      "qtd_contas_em_comum": 8,
+      "imc_medio": 79.2,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@nathancarneiro6895",
+        "@militvmseparatistpavlistarvm",
+        "@Peter65000-t",
+        "@perrykkjj",
+        "@eriksouza9912"
+      ]
+    },
+    {
+      "canal_origem": "CNN Brasil",
+      "canal_alvo": "Maicon Küster News [OFICIAL]",
+      "qtd_contas_em_comum": 8,
+      "imc_medio": 65.6,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@Joseph.Gomes63",
+        "@dantredogborsa7048",
+        "@gustavoenrique3377",
+        "@phillipimurta6392",
+        "@modafoca9021"
+      ]
+    },
+    {
+      "canal_origem": "Nando Moura",
+      "canal_alvo": "Marcelo Brigadeiro",
+      "qtd_contas_em_comum": 8,
+      "imc_medio": 60.0,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@brunocruzesilva731",
+        "@bimgandaia9529",
+        "@Hsimonaio",
+        "@Brabhamdfv",
+        "@Meoow05"
+      ]
+    },
+    {
+      "canal_origem": "g1",
+      "canal_alvo": "CNN Brasil",
+      "qtd_contas_em_comum": 8,
+      "imc_medio": 58.4,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@AuritaniaRufino",
+        "@italovaladares9546",
+        "@modafoca9021",
+        "@ricardovieira5550",
+        "@teslaéum.charlatão"
+      ]
+    },
+    {
+      "canal_origem": "New York Treta",
+      "canal_alvo": "Maicon Küster News [OFICIAL]",
+      "qtd_contas_em_comum": 8,
+      "imc_medio": 57.0,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@Joseph.Gomes63",
+        "@AlphaNERD-c8o",
+        "@Alon3.K7",
+        "@modafoca9021",
+        "@alfredneuman1"
+      ]
+    },
+    {
+      "canal_origem": "Nando Moura",
+      "canal_alvo": "g1",
+      "qtd_contas_em_comum": 8,
+      "imc_medio": 56.8,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@Felipekimst",
+        "@AdolfoNeto-s3l",
+        "@diegowenceslau4763",
+        "@PauloFreitas-b3c",
+        "@GabrieldeOliveira-p7n"
+      ]
+    },
+    {
+      "canal_origem": "Inteligência Ltda",
+      "canal_alvo": "g1",
+      "qtd_contas_em_comum": 8,
+      "imc_medio": 56.2,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@estudobiblico",
+        "@felipegomes2030",
+        "@Felipekimst",
+        "@AdolfoNeto-s3l",
+        "@diegosoares3933"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "TV Coiote",
+      "qtd_contas_em_comum": 8,
+      "imc_medio": 54.8,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@love_minus_zero",
+        "@fferro1225",
+        "@geraldo209",
+        "@azevedo2152",
+        "@jeffweynne"
+      ]
+    },
+    {
+      "canal_origem": "Livre Circulação",
+      "canal_alvo": "New York Treta",
+      "qtd_contas_em_comum": 8,
+      "imc_medio": 53.5,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@GabrielSilva-wm1mq",
+        "@Jean_Roger10",
+        "@semnome0409",
+        "@HanrryMG42",
+        "@angelicasilva8475"
+      ]
+    },
+    {
+      "canal_origem": "Sobreviva ao Brasil",
+      "canal_alvo": "Arthur do Val - Mamaefalei",
+      "qtd_contas_em_comum": 8,
+      "imc_medio": 53.5,
+      "polo_predominante": "Neutro / Misto",
+      "exemplos_contas": [
+        "@brunotsuboi367",
+        "@andrethunderstudiosbr3783",
+        "@CircuitoAlternativo763",
+        "@Leandro_21",
+        "@Rafael-sp8mh"
+      ]
+    },
+    {
+      "canal_origem": "Arthur Petry",
+      "canal_alvo": "Humberto Matos",
+      "qtd_contas_em_comum": 8,
+      "imc_medio": 45.6,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@renatogonzaga1481",
+        "@Felipe_f",
+        "@thomasccpr",
+        "@edilaniobarbosa3488",
+        "@MatheusSantos-ot9hq"
+      ]
+    },
+    {
+      "canal_origem": "Arthur do Val - Mamaefalei",
+      "canal_alvo": "NPC OPINIÃO",
+      "qtd_contas_em_comum": 8,
+      "imc_medio": 35.0,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@fernandosindarin7902",
+        "@Thiagoventura12",
+        "@AmauriMS",
+        "@surubim-2",
+        "@NEStalgia"
+      ]
+    },
+    {
+      "canal_origem": "Livre Circulação",
+      "canal_alvo": "NPC OPINIÃO",
+      "qtd_contas_em_comum": 8,
+      "imc_medio": 32.2,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@AndréFelipe-v7i",
+        "@INTENSEBEDROOMMUSIC",
+        "@noobzinhobr2880",
+        "@eduardotorres8399",
+        "@geraldo209"
+      ]
+    },
+    {
+      "canal_origem": "Sobreviva ao Brasil",
+      "canal_alvo": "Maicon Küster News [OFICIAL]",
+      "qtd_contas_em_comum": 7,
+      "imc_medio": 68.4,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@Joseph.Gomes63",
+        "@dreyneg4937",
+        "@phillipimurta6392",
+        "@Alon3.K7",
+        "@balvesml5123"
+      ]
+    },
+    {
+      "canal_origem": "MBL - Movimento Brasil Livre",
+      "canal_alvo": "NPC OPINIÃO",
+      "qtd_contas_em_comum": 7,
+      "imc_medio": 45.7,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@QuaseQuasimodo",
+        "@esteticaalema",
+        "@jejdbishsusnsbns",
+        "@victorartuzi",
+        "@LucasDolmayan7"
+      ]
+    },
+    {
+      "canal_origem": "Livre Circulação",
+      "canal_alvo": "Marcelo Brigadeiro",
+      "qtd_contas_em_comum": 7,
+      "imc_medio": 24.9,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@INTENSEBEDROOMMUSIC",
+        "@HanrryMG42",
+        "@alexsandro-if3gl",
+        "@Gustavo.Santos95",
+        "@Васили-ш8ф"
+      ]
+    },
+    {
+      "canal_origem": "Arthur Petry",
+      "canal_alvo": "MBL - Movimento Brasil Livre",
+      "qtd_contas_em_comum": 6,
+      "imc_medio": 74.5,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@Cipher12345",
+        "@felipeguedes7515",
+        "@VictorGuterres-kl9im",
+        "@geovanalemos5822",
+        "@Gabriel-uh4ek"
+      ]
+    },
+    {
+      "canal_origem": "Nando Moura",
+      "canal_alvo": "História Cabeluda (Gaiofato)",
+      "qtd_contas_em_comum": 6,
+      "imc_medio": 74.2,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@bimgandaia9529",
+        "@marcos1910f",
+        "@PRTGRA-hm5dd",
+        "@joaovitorvaladao8",
+        "@Luís_Santos-x8d"
+      ]
+    },
+    {
+      "canal_origem": "Nando Moura",
+      "canal_alvo": "Arthur do Val - Mamaefalei",
+      "qtd_contas_em_comum": 6,
+      "imc_medio": 69.3,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@carlos-sf2je",
+        "@OGLDUDU",
+        "@MaxLimaGamer",
+        "@AkaliDLC",
+        "@MR.CL0WN777"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "Cortes do Inteligência [OFICIAL]",
+      "qtd_contas_em_comum": 6,
+      "imc_medio": 68.5,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@alvaromelquiades268",
+        "@guilherme_pato",
+        "@osvaldocaruso2510",
+        "@robsonrbj2907",
+        "@rr9229"
+      ]
+    },
+    {
+      "canal_origem": "MBL - Movimento Brasil Livre",
+      "canal_alvo": "luideverso",
+      "qtd_contas_em_comum": 6,
+      "imc_medio": 67.8,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@geovanalemos5822",
+        "@AdolfoNeto-s3l",
+        "@ferdinandnedel6363",
+        "@babiloniaNaosk8bb",
+        "@antonioon3157"
+      ]
+    },
+    {
+      "canal_origem": "Nando Moura",
+      "canal_alvo": "Humberto Matos",
+      "qtd_contas_em_comum": 6,
+      "imc_medio": 67.2,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@BigoBigoBigo03",
+        "@juniniorlp5",
+        "@Freidenker2",
+        "@WendelGarcia-ug6wr",
+        "@Luís_Santos-x8d"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "ChoruLover",
+      "qtd_contas_em_comum": 6,
+      "imc_medio": 61.7,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@pedroamaral5139",
+        "@noturnosoturno369",
+        "@Gabriel-uh4ek",
+        "@MadJackkk",
+        "@teslaéum.charlatão"
+      ]
+    },
+    {
+      "canal_origem": "Arthur Petry",
+      "canal_alvo": "História Cabeluda (Gaiofato)",
+      "qtd_contas_em_comum": 6,
+      "imc_medio": 55.2,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@leandrodeveloper2162",
+        "@joaorodolfoneves",
+        "@VictorGuterres-kl9im",
+        "@matheusmelo1947",
+        "@bimgandaia9529"
+      ]
+    },
+    {
+      "canal_origem": "Sobreviva ao Brasil",
+      "canal_alvo": "NPC OPINIÃO",
+      "qtd_contas_em_comum": 6,
+      "imc_medio": 54.7,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@QuaseQuasimodo",
+        "@andreluizx",
+        "@jejdbishsusnsbns",
+        "@noobzinhobr2880",
+        "@fabricio__a.s46"
+      ]
+    },
+    {
+      "canal_origem": "Nando Moura",
+      "canal_alvo": "CHIEF ™️",
+      "qtd_contas_em_comum": 6,
+      "imc_medio": 53.3,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@jaderZK",
+        "@Bashar-Essassani",
+        "@SouOUsuário39",
+        "@inceptionize1",
+        "@Freidenker2"
+      ]
+    },
+    {
+      "canal_origem": "Arthur Petry",
+      "canal_alvo": "Maicon Küster News [OFICIAL]",
+      "qtd_contas_em_comum": 6,
+      "imc_medio": 50.8,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@pedroamaral5139",
+        "@GabrielCurityba",
+        "@eduardoezequiel8147",
+        "@aureliomoreira3860",
+        "@ODeposito-je1cr"
+      ]
+    },
+    {
+      "canal_origem": "Inteligência Ltda",
+      "canal_alvo": "Outros",
+      "qtd_contas_em_comum": 6,
+      "imc_medio": 50.0,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@jaderZK",
+        "@victorartuzi",
+        "@deivysonneves1",
+        "@karambadodox",
+        "@Vanisssm"
+      ]
+    },
+    {
+      "canal_origem": "Arthur Petry",
+      "canal_alvo": "luideverso",
+      "qtd_contas_em_comum": 5,
+      "imc_medio": 73.8,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@leandrodeveloper2162",
+        "@geovanalemos5822",
+        "@fsociety9999",
+        "@antonioon3157",
+        "@nick_9909"
+      ]
+    },
+    {
+      "canal_origem": "Nando Moura",
+      "canal_alvo": "Cortes do Inteligência [OFICIAL]",
+      "qtd_contas_em_comum": 5,
+      "imc_medio": 66.0,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@alvaromelquiades268",
+        "@guilherme_pato",
+        "@immany5562",
+        "@LucreziaCacciatore",
+        "@joaorafaeloliveira1781"
+      ]
+    },
+    {
+      "canal_origem": "g1",
+      "canal_alvo": "MBL - Movimento Brasil Livre",
+      "qtd_contas_em_comum": 5,
+      "imc_medio": 64.8,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@Felipekimst",
+        "@AdolfoNeto-s3l",
+        "@Amber2077Music",
+        "@williamscapini5758",
+        "@diegosoares3933"
+      ]
+    },
+    {
+      "canal_origem": "Arthur Petry",
+      "canal_alvo": "Sobreviva ao Brasil",
+      "qtd_contas_em_comum": 5,
+      "imc_medio": 62.4,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@TheGios100",
+        "@perrykkjj",
+        "@vini_cossio",
+        "@MadJackkk",
+        "@xrismoura"
+      ]
+    },
+    {
+      "canal_origem": "New York Treta",
+      "canal_alvo": "Legião das Ideias",
+      "qtd_contas_em_comum": 5,
+      "imc_medio": 62.0,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@matheusmonsores",
+        "@Rafael-sp8mh",
+        "@angelicasilva8475",
+        "@edwardnigh1765",
+        "@assanosun"
+      ]
+    },
+    {
+      "canal_origem": "Inteligência Ltda",
+      "canal_alvo": "Maicon Küster News [OFICIAL]",
+      "qtd_contas_em_comum": 5,
+      "imc_medio": 60.6,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@ODeposito-je1cr",
+        "@dantredogborsa7048",
+        "@atv_mmm",
+        "@diegosoares3933",
+        "@felpalm7375"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "croezinha",
+      "qtd_contas_em_comum": 5,
+      "imc_medio": 58.4,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@dantredogborsa7048",
+        "@saooran7364",
+        "@TheGios100",
+        "@portaldiogoalvino",
+        "@brekekekex"
+      ]
+    },
+    {
+      "canal_origem": "Inteligência Ltda",
+      "canal_alvo": "Humberto Matos",
+      "qtd_contas_em_comum": 5,
+      "imc_medio": 56.2,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@artursouto8525",
+        "@tonyneto6228",
+        "@mepsal",
+        "@ahwjeu38",
+        "@kevinribas6516"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "ChoruLover",
+      "qtd_contas_em_comum": 5,
+      "imc_medio": 54.2,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@LuizSMatos-dr9tz",
+        "@Gabriel-uh4ek",
+        "@MadJackkk",
+        "@KAITEL1000",
+        "@teslaéum.charlatão"
+      ]
+    },
+    {
+      "canal_origem": "Sobreviva ao Brasil",
+      "canal_alvo": "Legião das Ideias",
+      "qtd_contas_em_comum": 5,
+      "imc_medio": 52.4,
+      "polo_predominante": "Neutro / Misto",
+      "exemplos_contas": [
+        "@andrethunderstudiosbr3783",
+        "@Magno-u7i",
+        "@Leandro_21",
+        "@Rafael-sp8mh",
+        "@MadJackkk"
+      ]
+    },
+    {
+      "canal_origem": "Arthur do Val - Mamaefalei",
+      "canal_alvo": "Legião das Ideias",
+      "qtd_contas_em_comum": 5,
+      "imc_medio": 45.4,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@andrethunderstudiosbr3783",
+        "@gabrielmonteiro3991",
+        "@Leandro_21",
+        "@Rafael-sp8mh",
+        "@edwardnigh1765"
+      ]
+    },
+    {
+      "canal_origem": "Inteligência Ltda",
+      "canal_alvo": "TV Coiote",
+      "qtd_contas_em_comum": 5,
+      "imc_medio": 42.2,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@love_minus_zero",
+        "@mepsal",
+        "@Abcd-w1l7t",
+        "@IvanRibeiroize",
+        "@azevedo2152"
+      ]
+    },
+    {
+      "canal_origem": "Inteligência Ltda",
+      "canal_alvo": "MathiasTV",
+      "qtd_contas_em_comum": 5,
+      "imc_medio": 39.6,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@josue111",
+        "@Negator8",
+        "@caiomarastoni1031",
+        "@danieldan2319",
+        "@Nagi-g6e2h"
+      ]
+    },
+    {
+      "canal_origem": "Meteoro Brasil",
+      "canal_alvo": "Humberto Matos",
+      "qtd_contas_em_comum": 5,
+      "imc_medio": 30.2,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@TCODESERTSTORM",
+        "@igorgierlinger",
+        "@viniciusrli",
+        "@edilaniobarbosa3488",
+        "@hjyd-p9k"
+      ]
+    },
+    {
+      "canal_origem": "Nando Moura",
+      "canal_alvo": "luideverso",
+      "qtd_contas_em_comum": 4,
+      "imc_medio": 80.8,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@geovanalemos5822",
+        "@fa.de.crystal.beastx",
+        "@AdolfoNeto-s3l",
+        "@anap-oli-s"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "Misa e Maria",
+      "qtd_contas_em_comum": 4,
+      "imc_medio": 79.5,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@Jonas.G.A",
+        "@ahwjeu38",
+        "@marcos1910f",
+        "@Felipe_f"
+      ]
+    },
+    {
+      "canal_origem": "Inteligência Ltda",
+      "canal_alvo": "História Cabeluda (Gaiofato)",
+      "qtd_contas_em_comum": 4,
+      "imc_medio": 76.0,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@PRTGRA-hm5dd",
+        "@vicoturo2",
+        "@deivysonneves1",
+        "@bimgandaia9529"
+      ]
+    },
+    {
+      "canal_origem": "Nando Moura",
+      "canal_alvo": "CNN Brasil",
+      "qtd_contas_em_comum": 4,
+      "imc_medio": 71.0,
+      "polo_predominante": "Neutro / Misto",
+      "exemplos_contas": [
+        "@Caroliner78",
+        "@murillophillipe4223",
+        "@Bagrezao1",
+        "@williamscapini5758"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "Jones Manoel",
+      "qtd_contas_em_comum": 4,
+      "imc_medio": 70.5,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@Alucard-Barcadi",
+        "@Gabriel-uh4ek",
+        "@danieldan2319",
+        "@ninaomaranhao"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "croezinha",
+      "qtd_contas_em_comum": 4,
+      "imc_medio": 63.8,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@brekekekex",
+        "@deivysonneves1",
+        "@dantredogborsa7048",
+        "@antonioon3157"
+      ]
+    },
+    {
+      "canal_origem": "Nando Moura",
+      "canal_alvo": "Maicon Küster News [OFICIAL]",
+      "qtd_contas_em_comum": 4,
+      "imc_medio": 62.5,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@alysson7231",
+        "@GabrielCurityba",
+        "@felpalm7375",
+        "@neialves6409"
+      ]
+    },
+    {
+      "canal_origem": "Arthur Petry",
+      "canal_alvo": "croezinha",
+      "qtd_contas_em_comum": 4,
+      "imc_medio": 62.0,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@portaldiogoalvino",
+        "@brekekekex",
+        "@antonioon3157",
+        "@TheGios100"
+      ]
+    },
+    {
+      "canal_origem": "g1",
+      "canal_alvo": "New York Treta",
+      "qtd_contas_em_comum": 4,
+      "imc_medio": 61.2,
+      "polo_predominante": "Neutro / Misto",
+      "exemplos_contas": [
+        "@diegosoares3933",
+        "@hudson3586",
+        "@modafoca9021",
+        "@tavernadogarry4348"
+      ]
+    },
+    {
+      "canal_origem": "Outros",
+      "canal_alvo": "New York Treta",
+      "qtd_contas_em_comum": 4,
+      "imc_medio": 61.2,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@victorrfraga8794",
+        "@karambadodox",
+        "@Vanisssm",
+        "@LUTTIERO-3"
+      ]
+    },
+    {
+      "canal_origem": "Arthur Petry",
+      "canal_alvo": "ChoruLover",
+      "qtd_contas_em_comum": 4,
+      "imc_medio": 59.0,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@pedroamaral5139",
+        "@Gabriel-uh4ek",
+        "@MadJackkk",
+        "@thomasccpr"
+      ]
+    },
+    {
+      "canal_origem": "ZEZO - O Anti-Herói",
+      "canal_alvo": "Ação Horizontal",
+      "qtd_contas_em_comum": 4,
+      "imc_medio": 57.0,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@Diegoodyyma",
+        "@marcaopenas7329",
+        "@jeffweynne",
+        "@pettersondiniz6734"
+      ]
+    },
+    {
+      "canal_origem": "MBL - Movimento Brasil Livre",
+      "canal_alvo": "Outros",
+      "qtd_contas_em_comum": 4,
+      "imc_medio": 56.8,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@ferdinandnedel6363",
+        "@Gabriel-uh4ek",
+        "@victorartuzi",
+        "@karambadodox"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "Desculpa Qualquer Coisa",
+      "qtd_contas_em_comum": 4,
+      "imc_medio": 53.2,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@IvanRibeiroize",
+        "@Leandro_21",
+        "@AdolfoNeto-s3l",
+        "@viabespazzi"
+      ]
+    },
+    {
+      "canal_origem": "CHIEF ™️",
+      "canal_alvo": "Marcelo Brigadeiro",
+      "qtd_contas_em_comum": 4,
+      "imc_medio": 53.2,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@ivancarlossl",
+        "@JohnnWiller",
+        "@felipelira3186",
+        "@FabianoMS-f6r"
+      ]
+    },
+    {
+      "canal_origem": "Arthur Petry",
+      "canal_alvo": "New York Treta",
+      "qtd_contas_em_comum": 4,
+      "imc_medio": 51.8,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@Matheuspalma",
+        "@Vanisssm",
+        "@daniloemrisco3641",
+        "@LUTTIERO-3"
+      ]
+    },
+    {
+      "canal_origem": "Arthur Petry",
+      "canal_alvo": "ZEZO - O Anti-Herói",
+      "qtd_contas_em_comum": 4,
+      "imc_medio": 51.2,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@Alex-d1f5e",
+        "@jaderZK",
+        "@lukas-s4v6t",
+        "@0KenkaBanchou0"
+      ]
+    },
+    {
+      "canal_origem": "Livre Circulação",
+      "canal_alvo": "Arthur Petry",
+      "qtd_contas_em_comum": 4,
+      "imc_medio": 51.0,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@fsociety9999",
+        "@0KenkaBanchou0",
+        "@DRK_0s",
+        "@amBIULAivabou"
+      ]
+    },
+    {
+      "canal_origem": "ZEZO - O Anti-Herói",
+      "canal_alvo": "MBL - Movimento Brasil Livre",
+      "qtd_contas_em_comum": 4,
+      "imc_medio": 49.0,
+      "polo_predominante": "Neutro / Misto",
+      "exemplos_contas": [
+        "@Diegoodyyma",
+        "@MR.CL0WN777",
+        "@ernanigiovanihoffmannboeir9948",
+        "@babiloniaNaosk8bb"
+      ]
+    },
+    {
+      "canal_origem": "CNN Brasil",
+      "canal_alvo": "NPC OPINIÃO",
+      "qtd_contas_em_comum": 4,
+      "imc_medio": 48.8,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@brunozicka8163",
+        "@NEStalgia",
+        "@fabricio__a.s46",
+        "@alfredneuman1"
+      ]
+    },
+    {
+      "canal_origem": "Inteligência Ltda",
+      "canal_alvo": "CHIEF ™️",
+      "qtd_contas_em_comum": 4,
+      "imc_medio": 42.0,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@popcornenglishonline9548",
+        "@jaderZK",
+        "@historiasdabibliagod",
+        "@gabrielrocha6723"
+      ]
+    },
+    {
+      "canal_origem": "Inteligência Ltda",
+      "canal_alvo": "ZEZO - O Anti-Herói",
+      "qtd_contas_em_comum": 4,
+      "imc_medio": 32.5,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@vitormrmr",
+        "@profetacaxa",
+        "@immany5562",
+        "@jaderZK"
+      ]
+    },
+    {
+      "canal_origem": "SBT News",
+      "canal_alvo": "g1",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 77.0,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@ricardovieira5550",
+        "@RomuloTelles-o7n",
+        "@umnome9397"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "Misa e Maria",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 75.3,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@Jonas.G.A",
+        "@marcelogoncruz",
+        "@marcos1910f"
+      ]
+    },
+    {
+      "canal_origem": "Sobreviva ao Brasil",
+      "canal_alvo": "Marcelo Brigadeiro",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 73.0,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@Eduardo.F.Almeida",
+        "@BibliaMusicaIA",
+        "@danilocavalcanti3564"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "News Adivinho",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 72.3,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@fredbarradas4606",
+        "@fabiana-n",
+        "@pobrededireita14"
+      ]
+    },
+    {
+      "canal_origem": "News Adivinho",
+      "canal_alvo": "New York Treta",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 72.3,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@fredbarradas4606",
+        "@fabiana-n",
+        "@pobrededireita14"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "Rodrigo Pimentel",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 69.7,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@Victor-bq1gx",
+        "@matheusfelipe7318",
+        "@Felipe_f"
+      ]
+    },
+    {
+      "canal_origem": "MBL - Movimento Brasil Livre",
+      "canal_alvo": "CHIEF ™️",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 68.3,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@ZK009",
+        "@Vinicioss11",
+        "@RenanMendes-zd8hj"
+      ]
+    },
+    {
+      "canal_origem": "Livre Circulação",
+      "canal_alvo": "Misa e Maria",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 67.3,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@LUKASZ11Nnn",
+        "@kuloambrs4608",
+        "@BillyWest-dp2sl"
+      ]
+    },
+    {
+      "canal_origem": "Livre Circulação",
+      "canal_alvo": "CHIEF ™️",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 66.7,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@inceptionize1",
+        "@historiasdabibliagod",
+        "@SouOUsuário39"
+      ]
+    },
+    {
+      "canal_origem": "Inteligência Ltda",
+      "canal_alvo": "Misa e Maria",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 66.0,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@ahwjeu38",
+        "@marcelogoncruz",
+        "@paulo.dos.santos073"
+      ]
+    },
+    {
+      "canal_origem": "Inteligência Ltda",
+      "canal_alvo": "Desculpa Qualquer Coisa",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 66.0,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@IvanRibeiroize",
+        "@Leandro_21",
+        "@AdolfoNeto-s3l"
+      ]
+    },
+    {
+      "canal_origem": "Inteligência Ltda",
+      "canal_alvo": "Cortes do Inteligência [OFICIAL]",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 65.7,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@tonyneto6228",
+        "@guilherme_pato",
+        "@immany5562"
+      ]
+    },
+    {
+      "canal_origem": "MBL - Movimento Brasil Livre",
+      "canal_alvo": "História Cabeluda (Gaiofato)",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 64.3,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@PRTGRA-hm5dd",
+        "@VictorGuterres-kl9im",
+        "@frajol444"
+      ]
+    },
+    {
+      "canal_origem": "Livre Circulação",
+      "canal_alvo": "História Cabeluda (Gaiofato)",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 63.3,
+      "polo_predominante": "Neutro / Misto",
+      "exemplos_contas": [
+        "@Luís_Santos-x8d",
+        "@joaovitorvaladao8",
+        "@opiumtacante"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "Jones Manoel",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 62.0,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@Gabriel-uh4ek",
+        "@muchacho35405",
+        "@legadoceu2953"
+      ]
+    },
+    {
+      "canal_origem": "3 Irmãos Podcast",
+      "canal_alvo": "Tamir Felipe",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 60.3,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@fredbarradas4606",
+        "@lucasdev18",
+        "@JohnatanKauaLeonelSilva"
+      ]
+    },
+    {
+      "canal_origem": "g1",
+      "canal_alvo": "Maicon Küster News [OFICIAL]",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 58.3,
+      "polo_predominante": "Neutro / Misto",
+      "exemplos_contas": [
+        "@diegosoares3933",
+        "@modafoca9021",
+        "@tavernadogarry4348"
+      ]
+    },
+    {
+      "canal_origem": "ZEZO - O Anti-Herói",
+      "canal_alvo": "CHIEF ™️",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 56.0,
+      "polo_predominante": "Neutro / Misto",
+      "exemplos_contas": [
+        "@fredbarradas4606",
+        "@jaderZK",
+        "@Freidenker2"
+      ]
+    },
+    {
+      "canal_origem": "g1",
+      "canal_alvo": "UOL",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 55.3,
+      "polo_predominante": "Neutro / Misto",
+      "exemplos_contas": [
+        "@italovaladares9546",
+        "@ALEXANDRECORREIADEOLIVEI-xy1zn",
+        "@vidaderei-c2w"
+      ]
+    },
+    {
+      "canal_origem": "Nando Moura",
+      "canal_alvo": "TV Coiote",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 54.7,
+      "polo_predominante": "Neutro / Misto",
+      "exemplos_contas": [
+        "@Abcd-w1l7t",
+        "@geraldo209",
+        "@luizneto1888"
+      ]
+    },
+    {
+      "canal_origem": "SBT News",
+      "canal_alvo": "Inteligência Ltda",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 53.7,
+      "polo_predominante": "Pró-MBL / Gabinete Missão",
+      "exemplos_contas": [
+        "@Soares.combryq",
+        "@ivonelphantomlord2989",
+        "@ganheidocoringa7987"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "GORGONOID",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 53.0,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@stephaniematos404",
+        "@brendobr978",
+        "@joaorafaeloliveira1781"
+      ]
+    },
+    {
+      "canal_origem": "Maicon Küster News [OFICIAL]",
+      "canal_alvo": "NPC OPINIÃO",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 51.0,
+      "polo_predominante": "Neutro / Misto",
+      "exemplos_contas": [
+        "@MarcosVinicius-vh4uk",
+        "@diegosoares3933",
+        "@alfredneuman1"
+      ]
+    },
+    {
+      "canal_origem": "CNN Brasil",
+      "canal_alvo": "Marcelo Brigadeiro",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 49.3,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@TiagoMafraPIRULITO",
+        "@RodrigoOliveira-r2q",
+        "@NEStalgia"
+      ]
+    },
+    {
+      "canal_origem": "História Cabeluda (Gaiofato)",
+      "canal_alvo": "Outros",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 46.3,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@deivysonneves1",
+        "@vish5465",
+        "@rodrigojesus9118"
+      ]
+    },
+    {
+      "canal_origem": "História Cabeluda (Gaiofato)",
+      "canal_alvo": "Humberto Matos",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 46.0,
+      "polo_predominante": "Neutro / Misto",
+      "exemplos_contas": [
+        "@Luís_Santos-x8d",
+        "@Alucard-Barcadi",
+        "@vish5465"
+      ]
+    },
+    {
+      "canal_origem": "ZEZO - O Anti-Herói",
+      "canal_alvo": "New York Treta",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 45.7,
+      "polo_predominante": "Anti-MBL / Pró-Nando",
+      "exemplos_contas": [
+        "@babiloniaNaosk8bb",
+        "@fredbarradas4606",
+        "@fundamentalistaIsento"
+      ]
+    },
+    {
+      "canal_origem": "Livre Circulação",
+      "canal_alvo": "luideverso",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 45.3,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@bebop_ln",
+        "@Principe_vegeta157",
+        "@fsociety9999"
+      ]
+    },
+    {
+      "canal_origem": "CNN Brasil",
+      "canal_alvo": "UOL",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 44.7,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@sheilasilva5005",
+        "@italovaladares9546",
+        "@dantredogborsa7048"
+      ]
+    },
+    {
+      "canal_origem": "Livre Circulação",
+      "canal_alvo": "Arthur do Val - Mamaefalei",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 44.0,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@Gaxinin",
+        "@darkvin3032",
+        "@BillyWest-dp2sl"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "Maicon Küster",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 43.7,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@hevertonaraujo3939",
+        "@jaderZK",
+        "@Abraham-i7i8e"
+      ]
+    },
+    {
+      "canal_origem": "Arthur Petry",
+      "canal_alvo": "Maicon Küster",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 43.7,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@hevertonaraujo3939",
+        "@jaderZK",
+        "@Abraham-i7i8e"
+      ]
+    },
+    {
+      "canal_origem": "Livre Circulação",
+      "canal_alvo": "Tamir Felipe",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 43.3,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@Tsts-w1s",
+        "@lucasdev18",
+        "@bebop_ln"
+      ]
+    },
+    {
+      "canal_origem": "Flow Podcast",
+      "canal_alvo": "UOL",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 37.3,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@Dobermann_Dobermann",
+        "@sheilasilva5005",
+        "@dantredogborsa7048"
+      ]
+    },
+    {
+      "canal_origem": "Livre Circulação",
+      "canal_alvo": "ZEZO - O Anti-Herói",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 26.0,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@Tsts-w1s",
+        "@robertfonseca08",
+        "@0KenkaBanchou0"
+      ]
+    },
+    {
+      "canal_origem": "Meteoro Brasil",
+      "canal_alvo": "Arthur do Val - Mamaefalei",
+      "qtd_contas_em_comum": 3,
+      "imc_medio": 20.3,
+      "polo_predominante": "Desconhecido",
+      "exemplos_contas": [
+        "@NekoArcChaos",
+        "@LuisHenrique054",
+        "@TheRodrj"
+      ]
+    }
+  ]
+}
