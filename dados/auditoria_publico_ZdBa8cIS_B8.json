@@ -1,0 +1,601 @@
+{
+  "video_id": "ZdBa8cIS_B8",
+  "gerado_em": "2026-11-09 03:34:25 BRT",
+  "total_comentarios": 50,
+  "autores_unicos": 42,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 50,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@rosamariabrito5898",
+        "comentarios": 4
+      },
+      {
+        "autor": "@vitorsarno",
+        "comentarios": 2
+      },
+      {
+        "autor": "@silzamaracorreia3031",
+        "comentarios": 2
+      },
+      {
+        "autor": "@andreiaquandtmonteiro6694",
+        "comentarios": 2
+      },
+      {
+        "autor": "@suelicarregari6489",
+        "comentarios": 2
+      },
+      {
+        "autor": "@cortado-b7m",
+        "comentarios": 2
+      },
+      {
+        "autor": "@fernandostudart6095",
+        "comentarios": 1
+      },
+      {
+        "autor": "@simplicia9085",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 33,
+      "tecnico": 8,
+      "elogio": 5,
+      "indignacao": 3,
+      "escarnio": 1
+    },
+    "percentual": {
+      "neutro": 66.0,
+      "tecnico": 16.0,
+      "elogio": 10.0,
+      "indignacao": 6.0,
+      "escarnio": 2.0
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Alexandre de Moraes",
+      "mencoes": 7,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 7,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 6,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "André Mendonça",
+      "mencoes": 4,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "STF",
+      "mencoes": 3,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 3,
+    "comentarios_distintos": 2,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "46:18",
+        "segundos": 2778,
+        "autor": "@ijtl",
+        "likes": 0,
+        "texto": "46:18 ~ 53:21"
+      },
+      {
+        "minuto": "48:00",
+        "segundos": 2880,
+        "autor": "@cortado-b7m",
+        "likes": 0,
+        "texto": "A culpa agora é do Campos Neto. Mas Credcesta, Rui Costa  e Jaques Wagner não sabem de nada 😂. 48:00"
+      },
+      {
+        "minuto": "53:21",
+        "segundos": 3201,
+        "autor": "@ijtl",
+        "likes": 0,
+        "texto": "46:18 ~ 53:21"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.87,
+    "h_char_mediana": 4.015,
+    "abaixo_limiar_sintetico": 1,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "author": "@rosamariabrito5898",
+        "text": "Compartilhem!",
+        "like_count": 0
+      },
+      {
+        "author": "@rosamariabrito5898",
+        "text": "Curtam!",
+        "like_count": 0
+      },
+      {
+        "author": "@rosamariabrito5898",
+        "text": "Comentem!",
+        "like_count": 0
+      },
+      {
+        "author": "@rosamariabrito5898",
+        "text": "Curtam!",
+        "like_count": 0
+      },
+      {
+        "author": "@fernandostudart6095",
+        "text": "Só esqueceu de mencionar que o STF é petista!",
+        "like_count": 0
+      },
+      {
+        "author": "@simplicia9085",
+        "text": "Quero entender... No caso desse Ciro (advogado lobista), ele está licenciado a criar essas conexões entre criminosos e funcionários das instituições públicas, para possibilitar o cometimento de crimes?",
+        "like_count": 0
+      },
+      {
+        "author": "@bethbraga4957",
+        "text": "😊😊😊😊😊😊😊😊😊",
+        "like_count": 1
+      },
+      {
+        "author": "@dinizwebmaster",
+        "text": "Vejam o filme por mim também porque por tudo que vocês aguentam saber, o filme é fichinha!",
+        "like_count": 0
+      },
+      {
+        "author": "@teresamendes1217",
+        "text": "Ouço muito a Piaui mas fofoca de jornalistas não são provas. A democracia da Direito a defesa, ao contraditório e provas IRREFUTAVEIS. No tempo o Ministro irá se defender nessa nova lava-jato com aparente verniz evangélico o que certamente é muito mais vergonhoso por envolver outra vez Deus em meio a golpistas, corruptos e inescrupulosos. Pena vcs darem palco a isso.",
+        "like_count": 0
+      },
+      {
+        "author": "@thaisqueiroz5674",
+        "text": "Q papelão esse Moraes.",
+        "like_count": 0
+      },
+      {
+        "author": "@andreafranca4034",
+        "text": "Excelente o jornalismo q o foro vem fazendo. Excelente tb o resumo do caso master (aos 48 min) feito pelo Celso. Infelizmente o “noticiário” criou uma polarização novelesca (direita corrupta x esquerda corrupta ) q dá espaço pra candidato a presidência - q defende drone pra combater feminicídio - crescer na intenção de voto.",
+        "like_count": 0
+      },
+      {
+        "author": "@katiapehrson5905",
+        "text": "Morrendo de pena do juiz ladrão e do PT da Bahia. 😢😂",
+        "like_count": 0
+      },
+      {
+        "author": "@leticiacardosoar",
+        "text": "o serviço que vocês vêm prestando ao brasil e as novas gerações, não tá escrito! incrível",
+        "like_count": 3
+      },
+      {
+        "author": "@amandaleite7228",
+        "text": "è um bolo fecal tudo isso",
+        "like_count": 0
+      },
+      {
+        "author": "@vitorsarno",
+        "text": "Os contratos suspeitos do Iter de André Mendonça foi reportagem exclusiva da Revista Fórum, deem o crédito!!!",
+        "like_count": 0
+      },
+      {
+        "author": "@vitorsarno",
+        "text": "Fundamental reeleger Lula e votar em governadores, deputados e senadores de esquerda!!!",
+        "like_count": 0
+      },
+      {
+        "author": "@mariaalicebravocampos1425",
+        "text": "Por que vcs estão  criticando Moraes? \nO falso pastor sabia desse caso desde o começo do ano, e por que só agora jogou no ventilador? \nFoi de propósito, as eleições estão aí na cara. Esse bolsominion está ajudando o Tariflavio. \nO país tem que rever a sua constituição, não com esse congresso sujo, ordinário do momento . \nO povo tem que votar em novos candidatos, tirar essa corja imunda , podre da política .\nNunca tivemos um congresso tão podre assim. \nEu tenho 82 anos, sempre votei na minha vida, e tudo seguia na paz, mas bastou entrar essa familicia na política e tudo se tornou um inferno. \nTemos que mudar isso . Eu continuo votando no bem, em quem quer o melhor para o povo . Lula lá !",
+        "like_count": 0
+      },
+      {
+        "author": "@SVieirapg",
+        "text": "Não entendi como vcs não percebem a grande armação orquestradas pelo Vorcaro ! Gente, ele não é um psicopata?? É capaz de tudo e muito mais ainda",
+        "like_count": 0
+      },
+      {
+        "author": "@silzamaracorreia3031",
+        "text": "MENDONCA ESTA USANDO O CARGO PRA INTERFERIR NAS ELEIÇÕES E CONTINUAR BLINDAR A FAMILIA!!! BOLSONARO!",
+        "like_count": 0
+      },
+      {
+        "author": "@silzamaracorreia3031",
+        "text": "TANTO MORAES COMO MENDONCA PRECISAM SER IMPEDIDOS DE PROSSEGUIR COM CASO MASTE , AMBOS PRECISAM DE AFASTAMENTO DO STF!!!",
+        "like_count": 0
+      },
+      {
+        "author": "@helenalunas8442",
+        "text": "Alexandre de Moraes , não é candidato à Presidência . Esse caso , no momento , é menos importante do que um candidato à Presidência que está envolvido em milhões com Vorcaro.",
+        "like_count": 0
+      },
+      {
+        "author": "@marcoromanelli6000",
+        "text": "O banqueiro tinha \"plena consciência\" de que as dicas do \"conselheiro\" o levariam pra cadeia?",
+        "like_count": 0
+      },
+      {
+        "author": "@rosaLino54",
+        "text": "Eu fico com nauseas",
+        "like_count": 0
+      },
+      {
+        "author": "@andreiaquandtmonteiro6694",
+        "text": "Derrocada do STF!\nGraças aos ARAUTOS DA MORALIDADE E ÉTICA... só que, DOS OUTROS!!!!\nPra eles não precisa, né?\nEscancaramento dessa rede de conexões dos \"superiores\" dos poderes Executivo,  Legislativo  e Judiciário com o poder econômico, que é obviamente podre!!!!",
+        "like_count": 0
+      },
+      {
+        "author": "@andreiaquandtmonteiro6694",
+        "text": "Considerando-se que estamos no BRASIL,  o futuro disso tudo é, infelizmente, PIZZA!!!",
+        "like_count": 0
+      }
+    ],
+    "com_timestamp": [
+      {
+        "author": "@ijtl",
+        "text": "46:18 ~ 53:21",
+        "like_count": 0
+      },
+      {
+        "author": "@cortado-b7m",
+        "text": "A culpa agora é do Campos Neto. Mas Credcesta, Rui Costa  e Jaques Wagner não sabem de nada 😂. 48:00",
+        "like_count": 0
+      }
+    ],
+    "sem_likes": [
+      {
+        "author": "@rosamariabrito5898",
+        "text": "Compartilhem!",
+        "like_count": 0
+      },
+      {
+        "author": "@rosamariabrito5898",
+        "text": "Curtam!",
+        "like_count": 0
+      },
+      {
+        "author": "@rosamariabrito5898",
+        "text": "Comentem!",
+        "like_count": 0
+      },
+      {
+        "author": "@rosamariabrito5898",
+        "text": "Curtam!",
+        "like_count": 0
+      },
+      {
+        "author": "@fernandostudart6095",
+        "text": "Só esqueceu de mencionar que o STF é petista!",
+        "like_count": 0
+      },
+      {
+        "author": "@simplicia9085",
+        "text": "Quero entender... No caso desse Ciro (advogado lobista), ele está licenciado a criar essas conexões entre criminosos e funcionários das instituições públicas, para possibilitar o cometimento de crimes?",
+        "like_count": 0
+      },
+      {
+        "author": "@bethbraga4957",
+        "text": "😊😊😊😊😊😊😊😊😊",
+        "like_count": 1
+      },
+      {
+        "author": "@dinizwebmaster",
+        "text": "Vejam o filme por mim também porque por tudo que vocês aguentam saber, o filme é fichinha!",
+        "like_count": 0
+      },
+      {
+        "author": "@teresamendes1217",
+        "text": "Ouço muito a Piaui mas fofoca de jornalistas não são provas. A democracia da Direito a defesa, ao contraditório e provas IRREFUTAVEIS. No tempo o Ministro irá se defender nessa nova lava-jato com aparente verniz evangélico o que certamente é muito mais vergonhoso por envolver outra vez Deus em meio a golpistas, corruptos e inescrupulosos. Pena vcs darem palco a isso.",
+        "like_count": 0
+      },
+      {
+        "author": "@thaisqueiroz5674",
+        "text": "Q papelão esse Moraes.",
+        "like_count": 0
+      },
+      {
+        "author": "@andreafranca4034",
+        "text": "Excelente o jornalismo q o foro vem fazendo. Excelente tb o resumo do caso master (aos 48 min) feito pelo Celso. Infelizmente o “noticiário” criou uma polarização novelesca (direita corrupta x esquerda corrupta ) q dá espaço pra candidato a presidência - q defende drone pra combater feminicídio - crescer na intenção de voto.",
+        "like_count": 0
+      },
+      {
+        "author": "@katiapehrson5905",
+        "text": "Morrendo de pena do juiz ladrão e do PT da Bahia. 😢😂",
+        "like_count": 0
+      }
+    ],
+    "faixa_media": [
+      {
+        "author": "@silzamaracorreia3031",
+        "text": "TANTO MORAES COMO MENDONCA PRECISAM SER IMPEDIDOS DE PROSSEGUIR COM CASO MASTE , AMBOS PRECISAM DE AFASTAMENTO DO STF!!!",
+        "like_count": 0
+      },
+      {
+        "author": "@helenalunas8442",
+        "text": "Alexandre de Moraes , não é candidato à Presidência . Esse caso , no momento , é menos importante do que um candidato à Presidência que está envolvido em milhões com Vorcaro.",
+        "like_count": 0
+      },
+      {
+        "author": "@marcoromanelli6000",
+        "text": "O banqueiro tinha \"plena consciência\" de que as dicas do \"conselheiro\" o levariam pra cadeia?",
+        "like_count": 0
+      },
+      {
+        "author": "@rosaLino54",
+        "text": "Eu fico com nauseas",
+        "like_count": 0
+      },
+      {
+        "author": "@andreiaquandtmonteiro6694",
+        "text": "Derrocada do STF!\nGraças aos ARAUTOS DA MORALIDADE E ÉTICA... só que, DOS OUTROS!!!!\nPra eles não precisa, né?\nEscancaramento dessa rede de conexões dos \"superiores\" dos poderes Executivo,  Legislativo  e Judiciário com o poder econômico, que é obviamente podre!!!!",
+        "like_count": 0
+      },
+      {
+        "author": "@andreiaquandtmonteiro6694",
+        "text": "Considerando-se que estamos no BRASIL,  o futuro disso tudo é, infelizmente, PIZZA!!!",
+        "like_count": 0
+      },
+      {
+        "author": "@suelicarregari6489",
+        "text": "A  Pergunta: Qual era o propósito do esquema vorcaro?",
+        "like_count": 0
+      },
+      {
+        "author": "@suelicarregari6489",
+        "text": "Fiquem tranquilos, nesta próxima semana,tudo retornará  ao seu lugar, conforme carta do tarot.\nEsta semana que hora se finda, aconteceu exatamente conforme o tarot, a casa caiu.",
+        "like_count": 0
+      },
+      {
+        "author": "@jucileniarios-nw2ql",
+        "text": "Um escândalo superando outro, sera que o poder corrompe  a todos?",
+        "like_count": 0
+      },
+      {
+        "author": "@MariahdoSOS",
+        "text": "Tô com XanDÃOOO!",
+        "like_count": 0
+      },
+      {
+        "author": "@verarodrigues2286",
+        "text": "Que fofo esse Fernando que acusa o Gonet, o Xandão é até o Andrey. “Jornalista” que quer ser juiz. Já pode ir p/ Globo.",
+        "like_count": 0
+      },
+      {
+        "author": "@marconiprofeta5745",
+        "text": "Alexandre Moraes herói do Brasil",
+        "like_count": 0
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@bethbraga4957",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 9,
+        "emoji_puro": true,
+        "texto": "😊😊😊😊😊😊😊😊😊"
+      },
+      {
+        "autor": "@rosamariabrito5898",
+        "likes": 0,
+        "h_char": 2.73,
+        "chars": 9,
+        "emoji_puro": false,
+        "texto": "Comentem!"
+      },
+      {
+        "autor": "@rosamariabrito5898",
+        "likes": 0,
+        "h_char": 2.81,
+        "chars": 7,
+        "emoji_puro": false,
+        "texto": "Curtam!"
+      },
+      {
+        "autor": "@rosamariabrito5898",
+        "likes": 0,
+        "h_char": 2.81,
+        "chars": 7,
+        "emoji_puro": false,
+        "texto": "Curtam!"
+      },
+      {
+        "autor": "@ijtl",
+        "likes": 0,
+        "h_char": 3.1,
+        "chars": 13,
+        "emoji_puro": false,
+        "texto": "46:18 ~ 53:21"
+      },
+      {
+        "autor": "@thaisqueiroz5674",
+        "likes": 0,
+        "h_char": 3.26,
+        "chars": 22,
+        "emoji_puro": false,
+        "texto": "Q papelão esse Moraes."
+      },
+      {
+        "autor": "@rosaLino54",
+        "likes": 0,
+        "h_char": 3.38,
+        "chars": 19,
+        "emoji_puro": false,
+        "texto": "Eu fico com nauseas"
+      },
+      {
+        "autor": "@ivonelyra4296",
+        "likes": 0,
+        "h_char": 3.4,
+        "chars": 26,
+        "emoji_puro": false,
+        "texto": "Excelentes esclarecimentos"
+      },
+      {
+        "autor": "@MariahdoSOS",
+        "likes": 0,
+        "h_char": 3.47,
+        "chars": 16,
+        "emoji_puro": false,
+        "texto": "Tô com XanDÃOOO!"
+      },
+      {
+        "autor": "@rosamariabrito5898",
+        "likes": 0,
+        "h_char": 3.55,
+        "chars": 13,
+        "emoji_puro": false,
+        "texto": "Compartilhem!"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@andreiaquandtmonteiro6694",
+        "likes": 0,
+        "h_char": 4.9,
+        "chars": 265,
+        "emoji_puro": false,
+        "texto": "Derrocada do STF!\nGraças aos ARAUTOS DA MORALIDADE E ÉTICA... só que, DOS OUTROS!!!!\nPra eles não precisa, né?\nEscancaramento dessa rede de conexões dos \"superiores\" dos poderes Executivo,  Legislativo  e Judiciário com o poder econômico, que é obviamente podre!!!!"
+      },
+      {
+        "autor": "@verarodrigues2286",
+        "likes": 0,
+        "h_char": 4.52,
+        "chars": 119,
+        "emoji_puro": false,
+        "texto": "Que fofo esse Fernando que acusa o Gonet, o Xandão é até o Andrey. “Jornalista” que quer ser juiz. Já pode ir p/ Globo."
+      },
+      {
+        "autor": "@cortado-b7m",
+        "likes": 0,
+        "h_char": 4.51,
+        "chars": 100,
+        "emoji_puro": false,
+        "texto": "A culpa agora é do Campos Neto. Mas Credcesta, Rui Costa  e Jaques Wagner não sabem de nada 😂. 48:00"
+      },
+      {
+        "autor": "@teresamendes1217",
+        "likes": 0,
+        "h_char": 4.47,
+        "chars": 369,
+        "emoji_puro": false,
+        "texto": "Ouço muito a Piaui mas fofoca de jornalistas não são provas. A democracia da Direito a defesa, ao contraditório e provas IRREFUTAVEIS. No tempo o Ministro irá se defender nessa nova lava-jato com aparente verniz evangélico o que certamente é muito mais vergonhoso por envolver outra vez Deus em meio a golpistas, corruptos e inescrupulosos. Pena vcs darem palco a isso."
+      },
+      {
+        "autor": "@andreiaquandtmonteiro6694",
+        "likes": 0,
+        "h_char": 4.46,
+        "chars": 85,
+        "emoji_puro": false,
+        "texto": "Considerando-se que estamos no BRASIL,  o futuro disso tudo é, infelizmente, PIZZA!!!"
+      },
+      {
+        "autor": "@andreafranca4034",
+        "likes": 0,
+        "h_char": 4.42,
+        "chars": 326,
+        "emoji_puro": false,
+        "texto": "Excelente o jornalismo q o foro vem fazendo. Excelente tb o resumo do caso master (aos 48 min) feito pelo Celso. Infelizmente o “noticiário” criou uma polarização novelesca (direita corrupta x esquerda corrupta ) q dá espaço pra candidato a presidência - q defende drone pra combater feminicídio - crescer na intenção de voto."
+      },
+      {
+        "autor": "@mariaalicebravocampos1425",
+        "likes": 0,
+        "h_char": 4.4,
+        "chars": 695,
+        "emoji_puro": false,
+        "texto": "Por que vcs estão  criticando Moraes? \nO falso pastor sabia desse caso desde o começo do ano, e por que só agora jogou no ventilador? \nFoi de propósito, as eleições estão aí na cara. Esse bolsominion está ajudando o Tariflavio. \nO país tem que rever a sua constituição, não com esse congresso sujo, ordinário do momento . \nO povo tem que votar em novos candidatos, tirar essa corja imunda , podre da política .\nNunca tivemos um congresso tão podre assim. \nEu tenho 82 anos, sempre votei na minha vida, e tudo seguia na paz, mas bastou entrar essa familicia na política e tudo se tornou um inferno. \nTemos que mudar isso . Eu continuo votando no bem, em quem quer o melhor para o povo . Lula lá !"
+      },
+      {
+        "autor": "@LuciaMariaMartins-w6h",
+        "likes": 0,
+        "h_char": 4.38,
+        "chars": 78,
+        "emoji_puro": false,
+        "texto": "O Lula não tem  nada com o caso Master??? Reuniões fora da agenda, blá-blá-blá"
+      },
+      {
+        "autor": "@vitorsarno",
+        "likes": 0,
+        "h_char": 4.38,
+        "chars": 109,
+        "emoji_puro": false,
+        "texto": "Os contratos suspeitos do Iter de André Mendonça foi reportagem exclusiva da Revista Fórum, deem o crédito!!!"
+      },
+      {
+        "autor": "@nayrpaivadeoliveira1257",
+        "likes": 0,
+        "h_char": 4.37,
+        "chars": 158,
+        "emoji_puro": false,
+        "texto": "O povao que pega onibus as 4 da manha para TRABALHAR nao vonsegue nem entender estas explicacoes !!!!! Pobre povo brasileiro no sentido mais amplo da palavra."
+      }
+    ]
+  }
+}

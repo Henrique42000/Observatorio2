@@ -1,0 +1,793 @@
+{
+  "video_id": "8Df7YH6ySl8",
+  "gerado_em": "2026-11-09 03:33:52 BRT",
+  "total_comentarios": 464,
+  "autores_unicos": 235,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 464,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@npcopinião",
+        "comentarios": 25
+      },
+      {
+        "autor": "@GirafaCorinthianoo",
+        "comentarios": 25
+      },
+      {
+        "autor": "@R__86-SM",
+        "comentarios": 16
+      },
+      {
+        "autor": "@lol55_00",
+        "comentarios": 15
+      },
+      {
+        "autor": "@gabriel.19992",
+        "comentarios": 10
+      },
+      {
+        "autor": "@Daniel_Mach",
+        "comentarios": 9
+      },
+      {
+        "autor": "@Aprimeiraeaultima",
+        "comentarios": 8
+      },
+      {
+        "autor": "@MarcosVinicius-vh4uk",
+        "comentarios": 8
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 297,
+      "escarnio": 114,
+      "indignacao": 26,
+      "tecnico": 17,
+      "elogio": 10
+    },
+    "percentual": {
+      "neutro": 64.0,
+      "escarnio": 24.6,
+      "indignacao": 5.6,
+      "tecnico": 3.7,
+      "elogio": 2.2
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 82,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 40,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 7,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 6,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 3,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 2,
+    "comentarios_distintos": 2,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "02:00",
+        "segundos": 120,
+        "autor": "@Seginvale",
+        "likes": 0,
+        "texto": "Amanhã meio dia no canal do Mamãe Falei vai ter a bomba resposta para o Nando Moura! Ansioso? Kkkkkkkkkkk... Hoje falaram que tem 4 capítulos com umas 2:00 de vídeo! Kkkkkkkkkkkk"
+      },
+      {
+        "minuto": "04:36",
+        "segundos": 276,
+        "autor": "@NEStalgia",
+        "likes": 0,
+        "texto": "4:36 que dahora esse painel animado atrás do seu ligumo, mestre. Aí é um lugar muito bonito mesmo"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.954,
+    "h_char_mediana": 4.09,
+    "abaixo_limiar_sintetico": 7,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg",
+        "author": "@lobogamessp",
+        "author_id": "UC6CdATulh2bODu9ynxsF6WA",
+        "text": "Cara, se vc não entendeu o vídeo, vc é burro. E olha que eu não sou fã do Nando Moura. Mas a ligação do MBL com bigodista está mais do que clara.",
+        "timestamp": 1790121600,
+        "like_count": 115,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1Gh7Yz6_7",
+        "author": "@junio1313",
+        "author_id": "UCjs370AP6uo_Df5dfPrYa2w",
+        "text": "calma Glenda, ja entendemos os seus objetivos. \"Se for preciso eu vou mentir\"",
+        "timestamp": 1790121600,
+        "like_count": 46,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1LZfRo8OO",
+        "author": "@howjones4739",
+        "author_id": "UCPcQhlTKEIdAVpCP8HjAWHQ",
+        "text": " @junio1313  \"Não comeu, Matou!\"",
+        "timestamp": 1790121600,
+        "like_count": 13,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1M6UZT6pi",
+        "author": "@junio1313",
+        "author_id": "UCjs370AP6uo_Df5dfPrYa2w",
+        "text": " @howjones4739   o homem que ama de menos sofre de mais nos dias de hoje, abaixo o Machilicídio",
+        "timestamp": 1790121600,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb21YN7Jb-N",
+        "author": "@Jones___",
+        "author_id": "UCw4COTAKGWUA_oSWxX14bgQ",
+        "text": "​ @junio1313 mas quem falou isso foi a espectro cinza, não o nando moura, tambem o que o nando moura mostra foi o que o próprio advogado do renan falou",
+        "timestamp": 1790121600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1Mi9qVSR9",
+        "author": "@DanilloMLRHenrique",
+        "author_id": "UCaaZVuIlu37xjXumpPIPJcw",
+        "text": "Nando divulgou neonazistas e ainda acolheu Ben Pontes, a quem acusava de nazista só para atacar o MBL.\nSeu influenciador é uma pessoa que precisa de ajuda médica, o mais rápido possível.",
+        "timestamp": 1790121600,
+        "like_count": 23,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1Rv_xMEsY",
+        "author": "@Wolfzin11",
+        "author_id": "UCCeSRU7nA4gM3GGbvIVZ4pQ",
+        "text": " @DanilloMLRHenrique  mostra 1 vídeo q ele faz isso ai mostra se vc tem prova ele n acusa nada sem provar antes burro do caralho",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1FWa0QMDw",
+        "author": "@npcopinião",
+        "author_id": "UClrLXIFYv47cFg-c3Iai4JQ",
+        "text": "Eu sou burro entao",
+        "timestamp": 1790121600,
+        "like_count": 66,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1ZWOw3SV1",
+        "author": "@gabriel.19992",
+        "author_id": "UC9F5qnc4MjXl_P4fVrCiPwg",
+        "text": "​ @npcopinião mas isso está claro.",
+        "timestamp": 1790121600,
+        "like_count": 10,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1mQuFVV-_",
+        "author": "@jejdbishsusnsbns",
+        "author_id": "UCyxopoXopMT27x8JTzWJfBw",
+        "text": "​ @gabriel.19992  so um idiota reconhece o outro",
+        "timestamp": 1790121600,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1mlYdQ5-s",
+        "author": "@gabriel.19992",
+        "author_id": "UC9F5qnc4MjXl_P4fVrCiPwg",
+        "text": "​@jejdbishsusnsbnstá achando que sou idiota?",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1o3yIYFFR",
+        "author": "@jejdbishsusnsbns",
+        "author_id": "UCyxopoXopMT27x8JTzWJfBw",
+        "text": "​ @gabriel.19992  nao, eu tenho certeza",
+        "timestamp": 1790121600,
+        "like_count": 4,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1oQPhUqmR",
+        "author": "@gabriel.19992",
+        "author_id": "UC9F5qnc4MjXl_P4fVrCiPwg",
+        "text": "​@jejdbishsusnsbns\"só um idiota reconhece o outro\" . Você tinha razão",
+        "timestamp": 1790121600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1v90rAsbR",
+        "author": "@Daniel_Mach",
+        "author_id": "UC3AeM-Mkm5XlWVQkXWy6UsA",
+        "text": "​ @gabriel.19992  Ele está demonstrando humildade falando isso pq o mestre foi o primeiro a sair da Matrix. É um verdadeiro exemplo a ser seguido",
+        "timestamp": 1790121600,
+        "like_count": 3,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1w_3bp0su",
+        "author": "@jejdbishsusnsbns",
+        "author_id": "UCyxopoXopMT27x8JTzWJfBw",
+        "text": "​ @gabriel.19992  ent vc se considera idiota?",
+        "timestamp": 1790121600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb24cBaVXSu",
+        "author": "@gabriel.19992",
+        "author_id": "UC9F5qnc4MjXl_P4fVrCiPwg",
+        "text": "​@jejdbishsusnsbnstão burro que caiu em contradição com a própria fala 😂",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb2CjLbO6t3",
+        "author": "@juan9090yo",
+        "author_id": "UCy6RGeJycp2-96QCpCSkqKA",
+        "text": " @gabriel.19992  KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK deu um chá de logica no mbminion",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1LBA1Upc1",
+        "author": "@ABN-xx5to",
+        "author_id": "UC4vDh_V1Cg8K5jWs5JJXImA",
+        "text": "​ @npcopinião  fala mestre kkkk vi que falei sobrou os terraplanista kkkk kkk os cara acreditam que quero renam vai estaurar o 4 o 5 o raicherkkkk",
+        "timestamp": 1790121600,
+        "like_count": 4,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1cb_Zg1z8",
+        "author": "@mariaconsuelosampaiosilva9074",
+        "author_id": "UCPe6fkud2I7wf9P8YC59caw",
+        "text": "​ @npcopinião eu vou ser sincero! Se o NAZ I SMO depender do RENAN SANTOS, então a causa bigodista está ferrada😂😂😂.",
+        "timestamp": 1790121600,
+        "like_count": 4,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1h4-Xcwwf",
+        "author": "@deividluz",
+        "author_id": "UCPwjWNL0Y--SvqtyILRc0Fw",
+        "text": " @npcopinião  Mas isso aí não precisava nem falar.",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1uGz_2UQi",
+        "author": "@Daniel_Mach",
+        "author_id": "UC3AeM-Mkm5XlWVQkXWy6UsA",
+        "text": "​ @npcopinião Não fale assim de você mesmo, mestre. Sabemos que o senhor é humilde e por isso diz não ser o ser mais inteligente que habita esta Terra, afinal você leu todo o processo do Renato Cariani em menos de um dia, a verdade é que te seguimos por sua imensa sabedoria e integridade ao falar palavras verdadeiras que BAAOOOOOOSTAM.",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb24hQ42cXS",
+        "author": "@Jvliano-h7p",
+        "author_id": "UCMeLETIqyVcEsH_TIdJeI4g",
+        "text": "​ @npcopinião  e quem não sabe ?",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb28_y_aSlA",
+        "author": "@_biga",
+        "author_id": "UCkTCc8P4ujS5NGQjbtc1hNg",
+        "text": "​ @npcopinião comece a estudar",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1Gov84a8F",
+        "author": "@lobogamessp",
+        "author_id": "UC6CdATulh2bODu9ynxsF6WA",
+        "text": "​ @npcopinião dá pra perceber",
+        "timestamp": 1790121600,
+        "like_count": 7,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1Od04e0AM",
+        "author": "@lol55_00",
+        "author_id": "UC69-nc6qqmZWAR0sb48jc0A",
+        "text": "​ @lobogamessp Você deu pra perceber?",
+        "timestamp": 1790121600,
+        "like_count": 6,
+        "reply_count": 0
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgwfyRz7gIAtWO-YF3d4AaABAg",
+        "author": "@Seginvale",
+        "author_id": "UCDK6tXZeiVr8UQ0qv6Sgg0g",
+        "text": "Amanhã meio dia no canal do Mamãe Falei vai ter a bomba resposta para o Nando Moura! Ansioso? Kkkkkkkkkkk... Hoje falaram que tem 4 capítulos com umas 2:00 de vídeo! Kkkkkkkkkkkk",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzIsiyztTTMPzFbTv14AaABAg",
+        "author": "@NEStalgia",
+        "author_id": "UCj7F1tzLXohhiZ-DYF8_llQ",
+        "text": "4:36 que dahora esse painel animado atrás do seu ligumo, mestre. Aí é um lugar muito bonito mesmo",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg",
+        "author": "@lobogamessp",
+        "author_id": "UC6CdATulh2bODu9ynxsF6WA",
+        "text": "Cara, se vc não entendeu o vídeo, vc é burro. E olha que eu não sou fã do Nando Moura. Mas a ligação do MBL com bigodista está mais do que clara.",
+        "timestamp": 1790121600,
+        "like_count": 115,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1Gh7Yz6_7",
+        "author": "@junio1313",
+        "author_id": "UCjs370AP6uo_Df5dfPrYa2w",
+        "text": "calma Glenda, ja entendemos os seus objetivos. \"Se for preciso eu vou mentir\"",
+        "timestamp": 1790121600,
+        "like_count": 46,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1LZfRo8OO",
+        "author": "@howjones4739",
+        "author_id": "UCPcQhlTKEIdAVpCP8HjAWHQ",
+        "text": " @junio1313  \"Não comeu, Matou!\"",
+        "timestamp": 1790121600,
+        "like_count": 13,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1M6UZT6pi",
+        "author": "@junio1313",
+        "author_id": "UCjs370AP6uo_Df5dfPrYa2w",
+        "text": " @howjones4739   o homem que ama de menos sofre de mais nos dias de hoje, abaixo o Machilicídio",
+        "timestamp": 1790121600,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb21YN7Jb-N",
+        "author": "@Jones___",
+        "author_id": "UCw4COTAKGWUA_oSWxX14bgQ",
+        "text": "​ @junio1313 mas quem falou isso foi a espectro cinza, não o nando moura, tambem o que o nando moura mostra foi o que o próprio advogado do renan falou",
+        "timestamp": 1790121600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1Mi9qVSR9",
+        "author": "@DanilloMLRHenrique",
+        "author_id": "UCaaZVuIlu37xjXumpPIPJcw",
+        "text": "Nando divulgou neonazistas e ainda acolheu Ben Pontes, a quem acusava de nazista só para atacar o MBL.\nSeu influenciador é uma pessoa que precisa de ajuda médica, o mais rápido possível.",
+        "timestamp": 1790121600,
+        "like_count": 23,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1Rv_xMEsY",
+        "author": "@Wolfzin11",
+        "author_id": "UCCeSRU7nA4gM3GGbvIVZ4pQ",
+        "text": " @DanilloMLRHenrique  mostra 1 vídeo q ele faz isso ai mostra se vc tem prova ele n acusa nada sem provar antes burro do caralho",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1FWa0QMDw",
+        "author": "@npcopinião",
+        "author_id": "UClrLXIFYv47cFg-c3Iai4JQ",
+        "text": "Eu sou burro entao",
+        "timestamp": 1790121600,
+        "like_count": 66,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1ZWOw3SV1",
+        "author": "@gabriel.19992",
+        "author_id": "UC9F5qnc4MjXl_P4fVrCiPwg",
+        "text": "​ @npcopinião mas isso está claro.",
+        "timestamp": 1790121600,
+        "like_count": 10,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1mQuFVV-_",
+        "author": "@jejdbishsusnsbns",
+        "author_id": "UCyxopoXopMT27x8JTzWJfBw",
+        "text": "​ @gabriel.19992  so um idiota reconhece o outro",
+        "timestamp": 1790121600,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1mlYdQ5-s",
+        "author": "@gabriel.19992",
+        "author_id": "UC9F5qnc4MjXl_P4fVrCiPwg",
+        "text": "​@jejdbishsusnsbnstá achando que sou idiota?",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxogsupyK4UDHuxqPJ4AaABAg.Ab1E6Hco7ceAb1o3yIYFFR",
+        "author": "@jejdbishsusnsbns",
+        "author_id": "UCyxopoXopMT27x8JTzWJfBw",
+        "text": "​ @gabriel.19992  nao, eu tenho certeza",
+        "timestamp": 1790121600,
+        "like_count": 4,
+        "reply_count": 0
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "Ugyvy_dnmJvWl5nGoDV4AaABAg.Ab1LBGaw6KyAb3DtEJ8Nhd",
+        "author": "@howjones4739",
+        "author_id": "UCPcQhlTKEIdAVpCP8HjAWHQ",
+        "text": " @popobol10  Flavio já foi denunciado.",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugyvy_dnmJvWl5nGoDV4AaABAg.Ab1LBGaw6KyAb3MbumyWaU",
+        "author": "@GirafaCorinthianoo",
+        "author_id": "UC2xSgsc-0FL583Zr6A0xhDw",
+        "text": "Ué quem está acusando de eles ser nazi são vcs kk... se fosse mesmo eles estariam presos​ @popobol10 ",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugyvy_dnmJvWl5nGoDV4AaABAg.Ab1LBGaw6KyAb3LK2w8iip",
+        "author": "@fabricio__a.s46",
+        "author_id": "UCX-oWmDFPJ2ynjjFwP_YPjw",
+        "text": "@jefeTS Se o nando moura, diz que o thephalicman é o tal do emanuel e sabe qual é a identidade dele pq ele nao denuncia por nazismo?",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugyvy_dnmJvWl5nGoDV4AaABAg.Ab1LBGaw6KyAb1ok7J-FiG",
+        "author": "@victordefreitas9079",
+        "author_id": "UCM28w4ExfgC_lMujubi_ATQ",
+        "text": "Verdade, ter foto abraçado, ir para outro país visitar o cara, ter um processo falando que eles estão juntos com o mbl é uma mera semelhança",
+        "timestamp": 1790121600,
+        "like_count": 3,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugyvy_dnmJvWl5nGoDV4AaABAg.Ab1LBGaw6KyAb1s5om6Vyx",
+        "author": "@howjones4739",
+        "author_id": "UCPcQhlTKEIdAVpCP8HjAWHQ",
+        "text": " @victordefreitas9079  Não vai denunciar? Seu Omissuuuuuuuuuu:face-red-droopy-eyes::face-red-droopy-eyes::face-red-droopy-eyes::face-red-droopy-eyes::face-red-droopy-eyes::face-red-droopy-eyes::face-red-droopy-eyes:",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugyvy_dnmJvWl5nGoDV4AaABAg.Ab1LBGaw6KyAb2FdriU0r3",
+        "author": "@GirafaCorinthianoo",
+        "author_id": "UC2xSgsc-0FL583Zr6A0xhDw",
+        "text": "SE TEM TODAS ESSAS PROVAS LEVE AO MP. DE RESTO APENAS FALÁCIAS.​ @victordefreitas9079 ",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugz84WZBst3Nwyqqh8p4AaABAg",
+        "author": "@mainling2",
+        "author_id": "UCRfVkWbgKMc4UVm_3UYrxrw",
+        "text": "Achei que era o próprio Nando na thumbnail. Kkkkkkkkkkkkk",
+        "timestamp": 1790121600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxnGktUHaZUJTLUIAN4AaABAg",
+        "author": "@raphael-sm1991",
+        "author_id": "UCQ8NWSTjvR1mMkDaXDDQD6A",
+        "text": "Bom, se o fim do MBL significa a saída do Nando Moura do youtube, então eu espero que o MBL se foda mesmo! Se eles forem bigodistas eu espero que se fodam, e de quebra o Nando some da internet de vez e para de encher o saco. Seriam 2 coelhos com uma cajadada",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwXj_Bks7ifu2kF-gR4AaABAg",
+        "author": "@pilotlacerda4176",
+        "author_id": "UCFALUwuwEzo_4Aql3gxaRGg",
+        "text": "Tinindummmmmm",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyATmTzd-IRXo5vMEt4AaABAg",
+        "author": "@RafaelCoutinho-w8s",
+        "author_id": "UCWPgDB5iygW3YWaXwDIKJkg",
+        "text": "O Brasil de fato está doente, defendendo o impossível msm.",
+        "timestamp": 1790121600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyDlM5gjxIeKNSgYuF4AaABAg",
+        "author": "@Yanlin707",
+        "author_id": "UCBAus8OOCOB5fYFYa7MRTWQ",
+        "text": "Então NM fez aquela montagem tosca de IA sendo o thanos com a manopla do infinito só de otario?  pqp mas quem diriaaaaaaaa kkkkkkkkk",
+        "timestamp": 1790121600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzQ_bJRXiKz-4poxYF4AaABAg",
+        "author": "@marceloqueiroz9604",
+        "author_id": "UC49ml-STHWWCJmcDDwWvb1A",
+        "text": "Sério que ninguém entendeu o quão grave é o nazista fazer parte do MBL? LKKKKKKKLKK desistam caras, se tranquem em suas casas e não saiam mais, tá foda.",
+        "timestamp": 1790121600,
+        "like_count": 5,
+        "reply_count": 0
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgwHbLye9mQxDFXFdu14AaABAg",
+        "author": "@Aprimeiraeaultima",
+        "author_id": "UCE0CuErdVmK4C-cvVLOmnDA",
+        "text": "O próprio advogado falou q o nazista fazia parte do MBL, porque um partido precisa de alguém que defende coisas tão nogentas? \"Ha, ele falou q apesar deles mesmos terem assinado o documento em questão, o nome do cara estava lá por um erro do advogado? Bom, aí cabe a cada um decidir se vai acreditar nessa desculpa. Só sei q já teve curtidas em páginas nazista, fotos, trocas de mensagens, são muitas coincidências!",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@EuzinhaMesma-r8w",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "🌷💟"
+      },
+      {
+        "autor": "@viniciusaugusto6831",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 42,
+        "emoji_puro": false,
+        "texto": "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@npcopinião",
+        "likes": 0,
+        "h_char": 0.81,
+        "chars": 4,
+        "emoji_puro": false,
+        "texto": "Kkkk"
+      },
+      {
+        "autor": "@JAISON-x6s",
+        "likes": 0,
+        "h_char": 1.58,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "Boa 🎉🎉"
+      },
+      {
+        "autor": "@npcopinião",
+        "likes": 0,
+        "h_char": 1.58,
+        "chars": 3,
+        "emoji_puro": false,
+        "texto": "Sim"
+      },
+      {
+        "autor": "@profano4883",
+        "likes": 0,
+        "h_char": 1.66,
+        "chars": 75,
+        "emoji_puro": false,
+        "texto": "SÃO CUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUUMPLICESSSSSSSSSSSSSSSSSS"
+      },
+      {
+        "autor": "@LUBRAX15W40",
+        "likes": 0,
+        "h_char": 2.1,
+        "chars": 73,
+        "emoji_puro": false,
+        "texto": " @gotardo.1  Ta bom Glenda kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@erikapretel8568",
+        "likes": 0,
+        "h_char": 2.2,
+        "chars": 13,
+        "emoji_puro": false,
+        "texto": "VAREJEIRAAAAA"
+      },
+      {
+        "autor": "@pilotlacerda4176",
+        "likes": 0,
+        "h_char": 2.2,
+        "chars": 13,
+        "emoji_puro": false,
+        "texto": "Tinindummmmmm"
+      },
+      {
+        "autor": "@npcopinião",
+        "likes": 0,
+        "h_char": 2.32,
+        "chars": 5,
+        "emoji_puro": false,
+        "texto": "India"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@deividluz",
+        "likes": 0,
+        "h_char": 4.9,
+        "chars": 176,
+        "emoji_puro": false,
+        "texto": " @Thiagoventura12  CLARO QUE NÃO JUMENTO. \nThe Phallic Man é o EMMANUEL, UM CARA QUE É BRASILEIRO E MORA NOS EUA.\n\nO PRÓPRIO ADV DO MBL DISSE QUE ESSE CARA É O The Phallic Man."
+      },
+      {
+        "autor": "@Fonsecavp",
+        "likes": 0,
+        "h_char": 4.87,
+        "chars": 162,
+        "emoji_puro": false,
+        "texto": "Mestre, amanhã ele vai fazer um vídeo chamando você de burro por ter dito que a frase é do Platão, quando na verdade é do Nietzsche. PEÇA DESCULPAS IMEDIATAMENTE!"
+      },
+      {
+        "autor": "@QuaseQuasimodo",
+        "likes": 0,
+        "h_char": 4.85,
+        "chars": 270,
+        "emoji_puro": false,
+        "texto": "Cara, vc é MUITO burro. Não é pouco não, é MUITO. Os caras têm ligações CLARÍSSIMAS com movimento de supremacia branca da gringa (Phalic Man, Curtis Yarvin) e vc ainda pergunta onde estão as provas. Gado desse nível eu achei que só no bolsopetismo tinha, mas me enganei."
+      },
+      {
+        "autor": "@ricardo777",
+        "likes": 0,
+        "h_char": 4.82,
+        "chars": 480,
+        "emoji_puro": false,
+        "texto": "Guido irmão, eterno macho tóxico 😂😂😂\nIrmão, não tem como passar pano pro pessoal do MBL não.\nTUDO indica que esse pessoal mais perigoso que a própria esquerda. Desde as ideias até com quem eles se envolvem.\nO Fernando SE ACHA O BASTIÃO DA MORALIDADE mas não é, porém esse pessoal aí é nível BOULOS (só que fingindo ser de direita, mas a cartilha deles é de uma DITADURA TECNOCRATA).\nNão se associe a eles irmão, não se esqueça:\nNem sempre o inimigo do meu inimigo será meu amigo !"
+      },
+      {
+        "autor": "@deraldinamiliuma9427",
+        "likes": 0,
+        "h_char": 4.74,
+        "chars": 104,
+        "emoji_puro": false,
+        "texto": "O NANDO MOURA FALOU QUE O MBL APOIA O NAZISMO. NÃO É O BASTANTE?? isso é gravíssimo..tô fora do missão.."
+      },
+      {
+        "autor": "@mariaconsuelosampaiosilva9074",
+        "likes": 0,
+        "h_char": 4.66,
+        "chars": 84,
+        "emoji_puro": false,
+        "texto": "​ @lobogamessp ligação clara? Você está louco!? O NANDO MOURA não mostrou nada novo!"
+      },
+      {
+        "autor": "@GirafaCorinthianoo",
+        "likes": 0,
+        "h_char": 4.64,
+        "chars": 271,
+        "emoji_puro": false,
+        "texto": "​ @R__86-SM se ele fosse isso que vc disse ele estaria preso kkk. E eleição? O Brasil já está condicionado pra lula x Bolsonaro desde muito antes do que vc imagina meu caro kkk.. isso não é novidade pra ngm 😂... Agora 3% nem o maior baba ovo do anão de Embu acredita.. kk"
+      },
+      {
+        "autor": "@mariaconsuelosampaiosilva9074",
+        "likes": 0,
+        "h_char": 4.63,
+        "chars": 115,
+        "emoji_puro": false,
+        "texto": "​ @npcopinião eu vou ser sincero! Se o NAZ I SMO depender do RENAN SANTOS, então a causa bigodista está ferrada😂😂😂."
+      },
+      {
+        "autor": "@NEStalgia",
+        "likes": 0,
+        "h_char": 4.61,
+        "chars": 177,
+        "emoji_puro": false,
+        "texto": "​​ @R__86-SM  são esses 80% de verdade misturados com os 20% de mentira que fazem com que o que foi dito seja 100% de mentira. Joga na IA isso que tô falando que vc vai entender"
+      },
+      {
+        "autor": "@GirafaCorinthianoo",
+        "likes": 0,
+        "h_char": 4.6,
+        "chars": 86,
+        "emoji_puro": false,
+        "texto": "SE TEM TODAS ESSAS PROVAS LEVE AO MP. DE RESTO APENAS FALÁCIAS.​ @victordefreitas9079 "
+      }
+    ]
+  }
+}

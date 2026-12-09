@@ -1,0 +1,93 @@
+{
+  "total_messages": 25,
+  "video_id": "Pe5vcVZNEr8",
+  "telemetria": {
+    "total_com_timestamp": 25,
+    "total_sem_timestamp": 0,
+    "picos_anomalos": [
+      {
+        "minuto": "11:00",
+        "mensagens": 6,
+        "zscore": 4.36
+      }
+    ],
+    "distribuicao_horaria": [],
+    "periodo": {
+      "inicio": "2026-09-25 10:00:00",
+      "fim": "2026-09-25 11:44:00",
+      "duracao_minutos": 104
+    }
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 4.027,
+      "media_shannon_palavra": 3.613,
+      "media_herdans_c": 0.977,
+      "sinteticos_estimados": 0,
+      "organicos_estimados": 24
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 24,
+    "textos_unicos": 24,
+    "pares_jaccard_confirmados": 0,
+    "grupos_near_dup": 0,
+    "scripts_coordenados_multi_autor": [],
+    "scripts_suspeitos": [],
+    "ruido_filtrado": [],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 20,
+    "autores_msg_unica": 16,
+    "top_spammers": [],
+    "perfis_suspeitos": [],
+    "contas_cadastradas_detectadas": []
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 4.027,
+      "media_shannon_palavra": 3.613,
+      "media_herdans_c": 0.977,
+      "sinteticos_estimados": 0,
+      "organicos_estimados": 24
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [],
+    "total_ttps_detectados": 0
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [
+      {
+        "id": "E4",
+        "descricao": "1 picos anômalos (Z-score máx = 4.4) em janelas de 1 minuto",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      }
+    ],
+    "inconsistencias": {
+      "H1": 1,
+      "H2": 0,
+      "H3": 0
+    },
+    "hipotese_vencedora": "H2: Militância Emocional Sem Coordenação Central",
+    "confianca_pct": null
+  }
+}

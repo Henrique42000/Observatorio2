@@ -1,0 +1,743 @@
+{
+  "video_id": "p-uxM4gDqSk",
+  "gerado_em": "2026-12-09 01:19:31 BRT",
+  "total_comentarios": 35,
+  "autores_unicos": 29,
+  "duracao_video_seg": 8370,
+  "curtidas": {
+    "coletado": true,
+    "total_likes": 40,
+    "media": 1.14,
+    "mediana": 0,
+    "maximo": 8,
+    "gini": 0.724,
+    "pct_zero_likes": 60,
+    "concentracao_top5_pct": 57.5,
+    "concentracao_top10_pct": 87.5,
+    "concentracao_top10pct_pct": 50
+  },
+  "threads": {
+    "comentarios_raiz": 27,
+    "respostas": 8,
+    "taxa_resposta_pct": 22.9,
+    "raizes_com_resposta": 3,
+    "max_respostas_em_uma_raiz": 5,
+    "top_raizes": [
+      {
+        "raiz_id": "UgxfQ0vqJXAx0ZG-JsN4AaABAg",
+        "autor_raiz": "@aline_franciele",
+        "respostas": 5,
+        "texto_raiz": "Junior defendendo a malévola?"
+      },
+      {
+        "raiz_id": "UgwQRY4IWTP0hPssukB4AaABAg",
+        "autor_raiz": "@canaldojoaozinho1789",
+        "respostas": 2,
+        "texto_raiz": "Mas votei no pavanato e na campobiano"
+      },
+      {
+        "raiz_id": "UgyYQ69jvgh-WcXH45t4AaABAg",
+        "autor_raiz": "@TheLeandrorock",
+        "respostas": 1,
+        "texto_raiz": "Por favor, faz um Eng Leo vs 30 haters. Nunca mais eu te peço nada. 😂😂😂"
+      }
+    ]
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 26,
+      "escarnio": 5,
+      "tecnico": 2,
+      "elogio": 2
+    },
+    "percentual": {
+      "neutro": 74.3,
+      "escarnio": 14.3,
+      "tecnico": 5.7,
+      "elogio": 5.7
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Engenheiro Léo",
+      "mencoes": 5,
+      "likes_acumulados": 8
+    },
+    {
+      "ator": "Malévola Alves",
+      "mencoes": 4,
+      "likes_acumulados": 5
+    },
+    {
+      "ator": "Adrilles Jorge",
+      "mencoes": 4,
+      "likes_acumulados": 4
+    },
+    {
+      "ator": "Polícia / Justiça / Lei",
+      "mencoes": 3,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "Megafone / Agressão Física",
+      "mencoes": 3,
+      "likes_acumulados": 4
+    },
+    {
+      "ator": "Esquerda / Progressistas",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "RedCast / Júnior Masters",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Transfobia / Pauta Trans",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Bolsonaro / Bolsonarismo",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Redpill / Conservadores",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 0,
+    "comentarios_distintos": 0,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": []
+  },
+  "entropia": {
+    "h_char_media": 3.44,
+    "h_char_mediana": 3.81,
+    "abaixo_limiar_sintetico": 1,
+    "reacao_afetiva_sem_conteudo": 3
+  },
+  "brigading": {
+    "aplicavel": true,
+    "fonte": "live_chat_replay",
+    "resolucao_mediana_seg": 1,
+    "minutos_distintos": 140,
+    "media_por_minuto": 6.17,
+    "picos_z_maior_3": [
+      {
+        "janela": "00:03",
+        "mensagens": 24,
+        "z_score": 4.77,
+        "media_janela": 6.17
+      },
+      {
+        "janela": "02:03",
+        "mensagens": 20,
+        "z_score": 3.7,
+        "media_janela": 6.17
+      }
+    ]
+  },
+  "reviravoltas_ironicas": [],
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgxMSqKmLS9t2wZkMAB4AaABAg",
+        "author": "@barbaramagnani3389",
+        "author_id": "UCwDJa5GqD7QVACLURb1GMgw",
+        "text": "Adrieles é fantástico! 😂",
+        "likes": 8,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgyYQ69jvgh-WcXH45t4AaABAg",
+        "author": "@TheLeandrorock",
+        "author_id": "UC_blem_tZrAhRDL1bd2msRA",
+        "text": "Por favor, faz um Eng Leo vs 30 haters. Nunca mais eu te peço nada. 😂😂😂",
+        "likes": 4,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "Ugxb_8pkI82u8Xi2mS94AaABAg",
+        "author": "@canaldojoaozinho1789",
+        "author_id": "UC-1FAIW2dKAdFQQ6uKQ8LhQ",
+        "text": "O adriles é fera",
+        "likes": 4,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgxfQ0vqJXAx0ZG-JsN4AaABAg",
+        "author": "@aline_franciele",
+        "author_id": "UCTrPJ53M11Hj-rsFLouJJRg",
+        "text": "Junior defendendo a malévola?",
+        "likes": 4,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgzOH7UXEr0zIhWZWzB4AaABAg",
+        "author": "@Normakariny",
+        "author_id": "UCfYu-aOUppaAgF4ctyabOjw",
+        "text": "Top",
+        "likes": 3,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgwQRY4IWTP0hPssukB4AaABAg",
+        "author": "@canaldojoaozinho1789",
+        "author_id": "UC-1FAIW2dKAdFQQ6uKQ8LhQ",
+        "text": "Mas votei no pavanato e na campobiano",
+        "likes": 3,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgyYQ69jvgh-WcXH45t4AaABAg.AdglPgsE_ZQAdhb_-xPh8a",
+        "author": "@gleydsonsandes7661",
+        "author_id": "UCvqfRYDGzjEup5myfOr6E4g",
+        "text": "\"Primeiro é tapa na cara, depois é megafone na testa\"\n                    -Léo Eng.\n😂😂😂😂😂😂",
+        "likes": 3,
+        "timestamp": 1795795920,
+        "parent_id": "UgyYQ69jvgh-WcXH45t4AaABAg",
+        "tempo_relativo": "há 11 dias"
+      },
+      {
+        "id": "Ugypd9Wswi_KkfBeCth4AaABAg",
+        "author": "@AlexandreLUCAS-b9b",
+        "author_id": "UCPTknx1vlk-wySJGDcC0FoQ",
+        "text": "KKKKKKKKKKKKKKKK    ADRILLES LÚCIDO :planet-orange-purple-ring:",
+        "likes": 2,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgyiWv_QFSEPdoo0dYF4AaABAg",
+        "author": "@Beaver2277",
+        "author_id": "UCaoIKBKeN2HpkxP9gZ8ydBg",
+        "text": "Eu gosto do adrilles kl😂 bichao fala memo",
+        "likes": 2,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgxX2PpLoHZL417agMN4AaABAg",
+        "author": "@SadEntrepreneur",
+        "author_id": "UCf6_n1WcAtQj9eZSjG2S7FQ",
+        "text": "O Adriles é bem sensato, nao entendo pq o Junior nao gosta muito dele, ele fala bastante mas sao coisas bem sensatas.",
+        "likes": 2,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "Ugz9EPCjn9w1So2Uc9B4AaABAg",
+        "author": "@FordFusionRicardo",
+        "author_id": "UCQEeeKXXAgJs_DYkkrbMlCg",
+        "text": "O Adriles enlouqueceu, proibir moto 😅 kk",
+        "likes": 2,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgwMAPysFMlwrVz5X4h4AaABAg",
+        "author": "@PauloCesar-yd1yf",
+        "author_id": "UC0MRw5kMI7dpqryIllTBzQg",
+        "text": "A questão é, a situação se escalou. Numa situação dessa de sobrevivência, e como Malévola pegou o megafone para tacar, Léo deveria ter pegado para se proteger e é um direito.\n\nAgora, outra coisa, é o partir para briga dessa mulher. Se coloca sm movimento, e não dá em nada, foge, viaja, e aluga a \"mansão caríssima na orla do Rio de Janeiro\".",
+        "likes": 1,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgzMPBl--im2QLQr7dh4AaABAg",
+        "author": "@JoaoLuiz-b7e",
+        "author_id": "UCYdUDdu8qxwIVjM9_5N4y4A",
+        "text": "Claro que temos que discutir todas as pautas..Inclusive a pautaTrans; Só que não se debate com gente louca,. perigosa. Independete de sexo(Género),espectro político ou condição social. Ainda mais, que é protegido(a) pelo MP",
+        "likes": 1,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias (editado)"
+      },
+      {
+        "id": "UgxfQ0vqJXAx0ZG-JsN4AaABAg.Adg-Iy_V8lNAdgA7lZ54zC",
+        "author": "@guilhermegerhardt16",
+        "author_id": "UCQXWurPnQWGvavE9J68HB6Q",
+        "text": "O ramses só falta levar ela pra casa kkkk",
+        "likes": 1,
+        "timestamp": 1795709520,
+        "parent_id": "UgxfQ0vqJXAx0ZG-JsN4AaABAg",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgyAOAe53yrq_vNwkD94AaABAg",
+        "author": "@Giroturbo",
+        "author_id": "UCq-qIg5eR0v_w_FPUZaxM2A",
+        "text": "Adrilles não tem medo de processo kkk",
+        "likes": 0,
+        "timestamp": 1796141520,
+        "parent_id": "root",
+        "tempo_relativo": "há 7 dias"
+      },
+      {
+        "id": "UgxFFQUqR187jVwi7HZ4AaABAg",
+        "author": "@voceestadeparabensvceferaAugus",
+        "author_id": "UCL-IMz976oWwtvfQC2_4IXA",
+        "text": "Goato das opiniões do Adriles",
+        "likes": 0,
+        "timestamp": 1796055120,
+        "parent_id": "root",
+        "tempo_relativo": "há 8 dias"
+      },
+      {
+        "id": "UgzRQHsiPAdQFQ-O5Jd4AaABAg",
+        "author": "@Claudia_Poa-RS",
+        "author_id": "UCxIm25r0_-oMhWoH70W4nYw",
+        "text": "A verdade  não pode ser usada como ataque. Respeito, é simples.",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "Ugx1YCOUsGA6hEY4yLZ4AaABAg",
+        "author": "@Claudia_Poa-RS",
+        "author_id": "UCxIm25r0_-oMhWoH70W4nYw",
+        "text": "Malévolaaaa❤ Happy November🎉",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "Ugz6G5lo-Ktf1-qsxIR4AaABAg",
+        "author": "@JANABH0727",
+        "author_id": "UCxW-qh6pjYZgdpNA66h6DGw",
+        "text": "❤❤❤❤❤",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgxpSesczKprG4TgrWF4AaABAg",
+        "author": "@JANABH0727",
+        "author_id": "UCxW-qh6pjYZgdpNA66h6DGw",
+        "text": "😊😊😊",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "Ugxz7wPdtjF3yPXpFaV4AaABAg",
+        "author": "@JANABH0727",
+        "author_id": "UCxW-qh6pjYZgdpNA66h6DGw",
+        "text": "😊😊😊😊😊😊😊",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgxhZ5isBigi8Zm32HZ4AaABAg",
+        "author": "@KaiqueCardoso-j6g",
+        "author_id": "UCJ4Ng-fVFe24Om1jQ1_MZuA",
+        "text": "João Paulo Santos Corinthians",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgwZ4LyW6O3BFQvEAfh4AaABAg",
+        "author": "@Guizayuh11",
+        "author_id": "UCE_9TGzI1Xem3CUggtpYKcQ",
+        "text": "Ué Adrieles as mulheres gostam de homem do estilo do Neymar , e inclusive a mulher dele não separa dele porque não quer ,ou seja ela é pior que ele.",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias (editado)"
+      },
+      {
+        "id": "Ugyc5QYB09Ppy-NGeQ54AaABAg",
+        "author": "@karinewhittington6031",
+        "author_id": "UCTLpiMW4dH1A7gUNz8851Ug",
+        "text": "Esse Ramisses fala serio culpar Leo",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "Ugwr7_Cmc5eq5mNcBzZ4AaABAg",
+        "author": "@JoaoLuiz-b7e",
+        "author_id": "UCYdUDdu8qxwIVjM9_5N4y4A",
+        "text": "O PT , a esquerda, assim como o Bolsonarismo, não toleram concorrência. O Janones só agora sabe disto!",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      }
+    ],
+    "com_timestamp": [],
+    "sem_likes": [
+      {
+        "id": "UgyAOAe53yrq_vNwkD94AaABAg",
+        "author": "@Giroturbo",
+        "author_id": "UCq-qIg5eR0v_w_FPUZaxM2A",
+        "text": "Adrilles não tem medo de processo kkk",
+        "likes": 0,
+        "timestamp": 1796141520,
+        "parent_id": "root",
+        "tempo_relativo": "há 7 dias"
+      },
+      {
+        "id": "UgxFFQUqR187jVwi7HZ4AaABAg",
+        "author": "@voceestadeparabensvceferaAugus",
+        "author_id": "UCL-IMz976oWwtvfQC2_4IXA",
+        "text": "Goato das opiniões do Adriles",
+        "likes": 0,
+        "timestamp": 1796055120,
+        "parent_id": "root",
+        "tempo_relativo": "há 8 dias"
+      },
+      {
+        "id": "UgzRQHsiPAdQFQ-O5Jd4AaABAg",
+        "author": "@Claudia_Poa-RS",
+        "author_id": "UCxIm25r0_-oMhWoH70W4nYw",
+        "text": "A verdade  não pode ser usada como ataque. Respeito, é simples.",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "Ugx1YCOUsGA6hEY4yLZ4AaABAg",
+        "author": "@Claudia_Poa-RS",
+        "author_id": "UCxIm25r0_-oMhWoH70W4nYw",
+        "text": "Malévolaaaa❤ Happy November🎉",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgxhZ5isBigi8Zm32HZ4AaABAg",
+        "author": "@KaiqueCardoso-j6g",
+        "author_id": "UCJ4Ng-fVFe24Om1jQ1_MZuA",
+        "text": "João Paulo Santos Corinthians",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgwZ4LyW6O3BFQvEAfh4AaABAg",
+        "author": "@Guizayuh11",
+        "author_id": "UCE_9TGzI1Xem3CUggtpYKcQ",
+        "text": "Ué Adrieles as mulheres gostam de homem do estilo do Neymar , e inclusive a mulher dele não separa dele porque não quer ,ou seja ela é pior que ele.",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias (editado)"
+      },
+      {
+        "id": "Ugyc5QYB09Ppy-NGeQ54AaABAg",
+        "author": "@karinewhittington6031",
+        "author_id": "UCTLpiMW4dH1A7gUNz8851Ug",
+        "text": "Esse Ramisses fala serio culpar Leo",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "Ugwr7_Cmc5eq5mNcBzZ4AaABAg",
+        "author": "@JoaoLuiz-b7e",
+        "author_id": "UCYdUDdu8qxwIVjM9_5N4y4A",
+        "text": "O PT , a esquerda, assim como o Bolsonarismo, não toleram concorrência. O Janones só agora sabe disto!",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgyT69xNBXw0imnP3194AaABAg",
+        "author": "@mafaldinha749",
+        "author_id": "UCiuTZvTN3--GAxkTbB6mhFQ",
+        "text": "Que piada essa versão woke do Júnior.",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgwB_qUblItopNvFUf14AaABAg",
+        "author": "@christianrodrigues9473",
+        "author_id": "UCjTZOVrKURcmvd6wkCM4rLw",
+        "text": "Pior deste red cast= adriles, ele é desnecessario em todos os sentidos",
+        "likes": 0,
+        "timestamp": 1796573520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 dias"
+      },
+      {
+        "id": "UgxPmTpGQAC2V5Vx2YV4AaABAg",
+        "author": "@jorgesoriano3837",
+        "author_id": "UCWjD-wnUVfqZ6jTZWIFmvWg",
+        "text": "Hetero????? ham sei... 🤣🤣🤣🤣🤣",
+        "likes": 0,
+        "timestamp": 1796055120,
+        "parent_id": "root",
+        "tempo_relativo": "há 8 dias"
+      },
+      {
+        "id": "UgwzIhD5vYn1SZGad8Z4AaABAg",
+        "author": "@PauloCesar-yd1yf",
+        "author_id": "UC0MRw5kMI7dpqryIllTBzQg",
+        "text": "Adrilles Jorge traz críticas válidas, mas de forma enviesada com soluções rebaixadas, que não tocam nem nos fundamentos do problema!\n\nUma coisa é como se comporta pessoas trans e do mundo LGBT, onde claramente são grandes influencers, vivem sustentados por contratos bilionários de clínicas e hospitais de transição de gênero, por redes do tráfico da cultura e da estética, muito claramente, onde se tem todo uma produção de mercadorias problemáticas para a saúde dos consumidores, isso sem falar de cirurgias instrusivas e tantas outras desgraças, onde também existe um culto histérico e desesperado de uma sexualidade avulsa e impulsiva! E pior ainda, quando a questão de gênero sai da moda, viram cristãos, conservadores, contra a \"ideologia de gênero\", sustentado na farra, agora, de dízimos, ofertas e subsídios fiscais do Estado para templos religiosos. São parasitas!\n\nNão é por acaso que Malévola e outros influencers nesses meios, não são responsabilizados pelos seus atos! Gente rica, parasita, influente na cultura, que vivem parasitando e sustentado às custas dos outros, nunca são presos e ainda se aproveitam dos movimentos influentes na sociedade! Daí, sim, existe proteção para esses setores minoritários, abastados e parasitas! A crítica é acertada, o problema é, de alguma forma, visto, mas o agente das ações e os protegidos são atribuídos para toda a comunidade LGBT e de forma genérica como se todos fossem \"protegidos\", onde claramente, LGBTs trabalhadores, comuns e pobres, se fizessem o que Malévola tivesse feito, já estariam presos, encarcerados, sem processo legal e julgamento nenhum.\n\nNão se defende nenhum dos dois, nem Léo, nem Malévola. Malévola fez os atos por impulsividade num discurso mais agressivo para os setores envolvidos, o que é algo previsível. Mas o que não se estabelece, seria Malévola sair impune e fica viajando como fugitiva, sendo que pessoas comuns o processo é outro e de extremo autoritarismo para qualquer ação direta!",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgyAOAe53yrq_vNwkD94AaABAg",
+        "author": "@Giroturbo",
+        "author_id": "UCq-qIg5eR0v_w_FPUZaxM2A",
+        "text": "Adrilles não tem medo de processo kkk",
+        "likes": 0,
+        "timestamp": 1796141520,
+        "parent_id": "root",
+        "tempo_relativo": "há 7 dias"
+      },
+      {
+        "id": "UgxFFQUqR187jVwi7HZ4AaABAg",
+        "author": "@voceestadeparabensvceferaAugus",
+        "author_id": "UCL-IMz976oWwtvfQC2_4IXA",
+        "text": "Goato das opiniões do Adriles",
+        "likes": 0,
+        "timestamp": 1796055120,
+        "parent_id": "root",
+        "tempo_relativo": "há 8 dias"
+      },
+      {
+        "id": "UgzRQHsiPAdQFQ-O5Jd4AaABAg",
+        "author": "@Claudia_Poa-RS",
+        "author_id": "UCxIm25r0_-oMhWoH70W4nYw",
+        "text": "A verdade  não pode ser usada como ataque. Respeito, é simples.",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "Ugx1YCOUsGA6hEY4yLZ4AaABAg",
+        "author": "@Claudia_Poa-RS",
+        "author_id": "UCxIm25r0_-oMhWoH70W4nYw",
+        "text": "Malévolaaaa❤ Happy November🎉",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "Ugz6G5lo-Ktf1-qsxIR4AaABAg",
+        "author": "@JANABH0727",
+        "author_id": "UCxW-qh6pjYZgdpNA66h6DGw",
+        "text": "❤❤❤❤❤",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgxpSesczKprG4TgrWF4AaABAg",
+        "author": "@JANABH0727",
+        "author_id": "UCxW-qh6pjYZgdpNA66h6DGw",
+        "text": "😊😊😊",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "Ugxz7wPdtjF3yPXpFaV4AaABAg",
+        "author": "@JANABH0727",
+        "author_id": "UCxW-qh6pjYZgdpNA66h6DGw",
+        "text": "😊😊😊😊😊😊😊",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgxhZ5isBigi8Zm32HZ4AaABAg",
+        "author": "@KaiqueCardoso-j6g",
+        "author_id": "UCJ4Ng-fVFe24Om1jQ1_MZuA",
+        "text": "João Paulo Santos Corinthians",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgwZ4LyW6O3BFQvEAfh4AaABAg",
+        "author": "@Guizayuh11",
+        "author_id": "UCE_9TGzI1Xem3CUggtpYKcQ",
+        "text": "Ué Adrieles as mulheres gostam de homem do estilo do Neymar , e inclusive a mulher dele não separa dele porque não quer ,ou seja ela é pior que ele.",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias (editado)"
+      },
+      {
+        "id": "Ugyc5QYB09Ppy-NGeQ54AaABAg",
+        "author": "@karinewhittington6031",
+        "author_id": "UCTLpiMW4dH1A7gUNz8851Ug",
+        "text": "Esse Ramisses fala serio culpar Leo",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "Ugwr7_Cmc5eq5mNcBzZ4AaABAg",
+        "author": "@JoaoLuiz-b7e",
+        "author_id": "UCYdUDdu8qxwIVjM9_5N4y4A",
+        "text": "O PT , a esquerda, assim como o Bolsonarismo, não toleram concorrência. O Janones só agora sabe disto!",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgyT69xNBXw0imnP3194AaABAg",
+        "author": "@mafaldinha749",
+        "author_id": "UCiuTZvTN3--GAxkTbB6mhFQ",
+        "text": "Que piada essa versão woke do Júnior.",
+        "likes": 0,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "author": "@JulianoCesar-m2z",
+        "h_char": 2.922,
+        "text": "Sim amor!!"
+      },
+      {
+        "author": "@RodrigoSDZ",
+        "h_char": 2.953,
+        "text": "Belos votos kkkk"
+      },
+      {
+        "author": "@jorgesoriano3837",
+        "h_char": 3.144,
+        "text": "Hetero????? ham sei... 🤣🤣🤣🤣🤣"
+      },
+      {
+        "author": "@RoliçoFelinaLanches",
+        "h_char": 3.293,
+        "text": "Votou no Tiririca"
+      },
+      {
+        "author": "@canaldojoaozinho1789",
+        "h_char": 3.328,
+        "text": "O adriles é fera"
+      },
+      {
+        "author": "@guilhermegerhardt16",
+        "h_char": 3.449,
+        "text": "O ramses só falta levar ela pra casa kkkk"
+      },
+      {
+        "author": "@canaldojoaozinho1789",
+        "h_char": 3.459,
+        "text": "Mas votei no pavanato e na campobiano"
+      },
+      {
+        "author": "@christianrodrigues9473",
+        "h_char": 3.628,
+        "text": "Pior deste red cast= adriles, ele é desnecessario em todos os sentidos"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "author": "@JoaoLuiz-b7e",
+        "h_char": 4.458,
+        "text": "Claro que temos que discutir todas as pautas..Inclusive a pautaTrans; Só que não se debate com gente louca,. perigosa. Independete de sexo(Género),espectro político ou condição soc"
+      },
+      {
+        "author": "@PauloCesar-yd1yf",
+        "h_char": 4.306,
+        "text": "Adrilles Jorge traz críticas válidas, mas de forma enviesada com soluções rebaixadas, que não tocam nem nos fundamentos do problema!\n\nUma coisa é como se comporta pessoas trans e d"
+      },
+      {
+        "author": "@PauloCesar-yd1yf",
+        "h_char": 4.285,
+        "text": "A questão é, a situação se escalou. Numa situação dessa de sobrevivência, e como Malévola pegou o megafone para tacar, Léo deveria ter pegado para se proteger e é um direito.\n\nAgor"
+      },
+      {
+        "author": "@MisterniKOK",
+        "h_char": 4.251,
+        "text": "Poisé, q bagulho estranho, malévola totalmente errada e eles 2 tentando \"justificar\" a agressão (de maneira indireta)"
+      },
+      {
+        "author": "@TheLeandrorock",
+        "h_char": 4.179,
+        "text": "Por favor, faz um Eng Leo vs 30 haters. Nunca mais eu te peço nada. 😂😂😂"
+      },
+      {
+        "author": "@JoaoLuiz-b7e",
+        "h_char": 4.136,
+        "text": "O PT , a esquerda, assim como o Bolsonarismo, não toleram concorrência. O Janones só agora sabe disto!"
+      },
+      {
+        "author": "@AlexandreLUCAS-b9b",
+        "h_char": 4.085,
+        "text": "KKKKKKKKKKKKKKKK    ADRILLES LÚCIDO :planet-orange-purple-ring:"
+      },
+      {
+        "author": "@Claudia_Poa-RS",
+        "h_char": 4.07,
+        "text": "A verdade  não pode ser usada como ataque. Respeito, é simples."
+      }
+    ]
+  }
+}

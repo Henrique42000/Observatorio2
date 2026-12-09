@@ -1,0 +1,3933 @@
+{
+  "total_messages": 181591,
+  "video_id": "Gqc1rQtzWUk",
+  "telemetria": {
+    "total_com_timestamp": 181591,
+    "total_sem_timestamp": 0,
+    "granularidade": {
+      "mensagens_com_timestamp": 181591,
+      "resolucao_mediana_seg": 1,
+      "pct_alinhado_a_hora": 0.02918646849238123,
+      "pct_alinhado_a_dia": 0.01211513786476202,
+      "buckets_distintos": 394,
+      "bucket_seg": 60,
+      "cadencia_valida": true,
+      "motivo": "timestamps de segundos reais (live chat / coleta fina)"
+    },
+    "cadencia_valida": true,
+    "bucket_seg": 60,
+    "picos_anomalos": [],
+    "distribuicao_horaria": [
+      {
+        "janela": "2026-10-19 08:06",
+        "unidade": "min",
+        "mensagens": 12018,
+        "pct": 6.62
+      },
+      {
+        "janela": "2026-10-18 21:42",
+        "unidade": "min",
+        "mensagens": 1116,
+        "pct": 0.61
+      },
+      {
+        "janela": "2026-10-18 21:29",
+        "unidade": "min",
+        "mensagens": 1112,
+        "pct": 0.61
+      },
+      {
+        "janela": "2026-10-18 20:40",
+        "unidade": "min",
+        "mensagens": 1089,
+        "pct": 0.6
+      },
+      {
+        "janela": "2026-10-18 21:01",
+        "unidade": "min",
+        "mensagens": 1084,
+        "pct": 0.6
+      },
+      {
+        "janela": "2026-10-18 21:15",
+        "unidade": "min",
+        "mensagens": 1075,
+        "pct": 0.59
+      },
+      {
+        "janela": "2026-10-18 20:35",
+        "unidade": "min",
+        "mensagens": 1065,
+        "pct": 0.59
+      },
+      {
+        "janela": "2026-10-18 21:31",
+        "unidade": "min",
+        "mensagens": 1058,
+        "pct": 0.58
+      },
+      {
+        "janela": "2026-10-18 20:58",
+        "unidade": "min",
+        "mensagens": 1055,
+        "pct": 0.58
+      },
+      {
+        "janela": "2026-10-18 21:09",
+        "unidade": "min",
+        "mensagens": 1051,
+        "pct": 0.58
+      },
+      {
+        "janela": "2026-10-18 21:06",
+        "unidade": "min",
+        "mensagens": 1050,
+        "pct": 0.58
+      },
+      {
+        "janela": "2026-10-18 20:39",
+        "unidade": "min",
+        "mensagens": 1049,
+        "pct": 0.58
+      },
+      {
+        "janela": "2026-10-18 20:57",
+        "unidade": "min",
+        "mensagens": 1047,
+        "pct": 0.58
+      },
+      {
+        "janela": "2026-10-18 22:08",
+        "unidade": "min",
+        "mensagens": 1046,
+        "pct": 0.58
+      },
+      {
+        "janela": "2026-10-18 21:00",
+        "unidade": "min",
+        "mensagens": 1043,
+        "pct": 0.57
+      },
+      {
+        "janela": "2026-10-18 20:45",
+        "unidade": "min",
+        "mensagens": 1039,
+        "pct": 0.57
+      },
+      {
+        "janela": "2026-10-18 21:03",
+        "unidade": "min",
+        "mensagens": 1037,
+        "pct": 0.57
+      },
+      {
+        "janela": "2026-10-18 21:04",
+        "unidade": "min",
+        "mensagens": 1036,
+        "pct": 0.57
+      },
+      {
+        "janela": "2026-10-18 20:47",
+        "unidade": "min",
+        "mensagens": 1034,
+        "pct": 0.57
+      },
+      {
+        "janela": "2026-10-18 20:56",
+        "unidade": "min",
+        "mensagens": 1034,
+        "pct": 0.57
+      },
+      {
+        "janela": "2026-10-18 20:29",
+        "unidade": "min",
+        "mensagens": 1033,
+        "pct": 0.57
+      },
+      {
+        "janela": "2026-10-18 20:41",
+        "unidade": "min",
+        "mensagens": 1032,
+        "pct": 0.57
+      },
+      {
+        "janela": "2026-10-18 20:53",
+        "unidade": "min",
+        "mensagens": 1023,
+        "pct": 0.56
+      },
+      {
+        "janela": "2026-10-18 20:30",
+        "unidade": "min",
+        "mensagens": 1020,
+        "pct": 0.56
+      },
+      {
+        "janela": "2026-10-18 20:37",
+        "unidade": "min",
+        "mensagens": 1020,
+        "pct": 0.56
+      },
+      {
+        "janela": "2026-10-18 21:13",
+        "unidade": "min",
+        "mensagens": 1018,
+        "pct": 0.56
+      },
+      {
+        "janela": "2026-10-18 21:44",
+        "unidade": "min",
+        "mensagens": 1016,
+        "pct": 0.56
+      },
+      {
+        "janela": "2026-10-18 22:09",
+        "unidade": "min",
+        "mensagens": 1015,
+        "pct": 0.56
+      },
+      {
+        "janela": "2026-10-18 21:11",
+        "unidade": "min",
+        "mensagens": 1014,
+        "pct": 0.56
+      },
+      {
+        "janela": "2026-10-18 20:55",
+        "unidade": "min",
+        "mensagens": 1013,
+        "pct": 0.56
+      },
+      {
+        "janela": "2026-10-18 20:59",
+        "unidade": "min",
+        "mensagens": 1012,
+        "pct": 0.56
+      },
+      {
+        "janela": "2026-10-18 20:27",
+        "unidade": "min",
+        "mensagens": 1011,
+        "pct": 0.56
+      },
+      {
+        "janela": "2026-10-18 21:34",
+        "unidade": "min",
+        "mensagens": 1011,
+        "pct": 0.56
+      },
+      {
+        "janela": "2026-10-18 21:05",
+        "unidade": "min",
+        "mensagens": 1007,
+        "pct": 0.55
+      },
+      {
+        "janela": "2026-10-18 21:08",
+        "unidade": "min",
+        "mensagens": 1001,
+        "pct": 0.55
+      },
+      {
+        "janela": "2026-10-18 21:46",
+        "unidade": "min",
+        "mensagens": 1001,
+        "pct": 0.55
+      },
+      {
+        "janela": "2026-10-18 21:10",
+        "unidade": "min",
+        "mensagens": 999,
+        "pct": 0.55
+      },
+      {
+        "janela": "2026-10-18 22:11",
+        "unidade": "min",
+        "mensagens": 998,
+        "pct": 0.55
+      },
+      {
+        "janela": "2026-10-18 21:53",
+        "unidade": "min",
+        "mensagens": 997,
+        "pct": 0.55
+      },
+      {
+        "janela": "2026-10-18 21:33",
+        "unidade": "min",
+        "mensagens": 996,
+        "pct": 0.55
+      },
+      {
+        "janela": "2026-10-18 21:02",
+        "unidade": "min",
+        "mensagens": 995,
+        "pct": 0.55
+      },
+      {
+        "janela": "2026-10-18 21:14",
+        "unidade": "min",
+        "mensagens": 995,
+        "pct": 0.55
+      },
+      {
+        "janela": "2026-10-18 22:06",
+        "unidade": "min",
+        "mensagens": 994,
+        "pct": 0.55
+      },
+      {
+        "janela": "2026-10-18 20:46",
+        "unidade": "min",
+        "mensagens": 993,
+        "pct": 0.55
+      },
+      {
+        "janela": "2026-10-18 20:54",
+        "unidade": "min",
+        "mensagens": 991,
+        "pct": 0.55
+      },
+      {
+        "janela": "2026-10-18 21:28",
+        "unidade": "min",
+        "mensagens": 990,
+        "pct": 0.55
+      },
+      {
+        "janela": "2026-10-18 21:07",
+        "unidade": "min",
+        "mensagens": 987,
+        "pct": 0.54
+      },
+      {
+        "janela": "2026-10-18 20:42",
+        "unidade": "min",
+        "mensagens": 985,
+        "pct": 0.54
+      },
+      {
+        "janela": "2026-10-18 20:49",
+        "unidade": "min",
+        "mensagens": 985,
+        "pct": 0.54
+      },
+      {
+        "janela": "2026-10-18 21:47",
+        "unidade": "min",
+        "mensagens": 985,
+        "pct": 0.54
+      },
+      {
+        "janela": "2026-10-18 22:10",
+        "unidade": "min",
+        "mensagens": 985,
+        "pct": 0.54
+      },
+      {
+        "janela": "2026-10-18 20:17",
+        "unidade": "min",
+        "mensagens": 984,
+        "pct": 0.54
+      },
+      {
+        "janela": "2026-10-18 20:38",
+        "unidade": "min",
+        "mensagens": 983,
+        "pct": 0.54
+      },
+      {
+        "janela": "2026-10-18 20:28",
+        "unidade": "min",
+        "mensagens": 982,
+        "pct": 0.54
+      },
+      {
+        "janela": "2026-10-18 20:48",
+        "unidade": "min",
+        "mensagens": 982,
+        "pct": 0.54
+      },
+      {
+        "janela": "2026-10-18 21:18",
+        "unidade": "min",
+        "mensagens": 977,
+        "pct": 0.54
+      },
+      {
+        "janela": "2026-10-18 21:30",
+        "unidade": "min",
+        "mensagens": 977,
+        "pct": 0.54
+      },
+      {
+        "janela": "2026-10-18 21:43",
+        "unidade": "min",
+        "mensagens": 977,
+        "pct": 0.54
+      },
+      {
+        "janela": "2026-10-18 21:12",
+        "unidade": "min",
+        "mensagens": 976,
+        "pct": 0.54
+      },
+      {
+        "janela": "2026-10-18 21:49",
+        "unidade": "min",
+        "mensagens": 975,
+        "pct": 0.54
+      },
+      {
+        "janela": "2026-10-18 20:33",
+        "unidade": "min",
+        "mensagens": 973,
+        "pct": 0.54
+      },
+      {
+        "janela": "2026-10-18 20:52",
+        "unidade": "min",
+        "mensagens": 973,
+        "pct": 0.54
+      },
+      {
+        "janela": "2026-10-18 21:16",
+        "unidade": "min",
+        "mensagens": 972,
+        "pct": 0.54
+      },
+      {
+        "janela": "2026-10-18 20:43",
+        "unidade": "min",
+        "mensagens": 967,
+        "pct": 0.53
+      },
+      {
+        "janela": "2026-10-18 21:32",
+        "unidade": "min",
+        "mensagens": 966,
+        "pct": 0.53
+      },
+      {
+        "janela": "2026-10-18 20:36",
+        "unidade": "min",
+        "mensagens": 965,
+        "pct": 0.53
+      },
+      {
+        "janela": "2026-10-18 21:36",
+        "unidade": "min",
+        "mensagens": 964,
+        "pct": 0.53
+      },
+      {
+        "janela": "2026-10-18 20:44",
+        "unidade": "min",
+        "mensagens": 963,
+        "pct": 0.53
+      },
+      {
+        "janela": "2026-10-18 20:51",
+        "unidade": "min",
+        "mensagens": 963,
+        "pct": 0.53
+      },
+      {
+        "janela": "2026-10-18 21:50",
+        "unidade": "min",
+        "mensagens": 960,
+        "pct": 0.53
+      },
+      {
+        "janela": "2026-10-18 21:17",
+        "unidade": "min",
+        "mensagens": 956,
+        "pct": 0.53
+      },
+      {
+        "janela": "2026-10-18 21:59",
+        "unidade": "min",
+        "mensagens": 956,
+        "pct": 0.53
+      },
+      {
+        "janela": "2026-10-18 21:41",
+        "unidade": "min",
+        "mensagens": 954,
+        "pct": 0.53
+      },
+      {
+        "janela": "2026-10-18 21:35",
+        "unidade": "min",
+        "mensagens": 950,
+        "pct": 0.52
+      },
+      {
+        "janela": "2026-10-18 21:37",
+        "unidade": "min",
+        "mensagens": 950,
+        "pct": 0.52
+      },
+      {
+        "janela": "2026-10-18 20:21",
+        "unidade": "min",
+        "mensagens": 949,
+        "pct": 0.52
+      },
+      {
+        "janela": "2026-10-18 20:24",
+        "unidade": "min",
+        "mensagens": 949,
+        "pct": 0.52
+      },
+      {
+        "janela": "2026-10-18 22:04",
+        "unidade": "min",
+        "mensagens": 948,
+        "pct": 0.52
+      },
+      {
+        "janela": "2026-10-18 21:23",
+        "unidade": "min",
+        "mensagens": 947,
+        "pct": 0.52
+      },
+      {
+        "janela": "2026-10-18 21:25",
+        "unidade": "min",
+        "mensagens": 947,
+        "pct": 0.52
+      },
+      {
+        "janela": "2026-10-18 21:26",
+        "unidade": "min",
+        "mensagens": 947,
+        "pct": 0.52
+      },
+      {
+        "janela": "2026-10-18 21:39",
+        "unidade": "min",
+        "mensagens": 946,
+        "pct": 0.52
+      },
+      {
+        "janela": "2026-10-18 22:05",
+        "unidade": "min",
+        "mensagens": 944,
+        "pct": 0.52
+      },
+      {
+        "janela": "2026-10-18 21:48",
+        "unidade": "min",
+        "mensagens": 943,
+        "pct": 0.52
+      },
+      {
+        "janela": "2026-10-18 20:22",
+        "unidade": "min",
+        "mensagens": 942,
+        "pct": 0.52
+      },
+      {
+        "janela": "2026-10-18 20:25",
+        "unidade": "min",
+        "mensagens": 942,
+        "pct": 0.52
+      },
+      {
+        "janela": "2026-10-18 20:20",
+        "unidade": "min",
+        "mensagens": 941,
+        "pct": 0.52
+      },
+      {
+        "janela": "2026-10-18 20:15",
+        "unidade": "min",
+        "mensagens": 940,
+        "pct": 0.52
+      },
+      {
+        "janela": "2026-10-18 20:34",
+        "unidade": "min",
+        "mensagens": 940,
+        "pct": 0.52
+      },
+      {
+        "janela": "2026-10-18 20:26",
+        "unidade": "min",
+        "mensagens": 938,
+        "pct": 0.52
+      },
+      {
+        "janela": "2026-10-18 20:50",
+        "unidade": "min",
+        "mensagens": 938,
+        "pct": 0.52
+      },
+      {
+        "janela": "2026-10-18 22:02",
+        "unidade": "min",
+        "mensagens": 938,
+        "pct": 0.52
+      },
+      {
+        "janela": "2026-10-18 20:16",
+        "unidade": "min",
+        "mensagens": 937,
+        "pct": 0.52
+      },
+      {
+        "janela": "2026-10-18 20:32",
+        "unidade": "min",
+        "mensagens": 937,
+        "pct": 0.52
+      },
+      {
+        "janela": "2026-10-18 20:13",
+        "unidade": "min",
+        "mensagens": 936,
+        "pct": 0.52
+      },
+      {
+        "janela": "2026-10-18 21:22",
+        "unidade": "min",
+        "mensagens": 936,
+        "pct": 0.52
+      },
+      {
+        "janela": "2026-10-18 21:40",
+        "unidade": "min",
+        "mensagens": 933,
+        "pct": 0.51
+      },
+      {
+        "janela": "2026-10-18 21:55",
+        "unidade": "min",
+        "mensagens": 933,
+        "pct": 0.51
+      },
+      {
+        "janela": "2026-10-18 20:18",
+        "unidade": "min",
+        "mensagens": 931,
+        "pct": 0.51
+      },
+      {
+        "janela": "2026-10-18 20:10",
+        "unidade": "min",
+        "mensagens": 930,
+        "pct": 0.51
+      },
+      {
+        "janela": "2026-10-18 21:45",
+        "unidade": "min",
+        "mensagens": 928,
+        "pct": 0.51
+      },
+      {
+        "janela": "2026-10-18 20:31",
+        "unidade": "min",
+        "mensagens": 927,
+        "pct": 0.51
+      },
+      {
+        "janela": "2026-10-18 22:03",
+        "unidade": "min",
+        "mensagens": 927,
+        "pct": 0.51
+      },
+      {
+        "janela": "2026-10-18 20:14",
+        "unidade": "min",
+        "mensagens": 926,
+        "pct": 0.51
+      },
+      {
+        "janela": "2026-10-18 21:27",
+        "unidade": "min",
+        "mensagens": 926,
+        "pct": 0.51
+      },
+      {
+        "janela": "2026-10-18 21:56",
+        "unidade": "min",
+        "mensagens": 922,
+        "pct": 0.51
+      },
+      {
+        "janela": "2026-10-18 22:01",
+        "unidade": "min",
+        "mensagens": 921,
+        "pct": 0.51
+      },
+      {
+        "janela": "2026-10-18 20:09",
+        "unidade": "min",
+        "mensagens": 920,
+        "pct": 0.51
+      },
+      {
+        "janela": "2026-10-18 21:52",
+        "unidade": "min",
+        "mensagens": 913,
+        "pct": 0.5
+      },
+      {
+        "janela": "2026-10-18 21:54",
+        "unidade": "min",
+        "mensagens": 913,
+        "pct": 0.5
+      },
+      {
+        "janela": "2026-10-18 22:00",
+        "unidade": "min",
+        "mensagens": 908,
+        "pct": 0.5
+      },
+      {
+        "janela": "2026-10-18 21:20",
+        "unidade": "min",
+        "mensagens": 903,
+        "pct": 0.5
+      },
+      {
+        "janela": "2026-10-18 21:51",
+        "unidade": "min",
+        "mensagens": 903,
+        "pct": 0.5
+      },
+      {
+        "janela": "2026-10-18 21:21",
+        "unidade": "min",
+        "mensagens": 901,
+        "pct": 0.5
+      },
+      {
+        "janela": "2026-10-18 21:38",
+        "unidade": "min",
+        "mensagens": 900,
+        "pct": 0.5
+      },
+      {
+        "janela": "2026-10-18 20:19",
+        "unidade": "min",
+        "mensagens": 898,
+        "pct": 0.49
+      },
+      {
+        "janela": "2026-10-18 20:07",
+        "unidade": "min",
+        "mensagens": 897,
+        "pct": 0.49
+      },
+      {
+        "janela": "2026-10-18 22:07",
+        "unidade": "min",
+        "mensagens": 896,
+        "pct": 0.49
+      },
+      {
+        "janela": "2026-10-18 21:19",
+        "unidade": "min",
+        "mensagens": 894,
+        "pct": 0.49
+      },
+      {
+        "janela": "2026-10-18 21:24",
+        "unidade": "min",
+        "mensagens": 893,
+        "pct": 0.49
+      },
+      {
+        "janela": "2026-10-18 20:12",
+        "unidade": "min",
+        "mensagens": 892,
+        "pct": 0.49
+      },
+      {
+        "janela": "2026-10-18 20:23",
+        "unidade": "min",
+        "mensagens": 891,
+        "pct": 0.49
+      },
+      {
+        "janela": "2026-10-18 20:11",
+        "unidade": "min",
+        "mensagens": 889,
+        "pct": 0.49
+      },
+      {
+        "janela": "2026-10-18 20:04",
+        "unidade": "min",
+        "mensagens": 885,
+        "pct": 0.49
+      },
+      {
+        "janela": "2026-10-18 20:06",
+        "unidade": "min",
+        "mensagens": 869,
+        "pct": 0.48
+      },
+      {
+        "janela": "2026-10-18 20:08",
+        "unidade": "min",
+        "mensagens": 867,
+        "pct": 0.48
+      },
+      {
+        "janela": "2026-10-18 21:58",
+        "unidade": "min",
+        "mensagens": 865,
+        "pct": 0.48
+      },
+      {
+        "janela": "2026-10-18 20:03",
+        "unidade": "min",
+        "mensagens": 862,
+        "pct": 0.47
+      },
+      {
+        "janela": "2026-10-18 20:05",
+        "unidade": "min",
+        "mensagens": 858,
+        "pct": 0.47
+      },
+      {
+        "janela": "2026-10-18 20:00",
+        "unidade": "min",
+        "mensagens": 857,
+        "pct": 0.47
+      },
+      {
+        "janela": "2026-10-18 20:01",
+        "unidade": "min",
+        "mensagens": 855,
+        "pct": 0.47
+      },
+      {
+        "janela": "2026-10-18 21:57",
+        "unidade": "min",
+        "mensagens": 829,
+        "pct": 0.46
+      },
+      {
+        "janela": "2026-10-18 19:57",
+        "unidade": "min",
+        "mensagens": 827,
+        "pct": 0.46
+      },
+      {
+        "janela": "2026-10-18 19:59",
+        "unidade": "min",
+        "mensagens": 818,
+        "pct": 0.45
+      },
+      {
+        "janela": "2026-10-18 20:02",
+        "unidade": "min",
+        "mensagens": 812,
+        "pct": 0.45
+      },
+      {
+        "janela": "2026-10-18 19:56",
+        "unidade": "min",
+        "mensagens": 800,
+        "pct": 0.44
+      },
+      {
+        "janela": "2026-10-18 19:55",
+        "unidade": "min",
+        "mensagens": 798,
+        "pct": 0.44
+      },
+      {
+        "janela": "2026-10-18 19:58",
+        "unidade": "min",
+        "mensagens": 784,
+        "pct": 0.43
+      },
+      {
+        "janela": "2026-10-18 19:52",
+        "unidade": "min",
+        "mensagens": 733,
+        "pct": 0.4
+      },
+      {
+        "janela": "2026-10-18 19:51",
+        "unidade": "min",
+        "mensagens": 729,
+        "pct": 0.4
+      },
+      {
+        "janela": "2026-10-18 19:54",
+        "unidade": "min",
+        "mensagens": 727,
+        "pct": 0.4
+      },
+      {
+        "janela": "2026-10-18 19:53",
+        "unidade": "min",
+        "mensagens": 718,
+        "pct": 0.4
+      },
+      {
+        "janela": "2026-10-18 19:50",
+        "unidade": "min",
+        "mensagens": 715,
+        "pct": 0.39
+      },
+      {
+        "janela": "2026-10-18 19:49",
+        "unidade": "min",
+        "mensagens": 706,
+        "pct": 0.39
+      },
+      {
+        "janela": "2026-10-18 19:48",
+        "unidade": "min",
+        "mensagens": 699,
+        "pct": 0.38
+      },
+      {
+        "janela": "2026-10-18 19:46",
+        "unidade": "min",
+        "mensagens": 694,
+        "pct": 0.38
+      },
+      {
+        "janela": "2026-10-18 19:47",
+        "unidade": "min",
+        "mensagens": 684,
+        "pct": 0.38
+      },
+      {
+        "janela": "2026-10-18 19:45",
+        "unidade": "min",
+        "mensagens": 683,
+        "pct": 0.38
+      },
+      {
+        "janela": "2026-10-18 19:42",
+        "unidade": "min",
+        "mensagens": 682,
+        "pct": 0.38
+      },
+      {
+        "janela": "2026-10-18 19:39",
+        "unidade": "min",
+        "mensagens": 664,
+        "pct": 0.37
+      },
+      {
+        "janela": "2026-10-18 19:44",
+        "unidade": "min",
+        "mensagens": 662,
+        "pct": 0.36
+      },
+      {
+        "janela": "2026-10-18 19:41",
+        "unidade": "min",
+        "mensagens": 646,
+        "pct": 0.36
+      },
+      {
+        "janela": "2026-10-18 19:40",
+        "unidade": "min",
+        "mensagens": 643,
+        "pct": 0.35
+      },
+      {
+        "janela": "2026-10-18 19:43",
+        "unidade": "min",
+        "mensagens": 613,
+        "pct": 0.34
+      },
+      {
+        "janela": "2026-10-18 19:38",
+        "unidade": "min",
+        "mensagens": 575,
+        "pct": 0.32
+      },
+      {
+        "janela": "2026-10-18 19:32",
+        "unidade": "min",
+        "mensagens": 558,
+        "pct": 0.31
+      },
+      {
+        "janela": "2026-10-18 19:37",
+        "unidade": "min",
+        "mensagens": 551,
+        "pct": 0.3
+      },
+      {
+        "janela": "2026-10-18 19:36",
+        "unidade": "min",
+        "mensagens": 541,
+        "pct": 0.3
+      },
+      {
+        "janela": "2026-10-18 19:31",
+        "unidade": "min",
+        "mensagens": 540,
+        "pct": 0.3
+      },
+      {
+        "janela": "2026-10-18 19:30",
+        "unidade": "min",
+        "mensagens": 534,
+        "pct": 0.29
+      },
+      {
+        "janela": "2026-10-18 19:29",
+        "unidade": "min",
+        "mensagens": 532,
+        "pct": 0.29
+      },
+      {
+        "janela": "2026-10-18 19:33",
+        "unidade": "min",
+        "mensagens": 519,
+        "pct": 0.29
+      },
+      {
+        "janela": "2026-10-18 19:35",
+        "unidade": "min",
+        "mensagens": 518,
+        "pct": 0.29
+      },
+      {
+        "janela": "2026-10-18 19:27",
+        "unidade": "min",
+        "mensagens": 512,
+        "pct": 0.28
+      },
+      {
+        "janela": "2026-10-18 19:28",
+        "unidade": "min",
+        "mensagens": 503,
+        "pct": 0.28
+      },
+      {
+        "janela": "2026-10-18 19:34",
+        "unidade": "min",
+        "mensagens": 490,
+        "pct": 0.27
+      },
+      {
+        "janela": "2026-10-18 19:26",
+        "unidade": "min",
+        "mensagens": 390,
+        "pct": 0.21
+      },
+      {
+        "janela": "2026-10-20 08:06",
+        "unidade": "min",
+        "mensagens": 384,
+        "pct": 0.21
+      },
+      {
+        "janela": "2026-10-18 19:22",
+        "unidade": "min",
+        "mensagens": 376,
+        "pct": 0.21
+      },
+      {
+        "janela": "2026-10-18 19:23",
+        "unidade": "min",
+        "mensagens": 366,
+        "pct": 0.2
+      },
+      {
+        "janela": "2026-10-18 19:24",
+        "unidade": "min",
+        "mensagens": 364,
+        "pct": 0.2
+      },
+      {
+        "janela": "2026-10-18 19:20",
+        "unidade": "min",
+        "mensagens": 361,
+        "pct": 0.2
+      },
+      {
+        "janela": "2026-10-18 19:25",
+        "unidade": "min",
+        "mensagens": 361,
+        "pct": 0.2
+      },
+      {
+        "janela": "2026-10-18 19:16",
+        "unidade": "min",
+        "mensagens": 348,
+        "pct": 0.19
+      },
+      {
+        "janela": "2026-10-18 19:21",
+        "unidade": "min",
+        "mensagens": 342,
+        "pct": 0.19
+      },
+      {
+        "janela": "2026-10-18 19:18",
+        "unidade": "min",
+        "mensagens": 339,
+        "pct": 0.19
+      },
+      {
+        "janela": "2026-10-18 19:19",
+        "unidade": "min",
+        "mensagens": 335,
+        "pct": 0.18
+      },
+      {
+        "janela": "2026-10-18 19:15",
+        "unidade": "min",
+        "mensagens": 332,
+        "pct": 0.18
+      },
+      {
+        "janela": "2026-10-18 19:17",
+        "unidade": "min",
+        "mensagens": 329,
+        "pct": 0.18
+      },
+      {
+        "janela": "2026-10-18 19:11",
+        "unidade": "min",
+        "mensagens": 304,
+        "pct": 0.17
+      },
+      {
+        "janela": "2026-10-18 19:13",
+        "unidade": "min",
+        "mensagens": 287,
+        "pct": 0.16
+      },
+      {
+        "janela": "2026-10-18 19:14",
+        "unidade": "min",
+        "mensagens": 287,
+        "pct": 0.16
+      },
+      {
+        "janela": "2026-10-18 19:09",
+        "unidade": "min",
+        "mensagens": 284,
+        "pct": 0.16
+      },
+      {
+        "janela": "2026-10-18 19:12",
+        "unidade": "min",
+        "mensagens": 279,
+        "pct": 0.15
+      },
+      {
+        "janela": "2026-10-18 22:12",
+        "unidade": "min",
+        "mensagens": 274,
+        "pct": 0.15
+      },
+      {
+        "janela": "2026-10-18 19:08",
+        "unidade": "min",
+        "mensagens": 267,
+        "pct": 0.15
+      },
+      {
+        "janela": "2026-10-18 19:10",
+        "unidade": "min",
+        "mensagens": 258,
+        "pct": 0.14
+      },
+      {
+        "janela": "2026-10-18 19:07",
+        "unidade": "min",
+        "mensagens": 242,
+        "pct": 0.13
+      },
+      {
+        "janela": "2026-10-18 19:04",
+        "unidade": "min",
+        "mensagens": 205,
+        "pct": 0.11
+      },
+      {
+        "janela": "2026-10-18 19:00",
+        "unidade": "min",
+        "mensagens": 202,
+        "pct": 0.11
+      },
+      {
+        "janela": "2026-10-18 19:05",
+        "unidade": "min",
+        "mensagens": 199,
+        "pct": 0.11
+      },
+      {
+        "janela": "2026-10-18 18:54",
+        "unidade": "min",
+        "mensagens": 198,
+        "pct": 0.11
+      },
+      {
+        "janela": "2026-10-18 19:06",
+        "unidade": "min",
+        "mensagens": 196,
+        "pct": 0.11
+      },
+      {
+        "janela": "2026-10-18 18:59",
+        "unidade": "min",
+        "mensagens": 194,
+        "pct": 0.11
+      },
+      {
+        "janela": "2026-10-18 18:50",
+        "unidade": "min",
+        "mensagens": 193,
+        "pct": 0.11
+      },
+      {
+        "janela": "2026-10-18 19:01",
+        "unidade": "min",
+        "mensagens": 193,
+        "pct": 0.11
+      },
+      {
+        "janela": "2026-10-18 18:56",
+        "unidade": "min",
+        "mensagens": 188,
+        "pct": 0.1
+      },
+      {
+        "janela": "2026-10-18 19:02",
+        "unidade": "min",
+        "mensagens": 184,
+        "pct": 0.1
+      },
+      {
+        "janela": "2026-10-18 19:03",
+        "unidade": "min",
+        "mensagens": 184,
+        "pct": 0.1
+      },
+      {
+        "janela": "2026-10-24 08:06",
+        "unidade": "min",
+        "mensagens": 180,
+        "pct": 0.1
+      },
+      {
+        "janela": "2026-10-18 18:52",
+        "unidade": "min",
+        "mensagens": 180,
+        "pct": 0.1
+      },
+      {
+        "janela": "2026-10-18 18:57",
+        "unidade": "min",
+        "mensagens": 179,
+        "pct": 0.1
+      },
+      {
+        "janela": "2026-10-18 18:51",
+        "unidade": "min",
+        "mensagens": 177,
+        "pct": 0.1
+      },
+      {
+        "janela": "2026-10-18 18:53",
+        "unidade": "min",
+        "mensagens": 177,
+        "pct": 0.1
+      },
+      {
+        "janela": "2026-10-18 18:55",
+        "unidade": "min",
+        "mensagens": 177,
+        "pct": 0.1
+      },
+      {
+        "janela": "2026-10-18 18:58",
+        "unidade": "min",
+        "mensagens": 172,
+        "pct": 0.09
+      },
+      {
+        "janela": "2026-10-18 18:49",
+        "unidade": "min",
+        "mensagens": 161,
+        "pct": 0.09
+      },
+      {
+        "janela": "2026-10-18 18:48",
+        "unidade": "min",
+        "mensagens": 158,
+        "pct": 0.09
+      },
+      {
+        "janela": "2026-10-18 18:40",
+        "unidade": "min",
+        "mensagens": 153,
+        "pct": 0.08
+      },
+      {
+        "janela": "2026-10-18 18:44",
+        "unidade": "min",
+        "mensagens": 153,
+        "pct": 0.08
+      },
+      {
+        "janela": "2026-10-18 18:47",
+        "unidade": "min",
+        "mensagens": 153,
+        "pct": 0.08
+      },
+      {
+        "janela": "2026-10-18 18:46",
+        "unidade": "min",
+        "mensagens": 149,
+        "pct": 0.08
+      },
+      {
+        "janela": "2026-10-18 18:42",
+        "unidade": "min",
+        "mensagens": 143,
+        "pct": 0.08
+      },
+      {
+        "janela": "2026-10-18 18:45",
+        "unidade": "min",
+        "mensagens": 138,
+        "pct": 0.08
+      },
+      {
+        "janela": "2026-10-18 18:41",
+        "unidade": "min",
+        "mensagens": 137,
+        "pct": 0.08
+      },
+      {
+        "janela": "2026-10-18 18:43",
+        "unidade": "min",
+        "mensagens": 136,
+        "pct": 0.07
+      },
+      {
+        "janela": "2026-10-18 18:38",
+        "unidade": "min",
+        "mensagens": 133,
+        "pct": 0.07
+      },
+      {
+        "janela": "2026-10-18 18:36",
+        "unidade": "min",
+        "mensagens": 130,
+        "pct": 0.07
+      },
+      {
+        "janela": "2026-10-18 18:37",
+        "unidade": "min",
+        "mensagens": 130,
+        "pct": 0.07
+      },
+      {
+        "janela": "2026-10-18 18:39",
+        "unidade": "min",
+        "mensagens": 130,
+        "pct": 0.07
+      },
+      {
+        "janela": "2026-10-18 18:34",
+        "unidade": "min",
+        "mensagens": 121,
+        "pct": 0.07
+      },
+      {
+        "janela": "2026-10-18 18:33",
+        "unidade": "min",
+        "mensagens": 119,
+        "pct": 0.07
+      },
+      {
+        "janela": "2026-10-18 18:15",
+        "unidade": "min",
+        "mensagens": 116,
+        "pct": 0.06
+      },
+      {
+        "janela": "2026-10-18 18:35",
+        "unidade": "min",
+        "mensagens": 115,
+        "pct": 0.06
+      },
+      {
+        "janela": "2026-10-18 18:30",
+        "unidade": "min",
+        "mensagens": 111,
+        "pct": 0.06
+      },
+      {
+        "janela": "2026-10-18 18:24",
+        "unidade": "min",
+        "mensagens": 109,
+        "pct": 0.06
+      },
+      {
+        "janela": "2026-10-18 18:32",
+        "unidade": "min",
+        "mensagens": 109,
+        "pct": 0.06
+      },
+      {
+        "janela": "2026-10-18 18:27",
+        "unidade": "min",
+        "mensagens": 108,
+        "pct": 0.06
+      },
+      {
+        "janela": "2026-10-18 18:28",
+        "unidade": "min",
+        "mensagens": 107,
+        "pct": 0.06
+      },
+      {
+        "janela": "2026-10-18 18:23",
+        "unidade": "min",
+        "mensagens": 105,
+        "pct": 0.06
+      },
+      {
+        "janela": "2026-10-18 18:25",
+        "unidade": "min",
+        "mensagens": 101,
+        "pct": 0.06
+      },
+      {
+        "janela": "2026-10-18 18:22",
+        "unidade": "min",
+        "mensagens": 99,
+        "pct": 0.05
+      },
+      {
+        "janela": "2026-10-18 18:29",
+        "unidade": "min",
+        "mensagens": 99,
+        "pct": 0.05
+      },
+      {
+        "janela": "2026-10-18 18:31",
+        "unidade": "min",
+        "mensagens": 99,
+        "pct": 0.05
+      },
+      {
+        "janela": "2026-10-18 18:26",
+        "unidade": "min",
+        "mensagens": 98,
+        "pct": 0.05
+      },
+      {
+        "janela": "2026-10-18 18:12",
+        "unidade": "min",
+        "mensagens": 97,
+        "pct": 0.05
+      },
+      {
+        "janela": "2026-10-18 18:13",
+        "unidade": "min",
+        "mensagens": 96,
+        "pct": 0.05
+      },
+      {
+        "janela": "2026-10-18 18:11",
+        "unidade": "min",
+        "mensagens": 94,
+        "pct": 0.05
+      },
+      {
+        "janela": "2026-10-18 18:14",
+        "unidade": "min",
+        "mensagens": 93,
+        "pct": 0.05
+      },
+      {
+        "janela": "2026-10-18 18:16",
+        "unidade": "min",
+        "mensagens": 91,
+        "pct": 0.05
+      },
+      {
+        "janela": "2026-10-18 18:18",
+        "unidade": "min",
+        "mensagens": 90,
+        "pct": 0.05
+      },
+      {
+        "janela": "2026-10-18 18:20",
+        "unidade": "min",
+        "mensagens": 87,
+        "pct": 0.05
+      },
+      {
+        "janela": "2026-10-18 18:06",
+        "unidade": "min",
+        "mensagens": 84,
+        "pct": 0.05
+      },
+      {
+        "janela": "2026-10-18 18:17",
+        "unidade": "min",
+        "mensagens": 84,
+        "pct": 0.05
+      },
+      {
+        "janela": "2026-10-18 18:19",
+        "unidade": "min",
+        "mensagens": 84,
+        "pct": 0.05
+      },
+      {
+        "janela": "2026-10-18 18:21",
+        "unidade": "min",
+        "mensagens": 84,
+        "pct": 0.05
+      },
+      {
+        "janela": "2026-10-18 18:10",
+        "unidade": "min",
+        "mensagens": 81,
+        "pct": 0.04
+      },
+      {
+        "janela": "2026-10-18 18:08",
+        "unidade": "min",
+        "mensagens": 80,
+        "pct": 0.04
+      },
+      {
+        "janela": "2026-10-18 18:07",
+        "unidade": "min",
+        "mensagens": 78,
+        "pct": 0.04
+      },
+      {
+        "janela": "2026-10-18 18:09",
+        "unidade": "min",
+        "mensagens": 71,
+        "pct": 0.04
+      },
+      {
+        "janela": "2026-10-18 17:29",
+        "unidade": "min",
+        "mensagens": 69,
+        "pct": 0.04
+      },
+      {
+        "janela": "2026-10-18 18:05",
+        "unidade": "min",
+        "mensagens": 67,
+        "pct": 0.04
+      },
+      {
+        "janela": "2026-10-18 17:31",
+        "unidade": "min",
+        "mensagens": 65,
+        "pct": 0.04
+      },
+      {
+        "janela": "2026-10-18 17:49",
+        "unidade": "min",
+        "mensagens": 64,
+        "pct": 0.04
+      },
+      {
+        "janela": "2026-10-18 18:04",
+        "unidade": "min",
+        "mensagens": 64,
+        "pct": 0.04
+      },
+      {
+        "janela": "2026-10-18 18:02",
+        "unidade": "min",
+        "mensagens": 63,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-21 08:06",
+        "unidade": "min",
+        "mensagens": 61,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:35",
+        "unidade": "min",
+        "mensagens": 60,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:54",
+        "unidade": "min",
+        "mensagens": 60,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:55",
+        "unidade": "min",
+        "mensagens": 58,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:30",
+        "unidade": "min",
+        "mensagens": 57,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 18:03",
+        "unidade": "min",
+        "mensagens": 57,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:24",
+        "unidade": "min",
+        "mensagens": 56,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:47",
+        "unidade": "min",
+        "mensagens": 56,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:23",
+        "unidade": "min",
+        "mensagens": 54,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:28",
+        "unidade": "min",
+        "mensagens": 54,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:45",
+        "unidade": "min",
+        "mensagens": 54,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:43",
+        "unidade": "min",
+        "mensagens": 53,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 18:00",
+        "unidade": "min",
+        "mensagens": 53,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:36",
+        "unidade": "min",
+        "mensagens": 52,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:44",
+        "unidade": "min",
+        "mensagens": 52,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:50",
+        "unidade": "min",
+        "mensagens": 52,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:53",
+        "unidade": "min",
+        "mensagens": 52,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 18:01",
+        "unidade": "min",
+        "mensagens": 52,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:26",
+        "unidade": "min",
+        "mensagens": 51,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:10",
+        "unidade": "min",
+        "mensagens": 50,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:34",
+        "unidade": "min",
+        "mensagens": 50,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:41",
+        "unidade": "min",
+        "mensagens": 50,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:51",
+        "unidade": "min",
+        "mensagens": 50,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 16:24",
+        "unidade": "min",
+        "mensagens": 49,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 16:46",
+        "unidade": "min",
+        "mensagens": 49,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:25",
+        "unidade": "min",
+        "mensagens": 49,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:27",
+        "unidade": "min",
+        "mensagens": 49,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:33",
+        "unidade": "min",
+        "mensagens": 49,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:39",
+        "unidade": "min",
+        "mensagens": 49,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:59",
+        "unidade": "min",
+        "mensagens": 49,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:19",
+        "unidade": "min",
+        "mensagens": 48,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:38",
+        "unidade": "min",
+        "mensagens": 48,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:48",
+        "unidade": "min",
+        "mensagens": 48,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 16:42",
+        "unidade": "min",
+        "mensagens": 47,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:37",
+        "unidade": "min",
+        "mensagens": 47,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:58",
+        "unidade": "min",
+        "mensagens": 47,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:17",
+        "unidade": "min",
+        "mensagens": 46,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:40",
+        "unidade": "min",
+        "mensagens": 46,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:56",
+        "unidade": "min",
+        "mensagens": 46,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 17:57",
+        "unidade": "min",
+        "mensagens": 46,
+        "pct": 0.03
+      },
+      {
+        "janela": "2026-10-18 16:55",
+        "unidade": "min",
+        "mensagens": 45,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 17:04",
+        "unidade": "min",
+        "mensagens": 45,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 17:08",
+        "unidade": "min",
+        "mensagens": 45,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 17:22",
+        "unidade": "min",
+        "mensagens": 44,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 17:32",
+        "unidade": "min",
+        "mensagens": 44,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:38",
+        "unidade": "min",
+        "mensagens": 43,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 17:15",
+        "unidade": "min",
+        "mensagens": 43,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:54",
+        "unidade": "min",
+        "mensagens": 42,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 17:09",
+        "unidade": "min",
+        "mensagens": 42,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 17:12",
+        "unidade": "min",
+        "mensagens": 42,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 17:18",
+        "unidade": "min",
+        "mensagens": 42,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 17:42",
+        "unidade": "min",
+        "mensagens": 42,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 17:52",
+        "unidade": "min",
+        "mensagens": 42,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:56",
+        "unidade": "min",
+        "mensagens": 41,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:57",
+        "unidade": "min",
+        "mensagens": 41,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 17:21",
+        "unidade": "min",
+        "mensagens": 41,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 17:46",
+        "unidade": "min",
+        "mensagens": 41,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-23 08:06",
+        "unidade": "min",
+        "mensagens": 40,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:44",
+        "unidade": "min",
+        "mensagens": 40,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 17:02",
+        "unidade": "min",
+        "mensagens": 40,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 17:11",
+        "unidade": "min",
+        "mensagens": 40,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 17:14",
+        "unidade": "min",
+        "mensagens": 40,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 17:16",
+        "unidade": "min",
+        "mensagens": 40,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:17",
+        "unidade": "min",
+        "mensagens": 39,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:35",
+        "unidade": "min",
+        "mensagens": 39,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 17:07",
+        "unidade": "min",
+        "mensagens": 39,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:37",
+        "unidade": "min",
+        "mensagens": 38,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:41",
+        "unidade": "min",
+        "mensagens": 38,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 17:03",
+        "unidade": "min",
+        "mensagens": 38,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 17:06",
+        "unidade": "min",
+        "mensagens": 38,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 17:13",
+        "unidade": "min",
+        "mensagens": 38,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:25",
+        "unidade": "min",
+        "mensagens": 37,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:34",
+        "unidade": "min",
+        "mensagens": 37,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:43",
+        "unidade": "min",
+        "mensagens": 37,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:53",
+        "unidade": "min",
+        "mensagens": 37,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 17:05",
+        "unidade": "min",
+        "mensagens": 37,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:00",
+        "unidade": "min",
+        "mensagens": 36,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:51",
+        "unidade": "min",
+        "mensagens": 36,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:47",
+        "unidade": "min",
+        "mensagens": 35,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:49",
+        "unidade": "min",
+        "mensagens": 35,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:23",
+        "unidade": "min",
+        "mensagens": 34,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:40",
+        "unidade": "min",
+        "mensagens": 34,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:52",
+        "unidade": "min",
+        "mensagens": 34,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:59",
+        "unidade": "min",
+        "mensagens": 34,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:30",
+        "unidade": "min",
+        "mensagens": 33,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:31",
+        "unidade": "min",
+        "mensagens": 33,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:32",
+        "unidade": "min",
+        "mensagens": 33,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:50",
+        "unidade": "min",
+        "mensagens": 33,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:58",
+        "unidade": "min",
+        "mensagens": 33,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 17:20",
+        "unidade": "min",
+        "mensagens": 33,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:16",
+        "unidade": "min",
+        "mensagens": 32,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:19",
+        "unidade": "min",
+        "mensagens": 32,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:28",
+        "unidade": "min",
+        "mensagens": 32,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 17:00",
+        "unidade": "min",
+        "mensagens": 32,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:13",
+        "unidade": "min",
+        "mensagens": 31,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:14",
+        "unidade": "min",
+        "mensagens": 31,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:15",
+        "unidade": "min",
+        "mensagens": 31,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:18",
+        "unidade": "min",
+        "mensagens": 31,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 17:01",
+        "unidade": "min",
+        "mensagens": 31,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:05",
+        "unidade": "min",
+        "mensagens": 30,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:06",
+        "unidade": "min",
+        "mensagens": 30,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:26",
+        "unidade": "min",
+        "mensagens": 30,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:33",
+        "unidade": "min",
+        "mensagens": 30,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:45",
+        "unidade": "min",
+        "mensagens": 30,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:48",
+        "unidade": "min",
+        "mensagens": 30,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:29",
+        "unidade": "min",
+        "mensagens": 29,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:01",
+        "unidade": "min",
+        "mensagens": 28,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:39",
+        "unidade": "min",
+        "mensagens": 28,
+        "pct": 0.02
+      },
+      {
+        "janela": "2026-10-18 16:07",
+        "unidade": "min",
+        "mensagens": 27,
+        "pct": 0.01
+      },
+      {
+        "janela": "2026-10-18 16:22",
+        "unidade": "min",
+        "mensagens": 27,
+        "pct": 0.01
+      },
+      {
+        "janela": "2026-10-18 16:36",
+        "unidade": "min",
+        "mensagens": 27,
+        "pct": 0.01
+      },
+      {
+        "janela": "2026-10-22 08:06",
+        "unidade": "min",
+        "mensagens": 26,
+        "pct": 0.01
+      },
+      {
+        "janela": "2026-10-18 16:27",
+        "unidade": "min",
+        "mensagens": 25,
+        "pct": 0.01
+      },
+      {
+        "janela": "2026-10-18 16:03",
+        "unidade": "min",
+        "mensagens": 22,
+        "pct": 0.01
+      },
+      {
+        "janela": "2026-10-18 16:09",
+        "unidade": "min",
+        "mensagens": 22,
+        "pct": 0.01
+      },
+      {
+        "janela": "2026-10-18 16:10",
+        "unidade": "min",
+        "mensagens": 22,
+        "pct": 0.01
+      },
+      {
+        "janela": "2026-10-18 16:21",
+        "unidade": "min",
+        "mensagens": 21,
+        "pct": 0.01
+      },
+      {
+        "janela": "2026-10-18 16:02",
+        "unidade": "min",
+        "mensagens": 20,
+        "pct": 0.01
+      },
+      {
+        "janela": "2026-10-18 16:20",
+        "unidade": "min",
+        "mensagens": 20,
+        "pct": 0.01
+      },
+      {
+        "janela": "2026-10-18 16:04",
+        "unidade": "min",
+        "mensagens": 19,
+        "pct": 0.01
+      },
+      {
+        "janela": "2026-10-18 16:08",
+        "unidade": "min",
+        "mensagens": 19,
+        "pct": 0.01
+      },
+      {
+        "janela": "2026-10-18 16:11",
+        "unidade": "min",
+        "mensagens": 19,
+        "pct": 0.01
+      },
+      {
+        "janela": "2026-10-18 16:12",
+        "unidade": "min",
+        "mensagens": 18,
+        "pct": 0.01
+      },
+      {
+        "janela": "2026-10-18 15:58",
+        "unidade": "min",
+        "mensagens": 10,
+        "pct": 0.01
+      },
+      {
+        "janela": "2026-10-26 08:06",
+        "unidade": "min",
+        "mensagens": 9,
+        "pct": 0.0
+      },
+      {
+        "janela": "2026-10-18 15:55",
+        "unidade": "min",
+        "mensagens": 8,
+        "pct": 0.0
+      },
+      {
+        "janela": "2026-10-25 08:06",
+        "unidade": "min",
+        "mensagens": 7,
+        "pct": 0.0
+      },
+      {
+        "janela": "2026-10-18 15:56",
+        "unidade": "min",
+        "mensagens": 7,
+        "pct": 0.0
+      },
+      {
+        "janela": "2026-10-18 15:57",
+        "unidade": "min",
+        "mensagens": 6,
+        "pct": 0.0
+      },
+      {
+        "janela": "2026-10-18 15:59",
+        "unidade": "min",
+        "mensagens": 6,
+        "pct": 0.0
+      },
+      {
+        "janela": "2026-10-28 08:06",
+        "unidade": "min",
+        "mensagens": 3,
+        "pct": 0.0
+      },
+      {
+        "janela": "2026-10-27 08:06",
+        "unidade": "min",
+        "mensagens": 2,
+        "pct": 0.0
+      },
+      {
+        "janela": "2026-10-28 23:36",
+        "unidade": "min",
+        "mensagens": 2,
+        "pct": 0.0
+      },
+      {
+        "janela": "2026-10-29 19:26",
+        "unidade": "min",
+        "mensagens": 1,
+        "pct": 0.0
+      },
+      {
+        "janela": "2026-10-29 12:36",
+        "unidade": "min",
+        "mensagens": 1,
+        "pct": 0.0
+      },
+      {
+        "janela": "2026-10-18 15:54",
+        "unidade": "min",
+        "mensagens": 1,
+        "pct": 0.0
+      },
+      {
+        "janela": "2026-10-18 22:15",
+        "unidade": "min",
+        "mensagens": 1,
+        "pct": 0.0
+      },
+      {
+        "janela": "2026-10-18 22:13",
+        "unidade": "min",
+        "mensagens": 1,
+        "pct": 0.0
+      }
+    ],
+    "periodo": {
+      "inicio": "2026-10-18 15:54:50",
+      "fim": "2026-10-29 19:26:30",
+      "duracao_minutos": 16051
+    },
+    "aviso": null,
+    "mensagens_fora_do_zscore": 12733
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.405,
+      "media_shannon_palavra": 2.028,
+      "media_herdans_c": 0.978,
+      "sinteticos_estimados": 6226,
+      "organicos_estimados": 102086
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 135277,
+    "textos_unicos": 93133,
+    "pares_jaccard_confirmados": 55948,
+    "grupos_near_dup": 3736,
+    "total_scripts_confirmados": 2055,
+    "total_scripts_suspeitos": 3139,
+    "total_ruido_filtrado": 6,
+    "total_exact_scripts": 916,
+    "scripts_coordenados_multi_autor": [
+      {
+        "texto_amostra": "Bora Lula",
+        "ocorrencias": 4799,
+        "autores_distintos": 4170,
+        "razao_autores": 0.869,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 222
+      },
+      {
+        "texto_amostra": "#lulavaivencer",
+        "ocorrencias": 3259,
+        "autores_distintos": 2027,
+        "razao_autores": 0.622,
+        "categoria": "SCRIPT_COORDENADO",
+        "variacoes_distintas": 27
+      },
+      {
+        "texto_amostra": "Flávio Bolsonaro 22",
+        "ocorrencias": 1839,
+        "autores_distintos": 1256,
+        "razao_autores": 0.683,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 239
+      },
+      {
+        "texto_amostra": "#ExplicaOCasoAnaElisaFlavio",
+        "ocorrencias": 1389,
+        "autores_distintos": 1124,
+        "razao_autores": 0.809,
+        "categoria": "SCRIPT_COORDENADO",
+        "variacoes_distintas": 40
+      },
+      {
+        "texto_amostra": "Flávio 22 🇧🇷✅",
+        "ocorrencias": 1313,
+        "autores_distintos": 1036,
+        "razao_autores": 0.789,
+        "categoria": "SCRIPT_COORDENADO",
+        "variacoes_distintas": 30
+      },
+      {
+        "texto_amostra": "#ExplicaAMansaoFlavio",
+        "ocorrencias": 1309,
+        "autores_distintos": 986,
+        "razao_autores": 0.753,
+        "categoria": "SCRIPT_COORDENADO",
+        "variacoes_distintas": 18
+      },
+      {
+        "texto_amostra": "#ProsperidadeSoComLula",
+        "ocorrencias": 1005,
+        "autores_distintos": 780,
+        "razao_autores": 0.776,
+        "categoria": "SCRIPT_COORDENADO",
+        "variacoes_distintas": 19
+      },
+      {
+        "texto_amostra": "@abreosigiloflavio",
+        "ocorrencias": 947,
+        "autores_distintos": 761,
+        "razao_autores": 0.804,
+        "categoria": "SCRIPT_COORDENADO",
+        "variacoes_distintas": 9
+      },
+      {
+        "texto_amostra": "Flávio Bolsonaro22 presidente 🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷",
+        "ocorrencias": 960,
+        "autores_distintos": 724,
+        "razao_autores": 0.754,
+        "categoria": "SCRIPT_COORDENADO",
+        "variacoes_distintas": 373
+      },
+      {
+        "texto_amostra": "13 13 13 bora Lula 13 13 13",
+        "ocorrencias": 920,
+        "autores_distintos": 719,
+        "razao_autores": 0.782,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 172
+      },
+      {
+        "texto_amostra": "E lula presidente ❤",
+        "ocorrencias": 786,
+        "autores_distintos": 665,
+        "razao_autores": 0.846,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 183
+      },
+      {
+        "texto_amostra": "Lula vai vencer",
+        "ocorrencias": 627,
+        "autores_distintos": 467,
+        "razao_autores": 0.745,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 41
+      },
+      {
+        "texto_amostra": "Flavio 22",
+        "ocorrencias": 545,
+        "autores_distintos": 460,
+        "razao_autores": 0.844,
+        "categoria": "SCRIPT_COORDENADO",
+        "variacoes_distintas": 28
+      },
+      {
+        "texto_amostra": "#BoraLula!",
+        "ocorrencias": 555,
+        "autores_distintos": 439,
+        "razao_autores": 0.791,
+        "categoria": "SCRIPT_COORDENADO",
+        "variacoes_distintas": 31
+      },
+      {
+        "texto_amostra": "#LulaDandoShowNaBand",
+        "ocorrencias": 525,
+        "autores_distintos": 424,
+        "razao_autores": 0.808,
+        "categoria": "SCRIPT_COORDENADO",
+        "variacoes_distintas": 11
+      },
+      {
+        "texto_amostra": "#RespondeOLulaFlavio",
+        "ocorrencias": 447,
+        "autores_distintos": 376,
+        "razao_autores": 0.841,
+        "categoria": "SCRIPT_COORDENADO",
+        "variacoes_distintas": 7
+      },
+      {
+        "texto_amostra": "Bolsonaro 22🇧🇷",
+        "ocorrencias": 434,
+        "autores_distintos": 367,
+        "razao_autores": 0.846,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 60
+      },
+      {
+        "texto_amostra": "Lulaaaaa 🎉🎉🎉 ❤❤❤❤❤",
+        "ocorrencias": 384,
+        "autores_distintos": 354,
+        "razao_autores": 0.922,
+        "categoria": "SCRIPT_COORDENADO",
+        "variacoes_distintas": 43
+      },
+      {
+        "texto_amostra": "2 mentirosos",
+        "ocorrencias": 338,
+        "autores_distintos": 336,
+        "razao_autores": 0.994,
+        "categoria": "SCRIPT_COORDENADO",
+        "variacoes_distintas": 21
+      },
+      {
+        "texto_amostra": "FLÁVIO MENTIROSO",
+        "ocorrencias": 352,
+        "autores_distintos": 332,
+        "razao_autores": 0.943,
+        "categoria": "SCRIPT_COORDENADO",
+        "variacoes_distintas": 21
+      }
+    ],
+    "scripts_suspeitos": [
+      {
+        "texto_amostra": "Bora meu presidente 22",
+        "ocorrencias": 25,
+        "autores_distintos": 24,
+        "razao_autores": 0.96,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 10
+      },
+      {
+        "texto_amostra": "Explica a mansão Flávio",
+        "ocorrencias": 24,
+        "autores_distintos": 24,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 9
+      },
+      {
+        "texto_amostra": "#explicamansaoflavio",
+        "ocorrencias": 26,
+        "autores_distintos": 24,
+        "razao_autores": 0.923,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 4
+      },
+      {
+        "texto_amostra": "22 vamos Flávio!",
+        "ocorrencias": 26,
+        "autores_distintos": 23,
+        "razao_autores": 0.885,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 7
+      },
+      {
+        "texto_amostra": "CHEGA DE PT",
+        "ocorrencias": 25,
+        "autores_distintos": 23,
+        "razao_autores": 0.92,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "#BoraFlavio",
+        "ocorrencias": 23,
+        "autores_distintos": 23,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 4
+      },
+      {
+        "texto_amostra": "🫵🇧🇷2️⃣2️⃣",
+        "ocorrencias": 25,
+        "autores_distintos": 22,
+        "razao_autores": 0.88,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 21
+      },
+      {
+        "texto_amostra": "Bolsonarismo nunca mais.",
+        "ocorrencias": 22,
+        "autores_distintos": 22,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 7
+      },
+      {
+        "texto_amostra": "Vai lulaaaaaaaa",
+        "ocorrencias": 22,
+        "autores_distintos": 22,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 9
+      },
+      {
+        "texto_amostra": "O Brasil é dos brasileiros",
+        "ocorrencias": 25,
+        "autores_distintos": 22,
+        "razao_autores": 0.88,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 12
+      },
+      {
+        "texto_amostra": "#ExercitoDoLulaNaBand",
+        "ocorrencias": 35,
+        "autores_distintos": 22,
+        "razao_autores": 0.629,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 1
+      },
+      {
+        "texto_amostra": "VAMOS LULAAAAAa",
+        "ocorrencias": 22,
+        "autores_distintos": 22,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 9
+      },
+      {
+        "texto_amostra": "Lulaaaaaa13",
+        "ocorrencias": 28,
+        "autores_distintos": 22,
+        "razao_autores": 0.786,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 8
+      },
+      {
+        "texto_amostra": "FORA RACHADINHA",
+        "ocorrencias": 23,
+        "autores_distintos": 22,
+        "razao_autores": 0.957,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "Cadê a picanha",
+        "ocorrencias": 21,
+        "autores_distintos": 21,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 6
+      }
+    ],
+    "ruido_filtrado": [
+      {
+        "texto_amostra": "Kkkkkkkkkkkk",
+        "ocorrencias": 350,
+        "autores_distintos": 344,
+        "razao_autores": 0.983,
+        "categoria": "RUIDO_RISADA",
+        "variacoes_distintas": 14
+      },
+      {
+        "texto_amostra": "ahahahahahaha",
+        "ocorrencias": 5,
+        "autores_distintos": 5,
+        "razao_autores": 1.0,
+        "categoria": "RUIDO_RISADA",
+        "variacoes_distintas": 5
+      },
+      {
+        "texto_amostra": "kakakakakaka",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "RUIDO_RISADA",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "KAKAKAKKAKAKAKAKAK",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "RUIDO_RISADA",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Hahahahahaahhaah",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "RUIDO_RISADA",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "bora    !",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "RUIDO_CURTO",
+        "variacoes_distintas": 2
+      }
+    ],
+    "exact_scripts": [
+      {
+        "texto": "#lulavaivencer",
+        "ocorrencias": 3089,
+        "autores_distintos": 1938,
+        "categoria": "SCRIPT_COORDENADO"
+      },
+      {
+        "texto": "Bora Lula",
+        "ocorrencias": 1734,
+        "autores_distintos": 1481,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "FORA LULA",
+        "ocorrencias": 1596,
+        "autores_distintos": 1455,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "#ExplicaAMansaoFlavio",
+        "ocorrencias": 1288,
+        "autores_distintos": 971,
+        "categoria": "SCRIPT_COORDENADO"
+      },
+      {
+        "texto": "Flávio 22",
+        "ocorrencias": 1249,
+        "autores_distintos": 981,
+        "categoria": "SCRIPT_COORDENADO"
+      },
+      {
+        "texto": "#ProsperidadeSoComLula",
+        "ocorrencias": 977,
+        "autores_distintos": 767,
+        "categoria": "SCRIPT_COORDENADO"
+      },
+      {
+        "texto": "#AbreOSigiloFlavio",
+        "ocorrencias": 935,
+        "autores_distintos": 751,
+        "categoria": "SCRIPT_COORDENADO"
+      },
+      {
+        "texto": "#explicaocasoanaclaraflavio",
+        "ocorrencias": 795,
+        "autores_distintos": 672,
+        "categoria": "SCRIPT_COORDENADO"
+      },
+      {
+        "texto": "Flávio Bolsonaro 22",
+        "ocorrencias": 755,
+        "autores_distintos": 504,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "#ExplicaOCasoAnaElisaFlavio",
+        "ocorrencias": 534,
+        "autores_distintos": 463,
+        "categoria": "SCRIPT_COORDENADO"
+      },
+      {
+        "texto": "#LulaDandoShowNaBand",
+        "ocorrencias": 511,
+        "autores_distintos": 413,
+        "categoria": "SCRIPT_COORDENADO"
+      },
+      {
+        "texto": "#boraLula",
+        "ocorrencias": 506,
+        "autores_distintos": 394,
+        "categoria": "SCRIPT_COORDENADO"
+      },
+      {
+        "texto": "Flavio 22",
+        "ocorrencias": 494,
+        "autores_distintos": 418,
+        "categoria": "SCRIPT_COORDENADO"
+      },
+      {
+        "texto": "Bora Lula 13",
+        "ocorrencias": 477,
+        "autores_distintos": 382,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "#RespondeOLulaFlavio",
+        "ocorrencias": 440,
+        "autores_distintos": 372,
+        "categoria": "SCRIPT_COORDENADO"
+      },
+      {
+        "texto": "Lula vai vencer",
+        "ocorrencias": 422,
+        "autores_distintos": 318,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "Flávio Bolsonaro",
+        "ocorrencias": 408,
+        "autores_distintos": 297,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "Lula presidente",
+        "ocorrencias": 338,
+        "autores_distintos": 289,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "FLÁVIO MENTIROSO",
+        "ocorrencias": 291,
+        "autores_distintos": 276,
+        "categoria": "SCRIPT_COORDENADO"
+      },
+      {
+        "texto": "Mentiroso",
+        "ocorrencias": 284,
+        "autores_distintos": 282,
+        "categoria": "SCRIPT_COORDENADO"
+      }
+    ]
+  },
+  "profiling_autores": {
+    "total_autores": 95271,
+    "autores_msg_unica": 61071,
+    "total_perfis_suspeitos": 8538,
+    "total_top_spammers": 6076,
+    "total_contas_cadastradas": 47,
+    "top_spammers": [
+      {
+        "autor": "@robertosim",
+        "total_msgs": 166,
+        "entropia_char_media": 4.528,
+        "entropia_palavra_media": 3.985,
+        "ttr_global": 0.174,
+        "single_topic_ratio": 0.012,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@marcinacurvo3707",
+        "total_msgs": 99,
+        "entropia_char_media": 3.673,
+        "entropia_palavra_media": 2.739,
+        "ttr_global": 0.229,
+        "single_topic_ratio": 0.263,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@ederlima7308",
+        "total_msgs": 78,
+        "entropia_char_media": 2.285,
+        "entropia_palavra_media": 0.919,
+        "ttr_global": 0.207,
+        "single_topic_ratio": 0.872,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@alexandreaguiar6123",
+        "total_msgs": 77,
+        "entropia_char_media": 2.76,
+        "entropia_palavra_media": 1.645,
+        "ttr_global": 0.204,
+        "single_topic_ratio": 0.714,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@alailsoncorreia7265",
+        "total_msgs": 75,
+        "entropia_char_media": 3.82,
+        "entropia_palavra_media": 3.527,
+        "ttr_global": 0.254,
+        "single_topic_ratio": 0.12,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@karenprisciladossantosmade3255",
+        "total_msgs": 73,
+        "entropia_char_media": 4.064,
+        "entropia_palavra_media": 3.628,
+        "ttr_global": 0.365,
+        "single_topic_ratio": 0.055,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@hermesmiranda0176",
+        "total_msgs": 66,
+        "entropia_char_media": 2.937,
+        "entropia_palavra_media": 1.878,
+        "ttr_global": 0.213,
+        "single_topic_ratio": 0.682,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@CristinaAragão-l5z",
+        "total_msgs": 65,
+        "entropia_char_media": 3.81,
+        "entropia_palavra_media": 2.807,
+        "ttr_global": 0.356,
+        "single_topic_ratio": 0.292,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@grazielesouza8796",
+        "total_msgs": 62,
+        "entropia_char_media": 2.802,
+        "entropia_palavra_media": 1.36,
+        "ttr_global": 0.284,
+        "single_topic_ratio": 0.79,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@JulianoAzevedo-b7z",
+        "total_msgs": 59,
+        "entropia_char_media": 4.422,
+        "entropia_palavra_media": 3.891,
+        "ttr_global": 0.271,
+        "single_topic_ratio": 0.153,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@sabrinagenu1234",
+        "total_msgs": 59,
+        "entropia_char_media": 3.217,
+        "entropia_palavra_media": 2.184,
+        "ttr_global": 0.49,
+        "single_topic_ratio": 0.407,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@elainesementille1208",
+        "total_msgs": 53,
+        "entropia_char_media": 4.216,
+        "entropia_palavra_media": 2.861,
+        "ttr_global": 0.031,
+        "single_topic_ratio": 0.075,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@arthursilva6957",
+        "total_msgs": 52,
+        "entropia_char_media": 4.194,
+        "entropia_palavra_media": 3.958,
+        "ttr_global": 0.343,
+        "single_topic_ratio": 0.038,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@esseidentificadornaoestadisp",
+        "total_msgs": 51,
+        "entropia_char_media": 3.279,
+        "entropia_palavra_media": 2.261,
+        "ttr_global": 0.485,
+        "single_topic_ratio": 0.392,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@AnselmoDeoliveira-qd6cd",
+        "total_msgs": 50,
+        "entropia_char_media": 3.731,
+        "entropia_palavra_media": 2.988,
+        "ttr_global": 0.408,
+        "single_topic_ratio": 0.06,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@JCP1972",
+        "total_msgs": 49,
+        "entropia_char_media": 4.092,
+        "entropia_palavra_media": 4.258,
+        "ttr_global": 0.102,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@DK-ET-milhão",
+        "total_msgs": 48,
+        "entropia_char_media": 3.726,
+        "entropia_palavra_media": 2.758,
+        "ttr_global": 0.257,
+        "single_topic_ratio": 0.25,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@henrique3458",
+        "total_msgs": 48,
+        "entropia_char_media": 3.17,
+        "entropia_palavra_media": 1.486,
+        "ttr_global": 0.022,
+        "single_topic_ratio": 1.0,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@ClaudineiSilva-m1r",
+        "total_msgs": 47,
+        "entropia_char_media": 3.244,
+        "entropia_palavra_media": 1.724,
+        "ttr_global": 0.414,
+        "single_topic_ratio": 0.787,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@rosimeireferreirarodrigues233",
+        "total_msgs": 46,
+        "entropia_char_media": 3.941,
+        "entropia_palavra_media": 3.561,
+        "ttr_global": 0.515,
+        "single_topic_ratio": 0.13,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      }
+    ],
+    "perfis_suspeitos": [
+      {
+        "autor": "@ederlima7308",
+        "total_msgs": 78,
+        "entropia_char_media": 2.285,
+        "entropia_palavra_media": 0.919,
+        "ttr_global": 0.207,
+        "single_topic_ratio": 0.872,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@alexandreaguiar6123",
+        "total_msgs": 77,
+        "entropia_char_media": 2.76,
+        "entropia_palavra_media": 1.645,
+        "ttr_global": 0.204,
+        "single_topic_ratio": 0.714,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@grazielesouza8796",
+        "total_msgs": 62,
+        "entropia_char_media": 2.802,
+        "entropia_palavra_media": 1.36,
+        "ttr_global": 0.284,
+        "single_topic_ratio": 0.79,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@henrique3458",
+        "total_msgs": 48,
+        "entropia_char_media": 3.17,
+        "entropia_palavra_media": 1.486,
+        "ttr_global": 0.022,
+        "single_topic_ratio": 1.0,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@ClaudineiSilva-m1r",
+        "total_msgs": 47,
+        "entropia_char_media": 3.244,
+        "entropia_palavra_media": 1.724,
+        "ttr_global": 0.414,
+        "single_topic_ratio": 0.787,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@UemesonCavalcante-e8v",
+        "total_msgs": 44,
+        "entropia_char_media": 1.503,
+        "entropia_palavra_media": 0.751,
+        "ttr_global": 0.169,
+        "single_topic_ratio": 0.955,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@gabrielpatriota7541",
+        "total_msgs": 41,
+        "entropia_char_media": 1.11,
+        "entropia_palavra_media": 0.502,
+        "ttr_global": 0.065,
+        "single_topic_ratio": 1.0,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@thiagowolf-yu8wt",
+        "total_msgs": 41,
+        "entropia_char_media": 2.449,
+        "entropia_palavra_media": 0.87,
+        "ttr_global": 0.406,
+        "single_topic_ratio": 0.878,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@renatoprimi5508",
+        "total_msgs": 39,
+        "entropia_char_media": 3.815,
+        "entropia_palavra_media": 0.256,
+        "ttr_global": 0.143,
+        "single_topic_ratio": 1.0,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@LucasDosAnjos23",
+        "total_msgs": 38,
+        "entropia_char_media": 2.734,
+        "entropia_palavra_media": 0.985,
+        "ttr_global": 0.416,
+        "single_topic_ratio": 0.868,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@TecnologiadaInformaçãoSTG",
+        "total_msgs": 38,
+        "entropia_char_media": 2.666,
+        "entropia_palavra_media": 1.46,
+        "ttr_global": 0.413,
+        "single_topic_ratio": 0.789,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@brennermarques",
+        "total_msgs": 37,
+        "entropia_char_media": 1.942,
+        "entropia_palavra_media": 0.578,
+        "ttr_global": 0.421,
+        "single_topic_ratio": 0.919,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@portaldiogoalvino",
+        "total_msgs": 36,
+        "entropia_char_media": 4.078,
+        "entropia_palavra_media": 3.505,
+        "ttr_global": 0.124,
+        "single_topic_ratio": 0.083,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@lilianaliboriorodrigues2950",
+        "total_msgs": 35,
+        "entropia_char_media": 2.129,
+        "entropia_palavra_media": 0.767,
+        "ttr_global": 0.319,
+        "single_topic_ratio": 0.8,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@souzarodrigues8036",
+        "total_msgs": 34,
+        "entropia_char_media": 2.31,
+        "entropia_palavra_media": 1.189,
+        "ttr_global": 0.091,
+        "single_topic_ratio": 0.971,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@carloscigano8973",
+        "total_msgs": 34,
+        "entropia_char_media": 2.945,
+        "entropia_palavra_media": 0.0,
+        "ttr_global": 0.324,
+        "single_topic_ratio": 1.0,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@carmelitaferreira4384",
+        "total_msgs": 33,
+        "entropia_char_media": 0.462,
+        "entropia_palavra_media": 0.091,
+        "ttr_global": 0.111,
+        "single_topic_ratio": 1.0,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@patricia.regadas",
+        "total_msgs": 32,
+        "entropia_char_media": 3.016,
+        "entropia_palavra_media": 0.486,
+        "ttr_global": 0.283,
+        "single_topic_ratio": 0.906,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@sergioantonio8729",
+        "total_msgs": 30,
+        "entropia_char_media": 0.671,
+        "entropia_palavra_media": 0.385,
+        "ttr_global": 0.377,
+        "single_topic_ratio": 0.9,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@Rosana-h5r",
+        "total_msgs": 30,
+        "entropia_char_media": 2.691,
+        "entropia_palavra_media": 1.344,
+        "ttr_global": 0.217,
+        "single_topic_ratio": 0.933,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      }
+    ],
+    "contas_cadastradas_detectadas": [
+      {
+        "autor": "@Rafael_santos3",
+        "author_id": "UCCTtfKNTNaQkHWKj7rGm0VA",
+        "total_msgs_aqui": 26,
+        "joined_date": "",
+        "imc_score": 50.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@juan9090yo",
+        "author_id": "UCy6RGeJycp2-96QCpCSkqKA",
+        "total_msgs_aqui": 4,
+        "joined_date": "",
+        "imc_score": 74.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Jowie10",
+        "author_id": "UC69u1C8aFse6AkpnWM-xfEw",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 51.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@FellowRoach",
+        "author_id": "UC1hamwzvtPvnqS1ABgUZ6gw",
+        "total_msgs_aqui": 3,
+        "joined_date": "",
+        "imc_score": 58.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@diegoalves8792",
+        "author_id": "UCp7yELlNUYSDNrcJt6qqPYw",
+        "total_msgs_aqui": 6,
+        "joined_date": "Indisponível",
+        "imc_score": 15.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@UnderD.",
+        "author_id": "UCP4OLFnCk-IQ89IYWmXOxjw",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 53.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@noobzinhobr2880",
+        "author_id": "UC2Jwx88mR1Umqvy9zGfxe8Q",
+        "total_msgs_aqui": 1,
+        "joined_date": "Inscreveu-se em 21 de mar. de 2013",
+        "imc_score": 43.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@DlDA_GA",
+        "author_id": "UC8LHTRT-nTGveF7LTeHKnjQ",
+        "total_msgs_aqui": 2,
+        "joined_date": "Indisponível",
+        "imc_score": 23.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@danielDsN",
+        "author_id": "UCUMmf2klYfpY2yopLNBy5lQ",
+        "total_msgs_aqui": 2,
+        "joined_date": "",
+        "imc_score": 44.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Jonas.G.A",
+        "author_id": "UCOufYMJQEDkpp67AnPjpNUw",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 70.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@cla40788",
+        "author_id": "UCR-LYMMLnMYsSWBZWD-icAw",
+        "total_msgs_aqui": 4,
+        "joined_date": "",
+        "imc_score": 52.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Carlos-lv9lu",
+        "author_id": "UCUleRLU6GpFc1K2i3lgOM-w",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 33.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Xurumela",
+        "author_id": "UCqxHR6pQqSGpV6iHiaUiMfw",
+        "total_msgs_aqui": 3,
+        "joined_date": "Indisponível",
+        "imc_score": 30.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Cpaladin82",
+        "author_id": "UC1b1tDNmAgoZ1kSaMWDLRIA",
+        "total_msgs_aqui": 13,
+        "joined_date": "Indisponível",
+        "imc_score": 59.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@diegooal8682",
+        "author_id": "UCfle_occG9nIsLbkv2TtQzg",
+        "total_msgs_aqui": 3,
+        "joined_date": "Indisponível",
+        "imc_score": 25.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Cybele_Maria",
+        "author_id": "UCk04z05x0HE7rTotYUi96NA",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 33.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@CarlosHenrique-tm2ko",
+        "author_id": "UCJV3nrd8eTH0rNs3PIuyl5w",
+        "total_msgs_aqui": 2,
+        "joined_date": "",
+        "imc_score": 40.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@portaldiogoalvino",
+        "author_id": "UCOGs4R94WvhOlV_gpckkW8A",
+        "total_msgs_aqui": 36,
+        "joined_date": "",
+        "imc_score": 58.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Andradeubt",
+        "author_id": "UC3RtvWUb8XNswojH2v9Flfg",
+        "total_msgs_aqui": 3,
+        "joined_date": "",
+        "imc_score": 51.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@ronaldo3199",
+        "author_id": "UCbgAbhVgrN9HrMHNCQYsjpA",
+        "total_msgs_aqui": 6,
+        "joined_date": "",
+        "imc_score": 65.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@giovanni12494",
+        "author_id": "UCAv1DNGuhOB2E8M_PqYAILw",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 40.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Biotrilheiro",
+        "author_id": "UCcXNmNev1wC96sWaDnfzqWw",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 30.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Dr.IanMalcolm-c8p",
+        "author_id": "UCrpmhM4IZeEYHmN4e3VuB8A",
+        "total_msgs_aqui": 3,
+        "joined_date": "Indisponível",
+        "imc_score": 57.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Ilvanete47",
+        "author_id": "UC2W2b7sQJLRIaj2Lfczow_g",
+        "total_msgs_aqui": 2,
+        "joined_date": "",
+        "imc_score": 87.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Nagi-g6e2h",
+        "author_id": "UC1LEBKqkFVzD7gyCxKePWsA",
+        "total_msgs_aqui": 3,
+        "joined_date": "",
+        "imc_score": 75.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@ppzuda",
+        "author_id": "UC4cGQ4weFPwRInLmaIdiCWg",
+        "total_msgs_aqui": 2,
+        "joined_date": "",
+        "imc_score": 59.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@VitorSilva-pj2nl",
+        "author_id": "UCFNrjX7dE7icwLd8UL6zXEw",
+        "total_msgs_aqui": 2,
+        "joined_date": "",
+        "imc_score": 39.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@cyberlelek",
+        "author_id": "UC2JenjWuRonFCDY4-vhT3vA",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 54.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@fabioibafabio",
+        "author_id": "UCAv1OqDk84xJ3gwCwRonY1A",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 59.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@sh4dow.mp444",
+        "author_id": "",
+        "total_msgs_aqui": 2,
+        "joined_date": "",
+        "imc_score": 50.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Ferreira-y7i",
+        "author_id": "",
+        "total_msgs_aqui": 4,
+        "joined_date": "",
+        "imc_score": 55.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@vidaderei-c2w",
+        "author_id": "UCOhopEUhwObvuY1YSN7Chtw",
+        "total_msgs_aqui": 6,
+        "joined_date": "",
+        "imc_score": 60.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@RaulRodrigues-w7e",
+        "author_id": "UCDXxvNIRtu-COF_S33nkM_A",
+        "total_msgs_aqui": 2,
+        "joined_date": "",
+        "imc_score": 68.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@gladstonedelfino",
+        "author_id": "UCZ9Q0Cz_BbXaGs1S-ftx_aw",
+        "total_msgs_aqui": 1,
+        "joined_date": "Inscreveu-se em 24 de set. de 2011",
+        "imc_score": 41.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@sheilasilva5005",
+        "author_id": "UCQC-r_cze-wJrOaykpvmb0w",
+        "total_msgs_aqui": 2,
+        "joined_date": "Indisponível",
+        "imc_score": 15.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Bashar-Essassani",
+        "author_id": "UCFmm07By1zjEZ_hjt50ei-Q",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 15.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@PlumeriaObtusa",
+        "author_id": "UCXYOmUHzW0yLACXw6Tzxlww",
+        "total_msgs_aqui": 3,
+        "joined_date": "Indisponível",
+        "imc_score": 15.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Nacgt",
+        "author_id": "UCJnzoP5D18DHnK8w_OuvQVA",
+        "total_msgs_aqui": 1,
+        "joined_date": "Inscreveu-se em 31 de jul. de 2010",
+        "imc_score": 41.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@leonardoandrade507",
+        "author_id": "UCqNswVV6SKSrdzjnx3XTjHw",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 23.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@dantredogborsa7048",
+        "author_id": "UC_Lshl12dC0P5uLVHqHiJSQ",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 67.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@questionar-j1g",
+        "author_id": "UClO3dCKyfmPGfTLQmaphEQg",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 60.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@alexandre1891",
+        "author_id": "UCHnv2coCYhIz8alveSSlRig",
+        "total_msgs_aqui": 4,
+        "joined_date": "",
+        "imc_score": 100.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@ruanc.3256",
+        "author_id": "UC5B5v52TeVrxXPwnSSaHmgw",
+        "total_msgs_aqui": 2,
+        "joined_date": "",
+        "imc_score": 76.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Elizeu__alves",
+        "author_id": "UC1A2KeNjsFKUKmcNESTTD4A",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 25.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Natan2702",
+        "author_id": "UCA7mg6TmMtwVZWm_Ar01Hmw",
+        "total_msgs_aqui": 1,
+        "joined_date": "Inscreveu-se em 27 de mar. de 2012",
+        "imc_score": 55.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@strongf5",
+        "author_id": "UCeP8_n5wl0x5e3EGC6_cLbg",
+        "total_msgs_aqui": 2,
+        "joined_date": "",
+        "imc_score": 72.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@GustavoSilva-xz2rf",
+        "author_id": "UClJfbstzKgF3CUwmREOVrcg",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 25.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      }
+    ]
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 4,
+    "autores_na_rede": 2794,
+    "arestas_total": 2934,
+    "atores_multi_frase": 140,
+    "top_atores_multi_frase": [
+      [
+        "@arcanjogabrielimoveis",
+        2
+      ],
+      [
+        "@josianesantos5154",
+        2
+      ],
+      [
+        "@maianemachado8775",
+        2
+      ],
+      [
+        "@pauloricardorodriguesdias5995",
+        2
+      ],
+      [
+        "@iasmingabrielle3295",
+        2
+      ],
+      [
+        "@palomadefatimacarneiro6692",
+        2
+      ],
+      [
+        "@lubiaandrade6478",
+        2
+      ],
+      [
+        "@marianitads",
+        2
+      ],
+      [
+        "@NataliaResende_naty",
+        2
+      ],
+      [
+        "@damyfaye",
+        2
+      ],
+      [
+        "@mariaalicearaujo6685",
+        2
+      ],
+      [
+        "@thiagooshiro4857",
+        2
+      ],
+      [
+        "@renatafreitas9550",
+        2
+      ],
+      [
+        "@martinhadasilva5395",
+        2
+      ],
+      [
+        "@maria-dgka",
+        2
+      ]
+    ],
+    "top_co_participantes": [
+      {
+        "par": [
+          "@AnthunnysSilva",
+          "@BALD8-1"
+        ],
+        "scripts_compartilhados": 2
+      },
+      {
+        "par": [
+          "@BeatrizBarbosa-n8x2y",
+          "@BetoSorolli"
+        ],
+        "scripts_compartilhados": 2
+      },
+      {
+        "par": [
+          "@Camila165NM",
+          "@CamilaFonsêca-o5d"
+        ],
+        "scripts_compartilhados": 2
+      },
+      {
+        "par": [
+          "@Love-moony",
+          "@LuanaOliveira-im1jv"
+        ],
+        "scripts_compartilhados": 2
+      },
+      {
+        "par": [
+          "@Marcos-INORAC",
+          "@Maria-ln5nr"
+        ],
+        "scripts_compartilhados": 2
+      },
+      {
+        "par": [
+          "@MariaHélenSilvaMartins",
+          "@MariaIsabel-zb9cs"
+        ],
+        "scripts_compartilhados": 2
+      },
+      {
+        "par": [
+          "@NataliaResende_naty",
+          "@NathallenVieira"
+        ],
+        "scripts_compartilhados": 2
+      },
+      {
+        "par": [
+          "@TatianaOliveira-Recife",
+          "@Tha-f7g5z"
+        ],
+        "scripts_compartilhados": 2
+      },
+      {
+        "par": [
+          "@adriana.amiranda",
+          "@adrianachaves7417"
+        ],
+        "scripts_compartilhados": 2
+      },
+      {
+        "par": [
+          "@alexandrebarrosvilelaxando-l4o",
+          "@alexandrenobre9187"
+        ],
+        "scripts_compartilhados": 2
+      }
+    ]
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 3.405,
+      "media_shannon_palavra": 2.028,
+      "media_herdans_c": 0.978,
+      "sinteticos_estimados": 6226,
+      "organicos_estimados": 102086
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [
+      {
+        "ttp_id": "T0015",
+        "nome": "Astroturfing (Consenso Artificial)",
+        "evidencia": "2055 frases quase-idênticas (J≥0.75) disparadas por ≥3 perfis distintos; 916 scripts de cópia exata multi-autor",
+        "grau_certeza": "99%",
+        "classificacao": "CRÍTICO"
+      },
+      {
+        "ttp_id": "T0019",
+        "nome": "Influence Bots / Controlled Accounts",
+        "evidencia": "8538 perfis com alto volume + baixa diversidade léxica (single-topic ratio > 70%) — padrão consistente com bots ou conta controlada",
+        "grau_certeza": "99%",
+        "classificacao": "CRÍTICO"
+      },
+      {
+        "ttp_id": "T0038",
+        "nome": "Second Screen / Narrative Distraction",
+        "evidencia": "140 atores aparecem em ≥2 scripts coordenados simultaneamente, sugerindo operação de segunda tela ou dispersão de pauta",
+        "grau_certeza": "80%",
+        "classificacao": "MÉDIO"
+      }
+    ],
+    "total_ttps_detectados": 3
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [
+      {
+        "id": "E1",
+        "descricao": "2055 frases quase-idênticas (J≥0.75) compartilhadas por até 4170 autores distintos",
+        "H1": "I",
+        "H2": "I",
+        "H3": "C"
+      },
+      {
+        "id": "E2",
+        "descricao": "916 scripts de cópia exata por múltiplos autores diferentes",
+        "H1": "I",
+        "H2": "I",
+        "H3": "C"
+      },
+      {
+        "id": "E3",
+        "descricao": "8538 perfis com comportamento suspeito (volume alto + single-topic > 70%)",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      },
+      {
+        "id": "E5",
+        "descricao": "6226 mensagens com entropia char < 2.2 bits (4.6% do corpus)",
+        "H1": "I",
+        "H2": "I",
+        "H3": "C"
+      },
+      {
+        "id": "E6",
+        "descricao": "140 autores participam de ≥2 scripts coordenados — grafo de coordenação detectado",
+        "H1": "I",
+        "H2": "I",
+        "H3": "C"
+      }
+    ],
+    "inconsistencias": {
+      "H1": 5,
+      "H2": 4,
+      "H3": 0
+    },
+    "hipotese_vencedora": "H3: Operação de Influência Coordenada (CIB / Astroturfing)",
+    "confianca_pct": 99
+  }
+}

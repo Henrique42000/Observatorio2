@@ -1,0 +1,982 @@
+{
+  "video_id": "lmqQ_MvErmE",
+  "gerado_em": "2026-11-09 03:34:38 BRT",
+  "total_comentarios": 1000,
+  "autores_unicos": 743,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 1000,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@ryantyago4797",
+        "comentarios": 19
+      },
+      {
+        "autor": "@atv_mmm",
+        "comentarios": 11
+      },
+      {
+        "autor": "@paulohenriquesantos6505",
+        "comentarios": 7
+      },
+      {
+        "autor": "@franciscomoraes8464",
+        "comentarios": 7
+      },
+      {
+        "autor": "@nmm9064-v8q",
+        "comentarios": 7
+      },
+      {
+        "autor": "@alerasolo",
+        "comentarios": 6
+      },
+      {
+        "autor": "@CaixadeSkinner",
+        "comentarios": 6
+      },
+      {
+        "autor": "@brunotsuboi367",
+        "comentarios": 5
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 674,
+      "escarnio": 195,
+      "indignacao": 52,
+      "elogio": 45,
+      "tecnico": 34
+    },
+    "percentual": {
+      "neutro": 67.4,
+      "escarnio": 19.5,
+      "indignacao": 5.2,
+      "elogio": 4.5,
+      "tecnico": 3.4
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 159,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 97,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 10,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 7,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Donald Trump",
+      "mencoes": 6,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Valdemar Costa Neto",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Alexandre de Moraes",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 10,
+    "comentarios_distintos": 10,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "00:40",
+        "segundos": 40,
+        "autor": "@igormelo5981",
+        "likes": 0,
+        "texto": "0:40 \"Destruir reputação de pessoas, imputar falsos crimes e levar ate uma morte\"\nÉ exatamente o que voces fazem com os outros. \nXingue os do que voce é... acuse os do que voce faz."
+      },
+      {
+        "minuto": "03:48",
+        "segundos": 228,
+        "autor": "@thades0001",
+        "likes": 0,
+        "texto": "3:48 🎉"
+      },
+      {
+        "minuto": "06:21",
+        "segundos": 381,
+        "autor": "@breno6777",
+        "likes": 0,
+        "texto": "6:21 caraca os caras sao muito pilantras kkkkkkkkkkkkkkk vai caçar oq fazer"
+      },
+      {
+        "minuto": "17:36",
+        "segundos": 1056,
+        "autor": "@nigoly",
+        "likes": 0,
+        "texto": "17:36 KKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "31:04",
+        "segundos": 1864,
+        "autor": "@Robocopdanasa",
+        "likes": 0,
+        "texto": "31:04 brutal, essa garota é nojenta"
+      },
+      {
+        "minuto": "32:55",
+        "segundos": 1975,
+        "autor": "@uericz",
+        "likes": 0,
+        "texto": "32:55 o nome foi censurado na legenda, mas não foi no áudio"
+      },
+      {
+        "minuto": "34:30",
+        "segundos": 2070,
+        "autor": "@vitinhohanma5309",
+        "likes": 0,
+        "texto": "34:30  o Renan \"caralho tô livre\""
+      },
+      {
+        "minuto": "40:10",
+        "segundos": 2410,
+        "autor": "@William11x",
+        "likes": 0,
+        "texto": "KKKKKKKKKKKKK 40:10 ELA É CRINGE DEMAIS!!! ELE NÃO CONSEGUE ACEITAR QUE O CARA NÃO TÁ AFIM E FICA INVENTANDO CENÁRIOS NA CABEÇA KKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "52:30",
+        "segundos": 3150,
+        "autor": "@weslleythiago-p6g",
+        "likes": 0,
+        "texto": "52:30 🐔"
+      },
+      {
+        "minuto": "55:25",
+        "segundos": 3325,
+        "autor": "@AkaliDLC",
+        "likes": 0,
+        "texto": "55:25  Que mina doente mano pqp"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.853,
+    "h_char_mediana": 4.02,
+    "abaixo_limiar_sintetico": 31,
+    "reacao_afetiva_sem_conteudo": 12
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg",
+        "author": "@RenatoBattista",
+        "author_id": "UCPTVIt1Yj3vh4CvyTYGSwdQ",
+        "text": "COMEÇOU A EXCELENTE COLHEITA! DIA 4 É 14 E 14000 🔥",
+        "timestamp": 1790092800,
+        "like_count": 5200,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3aq3CTjfa",
+        "author": "@mathlcm",
+        "author_id": "UCFHi1qeA954Si1hGgc-5xbg",
+        "text": "Tinham que ter feito video de estreia com live",
+        "timestamp": 1790092800,
+        "like_count": 16,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3lPsttlp6",
+        "author": "@Thetrader-r4e",
+        "author_id": "UCjy4mNB1BNY4vVz-AkDYixw",
+        "text": " @mathlcm  pra que ? pra você chamar o mamato de mamato na live do mamato ?",
+        "timestamp": 1790100000,
+        "like_count": 8,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3nIt_25Jl",
+        "author": "@guilerme8904",
+        "author_id": "UCCyUagtMx7KaaRGnEJs3Htg",
+        "text": " @Thetrader-r4e  porra, genial kkkkkkkkkkkk",
+        "timestamp": 1790100000,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3aEXAlmK7",
+        "author": "@samuelwesleypereirasouza14",
+        "author_id": "UCL_QlZKC2c1cmWUWCEjZ7DQ",
+        "text": "Mamato vou votar em você",
+        "timestamp": 1790092800,
+        "like_count": 48,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb4DvgauRcm",
+        "author": "@EuláliaSSoares",
+        "author_id": "UCkDfh3Abxkegc7GzatheydQ",
+        "text": "​ @samuelwesleypereirasouza14 se não me engano,  Renato sempre teve um pé atrás com ela.",
+        "timestamp": 1790114400,
+        "like_count": 4,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3bLY6qAcw",
+        "author": "@andrethunderstudiosbr3783",
+        "author_id": "UCwFX-79VvhgBZsiTv-Tnsog",
+        "text": "Bora !",
+        "timestamp": 1790092800,
+        "like_count": 9,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3axYtI0tB",
+        "author": "@matheusacoliveira",
+        "author_id": "UCtUksgNr8qJzng62ebII7iQ",
+        "text": "em MG tbm sou 14000 e 1414",
+        "timestamp": 1790092800,
+        "like_count": 7,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3cpbUlICv",
+        "author": "@RodrigoPasa-g9g6f",
+        "author_id": "UCH4c7c-hFvwEr_G4KKR3TZg",
+        "text": "MAMATO, TE AMO",
+        "timestamp": 1790092800,
+        "like_count": 7,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3dyYbpMPy",
+        "author": "@felpes1831",
+        "author_id": "UCwQmanH86seHe9LZcUwNlTw",
+        "text": "sinto pena do Nando, queria ser ele não.",
+        "timestamp": 1790096400,
+        "like_count": 5,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3g6MAQV5B",
+        "author": "@italocezarcezar2879",
+        "author_id": "UCGWVe-NXU1h8zzkQvdoePZw",
+        "text": "​ @felpes1831 kkkkkkkkk o povinho burro Nando sozinho conseguindo acabar com o mbl",
+        "timestamp": 1790096400,
+        "like_count": 10,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3hmXMeuKl",
+        "author": "@felpes1831",
+        "author_id": "UCwQmanH86seHe9LZcUwNlTw",
+        "text": " @italocezarcezar2879  você assistiu o vídeo? Agora eu ficar mentido de você com provas falsas, acho que não \"vencer\". MEDO?",
+        "timestamp": 1790096400,
+        "like_count": 4,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3i-GteenX",
+        "author": "@felpes1831",
+        "author_id": "UCwQmanH86seHe9LZcUwNlTw",
+        "text": " @italocezarcezar2879  falar que o povo é burro, e você deve ser alguém bem inteligente, que todos dias vê o Nando dizendo que o MBL é Nazi, sendo que eles estão livres e esoltos kk.",
+        "timestamp": 1790096400,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3iNbSktXv",
+        "author": "@virgoncalves",
+        "author_id": "UC_inDvi3IasmqIrPWROQe0A",
+        "text": "​ @italocezarcezar2879 assistiu o vídeo com a bunda",
+        "timestamp": 1790096400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3iP2xAKDT",
+        "author": "@Leandro_21",
+        "author_id": "UC1piFSAOjAZpuhurwAGgkmQ",
+        "text": "​ @italocezarcezar2879 Ta acabando o MBL kkkkkk mais 72h para acabar",
+        "timestamp": 1790096400,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3vYhrCUIj",
+        "author": "@atv_mmm",
+        "author_id": "UC-o37HziLe0cOmQCju_BtQw",
+        "text": "​ @italocezarcezar2879 acabou como MBL kkkkkkkkkkkkkk a piada vem pronta, mt bom",
+        "timestamp": 1790103600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb4DBsgR68x",
+        "author": "@Shyguypreto",
+        "author_id": "UCOkOdGBapeKRPrt5iCgFBAQ",
+        "text": "​ @felpes1831 assisti 60% e até agora não tem nada! Apenas uma louca falando merda e o Nando procurando verdades ocultas, que talvez exista ou não!",
+        "timestamp": 1790114400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3iL0X7_Sk",
+        "author": "@cleberfreitas23",
+        "author_id": "UCRxCE7ftBl4_Bn-FWNr7-_w",
+        "text": "14, 1414, e 14000, meoöo!!!",
+        "timestamp": 1790096400,
+        "like_count": 5,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3i4yqTCh2",
+        "author": "@TiagoMafraPIRULITO",
+        "author_id": "UCXiuo0rahhVaQgaOfi81-Xg",
+        "text": "Que Trator Megazord Ultra passou por aqui...terra arrasada",
+        "timestamp": 1790096400,
+        "like_count": 4,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3iEeQ6f3B",
+        "author": "@cleberfreitas23",
+        "author_id": "UCRxCE7ftBl4_Bn-FWNr7-_w",
+        "text": "E 1414, Nhonho!",
+        "timestamp": 1790096400,
+        "like_count": 4,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3ru40vzeX",
+        "author": "@Gustavooo1700",
+        "author_id": "UCs9wCK7qoQ95bERpFDPIPKg",
+        "text": "A Glenda,  provavelmente tem uma coisa que se chama, transtorno de personalidade histriônica (TPH) é uma condição de saúde mental caracterizada por um padrão generalizado de emocionalidade excessiva e busca constante por atenção. \n\n\nNecessidade de atenção: O indivíduo sente forte desconforto e frustração quando não é o centro das atenções.\n\nComportamento sedutor: É comum o uso da aparência física e de atitudes exageradamente provocativas ou sedutoras de maneira inadequada para atrair os outros.\n\nExpressão dramática: As emoções costumam ser superficiais e instáveis, mudando rapidamente e sendo exibidas de forma teatral ou exagerada.\n\nProcurem mais na net.\n\n\nMas pq to falando isso.\n\nPessoas instáveis podem cometer  loucuras.\n\nTem que controlar a felinada, pra não irem atacar ela, pq ela pode se churrascar, e os jornalistas atacarem o Renan por isso.\nFoca mais no Nando Moura. E deixa a louca pra lá,  pq pode piorar tudo.",
+        "timestamp": 1790103600,
+        "like_count": 4,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb4FT28bCUL",
+        "author": "@ericmetal",
+        "author_id": "UCS2okmoHgPcplVeXyv2nr8w",
+        "text": "​ @Gustavooo1700  parece que \"deixar a doidinha pra lá\" não funcionou, apareceu um abutre disposto a inventar os maiores absurdos sem nenhum limite pra explorar e se beneficiar dessas vulnerabilidades como ponta de lança.",
+        "timestamp": 1790114400,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3tW1xilyb",
+        "author": "@ALinnaOff",
+        "author_id": "UC84qPgiO7Lb6JSsTogAKKVA",
+        "text": "​ @Gustavooo1700  mais tarde tem vídeo dela de pronunciamento.",
+        "timestamp": 1790103600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3xaoiX_Cx",
+        "author": "@paulohenriquesantos6505",
+        "author_id": "UCe4G6dZwog2LFFWvauw--Tw",
+        "text": "​ @ALinnaOff ninguém liga",
+        "timestamp": 1790103600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3yiJft-NI",
+        "author": "@ALinnaOff",
+        "author_id": "UC84qPgiO7Lb6JSsTogAKKVA",
+        "text": "​ @paulohenriquesantos6505  aí que vc se engana.",
+        "timestamp": 1790107200,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "Ugyv491p1FMMwqMBS-J4AaABAg",
+        "author": "@William11x",
+        "author_id": "UCv9ainBeW6UWRwnsZMHdq1Q",
+        "text": "KKKKKKKKKKKKK 40:10 ELA É CRINGE DEMAIS!!! ELE NÃO CONSEGUE ACEITAR QUE O CARA NÃO TÁ AFIM E FICA INVENTANDO CENÁRIOS NA CABEÇA KKKKKKKKKKKKKKKK",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxR6D-tM-lbu9ctT354AaABAg",
+        "author": "@nigoly",
+        "author_id": "UCL5cuuNirHxXW_Ke8l6p4VQ",
+        "text": "17:36 KKKKKKKKKKKKKKKKKKK",
+        "timestamp": 1790157600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy7kmkUKW4vuQpvBK94AaABAg",
+        "author": "@Robocopdanasa",
+        "author_id": "UCU0LslFy-6a9Zq4c2Cq7uUw",
+        "text": "31:04 brutal, essa garota é nojenta",
+        "timestamp": 1790143200,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugzm547dE7ARP_Ye1ed4AaABAg",
+        "author": "@vitinhohanma5309",
+        "author_id": "UCexAJbsKX48Yv7hZDX-ZhrA",
+        "text": "34:30  o Renan \"caralho tô livre\"",
+        "timestamp": 1790143200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwrcHQEO8vXCMg6nal4AaABAg.Ab50Ot5DTfPAb53UpwK_Ob",
+        "author": "@thades0001",
+        "author_id": "UCI1SMkYfC_lR6y_FiUky3EA",
+        "text": "3:48 🎉",
+        "timestamp": 1790143200,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugw2MxSWrxO9r_Ofxhl4AaABAg",
+        "author": "@igormelo5981",
+        "author_id": "UC0nZBbJGWhsizB-OFlr6cmQ",
+        "text": "0:40 \"Destruir reputação de pessoas, imputar falsos crimes e levar ate uma morte\"\nÉ exatamente o que voces fazem com os outros. \nXingue os do que voce é... acuse os do que voce faz.",
+        "timestamp": 1790139600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugzb03Y3nqasHXmahAx4AaABAg",
+        "author": "@AkaliDLC",
+        "author_id": "UCbvyoopMXBA35p4McGN8Kdg",
+        "text": "55:25  Que mina doente mano pqp",
+        "timestamp": 1790132400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzuPt4xNWAzN-BXwqV4AaABAg",
+        "author": "@breno6777",
+        "author_id": "UCW8Q40pnL5NxjZIytjxj7fA",
+        "text": "6:21 caraca os caras sao muito pilantras kkkkkkkkkkkkkkk vai caçar oq fazer",
+        "timestamp": 1790128800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyPULycy7wBZxP7J394AaABAg",
+        "author": "@weslleythiago-p6g",
+        "author_id": "UC5SAHz2u1In5dio5Vq0Rsqg",
+        "text": "52:30 🐔",
+        "timestamp": 1790128800,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyeDoreqK64NUWtGjp4AaABAg",
+        "author": "@uericz",
+        "author_id": "UCy7IEr0Xxn-wlcLzL8vyJxw",
+        "text": "32:55 o nome foi censurado na legenda, mas não foi no áudio",
+        "timestamp": 1790125200,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg",
+        "author": "@RenatoBattista",
+        "author_id": "UCPTVIt1Yj3vh4CvyTYGSwdQ",
+        "text": "COMEÇOU A EXCELENTE COLHEITA! DIA 4 É 14 E 14000 🔥",
+        "timestamp": 1790092800,
+        "like_count": 5200,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3aq3CTjfa",
+        "author": "@mathlcm",
+        "author_id": "UCFHi1qeA954Si1hGgc-5xbg",
+        "text": "Tinham que ter feito video de estreia com live",
+        "timestamp": 1790092800,
+        "like_count": 16,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3lPsttlp6",
+        "author": "@Thetrader-r4e",
+        "author_id": "UCjy4mNB1BNY4vVz-AkDYixw",
+        "text": " @mathlcm  pra que ? pra você chamar o mamato de mamato na live do mamato ?",
+        "timestamp": 1790100000,
+        "like_count": 8,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3nIt_25Jl",
+        "author": "@guilerme8904",
+        "author_id": "UCCyUagtMx7KaaRGnEJs3Htg",
+        "text": " @Thetrader-r4e  porra, genial kkkkkkkkkkkk",
+        "timestamp": 1790100000,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3aEXAlmK7",
+        "author": "@samuelwesleypereirasouza14",
+        "author_id": "UCL_QlZKC2c1cmWUWCEjZ7DQ",
+        "text": "Mamato vou votar em você",
+        "timestamp": 1790092800,
+        "like_count": 48,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb4DvgauRcm",
+        "author": "@EuláliaSSoares",
+        "author_id": "UCkDfh3Abxkegc7GzatheydQ",
+        "text": "​ @samuelwesleypereirasouza14 se não me engano,  Renato sempre teve um pé atrás com ela.",
+        "timestamp": 1790114400,
+        "like_count": 4,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3bLY6qAcw",
+        "author": "@andrethunderstudiosbr3783",
+        "author_id": "UCwFX-79VvhgBZsiTv-Tnsog",
+        "text": "Bora !",
+        "timestamp": 1790092800,
+        "like_count": 9,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3axYtI0tB",
+        "author": "@matheusacoliveira",
+        "author_id": "UCtUksgNr8qJzng62ebII7iQ",
+        "text": "em MG tbm sou 14000 e 1414",
+        "timestamp": 1790092800,
+        "like_count": 7,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3cpbUlICv",
+        "author": "@RodrigoPasa-g9g6f",
+        "author_id": "UCH4c7c-hFvwEr_G4KKR3TZg",
+        "text": "MAMATO, TE AMO",
+        "timestamp": 1790092800,
+        "like_count": 7,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3dyYbpMPy",
+        "author": "@felpes1831",
+        "author_id": "UCwQmanH86seHe9LZcUwNlTw",
+        "text": "sinto pena do Nando, queria ser ele não.",
+        "timestamp": 1790096400,
+        "like_count": 5,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3g6MAQV5B",
+        "author": "@italocezarcezar2879",
+        "author_id": "UCGWVe-NXU1h8zzkQvdoePZw",
+        "text": "​ @felpes1831 kkkkkkkkk o povinho burro Nando sozinho conseguindo acabar com o mbl",
+        "timestamp": 1790096400,
+        "like_count": 10,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3hmXMeuKl",
+        "author": "@felpes1831",
+        "author_id": "UCwQmanH86seHe9LZcUwNlTw",
+        "text": " @italocezarcezar2879  você assistiu o vídeo? Agora eu ficar mentido de você com provas falsas, acho que não \"vencer\". MEDO?",
+        "timestamp": 1790096400,
+        "like_count": 4,
+        "reply_count": 0
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgyGRtbS7HwiNANzuC94AaABAg",
+        "author": "@leonardo72183",
+        "author_id": "UCH0GONjpk7owv8nks-IDnJQ",
+        "text": "É estranho quantas pessoas mal intencionadas dentro do mesmo partido, que são defendidas ao extremo durante a sua estadia, mas se tornam vilões após a sua saída. Me propus a ver esse vídeo e também vi a \"bomba\" do Nando, e quanto mais vejo ambos os lados, mais percebo que, o Nando é muito exagerado, mas prova a maioria das coisas que fala, ao contrário do MBL.",
+        "timestamp": 1790139600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyGRtbS7HwiNANzuC94AaABAg.Ab5-JcElOQaAb52aJxvFwA",
+        "author": "@randomyt2k26",
+        "author_id": "UClcIf4I1UjYGHP6eqyXiRsQ",
+        "text": "Você é só um criminoso, por isso ainda está batendo o pé e defendendo esse cara. Você é reflexo do que é o Bolsopetismo, porém com um YouTuber criminoso",
+        "timestamp": 1790143200,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyGRtbS7HwiNANzuC94AaABAg.Ab5-JcElOQaAb58qAcLzjQ",
+        "author": "@DoutorBarganha",
+        "author_id": "UCx8wjZYLdAf1kJjE91yJNtQ",
+        "text": " @randomyt2k26  Você que é o reflexo do bolsopetismo, apanha e morre pelo politico de estimação, e não tem capacidade para enxergar os fatos",
+        "timestamp": 1790143200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyGRtbS7HwiNANzuC94AaABAg.Ab5-JcElOQaAb5aqP1RkWb",
+        "author": "@leonardo72183",
+        "author_id": "UCH0GONjpk7owv8nks-IDnJQ",
+        "text": "​ @randomyt2k26 Na visão autoritária, quem critica é sempre criminoso. Eu não esperava nada diferente de um militante do MBL.",
+        "timestamp": 1790161200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyGRtbS7HwiNANzuC94AaABAg.Ab5-JcElOQaAb5leRG_Lp2",
+        "author": "@randomyt2k26",
+        "author_id": "UClcIf4I1UjYGHP6eqyXiRsQ",
+        "text": "​ @leonardo72183 acredite no que quiser. Pra mim ficou claro: a única razão para defender criminosos, é advogar em causa própria. Só você sabe os crimes que você comete, ou que cometeria se tivesse oportunidade. Uma pessoa sensata e pouco inteirada nos assuntos, no mínimo odiaria ambos os lados, pois entenderia os excessos de cada um. Agora com provas, permanece ao lado do condenado, a única explicação é essa: é criminoso também.",
+        "timestamp": 1790164800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugz74zg11n6iJVGJyhR4AaABAg",
+        "author": "@alphaloudmusic",
+        "author_id": "UCGHuM8vhT-4MEcjSxeE6OMw",
+        "text": "O professor de inglês ainda nutre sentimentos pela Glenda, é nítido",
+        "timestamp": 1790139600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxF2PbEo27ET6Vthdh4AaABAg",
+        "author": "@Lczikk",
+        "author_id": "UCK015dvcNKJVzJu_RCktPAA",
+        "text": "coitado desse professor mano o metropoles pegou e expôs o cara atoa,protejam esse cara",
+        "timestamp": 1790139600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyiJ2PzVa0s_vJSBaN4AaABAg",
+        "author": "@pseudonimogenerico7474",
+        "author_id": "UC4xuENccPhMCnXRjCzbvojw",
+        "text": "Né possível q exista gente tão desocupada no mundo…",
+        "timestamp": 1790139600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugw2MxSWrxO9r_Ofxhl4AaABAg",
+        "author": "@igormelo5981",
+        "author_id": "UC0nZBbJGWhsizB-OFlr6cmQ",
+        "text": "0:40 \"Destruir reputação de pessoas, imputar falsos crimes e levar ate uma morte\"\nÉ exatamente o que voces fazem com os outros. \nXingue os do que voce é... acuse os do que voce faz.",
+        "timestamp": 1790139600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx-32-doINoiZ5sYt14AaABAg",
+        "author": "@joaopedroalexandre8873",
+        "author_id": "UCSbmawexCb8BX6fqI00jorQ",
+        "text": "A PF tem q ir atrás desses marginais",
+        "timestamp": 1790139600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugz3G2GTc48wzBPuogl4AaABAg",
+        "author": "@Diego..Henrique07",
+        "author_id": "UCRtJrZeG90NsTzH3gXBodSg",
+        "text": "Posso falar?? Baita vídeo",
+        "timestamp": 1790139600,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyCk7kLtN7waV5oVo14AaABAg",
+        "author": "@luisaugusto5145",
+        "author_id": "UCF0xpI7JEeGuQURstliaRcw",
+        "text": "KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK\nA MINA É LOUCA, TOTALMENTE SURTADA KKKKKKK\n\nNas lives ela era tão racional, tão controlada, tão sensata (excluindo as red flags de qnd ela xingava o Elan por absolutamente nada). Quem diria q ela tem um emocional tão avassaladoramente descontrolado pra silenciar a razão e a moral de tal forma.",
+        "timestamp": 1790139600,
+        "like_count": 4,
+        "reply_count": 0
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb3o-tfqfMt",
+        "author": "@cristianoxp",
+        "author_id": "UCv_fA1C2pfHviydkfRyq0Tw",
+        "text": "então galera isso aqui não se trata de uma partida de futebol, o fato do Nando Moura ter conspirado etc, não garante o futuro do país nas mãos de quem quer que seja.. \neu acredito que o Nando tenha feito tudo isso,  que tenha conspirado, etc, mas eu ainda acredito que existe algo muito podre dentro desse mbl, esse vídeo mostra o erro de pessoas que estão fora do partido, não quer dizer que não tenho ideias extremistas por dentro, enfim no futuro se der m** esse projeto de poder, não muda nada para o Nando, mas para o resto do país muda, esse vídeo não tira a má impressão que eu tenho do partido missão.",
+        "timestamp": 1790100000,
+        "like_count": 9,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxA2uXjTWmfi33HYep4AaABAg.Ab3_jw3TUoNAb43MxCpoMR",
+        "author": "@alerasolo",
+        "author_id": "UCLRMwDSG_gzI3UYIFqbrFXg",
+        "text": "@cristianoxp Ma impressão pq? O que tem de tão horrivel para considerar o MBL o pior para o Brasil!!! Vcs ficam se apegando a frases ruins dos caras como se fosse o maior crime da humanidade. Quanto mais vcs falam. mais parece que vcs tem uma especie de dor de cotovelo com os caras. Acabaram de mostrar que a Espectro é lelé da cuca e que o Nando é um canalha e vcs só sabém dizer que o problema é o MBL, só não sabem dizer o pq!!!",
+        "timestamp": 1790107200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugzh81jeAebO-MMCU-V4AaABAg",
+        "author": "@Leilane-Belli",
+        "author_id": "UCPRTW8c2GB8yNwF5XCDRvrg",
+        "text": "Vocês anunciaram um vídeo com mais de 2 horas.. cadê? Tiveram que cortar partes por causa da denúncia do Nando de ontem, né? Ele mesmo vazou a live que vocês usariam... Tsc. Tsc. Poxa, que pena. \nE cadê o Nando Moura nesse vídeo de vocês? Nunca vi um exposed mais patético e murcho. Só expuseram fofocas e a mente de uma mulher muito doente. Me falem, como o Nando ia adivinhar que ela falava todas essas coisas em particular com esse professor de inglês que não sabe falar inglês? Hein? Bola de Cristal? E como podem usar a palavra de uma pessoa completamente perturbada como prova e argumento pras acusações de vocês? Isso é infantil demais. Cadê os documentos? E cadê a defesa quantos às provas apresentadas pelo Nando Moura? Não vi uma sequer. Vocês são muito amadores. Além de burros. Só sobra a arrogância.\n\nObs: Até o exposed da Raluca tinha mais conteúdo que isso. Parabéns.",
+        "timestamp": 1790146800,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugw4-A8-lHStmXqq8tN4AaABAg",
+        "author": "@lais-x3o",
+        "author_id": "UCLlJvbuh7c0Q7ljSWTQHpEQ",
+        "text": "Sei lá, me parece que ela ficou perturbada com o que viu no MBL. A forma como ela disse “a política destruiu minha mente” e no final parecia confusa, esquecendo coisas que havia acabado de dizer, me fez sentir pena dela. A parte em que ela mencionou a discussão com a mãe também. Nós não sabemos como foi a criação que ela teve, mas claramente não parece ter sido das melhores.\n\nEssa moça precisava de ajuda psicológica desde que entrou no MBL e desenvolveu essa paixão obsessiva pelo Renan. Não acho que ela mataria ele. Claramente ela está abalada psicologicamente, mas não acredito que esteja a ponto de matá-lo. Parece puro blefe.\n\nEu vou votar no Renan pelas propostas dele. Curto bastante a banda dele com o Arthur e acredito que o Renan não seja uma pessoa horrível, mas ninguém é perfeito. Também não acho justo esse exposed contra ela. Poderiam ter resolvido isso na Justiça sem expor uma moça que claramente parece estar debilitada psicologicamente dessa forma. Isso também acaba atraindo uma imagem ruim para o Renan. Falo isso porque convenci algumas amigas a votarem nele e algumas delas ficaram com um pé atrás com o Renan depois desses acontecimentos e dos reels dele resumindo a situação a “uma feminista tentou me matar”. Que situação terrível para os dois lados.",
+        "timestamp": 1790146800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzgObISxmbkYbE0Pu54AaABAg",
+        "author": "@leandro842",
+        "author_id": "UCXCsbjn2-u27boxhQzUVYww",
+        "text": "Nós que acompanhamos o MBL de perto há muitos anos, sabemos que tudo isso envolvento o NM é 1% de toda a canalhice que já tentaram fazer para destruir o movimento. O NM não foi o primeiro e nem será o último. Tomara que esse vídeo tenho servido para abrir um pouco a mente das pessoas boas que tem o péssimo hábito de formar opinião e atirar pedras sem se aprofundar nos detalhes.",
+        "timestamp": 1790132400,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@Suetoniojunior-r7o",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "😊"
+      },
+      {
+        "autor": "@GamerPhoenix",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "22"
+      },
+      {
+        "autor": "@leandromenezess",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 5,
+        "emoji_puro": false,
+        "texto": "KKKKK"
+      },
+      {
+        "autor": "@4ndroiide",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "."
+      },
+      {
+        "autor": "@dxiii5705",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 10,
+        "emoji_puro": false,
+        "texto": "kkkkkkkkkk"
+      },
+      {
+        "autor": "@Rafinha42",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "😮"
+      },
+      {
+        "autor": "@josivanjo1390",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 12,
+        "emoji_puro": true,
+        "texto": "👏👏👏👏👏👏👏👏👍👍👍👍"
+      },
+      {
+        "autor": "@otaviohenriquedasilvacruzm2704",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 6,
+        "emoji_puro": true,
+        "texto": "🔥🔥🔥🔥🔥🔥"
+      },
+      {
+        "autor": "@joao4951",
+        "likes": 0,
+        "h_char": 0.28,
+        "chars": 21,
+        "emoji_puro": false,
+        "texto": "Kkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@atv_mmm",
+        "likes": 0,
+        "h_char": 0.59,
+        "chars": 7,
+        "emoji_puro": false,
+        "texto": "Kkkkkkk"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@brunotsuboi367",
+        "likes": 0,
+        "h_char": 4.9,
+        "chars": 1315,
+        "emoji_puro": false,
+        "texto": " @JUNIOR-yi2tm  Meu deus cara, essa merda foi levantada há 5 MESES! E o nando posta como se fosse coisa nova. N tem mais nada para postar, fica repetindo e vcs gados acreditam q é coisa nova. Renan ja respondeu sobre essa merda ao metropoles, ja respondeu sobre essa merda ao flow, mas vou repetir aqui para vc gadinho que nao consegue pesquisar:\r\n\"Em muitos pontos ele acerta. Deve ser alguém que acompanha muito a gente. Em outros pontos eu não sei. Agora você acha que é minha opinião? Minha opinião é a seguinte: naturalmente um partido tem que refletir a opinião construída pelas suas bases, pela sua liderança. Por isso a gente construiu no nosso partido o livro amarelo, que é uma construção colaborativa que a gente tem com pesquisadores e pessoas que fazem parte do nosso universo, pessoas ao redor do Brasil inteiro\" Responde Renan ao Metropeles em matéria de 10/04/2026\r\nNao sei se vc parou para ver esse mesmo vídeo em que PERFIS FALSOS IMPULSIONADOS PELO NANDO, se entitulam como N4Z COM O INTUITO de taxá-lo como N4Z e assim alguem como a GLENDA matar o renan, por que ele mesmo nao tem coragem. Vc nao viu o minuto 00:06:00???? O PERFIL DO GUSTAVO INTEGRANTE DO GRUPO DO NANDO FAZENDO ISSO DE PROPOSITO!!!!!\r\nMas, como vcs nao devem ter nem 2 neuronios trabalhando, acho que nao é suficiente para vc."
+      },
+      {
+        "autor": "@brunotsuboi367",
+        "likes": 0,
+        "h_char": 4.88,
+        "chars": 1314,
+        "emoji_puro": false,
+        "texto": " @JohnnWiller  Meu deus cara, essa merda foi levantada há 5 MESES! E o nando posta como se fosse coisa nova. N tem mais nada para postar, fica repetindo e vcs gados acreditam q é coisa nova. Renan ja respondeu sobre essa merda ao metropoles, ja respondeu sobre essa merda ao flow, mas vou repetir aqui para vc gadinho que nao consegue pesquisar:\r\n\"Em muitos pontos ele acerta. Deve ser alguém que acompanha muito a gente. Em outros pontos eu não sei. Agora você acha que é minha opinião? Minha opinião é a seguinte: naturalmente um partido tem que refletir a opinião construída pelas suas bases, pela sua liderança. Por isso a gente construiu no nosso partido o livro amarelo, que é uma construção colaborativa que a gente tem com pesquisadores e pessoas que fazem parte do nosso universo, pessoas ao redor do Brasil inteiro\" Responde Renan ao Metropeles em matéria de 10/04/2026\r\nNao sei se vc parou para ver esse mesmo vídeo em que PERFIS FALSOS IMPULSIONADOS PELO NANDO, se entitulam como N4Z COM O INTUITO de taxá-lo como N4Z e assim alguem como a GLENDA matar o renan, por que ele mesmo nao tem coragem. Vc nao viu o minuto 00:06:00???? O PERFIL DO GUSTAVO INTEGRANTE DO GRUPO DO NANDO FAZENDO ISSO DE PROPOSITO!!!!!\r\nMas, como vcs nao devem ter nem 2 neuronios trabalhando, acho que nao é suficiente para vc."
+      },
+      {
+        "autor": "@brunotsuboi367",
+        "likes": 0,
+        "h_char": 4.87,
+        "chars": 143,
+        "emoji_puro": false,
+        "texto": " @osvaldocaruso2510  \"Como se fosse\"......... Leia de novo, que vc parece q nao entendeu. RENAN JA RESPONDEU ESSA MERDA. PARTE MAIS IMPORTANTE."
+      },
+      {
+        "autor": "@marcosviniciusgomes6474",
+        "likes": 0,
+        "h_char": 4.84,
+        "chars": 387,
+        "emoji_puro": false,
+        "texto": "Quem diria que o MBL iria se tornar da teoria dos VAZAJATISTAS. \n\nSe os meios utilizados pelo Nando foram meios ilegais, que isso seja investigado e se preciso que ele pague por ter utilizado meios \"não republicanos\" para dizer o mínimo. \nMas me surpreende o MBL não esclarecer os FATOS que Nando apresentou. \n\nAfinal de contas, The Phallic Man é um N@z1$t@. \n\nELE ESTÁ COM O MBL OU NÃO?"
+      },
+      {
+        "autor": "@Mi94re",
+        "likes": 0,
+        "h_char": 4.82,
+        "chars": 265,
+        "emoji_puro": false,
+        "texto": "@Zan @Zanelouco  perfil The PhalicMan? Foi criado a 20 dias? \n \nO MBL aborda isso neste vídeo? Acho que não ouvi então…\n\nEste vídeo tem 80% falando da Glenda e 20% do Nando. Ok\nÉ um vídeo muito extenso, por sinal. \n\nDeveriam ter iniciado já negando essas acusações…"
+      },
+      {
+        "autor": "@Lúciolamin-i6n",
+        "likes": 0,
+        "h_char": 4.81,
+        "chars": 124,
+        "emoji_puro": false,
+        "texto": "O Narcisismo é uma doença grave 😢. Infelizmente já me vi nessa mesma situação. \n\nEVITEM PESSOAS CONFUSAS ESSE E O PIOR TIPO."
+      },
+      {
+        "autor": "@nmm9064-v8q",
+        "likes": 0,
+        "h_char": 4.77,
+        "chars": 799,
+        "emoji_puro": false,
+        "texto": "Que parte do fato que NANDO MOURA INVENTA MENTIRAS E DISTORCE A REALIDADE PARA ASSASSINAR REPUTAÇÕES tu não entendeu? O cara montou uma organização para difamar um grupo de pessoas. Tu entende isso? Tu entende que tudo que ele faz e diz não é por ter compromisso com a justiça e a verdade, mas por capricho próprio? E é muito simples... se os membros do movimento cometeram crimes, é só fazer uma denuncia para a polícia ou levar pra justiça, assim como o próprio pessoal do MBL fez. Mas aí tem que divulgar o resultado se perder o caso como um homem.\n\nAssim... muito complicado de defender aquele merda com esse monte de material que eles coletaram, enquanto que o Nando é só má fé o tempo todo. Caralho, só de tu ver a atitude dele tu já vê como o cara é extremamente dissimulado e não é de agora."
+      },
+      {
+        "autor": "@dihalmeida7123",
+        "likes": 0,
+        "h_char": 4.76,
+        "chars": 148,
+        "emoji_puro": false,
+        "texto": "Eu tenho pra mim que o Arthur foi o sacrifício do Renan, pq tudo bate pro cara ficar sendo bucha de canhão pro MBL… enfim, VÍDEO NADA COM NADA ESSE!"
+      },
+      {
+        "autor": "@minguante2195",
+        "likes": 0,
+        "h_char": 4.74,
+        "chars": 328,
+        "emoji_puro": false,
+        "texto": "Cara, você não entendeu que o Nando não tem nenhum ponto que pare em pé? Ele pegou uma denúncia que o próprio MBL fez, descontextualizou uma parte, e disse que o cara que elogiou a gente na gringa faz parte do MBL. NÃO FAZ NEM SENTIDO. Acorda mano, antes que seja tarde, e vc vire um zumbi fanático igual aos últimos cavaleiros."
+      },
+      {
+        "autor": "@TTTriloko_Gamer",
+        "likes": 0,
+        "h_char": 4.74,
+        "chars": 201,
+        "emoji_puro": false,
+        "texto": "Ficou explicado por que tantos ex-MBL saem do movimento e atacam todo o grupo de forma agressiva? \nPara quem questionar por que ex-membros do MBL saem do grupo e falam tão mal, É SÓ MOSTRAR ESTE VÍDEO!"
+      }
+    ]
+  }
+}

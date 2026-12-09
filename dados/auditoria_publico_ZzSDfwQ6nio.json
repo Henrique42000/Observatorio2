@@ -1,0 +1,897 @@
+{
+  "video_id": "ZzSDfwQ6nio",
+  "gerado_em": "2026-11-09 03:34:25 BRT",
+  "total_comentarios": 322,
+  "autores_unicos": 180,
+  "duracao_video_seg": 9861,
+  "curtidas": {
+    "total_likes": 1342,
+    "media": 4.17,
+    "mediana": 1.0,
+    "maximo": 111,
+    "gini": 0.8253,
+    "pct_zero_likes": 43.8,
+    "concentracao_top5_pct": 32.6,
+    "concentracao_top10_pct": 47.0,
+    "concentracao_top10pct_pct": 72.2
+  },
+  "threads": {
+    "comentarios_raiz": 152,
+    "respostas": 170,
+    "taxa_resposta_pct": 52.8,
+    "raizes_com_resposta": 86,
+    "max_respostas_em_uma_raiz": 11,
+    "top_raizes": [
+      {
+        "raiz_id": "UgwHBGHfrToU0a0rm0x4AaABAg",
+        "autor_raiz": "@satoshi2030",
+        "respostas": 11,
+        "texto_raiz": "O Nando sozinho abalou um partido, deixou todos os bots de felinas raivosas. Dito isso o futuro é 3% 😂😂😂😂"
+      },
+      {
+        "raiz_id": "UgwjV-li3nODi1B8rrl4AaABAg",
+        "autor_raiz": "@vaivendo7000",
+        "respostas": 8,
+        "texto_raiz": "BRIGADEIRO FOI DORMIR CHORANDO KKKKKK"
+      },
+      {
+        "raiz_id": "UgwL5UehNIaBGUX2Z4B4AaABAg",
+        "autor_raiz": "@_Korb",
+        "respostas": 7,
+        "texto_raiz": "Eu gostava do Nando mas ele inventa e distorce muita coisa, virou um monark da vida, nem os entrevistadores acreditam nele kkkk, não gosto do MBL e nem defendo "
+      },
+      {
+        "raiz_id": "Ugzcy4h_10VHEeMK57t4AaABAg.Ab7EhBmV5-sAb7FP8UDAS6",
+        "autor_raiz": "@cortesdamissão014",
+        "respostas": 6,
+        "texto_raiz": "Estamos despreocupados, rlx, o partido só cresce"
+      },
+      {
+        "raiz_id": "UgyOgUupy4aLOukhh414AaABAg",
+        "autor_raiz": "@Pedr0Lima_",
+        "respostas": 6,
+        "texto_raiz": "\"Comeram o mamato. Comeram. Você não ria.\"\nMoura, Nando."
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@_Korb",
+        "respostas": 9
+      },
+      {
+        "autor": "@r4tt0-rn6bo",
+        "respostas": 6
+      },
+      {
+        "autor": "@Fefiz0",
+        "respostas": 6
+      },
+      {
+        "autor": "@karambadodox",
+        "respostas": 6
+      },
+      {
+        "autor": "@Rafael-zz1zn",
+        "respostas": 5
+      },
+      {
+        "autor": "@LezokaX",
+        "respostas": 5
+      },
+      {
+        "autor": "@Felipekimst",
+        "respostas": 5
+      },
+      {
+        "autor": "@homem-panqueca4272",
+        "respostas": 5
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@Rafael-zz1zn",
+        "comentarios": 6
+      },
+      {
+        "autor": "@luccadeville8173",
+        "comentarios": 4
+      },
+      {
+        "autor": "@juniorrwtf",
+        "comentarios": 3
+      },
+      {
+        "autor": "@SYDNELSONx",
+        "comentarios": 3
+      },
+      {
+        "autor": "@anap-oli-s",
+        "comentarios": 2
+      },
+      {
+        "autor": "@martinhellmann2577",
+        "comentarios": 2
+      },
+      {
+        "autor": "@gameslaerte",
+        "comentarios": 2
+      },
+      {
+        "autor": "@joaorafaeloliveira1781",
+        "comentarios": 2
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 199,
+      "escarnio": 82,
+      "indignacao": 18,
+      "tecnico": 14,
+      "elogio": 9
+    },
+    "percentual": {
+      "neutro": 61.8,
+      "escarnio": 25.5,
+      "indignacao": 5.6,
+      "tecnico": 4.3,
+      "elogio": 2.8
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 56,
+      "likes_acumulados": 184
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 28,
+      "likes_acumulados": 95
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 4,
+      "likes_acumulados": 8
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 4,
+      "likes_acumulados": 4
+    },
+    {
+      "ator": "STF",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Donald Trump",
+      "mencoes": 1,
+      "likes_acumulados": 6
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 1,
+    "comentarios_distintos": 1,
+    "faixas_decimais": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "17:30",
+        "segundos": 1050,
+        "autor": "@saulomaciel21",
+        "likes": 0,
+        "texto": "17:30 só esqueceu de contextualizar e dizer que ele fala que o Arthur não cometeu nenhum crime, mas o bolsonaristas e petistas estão lá cheios de crimes."
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.894,
+    "h_char_mediana": 4.075,
+    "abaixo_limiar_sintetico": 6,
+    "reacao_afetiva_sem_conteudo": 6
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgwjV-li3nODi1B8rrl4AaABAg",
+        "author": "@vaivendo7000",
+        "author_id": "UC2CYMHPtjsFIah414XU3bOg",
+        "text": "BRIGADEIRO FOI DORMIR CHORANDO KKKKKK",
+        "likes": 111,
+        "timestamp": 1790214180,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwHBGHfrToU0a0rm0x4AaABAg",
+        "author": "@satoshi2030",
+        "author_id": "UCntb3cL-iqmIpB5zCoPYVZg",
+        "text": "O Nando sozinho abalou um partido, deixou todos os bots de felinas raivosas. Dito isso o futuro é 3% 😂😂😂😂",
+        "likes": 106,
+        "timestamp": 1790214180,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzcy4h_10VHEeMK57t4AaABAg",
+        "author": "@srm9315",
+        "author_id": "UCgD0WZOnOfcgiP4ZT-KD58g",
+        "text": "Calma felinas não flodem os comentarios com mentiras a gente já sabe que vcs estão nervosas kkk",
+        "likes": 78,
+        "timestamp": 1790214180,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyOgUupy4aLOukhh414AaABAg",
+        "author": "@Pedr0Lima_",
+        "author_id": "UCEmXqHEltO6bjOsNkiPORig",
+        "text": "\"Comeram o mamato. Comeram. Você não ria.\"\nMoura, Nando.",
+        "likes": 74,
+        "timestamp": 1790214180,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx_p1uUBNV93nuhRsN4AaABAg",
+        "author": "@Leandro97Silva28",
+        "author_id": "UCIemAmJxYLN92x4_dLNvjxg",
+        "text": "Imagina ser às pessoas que doaram super chat na tentativa de atacar o Nando e apenas foram zoadas nas respostas, nem os donos do canal leram JAJAJAHAHAHAHAJAJAJAHJAJAJAA",
+        "likes": 68,
+        "timestamp": 1790214300,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyKXc0qrpZY9qglfmp4AaABAg",
+        "author": "@Soares.combryq",
+        "author_id": "UCYDwD9uOlOPU4Mgh2XD7BaA",
+        "text": "Nando Moura é uma voz para despertar a muitos que estão cegos politicamente. Parabéns 👏👏👏👏👏👏👏👏",
+        "likes": 51,
+        "timestamp": 1790214300,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyswUW_yOs939lBJJR4AaABAg",
+        "author": "@SYDNELSONx",
+        "author_id": "UCEvRc6eR6fCnNPO4KXWQrWg",
+        "text": "O cara se converte ao catolicismo justo quanto vai ser candidato a presidente kkkkkk são os milagres das eleições 😂😂😂😂😂😩😩😩😩💅🏼💅🏼💅🏼💅🏼🥰",
+        "likes": 40,
+        "timestamp": 1790214360,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy4W01HU5HaOYOstTJ4AaABAg",
+        "author": "@juniorrwtf",
+        "author_id": "UCtTRN7uSY8XYUsNF3GgsbJQ",
+        "text": "gasolina subiu para 3% e passou renan santos na pesquisa KKKKKKKKKKKKKK",
+        "likes": 37,
+        "timestamp": 1790214360,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzuRHxuHCvyoJhDJ2B4AaABAg",
+        "author": "@juniorrwtf",
+        "author_id": "UCtTRN7uSY8XYUsNF3GgsbJQ",
+        "text": "\"esquece as acusações, imagina uma padaria\"",
+        "likes": 35,
+        "timestamp": 1790214480,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxsOd_eVRv3N19K87t4AaABAg",
+        "author": "@humbertojr290",
+        "author_id": "UCwTf8VR7n7aKZlS3y50jn4g",
+        "text": "Votar em mbl após essa live é impossível.",
+        "likes": 31,
+        "timestamp": 1790214360,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxz_HAUhBWKAwuELGZ4AaABAg",
+        "author": "@arthurf39gripen",
+        "author_id": "UCAolAqoG-9HEzSaWqkWsF_w",
+        "text": "Os carass do missao devem estar cheio de ódio do nando kkkkkkk",
+        "likes": 27,
+        "timestamp": 1790214300,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxi4r8d4darjiICXpF4AaABAg",
+        "author": "@rodrigoocatanha",
+        "author_id": "UC2w-X38scm1kvkqq0FCqH3Q",
+        "text": "Hj é com ou sem bot??? 😂😂😂😂😂",
+        "likes": 26,
+        "timestamp": 1790214180,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyz7jYN14lLx6jf-Vh4AaABAg",
+        "author": "@Samuellemosz",
+        "author_id": "UCqDWfttjwXGH-sDgwh0pwRg",
+        "text": "Parabéns, Nando por expor com fatos esse partido maldito",
+        "likes": 25,
+        "timestamp": 1790214240,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzil3B2VEp_7XM9Tgp4AaABAg",
+        "author": "@Leandro97Silva28",
+        "author_id": "UCIemAmJxYLN92x4_dLNvjxg",
+        "text": "Muito bom, depois de ouvir as atrocidades do MBL eu quero distância desse partido imundo.",
+        "likes": 24,
+        "timestamp": 1790214240,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyBBwJJEfuv0rJg0l14AaABAg",
+        "author": "@Yanlin707",
+        "author_id": "UCBAus8OOCOB5fYFYa7MRTWQ",
+        "text": "Caraca, Nando arregou até pro Chief, como assim ele nunca chamou o chief de nazista? O cara desceu a lenha com essa historia da runa odal que era apito de cachorro e tudo  kkkkkkkkkkkkkkkkkkkkkkkkkkkkk que djabo foi isso",
+        "likes": 21,
+        "timestamp": 1790214240,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx2991XUcTkxI7ChaZ4AaABAg",
+        "author": "@mikaeldev1",
+        "author_id": "UCgwUsRV8CJiijGR17lU6yCw",
+        "text": "dito isso, vote 14",
+        "likes": 19,
+        "timestamp": 1790214180,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyFYI-tyt4E62aMf5t4AaABAg",
+        "author": "@VictorLMC",
+        "author_id": "UC1mKz7ZDNwElShHCPFUeQ3w",
+        "text": "Oncinhas missionárias: O furo é glory hole",
+        "likes": 18,
+        "timestamp": 1790214420,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxDKrPd8gD-NlEdAg14AaABAg",
+        "author": "@JovemLiberal",
+        "author_id": "UCPcF0t84N6mGW5AttXly3eg",
+        "text": "Nando Moura herói MUNDIAL !",
+        "likes": 18,
+        "timestamp": 1790214180,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyM-PsoiGuD_180fPx4AaABAg",
+        "author": "@SYDNELSONx",
+        "author_id": "UCEvRc6eR6fCnNPO4KXWQrWg",
+        "text": "OS CARA VÃO VOTAR EM PARTIDO QUE FAZ PROPAGANDA ELEITORAL VESTIDO DE POWER RANGER KKKKKKKKK PARTIDO INFANTO JUVENIL SUB 15 KKKKK😂😂",
+        "likes": 17,
+        "timestamp": 1790214240,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgylBWEovdDjtMzM9Gd4AaABAg",
+        "author": "@LezokaX",
+        "author_id": "UCEe-NWxK60EWvm7VR25ZhRg",
+        "text": "Nando é brabo! O terror da felinada😂😂😂😂😂",
+        "likes": 17,
+        "timestamp": 1790214180,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzjvNOlm_9b6ACEywl4AaABAg",
+        "author": "@Carlos_Poly",
+        "author_id": "UCvJcVIG-NIwR6NfqGSgEuBw",
+        "text": "Marcelo Brigadeiro vai chorar de cócoras no banheiro por ter sido ignorado com seus superchats de $50, se ficou incomodado é porque sentiu 😂😂😂😂😂",
+        "likes": 15,
+        "timestamp": 1790214300,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwL5UehNIaBGUX2Z4B4AaABAg",
+        "author": "@_Korb",
+        "author_id": "UCaRxPkS6NrYiZBrhz6aj2hA",
+        "text": "Eu gostava do Nando mas ele inventa e distorce muita coisa, virou um monark da vida, nem os entrevistadores acreditam nele kkkk, não gosto do MBL e nem defendo eles porém gosto de acompanhar tudo, e quem acompanha sabe que o Nando distorce muito. parem de ser gado de políticos e sub celebridades!",
+        "likes": 15,
+        "timestamp": 1790214120,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwHBGHfrToU0a0rm0x4AaABAg.Ab7Ee35reFpAb7EqiaO4XK",
+        "author": "@Pedr0Lima_",
+        "author_id": "UCEmXqHEltO6bjOsNkiPORig",
+        "text": " @carlos_gonzales11  Chegou a primeira felina.",
+        "likes": 14,
+        "timestamp": 1790214300,
+        "parent_id": "UgwHBGHfrToU0a0rm0x4AaABAg.Ab7Ee35reFpAb7EhVyJX85",
+        "is_reply": true
+      },
+      {
+        "id": "UgzOsHXp_DYb00p_BF54AaABAg",
+        "author": "@EuLuandeLima",
+        "author_id": "UCDZ0Yk-klmkbpFaVrSnIG_g",
+        "text": "PODCAST 3 IRMÃOS BATENDO PALMA PARA MALUCO DANÇAR. FARMAR LIKE E CORTE EM CIMA DO DOIDO.",
+        "likes": 13,
+        "timestamp": 1790214240,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw1BsIxaCT_msihMmh4AaABAg",
+        "author": "@Felipekimst",
+        "author_id": "UCFCeqBAwxCrU9fWr6cbxjug",
+        "text": "Sobre o Emmanuel:\n\nSem galhofa quem for comentar aqui\n\nOntem o Renato do MBL disse que aquele trecho onde está escrito que o the phallic man é o Emmanuel não é trecho do texto to advogado, mas sim o trecho literal de uma denuncia que foi anexada ao processo, onde eles falavam que estavam recebendo acusações falsas e estavam levando para apuração.\n\nAlguém com acesso de advogado pode postar aqui ou comentar para ver qual versão é verdadeira?",
+        "likes": 11,
+        "timestamp": 1790214180,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgwJ81YRzgDp9lLJdkl4AaABAg",
+        "author": "@saulomaciel21",
+        "author_id": "UCZ4-ZUgOGDUxEfYGDLUcH9A",
+        "text": "17:30 só esqueceu de contextualizar e dizer que ele fala que o Arthur não cometeu nenhum crime, mas o bolsonaristas e petistas estão lá cheios de crimes.",
+        "likes": 0,
+        "timestamp": 1790214939,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgwCtficJDDRzzACmDx4AaABAg",
+        "author": "@carlosBispo-w8j",
+        "author_id": "UC-UIlRpmGoDquHxR-AwB4rA",
+        "text": "BRIGUEM DESGRAÇADOS BRIGUEM KKK",
+        "likes": 0,
+        "timestamp": 1790214952,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwJ81YRzgDp9lLJdkl4AaABAg",
+        "author": "@saulomaciel21",
+        "author_id": "UCZ4-ZUgOGDUxEfYGDLUcH9A",
+        "text": "17:30 só esqueceu de contextualizar e dizer que ele fala que o Arthur não cometeu nenhum crime, mas o bolsonaristas e petistas estão lá cheios de crimes.",
+        "likes": 0,
+        "timestamp": 1790214939,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwzroW_SZZL22GlhEV4AaABAg",
+        "author": "@ClaudeteM.F",
+        "author_id": "UCM2FR5xSFovAL9EsFTi9g7A",
+        "text": "👑Monarquia para derrubar STF,  os 3 poderes. Ninguém \"gosta que acaba em pizza🍕. Plebiscito e Monarquia. Povo tem que pedir devolta a monarquia. República é \"toma lá da cá\".",
+        "likes": 0,
+        "timestamp": 1790214938,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw8Eu9ijKLFw6sJNn94AaABAg",
+        "author": "@leocosta738",
+        "author_id": "UCqsTkux-AvjUS83_z3hcV8A",
+        "text": "Cu de areia HAHAHAHAHA",
+        "likes": 0,
+        "timestamp": 1790214900,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwRTJP5D8JNlnnA2ZR4AaABAg",
+        "author": "@canaldodnao4498",
+        "author_id": "UCQ_OWMp0sTW9Cm3mHs2q9vQ",
+        "text": "Na boa esse robertinho ou é mt burro ou é conivente com td é escroto.",
+        "likes": 0,
+        "timestamp": 1790214900,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyAuDybKuB9nPQi3Xd4AaABAg",
+        "author": "@juniorjesus5416",
+        "author_id": "UCEPoP5yiqVDG8wC_IlX14EA",
+        "text": "Um detalhe muito importante é que o Renan bate palmas para curtis yarvin . As declarações e escritos de Curtis Yarvin sobre pessoas negras, raça e a história da escravidão são amplamente considerados racistas, supremacistas e eugenistas.   Agora me diz se eu sendo negro poderia votar num candidato que bate palmas pra esse tipo de ser humano?",
+        "likes": 0,
+        "timestamp": 1790214900,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgziPjsp-CZrtQGP5wd4AaABAg",
+        "author": "@tchelinho9",
+        "author_id": "UC51C5apses1-OnXHoIXc40g",
+        "text": "Existe o MBL antes e depois dos áudios . Viraram um completo lixo. Único que consegue se salvar mais ou menos ainda é o Kim Katetenol",
+        "likes": 0,
+        "timestamp": 1790214900,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwD_tvhU-WBRoceYhZ4AaABAg",
+        "author": "@josebonifacio6478",
+        "author_id": "UCFtouEYQeK6yt3zLH943Njw",
+        "text": "O Nando Moura enchendoa  boca para falar das perversidades do Missão, mas em 2018 quando o Bolsonaro falava em fuzilar petralhas, que a ditadura tinha que torturar e matar mais, favorável a tortura, a \"fraquejada\" e nem por isso ele deixou de fazer campanha aberta para o Bolsonaro.\n\nAgora que o Missão está atacando diretamente >ELE< (Nando Moura), de repente ele se importa com as opiniões extremistas do partido.\n\nDois lixos, o Nando Moura e o Missão",
+        "likes": 0,
+        "timestamp": 1790214900,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy2YtK1N9nEruOZ5NV4AaABAg",
+        "author": "@brenogarcia99",
+        "author_id": "UCH6ZVOqYI7QuABl7-wvp1Rg",
+        "text": "O pior é saber que ele esta falando a verdade sobre o MBL! Pior de tudo é isso(porque é estarrecedor isso ser verdade), nunca concordei com o Nando na minha vida, até este momento que ele decidiu expor todos os absurdos desse grupo.",
+        "likes": 0,
+        "timestamp": 1790214900,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzzzinbB1e4zE5aGFB4AaABAg",
+        "author": "@tryck6760",
+        "author_id": "UCz3DBmsmzA3Y95O2GJKPz-A",
+        "text": "Boa Nando",
+        "likes": 0,
+        "timestamp": 1790214900,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxtgJtEHeCUJoJIkxN4AaABAg.Ab7FvS9DV6cAb7G9Uzxoj3",
+        "author": "@adelinoribeiro5988",
+        "author_id": "UC9D1aTitDb7UYcDp8sguxug",
+        "text": "Cara, quem jogou bot no flow foi a equipe do Nando. O cara teve mais vizualição do que os presidenciaveis ? Tu acredita nisso mesmo? hahahahhaa",
+        "likes": 0,
+        "timestamp": 1790214964,
+        "parent_id": "UgxtgJtEHeCUJoJIkxN4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwlPKHq2yGZDB45exF4AaABAg",
+        "author": "@adelinoribeiro5988",
+        "author_id": "UC9D1aTitDb7UYcDp8sguxug",
+        "text": "Estão apagando as mensagens aqui também? hahhahaha",
+        "likes": 0,
+        "timestamp": 1790214840,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgwPFW2aZ1auIoejefV4AaABAg",
+        "author": "@Ignoscentia",
+        "author_id": "UCKLmz7DxSqM19EJ3cqWAdwQ",
+        "text": "o mais triste disso é que mesmo com todo o exposto eles já estão tão encrustados na política que o povo (nós) não entendemos o real impacto desse partido no país, depois que receberem 250 milhões de fundos, \ne eles vão receber.",
+        "likes": 1,
+        "timestamp": 1790214540,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzqpGQAff-LWGBKkg14AaABAg",
+        "author": "@PauloHenrique-di3rt",
+        "author_id": "UCx2NwsZ6uLDLEU6wHBtvFRA",
+        "text": "O maior inimigo do MBL é o próprio MBL.",
+        "likes": 1,
+        "timestamp": 1790214480,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzuRHxuHCvyoJhDJ2B4AaABAg.Ab7FEZUBsceAb7G5eHpGOB",
+        "author": "@INVOID_362",
+        "author_id": "UCkgzLPD6URPjEiK7OtBUf8w",
+        "text": " @Bernardo-m1v  Esquece o mérito é foda, kkkkkkkkkk",
+        "likes": 1,
+        "timestamp": 1790214931,
+        "parent_id": "UgzuRHxuHCvyoJhDJ2B4AaABAg.Ab7FEZUBsceAb7Fh3qKEVq",
+        "is_reply": true
+      },
+      {
+        "id": "UgyVzIdpvmhw5d2MaLt4AaABAg",
+        "author": "@quevai",
+        "author_id": "UCm_oBWInMLlQegkoT_6oGgw",
+        "text": "3% de intenção de voto, 14% de rejeição... Parabéns MBL, realmente o povo está conhecendo vocês",
+        "likes": 1,
+        "timestamp": 1790214480,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzbC7RmVfIar12y80l4AaABAg",
+        "author": "@joaorafaeloliveira1781",
+        "author_id": "UCwztQlBDfsb6xpPmmo7iS-w",
+        "text": "O clima da viagem dos Irmãos com o Renan vai estar uma delicia kkkkkkkkkk\n\nRobertinho, tome vergonha na cara homi, deixa de ser oncinha",
+        "likes": 1,
+        "timestamp": 1790214420,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxzoCC5Q2dpsfb-79N4AaABAg.Ab7F4wL2p6DAb7FtSjBJdk",
+        "author": "@luccadeville8173",
+        "author_id": "UCP4TP-KioemFAOnJ08YfpoA",
+        "text": "Não mas serve como funil de venda, chama atenção, galera vai pro canal dele e lá ele oferece curso superfaturado de R$ 2,500 pra tonto igual você 😂",
+        "likes": 1,
+        "timestamp": 1790214840,
+        "parent_id": "UgxzoCC5Q2dpsfb-79N4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyFYI-tyt4E62aMf5t4AaABAg.Ab7F2KirXKQAb7FrWxQ0FC",
+        "author": "@tchelinho9",
+        "author_id": "UC51C5apses1-OnXHoIXc40g",
+        "text": "kkkkkkkkkkkkkkkkkkkk",
+        "likes": 1,
+        "timestamp": 1790214840,
+        "parent_id": "UgyFYI-tyt4E62aMf5t4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyswUW_yOs939lBJJR4AaABAg.Ab7F1SZccRUAb7FLBifHds",
+        "author": "@saulomaciel21",
+        "author_id": "UCZ4-ZUgOGDUxEfYGDLUcH9A",
+        "text": " @SYDNELSONx  na verdade isso aconteceu bem antes.",
+        "likes": 1,
+        "timestamp": 1790214540,
+        "parent_id": "UgyswUW_yOs939lBJJR4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwPaAkWD1FNjpcwHEZ4AaABAg",
+        "author": "@enzonicollaskratos3951",
+        "author_id": "UCmCERRKjMmmh5kMtlivZsEg",
+        "text": "Parabéns nando",
+        "likes": 1,
+        "timestamp": 1790214360,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzsJTMFF-5Be-MWsAJ4AaABAg",
+        "author": "@luccadeville8173",
+        "author_id": "UCP4TP-KioemFAOnJ08YfpoA",
+        "text": "RENANN 14 🇧🇷🇧🇷🇧🇷🇧🇷",
+        "likes": 1,
+        "timestamp": 1790214360,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyGNl2-pC4jLGug2FF4AaABAg.Ab7EylE65KqAb7FVMDmvvo",
+        "author": "@pie---",
+        "author_id": "UC8IMgGmeM5wNBmxqH7SQLsQ",
+        "text": "você não precisa acreditar nele. Acredite em tudo aquilo que sai da boca dos seus próprios políticos de estimação",
+        "likes": 1,
+        "timestamp": 1790214660,
+        "parent_id": "UgyGNl2-pC4jLGug2FF4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzfWH4oozXmWBnnjBF4AaABAg",
+        "author": "@cecillyana5508",
+        "author_id": "UCrLnheRzyT5Xgl4i9sixkRw",
+        "text": "Achei que tinha algo mas é so ele dizendo que muitas pessoas sabem nao foi com ele ou quem tem lealdade igual ao mbl e um monte de coisas que estao na live do mbl do canal do Arthur etc coisas que todo mundo ja sabe qual a novidade? 000000 \nNenhuma",
+        "likes": 1,
+        "timestamp": 1790214360,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "Ugzcy4h_10VHEeMK57t4AaABAg.Ab7EhBmV5-sAb7FcixBZQb",
+        "author": "@leko_br",
+        "author_id": "UCsUh_35gvbuhLwIzvaHwd6w",
+        "text": " @cortesdamissão014  só não cresce mais que a margem de erro 🤣🤣🤣",
+        "likes": 3,
+        "timestamp": 1790214720,
+        "parent_id": "Ugzcy4h_10VHEeMK57t4AaABAg.Ab7EhBmV5-sAb7FP8UDAS6",
+        "is_reply": true
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@tchelinho9",
+        "likes": 1,
+        "h_char": -0.0,
+        "chars": 20,
+        "emoji_puro": false,
+        "texto": "kkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@Soares.combryq",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 10,
+        "emoji_puro": true,
+        "texto": "🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣"
+      },
+      {
+        "autor": "@LezokaX",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 5,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂😂"
+      },
+      {
+        "autor": "@ThaBlindRoosta",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 1742,
+        "emoji_puro": false,
+        "texto": "KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@FernandoNunes-r8c",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 7,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂😂😂😂"
+      },
+      {
+        "autor": "@minhaopiniaoepronto",
+        "likes": 0,
+        "h_char": 1.72,
+        "chars": 42,
+        "emoji_puro": false,
+        "texto": "Kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk\nComediante"
+      },
+      {
+        "autor": "@Gabriel-uh4ek",
+        "likes": 1,
+        "h_char": 2.32,
+        "chars": 5,
+        "emoji_puro": false,
+        "texto": "Exato"
+      },
+      {
+        "autor": "@luccadeville8173",
+        "likes": 1,
+        "h_char": 2.41,
+        "chars": 18,
+        "emoji_puro": false,
+        "texto": "RENANN 14 🇧🇷🇧🇷🇧🇷🇧🇷"
+      },
+      {
+        "autor": "@tryck6760",
+        "likes": 0,
+        "h_char": 2.5,
+        "chars": 9,
+        "emoji_puro": false,
+        "texto": "Boa Nando"
+      },
+      {
+        "autor": "@herick14",
+        "likes": 1,
+        "h_char": 2.5,
+        "chars": 21,
+        "emoji_puro": false,
+        "texto": "Abalou sim kkkkkkkkkk"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@FulanoDeTal1010",
+        "likes": 0,
+        "h_char": 4.66,
+        "chars": 523,
+        "emoji_puro": false,
+        "texto": " @CaioAugusto4875  Brigadeiro SEMPRE contou aquelas histórias. SEMPRE. O Nando disse que o Brigadeiro passou por um escrutínio de 3 anos antes de vender o produto de treino do Brigadeiro. Que escrutínio foi esse que enquanto estava vendendo curso com o cara ele não era criminoso? Foi só romper a amizade que começou atacar o cara? O Nando é hipocrita, isso que ele é. Essa questão do Curtis Yarvim que ele diz que “era divertido ser nazista” é LITERALMENTE uma análise e diz que está comparando com o MBL. Ele é desonesto."
+      },
+      {
+        "autor": "@RaphaelWellerson",
+        "likes": 1,
+        "h_char": 4.66,
+        "chars": 76,
+        "emoji_puro": false,
+        "texto": "Quem apoia e defende partido político é BANDIDO. Sem mais! Pau no C# do MBL!"
+      },
+      {
+        "autor": "@satoshi2030",
+        "likes": 0,
+        "h_char": 4.64,
+        "chars": 263,
+        "emoji_puro": false,
+        "texto": "​ @_Korb Vc só só sitou nomes, mas não respondeu a perguntas. Quais foram as distorções que o nando fez contra o mbl?? Pq o vídeo do pudim tá completo no YouTube para qualquer um ver. E de fato o Renan zombou da profissão da mulher, ou vc vai me dizer que era IA?"
+      },
+      {
+        "autor": "@solitudegfx",
+        "likes": 1,
+        "h_char": 4.6,
+        "chars": 68,
+        "emoji_puro": false,
+        "texto": "CONTINUA ACUSANDO SEM PROVA NENHUMA, é o raluca dois esse desgraçado"
+      },
+      {
+        "autor": "@Mao1949s",
+        "likes": 2,
+        "h_char": 4.59,
+        "chars": 200,
+        "emoji_puro": false,
+        "texto": "Renan Santos é um pagão mitraísta que acredita no tecno feudalismo da NRX como saída pro Brasil. É um verme que defende as ideias eugenistas de Curtis Yarvin, BAP e Peter Thiel. Quer ser o \"CEO\" do BR"
+      },
+      {
+        "autor": "@o_mateuscampos",
+        "likes": 8,
+        "h_char": 4.58,
+        "chars": 85,
+        "emoji_puro": false,
+        "texto": "Agora é aguardar as felinas aparecerem com o \"AqUi O nAnDo NãO aPaGa Os CoMeNtÁrIoS\"."
+      },
+      {
+        "autor": "@Mao1949s",
+        "likes": 0,
+        "h_char": 4.57,
+        "chars": 717,
+        "emoji_puro": false,
+        "texto": "Renan Santos já falava em 2022. \"Precisamos virar uma SEITA, e não somente um partido \". O comportamento das felinas do MIJÃO, em especial os da bolha do X/Twitter provam que ele conseguiu. Tratam um adolescente de 40 anos, pagão mitraísta, como se fossem um caudilho, um grande líder, com feitos extraordinários e que vai transformar o Brasil - sendo o \"CEO\" da tecnocracia feudalista (leia-se entregar o Estado brasileiro, pra elite financeira empresarial, se inspirando nos bilionários do Vale do Silício, financiados pelo Estado).-, quando o maior feito da vida dele, foi ter sido chamado de \"um sugar baby ousado e valioso\" pela The Economist em 2026. A pvtinha do mercado financeiro e das elites internacionais."
+      },
+      {
+        "autor": "@anap-oli-s",
+        "likes": 0,
+        "h_char": 4.57,
+        "chars": 535,
+        "emoji_puro": false,
+        "texto": "Rapazes (me inscrevi há pouco tempo, desculpe que não sei direito o nome de vocês ainda): vocês ficaram chocados e até incrédulos muitas vezes porque tudo o que o Nando contou é HORRENDO DEMAIS e em qualquer pessoa normal (como vcs), que inclusive conhecem pessoalmente o povo MBL/Missão, então isso causa até mesmo um trauma, uma negação, porque é a decepção é uma das piores coisas que podemos sentir. Pesquisem sobre lavagem cerebral, \"funcionamento\" de seitas e vocês vão conseguir entender melhor isso tudo. Obrigada pelo podcast."
+      },
+      {
+        "autor": "@ClaudeteM.F",
+        "likes": 0,
+        "h_char": 4.57,
+        "chars": 173,
+        "emoji_puro": false,
+        "texto": "👑Monarquia para derrubar STF,  os 3 poderes. Ninguém \"gosta que acaba em pizza🍕. Plebiscito e Monarquia. Povo tem que pedir devolta a monarquia. República é \"toma lá da cá\"."
+      },
+      {
+        "autor": "@az_midnight",
+        "likes": 2,
+        "h_char": 4.55,
+        "chars": 153,
+        "emoji_puro": false,
+        "texto": " @_Korb  Mas o próprio Brigadeiro falou, ele mostrou o vídeo. O do pudim, Renan falou na live, ele também mostrou o vídeo. Está descontextualizado então?"
+      }
+    ]
+  }
+}

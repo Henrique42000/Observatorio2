@@ -1,0 +1,631 @@
+{
+  "video_id": "LL06xePN5k0",
+  "gerado_em": "2026-12-09T05:15:08.897Z",
+  "total_comentarios": 177,
+  "autores_unicos": 116,
+  "duracao_video_seg": 105,
+  "curtidas": {
+    "coletado": true,
+    "total_likes": 489,
+    "media": 2.76,
+    "mediana": 0,
+    "maximo": 74,
+    "gini": 0.8402,
+    "pct_zero_likes": 57.6,
+    "concentracao_top5_pct": 37.8,
+    "concentracao_top10_pct": 54.4
+  },
+  "threads": {
+    "comentarios_raiz": 90,
+    "respostas": 87,
+    "taxa_resposta_pct": 49.2,
+    "raizes_com_resposta": 42,
+    "max_respostas_em_uma_raiz": 11,
+    "top_raizes": [
+      {
+        "raiz_id": "UgzjMYD9cHGJxNh7L1p4AaABAg",
+        "autor_raiz": "@RichardApronta",
+        "respostas": 11,
+        "texto_raiz": "Pow a atitude dele foi errada mais  não é mulher mesmo é um homem e ponto final Deus criou e mulher não mulher pra virar homem nem vice e Versa tipo acho errado no modo das pessoas falarem com essas pessoas mais cada um "
+      },
+      {
+        "raiz_id": "UgzLR5ALIHUAonVtb854AaABAg",
+        "autor_raiz": "@FREESTEPCWB",
+        "respostas": 8,
+        "texto_raiz": "Espero que seja presa"
+      },
+      {
+        "raiz_id": "UgyNqae23HnuaYK_8R14AaABAg",
+        "autor_raiz": "@ricardomariliamonteiro",
+        "respostas": 6,
+        "texto_raiz": "Cadeia pra essa criminosa"
+      },
+      {
+        "raiz_id": "UgyIlLHx4br48OiKrLh4AaABAg",
+        "autor_raiz": "@Unkmmon",
+        "respostas": 5,
+        "texto_raiz": "Luta tanto contra crimes que foi presa porque tava fazendo baderna em outro país, sem pudor algum. Nojo desse tipo de pessoa, e mais nojo ainda dos que defendem e endeusam ela."
+      },
+      {
+        "raiz_id": "UgxjMQYT-GKuUxlj_W54AaABAg",
+        "autor_raiz": "@JoaoLuiz73",
+        "respostas": 4,
+        "texto_raiz": "Ele vai registrar BO como tentativa de homicídio."
+      },
+      {
+        "raiz_id": "UgybYTQSPvea7OHpah14AaABAg",
+        "autor_raiz": "@alessonlr",
+        "respostas": 3,
+        "texto_raiz": "em se tratando dessa cara, acho que ela fez foi pouco!!!!"
+      },
+      {
+        "raiz_id": "UgzVD57jfhXOlMZJQ7Z4AaABAg.AdWxiME-gCdAdXCVLwIf-O",
+        "autor_raiz": "@jardellucas3",
+        "respostas": 3,
+        "texto_raiz": "Discutir é uma coisa, ser transfobico e transgredir a lei é outra! Perdeu a razão, Malevola certíssima."
+      },
+      {
+        "raiz_id": "UgyIlLHx4br48OiKrLh4AaABAg.AdWptgnj99sAdXCm0GEukH",
+        "autor_raiz": "@Unkmmon",
+        "respostas": 3,
+        "texto_raiz": "​ @tojizsz  Concordo completamente irmão, violência não resolve muita coisa. Acho que alguém tem que dizer isso pra malévola, não?"
+      }
+    ]
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 101,
+      "escarnio": 17,
+      "indignacao": 33,
+      "elogio": 14,
+      "tecnico": 12
+    },
+    "percentual": {
+      "neutro": 57.1,
+      "escarnio": 9.6,
+      "indignacao": 18.6,
+      "elogio": 7.9,
+      "tecnico": 6.8
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Polícia / Justiça / Lei",
+      "mencoes": 17,
+      "pct": 9.6,
+      "likes_total": 23
+    },
+    {
+      "ator": "Malévola Alves",
+      "mencoes": 15,
+      "pct": 8.5,
+      "likes_total": 47
+    },
+    {
+      "ator": "3vê / Convidados / Haters",
+      "mencoes": 4,
+      "pct": 2.3,
+      "likes_total": 2
+    },
+    {
+      "ator": "Engenheiro Léo / MBL",
+      "mencoes": 2,
+      "pct": 1.1,
+      "likes_total": 2
+    },
+    {
+      "ator": "Felca / Nando / Ben Mendes",
+      "mencoes": 2,
+      "pct": 1.1,
+      "likes_total": 14
+    },
+    {
+      "ator": "Bolsonaro / Lula / Política",
+      "mencoes": 1,
+      "pct": 0.6,
+      "likes_total": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 0,
+    "comentarios_distintos": 0,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": []
+  },
+  "entropia": {
+    "h_char_media": 3.72,
+    "h_char_mediana": 3.97,
+    "abaixo_limiar_sintetico": 5,
+    "reacao_afetiva_sem_conteudo": 7
+  },
+  "brigading": {
+    "aplicavel": false,
+    "resolucao_mediana_seg": 604800,
+    "picos_z_maior_3": []
+  },
+  "reviravoltas_ironicas": [],
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgybYTQSPvea7OHpah14AaABAg",
+        "author": "@alessonlr",
+        "likes": 74,
+        "is_reply": false,
+        "text": "em se tratando dessa cara, acho que ela fez foi pouco!!!!",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgxPCPXoyuYVPWNrjtt4AaABAg",
+        "author": "@TV-ud6sq",
+        "likes": 35,
+        "is_reply": false,
+        "text": "Certíssima",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzcPEaw5BgV_F-fsdt4AaABAg",
+        "author": "@EneasTinhaRazão",
+        "likes": 26,
+        "is_reply": false,
+        "text": "O padrão dos comentários demonstra a razão do nosso país estar desse jeito e indica que estamos mesmo no fim dos tempos.",
+        "tempo_relativo": "2 weeks ago (edited)"
+      },
+      {
+        "id": "UgxWgcdtA4a05KiuoIh4AaABAg",
+        "author": "@luckyman5958",
+        "likes": 25,
+        "is_reply": false,
+        "text": "Que mira espetacular! Absolut cinema!",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgyIlLHx4br48OiKrLh4AaABAg",
+        "author": "@Unkmmon",
+        "likes": 25,
+        "is_reply": false,
+        "text": "Luta tanto contra crimes que foi presa porque tava fazendo baderna em outro país, sem pudor algum. Nojo desse tipo de pessoa, e mais nojo ainda dos que defendem e endeusam ela.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzJx8uQjfiWiwwuWNx4AaABAg",
+        "author": "@gabrielbarbosa8681",
+        "likes": 22,
+        "is_reply": false,
+        "text": "Hauahauahauaha\nEsse mano q põe engenheiro na frente do nome pra parecer inteligente tomou foi pouco. \nImagina todo mundo q tem diploma metendo o título antes do nome. \nHauhuahauha",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgyLg6eAvSHzITIBMRh4AaABAg",
+        "author": "@bicarva",
+        "likes": 17,
+        "is_reply": false,
+        "text": "Foi é pouco. Chega de sentar pra dialogar com louco!",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugx3oJOYzmjtWVcAxE54AaABAg",
+        "author": "@VanderMiranda-e6r9i",
+        "likes": 14,
+        "is_reply": false,
+        "text": "Leo deu tapa no Nando Moura ........o inferno e aqui mesmo malévola .....e aqui mesmo",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugws9mStgqrDeBMkCsF4AaABAg",
+        "author": "@pauleenha_nvs",
+        "likes": 14,
+        "is_reply": false,
+        "text": "Nunca errou!",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzjMYD9cHGJxNh7L1p4AaABAg.AdWWoRj7jbpAdWXc05FGoY",
+        "author": "@helenslopes",
+        "likes": 14,
+        "is_reply": true,
+        "text": "Vamos aprender a diferença de \"mais\" e \"mas\"? \nAlém disso, Deus criou todo o universo, criou todos os seres vivos. No mundo animal tem até espécies que trocam de sexo, tem comportamento com seres do mesmo sexo, passam por transformações físicas e etc. Deus nos deu o livre arbítrio. Jesus veio e pregou o amor, aí vem pessoas do nada usar o nome dele pra propagar ódio e exclusão.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzcPEaw5BgV_F-fsdt4AaABAg.AdXBqdcJe5YAdXWkxYyG8Y",
+        "author": "@felipe21279",
+        "likes": 13,
+        "is_reply": true,
+        "text": "engeléia léo passou a carreira inteira xingando, intimidando e ameaçando os outros, acabou encontrando alguém igualmente doido KKKKKK",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgyIlLHx4br48OiKrLh4AaABAg.AdWptgnj99sAdWuhrv078q",
+        "author": "@tojizsz",
+        "likes": 13,
+        "is_reply": true,
+        "text": "A malévola pode ser completamente ruim e até ser a pior pessoa do mundo, mas isso não significa que ela precisa ser morta ou sofrer violência. Fora também que ela apenas reagiu no impulso nesse debate, por que ela foi chamada de homem e esses pensamentos só fazem o preconceito se espalhar.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgyVhvyXKKKYV29t5vR4AaABAg",
+        "author": "@jovaniaramos632",
+        "likes": 13,
+        "is_reply": false,
+        "text": "Saiu do flagrante.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgyVhvyXKKKYV29t5vR4AaABAg.AdWWFoCsogsAdWfNGpeFjR",
+        "author": "@angelicaaparecidaduartealves",
+        "likes": 13,
+        "is_reply": true,
+        "text": "O eng Léo deveria ter tomado uma cadeirada em seguida kkkk\n\nCara sem noção!",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgyIlLHx4br48OiKrLh4AaABAg.AdWptgnj99sAdXCOUDrJ2F",
+        "author": "@jardellucas3",
+        "likes": 11,
+        "is_reply": true,
+        "text": "Transfobia precisa ser combatida! Independente de qualquer coisa, o cara errou feio!",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgxD8-uivQZqMgG8_9J4AaABAg",
+        "author": "@Regiane359",
+        "likes": 11,
+        "is_reply": false,
+        "text": "Ate aparece um doido igual vç e lhe larga a mao tambem",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzLR5ALIHUAonVtb854AaABAg",
+        "author": "@FREESTEPCWB",
+        "likes": 10,
+        "is_reply": false,
+        "text": "Espero que seja presa",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzLR5ALIHUAonVtb854AaABAg.AdWmIgZTJkwAdWpb9lGQj2",
+        "author": "@DaianaPereiradaSilva-r1e",
+        "likes": 10,
+        "is_reply": true,
+        "text": "Quem tem que ser preso é o Transfóbico e vc se tiver com pena, vai junto com ele pra cela",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzjMYD9cHGJxNh7L1p4AaABAg",
+        "author": "@RichardApronta",
+        "likes": 8,
+        "is_reply": false,
+        "text": "Pow a atitude dele foi errada mais  não é mulher mesmo é um homem e ponto final Deus criou e mulher não mulher pra virar homem nem vice e Versa tipo acho errado no modo das pessoas falarem com essas pessoas mais cada um tem seu livre arbítrio e no juízo final Deus vai decidir entre céu e inferno mais pela bíblia quem pratica esse tipo de pecado é abominável aos olhos de Deus é inferno mesmo Deus ama o pecador mais detesta o pecado",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzjMYD9cHGJxNh7L1p4AaABAg.AdWWoRj7jbpAdWY5ZJYcvg",
+        "author": "@FAZZUELLE",
+        "likes": 8,
+        "is_reply": true,
+        "text": "Deus mandou vc não se meter, senão vc vai pro inferno junto. Bjs",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzyTZV6rUImcsWGtJZ4AaABAg",
+        "author": "@Deborafreitas1302",
+        "likes": 7,
+        "is_reply": false,
+        "text": "Mereceu",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzjMYD9cHGJxNh7L1p4AaABAg.AdWWoRj7jbpAdWijbYU_R6",
+        "author": "@filipenathan2800",
+        "likes": 6,
+        "is_reply": true,
+        "text": " @helenslopes 👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻 obrigado Helen, é revoltante estes usando o nome de Deus pra espalhar ódio. Nunca deve ter passado uma situação discriminatória na vida.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugz47hvJxKZ_afuhCp94AaABAg",
+        "author": "@virginiaalvarezcardoso",
+        "likes": 5,
+        "is_reply": false,
+        "text": "Ainda estão dando voz pra essa pessoa sem noção de nada",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzFJM2R8fomose7IOB4AaABAg.AdXE77wAjwUAdZJOz0-jXE",
+        "author": "@rarestressed",
+        "likes": 4,
+        "is_reply": true,
+        "text": "Ser transfobico já é uma violência. Não confunda a reação do oprimido com a do agressor. Será que assim aprende a respeitar as pessoas trans?",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgyNqae23HnuaYK_8R14AaABAg.AdX4lDdxavnAdX5TvJOYJY",
+        "author": "@JônatasRodriguesdossantos-j4w",
+        "likes": 4,
+        "is_reply": true,
+        "text": "Gente lixo preconceituoso que merece cadeia",
+        "tempo_relativo": "2 weeks ago"
+      }
+    ],
+    "com_timestamp": [],
+    "sem_likes": [
+      {
+        "id": "Ugws2Sl-CqBaSqZHv794AaABAg",
+        "author": "@abramelimm",
+        "likes": 0,
+        "is_reply": false,
+        "text": "O traveco é um machão mesmo \n😂😂😂😂",
+        "tempo_relativo": "9 days ago"
+      },
+      {
+        "id": "UgyckczsNgwOmjIKqc54AaABAg",
+        "author": "@Grazielajer",
+        "likes": 0,
+        "is_reply": false,
+        "text": "ANTES DE MAIS NADA, NÃO SOU TRANSFOBIACA. SÓ NÃO RESPEITO PESSOAS DESSE TIPO. SEM EDUCAÇÃO.",
+        "tempo_relativo": "12 days ago (edited)"
+      },
+      {
+        "id": "Ugzqp2WATn5WIPSN8AJ4AaABAg",
+        "author": "@DaveDantasAlmeida",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Pegar esse lixo na rua e sair na pancada, pelo jeito esse verme gosta de sair na pancada , isso aí, bora sair na pancada verme de ser humano",
+        "tempo_relativo": "13 days ago"
+      },
+      {
+        "id": "UgxEVQvpWTGaa7C2N914AaABAg",
+        "author": "@belckiorteodoro2584",
+        "likes": 0,
+        "is_reply": false,
+        "text": "É isso aí! Bota o pau na mesa!",
+        "tempo_relativo": "13 days ago"
+      },
+      {
+        "id": "UgzT40LCJIQ6_JDP5fR4AaABAg",
+        "author": "@MariadasdoresTenorio-jl8dj",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Deveria ter ficado presa no Egito . É pacopta perigo para sociedade.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgwLLOg2Kh1I1awsYb14AaABAg",
+        "author": "@josip-h9p",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Muita exaltada falando que vai pra cima mesmo so não se esqueça que tem pessoas que tem condições de fazer um estrago grande em vc uma hora vc arruma o seu vai acostumar a ir pra cima dos outros e ficar por isso mesmo",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugyioy_lle_JORlw6t94AaABAg",
+        "author": "@josip-h9p",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Uma hora essa boxta se topa com alguém armado disposto a fazer um estrago grande contra ela",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugz8wF558Z7bEqYM1kl4AaABAg",
+        "author": "@joaopaulovalenciovalencio5459",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Negada tá enrolado pra soltar o vídeo completo",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgxCDegBCOB0Yv-EMEd4AaABAg",
+        "author": "@llaracicllon",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Isso, aplaudam, achem lindo!\nRespeito é uma via de mão dupla. Ele deu um tapa na mesa, mas, antes disso, ela não parava de falar, apontando o dedo na cara do outro. Isso também pode ser considerado um gesto de intimidação e até de violência por algumas pessoas.\nEssa pessoa do vídeo já foi grossa até com outras pessoas trans. E não, não se resolve transfobia com tapas, a não ser que você também esteja disposto a levar um.\nA poderosa só partiu para a agressão porque estava sendo filmada. Se o outro estivesse em um local mais privado, garanto que ele não seria o único a precisar de uma compressa na testa.\nEla aceitou o desafio de ir contra 30 pessoas porque quis. Se não aguentava brincar no parquinho, que não tivesse descido!\nPor onde essa pessoa passa, arruma confusão. Léo é do mesmo naipe!\nA comunidade trans, que já sofre rejeição até mesmo de outras minorias, só acaba sendo ainda mais prejudicada pelas atitudes dessa pessoa. Ela deveria ter ficado lá no Egito mesmo!\nEspero que essa história não fique por isso mesmo e que ela seja punida pela agressão. Porque, caso contrário, abre-se um precedente perigoso: qualquer pessoa poderá se sentir no direito de partir para a violência diante de uma atitude que considere transfóbica.\nE, por fim, seguindo a regra geral da própria militância, segundo a qual quem não faz parte de determinado grupo não tem lugar de fala: você não é preto nem mulher. Então, fique no seu canto!",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugx5SN6yx5HrTi93ZRp4AaABAg",
+        "author": "@CR15T0F3R",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Travesti não é bagunça literalmente kkkkkkkkkkkkkkk",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzQUB_yy0Nc4sTiSu54AaABAg",
+        "author": "@ISAIASFOIPORVOCE",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Vai pagar de machão aí o outro machão vestido de mulher encheu o outro na porrada .",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgznLI-TYCvTcW905Wt4AaABAg",
+        "author": "@AntônioFlávio-h5e2h",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Primeiro é megafone na testa, depois é prendeu matou \n\nAborteiro Léo",
+        "tempo_relativo": "2 weeks ago"
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgzLR5ALIHUAonVtb854AaABAg.AdWmIgZTJkwAdX4RrwitPk",
+        "author": "@luckyman5958",
+        "likes": 1,
+        "is_reply": true,
+        "text": "Pelo que? Briga é isso.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgyHgQA6U4Hgeo4oZH54AaABAg",
+        "author": "@Geissiele",
+        "likes": 1,
+        "is_reply": false,
+        "text": "Amiga ainda foi pouco super de aposta não me interessa que você seja eu te conheço como uma verdadeira mulher corajosa porque tem mulheres se ele fez isso com você mas não com outras mulheres na rua o que ele pode fazer",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgyiyoNjxeqihvEAu0x4AaABAg.AdWgRMo45NyAd_Pd9xuMjZ",
+        "author": "@llaracicllon",
+        "likes": 1,
+        "is_reply": true,
+        "text": "Exato!  Olha o nome do quadro:  Malévola contra 30 haters. Ela já foi mal intencionada. \nO problema de validarem o que esse encosto de vestido fez é que, vai ficar subentendido que toda trans que considere uma atitude de terceiros  como transfóbica, se   sentirá no direito de agredir a pessoa. Isso poderá ser um problema pra qualquer pessoa, principalmente se for homem. Até  uma simples  recusa de sair com uma trans, poderá  custar uma porrada na cara \" legítima\". Não defendamos a  Malévola.",
+        "tempo_relativo": "2 weeks ago (edited)"
+      },
+      {
+        "id": "UgzjMYD9cHGJxNh7L1p4AaABAg.AdWWoRj7jbpAdZOHYH_L9N",
+        "author": "@FAZZUELLE",
+        "likes": 1,
+        "is_reply": true,
+        "text": "​ @EneasTinhaRazão  oque importa é a LEI.\nE lei tem que ser cumprida, transfobia é crime e dá cadeia.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzjMYD9cHGJxNh7L1p4AaABAg.AdWWoRj7jbpAdWfI4uxhVd",
+        "author": "@angelicaaparecidaduartealves",
+        "likes": 1,
+        "is_reply": true,
+        "text": "Deus fraco ! \nDeus fraco que fica fiscalizando c& alheia kkkk",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgznrfWlO_19QwxEY754AaABAg",
+        "author": "@FelipeCosta-xt8le",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Lixo",
+        "tempo_relativo": "12 hours ago"
+      },
+      {
+        "id": "UgyU0M3EMMZo1bOtB654AaABAg",
+        "author": "@LeoNicolich",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Aí é macho 😂😂😂😂",
+        "tempo_relativo": "1 day ago"
+      },
+      {
+        "id": "Ugws2Sl-CqBaSqZHv794AaABAg",
+        "author": "@abramelimm",
+        "likes": 0,
+        "is_reply": false,
+        "text": "O traveco é um machão mesmo \n😂😂😂😂",
+        "tempo_relativo": "9 days ago"
+      },
+      {
+        "id": "UgxPoTkfjAUqmMJLYfx4AaABAg",
+        "author": "@VanderleiaCarvalhoRacimonMathi",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Diva eu fazia pior",
+        "tempo_relativo": "11 days ago"
+      },
+      {
+        "id": "UgyckczsNgwOmjIKqc54AaABAg",
+        "author": "@Grazielajer",
+        "likes": 0,
+        "is_reply": false,
+        "text": "ANTES DE MAIS NADA, NÃO SOU TRANSFOBIACA. SÓ NÃO RESPEITO PESSOAS DESSE TIPO. SEM EDUCAÇÃO.",
+        "tempo_relativo": "12 days ago (edited)"
+      },
+      {
+        "id": "UgxRHIucebVxr0kvx8Z4AaABAg",
+        "author": "@Grazielajer",
+        "likes": 0,
+        "is_reply": false,
+        "text": "ÂNSIA",
+        "tempo_relativo": "12 days ago"
+      },
+      {
+        "id": "Ugzqp2WATn5WIPSN8AJ4AaABAg",
+        "author": "@DaveDantasAlmeida",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Pegar esse lixo na rua e sair na pancada, pelo jeito esse verme gosta de sair na pancada , isso aí, bora sair na pancada verme de ser humano",
+        "tempo_relativo": "13 days ago"
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menores_nao_afetivos": [
+      {
+        "author": "@Fígadonochurrascoéheresia",
+        "h_char": 1.522,
+        "text": "\"ELE\""
+      },
+      {
+        "author": "@jufcnitdfvyf",
+        "h_char": 1.922,
+        "text": "Adoro"
+      },
+      {
+        "author": "@FelipeCosta-xt8le",
+        "h_char": 2,
+        "text": "Lixo"
+      },
+      {
+        "author": "@josecarlosfernandesjunior4515",
+        "h_char": 2,
+        "text": "Lixo"
+      },
+      {
+        "author": "@Deborafreitas1302",
+        "h_char": 2.128,
+        "text": "Mereceu"
+      },
+      {
+        "author": "@Grazielajer",
+        "h_char": 2.322,
+        "text": "ÂNSIA"
+      },
+      {
+        "author": "@samarasoraia2025",
+        "h_char": 2.322,
+        "text": "Exato"
+      },
+      {
+        "author": "@leticialippi1379",
+        "h_char": 2.522,
+        "text": "Isso aí"
+      }
+    ],
+    "maiores": [
+      {
+        "author": "@yasminc2",
+        "h_char": 4.867,
+        "text": "​​​ @doidera8324 O OUTRO ESCREVE LOUCURA COM NOME DE PERFIL \"DOIDERA8324\". \n\nLoucura m* nenhuma. O idiota transfobico não respeitou ela e quis peitar! Quantas v"
+      },
+      {
+        "author": "@jussaramotadasilva7245",
+        "h_char": 4.574,
+        "text": "Falou o VERME que gosta de julgar! Recolha-se a sua insignificância ZEBOSTELA"
+      },
+      {
+        "author": "@Unkmmon",
+        "h_char": 4.406,
+        "text": "​ @tojizsz  Concordo completamente irmão, violência não resolve muita coisa. Acho que alguém tem que dizer isso pra malévola, não?"
+      },
+      {
+        "author": "@llaracicllon",
+        "h_char": 4.402,
+        "text": "​ @Pedrogog Registra sim, a questão é provar. Olha o nome do quadro:  Malévola contra 30 haters. Ela já foi mal intencionada. \nO problema de validarem o que ess"
+      },
+      {
+        "author": "@matheusdoc1880",
+        "h_char": 4.396,
+        "text": "​ @gabineteconservador5088  preconceito trocado não dói!! Ou será que dói?"
+      }
+    ]
+  }
+}

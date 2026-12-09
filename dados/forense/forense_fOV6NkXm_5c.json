@@ -1,0 +1,184 @@
+{
+  "total_messages": 773,
+  "video_id": "fOV6NkXm_5c",
+  "telemetria": {
+    "total_com_timestamp": 773,
+    "total_sem_timestamp": 0,
+    "picos_anomalos": [],
+    "distribuicao_horaria": [],
+    "periodo": {
+      "inicio": "2026-09-08 13:00:00",
+      "fim": "2026-09-08 17:00:00",
+      "duracao_minutos": 240
+    }
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 4.015,
+      "media_shannon_palavra": 3.502,
+      "media_herdans_c": 0.977,
+      "sinteticos_estimados": 5,
+      "organicos_estimados": 731
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 761,
+    "textos_unicos": 757,
+    "pares_jaccard_confirmados": 2,
+    "grupos_near_dup": 2,
+    "scripts_coordenados_multi_autor": [
+      {
+        "texto_amostra": "Afastar DIRETOR DA POLICIA FEDERAL!!! Já vi esse filme! Lembra do BOLSONARO AFASTANDO OS DIRETORES E",
+        "ocorrencias": 3,
+        "autores_distintos": 1,
+        "razao_autores": 0.333,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 1
+      }
+    ],
+    "scripts_suspeitos": [
+      {
+        "texto_amostra": "O choro é livre!!!!",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Parabéns Mendonça",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 1
+      },
+      {
+        "texto_amostra": "Foi o assessor e não ele, burrao",
+        "ocorrencias": 2,
+        "autores_distintos": 1,
+        "razao_autores": 0.5,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      }
+    ],
+    "ruido_filtrado": [],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 596,
+    "autores_msg_unica": 493,
+    "top_spammers": [
+      {
+        "autor": "@fernandoalves995",
+        "total_msgs": 12,
+        "entropia_char_media": 4.249,
+        "entropia_palavra_media": 4.011,
+        "ttr_global": 0.65,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@ernaniericksson4414",
+        "total_msgs": 9,
+        "entropia_char_media": 4.429,
+        "entropia_palavra_media": 4.687,
+        "ttr_global": 0.543,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@italovaladares9546",
+        "total_msgs": 7,
+        "entropia_char_media": 4.305,
+        "entropia_palavra_media": 4.278,
+        "ttr_global": 0.63,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@rodrigobatistadealmeida2126",
+        "total_msgs": 7,
+        "entropia_char_media": 4.376,
+        "entropia_palavra_media": 5.16,
+        "ttr_global": 0.546,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@juquinhajuca990",
+        "total_msgs": 6,
+        "entropia_char_media": 4.052,
+        "entropia_palavra_media": 2.981,
+        "ttr_global": 0.795,
+        "single_topic_ratio": 0.167,
+        "suspeito": false
+      },
+      {
+        "autor": "@Decadency990",
+        "total_msgs": 6,
+        "entropia_char_media": 4.225,
+        "entropia_palavra_media": 4.959,
+        "ttr_global": 0.51,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@fatimamomesso6054",
+        "total_msgs": 5,
+        "entropia_char_media": 4.141,
+        "entropia_palavra_media": 3.636,
+        "ttr_global": 0.838,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      }
+    ],
+    "perfis_suspeitos": []
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 4.015,
+      "media_shannon_palavra": 3.502,
+      "media_herdans_c": 0.977,
+      "sinteticos_estimados": 5,
+      "organicos_estimados": 731
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [],
+    "total_ttps_detectados": 0
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [
+      {
+        "id": "E1",
+        "descricao": "1 frases quase-idênticas (J≥0.75) compartilhadas por até 1 autores distintos",
+        "H1": "I",
+        "H2": "I",
+        "H3": "C"
+      }
+    ],
+    "inconsistencias": {
+      "H1": 1,
+      "H2": 1,
+      "H3": 0
+    },
+    "hipotese_vencedora": "H3: Operação de Influência Coordenada (CIB / Astroturfing)",
+    "confianca_pct": 73
+  }
+}

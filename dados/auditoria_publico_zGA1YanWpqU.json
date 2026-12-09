@@ -1,0 +1,721 @@
+{
+  "video_id": "zGA1YanWpqU",
+  "gerado_em": "2026-11-09 03:34:50 BRT",
+  "total_comentarios": 120,
+  "autores_unicos": 108,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 120,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@AnderViking",
+        "comentarios": 3
+      },
+      {
+        "autor": "@BroxadaSinistra",
+        "comentarios": 2
+      },
+      {
+        "autor": "@docedecamarelo",
+        "comentarios": 2
+      },
+      {
+        "autor": "@aasasopopakgps8637",
+        "comentarios": 2
+      },
+      {
+        "autor": "@lucasterburg9819",
+        "comentarios": 2
+      },
+      {
+        "autor": "@Hengbengi",
+        "comentarios": 2
+      },
+      {
+        "autor": "@umarrobaai",
+        "comentarios": 2
+      },
+      {
+        "autor": "@FilipeSCCP",
+        "comentarios": 2
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 82,
+      "escarnio": 27,
+      "elogio": 8,
+      "tecnico": 2,
+      "indignacao": 1
+    },
+    "percentual": {
+      "neutro": 68.3,
+      "escarnio": 22.5,
+      "elogio": 6.7,
+      "tecnico": 1.7,
+      "indignacao": 0.8
+    }
+  },
+  "atores_citados": [],
+  "timestamps": {
+    "total_citacoes": 11,
+    "comentarios_distintos": 11,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "07:33",
+        "segundos": 453,
+        "autor": "@___JP___.",
+        "likes": 0,
+        "texto": "7:33 po eu sou muito fã desses momentos que tá geral rindo e o comedy bota na câmera que mega todo mundo e o magal simplesmente some do frame, parece que ele se esfarelou de tanto rir, fez puft"
+      },
+      {
+        "minuto": "16:32",
+        "segundos": 992,
+        "autor": "@Pa7lucas",
+        "likes": 0,
+        "texto": "16:32 isso é de um conhecimento de internet absurdo, pastor reina"
+      },
+      {
+        "minuto": "18:10",
+        "segundos": 1090,
+        "autor": "@CortesNight",
+        "likes": 0,
+        "texto": "18:10 olha o nível 🤦‍♂️🤦‍♂️🤦‍♂️"
+      },
+      {
+        "minuto": "21:30",
+        "segundos": 1290,
+        "autor": "@user-nr4iw2mk2q",
+        "likes": 0,
+        "texto": "21:30 se vc pudesse dar conselho pro seu eu do futuro kkkkkkkkkk"
+      },
+      {
+        "minuto": "21:30",
+        "segundos": 1290,
+        "autor": "@pe2k00",
+        "likes": 0,
+        "texto": "21:30 e dizem que o magal nao eh humorista"
+      },
+      {
+        "minuto": "31:47",
+        "segundos": 1907,
+        "autor": "@soto7603",
+        "likes": 0,
+        "texto": "31:47 kkkkkk"
+      },
+      {
+        "minuto": "36:54",
+        "segundos": 2214,
+        "autor": "@t.6_Ceicity",
+        "likes": 0,
+        "texto": "36:54 sabe nem qual braço ta kkkkkkkk"
+      },
+      {
+        "minuto": "40:45",
+        "segundos": 2445,
+        "autor": "@opitoresco",
+        "likes": 0,
+        "texto": "40:45 Magal e seu antigo vício em apostas"
+      },
+      {
+        "minuto": "43:07",
+        "segundos": 2587,
+        "autor": "@valmirjunior489",
+        "likes": 0,
+        "texto": "43:07  o cara tatuou uma muie de kakegurui kkkkkkkk😂😂😂😂😂😂 cacete só piora a situechom"
+      },
+      {
+        "minuto": "50:19",
+        "segundos": 3019,
+        "autor": "@brunovalente8577",
+        "likes": 0,
+        "texto": "50:19 vsf kkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "57:42",
+        "segundos": 3462,
+        "autor": "@JuMaquiadora-v8c",
+        "likes": 0,
+        "texto": "57:42 Entre na Igreja, Shinji 💀 KKKKKKKKK"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.622,
+    "h_char_mediana": 3.825,
+    "abaixo_limiar_sintetico": 8,
+    "reacao_afetiva_sem_conteudo": 2
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "author": "@BroxadaSinistra",
+        "text": "🔔 INSCREVA-SE, HYPE e DEIXE O LIKE\n\n✅ Apoie o podcast e compre a camiseta oficial:\nhttps://www.lolja.com.br/broxada-sinistra\n\nSeja membro e ganhe emotes + benefícios:\nhttps://www.youtube.com/channel/UCgheXPYps0uCdB60AvUQYbg/join\n\nEntre no Discord do Broxada:\nhttps://discord.gg/4JGPgnmkXV",
+        "like_count": 12,
+        "published_time": 1789084800
+      },
+      {
+        "author": "@docedecamarelo",
+        "text": "Se o Goat é o Gold Roger, Vinicin é o Rayleigh, o Goat nas trevas. Todo o mundo o vê e o sente, e mesmo os que não o valorizam já temem o dia de sua possível aposentadoria. Estará nos anais da estória",
+        "like_count": 0,
+        "published_time": 1789189200
+      },
+      {
+        "author": "@Bolvert1",
+        "text": "Pow muito bom, fazia tempo que queria o Petry no broxada, espero que ele tenha gostado pra voltar um dia.",
+        "like_count": 1,
+        "published_time": 1789189200
+      },
+      {
+        "author": "@baiao6038",
+        "text": "Petry foi o tipo de convidado perfeito, desistiu de entender o programa e so ficou rindo o ep todo.",
+        "like_count": 1,
+        "published_time": 1789185600
+      },
+      {
+        "author": "@aasasopopakgps8637",
+        "text": "o vinicim gasta mto o mangal kkkkkkkkkkkkkkk me raxo",
+        "like_count": 1,
+        "published_time": 1789185600
+      },
+      {
+        "author": "@aasasopopakgps8637",
+        "text": "eternos broxas",
+        "like_count": 0,
+        "published_time": 1789185600
+      },
+      {
+        "author": "@BarneyPlayer",
+        "text": "LIL VINICIN É O VERDADEIRO GOAT",
+        "like_count": 1,
+        "published_time": 1789185600
+      },
+      {
+        "author": "@matheusguilherme7351",
+        "text": "Parabéns Petry, vc ta no podium junto com Bitelo e Leah Maria, parece até uma reprise",
+        "like_count": 0,
+        "published_time": 1789182000
+      },
+      {
+        "author": "@1QualquerPatife",
+        "text": "O Problema é má vontade do petri...",
+        "like_count": 0,
+        "published_time": 1789178400
+      },
+      {
+        "author": "@VicenteHabib",
+        "text": "Dotoro.... se cuide!!!",
+        "like_count": 0,
+        "published_time": 1789178400
+      },
+      {
+        "author": "@adrianobassbra",
+        "text": "porra 8 mil pergunta por minuto",
+        "like_count": 0,
+        "published_time": 1789178400
+      },
+      {
+        "author": "@GustavoLuis1123",
+        "text": "pqp, eu não sei oq seria desse podcast sem o vinicin kkkkk",
+        "like_count": 1,
+        "published_time": 1789178400
+      },
+      {
+        "author": "@otavioramos6494",
+        "text": "Voltem com o pós crédito!",
+        "like_count": 0,
+        "published_time": 1789178400
+      },
+      {
+        "author": "@yurimsantos93",
+        "text": "É a maior RESENHA do país, não tem jeito",
+        "like_count": 0,
+        "published_time": 1789178400
+      },
+      {
+        "author": "@OThiagoogaihTO",
+        "text": "Vinicim PLUS...",
+        "like_count": 0,
+        "published_time": 1789174800
+      },
+      {
+        "author": "@hi_ggustavo",
+        "text": "o totoro tava maluco nesse ep to chorando pqp KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK falou qualquer porra e bateu palma KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK",
+        "like_count": 4,
+        "published_time": 1789174800
+      },
+      {
+        "author": "@ApenasFelipedoscortes",
+        "text": "Apenas Felipe",
+        "like_count": 0,
+        "published_time": 1789174800
+      },
+      {
+        "author": "@lucasterburg9819",
+        "text": "eu perdi na hora da cachumba",
+        "like_count": 0,
+        "published_time": 1789171200
+      },
+      {
+        "author": "@KuaisNada",
+        "text": "Convidado muito foda, vinicin tava rendendo pra Caraí pena que Totoro e Magal tavam na paranoia da maconha",
+        "like_count": 1,
+        "published_time": 1789171200
+      },
+      {
+        "author": "@Pa7lucas",
+        "text": "16:32 isso é de um conhecimento de internet absurdo, pastor reina",
+        "like_count": 3,
+        "published_time": 1789171200
+      },
+      {
+        "author": "@victor89br",
+        "text": "Petri = Luidi",
+        "like_count": 0,
+        "published_time": 1789171200
+      },
+      {
+        "author": "@Toglett",
+        "text": "ep muito baum",
+        "like_count": 0,
+        "published_time": 1789171200
+      },
+      {
+        "author": "@marciomjgm",
+        "text": "Lil, quando eu receber o 13°, saiba que uma parte será sua. Obrigado pelos serviços prestados.",
+        "like_count": 3,
+        "published_time": 1789171200
+      },
+      {
+        "author": "@user-nr4iw2mk2q",
+        "text": "21:30 se vc pudesse dar conselho pro seu eu do futuro kkkkkkkkkk",
+        "like_count": 4,
+        "published_time": 1789171200
+      },
+      {
+        "author": "@JoséFerreira-p4k5q",
+        "text": "❤",
+        "like_count": 0,
+        "published_time": 1789167600
+      }
+    ],
+    "com_timestamp": [
+      {
+        "author": "@Pa7lucas",
+        "text": "16:32 isso é de um conhecimento de internet absurdo, pastor reina",
+        "like_count": 3,
+        "published_time": 1789171200
+      },
+      {
+        "author": "@user-nr4iw2mk2q",
+        "text": "21:30 se vc pudesse dar conselho pro seu eu do futuro kkkkkkkkkk",
+        "like_count": 4,
+        "published_time": 1789171200
+      },
+      {
+        "author": "@valmirjunior489",
+        "text": "43:07  o cara tatuou uma muie de kakegurui kkkkkkkk😂😂😂😂😂😂 cacete só piora a situechom",
+        "like_count": 0,
+        "published_time": 1789167600
+      },
+      {
+        "author": "@CortesNight",
+        "text": "18:10 olha o nível 🤦‍♂️🤦‍♂️🤦‍♂️",
+        "like_count": 0,
+        "published_time": 1789167600
+      },
+      {
+        "author": "@brunovalente8577",
+        "text": "50:19 vsf kkkkkkkkkkkkkkkkk",
+        "like_count": 0,
+        "published_time": 1789149600
+      },
+      {
+        "author": "@soto7603",
+        "text": "31:47 kkkkkk",
+        "like_count": 0,
+        "published_time": 1789149600
+      },
+      {
+        "author": "@___JP___.",
+        "text": "7:33 po eu sou muito fã desses momentos que tá geral rindo e o comedy bota na câmera que mega todo mundo e o magal simplesmente some do frame, parece que ele se esfarelou de tanto rir, fez puft",
+        "like_count": 5,
+        "published_time": 1789146000
+      },
+      {
+        "author": "@JuMaquiadora-v8c",
+        "text": "57:42 Entre na Igreja, Shinji 💀 KKKKKKKKK",
+        "like_count": 0,
+        "published_time": 1789142400
+      },
+      {
+        "author": "@pe2k00",
+        "text": "21:30 e dizem que o magal nao eh humorista",
+        "like_count": 0,
+        "published_time": 1789142400
+      },
+      {
+        "author": "@t.6_Ceicity",
+        "text": "36:54 sabe nem qual braço ta kkkkkkkk",
+        "like_count": 0,
+        "published_time": 1789142400
+      },
+      {
+        "author": "@opitoresco",
+        "text": "40:45 Magal e seu antigo vício em apostas",
+        "like_count": 1,
+        "published_time": 1789142400
+      }
+    ],
+    "sem_likes": [
+      {
+        "author": "@BroxadaSinistra",
+        "text": "🔔 INSCREVA-SE, HYPE e DEIXE O LIKE\n\n✅ Apoie o podcast e compre a camiseta oficial:\nhttps://www.lolja.com.br/broxada-sinistra\n\nSeja membro e ganhe emotes + benefícios:\nhttps://www.youtube.com/channel/UCgheXPYps0uCdB60AvUQYbg/join\n\nEntre no Discord do Broxada:\nhttps://discord.gg/4JGPgnmkXV",
+        "like_count": 12,
+        "published_time": 1789084800
+      },
+      {
+        "author": "@docedecamarelo",
+        "text": "Se o Goat é o Gold Roger, Vinicin é o Rayleigh, o Goat nas trevas. Todo o mundo o vê e o sente, e mesmo os que não o valorizam já temem o dia de sua possível aposentadoria. Estará nos anais da estória",
+        "like_count": 0,
+        "published_time": 1789189200
+      },
+      {
+        "author": "@Bolvert1",
+        "text": "Pow muito bom, fazia tempo que queria o Petry no broxada, espero que ele tenha gostado pra voltar um dia.",
+        "like_count": 1,
+        "published_time": 1789189200
+      },
+      {
+        "author": "@baiao6038",
+        "text": "Petry foi o tipo de convidado perfeito, desistiu de entender o programa e so ficou rindo o ep todo.",
+        "like_count": 1,
+        "published_time": 1789185600
+      },
+      {
+        "author": "@aasasopopakgps8637",
+        "text": "o vinicim gasta mto o mangal kkkkkkkkkkkkkkk me raxo",
+        "like_count": 1,
+        "published_time": 1789185600
+      },
+      {
+        "author": "@aasasopopakgps8637",
+        "text": "eternos broxas",
+        "like_count": 0,
+        "published_time": 1789185600
+      },
+      {
+        "author": "@BarneyPlayer",
+        "text": "LIL VINICIN É O VERDADEIRO GOAT",
+        "like_count": 1,
+        "published_time": 1789185600
+      },
+      {
+        "author": "@matheusguilherme7351",
+        "text": "Parabéns Petry, vc ta no podium junto com Bitelo e Leah Maria, parece até uma reprise",
+        "like_count": 0,
+        "published_time": 1789182000
+      },
+      {
+        "author": "@1QualquerPatife",
+        "text": "O Problema é má vontade do petri...",
+        "like_count": 0,
+        "published_time": 1789178400
+      },
+      {
+        "author": "@VicenteHabib",
+        "text": "Dotoro.... se cuide!!!",
+        "like_count": 0,
+        "published_time": 1789178400
+      },
+      {
+        "author": "@adrianobassbra",
+        "text": "porra 8 mil pergunta por minuto",
+        "like_count": 0,
+        "published_time": 1789178400
+      },
+      {
+        "author": "@GustavoLuis1123",
+        "text": "pqp, eu não sei oq seria desse podcast sem o vinicin kkkkk",
+        "like_count": 1,
+        "published_time": 1789178400
+      }
+    ],
+    "faixa_media": [
+      {
+        "author": "@Nickasso-b9g",
+        "text": "Vinicinho no ep estava tal qual Robinho na Copa América 2007 🔥",
+        "like_count": 1,
+        "published_time": 1789153200
+      },
+      {
+        "author": "@kimslash",
+        "text": "Po...finalmente oguem que entende as piada do vinicin",
+        "like_count": 2,
+        "published_time": 1789153200
+      },
+      {
+        "author": "@Seventh540",
+        "text": "Quero o Petry no desce a letra show agora",
+        "like_count": 2,
+        "published_time": 1789153200
+      },
+      {
+        "author": "@lucashetminio5218",
+        "text": "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+        "like_count": 0,
+        "published_time": 1789153200
+      },
+      {
+        "author": "@gnuns",
+        "text": "Pede desculpa Mangual, autista não é sangue ruim. Dito isso, QUE EPISÓDIO BOM!",
+        "like_count": 0,
+        "published_time": 1789153200
+      },
+      {
+        "author": "@nataliashawkwaer",
+        "text": "gostei do petry nesse episódio pq ele mal abriu a boca,",
+        "like_count": 0,
+        "published_time": 1789153200
+      },
+      {
+        "author": "@guilhermeprado4848",
+        "text": "Assim como petry foi 50x no flow, agora precisa ir mais 49x no broxada kkkkkkkkkk episódio muito bom",
+        "like_count": 5,
+        "published_time": 1789149600
+      },
+      {
+        "author": "@henriquebender4467",
+        "text": "Silbar tava maluco",
+        "like_count": 0,
+        "published_time": 1789149600
+      },
+      {
+        "author": "@viniciushijano6433",
+        "text": "Eu tenho uns 20 anos de Internet, e essa é a primeira vez que eu chorei, literalmente, de rir assistindo alguma coisa no Youtube.",
+        "like_count": 6,
+        "published_time": 1789149600
+      },
+      {
+        "author": "@JVCedro",
+        "text": "Achei esse o pior convidado de todos. Que coisa mais desconfortável.",
+        "like_count": 0,
+        "published_time": 1789149600
+      },
+      {
+        "author": "@iwantedpigeon",
+        "text": "capacitismo isso ai",
+        "like_count": 2,
+        "published_time": 1789156800
+      },
+      {
+        "author": "@brunovalente8577",
+        "text": "50:19 vsf kkkkkkkkkkkkkkkkk",
+        "like_count": 0,
+        "published_time": 1789149600
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@JoséFerreira-p4k5q",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "❤"
+      },
+      {
+        "autor": "@lucashetminio5218",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 39,
+        "emoji_puro": false,
+        "texto": "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@lohexd",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "..."
+      },
+      {
+        "autor": "@daruplapla5677",
+        "likes": 0,
+        "h_char": 1.5,
+        "chars": 4,
+        "emoji_puro": false,
+        "texto": "Jsjs"
+      },
+      {
+        "autor": "@brunovalente8577",
+        "likes": 0,
+        "h_char": 1.86,
+        "chars": 27,
+        "emoji_puro": false,
+        "texto": "50:19 vsf kkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@samuelcastro2480",
+        "likes": 0,
+        "h_char": 2.02,
+        "chars": 68,
+        "emoji_puro": false,
+        "texto": "TOTORO ALUADO DO NADA KKKKKKKKKKKKKKMMMMMMKKKKKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@soto7603",
+        "likes": 0,
+        "h_char": 2.05,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "31:47 kkkkkk"
+      },
+      {
+        "autor": "@Sambanet7",
+        "likes": 0,
+        "h_char": 2.17,
+        "chars": 76,
+        "emoji_puro": false,
+        "texto": "vinicin tava endemoniado hoje KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@jao_011",
+        "likes": 0,
+        "h_char": 2.29,
+        "chars": 15,
+        "emoji_puro": false,
+        "texto": "q ep bom kkkkkk"
+      },
+      {
+        "autor": "@hi_ggustavo",
+        "likes": 0,
+        "h_char": 2.73,
+        "chars": 160,
+        "emoji_puro": false,
+        "texto": "o totoro tava maluco nesse ep to chorando pqp KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK falou qualquer porra e bateu palma KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@BroxadaSinistra",
+        "likes": 0,
+        "h_char": 5.22,
+        "chars": 288,
+        "emoji_puro": false,
+        "texto": "🔔 INSCREVA-SE, HYPE e DEIXE O LIKE\n\n✅ Apoie o podcast e compre a camiseta oficial:\nhttps://www.lolja.com.br/broxada-sinistra\n\nSeja membro e ganhe emotes + benefícios:\nhttps://www.youtube.com/channel/UCgheXPYps0uCdB60AvUQYbg/join\n\nEntre no Discord do Broxada:\nhttps://discord.gg/4JGPgnmkXV"
+      },
+      {
+        "autor": "@gnuns",
+        "likes": 0,
+        "h_char": 4.7,
+        "chars": 78,
+        "emoji_puro": false,
+        "texto": "Pede desculpa Mangual, autista não é sangue ruim. Dito isso, QUE EPISÓDIO BOM!"
+      },
+      {
+        "autor": "@docedecamarelo",
+        "likes": 0,
+        "h_char": 4.36,
+        "chars": 200,
+        "emoji_puro": false,
+        "texto": "Se o Goat é o Gold Roger, Vinicin é o Rayleigh, o Goat nas trevas. Todo o mundo o vê e o sente, e mesmo os que não o valorizam já temem o dia de sua possível aposentadoria. Estará nos anais da estória"
+      },
+      {
+        "autor": "@Pythagoras42",
+        "likes": 0,
+        "h_char": 4.34,
+        "chars": 96,
+        "emoji_puro": false,
+        "texto": "O GOAT revoltado com a possibilidade de ter se cagado nos 1:15:20 me quebrou muito KKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@guilhermeprado4848",
+        "likes": 0,
+        "h_char": 4.3,
+        "chars": 100,
+        "emoji_puro": false,
+        "texto": "Assim como petry foi 50x no flow, agora precisa ir mais 49x no broxada kkkkkkkkkk episódio muito bom"
+      },
+      {
+        "autor": "@FimosinhaPontoCom",
+        "likes": 0,
+        "h_char": 4.29,
+        "chars": 114,
+        "emoji_puro": false,
+        "texto": "Vinicin diz q o Ronaldinho ta batendo as botas, mas hoje o GOAT provou q ele esta errado. descanse em paz Totonho😢"
+      },
+      {
+        "autor": "@yurimsantos93",
+        "likes": 0,
+        "h_char": 4.29,
+        "chars": 40,
+        "emoji_puro": false,
+        "texto": "É a maior RESENHA do país, não tem jeito"
+      },
+      {
+        "autor": "@marciomjgm",
+        "likes": 0,
+        "h_char": 4.28,
+        "chars": 94,
+        "emoji_puro": false,
+        "texto": "Lil, quando eu receber o 13°, saiba que uma parte será sua. Obrigado pelos serviços prestados."
+      },
+      {
+        "autor": "@Nickasso-b9g",
+        "likes": 0,
+        "h_char": 4.27,
+        "chars": 62,
+        "emoji_puro": false,
+        "texto": "Vinicinho no ep estava tal qual Robinho na Copa América 2007 🔥"
+      },
+      {
+        "autor": "@resolc3498",
+        "likes": 0,
+        "h_char": 4.26,
+        "chars": 137,
+        "emoji_puro": false,
+        "texto": "Quem assistia o Desinformação sabe que o Petry daquela época jamais pisaria no broxada, estamos vivendo o que é chamado de evolução mesmo"
+      }
+    ]
+  }
+}

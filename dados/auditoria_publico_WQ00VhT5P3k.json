@@ -1,0 +1,912 @@
+{
+  "video_id": "WQ00VhT5P3k",
+  "gerado_em": "2026-11-09 03:34:24 BRT",
+  "total_comentarios": 500,
+  "autores_unicos": 403,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 500,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@avelinoalbuquerque9048",
+        "comentarios": 8
+      },
+      {
+        "autor": "@paulosergiopires1341",
+        "comentarios": 6
+      },
+      {
+        "autor": "@feelthebern3783",
+        "comentarios": 6
+      },
+      {
+        "autor": "@Felipetemplario",
+        "comentarios": 5
+      },
+      {
+        "autor": "@MilitarismoLATAM",
+        "comentarios": 5
+      },
+      {
+        "autor": "@ireneblanck5854",
+        "comentarios": 5
+      },
+      {
+        "autor": "@JorgeGuilherme418",
+        "comentarios": 4
+      },
+      {
+        "autor": "@eliasereis",
+        "comentarios": 4
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 312,
+      "elogio": 84,
+      "tecnico": 38,
+      "escarnio": 35,
+      "indignacao": 31
+    },
+    "percentual": {
+      "neutro": 62.4,
+      "elogio": 16.8,
+      "tecnico": 7.6,
+      "escarnio": 7.0,
+      "indignacao": 6.2
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Lula",
+      "mencoes": 25,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 11,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 6,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 5,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "MBL",
+      "mencoes": 3,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Tarcísio de Freitas",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Eduardo Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Donald Trump",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Kássio Nunes Marques",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "André Mendonça",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "TSE",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Valdemar Costa Neto",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 25,
+    "comentarios_distintos": 6,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "01:49",
+        "segundos": 109,
+        "autor": "@AlôGarotinho",
+        "likes": 0,
+        "texto": "Este vídeo é uma entrevista do podcast Papo de Elite, apresentado por Rodrigo Pimentel, com o economista marxista-leninista Elias Jabbour. O debate aborda temas variados, desde a trajetória de Jabbour como oficial da res"
+      },
+      {
+        "minuto": "03:47",
+        "segundos": 227,
+        "autor": "@AlôGarotinho",
+        "likes": 0,
+        "texto": "Este vídeo é uma entrevista do podcast Papo de Elite, apresentado por Rodrigo Pimentel, com o economista marxista-leninista Elias Jabbour. O debate aborda temas variados, desde a trajetória de Jabbour como oficial da res"
+      },
+      {
+        "minuto": "05:32",
+        "segundos": 332,
+        "autor": "@AlôGarotinho",
+        "likes": 0,
+        "texto": "Este vídeo é uma entrevista do podcast Papo de Elite, apresentado por Rodrigo Pimentel, com o economista marxista-leninista Elias Jabbour. O debate aborda temas variados, desde a trajetória de Jabbour como oficial da res"
+      },
+      {
+        "minuto": "07:15",
+        "segundos": 435,
+        "autor": "@AlôGarotinho",
+        "likes": 0,
+        "texto": "Este vídeo é uma entrevista do podcast Papo de Elite, apresentado por Rodrigo Pimentel, com o economista marxista-leninista Elias Jabbour. O debate aborda temas variados, desde a trajetória de Jabbour como oficial da res"
+      },
+      {
+        "minuto": "13:17",
+        "segundos": 797,
+        "autor": "@AlôGarotinho",
+        "likes": 0,
+        "texto": "Este vídeo é uma entrevista do podcast Papo de Elite, apresentado por Rodrigo Pimentel, com o economista marxista-leninista Elias Jabbour. O debate aborda temas variados, desde a trajetória de Jabbour como oficial da res"
+      },
+      {
+        "minuto": "13:45",
+        "segundos": 825,
+        "autor": "@AlôGarotinho",
+        "likes": 0,
+        "texto": "Este vídeo é uma entrevista do podcast Papo de Elite, apresentado por Rodrigo Pimentel, com o economista marxista-leninista Elias Jabbour. O debate aborda temas variados, desde a trajetória de Jabbour como oficial da res"
+      },
+      {
+        "minuto": "16:27",
+        "segundos": 987,
+        "autor": "@AlôGarotinho",
+        "likes": 0,
+        "texto": "Este vídeo é uma entrevista do podcast Papo de Elite, apresentado por Rodrigo Pimentel, com o economista marxista-leninista Elias Jabbour. O debate aborda temas variados, desde a trajetória de Jabbour como oficial da res"
+      },
+      {
+        "minuto": "17:30",
+        "segundos": 1050,
+        "autor": "@franciscomxs",
+        "likes": 0,
+        "texto": "17:30 Quem tocaria a economia se não um economista!? Um político aleatório?\n30:41 Uma inflação alta deveria ser aceita?\n37:12 - 37:25 Elias, debate de adulto é aceitar que um punhado de indivíduos tenha poder de proibir "
+      },
+      {
+        "minuto": "18:54",
+        "segundos": 1134,
+        "autor": "@AlôGarotinho",
+        "likes": 0,
+        "texto": "Este vídeo é uma entrevista do podcast Papo de Elite, apresentado por Rodrigo Pimentel, com o economista marxista-leninista Elias Jabbour. O debate aborda temas variados, desde a trajetória de Jabbour como oficial da res"
+      },
+      {
+        "minuto": "19:31",
+        "segundos": 1171,
+        "autor": "@AlôGarotinho",
+        "likes": 0,
+        "texto": "Este vídeo é uma entrevista do podcast Papo de Elite, apresentado por Rodrigo Pimentel, com o economista marxista-leninista Elias Jabbour. O debate aborda temas variados, desde a trajetória de Jabbour como oficial da res"
+      },
+      {
+        "minuto": "27:33",
+        "segundos": 1653,
+        "autor": "@harmonnyparricio",
+        "likes": 0,
+        "texto": "27:33 ela funciona pq custa de 3 a 5x mais por aluno. Se investir o mesmo em escola tradicionais, os resultados tbm irão melhorar!"
+      },
+      {
+        "minuto": "30:41",
+        "segundos": 1841,
+        "autor": "@franciscomxs",
+        "likes": 0,
+        "texto": "17:30 Quem tocaria a economia se não um economista!? Um político aleatório?\n30:41 Uma inflação alta deveria ser aceita?\n37:12 - 37:25 Elias, debate de adulto é aceitar que um punhado de indivíduos tenha poder de proibir "
+      },
+      {
+        "minuto": "36:05",
+        "segundos": 2165,
+        "autor": "@AlôGarotinho",
+        "likes": 0,
+        "texto": "Este vídeo é uma entrevista do podcast Papo de Elite, apresentado por Rodrigo Pimentel, com o economista marxista-leninista Elias Jabbour. O debate aborda temas variados, desde a trajetória de Jabbour como oficial da res"
+      },
+      {
+        "minuto": "37:12",
+        "segundos": 2232,
+        "autor": "@franciscomxs",
+        "likes": 0,
+        "texto": "17:30 Quem tocaria a economia se não um economista!? Um político aleatório?\n30:41 Uma inflação alta deveria ser aceita?\n37:12 - 37:25 Elias, debate de adulto é aceitar que um punhado de indivíduos tenha poder de proibir "
+      },
+      {
+        "minuto": "37:25",
+        "segundos": 2245,
+        "autor": "@AlôGarotinho",
+        "likes": 0,
+        "texto": "Este vídeo é uma entrevista do podcast Papo de Elite, apresentado por Rodrigo Pimentel, com o economista marxista-leninista Elias Jabbour. O debate aborda temas variados, desde a trajetória de Jabbour como oficial da res"
+      },
+      {
+        "minuto": "37:25",
+        "segundos": 2245,
+        "autor": "@franciscomxs",
+        "likes": 0,
+        "texto": "17:30 Quem tocaria a economia se não um economista!? Um político aleatório?\n30:41 Uma inflação alta deveria ser aceita?\n37:12 - 37:25 Elias, debate de adulto é aceitar que um punhado de indivíduos tenha poder de proibir "
+      },
+      {
+        "minuto": "39:29",
+        "segundos": 2369,
+        "autor": "@franciscomxs",
+        "likes": 0,
+        "texto": "17:30 Quem tocaria a economia se não um economista!? Um político aleatório?\n30:41 Uma inflação alta deveria ser aceita?\n37:12 - 37:25 Elias, debate de adulto é aceitar que um punhado de indivíduos tenha poder de proibir "
+      },
+      {
+        "minuto": "39:45",
+        "segundos": 2385,
+        "autor": "@franciscomxs",
+        "likes": 0,
+        "texto": "17:30 Quem tocaria a economia se não um economista!? Um político aleatório?\n30:41 Uma inflação alta deveria ser aceita?\n37:12 - 37:25 Elias, debate de adulto é aceitar que um punhado de indivíduos tenha poder de proibir "
+      },
+      {
+        "minuto": "39:59",
+        "segundos": 2399,
+        "autor": "@franciscomxs",
+        "likes": 0,
+        "texto": "17:30 Quem tocaria a economia se não um economista!? Um político aleatório?\n30:41 Uma inflação alta deveria ser aceita?\n37:12 - 37:25 Elias, debate de adulto é aceitar que um punhado de indivíduos tenha poder de proibir "
+      },
+      {
+        "minuto": "40:13",
+        "segundos": 2413,
+        "autor": "@franciscomxs",
+        "likes": 0,
+        "texto": "17:30 Quem tocaria a economia se não um economista!? Um político aleatório?\n30:41 Uma inflação alta deveria ser aceita?\n37:12 - 37:25 Elias, debate de adulto é aceitar que um punhado de indivíduos tenha poder de proibir "
+      },
+      {
+        "minuto": "41:12",
+        "segundos": 2472,
+        "autor": "@thamiresabrina",
+        "likes": 0,
+        "texto": "Vim pelo Sr Elias jabbour e  gostei muito do apresentador. O minuto 41:12 me arrancou uma risada sincera 😂"
+      },
+      {
+        "minuto": "44:40",
+        "segundos": 2680,
+        "autor": "@firecezar",
+        "likes": 0,
+        "texto": "44:40 perfeito!"
+      },
+      {
+        "minuto": "52:43",
+        "segundos": 3163,
+        "autor": "@franciscomxs",
+        "likes": 0,
+        "texto": "17:30 Quem tocaria a economia se não um economista!? Um político aleatório?\n30:41 Uma inflação alta deveria ser aceita?\n37:12 - 37:25 Elias, debate de adulto é aceitar que um punhado de indivíduos tenha poder de proibir "
+      },
+      {
+        "minuto": "53:20",
+        "segundos": 3200,
+        "autor": "@Victor-bq1gx",
+        "likes": 0,
+        "texto": "Excelente papo, é bom ver um diálogo produtivo e que consegue se aprofundar em questões tão importantes, sem cair nos clichês ideológicos e nem com medo de concordar com pontos do outro lado.\n\nA única crítica que tenho é"
+      },
+      {
+        "minuto": "59:56",
+        "segundos": 3596,
+        "autor": "@harmonnyparricio",
+        "likes": 0,
+        "texto": "59:56 “minha prioridade é meu filho, minha família e o Brasil”"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.995,
+    "h_char_mediana": 4.11,
+    "abaixo_limiar_sintetico": 11,
+    "reacao_afetiva_sem_conteudo": 5
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "author": "@cyber-gg1",
+        "author_id": "UCYCVnVTLIYGN_I4A6DwGXEg",
+        "text": "Estranhamente o Renan Santos e Elias Jabbour tem a mesmo narrativa e pensamento de desenvolvimento para Brasil.",
+        "like_count": 0,
+        "timestamp": 1788899760
+      },
+      {
+        "author": "@joseailton5716",
+        "author_id": "UCKNDtfGneucU4ajLmi4ZurQ",
+        "text": "Parabéns Pimentel por não ser radical e promover o diálogo , esse é o Brasil que queremos, civilizado, mesmo com toda a diversidade cultural e divergências políticas ,  admiro muito o Elias.",
+        "like_count": 1,
+        "timestamp": 1788894000
+      },
+      {
+        "author": "@dimastrindade1405",
+        "author_id": "UCpNV-V_DYQF1VZ35ZYAOSAA",
+        "text": "O Elias está falando bobagem. Escola civico militar só funciona aquelas que tem recursos. As que estão sendo implantadas é jeito de achar acrescimo de renda pra policial. Alias o Rodrigo quer comparar uma escola tradicional com a vagabundagem que governadores como Tarcisio vem fazendo. Como uma escola pode formar gente qualificada onde o professor militar é um analfabeto como ja´vimos na internet. A escola é boa quando tem recursos. Os projetos educacionais gerenciados pela direita estão levando a evasão dos melhores professores devido aos salarios de fome que tem sido pagos. Nas escolas civico-militares o policial ganha mais que o professor. UMA VERGONHA!",
+        "like_count": 0,
+        "timestamp": 1788894000
+      },
+      {
+        "author": "@Felprado",
+        "author_id": "UC9_ifLraMXF7CrOhcFx6GZA",
+        "text": "Quero votar nesse cara. Mas o partido é um lixo!",
+        "like_count": 0,
+        "timestamp": 1788890400
+      },
+      {
+        "author": "@leonardohenrique4046",
+        "author_id": "UCvD83QNM6oitGmqqfE4p07A",
+        "text": "Baita episódio 👏👏👏",
+        "like_count": 0,
+        "timestamp": 1788890400
+      },
+      {
+        "author": "@DiegoAlbuquerque97",
+        "author_id": "UCvlg6Y4BxlkHh97V1sm6wzQ",
+        "text": "Quanta contradição. \n\nPimentel acho que pra vc chamar um cara assim. Tinha que esta abastecido pra contrapor e mostrar as contradições.",
+        "like_count": 0,
+        "timestamp": 1788890400
+      },
+      {
+        "author": "@DiegoAlbuquerque97",
+        "author_id": "UCvlg6Y4BxlkHh97V1sm6wzQ",
+        "text": "Esse Elias mente muito",
+        "like_count": 0,
+        "timestamp": 1788890400
+      },
+      {
+        "author": "@0994388477",
+        "author_id": "UCNaAlBk8QMOaDwmw4rygP4g",
+        "text": "Vamos acabar também com as escolas religiosas?",
+        "like_count": 0,
+        "timestamp": 1788883200
+      },
+      {
+        "author": "@gilvansantiago-v6h",
+        "author_id": "UC4HLmqsFDOxuu3_n9m203ag",
+        "text": "Ele é muito inteligente, não terá voto da direita.",
+        "like_count": 0,
+        "timestamp": 1788883200
+      },
+      {
+        "author": "@Felipetemplario",
+        "author_id": "UCiAshlmwWxYxQ2Y-aHLKjkw",
+        "text": "Se qualquer um pedir pra baterem palmas nego vai bater, pessoal vai achar que é alguém fazendo aniversário 😅",
+        "like_count": 0,
+        "timestamp": 1788883200
+      },
+      {
+        "author": "@abraaoneves777",
+        "author_id": "UCttefEHD-ZY3eB9ryrVEbEw",
+        "text": "Nunca vi um entrevistador falar tanta merda sobre política de forma convicta. Elias tem muita paciência, pqp. É um santo.",
+        "like_count": 0,
+        "timestamp": 1788879600
+      },
+      {
+        "author": "@ronnie-qj4dv",
+        "author_id": "UCbiYGLHwR7FkD3s43_3-ryg",
+        "text": "Cortaram o boca do meu pai até agora nada de devolver",
+        "like_count": 0,
+        "timestamp": 1788879600
+      },
+      {
+        "author": "@nelsondias7177",
+        "author_id": "UCVeZUPgCNaA8Cqz5leP48Sw",
+        "text": "Esse senhor tem mania de inverter as coisas. Ele mente, desgraçadamente em várias vezes. Tenha santa paciência, aparelhada as escolas já estão.",
+        "like_count": 0,
+        "timestamp": 1788879600
+      },
+      {
+        "author": "@p3xpenbh",
+        "author_id": "UCqX2FQPtizs_TVlPurEr8Qg",
+        "text": "Problemas da nova escola cívico-militar: militares recebendo salários muito diferentes dos professores, \"disciplina\" causando danos físicos aos alunos(abusos) e militares ensinando que não houve ditadura e outros absurdos históricos. As escolas militares só com filhos de militar e escolas em periferias são completamente diferentes.",
+        "like_count": 0,
+        "timestamp": 1788876000
+      },
+      {
+        "author": "@bornaddictedoriginal",
+        "author_id": "UCg1FZpj2DeXtRJ1k2d4levw",
+        "text": "Elías monstro",
+        "like_count": 0,
+        "timestamp": 1788876000
+      },
+      {
+        "author": "@luaalbuquerque3037",
+        "author_id": "UCswE8PmhL7Tpzr-7MF1Gj3A",
+        "text": "Esquerdista no geral, é bem parecido, eles não podem fazer declarações que ofenda seus seguidores. Nunca pensei que veria o Elias Jabbour pagando pedágio ideológico para a nova esquerda brasileira. Provavelmente é por que ele está precisando de eleitores. Foi bem curioso ver ele dizendo que discorda completamente do Renan Santos, sendo que, num apanhado geral, as propostas do Missão, são muito semelhantes ao que ele mesmo defendeu a vida toda, como investimento industrial e em infraestrutura, proteção dos interesses nacionais, repúdio à intervenções estrangeiras dentro do Brasil através de ONGs etc etc.. Mas chega na frente da câmera, ele tem que dizer que não concorda em nada com o Renan. Bizarro!",
+        "like_count": 0,
+        "timestamp": 1788872400
+      },
+      {
+        "author": "@marcoshenriquesaat3121",
+        "author_id": "UCiRZxeI8KIDcQF9FsTERkCg",
+        "text": "Antes de pensar a bomba atômica é preciso pensar no submarino nuclear. Isto fará com que seja possível fazer pequenas usinas nucleares o que pode fornecer eletricidade para transporte. Principalmente metrô, VLT, monotrilho e trens metropolitanos e também trens de alta velocidade.",
+        "like_count": 0,
+        "timestamp": 1788868800
+      },
+      {
+        "author": "@antoniofranciscodasilva6668",
+        "author_id": "UCQnVEKx5qt2IN4ZPqD0f3LA",
+        "text": "Não terminei de assistir inteiro, mas já quero comentar; aí contrário do que o Elias comentou, o Pimentel não passa nem perto de ser especialista em Segurança Pública. Outra coisa, porque que esse bosta cita o comando vermelho como um problema e não faz nenhuma menção às milícias que são quem realmente controlam a esmagadora maioria dos territórios do Rio. Esse Pimentel é só um canalha, mesmo, ou só faz de conta que é ?",
+        "like_count": 0,
+        "timestamp": 1788865200
+      },
+      {
+        "author": "@drlmhh",
+        "author_id": "UCoDrNKNoLn4bUXfvzqdoAlg",
+        "text": "Papo de alto nivel, parabéns por essa boa conversa cordial de alto nivel senhores",
+        "like_count": 0,
+        "timestamp": 1788865200
+      },
+      {
+        "author": "@eduardohenrique4189",
+        "author_id": "UCYv02HSoANh1tH6WoWBav4g",
+        "text": "6577",
+        "like_count": 0,
+        "timestamp": 1788861600
+      },
+      {
+        "author": "@Felipetemplario",
+        "author_id": "UCiAshlmwWxYxQ2Y-aHLKjkw",
+        "text": "O cara parece inteligente, mas defender gastos públicos ilimitados, imprimindo moeda a moda caralho, nossa moeda vai valer menos que uma folha de papel higiênico.",
+        "like_count": 0,
+        "timestamp": 1788858000
+      },
+      {
+        "author": "@henriquesilva5350",
+        "author_id": "UCPTnGfHV1exT4nUajapspGw",
+        "text": "Nenhuma economia próspera do mundo cresceu sem gastos públicos, nós somos o único país minimamente desenvolvido que tem essa tara por corte em gastos públicos.",
+        "like_count": 0,
+        "timestamp": 1788890400
+      },
+      {
+        "author": "@thamiresabrina",
+        "author_id": "UCwwJ7xGzrrSDbT4LrHm6g5g",
+        "text": "Vim pelo Sr Elias jabbour e  gostei muito do apresentador. O minuto 41:12 me arrancou uma risada sincera 😂",
+        "like_count": 0,
+        "timestamp": 1788858000
+      },
+      {
+        "author": "@Felipetemplario",
+        "author_id": "UCiAshlmwWxYxQ2Y-aHLKjkw",
+        "text": "Mais Estado, mais imposto e mais regulamento, o cara que se diz de direita e concorda com essas merdas deveria pular o muro, pq não sabe nem oq está defendendo.",
+        "like_count": 0,
+        "timestamp": 1788858000
+      },
+      {
+        "author": "@santolaboratorio",
+        "author_id": "UCoVwRDWkQHjkfF9c2vykgsQ",
+        "text": "O mais preparado",
+        "like_count": 0,
+        "timestamp": 1788847200
+      }
+    ],
+    "com_timestamp": [
+      {
+        "author": "@thamiresabrina",
+        "author_id": "UCwwJ7xGzrrSDbT4LrHm6g5g",
+        "text": "Vim pelo Sr Elias jabbour e  gostei muito do apresentador. O minuto 41:12 me arrancou uma risada sincera 😂",
+        "like_count": 0,
+        "timestamp": 1788858000
+      },
+      {
+        "author": "@AlôGarotinho",
+        "author_id": "UCDWELCcAaXCnecxZpre5O6Q",
+        "text": "Este vídeo é uma entrevista do podcast Papo de Elite, apresentado por Rodrigo Pimentel, com o economista marxista-leninista Elias Jabbour. O debate aborda temas variados, desde a trajetória de Jabbour como oficial da reserva do Exército até questões complexas de política, economia e segurança pública no Brasil.\n\nPontos principais discutidos:\n\nTrajetória de Jabbour: Elias compartilha sua experiência servindo quatro anos no Exército Brasileiro (1:49 - 3:47), destacando como esse período influenciou seu forte sentimento nacionalista.\nIndustrialização e soberania: O convidado discute a importância de retomar a capacidade industrial do país, mencionando legados históricos como o metrô de São Paulo e o parque metal-mecânico dos anos 80 (5:32 - 7:15). Ele defende que o Brasil deve ter forças armadas poderosas para garantir sua soberania (13:17 - 13:45).\nSegurança Pública e Crime: Ambos concordam que o confronto com facções criminosas é inevitável (16:27), mas Jabbour enfatiza que a solução de longo prazo passa pela reindustrialização e pela reconstrução do tecido social (18:54 - 19:31).\nCrítica à Lava Jato: Elias Jabbour argumenta que a operação Lava Jato foi prejudicial ao país, operando um processo de destruição de cadeias produtivas nacionais em nome de um combate à corrupção que ele considera questionável (1:18:00 - 1:25:00).\nRegulação e Tecnologia: O convidado comenta sobre o modelo chinês de regulação de redes sociais e a necessidade de o Brasil desenvolver suas próprias tecnologias e bases de dados nacionais (36:05 - 37:25).\nDefesa do General Geisel: Em um momento de destaque, Jabbour discute o papel de Ernesto Geisel como estadista, citando sua visão estratégica para o Brasil durante o regime militar (1:26:53 - 1:30:31).",
+        "like_count": 0,
+        "timestamp": 1788566400
+      },
+      {
+        "author": "@Victor-bq1gx",
+        "author_id": "UClF4_y8RGyARVmOOeNJntlw",
+        "text": "Excelente papo, é bom ver um diálogo produtivo e que consegue se aprofundar em questões tão importantes, sem cair nos clichês ideológicos e nem com medo de concordar com pontos do outro lado.\n\nA única crítica que tenho é em relação a um tema que merecia um aprofundamento maior, apesar do tempo limitado:\n\n-> 53:20 Eu acho que nesse ponto rolou uma falta de tempo ou má vontade aí em entender a revolta com data centers, pq se trata de um reflexo do que acontece após a construção de data-centers: encarecimento de água e energia, ruído constante (24/7) que afeta demais a saúde de quem mora ao redor e desvalorização imobiliária. Quem se ferra não consegue nem vender a casa pra se mudar, pq ninguém quer morar perto dessa desgraça.\nE ainda assim, o que mais se vê nos EUA, por exemplo, são assembleias locais passando por cima da vontade massiva da população de se construir esses caixotes gigantescos em área urbana/sub-urbana, com incontáveis cenas de repressão aos que se manifestam contra.\n\nO retorno pra população local é negativo, e acho que boa parte do discurso incendiário da população jovem vem da sensação de que big techs fazem o que quer e compram quem for preciso pra instalar esses data-centers, junto com a instabilidade no mercado de trabalho com esse discurso de usar IA pra não ter funcionário, de que agora sua formação é inútil e você vai ter que ficar constantemente se realocando pra empregos de entrada em outras áreas. Não é picuinha, é reflexo de uma realidade bem concreta, mesmo que envolva um certo terrorismo apocalíptico com o impacto de IAs\n\nResumindo: é uma repulsa completamente compreensível e em até certo ponto justificada, mas é uma repulsa principalmente à implementação forçada de data-centers em regiões menos favorecidas, trazendo prejuízo aos locais. Isso fica muito mais esdrúxulo quando se pensa em brasileiro sendo prejudicado por conta de data-center americano sugando a água de uma região que já enfrenta problemas de abastecimento.",
+        "like_count": 0,
+        "timestamp": 1788480000
+      },
+      {
+        "author": "@firecezar",
+        "author_id": "UC2b2RHi5ITtH1274EM3A5kg",
+        "text": "44:40 perfeito!",
+        "like_count": 1,
+        "timestamp": 1788393600
+      },
+      {
+        "author": "@harmonnyparricio",
+        "author_id": "UC2-S3OLz4HGdqcl0vST1H5A",
+        "text": "59:56 “minha prioridade é meu filho, minha família e o Brasil”",
+        "like_count": 0,
+        "timestamp": 1788220800
+      },
+      {
+        "author": "@harmonnyparricio",
+        "author_id": "UC2-S3OLz4HGdqcl0vST1H5A",
+        "text": "27:33 ela funciona pq custa de 3 a 5x mais por aluno. Se investir o mesmo em escola tradicionais, os resultados tbm irão melhorar!",
+        "like_count": 0,
+        "timestamp": 1788220800
+      },
+      {
+        "author": "@franciscomxs",
+        "author_id": "UCKnfrE-7aUKnxV7vZ1Q2jSA",
+        "text": "17:30 Quem tocaria a economia se não um economista!? Um político aleatório?\n30:41 Uma inflação alta deveria ser aceita?\n37:12 - 37:25 Elias, debate de adulto é aceitar que um punhado de indivíduos tenha poder de proibir a nação de acessar um serviço? Eu uso whatsapp, se o governo bloqueia eu meto uma VPN no meu celular e no da família e foda-se. Não autorizei ninguém a me proibir de qualquer coisa. O estado PRECISA de limite.\n39:29 Sem opinião formada sobre.\n39:45 Tem que definir antes o que é estratégico. Petrobrás ok, recompra o que foi vendido. Saneamento deveria, mas trazer setor privado acelerou o acesso ao saneamento.\n39:59 Qual seria o ganho de matar Itaú, Bradesco e Nubank para criar um monopólio do BB e Caixa?\n40:13 Isso causa muito desconforto, então, de cara não, mas eu gostaria de ouvir argumento a favor.\n52:43 Por que raios alguém colocaria data center no RJ em um cenário desses?",
+        "like_count": 0,
+        "timestamp": 1787961600
+      }
+    ],
+    "sem_likes": [
+      {
+        "author": "@cyber-gg1",
+        "author_id": "UCYCVnVTLIYGN_I4A6DwGXEg",
+        "text": "Estranhamente o Renan Santos e Elias Jabbour tem a mesmo narrativa e pensamento de desenvolvimento para Brasil.",
+        "like_count": 0,
+        "timestamp": 1788899760
+      },
+      {
+        "author": "@joseailton5716",
+        "author_id": "UCKNDtfGneucU4ajLmi4ZurQ",
+        "text": "Parabéns Pimentel por não ser radical e promover o diálogo , esse é o Brasil que queremos, civilizado, mesmo com toda a diversidade cultural e divergências políticas ,  admiro muito o Elias.",
+        "like_count": 1,
+        "timestamp": 1788894000
+      },
+      {
+        "author": "@dimastrindade1405",
+        "author_id": "UCpNV-V_DYQF1VZ35ZYAOSAA",
+        "text": "O Elias está falando bobagem. Escola civico militar só funciona aquelas que tem recursos. As que estão sendo implantadas é jeito de achar acrescimo de renda pra policial. Alias o Rodrigo quer comparar uma escola tradicional com a vagabundagem que governadores como Tarcisio vem fazendo. Como uma escola pode formar gente qualificada onde o professor militar é um analfabeto como ja´vimos na internet. A escola é boa quando tem recursos. Os projetos educacionais gerenciados pela direita estão levando a evasão dos melhores professores devido aos salarios de fome que tem sido pagos. Nas escolas civico-militares o policial ganha mais que o professor. UMA VERGONHA!",
+        "like_count": 0,
+        "timestamp": 1788894000
+      },
+      {
+        "author": "@Felprado",
+        "author_id": "UC9_ifLraMXF7CrOhcFx6GZA",
+        "text": "Quero votar nesse cara. Mas o partido é um lixo!",
+        "like_count": 0,
+        "timestamp": 1788890400
+      },
+      {
+        "author": "@leonardohenrique4046",
+        "author_id": "UCvD83QNM6oitGmqqfE4p07A",
+        "text": "Baita episódio 👏👏👏",
+        "like_count": 0,
+        "timestamp": 1788890400
+      },
+      {
+        "author": "@DiegoAlbuquerque97",
+        "author_id": "UCvlg6Y4BxlkHh97V1sm6wzQ",
+        "text": "Quanta contradição. \n\nPimentel acho que pra vc chamar um cara assim. Tinha que esta abastecido pra contrapor e mostrar as contradições.",
+        "like_count": 0,
+        "timestamp": 1788890400
+      },
+      {
+        "author": "@DiegoAlbuquerque97",
+        "author_id": "UCvlg6Y4BxlkHh97V1sm6wzQ",
+        "text": "Esse Elias mente muito",
+        "like_count": 0,
+        "timestamp": 1788890400
+      },
+      {
+        "author": "@0994388477",
+        "author_id": "UCNaAlBk8QMOaDwmw4rygP4g",
+        "text": "Vamos acabar também com as escolas religiosas?",
+        "like_count": 0,
+        "timestamp": 1788883200
+      },
+      {
+        "author": "@gilvansantiago-v6h",
+        "author_id": "UC4HLmqsFDOxuu3_n9m203ag",
+        "text": "Ele é muito inteligente, não terá voto da direita.",
+        "like_count": 0,
+        "timestamp": 1788883200
+      },
+      {
+        "author": "@Felipetemplario",
+        "author_id": "UCiAshlmwWxYxQ2Y-aHLKjkw",
+        "text": "Se qualquer um pedir pra baterem palmas nego vai bater, pessoal vai achar que é alguém fazendo aniversário 😅",
+        "like_count": 0,
+        "timestamp": 1788883200
+      },
+      {
+        "author": "@abraaoneves777",
+        "author_id": "UCttefEHD-ZY3eB9ryrVEbEw",
+        "text": "Nunca vi um entrevistador falar tanta merda sobre política de forma convicta. Elias tem muita paciência, pqp. É um santo.",
+        "like_count": 0,
+        "timestamp": 1788879600
+      },
+      {
+        "author": "@ronnie-qj4dv",
+        "author_id": "UCbiYGLHwR7FkD3s43_3-ryg",
+        "text": "Cortaram o boca do meu pai até agora nada de devolver",
+        "like_count": 0,
+        "timestamp": 1788879600
+      }
+    ],
+    "faixa_media": [
+      {
+        "author": "@levimarkk",
+        "author_id": "UCauyZv-J3TEO3tKgJu6QRoA",
+        "text": "Traz o Jones Manoel!!!",
+        "like_count": 0,
+        "timestamp": 1788652800
+      },
+      {
+        "author": "@joaopequeno6317",
+        "author_id": "UCf_DZH8GQwlbDLd08YHXXiA",
+        "text": "Elias Maluco, defensor de ditadura e de corrupção",
+        "like_count": 0,
+        "timestamp": 1788652800
+      },
+      {
+        "author": "@rodrigoaltoe1979",
+        "author_id": "UCCcQGeSM--jit0LXqSCsIpQ",
+        "text": "Meu Deus!!!\nO cara falou: cria-se dinheiro. Isso não é problema...\nPor isso está no Banco dos BRICS.\nDEUS salve o Brasil!!!",
+        "like_count": 1,
+        "timestamp": 1788652800
+      },
+      {
+        "author": "@Vin1ciusMotta",
+        "author_id": "UCAnIZbMmqTQQrw64qUgvOWg",
+        "text": "Sua ignorância acerca da economia fica bem clara nesse comentário. Muitos anos ouvindo liberais sendo simplistas causam isso.",
+        "like_count": 1,
+        "timestamp": 1788652800
+      },
+      {
+        "author": "@xptoso",
+        "author_id": "UCRJa4n9kIggLvsVxWAU8avQ",
+        "text": "depois de ouvir o Elias eu fico querendo votar exclusivamente em neuro divergente, especialmente os com foco no Brasil !! Vai, Elias!",
+        "like_count": 0,
+        "timestamp": 1788652800
+      },
+      {
+        "author": "@alzenialves1790",
+        "author_id": "UCPDf3c4dN1IAcSuG6INkQAg",
+        "text": "Já acompanho o Elias há algum tempo em diversos canais. Nunca vi ele desrespeitar ninguém e o nível sem elevado. Parabéns a vocês do podcast por terem trazido essa cabeça brilhante!!",
+        "like_count": 1,
+        "timestamp": 1788652800
+      },
+      {
+        "author": "@ElitonHerculano-d7o",
+        "author_id": "UCSXlv3_U4P5Ogu4NBXhKAlw",
+        "text": "Elias é um cara inteligente, educado e de uma serenidade ímpar, mas a principal virtude dele é um dom,um talento, é a paciência , esse cara deve ter sido um monge budista em outra vida.",
+        "like_count": 0,
+        "timestamp": 1788652800
+      },
+      {
+        "author": "@gabrielfonseca99",
+        "author_id": "UCGcsGW766W0dHQ-57pggTUg",
+        "text": "vi verdade, terá meu voto",
+        "like_count": 1,
+        "timestamp": 1788652800
+      },
+      {
+        "author": "@derliberal",
+        "author_id": "UC_rC4e6Xp6wxDrFJTjCxNcQ",
+        "text": "ser marxista-leninista e antirrevolucionário é uma contradição e tanto",
+        "like_count": 0,
+        "timestamp": 1788652800
+      },
+      {
+        "author": "@deniseperrotta",
+        "author_id": "UCmWpFWFP2HmZ5z3RYi96acA",
+        "text": "Parabéns pela entrevista",
+        "like_count": 0,
+        "timestamp": 1788652800
+      },
+      {
+        "author": "@leandroavila1168",
+        "author_id": "UCdRhgQDkSlDkHyi-GensQWw",
+        "text": "Muito contraditório parece saber o que e certo mas é incapaz de discordar de absurdos do nosso dia a dia e fica se fzd de coitado tbm que está abrindo mão de uma posiçao privilegiada pra sofrer pelo Brasil... Vtmnc",
+        "like_count": 0,
+        "timestamp": 1788566400
+      },
+      {
+        "author": "@Campos_de_Guerra",
+        "author_id": "UCskIEdK3tBI13rTrB3zNHjQ",
+        "text": "Minha respeitosa continência a esses admiráveis companheiros, Rodrigo Pimentel e Elias Jabbour (de quem já li 3 fantásticos livros).",
+        "like_count": 1,
+        "timestamp": 1788566400
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@JorgeGuilherme418",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "🔥"
+      },
+      {
+        "autor": "@JorgeGuilherme418",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "🇧🇷"
+      },
+      {
+        "autor": "@JorgeGuilherme418",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "🦀"
+      },
+      {
+        "autor": "@filosofoentusiasta3569",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 30,
+        "emoji_puro": false,
+        "texto": "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@JorgeGuilherme418",
+        "likes": 0,
+        "h_char": 1.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "Up"
+      },
+      {
+        "autor": "@joaovitors.s9643",
+        "likes": 0,
+        "h_char": 1.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "Up"
+      },
+      {
+        "autor": "@eduardohenrique4189",
+        "likes": 0,
+        "h_char": 1.5,
+        "chars": 4,
+        "emoji_puro": false,
+        "texto": "6577"
+      },
+      {
+        "autor": "@marcelino360",
+        "likes": 0,
+        "h_char": 1.5,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "6577 ✅"
+      },
+      {
+        "autor": "@hudsonlucchio9254",
+        "likes": 0,
+        "h_char": 1.5,
+        "chars": 5,
+        "emoji_puro": false,
+        "texto": "6577👊"
+      },
+      {
+        "autor": "@FranciscoAlves-ow3fm",
+        "likes": 0,
+        "h_char": 1.77,
+        "chars": 31,
+        "emoji_puro": false,
+        "texto": "Blá blá blá blá blá blá blá blá"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@gabrielciupak6154",
+        "likes": 0,
+        "h_char": 5.12,
+        "chars": 242,
+        "emoji_puro": false,
+        "texto": "1:21:33 Meu Deus, \"\"\"MEU DEUS\"\"\"!!!!!!! MAS QUE CARA \"\"\"BURRO\"\"\"!!!!!! Se a empresa está envolvida em corrupção, prende-se os envolvidos (CPF) e mantém a empresa (CNPJ) em operação NORMALMENTE!!!! Sério que é tao difícil de entender isso?????"
+      },
+      {
+        "autor": "@ClaudiaMarcia-st8he",
+        "likes": 0,
+        "h_char": 5.02,
+        "chars": 132,
+        "emoji_puro": false,
+        "texto": "Bom dia ,04/09/26 \n06.17 \nEsse é o meu Deputado Federal\nUm forte abraço  professor \nParabéns  Pimentel pelo vídeo \nSAUDAÇÕES CARIOCA"
+      },
+      {
+        "autor": "@almirphotus",
+        "likes": 0,
+        "h_char": 4.99,
+        "chars": 302,
+        "emoji_puro": false,
+        "texto": "Bonito é o Rodrigo com toda essa pseudo consciência política, ainda votar nisso q chamam de \"direita\", q nessa campanha é representada por um LADRÃO, VAGABUNDO, MENTIROSO, CORRUPTO E COVARDE...Sinceramente, se assim for, não passará de mais um CÍNICO FINGINDO DEMÊNCIA, como é a grande maioria deles!!!"
+      },
+      {
+        "autor": "@-d-5240",
+        "likes": 0,
+        "h_char": 4.95,
+        "chars": 343,
+        "emoji_puro": false,
+        "texto": "Pimentel comprarar Colégio militar a escolas cívico militares foi absurdo. Em um colégio militar temos professores tenentes, majores, até coronéis..  professores recebendo 10, 15 mil.. a estrutura de um colégio militar, quadras esportivas, auditório, enfermagem.. NÃO COMPAREM COLEGIOS MILITARES COM COLEGIOS PUBLICOS QUE COLOCAM PMS DE BEDÉIS"
+      },
+      {
+        "autor": "@gabrielciupak6154",
+        "likes": 0,
+        "h_char": 4.85,
+        "chars": 231,
+        "emoji_puro": false,
+        "texto": "Sabe qual é o problema??? É que a direita brasileira \"\"\"SIMPLESMENTE\"\"\" NÃO tem a menor noção do que significa ser de esquerda... por isso que eu sempre falo \"ser de direita virou sinônimo de BURRICE, ou MAU CARÁTER mesmo \"...\n🤷‍♂️"
+      },
+      {
+        "autor": "@leocervantess",
+        "likes": 0,
+        "h_char": 4.78,
+        "chars": 280,
+        "emoji_puro": false,
+        "texto": "Amigo, comnistas são diferentes de esquerda social democratica. Qualquer trabalhador que começa  a estudar se torna comunista. E é por isso que esse nome é ODIADO E TEMIDO pelas super potencias. Porque LIBERTA  o trabalhador. Quer ser patriota, seja COMUNISTA DO SEU PROPRIO POVO."
+      },
+      {
+        "autor": "@franciscomxs",
+        "likes": 0,
+        "h_char": 4.77,
+        "chars": 905,
+        "emoji_puro": false,
+        "texto": "17:30 Quem tocaria a economia se não um economista!? Um político aleatório?\n30:41 Uma inflação alta deveria ser aceita?\n37:12 - 37:25 Elias, debate de adulto é aceitar que um punhado de indivíduos tenha poder de proibir a nação de acessar um serviço? Eu uso whatsapp, se o governo bloqueia eu meto uma VPN no meu celular e no da família e foda-se. Não autorizei ninguém a me proibir de qualquer coisa. O estado PRECISA de limite.\n39:29 Sem opinião formada sobre.\n39:45 Tem que definir antes o que é estratégico. Petrobrás ok, recompra o que foi vendido. Saneamento deveria, mas trazer setor privado acelerou o acesso ao saneamento.\n39:59 Qual seria o ganho de matar Itaú, Bradesco e Nubank para criar um monopólio do BB e Caixa?\n40:13 Isso causa muito desconforto, então, de cara não, mas eu gostaria de ouvir argumento a favor.\n52:43 Por que raios alguém colocaria data center no RJ em um cenário desses?"
+      },
+      {
+        "autor": "@Alexandre_S_Nogueira",
+        "likes": 0,
+        "h_char": 4.76,
+        "chars": 200,
+        "emoji_puro": false,
+        "texto": "Podemos e devemos ter divergências políticas, porém, o nacionalismo e a defesa da pátria deve ser um objetivo comum a todos os brasileiros. \n\nO Brasil não é quintal de ninguém.\nBRASIL ACIMA DE TUDO !!"
+      },
+      {
+        "autor": "@AlôGarotinho",
+        "likes": 0,
+        "h_char": 4.74,
+        "chars": 1751,
+        "emoji_puro": false,
+        "texto": "Este vídeo é uma entrevista do podcast Papo de Elite, apresentado por Rodrigo Pimentel, com o economista marxista-leninista Elias Jabbour. O debate aborda temas variados, desde a trajetória de Jabbour como oficial da reserva do Exército até questões complexas de política, economia e segurança pública no Brasil.\n\nPontos principais discutidos:\n\nTrajetória de Jabbour: Elias compartilha sua experiência servindo quatro anos no Exército Brasileiro (1:49 - 3:47), destacando como esse período influenciou seu forte sentimento nacionalista.\nIndustrialização e soberania: O convidado discute a importância de retomar a capacidade industrial do país, mencionando legados históricos como o metrô de São Paulo e o parque metal-mecânico dos anos 80 (5:32 - 7:15). Ele defende que o Brasil deve ter forças armadas poderosas para garantir sua soberania (13:17 - 13:45).\nSegurança Pública e Crime: Ambos concordam que o confronto com facções criminosas é inevitável (16:27), mas Jabbour enfatiza que a solução de longo prazo passa pela reindustrialização e pela reconstrução do tecido social (18:54 - 19:31).\nCrítica à Lava Jato: Elias Jabbour argumenta que a operação Lava Jato foi prejudicial ao país, operando um processo de destruição de cadeias produtivas nacionais em nome de um combate à corrupção que ele considera questionável (1:18:00 - 1:25:00).\nRegulação e Tecnologia: O convidado comenta sobre o modelo chinês de regulação de redes sociais e a necessidade de o Brasil desenvolver suas próprias tecnologias e bases de dados nacionais (36:05 - 37:25).\nDefesa do General Geisel: Em um momento de destaque, Jabbour discute o papel de Ernesto Geisel como estadista, citando sua visão estratégica para o Brasil durante o regime militar (1:26:53 - 1:30:31)."
+      },
+      {
+        "autor": "@MáquinadeEngajar",
+        "likes": 0,
+        "h_char": 4.73,
+        "chars": 674,
+        "emoji_puro": false,
+        "texto": "@1h06m47s eu sou da ciência e aprovo essa mensagem! Kkkkk\nFiquei positivamente surpreso do Pimentel saber sobre isso (claro que sei da inteligência e cultura, mas me espanta alguém que nâo é da ciência saber de um \"pormenor\" desses).\nE Pimental e Elias estão corretos:\nAo mesmo tempo que o RJ perdeu indústria farmoquímica pro DAIA em GO, ainda sobrou alguma indústria farmoquímica no Rio de Janeiro e no RJ.\nTemos a FQM no Jacaré, Granado, Gross no Meier, Merck (reduzida frente ao período que Pimentel citou), Abbott... ainda temos!\nFora grandes universidades e Fiocruz formando mão-de-obra altamente qualificada aqui.\nDa pra reviver fácil isso aí e temos essa vocação. <3"
+      }
+    ]
+  }
+}

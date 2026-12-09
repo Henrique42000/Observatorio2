@@ -1,0 +1,634 @@
+{
+  "video_id": "0wDomFw3IBU",
+  "gerado_em": "2026-12-09 01:19:31 BRT",
+  "total_comentarios": 18,
+  "autores_unicos": 17,
+  "duracao_video_seg": 1244,
+  "curtidas": {
+    "coletado": true,
+    "total_likes": 33,
+    "media": 1.83,
+    "mediana": 0,
+    "maximo": 11,
+    "gini": 0.759,
+    "pct_zero_likes": 61.1,
+    "concentracao_top5_pct": 87.9,
+    "concentracao_top10_pct": 100,
+    "concentracao_top10pct_pct": 63.6
+  },
+  "threads": {
+    "comentarios_raiz": 16,
+    "respostas": 2,
+    "taxa_resposta_pct": 11.1,
+    "raizes_com_resposta": 2,
+    "max_respostas_em_uma_raiz": 1,
+    "top_raizes": [
+      {
+        "raiz_id": "UgzzomrUbcKbXErMBXZ4AaABAg",
+        "autor_raiz": "@kallel001",
+        "respostas": 1,
+        "texto_raiz": "7:16 = Júnior faz um programa sem conteúdo pra ganhar em cima de uma pauta vazia e se acha no direito de se indignar por que as pessoas querem seus 15 minutos de fama. 😂😂😂😂😂😂😂"
+      },
+      {
+        "raiz_id": "UgxpyNUA8xrqpW_J4YN4AaABAg",
+        "autor_raiz": "@josue111",
+        "respostas": 1,
+        "texto_raiz": "VOCÊS SABIAM A CAPIVARA DA MADAME MIM, EU SÓ ESPERO AGORA QUE BANAM ESSA DESEQUILIBRADA DE TODOS OS CANAIS"
+      }
+    ]
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 15,
+      "escarnio": 2,
+      "tecnico": 1,
+      "elogio": 0
+    },
+    "percentual": {
+      "neutro": 83.3,
+      "escarnio": 11.1,
+      "tecnico": 5.6,
+      "elogio": 0
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Engenheiro Léo",
+      "mencoes": 4,
+      "likes_acumulados": 14
+    },
+    {
+      "ator": "Malévola Alves",
+      "mencoes": 3,
+      "likes_acumulados": 3
+    },
+    {
+      "ator": "Polícia / Justiça / Lei",
+      "mencoes": 2,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "RedCast / Júnior Masters",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Nando Moura",
+      "mencoes": 1,
+      "likes_acumulados": 11
+    },
+    {
+      "ator": "Transfobia / Pauta Trans",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 1,
+    "comentarios_distintos": 1,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "07:16",
+        "segundos": 436,
+        "autor": "@kallel001",
+        "likes": 10,
+        "texto": "7:16 = Júnior faz um programa sem conteúdo pra ganhar em cima de uma pauta vazia e se acha no direito de se indignar por que as pessoas querem seus 15 minutos de fama. 😂😂😂😂😂😂😂"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.84,
+    "h_char_mediana": 3.99,
+    "abaixo_limiar_sintetico": 1,
+    "reacao_afetiva_sem_conteudo": 0
+  },
+  "brigading": {
+    "aplicavel": false,
+    "resolucao_mediana_seg": 604800,
+    "minutos_distintos": 0,
+    "media_por_minuto": 0,
+    "picos_z_maior_3": [],
+    "motivo": "resolução de 604800s impede leitura por minuto nos comentários permanentes"
+  },
+  "reviravoltas_ironicas": [],
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgwlQqz0dbhdXLsXgeh4AaABAg",
+        "author": "@Peter_Pan_2000",
+        "author_id": "UCEfgxCd7BddHk8Mfeqhbn6A",
+        "text": "Coitadinho do Engenheiro Léo... Quando ele pegou o Nando Moura, na frente da esposa dele, não foi tentativa de \"churrascamento\".",
+        "likes": 11,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzzomrUbcKbXErMBXZ4AaABAg",
+        "author": "@kallel001",
+        "author_id": "UCONDZAPO9cw9TX7Oll8Mfqw",
+        "text": "7:16 = Júnior faz um programa sem conteúdo pra ganhar em cima de uma pauta vazia e se acha no direito de se indignar por que as pessoas querem seus 15 minutos de fama. 😂😂😂😂😂😂😂",
+        "likes": 10,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas (editado)"
+      },
+      {
+        "id": "Ugz9E4QBX2_-BRQ4EcJ4AaABAg",
+        "author": "@anamolinari45",
+        "author_id": "UCFcV5WVLxA0zcU98lSPSlqQ",
+        "text": "É um trabalho sério 😂😂😂😂😂😂😂😂😂 pqp!! 😂😂😂😂😂",
+        "likes": 3,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugz_H_Ej3gWhtmPJGSN4AaABAg",
+        "author": "@thiagohenriquepaulinodossa532",
+        "author_id": "UCRPlrkHgMWyyeAKpPX4ylMw",
+        "text": "O cara chama Malévola, Engenheiro Leo, Piauí e fala que o debate e sério é que não espera por isso 😅.. Fala Sério \n.. só chamou gente que queria o corte e crescer em cima de confusão... deu certo.",
+        "likes": 3,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugznzl_6h7X2Rg4OQzh4AaABAg",
+        "author": "@eduseller7155",
+        "author_id": "UCHQx3gctYaGqnLxQSnfPDxQ",
+        "text": "Parada de karma é coisa séria. Dessa vez esse cara aprende.",
+        "likes": 2,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwOIQ5ETIvsSSgomtR4AaABAg",
+        "author": "@antoniomier4355",
+        "author_id": "UCaJmRR7xPTX9LbhdL3F1EYg",
+        "text": "Falar o que de uma pessoa que só arruma barraco por onde passa, inclusive desrespeitando a cultura de outro pais em suas viagens. Deram muito espaço para esse tipo de maluco.",
+        "likes": 2,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugw_78r5i8SI6ZFfQ3B4AaABAg",
+        "author": "@Bruno-px8iy",
+        "author_id": "UCQCcMO21fjw_c5RPnCL6Uuw",
+        "text": "Cara para e pensa: Se fosse o contrário o cara sairia preso dai caralhoooo \nAcorda pow!!!…",
+        "likes": 2,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugzl5Z7JUS6x6o7cilN4AaABAg",
+        "author": "@PauloJunior-hm5yx",
+        "author_id": "UCNCAImkN62Q2HKwBzngYrWg",
+        "text": "Nem importa quem está errado,acho todos os dois fezes.Fico preocupado é que se fosse ao contrário o cara seria preso.Isso e preocupante,alguns grupos tem mais direitos que os outros?",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyuyY1rkhPrY2G4Myd4AaABAg",
+        "author": "@RenatoViland",
+        "author_id": "UCqaxNFc7KTApY5P3exLMI9Q",
+        "text": "Pow Junior, ai você arrebentou a maligna, ela faz um video colocando a panca de rico, dizendo que esta de saco cheio e tá indo pegar um voo pra mansao e tal.... ai você entrega o jogo dizendo que deu passagem de avião pra ela e sua turma toda....😂",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugwg6yezm2BCSqr4Lz14AaABAg",
+        "author": "@EstênioGarcia1",
+        "author_id": "UCGZeMRidft_3_rdElL-28vQ",
+        "text": "Porra irmão, debate sério com Malévola? Ai se ta de sacanagem.",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxtmabhGFVhKo8i6lB4AaABAg",
+        "author": "@DescobrindoCurioso",
+        "author_id": "UCEVO-IDzir3DQ_1SRGdiXSQ",
+        "text": "Ela foi muito certa em ter batido nesse cara já que ele o chamou de homem não aguentou apanhar de homem as falas dele faz esse cara ser imundo não sabe debater e quer acuar as pessouas com ela foi diferente né.",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzYvuuUhZhTDjtr-f54AaABAg",
+        "author": "@Madruga1601",
+        "author_id": "UC2AeXc8455-P0p7AeBaukkg",
+        "text": "Fala que não não apoia a transfobia mas seu funcionário é Geleia Leo. Duas situações chatas nessa situação.\n1º Esse cara está solto.\n2º está vivo.",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyAtYIaMCgIf4DUMax4AaABAg",
+        "author": "@AnaBatistella-s1v",
+        "author_id": "UCJAR2MEAkq87mFpXH7ST5_w",
+        "text": "Malevola programa sério???pqp",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgypI4jiNH_mJ3AiWiN4AaABAg",
+        "author": "@censurad_",
+        "author_id": "UCm-SkUO1lcKQ6R1tUn3FiPw",
+        "text": "krl mano, o jr roteando a culpa pros convidados. Que feio mano. Aí tu mandou mal. A pergunta é: cadê as medidas tomadas pela SUA gerência? Cadê os seguranças que VOCÊ deveria disponibilizar, ainda mais pra um debate desses onde a pessoa já é criminosa por si só. Então assim, assuma seus erros. O redcast errou, e acontece. Mas não vai colocar a culpa nos seus convidados, que é feio pra caralho.",
+        "likes": 0,
+        "timestamp": 1795623129,
+        "parent_id": "root",
+        "tempo_relativo": "há 13 dias"
+      },
+      {
+        "id": "Ugyl1L1NiqI-hz4W3mJ4AaABAg",
+        "author": "@cep83br",
+        "author_id": "UCpY_j3bjy9CsteHvU9_-FzA",
+        "text": "programa ruim. convidados ruins. a matematica nao falha...",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxpyNUA8xrqpW_J4YN4AaABAg",
+        "author": "@josue111",
+        "author_id": "UC53bWifGHhU2WjLdUQRhH6Q",
+        "text": "VOCÊS SABIAM A CAPIVARA DA MADAME MIM, EU SÓ ESPERO AGORA QUE BANAM ESSA DESEQUILIBRADA DE TODOS OS CANAIS",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzzomrUbcKbXErMBXZ4AaABAg.AdZutpCcKd1AdZxv2w0c0_",
+        "author": "@anamolinari45",
+        "author_id": "UCFcV5WVLxA0zcU98lSPSlqQ",
+        "text": "Né?? 🙊🙊🙊🙊🙊🙊",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "UgzzomrUbcKbXErMBXZ4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxpyNUA8xrqpW_J4YN4AaABAg.Ad_IcljNWsvAdaz1KvYNTE",
+        "author": "@VandaBarbosa-u9e",
+        "author_id": "UCwFR7a84LQUKCSQKhDDYcew",
+        "text": "Kkkkkkk quem foi cancelado foi o tal do Léo engenheiro 😂",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "UgxpyNUA8xrqpW_J4YN4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgzzomrUbcKbXErMBXZ4AaABAg",
+        "author": "@kallel001",
+        "author_id": "UCONDZAPO9cw9TX7Oll8Mfqw",
+        "text": "7:16 = Júnior faz um programa sem conteúdo pra ganhar em cima de uma pauta vazia e se acha no direito de se indignar por que as pessoas querem seus 15 minutos de fama. 😂😂😂😂😂😂😂",
+        "likes": 10,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas (editado)"
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "Ugzl5Z7JUS6x6o7cilN4AaABAg",
+        "author": "@PauloJunior-hm5yx",
+        "author_id": "UCNCAImkN62Q2HKwBzngYrWg",
+        "text": "Nem importa quem está errado,acho todos os dois fezes.Fico preocupado é que se fosse ao contrário o cara seria preso.Isso e preocupante,alguns grupos tem mais direitos que os outros?",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyuyY1rkhPrY2G4Myd4AaABAg",
+        "author": "@RenatoViland",
+        "author_id": "UCqaxNFc7KTApY5P3exLMI9Q",
+        "text": "Pow Junior, ai você arrebentou a maligna, ela faz um video colocando a panca de rico, dizendo que esta de saco cheio e tá indo pegar um voo pra mansao e tal.... ai você entrega o jogo dizendo que deu passagem de avião pra ela e sua turma toda....😂",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugwg6yezm2BCSqr4Lz14AaABAg",
+        "author": "@EstênioGarcia1",
+        "author_id": "UCGZeMRidft_3_rdElL-28vQ",
+        "text": "Porra irmão, debate sério com Malévola? Ai se ta de sacanagem.",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxtmabhGFVhKo8i6lB4AaABAg",
+        "author": "@DescobrindoCurioso",
+        "author_id": "UCEVO-IDzir3DQ_1SRGdiXSQ",
+        "text": "Ela foi muito certa em ter batido nesse cara já que ele o chamou de homem não aguentou apanhar de homem as falas dele faz esse cara ser imundo não sabe debater e quer acuar as pessouas com ela foi diferente né.",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzYvuuUhZhTDjtr-f54AaABAg",
+        "author": "@Madruga1601",
+        "author_id": "UC2AeXc8455-P0p7AeBaukkg",
+        "text": "Fala que não não apoia a transfobia mas seu funcionário é Geleia Leo. Duas situações chatas nessa situação.\n1º Esse cara está solto.\n2º está vivo.",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyAtYIaMCgIf4DUMax4AaABAg",
+        "author": "@AnaBatistella-s1v",
+        "author_id": "UCJAR2MEAkq87mFpXH7ST5_w",
+        "text": "Malevola programa sério???pqp",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgypI4jiNH_mJ3AiWiN4AaABAg",
+        "author": "@censurad_",
+        "author_id": "UCm-SkUO1lcKQ6R1tUn3FiPw",
+        "text": "krl mano, o jr roteando a culpa pros convidados. Que feio mano. Aí tu mandou mal. A pergunta é: cadê as medidas tomadas pela SUA gerência? Cadê os seguranças que VOCÊ deveria disponibilizar, ainda mais pra um debate desses onde a pessoa já é criminosa por si só. Então assim, assuma seus erros. O redcast errou, e acontece. Mas não vai colocar a culpa nos seus convidados, que é feio pra caralho.",
+        "likes": 0,
+        "timestamp": 1795623129,
+        "parent_id": "root",
+        "tempo_relativo": "há 13 dias"
+      },
+      {
+        "id": "Ugyl1L1NiqI-hz4W3mJ4AaABAg",
+        "author": "@cep83br",
+        "author_id": "UCpY_j3bjy9CsteHvU9_-FzA",
+        "text": "programa ruim. convidados ruins. a matematica nao falha...",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxpyNUA8xrqpW_J4YN4AaABAg",
+        "author": "@josue111",
+        "author_id": "UC53bWifGHhU2WjLdUQRhH6Q",
+        "text": "VOCÊS SABIAM A CAPIVARA DA MADAME MIM, EU SÓ ESPERO AGORA QUE BANAM ESSA DESEQUILIBRADA DE TODOS OS CANAIS",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxpyNUA8xrqpW_J4YN4AaABAg.Ad_IcljNWsvAdaz1KvYNTE",
+        "author": "@VandaBarbosa-u9e",
+        "author_id": "UCwFR7a84LQUKCSQKhDDYcew",
+        "text": "Kkkkkkk quem foi cancelado foi o tal do Léo engenheiro 😂",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "UgxpyNUA8xrqpW_J4YN4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "Ugzl5Z7JUS6x6o7cilN4AaABAg",
+        "author": "@PauloJunior-hm5yx",
+        "author_id": "UCNCAImkN62Q2HKwBzngYrWg",
+        "text": "Nem importa quem está errado,acho todos os dois fezes.Fico preocupado é que se fosse ao contrário o cara seria preso.Isso e preocupante,alguns grupos tem mais direitos que os outros?",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyuyY1rkhPrY2G4Myd4AaABAg",
+        "author": "@RenatoViland",
+        "author_id": "UCqaxNFc7KTApY5P3exLMI9Q",
+        "text": "Pow Junior, ai você arrebentou a maligna, ela faz um video colocando a panca de rico, dizendo que esta de saco cheio e tá indo pegar um voo pra mansao e tal.... ai você entrega o jogo dizendo que deu passagem de avião pra ela e sua turma toda....😂",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugwg6yezm2BCSqr4Lz14AaABAg",
+        "author": "@EstênioGarcia1",
+        "author_id": "UCGZeMRidft_3_rdElL-28vQ",
+        "text": "Porra irmão, debate sério com Malévola? Ai se ta de sacanagem.",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxtmabhGFVhKo8i6lB4AaABAg",
+        "author": "@DescobrindoCurioso",
+        "author_id": "UCEVO-IDzir3DQ_1SRGdiXSQ",
+        "text": "Ela foi muito certa em ter batido nesse cara já que ele o chamou de homem não aguentou apanhar de homem as falas dele faz esse cara ser imundo não sabe debater e quer acuar as pessouas com ela foi diferente né.",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzYvuuUhZhTDjtr-f54AaABAg",
+        "author": "@Madruga1601",
+        "author_id": "UC2AeXc8455-P0p7AeBaukkg",
+        "text": "Fala que não não apoia a transfobia mas seu funcionário é Geleia Leo. Duas situações chatas nessa situação.\n1º Esse cara está solto.\n2º está vivo.",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyAtYIaMCgIf4DUMax4AaABAg",
+        "author": "@AnaBatistella-s1v",
+        "author_id": "UCJAR2MEAkq87mFpXH7ST5_w",
+        "text": "Malevola programa sério???pqp",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgypI4jiNH_mJ3AiWiN4AaABAg",
+        "author": "@censurad_",
+        "author_id": "UCm-SkUO1lcKQ6R1tUn3FiPw",
+        "text": "krl mano, o jr roteando a culpa pros convidados. Que feio mano. Aí tu mandou mal. A pergunta é: cadê as medidas tomadas pela SUA gerência? Cadê os seguranças que VOCÊ deveria disponibilizar, ainda mais pra um debate desses onde a pessoa já é criminosa por si só. Então assim, assuma seus erros. O redcast errou, e acontece. Mas não vai colocar a culpa nos seus convidados, que é feio pra caralho.",
+        "likes": 0,
+        "timestamp": 1795623129,
+        "parent_id": "root",
+        "tempo_relativo": "há 13 dias"
+      },
+      {
+        "id": "Ugyl1L1NiqI-hz4W3mJ4AaABAg",
+        "author": "@cep83br",
+        "author_id": "UCpY_j3bjy9CsteHvU9_-FzA",
+        "text": "programa ruim. convidados ruins. a matematica nao falha...",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxpyNUA8xrqpW_J4YN4AaABAg",
+        "author": "@josue111",
+        "author_id": "UC53bWifGHhU2WjLdUQRhH6Q",
+        "text": "VOCÊS SABIAM A CAPIVARA DA MADAME MIM, EU SÓ ESPERO AGORA QUE BANAM ESSA DESEQUILIBRADA DE TODOS OS CANAIS",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzzomrUbcKbXErMBXZ4AaABAg.AdZutpCcKd1AdZxv2w0c0_",
+        "author": "@anamolinari45",
+        "author_id": "UCFcV5WVLxA0zcU98lSPSlqQ",
+        "text": "Né?? 🙊🙊🙊🙊🙊🙊",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "UgzzomrUbcKbXErMBXZ4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxpyNUA8xrqpW_J4YN4AaABAg.Ad_IcljNWsvAdaz1KvYNTE",
+        "author": "@VandaBarbosa-u9e",
+        "author_id": "UCwFR7a84LQUKCSQKhDDYcew",
+        "text": "Kkkkkkk quem foi cancelado foi o tal do Léo engenheiro 😂",
+        "likes": 0,
+        "timestamp": 1795277529,
+        "parent_id": "UgxpyNUA8xrqpW_J4YN4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgypI4jiNH_mJ3AiWiN4AaABAg",
+        "author": "@censurad_",
+        "author_id": "UCm-SkUO1lcKQ6R1tUn3FiPw",
+        "text": "krl mano, o jr roteando a culpa pros convidados. Que feio mano. Aí tu mandou mal. A pergunta é: cadê as medidas tomadas pela SUA gerência? Cadê os seguranças que VOCÊ deveria disponibilizar, ainda mais pra um debate desses onde a pessoa já é criminosa por si só. Então assim, assuma seus erros. O redcast errou, e acontece. Mas não vai colocar a culpa nos seus convidados, que é feio pra caralho.",
+        "likes": 0,
+        "timestamp": 1795623129,
+        "parent_id": "root",
+        "tempo_relativo": "há 13 dias"
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "author": "@anamolinari45",
+        "h_char": 1.615,
+        "text": "Né?? 🙊🙊🙊🙊🙊🙊"
+      },
+      {
+        "author": "@anamolinari45",
+        "h_char": 2.877,
+        "text": "É um trabalho sério 😂😂😂😂😂😂😂😂😂 pqp!! 😂😂😂😂😂"
+      },
+      {
+        "author": "@eduseller7155",
+        "h_char": 3.666,
+        "text": "Parada de karma é coisa séria. Dessa vez esse cara aprende."
+      },
+      {
+        "author": "@AnaBatistella-s1v",
+        "h_char": 3.788,
+        "text": "Malevola programa sério???pqp"
+      },
+      {
+        "author": "@Bruno-px8iy",
+        "h_char": 3.844,
+        "text": "Cara para e pensa: Se fosse o contrário o cara sairia preso dai caralhoooo \nAcorda pow!!!…"
+      },
+      {
+        "author": "@josue111",
+        "h_char": 3.858,
+        "text": "VOCÊS SABIAM A CAPIVARA DA MADAME MIM, EU SÓ ESPERO AGORA QUE BANAM ESSA DESEQUILIBRADA DE TODOS OS CANAIS"
+      },
+      {
+        "author": "@VandaBarbosa-u9e",
+        "h_char": 3.937,
+        "text": "Kkkkkkk quem foi cancelado foi o tal do Léo engenheiro 😂"
+      },
+      {
+        "author": "@cep83br",
+        "h_char": 3.94,
+        "text": "programa ruim. convidados ruins. a matematica nao falha..."
+      }
+    ],
+    "maior_entropia": [
+      {
+        "author": "@censurad_",
+        "h_char": 4.357,
+        "text": "krl mano, o jr roteando a culpa pros convidados. Que feio mano. Aí tu mandou mal. A pergunta é: cadê as medidas tomadas pela SUA gerência? Cadê os seguranças que VOCÊ deveria dispo"
+      },
+      {
+        "author": "@Peter_Pan_2000",
+        "h_char": 4.256,
+        "text": "Coitadinho do Engenheiro Léo... Quando ele pegou o Nando Moura, na frente da esposa dele, não foi tentativa de \"churrascamento\"."
+      },
+      {
+        "author": "@thiagohenriquepaulinodossa532",
+        "h_char": 4.254,
+        "text": "O cara chama Malévola, Engenheiro Leo, Piauí e fala que o debate e sério é que não espera por isso 😅.. Fala Sério \n.. só chamou gente que queria o corte e crescer em cima de confu"
+      },
+      {
+        "author": "@Madruga1601",
+        "h_char": 4.245,
+        "text": "Fala que não não apoia a transfobia mas seu funcionário é Geleia Leo. Duas situações chatas nessa situação.\n1º Esse cara está solto.\n2º está vivo."
+      },
+      {
+        "author": "@RenatoViland",
+        "h_char": 4.153,
+        "text": "Pow Junior, ai você arrebentou a maligna, ela faz um video colocando a panca de rico, dizendo que esta de saco cheio e tá indo pegar um voo pra mansao e tal.... ai você entrega o j"
+      },
+      {
+        "author": "@EstênioGarcia1",
+        "h_char": 4.136,
+        "text": "Porra irmão, debate sério com Malévola? Ai se ta de sacanagem."
+      },
+      {
+        "author": "@kallel001",
+        "h_char": 4.083,
+        "text": "7:16 = Júnior faz um programa sem conteúdo pra ganhar em cima de uma pauta vazia e se acha no direito de se indignar por que as pessoas querem seus 15 minutos de fama. 😂😂😂😂😂😂"
+      },
+      {
+        "author": "@PauloJunior-hm5yx",
+        "h_char": 4.075,
+        "text": "Nem importa quem está errado,acho todos os dois fezes.Fico preocupado é que se fosse ao contrário o cara seria preso.Isso e preocupante,alguns grupos tem mais direitos que os outro"
+      }
+    ]
+  }
+}

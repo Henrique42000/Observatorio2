@@ -1,0 +1,741 @@
+{
+  "video_id": "-gb6Y5ix18c",
+  "gerado_em": "2026-12-09 01:19:34 BRT",
+  "total_comentarios": 25,
+  "autores_unicos": 17,
+  "duracao_video_seg": 973,
+  "curtidas": {
+    "coletado": true,
+    "total_likes": 32,
+    "media": 1.28,
+    "mediana": 0,
+    "maximo": 9,
+    "gini": 0.748,
+    "pct_zero_likes": 52,
+    "concentracao_top5_pct": 78.1,
+    "concentracao_top10_pct": 93.8,
+    "concentracao_top10pct_pct": 65.6
+  },
+  "threads": {
+    "comentarios_raiz": 10,
+    "respostas": 15,
+    "taxa_resposta_pct": 60,
+    "raizes_com_resposta": 4,
+    "max_respostas_em_uma_raiz": 11,
+    "top_raizes": [
+      {
+        "raiz_id": "UgwqO22TlTr3iEUShvZ4AaABAg",
+        "autor_raiz": "@KarenKover",
+        "respostas": 11,
+        "texto_raiz": "Ahhhh para , vai! Bom coração tenho eu ! Esse cara é péssimo,  vi 3 videos dele antes das eleições e vocês perderam um voto meu por conta dele. Nao combina com vocês,  destoa muito ! Bom coração nao garante voto. Se afastem dele e verão o milagre aconte er"
+      },
+      {
+        "raiz_id": "UgzXZBrCI6MC1Uofb1R4AaABAg",
+        "autor_raiz": "@ricardoalex6488",
+        "respostas": 2,
+        "texto_raiz": "TEM QUE PEDIR AUTORIZAÇÃO DO PROJETO DIRCEUZINHO."
+      },
+      {
+        "raiz_id": "UgzCwmNHaWvQTsb2CXx4AaABAg",
+        "autor_raiz": "@MrVinnyStranford",
+        "respostas": 1,
+        "texto_raiz": "15:10 pera aí, ele deu um fora no próprio chefe ao vivo?"
+      },
+      {
+        "raiz_id": "UgxqtvXm4hINle-DOKR4AaABAg",
+        "autor_raiz": "@dssilva90",
+        "respostas": 1,
+        "texto_raiz": "Deviam mudar o nome desse canal para MBL TV. Todo dia tem um vídeo sobre esses políticos irrelevantes do MBL"
+      }
+    ]
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 23,
+      "escarnio": 1,
+      "tecnico": 0,
+      "elogio": 1
+    },
+    "percentual": {
+      "neutro": 92,
+      "escarnio": 4,
+      "tecnico": 0,
+      "elogio": 4
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL / Missão",
+      "mencoes": 6,
+      "likes_acumulados": 7
+    },
+    {
+      "ator": "Engenheiro Léo",
+      "mencoes": 5,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Bolsonaro / Bolsonarismo",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula / PT",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 1,
+    "comentarios_distintos": 1,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "citacoes": [
+      {
+        "minuto": "15:10",
+        "segundos": 910,
+        "autor": "@MrVinnyStranford",
+        "likes": 9,
+        "texto": "15:10 pera aí, ele deu um fora no próprio chefe ao vivo?"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 4.07,
+    "h_char_mediana": 4.11,
+    "abaixo_limiar_sintetico": 0,
+    "reacao_afetiva_sem_conteudo": 0
+  },
+  "brigading": {
+    "aplicavel": false,
+    "resolucao_mediana_seg": 604800,
+    "minutos_distintos": 0,
+    "media_por_minuto": 0,
+    "picos_z_maior_3": [],
+    "motivo": "resolução de 604800s impede leitura por minuto nos comentários permanentes"
+  },
+  "reviravoltas_ironicas": [],
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgzCwmNHaWvQTsb2CXx4AaABAg",
+        "author": "@MrVinnyStranford",
+        "author_id": "UCzO_q-OzS6oJUTWm16VR1Iw",
+        "text": "15:10 pera aí, ele deu um fora no próprio chefe ao vivo?",
+        "likes": 9,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwqO22TlTr3iEUShvZ4AaABAg",
+        "author": "@KarenKover",
+        "author_id": "UCzGgeYZNUwptaAKz9029-Zg",
+        "text": "Ahhhh para , vai! Bom coração tenho eu ! Esse cara é péssimo,  vi 3 videos dele antes das eleições e vocês perderam um voto meu por conta dele. Nao combina com vocês,  destoa muito ! Bom coração nao garante voto. Se afastem dele e verão o milagre aconte er",
+        "likes": 8,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxqtvXm4hINle-DOKR4AaABAg",
+        "author": "@dssilva90",
+        "author_id": "UCWZ6XnBAgyaiTOsxtkTjqzg",
+        "text": "Deviam mudar o nome desse canal para MBL TV. Todo dia tem um vídeo sobre esses políticos irrelevantes do MBL",
+        "likes": 4,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwqO22TlTr3iEUShvZ4AaABAg.AdakpTnk4dCAdaoHfXiC8q",
+        "author": "@Elizeu__alves",
+        "author_id": "UC1A2KeNjsFKUKmcNESTTD4A",
+        "text": "Sou apoiador e filiado ao Missão, mas parece que o partido aceita qualquer um como candidato.",
+        "likes": 3,
+        "timestamp": 1795277609,
+        "parent_id": "UgwqO22TlTr3iEUShvZ4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwdS6RuXAkxArH0LBZ4AaABAg",
+        "author": "@gabrihue",
+        "author_id": "UCaXi9ncDkWh3FJ4QZ2Nzc9g",
+        "text": "Se o eng elo e os demais continuarem cm essa conduta espero q facam o msm igual fizeram cm o piauhy",
+        "likes": 1,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyVL_nyZ3vAl_6Jv5h4AaABAg",
+        "author": "@thepalmeirense4111",
+        "author_id": "UCdd1y5OrtA5HXZpSBtyNRsg",
+        "text": "Esse apresentador fala assim mesmo? Tentando entoar o Silvio santos? Esses tipos assim, dudu camargo, é muito forçado.",
+        "likes": 1,
+        "timestamp": 1795709609,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias (editado)"
+      },
+      {
+        "id": "UgwqO22TlTr3iEUShvZ4AaABAg.AdakpTnk4dCAdapmyqJsAC",
+        "author": "@rodrigocgi",
+        "author_id": "UCYXDbpfQjBpiumgxighnCkw",
+        "text": "​ @Elizeu__alves  não é assim. Calma amigos.",
+        "likes": 1,
+        "timestamp": 1795277609,
+        "parent_id": "UgwqO22TlTr3iEUShvZ4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwqO22TlTr3iEUShvZ4AaABAg.AdakpTnk4dCAdarBoeuG9Y",
+        "author": "@Elizeu__alves",
+        "author_id": "UC1A2KeNjsFKUKmcNESTTD4A",
+        "text": "Um partido que esta crescendo nao pode se dar o luxo de errar tanto assim​ @rodrigocgi ",
+        "likes": 1,
+        "timestamp": 1795277609,
+        "parent_id": "UgwqO22TlTr3iEUShvZ4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwqO22TlTr3iEUShvZ4AaABAg.AdakpTnk4dCAdayEwbLvKo",
+        "author": "@lucassantossousaribeiro759",
+        "author_id": "UCS4GXGsSbkesIaEi650t4QQ",
+        "text": "​ @Elizeu__alves o Léo é super inteligente, mas se perde as vezes",
+        "likes": 1,
+        "timestamp": 1795277609,
+        "parent_id": "UgwqO22TlTr3iEUShvZ4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzCwmNHaWvQTsb2CXx4AaABAg.AdarWkP9urnAdb3jZq4EhR",
+        "author": "@PauloRicardo-s6i",
+        "author_id": "UCwngDprDLh4WcRLNSyoTSxw",
+        "text": "Rapaz, no próximo vídeo ele não aparece. kkkk!! Cara maluco.",
+        "likes": 1,
+        "timestamp": 1795277609,
+        "parent_id": "UgzCwmNHaWvQTsb2CXx4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzXZBrCI6MC1Uofb1R4AaABAg.AdarQ37buOsAdauv9P2rDg",
+        "author": "@giovannamelo97",
+        "author_id": "UC1tFLZEtaA263TFvhFgbYJg",
+        "text": "Deveria msm, o Léo foi um paspalho de ir nesse fubanguice aí.",
+        "likes": 1,
+        "timestamp": 1795277609,
+        "parent_id": "UgzXZBrCI6MC1Uofb1R4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzXZBrCI6MC1Uofb1R4AaABAg.AdarQ37buOsAdb44nIxuGH",
+        "author": "@felipepicolo",
+        "author_id": "UC8C7lWHTKYLAG5pLqXKuWGA",
+        "text": "Tá mais que provado que sim, pelo que aconteceu. O PL não tem liderança e a gente viu o que aconteceu no segundo turno",
+        "likes": 1,
+        "timestamp": 1795277609,
+        "parent_id": "UgzXZBrCI6MC1Uofb1R4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwwzvkPD0f3zn8PQjp4AaABAg",
+        "author": "@murillooliveira9145",
+        "author_id": "UCdOo5NORcYMZS01vTFbzcIQ",
+        "text": "Mbl tv foi o que isso aqui virou",
+        "likes": 0,
+        "timestamp": 1795623209,
+        "parent_id": "root",
+        "tempo_relativo": "há 13 dias"
+      },
+      {
+        "id": "UgzCXY0x7yVGuuxikm94AaABAg",
+        "author": "@l.b.9505",
+        "author_id": "UCCoN3r6NvTHHw91QOyxQikA",
+        "text": "Infelizmente, boa intenção não basta. Eng. Leo tem que se adaptar e mudar a forma do trabalho ou deixar de ser porta-voz com as honras do trabalho que já fez.",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzXZBrCI6MC1Uofb1R4AaABAg",
+        "author": "@ricardoalex6488",
+        "author_id": "UCIAjextyosS4G7vjfd-ELIQ",
+        "text": "TEM QUE PEDIR AUTORIZAÇÃO DO PROJETO DIRCEUZINHO.",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwVatlIQG-eDZHrT2Z4AaABAg",
+        "author": "@Lisanolisamo",
+        "author_id": "UCJdd1tmeXP_G1ZuA7HB6PxQ",
+        "text": "Não é à toa que o MBL nunca vai sair de ser um movimento de pouca expressão política querem eleger, mas não conseguem conquistar apoio popular de verdade",
+        "likes": 0,
+        "timestamp": 1796055209,
+        "parent_id": "root",
+        "tempo_relativo": "há 8 dias"
+      },
+      {
+        "id": "Ugwbx5sGOKDKRssVZXR4AaABAg",
+        "author": "@RicardoBüchner-q4d",
+        "author_id": "UCLBAcqjfzWKqKY566r3VyRg",
+        "text": "Continha fácil aí hein... Ficou feio",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwqO22TlTr3iEUShvZ4AaABAg.AdakpTnk4dCAdaqaN9MXL9",
+        "author": "@KarenKover",
+        "author_id": "UCzGgeYZNUwptaAKz9029-Zg",
+        "text": "​ @rodrigocgi mais calma ainda???? Acho que já deu, né...",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "UgwqO22TlTr3iEUShvZ4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwqO22TlTr3iEUShvZ4AaABAg.AdakpTnk4dCAdaqvMqiCXX",
+        "author": "@johnnyandrade8213",
+        "author_id": "UCudFXe_VSXr54Y0R4mrd4oQ",
+        "text": "​ @rodrigocgi mas é verdade.",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "UgwqO22TlTr3iEUShvZ4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwqO22TlTr3iEUShvZ4AaABAg.AdakpTnk4dCAdb22TbjcFU",
+        "author": "@Elizeu__alves",
+        "author_id": "UC1A2KeNjsFKUKmcNESTTD4A",
+        "text": "Beraldo nao é do Missao​ @LuizSMatos-dr9tz ",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "UgwqO22TlTr3iEUShvZ4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwqO22TlTr3iEUShvZ4AaABAg.AdakpTnk4dCAdb3_mNkcI7",
+        "author": "@felipepicolo",
+        "author_id": "UC8C7lWHTKYLAG5pLqXKuWGA",
+        "text": "​​ @LuizSMatos-dr9tz Ele não é da missão e foi candidato pelo PP, apoiado pelo Sérgio Moro? Me explica como funciona isso dai. Procura lá entre os filiados se o nome dele está lá. Ou fica aí acreditando em youtuberzinho que só fica em casa e acha que entende os bastidores da política",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "UgwqO22TlTr3iEUShvZ4AaABAg",
+        "tempo_relativo": "há 2 semanas (editado)"
+      },
+      {
+        "id": "UgwqO22TlTr3iEUShvZ4AaABAg.AdakpTnk4dCAdb3uLzqSff",
+        "author": "@felipepicolo",
+        "author_id": "UC8C7lWHTKYLAG5pLqXKuWGA",
+        "text": "Quase ninguém fora da internet conhece ele. Não acho que faria tanta diferença assim. E porra, deixar de votar no Renan ou em quer quer que seja por causa do Léo, é como deixar de votar no bolsonaro por causa de um candidato a vereador se não sei da onde, ou deixar de votar no Lula porque não gosta da Ana Elisa. Era só votar em outro candidato a estadual que não ele. Tem gente lá dentro que eu não gosto e nem assim eu deixei de votar no Renan ou em outro candidato do partido.",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "UgwqO22TlTr3iEUShvZ4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxqtvXm4hINle-DOKR4AaABAg.Adav5zWYascAdb4EJMD2no",
+        "author": "@felipepicolo",
+        "author_id": "UC8C7lWHTKYLAG5pLqXKuWGA",
+        "text": "Eu gosto que um monte de podcast e programas são atenção aos candidatos ou pessoas ligadas ao movimento. E vocês sempre se doem por causa disso. Não é mais fácil só ignorar pô",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "UgxqtvXm4hINle-DOKR4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwqO22TlTr3iEUShvZ4AaABAg.AdakpTnk4dCAdb5OzXJz20",
+        "author": "@KarenKover",
+        "author_id": "UCzGgeYZNUwptaAKz9029-Zg",
+        "text": "​ @felipepicolo eu nao voto em quem eu nao andaria",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "UgwqO22TlTr3iEUShvZ4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwqO22TlTr3iEUShvZ4AaABAg.AdakpTnk4dCAdb7n8_HEi8",
+        "author": "@felipepicolo",
+        "author_id": "UC8C7lWHTKYLAG5pLqXKuWGA",
+        "text": "Me desculpa, eu li que você deixou de votar no Renan por causa dele, e não que deixou de votar nele. Agora, se isso for o caso não faz o menor sentido. Eu não gosto de gente de lá e nem por isso eu deixei de votar em quem eu gosto, aí da mais um membro periférico como o Léo ​ @KarenKover ",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "UgwqO22TlTr3iEUShvZ4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgzCwmNHaWvQTsb2CXx4AaABAg",
+        "author": "@MrVinnyStranford",
+        "author_id": "UCzO_q-OzS6oJUTWm16VR1Iw",
+        "text": "15:10 pera aí, ele deu um fora no próprio chefe ao vivo?",
+        "likes": 9,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgwwzvkPD0f3zn8PQjp4AaABAg",
+        "author": "@murillooliveira9145",
+        "author_id": "UCdOo5NORcYMZS01vTFbzcIQ",
+        "text": "Mbl tv foi o que isso aqui virou",
+        "likes": 0,
+        "timestamp": 1795623209,
+        "parent_id": "root",
+        "tempo_relativo": "há 13 dias"
+      },
+      {
+        "id": "UgzCXY0x7yVGuuxikm94AaABAg",
+        "author": "@l.b.9505",
+        "author_id": "UCCoN3r6NvTHHw91QOyxQikA",
+        "text": "Infelizmente, boa intenção não basta. Eng. Leo tem que se adaptar e mudar a forma do trabalho ou deixar de ser porta-voz com as honras do trabalho que já fez.",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzXZBrCI6MC1Uofb1R4AaABAg",
+        "author": "@ricardoalex6488",
+        "author_id": "UCIAjextyosS4G7vjfd-ELIQ",
+        "text": "TEM QUE PEDIR AUTORIZAÇÃO DO PROJETO DIRCEUZINHO.",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwVatlIQG-eDZHrT2Z4AaABAg",
+        "author": "@Lisanolisamo",
+        "author_id": "UCJdd1tmeXP_G1ZuA7HB6PxQ",
+        "text": "Não é à toa que o MBL nunca vai sair de ser um movimento de pouca expressão política querem eleger, mas não conseguem conquistar apoio popular de verdade",
+        "likes": 0,
+        "timestamp": 1796055209,
+        "parent_id": "root",
+        "tempo_relativo": "há 8 dias"
+      },
+      {
+        "id": "Ugwbx5sGOKDKRssVZXR4AaABAg",
+        "author": "@RicardoBüchner-q4d",
+        "author_id": "UCLBAcqjfzWKqKY566r3VyRg",
+        "text": "Continha fácil aí hein... Ficou feio",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwqO22TlTr3iEUShvZ4AaABAg.AdakpTnk4dCAdaqaN9MXL9",
+        "author": "@KarenKover",
+        "author_id": "UCzGgeYZNUwptaAKz9029-Zg",
+        "text": "​ @rodrigocgi mais calma ainda???? Acho que já deu, né...",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "UgwqO22TlTr3iEUShvZ4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwqO22TlTr3iEUShvZ4AaABAg.AdakpTnk4dCAdaqvMqiCXX",
+        "author": "@johnnyandrade8213",
+        "author_id": "UCudFXe_VSXr54Y0R4mrd4oQ",
+        "text": "​ @rodrigocgi mas é verdade.",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "UgwqO22TlTr3iEUShvZ4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwqO22TlTr3iEUShvZ4AaABAg.AdakpTnk4dCAdb22TbjcFU",
+        "author": "@Elizeu__alves",
+        "author_id": "UC1A2KeNjsFKUKmcNESTTD4A",
+        "text": "Beraldo nao é do Missao​ @LuizSMatos-dr9tz ",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "UgwqO22TlTr3iEUShvZ4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwqO22TlTr3iEUShvZ4AaABAg.AdakpTnk4dCAdb3_mNkcI7",
+        "author": "@felipepicolo",
+        "author_id": "UC8C7lWHTKYLAG5pLqXKuWGA",
+        "text": "​​ @LuizSMatos-dr9tz Ele não é da missão e foi candidato pelo PP, apoiado pelo Sérgio Moro? Me explica como funciona isso dai. Procura lá entre os filiados se o nome dele está lá. Ou fica aí acreditando em youtuberzinho que só fica em casa e acha que entende os bastidores da política",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "UgwqO22TlTr3iEUShvZ4AaABAg",
+        "tempo_relativo": "há 2 semanas (editado)"
+      },
+      {
+        "id": "UgwqO22TlTr3iEUShvZ4AaABAg.AdakpTnk4dCAdb3uLzqSff",
+        "author": "@felipepicolo",
+        "author_id": "UC8C7lWHTKYLAG5pLqXKuWGA",
+        "text": "Quase ninguém fora da internet conhece ele. Não acho que faria tanta diferença assim. E porra, deixar de votar no Renan ou em quer quer que seja por causa do Léo, é como deixar de votar no bolsonaro por causa de um candidato a vereador se não sei da onde, ou deixar de votar no Lula porque não gosta da Ana Elisa. Era só votar em outro candidato a estadual que não ele. Tem gente lá dentro que eu não gosto e nem assim eu deixei de votar no Renan ou em outro candidato do partido.",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "UgwqO22TlTr3iEUShvZ4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxqtvXm4hINle-DOKR4AaABAg.Adav5zWYascAdb4EJMD2no",
+        "author": "@felipepicolo",
+        "author_id": "UC8C7lWHTKYLAG5pLqXKuWGA",
+        "text": "Eu gosto que um monte de podcast e programas são atenção aos candidatos ou pessoas ligadas ao movimento. E vocês sempre se doem por causa disso. Não é mais fácil só ignorar pô",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "UgxqtvXm4hINle-DOKR4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwqO22TlTr3iEUShvZ4AaABAg.AdakpTnk4dCAdb5OzXJz20",
+        "author": "@KarenKover",
+        "author_id": "UCzGgeYZNUwptaAKz9029-Zg",
+        "text": "​ @felipepicolo eu nao voto em quem eu nao andaria",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "UgwqO22TlTr3iEUShvZ4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgzXZBrCI6MC1Uofb1R4AaABAg.AdarQ37buOsAdauv9P2rDg",
+        "author": "@giovannamelo97",
+        "author_id": "UC1tFLZEtaA263TFvhFgbYJg",
+        "text": "Deveria msm, o Léo foi um paspalho de ir nesse fubanguice aí.",
+        "likes": 1,
+        "timestamp": 1795277609,
+        "parent_id": "UgzXZBrCI6MC1Uofb1R4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzXZBrCI6MC1Uofb1R4AaABAg.AdarQ37buOsAdb44nIxuGH",
+        "author": "@felipepicolo",
+        "author_id": "UC8C7lWHTKYLAG5pLqXKuWGA",
+        "text": "Tá mais que provado que sim, pelo que aconteceu. O PL não tem liderança e a gente viu o que aconteceu no segundo turno",
+        "likes": 1,
+        "timestamp": 1795277609,
+        "parent_id": "UgzXZBrCI6MC1Uofb1R4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwwzvkPD0f3zn8PQjp4AaABAg",
+        "author": "@murillooliveira9145",
+        "author_id": "UCdOo5NORcYMZS01vTFbzcIQ",
+        "text": "Mbl tv foi o que isso aqui virou",
+        "likes": 0,
+        "timestamp": 1795623209,
+        "parent_id": "root",
+        "tempo_relativo": "há 13 dias"
+      },
+      {
+        "id": "UgzCXY0x7yVGuuxikm94AaABAg",
+        "author": "@l.b.9505",
+        "author_id": "UCCoN3r6NvTHHw91QOyxQikA",
+        "text": "Infelizmente, boa intenção não basta. Eng. Leo tem que se adaptar e mudar a forma do trabalho ou deixar de ser porta-voz com as honras do trabalho que já fez.",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzXZBrCI6MC1Uofb1R4AaABAg",
+        "author": "@ricardoalex6488",
+        "author_id": "UCIAjextyosS4G7vjfd-ELIQ",
+        "text": "TEM QUE PEDIR AUTORIZAÇÃO DO PROJETO DIRCEUZINHO.",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwVatlIQG-eDZHrT2Z4AaABAg",
+        "author": "@Lisanolisamo",
+        "author_id": "UCJdd1tmeXP_G1ZuA7HB6PxQ",
+        "text": "Não é à toa que o MBL nunca vai sair de ser um movimento de pouca expressão política querem eleger, mas não conseguem conquistar apoio popular de verdade",
+        "likes": 0,
+        "timestamp": 1796055209,
+        "parent_id": "root",
+        "tempo_relativo": "há 8 dias"
+      },
+      {
+        "id": "Ugwbx5sGOKDKRssVZXR4AaABAg",
+        "author": "@RicardoBüchner-q4d",
+        "author_id": "UCLBAcqjfzWKqKY566r3VyRg",
+        "text": "Continha fácil aí hein... Ficou feio",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwqO22TlTr3iEUShvZ4AaABAg.AdakpTnk4dCAdaqaN9MXL9",
+        "author": "@KarenKover",
+        "author_id": "UCzGgeYZNUwptaAKz9029-Zg",
+        "text": "​ @rodrigocgi mais calma ainda???? Acho que já deu, né...",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "UgwqO22TlTr3iEUShvZ4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwqO22TlTr3iEUShvZ4AaABAg.AdakpTnk4dCAdaqvMqiCXX",
+        "author": "@johnnyandrade8213",
+        "author_id": "UCudFXe_VSXr54Y0R4mrd4oQ",
+        "text": "​ @rodrigocgi mas é verdade.",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "UgwqO22TlTr3iEUShvZ4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwqO22TlTr3iEUShvZ4AaABAg.AdakpTnk4dCAdb22TbjcFU",
+        "author": "@Elizeu__alves",
+        "author_id": "UC1A2KeNjsFKUKmcNESTTD4A",
+        "text": "Beraldo nao é do Missao​ @LuizSMatos-dr9tz ",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "UgwqO22TlTr3iEUShvZ4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwqO22TlTr3iEUShvZ4AaABAg.AdakpTnk4dCAdb3_mNkcI7",
+        "author": "@felipepicolo",
+        "author_id": "UC8C7lWHTKYLAG5pLqXKuWGA",
+        "text": "​​ @LuizSMatos-dr9tz Ele não é da missão e foi candidato pelo PP, apoiado pelo Sérgio Moro? Me explica como funciona isso dai. Procura lá entre os filiados se o nome dele está lá. Ou fica aí acreditando em youtuberzinho que só fica em casa e acha que entende os bastidores da política",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "UgwqO22TlTr3iEUShvZ4AaABAg",
+        "tempo_relativo": "há 2 semanas (editado)"
+      },
+      {
+        "id": "UgwqO22TlTr3iEUShvZ4AaABAg.AdakpTnk4dCAdb3uLzqSff",
+        "author": "@felipepicolo",
+        "author_id": "UC8C7lWHTKYLAG5pLqXKuWGA",
+        "text": "Quase ninguém fora da internet conhece ele. Não acho que faria tanta diferença assim. E porra, deixar de votar no Renan ou em quer quer que seja por causa do Léo, é como deixar de votar no bolsonaro por causa de um candidato a vereador se não sei da onde, ou deixar de votar no Lula porque não gosta da Ana Elisa. Era só votar em outro candidato a estadual que não ele. Tem gente lá dentro que eu não gosto e nem assim eu deixei de votar no Renan ou em outro candidato do partido.",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "UgwqO22TlTr3iEUShvZ4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgwqO22TlTr3iEUShvZ4AaABAg",
+        "author": "@KarenKover",
+        "author_id": "UCzGgeYZNUwptaAKz9029-Zg",
+        "text": "Ahhhh para , vai! Bom coração tenho eu ! Esse cara é péssimo,  vi 3 videos dele antes das eleições e vocês perderam um voto meu por conta dele. Nao combina com vocês,  destoa muito ! Bom coração nao garante voto. Se afastem dele e verão o milagre aconte er",
+        "likes": 8,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "author": "@murillooliveira9145",
+        "h_char": 3.55,
+        "text": "Mbl tv foi o que isso aqui virou"
+      },
+      {
+        "author": "@KarenKover",
+        "h_char": 3.815,
+        "text": "​ @felipepicolo eu nao voto em quem eu nao andaria"
+      },
+      {
+        "author": "@johnnyandrade8213",
+        "h_char": 3.825,
+        "text": "​ @rodrigocgi mas é verdade."
+      },
+      {
+        "author": "@RicardoBüchner-q4d",
+        "h_char": 3.851,
+        "text": "Continha fácil aí hein... Ficou feio"
+      },
+      {
+        "author": "@Elizeu__alves",
+        "h_char": 3.921,
+        "text": "Um partido que esta crescendo nao pode se dar o luxo de errar tanto assim​ @rodrigocgi "
+      },
+      {
+        "author": "@gabrihue",
+        "h_char": 3.926,
+        "text": "Se o eng elo e os demais continuarem cm essa conduta espero q facam o msm igual fizeram cm o piauhy"
+      },
+      {
+        "author": "@Elizeu__alves",
+        "h_char": 3.96,
+        "text": "Sou apoiador e filiado ao Missão, mas parece que o partido aceita qualquer um como candidato."
+      },
+      {
+        "author": "@ricardoalex6488",
+        "h_char": 4.005,
+        "text": "TEM QUE PEDIR AUTORIZAÇÃO DO PROJETO DIRCEUZINHO."
+      }
+    ],
+    "maior_entropia": [
+      {
+        "author": "@felipepicolo",
+        "h_char": 4.398,
+        "text": "​​ @LuizSMatos-dr9tz Ele não é da missão e foi candidato pelo PP, apoiado pelo Sérgio Moro? Me explica como funciona isso dai. Procura lá entre os filiados se o nome dele está lá. "
+      },
+      {
+        "author": "@KarenKover",
+        "h_char": 4.304,
+        "text": "​ @rodrigocgi mais calma ainda???? Acho que já deu, né..."
+      },
+      {
+        "author": "@l.b.9505",
+        "h_char": 4.276,
+        "text": "Infelizmente, boa intenção não basta. Eng. Leo tem que se adaptar e mudar a forma do trabalho ou deixar de ser porta-voz com as honras do trabalho que já fez."
+      },
+      {
+        "author": "@KarenKover",
+        "h_char": 4.231,
+        "text": "Ahhhh para , vai! Bom coração tenho eu ! Esse cara é péssimo,  vi 3 videos dele antes das eleições e vocês perderam um voto meu por conta dele. Nao combina com vocês,  destoa muito"
+      },
+      {
+        "author": "@PauloRicardo-s6i",
+        "h_char": 4.225,
+        "text": "Rapaz, no próximo vídeo ele não aparece. kkkk!! Cara maluco."
+      },
+      {
+        "author": "@Elizeu__alves",
+        "h_char": 4.184,
+        "text": "Beraldo nao é do Missao​ @LuizSMatos-dr9tz "
+      },
+      {
+        "author": "@giovannamelo97",
+        "h_char": 4.182,
+        "text": "Deveria msm, o Léo foi um paspalho de ir nesse fubanguice aí."
+      },
+      {
+        "author": "@felipepicolo",
+        "h_char": 4.181,
+        "text": "Me desculpa, eu li que você deixou de votar no Renan por causa dele, e não que deixou de votar nele. Agora, se isso for o caso não faz o menor sentido. Eu não gosto de gente de lá "
+      }
+    ]
+  }
+}

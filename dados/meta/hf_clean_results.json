@@ -1,0 +1,90 @@
+{
+  "portuguese sentiment": [
+    {
+      "id": "JaviMartinez/sentiment_analisis_portuguese_tweets",
+      "downloads": 0,
+      "likes": 0
+    },
+    {
+      "id": "liaad/SentimentAnalysis-IMDB-Portuguese-bert-large-portuguese-cased",
+      "downloads": 0,
+      "likes": 0
+    },
+    {
+      "id": "lipaoMai/finetuning-sentiment-model-portuguese",
+      "downloads": 6,
+      "likes": 1
+    },
+    {
+      "id": "lipaoMai/bert-sentiment-model-portuguese",
+      "downloads": 46,
+      "likes": 1
+    }
+  ],
+  "portuguese ner": [
+    {
+      "id": "lfcc/bert-portuguese-ner",
+      "downloads": 842652,
+      "likes": 9
+    },
+    {
+      "id": "monilouise/ner_news_portuguese",
+      "downloads": 692,
+      "likes": 10
+    },
+    {
+      "id": "jordyvl/bert-base-portuguese-cased_harem-selective-sm-first-ner",
+      "downloads": 31,
+      "likes": 1
+    },
+    {
+      "id": "jordyvl/bert-base-portuguese-cased_harem-selective-CRF-first-ner",
+      "downloads": 27,
+      "likes": 0
+    }
+  ],
+  "bert portuguese": [
+    {
+      "id": "ruanchaves/bert-base-portuguese-cased-hatebr",
+      "downloads": 2867,
+      "likes": 4
+    },
+    {
+      "id": "ArthurBaia/bert-base-portuguese-cased-finetuned-squad",
+      "downloads": 0,
+      "likes": 0
+    },
+    {
+      "id": "Luciano/bert-base-portuguese-cased-finetuned-peticoes",
+      "downloads": 17,
+      "likes": 1
+    },
+    {
+      "id": "Luciano/bert-base-portuguese-cased-finetuned-tcu-acordaos",
+      "downloads": 20,
+      "likes": 1
+    }
+  ],
+  "whisper portuguese": [
+    {
+      "id": "pierreguillou/whisper-medium-portuguese",
+      "downloads": 109,
+      "likes": 32
+    },
+    {
+      "id": "RogerioFreitas/whisper-medium-portuguese",
+      "downloads": 6,
+      "likes": 0
+    },
+    {
+      "id": "Gustrd/whisper-medium-portuguese-ggml-model",
+      "downloads": 0,
+      "likes": 1
+    },
+    {
+      "id": "rhaymison/transcription-portuguese-legal-whisper-peft",
+      "downloads": 0,
+      "likes": 5
+    }
+  ]
+}

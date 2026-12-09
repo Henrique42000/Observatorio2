@@ -1,0 +1,178 @@
+{
+  "total_messages": 67,
+  "video_id": "NcX7CMVyNGs",
+  "telemetria": {
+    "total_com_timestamp": 67,
+    "total_sem_timestamp": 0,
+    "granularidade": {
+      "mensagens_com_timestamp": 67,
+      "resolucao_mediana_seg": 604800,
+      "pct_alinhado_a_hora": 0.0,
+      "pct_alinhado_a_dia": 0.0,
+      "buckets_distintos": 7,
+      "bucket_seg": 86400,
+      "cadencia_valida": false,
+      "motivo": "resolução temporal de 604800s → janelas de 24 h; cadência por minuto é inexistente"
+    },
+    "cadencia_valida": false,
+    "bucket_seg": 86400,
+    "picos_anomalos": [],
+    "distribuicao_horaria": [
+      {
+        "janela": "2026-11-20",
+        "unidade": "dia",
+        "mensagens": 50,
+        "pct": 74.63
+      },
+      {
+        "janela": "2026-12-07",
+        "unidade": "dia",
+        "mensagens": 7,
+        "pct": 10.45
+      },
+      {
+        "janela": "2026-11-26",
+        "unidade": "dia",
+        "mensagens": 4,
+        "pct": 5.97
+      },
+      {
+        "janela": "2026-11-24",
+        "unidade": "dia",
+        "mensagens": 3,
+        "pct": 4.48
+      },
+      {
+        "janela": "2026-11-30",
+        "unidade": "dia",
+        "mensagens": 1,
+        "pct": 1.49
+      },
+      {
+        "janela": "2026-11-29",
+        "unidade": "dia",
+        "mensagens": 1,
+        "pct": 1.49
+      },
+      {
+        "janela": "2026-11-25",
+        "unidade": "dia",
+        "mensagens": 1,
+        "pct": 1.49
+      }
+    ],
+    "periodo": {
+      "inicio": "2026-11-21 12:03:57",
+      "fim": "2026-12-08 10:33:57",
+      "duracao_minutos": 24390
+    },
+    "aviso": "resolução temporal de 604800s → janelas de 24 h; cadência por minuto é inexistente",
+    "mensagens_fora_do_zscore": 50
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.969,
+      "media_shannon_palavra": 3.564,
+      "media_herdans_c": 0.982,
+      "sinteticos_estimados": 0,
+      "reacao_afetiva": 0,
+      "organicos_estimados": 62
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 64,
+    "textos_unicos": 64,
+    "pares_jaccard_confirmados": 1,
+    "grupos_near_dup": 1,
+    "total_scripts_confirmados": 0,
+    "total_scripts_suspeitos": 1,
+    "total_ruido_filtrado": 0,
+    "total_exact_scripts": 0,
+    "scripts_coordenados_multi_autor": [],
+    "scripts_suspeitos": [
+      {
+        "texto_amostra": "Tentativa de assassinato 😂😂😂",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      }
+    ],
+    "ruido_filtrado": [],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 52,
+    "autores_msg_unica": 43,
+    "total_perfis_suspeitos": 0,
+    "total_top_spammers": 1,
+    "top_autores_volume": [],
+    "total_contas_cadastradas": 1,
+    "top_spammers": [
+      {
+        "autor": "@Nayanexx",
+        "total_msgs": 7,
+        "entropia_char_media": 4.186,
+        "entropia_palavra_media": 4.407,
+        "ttr_global": 0.638,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      }
+    ],
+    "perfis_suspeitos": [],
+    "contas_cadastradas_detectadas": [
+      {
+        "autor": "@gabrielbarbosa2362",
+        "author_id": "UCO3S-gaqwqahxH0NrEcUNQQ",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 40.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      }
+    ]
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 3.969,
+      "media_shannon_palavra": 3.564,
+      "media_herdans_c": 0.982,
+      "sinteticos_estimados": 0,
+      "reacao_afetiva": 0,
+      "organicos_estimados": 62
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [],
+    "total_ttps_detectados": 0
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [],
+    "inconsistencias": {
+      "H1": 0,
+      "H2": 0,
+      "H3": 0
+    },
+    "hipotese_vencedora": "INCONCLUSIVO — base sem evidência discriminante",
+    "hipotese_nao_conclusiva": true,
+    "confianca_pct": 0,
+    "motivo": "0 evidências: nenhum script coordenado, nenhum perfil suspeito, nenhum pico anômalo e nenhum TTP DISARM. Empate em 0 inconsistências não elege hipótese."
+  }
+}

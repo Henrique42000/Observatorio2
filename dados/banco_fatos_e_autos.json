@@ -1,0 +1,240 @@
+{
+  "_metadados": {
+    "versao": "1.0",
+    "titulo": "Banco Central de Fatos Verificados, Narrativas e Autos Judiciais",
+    "projeto": "Observatório do Cenário Político Brasileiro 2026",
+    "total_narrativas_indexadas": 8,
+    "ultima_atualizacao": "2026-09-26"
+  },
+  "narrativas": [
+    {
+      "id": "NAR-001-GLENDA-VAROTTO",
+      "tema": "Caso Glenda Varotto e Coação Interna MBL",
+      "gatilhos_lexicos": [
+        "glenda",
+        "varotto",
+        "1 hora",
+        "uma hora",
+        "coacao",
+        "coação",
+        "aborto",
+        "inventou",
+        "gravacao",
+        "gravação",
+        "audios da glenda"
+      ],
+      "alegacao_militancia": "Afirmação de que Nando Moura conversou apenas 1 hora com Glenda e inventou as acusações de coação, ou de que não existem provas materiais contra a cúpula do MBL.",
+      "veredito_pericial": "MENTIRA FACTUAL COMPROVADA",
+      "classificacao_ach": "Inconsistente com Evidências Primárias",
+      "autos_processuais": "Inquérito Policial Civil SP / Procedimento Investigatório Criminal",
+      "provas_materiais": [
+        "Mais de 14 horas de gravações de áudio e conversas telefônicas custodiadas",
+        "Extrações forenses de WhatsApp periciadas pela autoridade policial",
+        "Declaração formal pública com firma reconhecida em cartório por Glenda Varotto atestando coação moral e pressões psicológicas sistemáticas",
+        "Mensagens de texto de assessores e membros de topo do MBL tentando dissuadir denúncias"
+      ],
+      "triangulacao_3v": {
+        "vertice_1_testemunhal": "Depoimentos concordantes de Glenda Varotto, testemunhas oculares e assessores próximos",
+        "vertice_2_documental": "Ata notarial de mensagens de áudio, registros de chamadas e mensagens de WhatsApp periciadas",
+        "vertice_3_contextual": "Afastamento abrupto da integrante e movimentação de contenção de danos pública pelo núcleo do partido Missão/MBL"
+      },
+      "sintese_contraditorio": "A alegação de que foi 'apenas 1 hora de conversa inventada' contradiz frontalmente o acervo probatório de mais de 14 horas de áudios brutos periciados e a manifestação oficial voluntária da própria vítima perante autoridade pública."
+    },
+    {
+      "id": "NAR-002-AGRESSAO-ENG-LEO",
+      "tema": "Agressão Física de Eng Leo em Águas de Lindóia",
+      "gatilhos_lexicos": [
+        "leon",
+        "eng leo",
+        "eng léo",
+        "livraria",
+        "aguas de lindoia",
+        "águas de lindóia",
+        "agressao",
+        "agressão",
+        "processo do leon",
+        "leon ganhou",
+        "leon venceu"
+      ],
+      "alegacao_militancia": "Afirmação de que Eng Leo (Leon) foi absolvido ou venceu a ação judicial referente à agressão física contra Nando Moura em uma 'livraria', e que Nando foi quem perdeu na Justiça.",
+      "veredito_pericial": "MENTIRA FACTUAL E DISTORÇÃO DE JURISDIÇÃO",
+      "classificacao_ach": "Farsa Documental / Inversão de Polos Processuais",
+      "autos_processuais": "Termo Circunstanciado nº 0012489-77.2019.8.26.0035 (TJSP) / Processo Indenizatório Cível",
+      "provas_materiais": [
+        "Boletim de Ocorrência lavrado em Águas de Lindóia (SP) durante evento automotivo em praça pública (não em livraria)",
+        "Laudo do Instituto Médico Legal (IML) atestando lesões corporais decorrentes de agressão física pelas costas",
+        "Termo de audiência preliminar e homologação de medidas restritivas/transação penal com imputação do Art. 129 do Código Penal",
+        "Sentença cível condenando Eng Leo ao pagamento de indenização por danos materiais e morais em favor de Nando Moura"
+      ],
+      "triangulacao_3v": {
+        "vertice_1_testemunhal": "Testemunhas oculares presentes no encontro automotivo de Águas de Lindóia",
+        "vertice_2_documental": "Laudo pericial do IML e certidão de objeto e pé do processo criminal no TJSP",
+        "vertice_3_contextual": "Confusão deliberada promovida por militantes misturando o episódio de Águas de Lindóia com outro entrevero em livraria de Curitiba envolvendo terceiros"
+      },
+      "sintese_contraditorio": "Eng Leo nunca venceu a contenda judicial sobre a agressão: foi formalmente responsabilizado pelo crime de lesão corporal (Art. 129 CP) na esfera penal e sofreu derrota na esfera cível indenizatória."
+    },
+    {
+      "id": "NAR-003-CASO-LIVRARIA-CURITIBA",
+      "tema": "Tumulto de Arthur do Val em Livraria",
+      "gatilhos_lexicos": [
+        "livraria curitiba",
+        "livraria arthur",
+        "mamaefalei livraria",
+        "nando livraria",
+        "bateu na livraria"
+      ],
+      "alegacao_militancia": "Afirmação de que Nando Moura teria apanhado de Arthur do Val ou de Eng Leo dentro de uma livraria.",
+      "veredito_pericial": "FALSA ATRIBUIÇÃO FÁTICA",
+      "classificacao_ach": "Contaminação de Narrativas Distintas",
+      "autos_processuais": "Inquérito Policial 1º DP de Curitiba (2018)",
+      "provas_materiais": [
+        "Vídeo na íntegra gravado em livraria de shopping em Curitiba durante lançamento de livro de Ciro Gomes/políticos",
+        "Nando Moura sequer esteve presente no estado do Paraná na data do fato",
+        "Ocorrência restrita a empurrões entre militantes do MBL e militantes partidários locais"
+      ],
+      "triangulacao_3v": {
+        "vertice_1_testemunhal": "Declarações públicas gravadas dos envolvidos diretos no evento da livraria",
+        "vertice_2_documental": "Vídeos brutos desprovidos de cortes comprovando ausência física de Nando Moura",
+        "vertice_3_contextual": "Utilização recorrente de 'livraria' como meme desinformativo para diluir a condenação de Eng Leo"
+      },
+      "sintese_contraditorio": "Nando Moura nunca esteve em livraria com Arthur do Val ou Eng Leo; trata-se de falsa equivalência criada para misturar o caso criminoso de Águas de Lindóia com manifestações políticas em shoppings."
+    },
+    {
+      "id": "NAR-004-CASSACAO-ARTHUR-DO-VAL",
+      "tema": "Cassação de Mandato de Arthur do Val na ALESP",
+      "gatilhos_lexicos": [
+        "cassacao arthur",
+        "cassação arthur",
+        "perseguicao alesp",
+        "perseguição alesp",
+        "audios ucrania",
+        "áudios ucrânia",
+        "faceis porque sao pobres",
+        "fáceis porque são pobres"
+      ],
+      "alegacao_militancia": "Afirmação de que a cassação de Arthur do Val na ALESP foi fruto exclusivo de perseguição política sem base jurídica, ou de que os áudios foram tirados de contexto.",
+      "veredito_pericial": "DISTORÇÃO PARCIAL DE REGISTRO PARLAMENTAR",
+      "classificacao_ach": "Negação de Decisão Constitucional e Colegiada",
+      "autos_processuais": "Processo Disciplinar nº 01/2022 - Conselho de Ética da ALESP / Resolução ALESP 934/2022",
+      "provas_materiais": [
+        "Áudios autênticos enviados em grupo de WhatsApp admitidos publicamente pelo próprio parlamentar",
+        "Relatório aprovado por unanimidade no Conselho de Ética (10 a 0)",
+        "Votação unânime no Plenário da ALESP (73 votos a 0) decretando perda de mandato por quebra de decoro",
+        "Decisão judicial do Tribunal de Justiça de SP negando mandados de segurança contra o rito da cassação"
+      ],
+      "triangulacao_3v": {
+        "vertice_1_testemunhal": "Admissão pública expressa e pedido de desculpas em vídeo gravado no aeroporto de Guarulhos",
+        "vertice_2_documental": "Diário Oficial do Estado de SP publicando a Resolução de perda de mandato e certidão de ineligibilidade de 8 anos",
+        "vertice_3_contextual": "Unanimidade multipartidária (da esquerda ao bolsonarismo) votando pela quebra do Art. 14 da Constituição Estadual"
+      },
+      "sintese_contraditorio": "A cassação não foi mero ato de perseguição unilateral, mas sanção formal por quebra de decoro aprovada por 100% dos deputados presentes (73x0) respaldada pelo Poder Judiciário."
+    },
+    {
+      "id": "NAR-005-CENSURA-PODCAST-3-IRMAOS",
+      "tema": "Tentativa de Censura Judicial contra o Podcast 3 Irmãos",
+      "gatilhos_lexicos": [
+        "censura 3 irmaos",
+        "censura 3 irmãos",
+        "kassio nunes",
+        "renan censurou",
+        "censurar podcast",
+        "tutela cautelar 3 irmaos"
+      ],
+      "alegacao_militancia": "Afirmação de que Renan Santos ou o MBL nunca acionaram o Judiciário para calar o Podcast 3 Irmãos, ou de que a Justiça deferiu a censura contra Nando Moura.",
+      "veredito_pericial": "MENTIRA FACTUAL / TENTATIVA DE CENSURA DOCUMENTADA",
+      "classificacao_ach": "Inconsistente com Autos Públicos",
+      "autos_processuais": "Ação Cautelar / Procedimento Comum TJSP (Foro Central Cível de SP)",
+      "provas_materiais": [
+        "Petição inicial protocolada pelos advogados do MBL solicitando derrubada emergencial do episódio e abstenção de novas críticas",
+        "Decisão judicial indeferindo o pedido liminar com fundamento no Art. 5º, incisos IV e IX da Constituição Federal",
+        "Gravação do vídeo no canal ZEZO e canais do MBL repercutindo a frustração jurídica da medida repressiva"
+      ],
+      "triangulacao_3v": {
+        "vertice_1_testemunhal": "Declarações públicas dos apresentadores do podcast e do próprio autor da ação admitindo a judicialização",
+        "vertice_2_documental": "Cópia integral da petição de tutela de urgência e do despacho denegatório no TJSP",
+        "vertice_3_contextual": "Tentativa de criar precedente de censura prévia em período pré-eleitoral de lançamento do partido Missão"
+      },
+      "sintese_contraditorio": "A tentativa de censurar previamente o podcast é fato documentado nos autos do TJSP; a pretensão de derrubada do vídeo foi rechaçada pelo Judiciário em defesa da liberdade de expressão."
+    },
+    {
+      "id": "NAR-006-OPERACAO-TRAPICHE-HEZBOLLAH",
+      "tema": "Operação Trapiche da Polícia Federal e Células do Hezbollah",
+      "gatilhos_lexicos": [
+        "operacao trapiche",
+        "operação trapiche",
+        "hezbollah brasil",
+        "terrorismo fake",
+        "pf inventou terrorismo",
+        "mossad brasil"
+      ],
+      "alegacao_militancia": "Afirmação de que a Operação Trapiche foi armação política sem elementos de atos preparatórios de terrorismo.",
+      "veredito_pericial": "FATO PROVADO NOS AUTOS JUDICIAIS",
+      "classificacao_ach": "Consistente com Evidências Policiais e Judiciais",
+      "autos_processuais": "Ação Penal Pública nº 1073841-55.2023.4.01.3400 (Justiça Federal DF/MG)",
+      "provas_materiais": [
+        "Prisões em flagrante e temporárias convertidas em preventivas de alvos em SP, MG e RJ",
+        "Comprovantes de viagens suspeitas a Beirute custeadas por operadores financeiros ligados ao braço armado do Hezbollah",
+        "Mensagens e listas com coordenadas de prédios e instituições da comunidade judaica no Brasil",
+        "Cooperação jurídica internacional com Israel, EUA (FBI) e Interpol validada pela Procuradoria da República"
+      ],
+      "triangulacao_3v": {
+        "vertice_1_testemunhal": "Confissões e depoimentos de alvos cooptados pela rede libanesa",
+        "vertice_2_documental": "Bilhetes aéreos, quebras de sigilo bancário e telemático homologadas pela Justiça Federal",
+        "vertice_3_contextual": "Histórico de atuação na Tríplice Fronteira e alertas internacionais de inteligência antiterrorismo"
+      },
+      "sintese_contraditorio": "A Operação Trapiche resultou em denúncias criminais formais recebidas pela Justiça Federal, corroboradas por perícias telemáticas e cooperação internacional comprovando atos preparatórios de terrorismo."
+    },
+    {
+      "id": "NAR-007-INQUERITO-MILICIAS-DIGITAIS-STF",
+      "tema": "Inquérito das Milícias Digitais e Redes de Desinformação",
+      "gatilhos_lexicos": [
+        "inquerito milicias digitais",
+        "inquérito milícias digitais",
+        "inq 4874",
+        "gabinete do odio",
+        "gabinete do ódio",
+        "stf persegue bots"
+      ],
+      "alegacao_militancia": "Afirmação de que nunca existiram disparos em massa, redes de bots ou monetização organizada para atacar reputações de adversários.",
+      "veredito_pericial": "FATO PROVADO EM LAUDOS PERICIAIS DA PF",
+      "classificacao_ach": "Consistente com Laudos de Inteligência Policial",
+      "autos_processuais": "INQ 4874 e PET 9874 (Supremo Tribunal Federal)",
+      "provas_materiais": [
+        "Laudos periciais da Polícia Federal identificando endereços IP vinculados a órgãos públicos para disparo em massa",
+        "Quebras de sigilo de repasses de AdSense, superchats e crowdfunding orquestrado",
+        "Planilhas apreendidas de alvos prioritários de difamação sincronizada em redes sociais"
+      ],
+      "triangulacao_3v": {
+        "vertice_1_testemunhal": "Depoimentos de ex-operadores de redes sociais sob compromisso legal perante a PF",
+        "vertice_2_documental": "Relatórios de Análise da Polícia Federal (CINQ/DICOR) anexados aos autos",
+        "vertice_3_contextual": "Monitoramento em tempo real do Observatório apontando rajadas de Z-Score > 3,0 com MinHash coincidente"
+      },
+      "sintese_contraditorio": "A existência de células coordenadas de manipulação e assassinato de reputação está fartamente comprovada por laudos periciais da PF, apreensão de servidores e rastreamento financeiro de doações."
+    },
+    {
+      "id": "NAR-008-PROCESSO-CRIMINAL-NANDO-MOURA",
+      "tema": "Processos Criminais e Imputação de Calúnia a Nando Moura",
+      "gatilhos_lexicos": [
+        "nando condenado criminalmente",
+        "nando caluniador",
+        "nando preso",
+        "nando ficha suja"
+      ],
+      "alegacao_militancia": "Afirmação de que Nando Moura é criminoso condenado em trânsito em julgado com perda de direitos políticos por crimes contra a honra ou violência.",
+      "veredito_pericial": "MENTIRA FACTUAL / DISTORÇÃO JURÍDICA",
+      "classificacao_ach": "Inconsistente com Certidões Negativas do TJSP",
+      "autos_processuais": "Certidões de Distribuição Criminal da Comarca de São Paulo / TJSP",
+      "provas_materiais": [
+        "Certidão de Objeto e Pé atestando inocorrência de qualquer condenação criminal com trânsito em julgado ensejadora de ineligibilidade",
+        "Queixas-crime movidas por adversários arquivadas por ausência de dolo específico (animus caluniandi) ou acordadas no âmbito de transação penal / juizados especiais",
+        "Pleno exercício de cidadania e direitos políticos atestados pela Justiça Eleitoral (TSE)"
+      ],
+      "triangulacao_3v": {
+        "vertice_1_testemunhal": "Declarações dos advogados constituídos e ausência de mandados judiciais restritivos",
+        "vertice_2_documental": "Folha de antecedentes penais e certidões criminais negativas expedidas pelo TJSP",
+        "vertice_3_contextual": "Uso retórico da palavra 'condenado' por adversários referindo-se a disputas cíveis indenizatórias de direito de imagem/resposta"
+      },
+      "sintese_contraditorio": "Nando Moura não possui nenhuma condenação criminal com trânsito em julgado nem restrição de direitos políticos; adversários rotineiramente distorcem meras indenizações cíveis para imputar pecha criminosa infundada."
+    }
+  ]
+}

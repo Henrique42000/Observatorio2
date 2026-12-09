@@ -1,0 +1,622 @@
+{
+  "total_messages": 2211,
+  "video_id": "mXpcbqTUNQY",
+  "telemetria": {
+    "total_mensagens": 2211,
+    "fonte_picos": "comentarios_permanentes",
+    "mensagens_live_chat": 0,
+    "resolucao_mediana_seg": 604800,
+    "intervalo_inicio": "2026-11-25 00:00:00",
+    "intervalo_fim": "2026-12-08 00:00:00",
+    "distribuicao_temporal": [
+      {
+        "janela": "2026-11-25",
+        "unidade": "d",
+        "mensagens": 2093,
+        "pct": 94.66
+      },
+      {
+        "janela": "2026-11-26",
+        "unidade": "d",
+        "mensagens": 56,
+        "pct": 2.53
+      },
+      {
+        "janela": "2026-11-27",
+        "unidade": "d",
+        "mensagens": 31,
+        "pct": 1.4
+      },
+      {
+        "janela": "2026-11-29",
+        "unidade": "d",
+        "mensagens": 12,
+        "pct": 0.54
+      },
+      {
+        "janela": "2026-11-28",
+        "unidade": "d",
+        "mensagens": 5,
+        "pct": 0.23
+      },
+      {
+        "janela": "2026-12-01",
+        "unidade": "d",
+        "mensagens": 4,
+        "pct": 0.18
+      },
+      {
+        "janela": "2026-11-30",
+        "unidade": "d",
+        "mensagens": 4,
+        "pct": 0.18
+      },
+      {
+        "janela": "2026-12-02",
+        "unidade": "d",
+        "mensagens": 2,
+        "pct": 0.09
+      },
+      {
+        "janela": "2026-12-04",
+        "unidade": "d",
+        "mensagens": 1,
+        "pct": 0.05
+      },
+      {
+        "janela": "2026-12-03",
+        "unidade": "d",
+        "mensagens": 1,
+        "pct": 0.05
+      },
+      {
+        "janela": "2026-12-07",
+        "unidade": "d",
+        "mensagens": 1,
+        "pct": 0.05
+      },
+      {
+        "janela": "2026-12-08",
+        "unidade": "d",
+        "mensagens": 1,
+        "pct": 0.05
+      }
+    ],
+    "picos_anomalos": [],
+    "total_picos": 0,
+    "max_zscore": 0,
+    "total_com_timestamp": 2211,
+    "total_sem_timestamp": 0,
+    "periodo": {
+      "inicio": "2026-11-25 00:00:00",
+      "fim": "2026-12-08 00:00:00",
+      "duracao_minutos": null
+    }
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.802,
+      "media_shannon_palavra": 3.362,
+      "media_herdans_c": 0.979,
+      "sinteticos_estimados": 39,
+      "reacao_afetiva": 38,
+      "organicos_estimados": 2011
+    },
+    "distribuicao_percentual": {
+      "sinteticos_pct": 1.76,
+      "afetivos_pct": 1.72,
+      "organicos_pct": 90.95
+    }
+  },
+  "near_duplicates": {
+    "metodo": "MinHash(128) + LSH(16x8) + Jaccard>=0.75",
+    "elegiveis": 2017,
+    "pares_confirmados": 6,
+    "scripts_coordenados_multi_autor": [],
+    "scripts_suspeitos": [],
+    "exact_scripts": [],
+    "ruido_filtrado": 6,
+    "total_textos_analisados": 2211,
+    "textos_unicos": 2017,
+    "pares_jaccard_confirmados": 6
+  },
+  "profiling_autores": {
+    "autores_unicos": 1570,
+    "media_msgs_por_autor": 1.41,
+    "perfis_suspeitos_total": 28,
+    "top_spammers": [
+      {
+        "autor": "@LucimaraQuinto",
+        "author_id": "UC1tAH9skfaJjmHGQP6wHj_A",
+        "total_mensagens": 27,
+        "total_likes": 58,
+        "h_char_medio": 2.856,
+        "ttr": 0.615,
+        "duplicatas_internas": 3,
+        "single_topic_ratio": 0.385,
+        "suspeito": true,
+        "total_msgs": 27,
+        "entropia_char_media": 2.856,
+        "ttr_global": 0.615
+      },
+      {
+        "autor": "@emersonfirmino9788",
+        "author_id": "UCmQLWt7oVx4fKA_txTxeOxA",
+        "total_mensagens": 21,
+        "total_likes": 2,
+        "h_char_medio": 3.553,
+        "ttr": 0.66,
+        "duplicatas_internas": 1,
+        "single_topic_ratio": 0.34,
+        "suspeito": true,
+        "total_msgs": 21,
+        "entropia_char_media": 3.553,
+        "ttr_global": 0.66
+      },
+      {
+        "autor": "@Billy_RATO",
+        "author_id": "UCuwyL09kavLuWCQoiDnOkTA",
+        "total_mensagens": 15,
+        "total_likes": 0,
+        "h_char_medio": 3.897,
+        "ttr": 0.695,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.305,
+        "suspeito": true,
+        "total_msgs": 15,
+        "entropia_char_media": 3.897,
+        "ttr_global": 0.695
+      },
+      {
+        "autor": "@araguaiam",
+        "author_id": "UClo1mDbkPduP4Av3gED5HZQ",
+        "total_mensagens": 11,
+        "total_likes": 16,
+        "h_char_medio": 3.759,
+        "ttr": 0.819,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.181,
+        "suspeito": true,
+        "total_msgs": 11,
+        "entropia_char_media": 3.759,
+        "ttr_global": 0.819
+      },
+      {
+        "autor": "@P_Neptun",
+        "author_id": "UCDTyk5VekQpg5I2mqM8ERwg",
+        "total_mensagens": 10,
+        "total_likes": 37,
+        "h_char_medio": 3.954,
+        "ttr": 0.671,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.329,
+        "suspeito": true,
+        "total_msgs": 10,
+        "entropia_char_media": 3.954,
+        "ttr_global": 0.671
+      },
+      {
+        "autor": "@DadaDematos",
+        "author_id": "UChzbgbnDt7G7HxAhhPuhFkg",
+        "total_mensagens": 10,
+        "total_likes": 4,
+        "h_char_medio": 4.091,
+        "ttr": 0.648,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.352,
+        "suspeito": true,
+        "total_msgs": 10,
+        "entropia_char_media": 4.091,
+        "ttr_global": 0.648
+      },
+      {
+        "autor": "@KarenGuedesdaSilvaFerreiradaSi",
+        "author_id": "UC_X2xC-UMhjDBJPOrAL43og",
+        "total_mensagens": 9,
+        "total_likes": 0,
+        "h_char_medio": 3.935,
+        "ttr": 0.66,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.34,
+        "suspeito": true,
+        "total_msgs": 9,
+        "entropia_char_media": 3.935,
+        "ttr_global": 0.66
+      },
+      {
+        "autor": "@paulagfsoares",
+        "author_id": "UC3oDfbP_-77rzyp6CGX7_Kg",
+        "total_mensagens": 8,
+        "total_likes": 1,
+        "h_char_medio": 2.142,
+        "ttr": 1,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0,
+        "suspeito": true,
+        "total_msgs": 8,
+        "entropia_char_media": 2.142,
+        "ttr_global": 1
+      },
+      {
+        "autor": "@Lah_santos",
+        "author_id": "UCSalhuG68Njp-UbJZzgKT1A",
+        "total_mensagens": 7,
+        "total_likes": 1512,
+        "h_char_medio": 3.988,
+        "ttr": 0.651,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.349,
+        "suspeito": true,
+        "total_msgs": 7,
+        "entropia_char_media": 3.988,
+        "ttr_global": 0.651
+      },
+      {
+        "autor": "@MaiconTeles-h3s",
+        "author_id": "UCDyol68xJLdFgq30JnKxtKg",
+        "total_mensagens": 7,
+        "total_likes": 0,
+        "h_char_medio": 3.502,
+        "ttr": 0.792,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.208,
+        "suspeito": true,
+        "total_msgs": 7,
+        "entropia_char_media": 3.502,
+        "ttr_global": 0.792
+      },
+      {
+        "autor": "@aglauh",
+        "author_id": "UC-kadDbSPIQ7Rcf-tPchofg",
+        "total_mensagens": 6,
+        "total_likes": 96,
+        "h_char_medio": 4.117,
+        "ttr": 0.76,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.24,
+        "suspeito": true,
+        "total_msgs": 6,
+        "entropia_char_media": 4.117,
+        "ttr_global": 0.76
+      },
+      {
+        "autor": "@lu_capellari",
+        "author_id": "UC0wpdiGvKT8XZlG9OedrPZQ",
+        "total_mensagens": 6,
+        "total_likes": 15,
+        "h_char_medio": 3.701,
+        "ttr": 0.814,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.186,
+        "suspeito": true,
+        "total_msgs": 6,
+        "entropia_char_media": 3.701,
+        "ttr_global": 0.814
+      },
+      {
+        "autor": "@catanacayana",
+        "author_id": "UC9pHyz6cFGXXrRVWSVkROcw",
+        "total_mensagens": 6,
+        "total_likes": 120,
+        "h_char_medio": 3.982,
+        "ttr": 0.821,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.179,
+        "suspeito": true,
+        "total_msgs": 6,
+        "entropia_char_media": 3.982,
+        "ttr_global": 0.821
+      },
+      {
+        "autor": "@vic-h9q6p",
+        "author_id": "UC8wAn03toq14GbgG2dERJNA",
+        "total_mensagens": 6,
+        "total_likes": 35,
+        "h_char_medio": 3.402,
+        "ttr": 0.735,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.265,
+        "suspeito": true,
+        "total_msgs": 6,
+        "entropia_char_media": 3.402,
+        "ttr_global": 0.735
+      },
+      {
+        "autor": "@Maybebarreto",
+        "author_id": "UCDywhJz1P5ypv2Z0It_OdUQ",
+        "total_mensagens": 6,
+        "total_likes": 3,
+        "h_char_medio": 3.803,
+        "ttr": 0.855,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.145,
+        "suspeito": true,
+        "total_msgs": 6,
+        "entropia_char_media": 3.803,
+        "ttr_global": 0.855
+      },
+      {
+        "autor": "@lucianacarvalho3136",
+        "author_id": "UChQjwGV-dDYvaynPXQZ-3dg",
+        "total_mensagens": 6,
+        "total_likes": 67,
+        "h_char_medio": 3.881,
+        "ttr": 0.714,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.286,
+        "suspeito": true,
+        "total_msgs": 6,
+        "entropia_char_media": 3.881,
+        "ttr_global": 0.714
+      },
+      {
+        "autor": "@Ana.Itaquera_sp",
+        "author_id": "UC5II2Y2Cx147yWmvclGjmmA",
+        "total_mensagens": 6,
+        "total_likes": 133,
+        "h_char_medio": 3.676,
+        "ttr": 0.851,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.149,
+        "suspeito": true,
+        "total_msgs": 6,
+        "entropia_char_media": 3.676,
+        "ttr_global": 0.851
+      },
+      {
+        "autor": "@Malta.Nikaido",
+        "author_id": "UCVYLLN2EzgwLoA2Z21MmjXw",
+        "total_mensagens": 6,
+        "total_likes": 79,
+        "h_char_medio": 4.058,
+        "ttr": 0.889,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.111,
+        "suspeito": true,
+        "total_msgs": 6,
+        "entropia_char_media": 4.058,
+        "ttr_global": 0.889
+      },
+      {
+        "autor": "@BarbaraPaes-v",
+        "author_id": "UCDwIKbn2G2SzEuZi-wJU6_w",
+        "total_mensagens": 6,
+        "total_likes": 14,
+        "h_char_medio": 3.792,
+        "ttr": 0.875,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.125,
+        "suspeito": true,
+        "total_msgs": 6,
+        "entropia_char_media": 3.792,
+        "ttr_global": 0.875
+      },
+      {
+        "autor": "@tabipopi",
+        "author_id": "UCM0s2QopF-Qrak9hcoMaz6g",
+        "total_mensagens": 6,
+        "total_likes": 42,
+        "h_char_medio": 3.514,
+        "ttr": 0.778,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.222,
+        "suspeito": true,
+        "total_msgs": 6,
+        "entropia_char_media": 3.514,
+        "ttr_global": 0.778
+      },
+      {
+        "autor": "@raiany6154",
+        "author_id": "UCE3h4FZpwxTTaDqMOr_zpYw",
+        "total_mensagens": 6,
+        "total_likes": 1,
+        "h_char_medio": 3.651,
+        "ttr": 0.895,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.105,
+        "suspeito": true,
+        "total_msgs": 6,
+        "entropia_char_media": 3.651,
+        "ttr_global": 0.895
+      },
+      {
+        "autor": "@cientistadainformacao",
+        "author_id": "UCIoXblsGmz9IU9xs8MyerFg",
+        "total_mensagens": 6,
+        "total_likes": 5,
+        "h_char_medio": 3.152,
+        "ttr": 0.69,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.31,
+        "suspeito": true,
+        "total_msgs": 6,
+        "entropia_char_media": 3.152,
+        "ttr_global": 0.69
+      },
+      {
+        "autor": "@matheussouza7776",
+        "author_id": "UCCpQpiJmssxOS1tq_hqFNRw",
+        "total_mensagens": 6,
+        "total_likes": 20,
+        "h_char_medio": 3.937,
+        "ttr": 0.811,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.189,
+        "suspeito": true,
+        "total_msgs": 6,
+        "entropia_char_media": 3.937,
+        "ttr_global": 0.811
+      },
+      {
+        "autor": "@robertayas",
+        "author_id": "UCl0q5x8TlLP0ZK9SrpG1i0Q",
+        "total_mensagens": 6,
+        "total_likes": 0,
+        "h_char_medio": 3.816,
+        "ttr": 0.884,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.116,
+        "suspeito": true,
+        "total_msgs": 6,
+        "entropia_char_media": 3.816,
+        "ttr_global": 0.884
+      },
+      {
+        "autor": "@MariaFernanda-lu5rr",
+        "author_id": "UClka82nHQif1_g5_XcPWiNA",
+        "total_mensagens": 5,
+        "total_likes": 206,
+        "h_char_medio": 4.054,
+        "ttr": 0.721,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.279,
+        "suspeito": false,
+        "total_msgs": 5,
+        "entropia_char_media": 4.054,
+        "ttr_global": 0.721
+      }
+    ],
+    "watchlist_icd203_hits": [
+      {
+        "author": "@amBIULAivabou",
+        "author_id": "UCfi8OfKcbYqk5gTXFX_Xbjw",
+        "mensagens": 2,
+        "likes": 3,
+        "score_wl": 57,
+        "categoria": "Perfil com Padrão Inorgânico Suspeito"
+      },
+      {
+        "author": "@Wabi-um1xz",
+        "author_id": "UCmHnIiQwzImaLI9qq7FJtZQ",
+        "mensagens": 1,
+        "likes": 3,
+        "score_wl": 50,
+        "categoria": "⚠️ Operador Coordenado"
+      },
+      {
+        "author": "@cecillyana5508",
+        "author_id": "UCrLnheRzyT5Xgl4i9sixkRw",
+        "mensagens": 3,
+        "likes": 0,
+        "score_wl": 52,
+        "categoria": "⚠️ Operador Coordenado"
+      },
+      {
+        "author": "@waychelb9439",
+        "author_id": "UCcxMDowQ8_NLJ8pYfeFNB9Q",
+        "mensagens": 1,
+        "likes": 0,
+        "score_wl": 63,
+        "categoria": "🚨 Militante Cyborg de Alto Impacto (Humano + Automação de Chat)"
+      },
+      {
+        "author": "@EfsunDoVelhoTestamento",
+        "author_id": "UCVmyBMUMYD4d2bOdLpIQg5g",
+        "mensagens": 1,
+        "likes": 0,
+        "score_wl": 50,
+        "categoria": "Perfil com Padrão Inorgânico Suspeito"
+      }
+    ],
+    "total_autores": 1570,
+    "total_perfis_suspeitos": 28,
+    "autores_msg_unica": 1545
+  },
+  "rede_coordenacao": {
+    "nos_autores": 0,
+    "nos_scripts": 0,
+    "arestas": 0,
+    "densidade": 0,
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0
+  },
+  "clusters": {
+    "total": 0
+  },
+  "disarm_ttps": {
+    "total": 3,
+    "ttps": [
+      {
+        "id": "T0016",
+        "nome": "Flooding / Narrative Drowning",
+        "evidencia": "0 pico(s) Z>3,0; 28 perfil(is) suspeito(s)",
+        "ttp_id": "T0016",
+        "grau_certeza": "65%"
+      },
+      {
+        "id": "T0019",
+        "nome": "Influence Bots / Contas Watchlist",
+        "evidencia": "1.8% sintéticos (H<2,2); 5 hits Watchlist ICD-203",
+        "ttp_id": "T0019",
+        "grau_certeza": "75%"
+      },
+      {
+        "id": "T0038",
+        "nome": "Segunda Tela / Marcação Temporal",
+        "evidencia": "229 comentários com timestamp (229 citações)",
+        "ttp_id": "T0038",
+        "grau_certeza": "70%"
+      }
+    ]
+  },
+  "ach_heuer": {
+    "hipotese_vencedora": "H2_MILITANCIA_POLARIZACAO_ORGANICA",
+    "codigo": "H2",
+    "confianca": 0.65,
+    "inconsistencias": {
+      "H1": 3,
+      "H2": 0,
+      "H3": 4
+    },
+    "evidencias": [
+      {
+        "criterio": "Sem scripts multi-autor",
+        "valor": 0,
+        "H1": "C",
+        "H2": "C",
+        "H3": "I",
+        "id": "E1",
+        "descricao": "Sem scripts multi-autor (valor: 0)"
+      },
+      {
+        "criterio": "Entropia orgânica (H_char >= 3.2)",
+        "valor": 3.802,
+        "H1": "C",
+        "H2": "C",
+        "H3": "I",
+        "id": "E2",
+        "descricao": "Entropia orgânica (H_char >= 3.2) (valor: 3.802)"
+      },
+      {
+        "criterio": "Mensagens sintéticas <10%",
+        "valor": "1.8%",
+        "H1": "C",
+        "H2": "C",
+        "H3": "I",
+        "id": "E3",
+        "descricao": "Mensagens sintéticas <10% (valor: 1.8%)"
+      },
+      {
+        "criterio": "Watchlist ICD-203 (>=5)",
+        "valor": 5,
+        "H1": "I",
+        "H2": "C",
+        "H3": "C",
+        "id": "E4",
+        "descricao": "Watchlist ICD-203 (>=5) (valor: 5)"
+      },
+      {
+        "criterio": "Perfis spammers (>=3)",
+        "valor": 28,
+        "H1": "I",
+        "H2": "C",
+        "H3": "C",
+        "id": "E5",
+        "descricao": "Perfis spammers (>=3) (valor: 28)"
+      }
+    ],
+    "confianca_pct": 65
+  }
+}

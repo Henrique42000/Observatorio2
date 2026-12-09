@@ -1,0 +1,826 @@
+{
+  "video_id": "SP0ukFrml5Q",
+  "gerado_em": "2026-11-09 03:34:20 BRT",
+  "total_comentarios": 246,
+  "autores_unicos": 188,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 246,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@williamberkowitz9388",
+        "comentarios": 8
+      },
+      {
+        "autor": "@heliosilva8447",
+        "comentarios": 7
+      },
+      {
+        "autor": "@MCê_AGê",
+        "comentarios": 5
+      },
+      {
+        "autor": "@guilhermeoliveira5350",
+        "comentarios": 4
+      },
+      {
+        "autor": "@edinhoresendeteodoro3815",
+        "comentarios": 4
+      },
+      {
+        "autor": "@cristianodeoliveiracosta5953",
+        "comentarios": 4
+      },
+      {
+        "autor": "@BrunaMadonna6837",
+        "comentarios": 4
+      },
+      {
+        "autor": "@MariadeFatima-cz9qm",
+        "comentarios": 4
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 178,
+      "escarnio": 35,
+      "tecnico": 16,
+      "indignacao": 10,
+      "elogio": 7
+    },
+    "percentual": {
+      "neutro": 72.4,
+      "escarnio": 14.2,
+      "tecnico": 6.5,
+      "indignacao": 4.1,
+      "elogio": 2.8
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Lula",
+      "mencoes": 23,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 12,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 4,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Urna eletrônica",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Carlos Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 7,
+    "comentarios_distintos": 6,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "03:59",
+        "segundos": 239,
+        "autor": "@victorpaulino7406",
+        "likes": 0,
+        "texto": "3:59 pela lógica de Elmano o presidente Lula é sujo tbm 😅😅😅"
+      },
+      {
+        "minuto": "04:15",
+        "segundos": 255,
+        "autor": "@antoniomarcelo6784",
+        "likes": 0,
+        "texto": "4:15 arrêa, arrêa, arrêa a mão na minha cara, vocé é um ancião kkkkkkk"
+      },
+      {
+        "minuto": "04:26",
+        "segundos": 266,
+        "autor": "@iaradani",
+        "likes": 0,
+        "texto": "4:26 Aqui no Ceará de tédio a gente não morre 😅😅😅😅"
+      },
+      {
+        "minuto": "07:35",
+        "segundos": 455,
+        "autor": "@vlademirwlady2613",
+        "likes": 0,
+        "texto": "7:35 😂😂😂😂😂😂 reencarnou o joao plenário 😂😂😂😂😂"
+      },
+      {
+        "minuto": "07:35",
+        "segundos": 455,
+        "autor": "@pinungo",
+        "likes": 0,
+        "texto": "07:35 Scatman John."
+      },
+      {
+        "minuto": "07:45",
+        "segundos": 465,
+        "autor": "@antoniomarcelo6784",
+        "likes": 0,
+        "texto": "7:45 Parece o Mução , liga liga liga kkkkk"
+      },
+      {
+        "minuto": "12:03",
+        "segundos": 723,
+        "autor": "@guilherme8254",
+        "likes": 0,
+        "texto": "12:03 Esse gritinho do Helder foi mô engraçado 😅😅😅🤣🤣"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.856,
+    "h_char_mediana": 4.015,
+    "abaixo_limiar_sintetico": 6,
+    "reacao_afetiva_sem_conteudo": 4
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgxpH-9WpJqY7CeORAV4AaABAg",
+        "author": "@ZecaViana",
+        "author_id": "UCgQxjtnkmFwV2kOv9a1E7sw",
+        "text": "Melhor de tudo é essa estética de TV de 2004.",
+        "like_count": 71,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "UgwIU_2PjDJKs4OUz1l4AaABAg",
+        "author": "@FORAVIRA-LATAS.-0",
+        "author_id": "UCk534VXFL5-Q0SPfdibrH1A",
+        "text": "O fundo do poço parece não ser o bastante para o cirão Kkkkk",
+        "like_count": 48,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "Ugysnpg_7L3qlAS5Dlp4AaABAg",
+        "author": "@worstlion",
+        "author_id": "UC0b9h0YlPEZnnBEg7i0MXug",
+        "text": "Ciro Gomes é um Bolsonaro que fez universidade.",
+        "like_count": 43,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "Ugz_bWjUAlQ9SqUIf-R4AaABAg",
+        "author": "@brenosantos999",
+        "author_id": "UCRYDsD-VKnRXCoIf8iagXMw",
+        "text": "Ele ainda brigou com o mediador, que não concedeu um direito de resposta a ele",
+        "like_count": 43,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "Ugy_86V6hBnKYKkB9Gd4AaABAg",
+        "author": "@deilson.barbosa",
+        "author_id": "UCsfzKYo6S6mXR-KnOJHdnNA",
+        "text": "Independentemente quem ganhar esses dois são fracos, até pensei em votar no Ciro, mas depois de se juntar com a turma do Bolsonaro perdi o interesse",
+        "like_count": 42,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "Ugx5l-ikP2WXDOfBdjB4AaABAg",
+        "author": "@sergioaparecida1691",
+        "author_id": "UChrsjDQAIuNk5ff0ixIXuwQ",
+        "text": "Triste fim de um coronezinho!",
+        "like_count": 39,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "Ugw83prfEp5qSluj0yB4AaABAg",
+        "author": "@Resenhaproletária",
+        "author_id": "UCaGYADJ1-AGhjHVWtySFQNA",
+        "text": "Jr Mano e Yuri do paredão, o puro suco da política brasileira. 😂😂",
+        "like_count": 35,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "UgyWIxEJTnHvlpScSd94AaABAg",
+        "author": "@shirlenearaujogomes4178",
+        "author_id": "UC88_jOaLuvhMX450UJD6DBg",
+        "text": "Cara que decepção  Ciro endoidou e perdeu a compostura total",
+        "like_count": 28,
+        "timestamp": 1789088400
+      },
+      {
+        "id": "Ugw986K1ElVrRnwblCZ4AaABAg",
+        "author": "@antoniocarlosjunior4688",
+        "author_id": "UCgVEgp77fNDj0pS543YT8LQ",
+        "text": "Aqui no Ceará, o Ciro é um político decadente. Se aliou com os bolsonaristas",
+        "like_count": 27,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "Ugwb3vqm6iHfg_jp9vR4AaABAg",
+        "author": "@rosanafonsecadelima5163",
+        "author_id": "UC-lcRcwVK_wBbYxhxsL6MHQ",
+        "text": "Estrombótico é o absurdo do estranho, quando se trata de Ciro Gomes. Falar de roubalheira, sendo apoiado pelo PL, me poupe 😅😅😅",
+        "like_count": 24,
+        "timestamp": 1789088400
+      },
+      {
+        "id": "UgwmOQwaue2NsqXgIQd4AaABAg",
+        "author": "@cesardecastro939",
+        "author_id": "UC6nmwsYkuOuyVdgDWqX5yJQ",
+        "text": "Ciro mente pra caramba. Esse Yuri do paredão foi eleito bolsonazista e agora que mudou de lado o CIRONARO acusa o cara.",
+        "like_count": 23,
+        "timestamp": 1789088400
+      },
+      {
+        "id": "UgzYXtGyCUDmOEm9B_p4AaABAg",
+        "author": "@SAMURAIFANTASMA-u2k",
+        "author_id": "UCd53DQVCVothgUY447SR_PQ",
+        "text": "Rapaz eu já votei em Ciro mas me arrependo pois ele é muito desequilibrado.",
+        "like_count": 22,
+        "timestamp": 1789088400
+      },
+      {
+        "id": "UgxxzfnQiIMCJoICXxd4AaABAg",
+        "author": "@brenomid123",
+        "author_id": "UCex8gDJx7jrzL3FqI6orxNw",
+        "text": "Ja votei no Ciro...\nNunca mais.",
+        "like_count": 15,
+        "timestamp": 1789088400
+      },
+      {
+        "id": "UgzUCcMLOf9gLr97p4d4AaABAg",
+        "author": "@TaiadaGoulart-t6u",
+        "author_id": "UC5HjNu5k_F9tessM9ccQtUQ",
+        "text": "Tem um cachorro latindo loucamente no áudio dos galãs!\n😂😅🤣",
+        "like_count": 15,
+        "timestamp": 1789088400
+      },
+      {
+        "id": "UgzOwmG_0FvjUJE-aMR4AaABAg",
+        "author": "@WellingtonMachado-e4h",
+        "author_id": "UCw0Rp_m4lDfyVJmh3d8Wubw",
+        "text": "Esse Ciro é  repugnante, chato,nojento",
+        "like_count": 15,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "UgymPeZ24hl0zFAizrB4AaABAg",
+        "author": "@jpbrilhante5373",
+        "author_id": "UC1iwwFvYbN3U1FxO0JCykcQ",
+        "text": "Meu Cirinho tá perdidinho nessa eleição, até a inteligência dele está ofuscada. Se não fosse o voto de cabresto, que cega a galera, ele não ganhava nem pra síndico aqui no Ceará.",
+        "like_count": 13,
+        "timestamp": 1789088400
+      },
+      {
+        "id": "UgxpH-9WpJqY7CeORAV4AaABAg.AaaYhPQhB1DAaaeoF7WBtd",
+        "author": "@guilhermeoliveira5350",
+        "author_id": "UCeBXrZfG6fGM6jplEDocZng",
+        "text": "Pior que é assim em todas as emissoras daqui, nem o jornal opovo escapa. Não sei se é falta de equipamentos modernos ou apego à estética de lost media.",
+        "like_count": 11,
+        "timestamp": 1789088400
+      },
+      {
+        "id": "UgyEMWViD1D3BKXhjzN4AaABAg",
+        "author": "@edinhoresendeteodoro3815",
+        "author_id": "UC7Wwp3waMcWZzQ4Med4BOvA",
+        "text": "se a campanha do Lula começar a trabalhar direito, dá pra desidratar bastante o Cury... uma vitória em primeiro turno é tão possível quanto uma lastimável derrota no segundo turno",
+        "like_count": 11,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "UgyrmzNXVp5gwCl8-7N4AaABAg",
+        "author": "@TaiadaGoulart-t6u",
+        "author_id": "UC5HjNu5k_F9tessM9ccQtUQ",
+        "text": "Ciranha voltou!\n 👏👏👏👏👏",
+        "like_count": 10,
+        "timestamp": 1789088400
+      },
+      {
+        "id": "UgzhCaTFG_u_ipyEdJh4AaABAg",
+        "author": "@luizanascimento7767",
+        "author_id": "UCoIs63WgsY8ZUu3EU7pPNfQ",
+        "text": "A decadência de um fraco...caindo a cada dia...",
+        "like_count": 10,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "UgxhMt9YHUd6t1Vz9td4AaABAg",
+        "author": "@dayvidmariz2166",
+        "author_id": "UCbDhqjxUjLo--_a0KFQZBsg",
+        "text": "Ciro gomes  exolodiu a propria biografia....",
+        "like_count": 10,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "UgzWn2EBlUsGGlC9J594AaABAg",
+        "author": "@cristianodeoliveiracosta5953",
+        "author_id": "UC8znD1FRatPdecNAAxrBMeg",
+        "text": "Não tem como chamar o Ciro Gomes de incompetente e desonesto então só resta chamar de destemperado",
+        "like_count": 9,
+        "timestamp": 1789088400
+      },
+      {
+        "id": "Ugzx0DJDczXB1yADYBh4AaABAg",
+        "author": "@mrjlopes",
+        "author_id": "UC3zHIGJwYqq_1bSBytbp_UQ",
+        "text": "EEEEEEEEEITAAAAAAA que o PT tá com medo de perder o Ceará logo no primeiro turno! 🤣🤣🤣🤣🤣",
+        "like_count": 8,
+        "timestamp": 1789088400
+      },
+      {
+        "id": "UgxzSFVEko4mZauUpsl4AaABAg",
+        "author": "@CarlosDaniel-e8m7x",
+        "author_id": "UCOIei0tvzAwOWM4jk1gBRlQ",
+        "text": "Aqui no ceara è elmano o Ciro aqui n se cria",
+        "like_count": 8,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "UgweFG8A_XexuB7DMmd4AaABAg",
+        "author": "@halysonmagalhaes4981",
+        "author_id": "UCY8gOF3oqePdJcJy6QZ0OAA",
+        "text": "Iuri do paredão nao e bolsonarista, até o que sei ele fez campanha pro bolsonaro...",
+        "like_count": 7,
+        "timestamp": 1789084800
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "Ugw-_uATbbyCHq40Jjp4AaABAg",
+        "author": "@antoniomarcelo6784",
+        "author_id": "UC0fVA4YbOWW93QgWJKe9WHQ",
+        "text": "4:15 arrêa, arrêa, arrêa a mão na minha cara, vocé é um ancião kkkkkkk",
+        "like_count": 1,
+        "timestamp": 1789092000
+      },
+      {
+        "id": "UgygSMP3HkeLVi02C054AaABAg",
+        "author": "@guilherme8254",
+        "author_id": "UC_3grQ_oe-HjqPHxKVx5bcA",
+        "text": "12:03 Esse gritinho do Helder foi mô engraçado 😅😅😅🤣🤣",
+        "like_count": 1,
+        "timestamp": 1789092000
+      },
+      {
+        "id": "UgxGKn3RRvyHboU-ejx4AaABAg",
+        "author": "@iaradani",
+        "author_id": "UCzuYqQ5ofnOj6Zj_yzNOVPw",
+        "text": "4:26 Aqui no Ceará de tédio a gente não morre 😅😅😅😅",
+        "like_count": 1,
+        "timestamp": 1789088400
+      },
+      {
+        "id": "UgyXGDzBKlh2F4j7QIR4AaABAg",
+        "author": "@vlademirwlady2613",
+        "author_id": "UCxY23nMAxOMOTWfFz_C-eLQ",
+        "text": "7:35 😂😂😂😂😂😂 reencarnou o joao plenário 😂😂😂😂😂",
+        "like_count": 1,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "Ugz5KjKTyIYR1okrgKt4AaABAg",
+        "author": "@antoniomarcelo6784",
+        "author_id": "UC0fVA4YbOWW93QgWJKe9WHQ",
+        "text": "7:45 Parece o Mução , liga liga liga kkkkk",
+        "like_count": 0,
+        "timestamp": 1789095600
+      },
+      {
+        "id": "UgxUUta-67aaiklxzCN4AaABAg",
+        "author": "@victorpaulino7406",
+        "author_id": "UCe-PUfHWxuvakbxX08QeFtQ",
+        "text": "3:59 pela lógica de Elmano o presidente Lula é sujo tbm 😅😅😅",
+        "like_count": 0,
+        "timestamp": 1789092000
+      },
+      {
+        "id": "UgyCLlNk8jNQkpvixq14AaABAg",
+        "author": "@pinungo",
+        "author_id": "UCVe7mBF12OdVCsifMtgv9yg",
+        "text": "07:35 Scatman John.",
+        "like_count": 0,
+        "timestamp": 1789084800
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgxpH-9WpJqY7CeORAV4AaABAg",
+        "author": "@ZecaViana",
+        "author_id": "UCgQxjtnkmFwV2kOv9a1E7sw",
+        "text": "Melhor de tudo é essa estética de TV de 2004.",
+        "like_count": 71,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "UgwIU_2PjDJKs4OUz1l4AaABAg",
+        "author": "@FORAVIRA-LATAS.-0",
+        "author_id": "UCk534VXFL5-Q0SPfdibrH1A",
+        "text": "O fundo do poço parece não ser o bastante para o cirão Kkkkk",
+        "like_count": 48,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "Ugysnpg_7L3qlAS5Dlp4AaABAg",
+        "author": "@worstlion",
+        "author_id": "UC0b9h0YlPEZnnBEg7i0MXug",
+        "text": "Ciro Gomes é um Bolsonaro que fez universidade.",
+        "like_count": 43,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "Ugz_bWjUAlQ9SqUIf-R4AaABAg",
+        "author": "@brenosantos999",
+        "author_id": "UCRYDsD-VKnRXCoIf8iagXMw",
+        "text": "Ele ainda brigou com o mediador, que não concedeu um direito de resposta a ele",
+        "like_count": 43,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "Ugy_86V6hBnKYKkB9Gd4AaABAg",
+        "author": "@deilson.barbosa",
+        "author_id": "UCsfzKYo6S6mXR-KnOJHdnNA",
+        "text": "Independentemente quem ganhar esses dois são fracos, até pensei em votar no Ciro, mas depois de se juntar com a turma do Bolsonaro perdi o interesse",
+        "like_count": 42,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "Ugx5l-ikP2WXDOfBdjB4AaABAg",
+        "author": "@sergioaparecida1691",
+        "author_id": "UChrsjDQAIuNk5ff0ixIXuwQ",
+        "text": "Triste fim de um coronezinho!",
+        "like_count": 39,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "Ugw83prfEp5qSluj0yB4AaABAg",
+        "author": "@Resenhaproletária",
+        "author_id": "UCaGYADJ1-AGhjHVWtySFQNA",
+        "text": "Jr Mano e Yuri do paredão, o puro suco da política brasileira. 😂😂",
+        "like_count": 35,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "UgyWIxEJTnHvlpScSd94AaABAg",
+        "author": "@shirlenearaujogomes4178",
+        "author_id": "UC88_jOaLuvhMX450UJD6DBg",
+        "text": "Cara que decepção  Ciro endoidou e perdeu a compostura total",
+        "like_count": 28,
+        "timestamp": 1789088400
+      },
+      {
+        "id": "Ugw986K1ElVrRnwblCZ4AaABAg",
+        "author": "@antoniocarlosjunior4688",
+        "author_id": "UCgVEgp77fNDj0pS543YT8LQ",
+        "text": "Aqui no Ceará, o Ciro é um político decadente. Se aliou com os bolsonaristas",
+        "like_count": 27,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "Ugwb3vqm6iHfg_jp9vR4AaABAg",
+        "author": "@rosanafonsecadelima5163",
+        "author_id": "UC-lcRcwVK_wBbYxhxsL6MHQ",
+        "text": "Estrombótico é o absurdo do estranho, quando se trata de Ciro Gomes. Falar de roubalheira, sendo apoiado pelo PL, me poupe 😅😅😅",
+        "like_count": 24,
+        "timestamp": 1789088400
+      },
+      {
+        "id": "UgwmOQwaue2NsqXgIQd4AaABAg",
+        "author": "@cesardecastro939",
+        "author_id": "UC6nmwsYkuOuyVdgDWqX5yJQ",
+        "text": "Ciro mente pra caramba. Esse Yuri do paredão foi eleito bolsonazista e agora que mudou de lado o CIRONARO acusa o cara.",
+        "like_count": 23,
+        "timestamp": 1789088400
+      },
+      {
+        "id": "UgzYXtGyCUDmOEm9B_p4AaABAg",
+        "author": "@SAMURAIFANTASMA-u2k",
+        "author_id": "UCd53DQVCVothgUY447SR_PQ",
+        "text": "Rapaz eu já votei em Ciro mas me arrependo pois ele é muito desequilibrado.",
+        "like_count": 22,
+        "timestamp": 1789088400
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "Ugw62InBjuaKT6Gk1HN4AaABAg",
+        "author": "@jacintapessoa1341",
+        "author_id": "UCYMOE_Jkp29Owp9ASfnqHJA",
+        "text": "Ciro Gomes não respeita o governador do Estado, imagina um cidadão ou cidadã que chegue cobrando algo dele. Ele é vaidoso demais e a vaidade é o pecado favorito do diabo. Fora que só é fiel a ele mesmo. Vai dar Elmano de novo no 1° turno.",
+        "like_count": 0,
+        "timestamp": 1789102800
+      },
+      {
+        "id": "UgwyKphk8bJJh9nxIhR4AaABAg",
+        "author": "@MCê_AGê",
+        "author_id": "UC5GZjd3gkki4aSZSL1zM2Aw",
+        "text": "Como se ele não fosse botar os dele",
+        "like_count": 0,
+        "timestamp": 1789102800
+      },
+      {
+        "id": "UgzeiXwW0-fWcWKsZWB4AaABAg",
+        "author": "@MCê_AGê",
+        "author_id": "UC5GZjd3gkki4aSZSL1zM2Aw",
+        "text": "Baixa o dedinho",
+        "like_count": 0,
+        "timestamp": 1789102800
+      },
+      {
+        "id": "Ugx3qNgq-_mbcKJ2oJJ4AaABAg",
+        "author": "@MCê_AGê",
+        "author_id": "UC5GZjd3gkki4aSZSL1zM2Aw",
+        "text": "E ele quer ser governador desse jeito?",
+        "like_count": 0,
+        "timestamp": 1789102800
+      },
+      {
+        "id": "UgxxzlTeBXrdekAQjYR4AaABAg",
+        "author": "@josemariapereirafilho3436",
+        "author_id": "UCpxjeI8NsY_6KZwrtR0ZOOQ",
+        "text": "Lá no Ceará o Ciro.Gomes foi um péssimo e grosseiro Secretârio de Saude.",
+        "like_count": 0,
+        "timestamp": 1789102800
+      },
+      {
+        "id": "UgwjPrmoAjZA6P9B5sJ4AaABAg",
+        "author": "@josemariapereirafilho3436",
+        "author_id": "UCpxjeI8NsY_6KZwrtR0ZOOQ",
+        "text": "O Bebeto do Choro que se encontra foragido  que o Ciro Gomes tanto fala, apoiou o outro aliado dele no caso o Roberto Claudio UB /Ce para governo do Estado na eleição passada, Roberto Claudio agora é candidato a vice governador do Cirão em 2026.",
+        "like_count": 0,
+        "timestamp": 1789102800
+      },
+      {
+        "id": "Ugzz-x4Vg70s2YySqt94AaABAg",
+        "author": "@rinamarciadealmeida5135",
+        "author_id": "UC8ic7-La8toqVA4InKXTyJg",
+        "text": "😂😂😂😂😂",
+        "like_count": 0,
+        "timestamp": 1789102800
+      },
+      {
+        "id": "UgzcMUt8lTZAuJLGeyh4AaABAg",
+        "author": "@VINICIUSTHEMAD",
+        "author_id": "UCEKYRPZtF1hbwqAdRyOfZug",
+        "text": "Muito bom ver o Renato Aragão de volta a tv. Kkkkkkkk",
+        "like_count": 0,
+        "timestamp": 1789099200
+      },
+      {
+        "id": "UgzjEx-CmIH2VSKop8J4AaABAg",
+        "author": "@josemariapereirafilho3436",
+        "author_id": "UCpxjeI8NsY_6KZwrtR0ZOOQ",
+        "text": "Eu só queria perguntar ao aliado do Ciro Gomes, o capetão Wagner UB/Ce e a ele proprio mesmo, o que eles acham do.presidente ou dono do UB o sr Antonio Rueda ter envolvimento com o PCC.",
+        "like_count": 0,
+        "timestamp": 1789099200
+      },
+      {
+        "id": "UgxFUqRVkZoSvrEuBDV4AaABAg",
+        "author": "@winstoncavalcante",
+        "author_id": "UC3QL_M4ogogjL6R6u8WtkQA",
+        "text": "Pra achava que o Ciro já tinha chegado no fundo do poço, tá ai...\nO buraco é sempre mais embaixo 😂",
+        "like_count": 0,
+        "timestamp": 1789099200
+      },
+      {
+        "id": "UgzGhK9ij2LeiUrubAt4AaABAg",
+        "author": "@josemariapereirafilho3436",
+        "author_id": "UCpxjeI8NsY_6KZwrtR0ZOOQ",
+        "text": "O Ciro Gomes chamou o \"capetão\" Wagner de bandido e o Andre fernandes de  raspa \"cool\", hoje estão todos aliados com o bolsonarismo inclusive chamando os novos aliados de \"bolsonaristas honrados\".😊😊😊😊😊😊",
+        "like_count": 0,
+        "timestamp": 1789099200
+      },
+      {
+        "id": "UgwWidkkYt17EBFzc8N4AaABAg",
+        "author": "@abraaomaciel",
+        "author_id": "UC80QqyoSFxXr5insoGdUD0Q",
+        "text": "Galera, sou cearense, nascido e criado. Sempre assisti vocês, leio o Bezzi desde a Bizz e conheço o Hélder do Orkut, mas sejam menos paulistas e parem de tratar o Nordeste como anedótico e folclórico. É muito importante pra esquerda do nosso estado não eleger esse canalha do Ciro e a verdade foi que o Elmano o detonou no debate e subiu nas pesquisas. Tem uma porrada de debate aí do Sudeste que posso apontar que foi pior que este. Parece que vocês estão num safari eletrônico, na moral.",
+        "like_count": 0,
+        "timestamp": 1789099200
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgzjElL5Fs-g_vlxN_h4AaABAg",
+        "author": "@ThiagoOliveira-um6ty",
+        "author_id": "UCeKU5PyJtXvPUGmDuC-D4oQ",
+        "text": "Marco Bezzi é muito raso e não sabe muito qual lado escolher. Se regozija com o projeto autoritário do Ciro,mas quando bate ali o resquício de moralidade, ele retoma a \"critica\" ao desequilíbrio. E ainda concluem que Ciro é bom em debate sem qualquer conhecimento real (e confesso) sobre o cenário local.  Tenho clicado menos no conteúdo de vocês e sempre que volto, entendo o motivo.",
+        "like_count": 1,
+        "timestamp": 1789095600
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@thelmaalves7195",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "2"
+      },
+      {
+        "autor": "@MariadeFatima-cz9qm",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 5,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂😂"
+      },
+      {
+        "autor": "@rinamarciadealmeida5135",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 5,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂😂"
+      },
+      {
+        "autor": "@FranciscoSilva-l2i",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 12,
+        "emoji_puro": true,
+        "texto": "😂😅😂😅😂😢😮😅😂😅😂😅"
+      },
+      {
+        "autor": "@edilaniobarbosa3488",
+        "likes": 0,
+        "h_char": 2.0,
+        "chars": 4,
+        "emoji_puro": false,
+        "texto": "Opa!"
+      },
+      {
+        "autor": "@mr.nothing5388",
+        "likes": 0,
+        "h_char": 2.0,
+        "chars": 7,
+        "emoji_puro": false,
+        "texto": "Aula 😂😂"
+      },
+      {
+        "autor": "@viniciusoliveirasouza-yg7du",
+        "likes": 0,
+        "h_char": 2.58,
+        "chars": 7,
+        "emoji_puro": false,
+        "texto": "Ciro 45"
+      },
+      {
+        "autor": "@AteístaNietzscheano",
+        "likes": 0,
+        "h_char": 2.61,
+        "chars": 17,
+        "emoji_puro": false,
+        "texto": "Dois furos kkkkkk"
+      },
+      {
+        "autor": "@MCê_AGê",
+        "likes": 0,
+        "h_char": 2.73,
+        "chars": 11,
+        "emoji_puro": false,
+        "texto": "Aí tu mente"
+      },
+      {
+        "autor": "@ginzomelo",
+        "likes": 0,
+        "h_char": 2.75,
+        "chars": 17,
+        "emoji_puro": false,
+        "texto": "Ciranha! Ciranha!"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@yasminlima4346",
+        "likes": 0,
+        "h_char": 4.9,
+        "chars": 91,
+        "emoji_puro": false,
+        "texto": "A Band sempre servindo entretenimento 😅: <https://youtu.be/ckWCe-eUwgo?is=vCyo8CBi1NCfMFfc>"
+      },
+      {
+        "autor": "@williamberkowitz9388",
+        "likes": 0,
+        "h_char": 4.87,
+        "chars": 287,
+        "emoji_puro": false,
+        "texto": "​ @heliosilva8447  e mo que o DESgoverno do Jenocida fez com relação ao crime organizado, o que o DESgoverno DO tARCÍNICO DE fREITAS FEZ PARA COMBATER O pcc EM SP\n\nNão fale suas asneiras, pois os desgoverno da direita ó ampliou ainda mais o crime organizado, o daniel vorcaro que o diga."
+      },
+      {
+        "autor": "@saulosobral3436",
+        "likes": 0,
+        "h_char": 4.7,
+        "chars": 356,
+        "emoji_puro": false,
+        "texto": "Pelejei e não entendi. O vídeo é pra enaltecer ou criticar Ciro Gomes? Não esquecer: Aqui no Ceará Ciro Gomes está aliado ao Bolsonarismo. Fechando com Flávio Bolsonaro, André Fernandes e Capitão Wagner. Sim, capitão Wagner. O mesmo que o próprio Ciro Gomes afirmou ser o grande articulador da greve da polícia, que resultou no tiro em SEU IRMÃO CID GOMES."
+      },
+      {
+        "autor": "@FranciscoEliezitodeLimaMen-e5h",
+        "likes": 0,
+        "h_char": 4.69,
+        "chars": 291,
+        "emoji_puro": false,
+        "texto": "Ciro Gomes não tem moral para acusar Elmano. Basta lembrar que na eleição  de 2018, chamava Bolsonara e seus filhos de ladrões. Hoje, está  aliado a Flavio Bolsonaro! Quando foi governo do Ceará, início da década de 90, século XX, Na minha percepção,  não foi um bom governo. É só pesquisar!"
+      },
+      {
+        "autor": "@NiceCursos-m2y",
+        "likes": 0,
+        "h_char": 4.64,
+        "chars": 103,
+        "emoji_puro": false,
+        "texto": "Aquilo em Teresina teve o \"João Paulo da Iluminação Pública\", \"Joaquim do Arroz ( já mudou o Nick 😅😅😅)."
+      },
+      {
+        "autor": "@ELICIO632",
+        "likes": 0,
+        "h_char": 4.59,
+        "chars": 65,
+        "emoji_puro": false,
+        "texto": "​​ @williamberkowitz9388 Nasceu em Pindamonhangaba, o Ciro Gomes."
+      },
+      {
+        "autor": "@SandroJosé-u8i",
+        "likes": 0,
+        "h_char": 4.57,
+        "chars": 179,
+        "emoji_puro": false,
+        "texto": "Coroné Ciro Gomes é demagogo, megalomaníaco, egocêntrico, dissimulado e tem inveja de Lula. Ciro só engana os trouxas, burros e assemelhados. Ele é filhote da ditadura (ARENA) !!!"
+      },
+      {
+        "autor": "@heliosilva8447",
+        "likes": 0,
+        "h_char": 4.49,
+        "chars": 748,
+        "emoji_puro": false,
+        "texto": "​​ @williamberkowitz9388 calma boy... Concordo, que eles até pioraram. O que não pode é a gente que é de esquerda aceitar que não se pode fazer nada... Não adianta ficar achando que ta certo o PT passar a mão na cabeça de bandido, pq outros o fazem... A gente de esquerda precisa cobrar dos nossos governos, medidas eficazes... E não essas  discussões 'academicas'' sobre segurança que não se concretizam em medidas reais que beneficiem o povo... Se acalma, vc é muito rebelde... Eu faço um convite a toda pessoa de esquerda cobrar medidas eficazes, aplicáveis e resolutiveis.. a esquerda tem muita dificuldade em discutir segurança... Isso é adubo para a extrema direita... Mas para isso, você precisa se acalmar e respirar.. kkkk cara doido kkkk😅"
+      },
+      {
+        "autor": "@ruykbarbosa4085",
+        "likes": 0,
+        "h_char": 4.49,
+        "chars": 262,
+        "emoji_puro": false,
+        "texto": "O CG, que nunca concluiu um mandato no Executivo, está jogando para sua nova claque local, o bolsopúblico. Acuse primeiro e prove talvez depois. É o mesmo que o depilador-mor da região, que agora é seu amigo de infância, sempre usa como tática. Acho deprimente.😒"
+      },
+      {
+        "autor": "@pablolrocha",
+        "likes": 0,
+        "h_char": 4.48,
+        "chars": 183,
+        "emoji_puro": false,
+        "texto": "O mais incrível e triste disso tudo é que o último refúgio que ele tinha, o Ceará, pelo visto ele vai perder pra ele próprio, porque esse Elmano aí dá até dó votar também. Kkkkkkkkkk."
+      }
+    ]
+  }
+}

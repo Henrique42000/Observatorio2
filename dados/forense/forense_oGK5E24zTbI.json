@@ -1,0 +1,419 @@
+{
+  "total_messages": 665,
+  "video_id": "oGK5E24zTbI",
+  "telemetria": {
+    "total_com_timestamp": 665,
+    "total_sem_timestamp": 0,
+    "picos_anomalos": [],
+    "distribuicao_horaria": [],
+    "periodo": {
+      "inicio": "2026-09-02 22:14:00",
+      "fim": "2026-09-02 22:42:00",
+      "duracao_minutos": 28
+    }
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.762,
+      "media_shannon_palavra": 3.057,
+      "media_herdans_c": 0.979,
+      "sinteticos_estimados": 13,
+      "organicos_estimados": 511
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 592,
+    "textos_unicos": 567,
+    "pares_jaccard_confirmados": 201,
+    "grupos_near_dup": 17,
+    "scripts_coordenados_multi_autor": [
+      {
+        "texto_amostra": "O futuro é glorioso",
+        "ocorrencias": 30,
+        "autores_distintos": 30,
+        "razao_autores": 1.0,
+        "categoria": "SCRIPT_COORDENADO",
+        "variacoes_distintas": 21
+      },
+      {
+        "texto_amostra": "Renan Santos 14",
+        "ocorrencias": 8,
+        "autores_distintos": 8,
+        "razao_autores": 1.0,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 4
+      },
+      {
+        "texto_amostra": "Avante Missão",
+        "ocorrencias": 4,
+        "autores_distintos": 3,
+        "razao_autores": 0.75,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Renan ou nada!",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Bora Renan 14",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Renan Santos 14, em ambos os Turnos!",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 1
+      },
+      {
+        "texto_amostra": "​​🐆💛🤍🖤 RENAN SANTOS PASSOU DOS 10% 🖤🤍💛🐆 🔥💪 A ONÇA TÁ FORTE, A ONÇA TÁ VIVA 🔥💪 🐆💛🤍🖤 VOTE 14 🖤🤍💛🐆 💛 RE",
+        "ocorrencias": 2,
+        "autores_distintos": 1,
+        "razao_autores": 0.5,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      }
+    ],
+    "scripts_suspeitos": [
+      {
+        "texto_amostra": "Começa em 18:50",
+        "ocorrencias": 5,
+        "autores_distintos": 5,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "Conheceu, votou",
+        "ocorrencias": 4,
+        "autores_distintos": 4,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Começa em 18:45.",
+        "ocorrencias": 4,
+        "autores_distintos": 4,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 4
+      },
+      {
+        "texto_amostra": "Melhor candidato.",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Meu presidente",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "O mais preparado!",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "🐆🐆🐆🐆🐆1️⃣4️⃣🐆🐆🐆🐆🐆🐆",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "NUNCA FOI TÃO FÁCIL ESCOLHER.\n R14 🎉",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Esse cara é muito bom",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "O homi é bom!",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "o futuro é caneloso!!!",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "U homi é bão",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 1
+      }
+    ],
+    "ruido_filtrado": [],
+    "exact_scripts": [
+      {
+        "texto": "Renan Santos 14",
+        "ocorrencias": 5,
+        "autores_distintos": 5,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "Avante Missão",
+        "ocorrencias": 3,
+        "autores_distintos": 2,
+        "categoria": "SCRIPT_POLITICO"
+      }
+    ]
+  },
+  "profiling_autores": {
+    "total_autores": 515,
+    "autores_msg_unica": 440,
+    "top_spammers": [
+      {
+        "autor": "@ElizeteBosque",
+        "total_msgs": 11,
+        "entropia_char_media": 2.603,
+        "entropia_palavra_media": 1.067,
+        "ttr_global": 0.8,
+        "single_topic_ratio": 0.818,
+        "suspeito": true
+      },
+      {
+        "autor": "@antonioon3157",
+        "total_msgs": 9,
+        "entropia_char_media": 4.283,
+        "entropia_palavra_media": 4.299,
+        "ttr_global": 0.604,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@PedroRodrigues-ib1bs",
+        "total_msgs": 7,
+        "entropia_char_media": 4.145,
+        "entropia_palavra_media": 3.538,
+        "ttr_global": 0.622,
+        "single_topic_ratio": 0.143,
+        "suspeito": false
+      },
+      {
+        "autor": "@Brunocamargo01",
+        "total_msgs": 7,
+        "entropia_char_media": 4.16,
+        "entropia_palavra_media": 4.494,
+        "ttr_global": 0.56,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@floren6084",
+        "total_msgs": 7,
+        "entropia_char_media": 1.0,
+        "entropia_palavra_media": 0.0,
+        "ttr_global": 0.143,
+        "single_topic_ratio": 1.0,
+        "suspeito": true
+      },
+      {
+        "autor": "@josuecabral8375",
+        "total_msgs": 6,
+        "entropia_char_media": 3.453,
+        "entropia_palavra_media": 2.556,
+        "ttr_global": 0.785,
+        "single_topic_ratio": 0.5,
+        "suspeito": false
+      },
+      {
+        "autor": "@Kauan_0I",
+        "total_msgs": 6,
+        "entropia_char_media": 2.23,
+        "entropia_palavra_media": 2.157,
+        "ttr_global": 0.79,
+        "single_topic_ratio": 0.333,
+        "suspeito": false
+      },
+      {
+        "autor": "@UnderD.",
+        "total_msgs": 5,
+        "entropia_char_media": 4.435,
+        "entropia_palavra_media": 5.261,
+        "ttr_global": 0.596,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@Black91-14",
+        "total_msgs": 5,
+        "entropia_char_media": 3.663,
+        "entropia_palavra_media": 3.112,
+        "ttr_global": 0.703,
+        "single_topic_ratio": 0.4,
+        "suspeito": false
+      },
+      {
+        "autor": "@AnonymousLibertar1an",
+        "total_msgs": 5,
+        "entropia_char_media": 4.054,
+        "entropia_palavra_media": 3.636,
+        "ttr_global": 0.744,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@JosérobertoDemesquita",
+        "total_msgs": 5,
+        "entropia_char_media": 3.765,
+        "entropia_palavra_media": 2.976,
+        "ttr_global": 0.73,
+        "single_topic_ratio": 0.4,
+        "suspeito": false
+      }
+    ],
+    "perfis_suspeitos": [
+      {
+        "autor": "@ElizeteBosque",
+        "total_msgs": 11,
+        "entropia_char_media": 2.603,
+        "entropia_palavra_media": 1.067,
+        "ttr_global": 0.8,
+        "single_topic_ratio": 0.818,
+        "suspeito": true
+      },
+      {
+        "autor": "@floren6084",
+        "total_msgs": 7,
+        "entropia_char_media": 1.0,
+        "entropia_palavra_media": 0.0,
+        "ttr_global": 0.143,
+        "single_topic_ratio": 1.0,
+        "suspeito": true
+      },
+      {
+        "autor": "@benditope9818",
+        "total_msgs": 2,
+        "entropia_char_media": 1.969,
+        "entropia_palavra_media": 1.85,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 0.5,
+        "suspeito": true
+      },
+      {
+        "autor": "@lucasgustavo2712",
+        "total_msgs": 2,
+        "entropia_char_media": 1.009,
+        "entropia_palavra_media": 0.0,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 1.0,
+        "suspeito": true
+      }
+    ]
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 3.762,
+      "media_shannon_palavra": 3.057,
+      "media_herdans_c": 0.979,
+      "sinteticos_estimados": 13,
+      "organicos_estimados": 511
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [
+      {
+        "ttp_id": "T0015",
+        "nome": "Astroturfing (Consenso Artificial)",
+        "evidencia": "7 frases quase-idênticas (J≥0.75) disparadas por ≥3 perfis distintos; 2 scripts de cópia exata multi-autor",
+        "grau_certeza": "93%",
+        "classificacao": "CRÍTICO"
+      },
+      {
+        "ttp_id": "T0019",
+        "nome": "Influence Bots / Controlled Accounts",
+        "evidencia": "4 perfis com alto volume + baixa diversidade léxica (single-topic ratio > 70%) — padrão consistente com bots ou conta controlada",
+        "grau_certeza": "81%",
+        "classificacao": "ALTO"
+      }
+    ],
+    "total_ttps_detectados": 2
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [
+      {
+        "id": "E1",
+        "descricao": "7 frases quase-idênticas (J≥0.75) compartilhadas por até 30 autores distintos",
+        "H1": "I",
+        "H2": "I",
+        "H3": "C"
+      },
+      {
+        "id": "E2",
+        "descricao": "2 scripts de cópia exata por múltiplos autores diferentes",
+        "H1": "I",
+        "H2": "I",
+        "H3": "C"
+      },
+      {
+        "id": "E3",
+        "descricao": "4 perfis com comportamento suspeito (volume alto + single-topic > 70%)",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      }
+    ],
+    "inconsistencias": {
+      "H1": 3,
+      "H2": 2,
+      "H3": 0
+    },
+    "hipotese_vencedora": "H3: Operação de Influência Coordenada (CIB / Astroturfing)",
+    "confianca_pct": 94
+  }
+}

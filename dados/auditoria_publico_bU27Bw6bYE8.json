@@ -1,0 +1,855 @@
+{
+  "video_id": "bU27Bw6bYE8",
+  "gerado_em": "2026-11-09 03:34:29 BRT",
+  "total_comentarios": 94,
+  "autores_unicos": 75,
+  "duracao_video_seg": 936,
+  "curtidas": {
+    "total_likes": 488,
+    "media": 5.19,
+    "mediana": 1.0,
+    "maximo": 94,
+    "gini": 0.8452,
+    "pct_zero_likes": 47.9,
+    "concentracao_top5_pct": 64.1,
+    "concentracao_top10_pct": 77.7,
+    "concentracao_top10pct_pct": 76.2
+  },
+  "threads": {
+    "comentarios_raiz": 65,
+    "respostas": 29,
+    "taxa_resposta_pct": 30.9,
+    "raizes_com_resposta": 18,
+    "max_respostas_em_uma_raiz": 7,
+    "top_raizes": [
+      {
+        "raiz_id": "UgwTBNvdhXfJifORB0h4AaABAg.Ab4SKRvp2VQAb4w0RodfLo",
+        "autor_raiz": "@deiciderlocust",
+        "respostas": 7,
+        "texto_raiz": "​ @CaioJulio kkkkkkkkkkkkkkk"
+      },
+      {
+        "raiz_id": "UgwotIYWo0ZbWY11yz14AaABAg",
+        "autor_raiz": "@robertoslomka8536",
+        "respostas": 3,
+        "texto_raiz": "SAIAM DO YT PARA UMA PLATAFORMA NOSSA: O algorítimo NÃO é o produto, é a gaiola. E ninguém é obrigado a estar nela. A tecnologia de streaming, em si, é uma cois"
+      },
+      {
+        "raiz_id": "UgwTBNvdhXfJifORB0h4AaABAg",
+        "autor_raiz": "@jessycaprudencio7379",
+        "respostas": 2,
+        "texto_raiz": "Esse povo é um mimimi do carai"
+      },
+      {
+        "raiz_id": "Ugw5ILj6-KTJP41rMgJ4AaABAg",
+        "autor_raiz": "@mateussilva8911",
+        "respostas": 2,
+        "texto_raiz": "O Petry não é de direita também?"
+      },
+      {
+        "raiz_id": "UgxJJUF5ck_8jJqUG2l4AaABAg",
+        "autor_raiz": "@Toddddd666",
+        "respostas": 2,
+        "texto_raiz": "A direita nunca foi a favor da liberdade; isso é e sempre foi discurso. A liberdade que querem é para debochar de minorias e de matar."
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@CaioJulio",
+        "respostas": 6
+      },
+      {
+        "autor": "@deiciderlocust",
+        "respostas": 4
+      },
+      {
+        "autor": "@jabloxx",
+        "respostas": 2
+      },
+      {
+        "autor": "@meucantogames6952",
+        "respostas": 2
+      },
+      {
+        "autor": "@jessycaprudencio7379",
+        "respostas": 2
+      },
+      {
+        "autor": "@lsddreamemulator",
+        "respostas": 1
+      },
+      {
+        "autor": "@tobiasbr",
+        "respostas": 1
+      },
+      {
+        "autor": "@cinnamonsoolr",
+        "respostas": 1
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@matias_CamposdeJordao",
+        "comentarios": 2
+      },
+      {
+        "autor": "@igorgierlinger",
+        "comentarios": 2
+      },
+      {
+        "autor": "@Seventh540",
+        "comentarios": 1
+      },
+      {
+        "autor": "@simeaomateus2777",
+        "comentarios": 1
+      },
+      {
+        "autor": "@marceloschmautz9689",
+        "comentarios": 1
+      },
+      {
+        "autor": "@ChuvaParaDormirSom",
+        "comentarios": 1
+      },
+      {
+        "autor": "@tobiasbr",
+        "comentarios": 1
+      },
+      {
+        "autor": "@tukantin",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 72,
+      "escarnio": 12,
+      "indignacao": 6,
+      "elogio": 4
+    },
+    "percentual": {
+      "neutro": 76.6,
+      "escarnio": 12.8,
+      "indignacao": 6.4,
+      "elogio": 4.3
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "André Mendonça",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 1,
+      "likes_acumulados": 19
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 0,
+    "comentarios_distintos": 0,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": []
+  },
+  "entropia": {
+    "h_char_media": 3.697,
+    "h_char_mediana": 3.905,
+    "abaixo_limiar_sintetico": 6,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgxJJUF5ck_8jJqUG2l4AaABAg",
+        "author": "@Toddddd666",
+        "author_id": "UCUTb4ThRTbw68IlXdENmegQ",
+        "text": "A direita nunca foi a favor da liberdade; isso é e sempre foi discurso. A liberdade que querem é para debochar de minorias e de matar.",
+        "likes": 94,
+        "timestamp": 1790121600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzWsPOtQCz9wH4JWNV4AaABAg",
+        "author": "@brnne",
+        "author_id": "UCT39YhWT7yS8mEEc8Adu-bA",
+        "text": "É sempre a galera da liberdade de expressão, que engraçado",
+        "likes": 91,
+        "timestamp": 1790121600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx3XBldeuP5GbADO9h4AaABAg",
+        "author": "@frajol444",
+        "author_id": "UC4Rz7yItTq0OVOltBw8FNVQ",
+        "text": "quando alguem zoa a esquerda, a esquerda vai encher o saco dando licao de moral.\nquando alguem zoa a direita, a direita quer acabar com a vida da pessoa, as vezes literalmente.",
+        "likes": 70,
+        "timestamp": 1790121600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwxnsMWQUZDvFNSDx14AaABAg",
+        "author": "@harumisasaki6940",
+        "author_id": "UCmoeVOby0fRFBIV0QI3-2GA",
+        "text": "São perigosos e ainda falam que são do reino de Deus.",
+        "likes": 37,
+        "timestamp": 1790121600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzcR-qSRN0PcnHUe0t4AaABAg",
+        "author": "@roselimartins1814",
+        "author_id": "UCLFKCQmQFk5u0e3S5XfDmjQ",
+        "text": "A direita é muita suja.",
+        "likes": 21,
+        "timestamp": 1790121600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz5tc8tMFbCzXDW9T54AaABAg",
+        "author": "@marthaangelosanto4151",
+        "author_id": "UCva4lX_oU6moc0TvEepYV1g",
+        "text": "Enfim, a hipocrisia. Só falam em liberdade de expressão, mas querem calar os inteligentes.",
+        "likes": 20,
+        "timestamp": 1790121600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwotIYWo0ZbWY11yz14AaABAg",
+        "author": "@robertoslomka8536",
+        "author_id": "UCaNLE-4hcOgcvY81QIuGG7A",
+        "text": "SAIAM DO YT PARA UMA PLATAFORMA NOSSA: O algorítimo NÃO é o produto, é a gaiola. E ninguém é obrigado a estar nela. A tecnologia de streaming, em si, é uma coisa simples. Demanda infra. Mas se organizar DIREITO, com um governo progressista patrocinando, a gente cria uma plataforma de streaming NOSSA, brasileira, de código aberto, para os vieses do algorítimo serem debatidos antes de implementar e conhecidos de todos os usuários, e sim, precisa ter viés, eu não quero material do Brasil Paralelo aparecendo \"espontâneo\" na minha tela. Esse ano o governo Lula lançou o Tela Brasil, daí para um braço de canais como o YT, se implementa em algumas semanas. A questão é o público, nós, ficamos acorrentados a essas b*st4s 3st4dun1d3ns3s, quando somos parte representativa da audiência deles.\nRepito, se organizar DIREITINHO, talvez com esse projeto do Tela Brasil à frente, a gente constrói uma plataforma aberta e livre para os brasileiros. A pergunta não quer calar: vocês $airiam do YT para construir isso? Apois...",
+        "likes": 19,
+        "timestamp": 1790121600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyK8ZkZT-vIb9AAWzt4AaABAg",
+        "author": "@igorgierlinger",
+        "author_id": "UCiGATFe5ytKPGMdNfm2SMeA",
+        "text": "viu porque a China chutou essas redes sociais estadunidenses de seu país??? Pois eu vejo parte da nossa esquerda chamando a China de ditadora por fazer o que é certo em relação as redes sociais e as mídias e, no Brasil, canais como a Brasil Paralelo, seguem com liberdade de expressão absoluta pra propagar desinformação, pseudociência e ódio.",
+        "likes": 11,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz5sxHKfFNhyc3284d4AaABAg",
+        "author": "@leandroct81",
+        "author_id": "UCvw_ChAj33FA2anUTQsm0jQ",
+        "text": "Vocês colocam em 1,5x e eu não entendo nada do que a pessoa fala. Não sou geração 2x. Ainda assisto aos filmes e às séries sem pular partes. 😅",
+        "likes": 9,
+        "timestamp": 1790121600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz4tyOJwuytl2eZNlB4AaABAg",
+        "author": "@ItsMeTheDante",
+        "author_id": "UCurr8DyYRs3bv_AxXuyczGQ",
+        "text": "A propia Google no Brasil está cheia de Bolsonaristas. \n\nEnquanto o Governo não fizer uma investigação profunda em como funcionários das big Techs estão perseguindo pessoas no Brasil, isso não vai mudar.",
+        "likes": 7,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxORB6y7kMaxw11SOp4AaABAg",
+        "author": "@amargo-latino",
+        "author_id": "UC7Ohd6_jUHwFXeaNAyc7Ddw",
+        "text": "o limite do humor é sempre magoar um fascista",
+        "likes": 7,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxbfDrpV_IalyFPuvZ4AaABAg",
+        "author": "@silvanaalmeida6364",
+        "author_id": "UCyW8LvFo48-uInsZwD5iKpg",
+        "text": "Liberdade de expressão só p eles.",
+        "likes": 6,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgytGFwb6Jy7UA3KMBp4AaABAg",
+        "author": "@fabiaregina",
+        "author_id": "UCrLh80MRKYeT2uetlQW5ILA",
+        "text": "Esse tipo de censura só funciona quando é pra defender o status quo.",
+        "likes": 6,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzds4-hb2usIaUvLpx4AaABAg",
+        "author": "@FilipeMeloCavalcante",
+        "author_id": "UCF_K33R3Ej7phQnisRqJTOg",
+        "text": "Aparentemente descobrimos o \"limite\" do humor",
+        "likes": 6,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzgjAe9ZdcZzukp-cB4AaABAg",
+        "author": "@igorgierlinger",
+        "author_id": "UCiGATFe5ytKPGMdNfm2SMeA",
+        "text": "e o Petry já deve ter descoberto de que ela político ele pertence né? Pois não existe nenhum caminho diferente entre esquerda e direita, ou vc ta do lado dos oprimidos ou dos opressores... direita é o mal, a mentira, a ilusão, o ódio, a violência, a degradação.",
+        "likes": 5,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyTIYsoioIjRWXpvkt4AaABAg",
+        "author": "@vibracaoitalproducoes838",
+        "author_id": "UCijX4e02DksAd-rEBPisoAQ",
+        "text": "Não é possível que as plataformas como YouTube não tem um meios de evitar isso!!",
+        "likes": 5,
+        "timestamp": 1790121600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwrf5gBdSFBpv7rGVV4AaABAg",
+        "author": "@geovani.s.tavares",
+        "author_id": "UCJfHHHfAqTIls_muRO_UVRw",
+        "text": "Força meteoro  ✊🙂",
+        "likes": 5,
+        "timestamp": 1790121600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyDmGekF1SQBHHZSXx4AaABAg",
+        "author": "@CyberRockabilly",
+        "author_id": "UCQUzY9bwBTDz_h-JWNVKs_A",
+        "text": "Poxa, se a gente se organizasse desse jeito...",
+        "likes": 5,
+        "timestamp": 1790121600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw5ILj6-KTJP41rMgJ4AaABAg",
+        "author": "@mateussilva8911",
+        "author_id": "UC67k_fHFr40qIx_9uVulByA",
+        "text": "O Petry não é de direita também?",
+        "likes": 5,
+        "timestamp": 1790121600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyDmGekF1SQBHHZSXx4AaABAg.Ab4OtIUCBgDAb4YCxICrHT",
+        "author": "@igorgierlinger",
+        "author_id": "UCiGATFe5ytKPGMdNfm2SMeA",
+        "text": "a direita tem a grana, o poder, é dona das redes sociais... nossa organização seria ter redes sociais públicas, coletivas, pra competir com as bandidas estadunidenses...... mas mesmo essas precisam de grana.. é pra isso que existe o dinheiro, a economia monetária e de mercado... para se criar poder de poucos sobre a maioria.",
+        "likes": 4,
+        "timestamp": 1790208000,
+        "parent_id": "UgyDmGekF1SQBHHZSXx4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw5ILj6-KTJP41rMgJ4AaABAg.Ab4NM854TujAb4P4UBJUFN",
+        "author": "@emmamiliaa",
+        "author_id": "UC8_Tg6P44B5Pxmu_EgDCwLg",
+        "text": "ja foi, nao eh mais",
+        "likes": 4,
+        "timestamp": 1790121600,
+        "parent_id": "Ugw5ILj6-KTJP41rMgJ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwnz1t-hpEKs681M7N4AaABAg",
+        "author": "@MrVauires",
+        "author_id": "UCDm-fQbJX1JQnFazHKqMpaw",
+        "text": "Outro dia me ocorreu que ele iria sofrer o mesmo tipo de perseguição que iria sofrer o Tiago Santineli.",
+        "likes": 3,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy0eqoQcq2q7BDrcJN4AaABAg",
+        "author": "@joaofeijao8141",
+        "author_id": "UCgYCoHBBsjZmUp4wn1_jg3Q",
+        "text": "Estamos com o Petry🎉🎉🎉",
+        "likes": 3,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyK8ZkZT-vIb9AAWzt4AaABAg.Ab4XuDxSOeVAb5ZoGKIbUJ",
+        "author": "@meucantogames6952",
+        "author_id": "UCYL0njQC2eYaI6kAy6nkE7Q",
+        "text": "A história oficial é que tem um grupo terrorista separatista youguri (que até explodir bomba já explodiu) financiado pelos EUA. Qd a justiça chinesa pediu pro facebook remover a página e posts desse grupo o facebook se recusou. Dai a china removeu o facebook =D",
+        "likes": 3,
+        "timestamp": 1790208000,
+        "parent_id": "UgyK8ZkZT-vIb9AAWzt4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwTBNvdhXfJifORB0h4AaABAg",
+        "author": "@jessycaprudencio7379",
+        "author_id": "UCwTP4YnCKBEKTsk4kjxnZUA",
+        "text": "Esse povo é um mimimi do carai",
+        "likes": 3,
+        "timestamp": 1790121600,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [],
+    "sem_likes": [
+      {
+        "id": "Ugz1scRWxFdvwBnIIZN4AaABAg",
+        "author": "@Seventh540",
+        "author_id": "UCkIKElcqQoFL1vG7wBM1oMA",
+        "text": "Agora entendi pq ele não falou ainda sobre a espectro cinza ... Tá silenciado",
+        "likes": 0,
+        "timestamp": 1790280000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxOnE8m2WK1Xo0im0J4AaABAg",
+        "author": "@simeaomateus2777",
+        "author_id": "UCskdrOtz22LA4HRlelxqGNQ",
+        "text": "Brasil paralesos",
+        "likes": 0,
+        "timestamp": 1790262000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzDIAhbCvVDmiahkH94AaABAg",
+        "author": "@marceloschmautz9689",
+        "author_id": "UCRnjnYua3eCeAoHOlihhwSw",
+        "text": "Liberdade só pra eles",
+        "likes": 0,
+        "timestamp": 1790254800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgysHv95sVG21ozNtK54AaABAg",
+        "author": "@ChuvaParaDormirSom",
+        "author_id": "UCxIxXwi-qonv75wRg_VsdDA",
+        "text": "Ótimo vídeo",
+        "likes": 0,
+        "timestamp": 1790236800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxuQJekX3c8MzETXRx4AaABAg.Ab7dgMXopSxAb8YVKGHvIT",
+        "author": "@lsddreamemulator",
+        "author_id": "UCkjUEDJS1JoBPrOseel5QPg",
+        "text": "Por isso que a esquerda não cresce kkkkkkkkkkkkk",
+        "likes": 0,
+        "timestamp": 1790258400,
+        "parent_id": "UgxuQJekX3c8MzETXRx4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxuQJekX3c8MzETXRx4AaABAg.Ab7dgMXopSxAb8mNsgkKjj",
+        "author": "@tobiasbr",
+        "author_id": "UC1B47R0GzSO2_eWqSeISqvA",
+        "text": " @lsddreamemulator  Ah é sim kkkkkkkkkkkkkkkkkkkkkk",
+        "likes": 0,
+        "timestamp": 1790265600,
+        "parent_id": "UgxuQJekX3c8MzETXRx4AaABAg.Ab7dgMXopSxAb8YVKGHvIT",
+        "is_reply": true
+      },
+      {
+        "id": "UgxWsHOWXpw11kB08tt4AaABAg",
+        "author": "@henrique26ge",
+        "author_id": "UCD2vCWi_rughDjSPW4niWhA",
+        "text": "Na moral, não basta regular as redes, é necessário ter uma rede BR, para além da regulação.",
+        "likes": 0,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwUPGjjcldQnCUundB4AaABAg.Ab6wLMTzfA2Ab8OjW7nHyg",
+        "author": "@cinnamonsoolr",
+        "author_id": "UCl1dQhyMQ_uT1JBSRC6NpBA",
+        "text": "Que comentário...",
+        "likes": 0,
+        "timestamp": 1790254800,
+        "parent_id": "UgwUPGjjcldQnCUundB4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy0g3XluD3c_pJQ3o54AaABAg",
+        "author": "@mvs-i2m",
+        "author_id": "UCr7M7XfiRbuYrB2k23nRaNw",
+        "text": "Provavelmente e as felinas",
+        "likes": 0,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyq2ZXheoi-fH_elMZ4AaABAg",
+        "author": "@marciafarias3512",
+        "author_id": "UCx8OFudir4J87bB4apzaKog",
+        "text": "Quem é o humorista e a esposa? 😮",
+        "likes": 0,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyq2ZXheoi-fH_elMZ4AaABAg.Ab6il6afKwkAb9O7nERwHL",
+        "author": "@franciscolima2356",
+        "author_id": "UCG30f910FuVnYTu63ZMiklA",
+        "text": "Cassius Ogro",
+        "likes": 0,
+        "timestamp": 1790287200,
+        "parent_id": "Ugyq2ZXheoi-fH_elMZ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwZarDj_KTeO1ycLIR4AaABAg",
+        "author": "@alexandre_noguez",
+        "author_id": "UCIUDihUvrRahRBQjVk_bVhA",
+        "text": "Ué, e a liberdade de expressão irrestrita? Acabou ou é só quando é quando não me afeta? haeehahaehea",
+        "likes": 0,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgwQIQS9QZ0VAfNFpYN4AaABAg.Ab4SJOIEuUCAb4T8i9cyjR",
+        "author": "@zakurn1086",
+        "author_id": "UC6f_ErxaAJj-9nK7Lntz6jA",
+        "text": "É porque você também está em 2x. Os vídeos são tirados das lives, eles colocaram em 2x pra quem tava vendo ao vivo.",
+        "likes": 0,
+        "timestamp": 1790121600,
+        "parent_id": "UgwQIQS9QZ0VAfNFpYN4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwotIYWo0ZbWY11yz14AaABAg.Ab4PMvPK5v8Ab5xHw07z3P",
+        "author": "@exerciciospeleodontologia7539",
+        "author_id": "UCjQxcXt0TgyuPObL6oEVb8Q",
+        "text": "Infelizmente não faremos isso em um governo progressista, só em um governo socialista comandado por comunistas. Acho que dá pra remediar isso a curto prazo elegendo parlamentares comunistas para legislar a favor da população por soberania digital.",
+        "likes": 0,
+        "timestamp": 1790208000,
+        "parent_id": "UgwotIYWo0ZbWY11yz14AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw5ILj6-KTJP41rMgJ4AaABAg.Ab4NM854TujAb8Z4ow3FTQ",
+        "author": "@jabloxx",
+        "author_id": "UC8AZMmDh1pNoPdUBMt0o2KA",
+        "text": "É",
+        "likes": 0,
+        "timestamp": 1790258400,
+        "parent_id": "Ugw5ILj6-KTJP41rMgJ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx3XBldeuP5GbADO9h4AaABAg.Ab4MoZDgGFKAb4YZaR4ID6",
+        "author": "@CaioJulio",
+        "author_id": "UCwqUixnyBGBdaauNOcE_yag",
+        "text": "Ambos são a mesma merda.",
+        "likes": 0,
+        "timestamp": 1790208000,
+        "parent_id": "Ugx3XBldeuP5GbADO9h4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxlk-RDtyNBfTZ-n794AaABAg",
+        "author": "@tukantin",
+        "author_id": "UC4ooTyEjCj-ZU01ySxk6-zQ",
+        "text": "Tem muito youtuber que admite ter sido de direita por imaturidade da juventude ou pelo barato da época, mas aqueles que dizem ter criticado a esquerda e agora a direita apenas por darem \"motivo\", como se gordofobia, racismo e xenofobia fossem motivos inocentes, não sendo eles de direita ou de esquerda, a estes que estão agora perdendo dinheiro com a violência predatória da direita, só tenho a dizer... mimimi",
+        "likes": 1,
+        "timestamp": 1790218800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzkELoFvDY8SoTI_Dt4AaABAg",
+        "author": "@elvistiodoro",
+        "author_id": "UCoJ5yfOk0fqII0W7zSR5Hfw",
+        "text": "Eu gosto do petry, mas ele é responsável pelo que cativou. Esse povo aí tbm é cria dele, quando ele trabalhava na Brasil paralelo.",
+        "likes": 1,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx2umbchF92tneOA-Z4AaABAg",
+        "author": "@gustavolopes8308",
+        "author_id": "UCm3ij1AQd-f0fp0Ak1BnXSg",
+        "text": "Malditos! Vivem defendendo uma liberdade de expressão irrestrita! Mentirosos, só querem atacar o trabalho de uma pessoa honesta que tá fazendo seu show na internet e mostrar as mentiras e a hipocrisia da direita!",
+        "likes": 1,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw-fo42t7_NPHcd2P54AaABAg",
+        "author": "@eliza77707",
+        "author_id": "UCJsaui_V-EXUS0GDbKwI-Bg",
+        "text": "É revoltante a covardia dos extremistas que usam bots para promover denúncias em massa. Recentemente, sofri um bloqueio velado no YouTube e só percebi o ocorrido quando consegui comentar usando a conta da minha mãe. Felizmente, recorri e a plataforma reativou meu perfil. Há meses eu já alertava que as ações de Mendonça iam além do fanatismo pelo Bozo. envolvendo interesses maiores que agora vêm à tona, como reuniões com Vorcaro e milhões em contratos sem licitação via testas de ferro.\n\nDedico-me intensamente a abrir a mente da gadaiada zumbi adoradora do Deus pagão Bozo deles. da extrema-direita brasileira nos canais que frequentam. Também atuo na defesa da Palestina e na crítica ao sionismo, sem jamais cair no antissemitismo. Busco sempre separar o joio do trigo, exaltando judeus e organizações israelenses que combatem o sistema.Minhas críticas focam no colonialismo contra a Palestina — iniciado entre 1915 e 1920 com milícias sanguinárias como Haganah, Irgun e Lehi, que deram origem à atual IDF (à qual me refiro como exército infernal geno-sionista) — e nos líderes atuais. Para mim, Netanyahu, Ben-Gvir, Smotrich e Gallant (os quatro cavaleiros do Apocalipse) são demônios desnecessários ao planeta que tentam superar o nazismo em maldade e deveriam ser presos.Incentivo o estudo por meio de documentários como Tantura e intelectuais como Ilan Pappé. Além disso, mexo no vespeiro dos grandes empresários da fé, questionando a exploração dos dízimos e ofertas. Através de parábolas e analogias, sigo incomodando e fazendo até mesmo os fanáticos refletirem.",
+        "likes": 1,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzJbwb3irblm0aIUw14AaABAg",
+        "author": "@matias_CamposdeJordao",
+        "author_id": "UCAI5_Y-38ZxKdj_uAbOCd5w",
+        "text": "YouTube é injusto demais. Como que trabalha em uma plataforma assim",
+        "likes": 1,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwQqJdidfkQYHlNxEB4AaABAg",
+        "author": "@matias_CamposdeJordao",
+        "author_id": "UCAI5_Y-38ZxKdj_uAbOCd5w",
+        "text": "Direita é criminosa",
+        "likes": 1,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxKVlF6piL_ICCTiKp4AaABAg",
+        "author": "@joers1964",
+        "author_id": "UCWeAiRtF4erP-oMFqvtaZSQ",
+        "text": "Não existe liberdade com a direita e não existe democracia nessas plataformas de Big Techs.",
+        "likes": 1,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwTBNvdhXfJifORB0h4AaABAg.Ab4SKRvp2VQAb4yqbaE9Oo",
+        "author": "@jessycaprudencio7379",
+        "author_id": "UCwTP4YnCKBEKTsk4kjxnZUA",
+        "text": "​ @deiciderlocust eu tô gag",
+        "likes": 1,
+        "timestamp": 1790208000,
+        "parent_id": "UgwTBNvdhXfJifORB0h4AaABAg.Ab4SKRvp2VQAb4w0RodfLo",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@jabloxx",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "É"
+      },
+      {
+        "autor": "@maicon2904",
+        "likes": 2,
+        "h_char": 1.46,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "Bilili"
+      },
+      {
+        "autor": "@GabrielZzz0",
+        "likes": 0,
+        "h_char": 1.5,
+        "chars": 4,
+        "emoji_puro": false,
+        "texto": "simm"
+      },
+      {
+        "autor": "@edilaniobarbosa3488",
+        "likes": 0,
+        "h_char": 1.58,
+        "chars": 3,
+        "emoji_puro": false,
+        "texto": "Opa"
+      },
+      {
+        "autor": "@jabloxx",
+        "likes": 0,
+        "h_char": 1.79,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "mds..."
+      },
+      {
+        "autor": "@dionisioaraujo9550",
+        "likes": 0,
+        "h_char": 2.0,
+        "chars": 4,
+        "emoji_puro": false,
+        "texto": "show"
+      },
+      {
+        "autor": "@JuRoncaronca72",
+        "likes": 2,
+        "h_char": 2.25,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "Karma."
+      },
+      {
+        "autor": "@deiciderlocust",
+        "likes": 0,
+        "h_char": 2.29,
+        "chars": 28,
+        "emoji_puro": false,
+        "texto": "​ @CaioJulio kkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@geovani.s.tavares",
+        "likes": 5,
+        "h_char": 2.86,
+        "chars": 17,
+        "emoji_puro": false,
+        "texto": "Força meteoro  ✊🙂"
+      },
+      {
+        "autor": "@tobiasbr",
+        "likes": 0,
+        "h_char": 2.94,
+        "chars": 51,
+        "emoji_puro": false,
+        "texto": " @lsddreamemulator  Ah é sim kkkkkkkkkkkkkkkkkkkkkk"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@robertoslomka8536",
+        "likes": 19,
+        "h_char": 4.71,
+        "chars": 1017,
+        "emoji_puro": false,
+        "texto": "SAIAM DO YT PARA UMA PLATAFORMA NOSSA: O algorítimo NÃO é o produto, é a gaiola. E ninguém é obrigado a estar nela. A tecnologia de streaming, em si, é uma coisa simples. Demanda infra. Mas se organizar DIREITO, com um governo progressista patrocinando, a gente cria uma plataforma de streaming NOSSA, brasileira, de código aberto, para os vieses do algorítimo serem debatidos antes de implementar e conhecidos de todos os usuários, e sim, precisa ter viés, eu não quero material do Brasil Paralelo aparecendo \"espontâneo\" na minha tela. Esse ano o governo Lula lançou o Tela Brasil, daí para um braço de canais como o YT, se implementa em algumas semanas. A questão é o público, nós, ficamos acorrentados a essas b*st4s 3st4dun1d3ns3s, quando somos parte representativa da audiência deles.\nRepito, se organizar DIREITINHO, talvez com esse projeto do Tela Brasil à frente, a gente constrói uma plataforma aberta e livre para os brasileiros. A pergunta não quer calar: vocês $airiam do YT para construir isso? Apois..."
+      },
+      {
+        "autor": "@CaioJulio",
+        "likes": 0,
+        "h_char": 4.66,
+        "chars": 56,
+        "emoji_puro": false,
+        "texto": "​ @jessycaprudencio7379  Ah! Tá \nMas foi só uma pergunta"
+      },
+      {
+        "autor": "@hugohugos227",
+        "likes": 0,
+        "h_char": 4.56,
+        "chars": 191,
+        "emoji_puro": false,
+        "texto": "A comunicação fica ruim quando alguém fala a palavra REGULAMENTAR. \nEssa palavra para quem escuta, parece ser sinônimo de Censura.; Mudar essa palavra cairía melhor para aceitação do público."
+      },
+      {
+        "autor": "@meucantogames6952",
+        "likes": 3,
+        "h_char": 4.51,
+        "chars": 261,
+        "emoji_puro": false,
+        "texto": "A história oficial é que tem um grupo terrorista separatista youguri (que até explodir bomba já explodiu) financiado pelos EUA. Qd a justiça chinesa pediu pro facebook remover a página e posts desse grupo o facebook se recusou. Dai a china removeu o facebook =D"
+      },
+      {
+        "autor": "@eliza77707",
+        "likes": 1,
+        "h_char": 4.5,
+        "chars": 1573,
+        "emoji_puro": false,
+        "texto": "É revoltante a covardia dos extremistas que usam bots para promover denúncias em massa. Recentemente, sofri um bloqueio velado no YouTube e só percebi o ocorrido quando consegui comentar usando a conta da minha mãe. Felizmente, recorri e a plataforma reativou meu perfil. Há meses eu já alertava que as ações de Mendonça iam além do fanatismo pelo Bozo. envolvendo interesses maiores que agora vêm à tona, como reuniões com Vorcaro e milhões em contratos sem licitação via testas de ferro.\n\nDedico-me intensamente a abrir a mente da gadaiada zumbi adoradora do Deus pagão Bozo deles. da extrema-direita brasileira nos canais que frequentam. Também atuo na defesa da Palestina e na crítica ao sionismo, sem jamais cair no antissemitismo. Busco sempre separar o joio do trigo, exaltando judeus e organizações israelenses que combatem o sistema.Minhas críticas focam no colonialismo contra a Palestina — iniciado entre 1915 e 1920 com milícias sanguinárias como Haganah, Irgun e Lehi, que deram origem à atual IDF (à qual me refiro como exército infernal geno-sionista) — e nos líderes atuais. Para mim, Netanyahu, Ben-Gvir, Smotrich e Gallant (os quatro cavaleiros do Apocalipse) são demônios desnecessários ao planeta que tentam superar o nazismo em maldade e deveriam ser presos.Incentivo o estudo por meio de documentários como Tantura e intelectuais como Ilan Pappé. Além disso, mexo no vespeiro dos grandes empresários da fé, questionando a exploração dos dízimos e ofertas. Através de parábolas e analogias, sigo incomodando e fazendo até mesmo os fanáticos refletirem."
+      },
+      {
+        "autor": "@CaioJulio",
+        "likes": 0,
+        "h_char": 4.48,
+        "chars": 37,
+        "emoji_puro": false,
+        "texto": "​ @jessycaprudencio7379  O que é Gag?"
+      },
+      {
+        "autor": "@tobiasbr",
+        "likes": 2,
+        "h_char": 4.35,
+        "chars": 470,
+        "emoji_puro": false,
+        "texto": "Eu acho q esse povo tem mais é q se ferrar mesmo. Todos esses que agora estão sendo perseguidos pela direita foram responsáveis por alimentá-la, e foram avisados do risco. Agora estão colhendo os frutos do que plantaram. Era sempre um \"mas veja bem, vamos relativizar isso, ou aquilo\" pras coisas mais absurdas. Quando era no c* dos outros eles riam, chamavam de mimimi, agora q a água tá batendo na bunda deles vem chorar. Só lamento. Quem tem dó é instrumento musical."
+      },
+      {
+        "autor": "@leandroct81",
+        "likes": 9,
+        "h_char": 4.34,
+        "chars": 142,
+        "emoji_puro": false,
+        "texto": "Vocês colocam em 1,5x e eu não entendo nada do que a pessoa fala. Não sou geração 2x. Ainda assisto aos filmes e às séries sem pular partes. 😅"
+      },
+      {
+        "autor": "@zakurn1086",
+        "likes": 0,
+        "h_char": 4.34,
+        "chars": 115,
+        "emoji_puro": false,
+        "texto": "É porque você também está em 2x. Os vídeos são tirados das lives, eles colocaram em 2x pra quem tava vendo ao vivo."
+      },
+      {
+        "autor": "@lucianaramos7308",
+        "likes": 0,
+        "h_char": 4.34,
+        "chars": 366,
+        "emoji_puro": false,
+        "texto": "Primeiro eles vieram buscar os socialistas, e eu fiquei calado — porque não era socialista.\n\nEntão, vieram buscar os sindicalistas, e eu fiquei calado — porque não era sindicalista.\n\nEm seguida, vieram buscar os judeus, e eu fiquei calado — porque não era judeu.\n\nFoi então que eles vieram me buscar, e já não havia mais ninguém para me defender.\n\n— Martin Niemöller"
+      }
+    ]
+  }
+}

@@ -1,0 +1,441 @@
+{
+  "video_id": "L9d-mTy-hGY",
+  "gerado_em": "2026-11-09 03:34:16 BRT",
+  "total_comentarios": 12,
+  "autores_unicos": 7,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 12,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@nataliamaffioletticoelho",
+        "comentarios": 4
+      },
+      {
+        "autor": "@Gabbis.s0",
+        "comentarios": 3
+      },
+      {
+        "autor": "@rodrigonazari4722",
+        "comentarios": 1
+      },
+      {
+        "autor": "@RodyMacamo",
+        "comentarios": 1
+      },
+      {
+        "autor": "@HoudiniTM",
+        "comentarios": 1
+      },
+      {
+        "autor": "@lucasmonllor433",
+        "comentarios": 1
+      },
+      {
+        "autor": "@thgtblom",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 7,
+      "escarnio": 4,
+      "indignacao": 1
+    },
+    "percentual": {
+      "neutro": 58.3,
+      "escarnio": 33.3,
+      "indignacao": 8.3
+    }
+  },
+  "atores_citados": [],
+  "timestamps": {
+    "total_citacoes": 0,
+    "comentarios_distintos": 0,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": []
+  },
+  "entropia": {
+    "h_char_media": 3.811,
+    "h_char_mediana": 4.06,
+    "abaixo_limiar_sintetico": 0,
+    "reacao_afetiva_sem_conteudo": 0
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "author": "@rodrigonazari4722",
+        "author_id": "UCuQoogFerTHWvVj260QSOIg",
+        "text": "é  um texugo...",
+        "like_count": 0,
+        "timestamp": 1789084800
+      },
+      {
+        "author": "@RodyMacamo",
+        "author_id": "UC6qN4CD3AejBqsDwcN1e30Q",
+        "text": "Mano Você  É  Muito Burro. Canal Merda Por isso Nao Cresce.",
+        "like_count": 0,
+        "timestamp": 1789084800
+      },
+      {
+        "author": "@HoudiniTM",
+        "author_id": "UCEHYWSBUxfeV4ocQfdAU88A",
+        "text": "Que bobagem ele falou?\nQue a mulher deve servir ao homem?\nNooooosa que crime heim. 😂\nSeja la o que ele tenta dito, ele tem razão!\nOs lacradores piram.🤣",
+        "like_count": 0,
+        "timestamp": 1788998400
+      },
+      {
+        "author": "@lucasmonllor433",
+        "author_id": "UCvMxFPssv7I2ZX90QAPDHTQ",
+        "text": "O cara meteu \"essa não é minha opinião\" mas porra, se alguém te pergunta tua opinião e tu cita a opinião de outro o que tu tá fazendo parecer que tu concorda com a opinião dessa pessoa 100%",
+        "like_count": 0,
+        "timestamp": 1788048000
+      },
+      {
+        "author": "@thgtblom",
+        "author_id": "UC3uQC9vSiKDuczOYn2hTe0Q",
+        "text": "cara, vc nao entendeu certinho a funçao social do imposto. imposto nao serve só pra melhorar, mas como tbem manter o que é publico. e nao só espaços fisicos sao públicos, mas a pró´ria vida em sociedade é publica, TUDO que vc tem é gracas ao estado. \"ah,. mas o que eu trabalho tem q ser meu\", mas a empresa q vc trabalha existe pq tem infraestrutura feita por um estado, com estradas q existem por causa de estado, com clientes disponóveis por causa de um estado, com energia viável ´por causa de um estado, com contratos e normas legislativas por causa de um estado, etcetc. merito sozinho, sem NADA a ver com o estado, só se vc montasse sua empresa no meio do oceano pacífico.",
+        "like_count": 1,
+        "timestamp": 1788048000
+      },
+      {
+        "author": "@nataliamaffioletticoelho",
+        "author_id": "UCCphG_flzvvDTDEvnyBAztA",
+        "text": "O video ficou bom😭",
+        "like_count": 0,
+        "timestamp": 1788048000
+      },
+      {
+        "author": "@nataliamaffioletticoelho",
+        "author_id": "UCCphG_flzvvDTDEvnyBAztA",
+        "text": "Eu acho q ele n tem essa consciência de diminuição de caso sabe pra dar esse argumento ent ele so acha q pode e pronto, pra mim pelo menos",
+        "like_count": 1,
+        "timestamp": 1788048000
+      },
+      {
+        "author": "@nataliamaffioletticoelho",
+        "author_id": "UCCphG_flzvvDTDEvnyBAztA",
+        "text": "Parece um gamba msm",
+        "like_count": 0,
+        "timestamp": 1788048000
+      },
+      {
+        "author": "@nataliamaffioletticoelho",
+        "author_id": "UCCphG_flzvvDTDEvnyBAztA",
+        "text": "KKKKKKK ai eu amo ser opiniquete",
+        "like_count": 0,
+        "timestamp": 1788048000
+      },
+      {
+        "author": "@Gabbis.s0",
+        "author_id": "UCBYRQ5FPa5bNdKYkuujl-cA",
+        "text": "A parada do discord me f@d3u pq eu uso muito pra assistir com amigos e jogar, e eu tinha ganhado uma webcam recentemente kkk agora meus amigos podiam me ver ... 😢",
+        "like_count": 0,
+        "timestamp": 1787443200
+      },
+      {
+        "author": "@Gabbis.s0",
+        "author_id": "UCBYRQ5FPa5bNdKYkuujl-cA",
+        "text": "Eu nao acho ele burro, vejo q no ponto de vista pra ele faz sentido os argumentos e ele acreditar no q acredita baseado na vida q ele teve e tem..",
+        "like_count": 0,
+        "timestamp": 1787443200
+      },
+      {
+        "author": "@Gabbis.s0",
+        "author_id": "UCBYRQ5FPa5bNdKYkuujl-cA",
+        "text": "Piniquetes ? 😂 ate q ficou bom",
+        "like_count": 0,
+        "timestamp": 1787443200
+      }
+    ],
+    "com_timestamp": [],
+    "sem_likes": [
+      {
+        "author": "@rodrigonazari4722",
+        "author_id": "UCuQoogFerTHWvVj260QSOIg",
+        "text": "é  um texugo...",
+        "like_count": 0,
+        "timestamp": 1789084800
+      },
+      {
+        "author": "@RodyMacamo",
+        "author_id": "UC6qN4CD3AejBqsDwcN1e30Q",
+        "text": "Mano Você  É  Muito Burro. Canal Merda Por isso Nao Cresce.",
+        "like_count": 0,
+        "timestamp": 1789084800
+      },
+      {
+        "author": "@HoudiniTM",
+        "author_id": "UCEHYWSBUxfeV4ocQfdAU88A",
+        "text": "Que bobagem ele falou?\nQue a mulher deve servir ao homem?\nNooooosa que crime heim. 😂\nSeja la o que ele tenta dito, ele tem razão!\nOs lacradores piram.🤣",
+        "like_count": 0,
+        "timestamp": 1788998400
+      },
+      {
+        "author": "@lucasmonllor433",
+        "author_id": "UCvMxFPssv7I2ZX90QAPDHTQ",
+        "text": "O cara meteu \"essa não é minha opinião\" mas porra, se alguém te pergunta tua opinião e tu cita a opinião de outro o que tu tá fazendo parecer que tu concorda com a opinião dessa pessoa 100%",
+        "like_count": 0,
+        "timestamp": 1788048000
+      },
+      {
+        "author": "@thgtblom",
+        "author_id": "UC3uQC9vSiKDuczOYn2hTe0Q",
+        "text": "cara, vc nao entendeu certinho a funçao social do imposto. imposto nao serve só pra melhorar, mas como tbem manter o que é publico. e nao só espaços fisicos sao públicos, mas a pró´ria vida em sociedade é publica, TUDO que vc tem é gracas ao estado. \"ah,. mas o que eu trabalho tem q ser meu\", mas a empresa q vc trabalha existe pq tem infraestrutura feita por um estado, com estradas q existem por causa de estado, com clientes disponóveis por causa de um estado, com energia viável ´por causa de um estado, com contratos e normas legislativas por causa de um estado, etcetc. merito sozinho, sem NADA a ver com o estado, só se vc montasse sua empresa no meio do oceano pacífico.",
+        "like_count": 1,
+        "timestamp": 1788048000
+      },
+      {
+        "author": "@nataliamaffioletticoelho",
+        "author_id": "UCCphG_flzvvDTDEvnyBAztA",
+        "text": "O video ficou bom😭",
+        "like_count": 0,
+        "timestamp": 1788048000
+      },
+      {
+        "author": "@nataliamaffioletticoelho",
+        "author_id": "UCCphG_flzvvDTDEvnyBAztA",
+        "text": "Eu acho q ele n tem essa consciência de diminuição de caso sabe pra dar esse argumento ent ele so acha q pode e pronto, pra mim pelo menos",
+        "like_count": 1,
+        "timestamp": 1788048000
+      },
+      {
+        "author": "@nataliamaffioletticoelho",
+        "author_id": "UCCphG_flzvvDTDEvnyBAztA",
+        "text": "Parece um gamba msm",
+        "like_count": 0,
+        "timestamp": 1788048000
+      },
+      {
+        "author": "@nataliamaffioletticoelho",
+        "author_id": "UCCphG_flzvvDTDEvnyBAztA",
+        "text": "KKKKKKK ai eu amo ser opiniquete",
+        "like_count": 0,
+        "timestamp": 1788048000
+      },
+      {
+        "author": "@Gabbis.s0",
+        "author_id": "UCBYRQ5FPa5bNdKYkuujl-cA",
+        "text": "A parada do discord me f@d3u pq eu uso muito pra assistir com amigos e jogar, e eu tinha ganhado uma webcam recentemente kkk agora meus amigos podiam me ver ... 😢",
+        "like_count": 0,
+        "timestamp": 1787443200
+      },
+      {
+        "author": "@Gabbis.s0",
+        "author_id": "UCBYRQ5FPa5bNdKYkuujl-cA",
+        "text": "Eu nao acho ele burro, vejo q no ponto de vista pra ele faz sentido os argumentos e ele acreditar no q acredita baseado na vida q ele teve e tem..",
+        "like_count": 0,
+        "timestamp": 1787443200
+      },
+      {
+        "author": "@Gabbis.s0",
+        "author_id": "UCBYRQ5FPa5bNdKYkuujl-cA",
+        "text": "Piniquetes ? 😂 ate q ficou bom",
+        "like_count": 0,
+        "timestamp": 1787443200
+      }
+    ],
+    "faixa_media": [],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@rodrigonazari4722",
+        "likes": 0,
+        "h_char": 3.02,
+        "chars": 15,
+        "emoji_puro": false,
+        "texto": "é  um texugo..."
+      },
+      {
+        "autor": "@nataliamaffioletticoelho",
+        "likes": 0,
+        "h_char": 3.08,
+        "chars": 19,
+        "emoji_puro": false,
+        "texto": "Parece um gamba msm"
+      },
+      {
+        "autor": "@nataliamaffioletticoelho",
+        "likes": 0,
+        "h_char": 3.32,
+        "chars": 18,
+        "emoji_puro": false,
+        "texto": "O video ficou bom😭"
+      },
+      {
+        "autor": "@nataliamaffioletticoelho",
+        "likes": 0,
+        "h_char": 3.33,
+        "chars": 32,
+        "emoji_puro": false,
+        "texto": "KKKKKKK ai eu amo ser opiniquete"
+      },
+      {
+        "autor": "@Gabbis.s0",
+        "likes": 0,
+        "h_char": 3.76,
+        "chars": 30,
+        "emoji_puro": false,
+        "texto": "Piniquetes ? 😂 ate q ficou bom"
+      },
+      {
+        "autor": "@nataliamaffioletticoelho",
+        "likes": 0,
+        "h_char": 4.05,
+        "chars": 138,
+        "emoji_puro": false,
+        "texto": "Eu acho q ele n tem essa consciência de diminuição de caso sabe pra dar esse argumento ent ele so acha q pode e pronto, pra mim pelo menos"
+      },
+      {
+        "autor": "@Gabbis.s0",
+        "likes": 0,
+        "h_char": 4.07,
+        "chars": 146,
+        "emoji_puro": false,
+        "texto": "Eu nao acho ele burro, vejo q no ponto de vista pra ele faz sentido os argumentos e ele acreditar no q acredita baseado na vida q ele teve e tem.."
+      },
+      {
+        "autor": "@RodyMacamo",
+        "likes": 0,
+        "h_char": 4.08,
+        "chars": 59,
+        "emoji_puro": false,
+        "texto": "Mano Você  É  Muito Burro. Canal Merda Por isso Nao Cresce."
+      },
+      {
+        "autor": "@lucasmonllor433",
+        "likes": 0,
+        "h_char": 4.22,
+        "chars": 189,
+        "emoji_puro": false,
+        "texto": "O cara meteu \"essa não é minha opinião\" mas porra, se alguém te pergunta tua opinião e tu cita a opinião de outro o que tu tá fazendo parecer que tu concorda com a opinião dessa pessoa 100%"
+      },
+      {
+        "autor": "@Gabbis.s0",
+        "likes": 0,
+        "h_char": 4.23,
+        "chars": 162,
+        "emoji_puro": false,
+        "texto": "A parada do discord me f@d3u pq eu uso muito pra assistir com amigos e jogar, e eu tinha ganhado uma webcam recentemente kkk agora meus amigos podiam me ver ... 😢"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@thgtblom",
+        "likes": 0,
+        "h_char": 4.32,
+        "chars": 679,
+        "emoji_puro": false,
+        "texto": "cara, vc nao entendeu certinho a funçao social do imposto. imposto nao serve só pra melhorar, mas como tbem manter o que é publico. e nao só espaços fisicos sao públicos, mas a pró´ria vida em sociedade é publica, TUDO que vc tem é gracas ao estado. \"ah,. mas o que eu trabalho tem q ser meu\", mas a empresa q vc trabalha existe pq tem infraestrutura feita por um estado, com estradas q existem por causa de estado, com clientes disponóveis por causa de um estado, com energia viável ´por causa de um estado, com contratos e normas legislativas por causa de um estado, etcetc. merito sozinho, sem NADA a ver com o estado, só se vc montasse sua empresa no meio do oceano pacífico."
+      },
+      {
+        "autor": "@HoudiniTM",
+        "likes": 0,
+        "h_char": 4.25,
+        "chars": 151,
+        "emoji_puro": false,
+        "texto": "Que bobagem ele falou?\nQue a mulher deve servir ao homem?\nNooooosa que crime heim. 😂\nSeja la o que ele tenta dito, ele tem razão!\nOs lacradores piram.🤣"
+      },
+      {
+        "autor": "@Gabbis.s0",
+        "likes": 0,
+        "h_char": 4.23,
+        "chars": 162,
+        "emoji_puro": false,
+        "texto": "A parada do discord me f@d3u pq eu uso muito pra assistir com amigos e jogar, e eu tinha ganhado uma webcam recentemente kkk agora meus amigos podiam me ver ... 😢"
+      },
+      {
+        "autor": "@lucasmonllor433",
+        "likes": 0,
+        "h_char": 4.22,
+        "chars": 189,
+        "emoji_puro": false,
+        "texto": "O cara meteu \"essa não é minha opinião\" mas porra, se alguém te pergunta tua opinião e tu cita a opinião de outro o que tu tá fazendo parecer que tu concorda com a opinião dessa pessoa 100%"
+      },
+      {
+        "autor": "@RodyMacamo",
+        "likes": 0,
+        "h_char": 4.08,
+        "chars": 59,
+        "emoji_puro": false,
+        "texto": "Mano Você  É  Muito Burro. Canal Merda Por isso Nao Cresce."
+      },
+      {
+        "autor": "@Gabbis.s0",
+        "likes": 0,
+        "h_char": 4.07,
+        "chars": 146,
+        "emoji_puro": false,
+        "texto": "Eu nao acho ele burro, vejo q no ponto de vista pra ele faz sentido os argumentos e ele acreditar no q acredita baseado na vida q ele teve e tem.."
+      },
+      {
+        "autor": "@nataliamaffioletticoelho",
+        "likes": 0,
+        "h_char": 4.05,
+        "chars": 138,
+        "emoji_puro": false,
+        "texto": "Eu acho q ele n tem essa consciência de diminuição de caso sabe pra dar esse argumento ent ele so acha q pode e pronto, pra mim pelo menos"
+      },
+      {
+        "autor": "@Gabbis.s0",
+        "likes": 0,
+        "h_char": 3.76,
+        "chars": 30,
+        "emoji_puro": false,
+        "texto": "Piniquetes ? 😂 ate q ficou bom"
+      },
+      {
+        "autor": "@nataliamaffioletticoelho",
+        "likes": 0,
+        "h_char": 3.33,
+        "chars": 32,
+        "emoji_puro": false,
+        "texto": "KKKKKKK ai eu amo ser opiniquete"
+      },
+      {
+        "autor": "@nataliamaffioletticoelho",
+        "likes": 0,
+        "h_char": 3.32,
+        "chars": 18,
+        "emoji_puro": false,
+        "texto": "O video ficou bom😭"
+      }
+    ]
+  }
+}

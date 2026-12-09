@@ -1,0 +1,871 @@
+{
+  "video_id": "06d1PIH8sHo",
+  "gerado_em": "2026-11-09 03:33:48 BRT",
+  "total_comentarios": 51,
+  "autores_unicos": 38,
+  "duracao_video_seg": 1532,
+  "curtidas": {
+    "total_likes": 191,
+    "media": 3.75,
+    "mediana": 1,
+    "maximo": 42,
+    "gini": 0.7279,
+    "pct_zero_likes": 43.1,
+    "concentracao_top5_pct": 50.8,
+    "concentracao_top10_pct": 74.3,
+    "concentracao_top10pct_pct": 50.8
+  },
+  "threads": {
+    "comentarios_raiz": 36,
+    "respostas": 15,
+    "taxa_resposta_pct": 29.4,
+    "raizes_com_resposta": 11,
+    "max_respostas_em_uma_raiz": 2,
+    "top_raizes": [
+      {
+        "raiz_id": "UgzcUxQ_pCEGZEz52Bp4AaABAg",
+        "autor_raiz": "@TheGios100",
+        "respostas": 2,
+        "texto_raiz": "Melhor do que enfrentar as denuncias (pesadas tá?) do Nando Moura, o MBL prefere atacar a Glenda que só tava no periodo fértil.\nMais uma vez mostrando que o bot"
+      },
+      {
+        "raiz_id": "Ugxqtwo8jqZkAcCkckB4AaABAg",
+        "autor_raiz": "@brunotozzinn7604",
+        "respostas": 2,
+        "texto_raiz": "kkk ta passando pano pra Glenda? Gente estranha do krl"
+      },
+      {
+        "raiz_id": "Ugxqtwo8jqZkAcCkckB4AaABAg.Ab6KHvm0eOqAb6KxFX48_x",
+        "autor_raiz": "@croezinha",
+        "respostas": 2,
+        "texto_raiz": "eu quero saber quando que Renan vai responder sobre as acusações sobre The Phallic man. Bem conveniente jogar uma mulher pros leões e desviar do assunto."
+      },
+      {
+        "raiz_id": "Ugxqtwo8jqZkAcCkckB4AaABAg.Ab6KHvm0eOqAb6MQrReCV6",
+        "autor_raiz": "@brunotozzinn7604",
+        "respostas": 2,
+        "texto_raiz": " @croezinha  quero que o renan e essa galera se foda. Mas vocês passando pano pra uma louca, dizendo inclusive que abusou do Renan, mostram o tipo de pessoas qu"
+      },
+      {
+        "raiz_id": "Ugw1SEaysnlI2hsBCAJ4AaABAg",
+        "autor_raiz": "@portaldiogoalvino",
+        "respostas": 1,
+        "texto_raiz": "A Glenda é mau-caráter, entretanto, a Glenda não disse nada demais, foi apenas uma fala infeliz, nada além de uma fala estúpida. Em nenhum momento ela fala séri"
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@croezinha",
+        "respostas": 4
+      },
+      {
+        "autor": "@JoséAnjos-c7s",
+        "respostas": 2
+      },
+      {
+        "autor": "@NinjaskEmpaladorDePirateiros",
+        "respostas": 1
+      },
+      {
+        "autor": "@edu9980",
+        "respostas": 1
+      },
+      {
+        "autor": "@antonioon3157",
+        "respostas": 1
+      },
+      {
+        "autor": "@YoungCarlosTupacShakur",
+        "respostas": 1
+      },
+      {
+        "autor": "@Sr.CaiojuliaBR",
+        "respostas": 1
+      },
+      {
+        "autor": "@brunotozzinn7604",
+        "respostas": 1
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@FilipeAguiarCarvalho",
+        "comentarios": 2
+      },
+      {
+        "autor": "@OrichalcosGamer",
+        "comentarios": 2
+      },
+      {
+        "autor": "@lucascorteiro",
+        "comentarios": 2
+      },
+      {
+        "autor": "@TheGios100",
+        "comentarios": 1
+      },
+      {
+        "autor": "@antonioon3157",
+        "comentarios": 1
+      },
+      {
+        "autor": "@dantredogborsa7048",
+        "comentarios": 1
+      },
+      {
+        "autor": "@Icantdigestvegetable",
+        "comentarios": 1
+      },
+      {
+        "autor": "@saooran7364",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 37,
+      "indignacao": 6,
+      "escarnio": 5,
+      "elogio": 2,
+      "tecnico": 1
+    },
+    "percentual": {
+      "neutro": 72.5,
+      "indignacao": 11.8,
+      "escarnio": 9.8,
+      "elogio": 3.9,
+      "tecnico": 2.0
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 8,
+      "likes_acumulados": 59
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 6,
+      "likes_acumulados": 22
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 1,
+    "comentarios_distintos": 1,
+    "faixas_decimais": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "02:42",
+        "segundos": 162,
+        "autor": "@FilipeAguiarCarvalho",
+        "likes": 0,
+        "texto": "2:42 Esse dedo não tá podre, Croe. Esse dedo necrosou e já tá fedendo."
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.771,
+    "h_char_mediana": 3.9,
+    "abaixo_limiar_sintetico": 2,
+    "reacao_afetiva_sem_conteudo": 0
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgzcUxQ_pCEGZEz52Bp4AaABAg",
+        "author": "@TheGios100",
+        "author_id": "UCTy4KrzLb114JA7YNLCBhqA",
+        "text": "Melhor do que enfrentar as denuncias (pesadas tá?) do Nando Moura, o MBL prefere atacar a Glenda que só tava no periodo fértil.\nMais uma vez mostrando que o botão de emergência deles é bater em mulher KKKKKKK",
+        "likes": 42,
+        "timestamp": 1790186400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzcUxQ_pCEGZEz52Bp4AaABAg.Ab6KYDx1wY3Ab6LE9i_rey",
+        "author": "@croezinha",
+        "author_id": "UCLBscKRHC2N1p6JG1RFvIng",
+        "text": "# OVULAÇÃO NÃO É CRIME\ne o futuro será guloso",
+        "likes": 17,
+        "timestamp": 1790186400,
+        "parent_id": "UgzcUxQ_pCEGZEz52Bp4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy-SlxhY2I7T5K_pu54AaABAg",
+        "author": "@molino1234",
+        "author_id": "UCV94m9TAuLPkdef2MuEIGLw",
+        "text": "Matéria séria feita por jornalistas sérios que não receberam nenhum dinheiro para falar de forma totalmente imparcial sobre um assunto super relevante",
+        "likes": 13,
+        "timestamp": 1790186400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxqtwo8jqZkAcCkckB4AaABAg.Ab6KHvm0eOqAb6KxFX48_x",
+        "author": "@croezinha",
+        "author_id": "UCLBscKRHC2N1p6JG1RFvIng",
+        "text": "eu quero saber quando que Renan vai responder sobre as acusações sobre The Phallic man. Bem conveniente jogar uma mulher pros leões e desviar do assunto.",
+        "likes": 13,
+        "timestamp": 1790186400,
+        "parent_id": "Ugxqtwo8jqZkAcCkckB4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz9qaCQiU_n7G4V7GB4AaABAg",
+        "author": "@JoséAnjos-c7s",
+        "author_id": "UCqdMco0_LfuzWC9DFZoqzqQ",
+        "text": "Do The Phallic Man eles não fala nada...\nNem pra negar os cara abre a boca sobre",
+        "likes": 12,
+        "timestamp": 1790186400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyl_eybtUEGhG_GShd4AaABAg",
+        "author": "@lucascorteiro",
+        "author_id": "UC7_KEWh91owWyBpkzdNwQDQ",
+        "text": "crimes não ocorrem\nnada acontece\nfeijoada",
+        "likes": 11,
+        "timestamp": 1790186400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzEMHuZpmlDKzy62gl4AaABAg.Ab6K6_4M1SaAb6KBFpjobN",
+        "author": "@croezinha",
+        "author_id": "UCLBscKRHC2N1p6JG1RFvIng",
+        "text": "ATÉ TU LOÇÃO",
+        "likes": 10,
+        "timestamp": 1790186400,
+        "parent_id": "UgzEMHuZpmlDKzy62gl4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzEMHuZpmlDKzy62gl4AaABAg",
+        "author": "@locaobernardi",
+        "author_id": "UCqkQlO3z2fgERfshVt0KN7A",
+        "text": "fofinha você defendendo sua irmã",
+        "likes": 9,
+        "timestamp": 1790186400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzPnOzh_vrzBH28q6V4AaABAg",
+        "author": "@victorlohan1278",
+        "author_id": "UCAn2-exrfxrB2S_Bdqe3E4g",
+        "text": "A terra não gira, ela capota. O \"namorada do Krepe\" foi devolvido 1000 vezes pior",
+        "likes": 8,
+        "timestamp": 1790185020,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxcCxa87dSqBM-Io9R4AaABAg",
+        "author": "@theratsunny",
+        "author_id": "UCRrtNzgzK1vpQBqIYZ42aIw",
+        "text": "Adoro o pulo de \"quero ver morto\" pra: Planejou assassinato, mandou blackmail, ameaçou a vó e ainda por cima pisou na pata do cachorro e não pediu desculpas.",
+        "likes": 7,
+        "timestamp": 1790186400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzzeoL4e23RxSM61PJ4AaABAg",
+        "author": "@EspiritoRevolucionário",
+        "author_id": "UC_WAEJ-Ov4tupSKzZbhk0hA",
+        "text": "Eu fico MUITO mais mal impressionada ainda com os virjolas do (o)missão / mbl. Apenas os HOMENS podem falar qualquer atrocidade, se uma mulher que eles aceitam no movimento para FINGIR que não odeiam todas as mulheres fala alguma asneira eles buscam uma forma de investigar e se possível condenar por algum crime.",
+        "likes": 6,
+        "timestamp": 1790186400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyR3ur7XVZNPkTObDV4AaABAg",
+        "author": "@Rafa2233.",
+        "author_id": "UCL2sfjJx7Z3NL5j4e8KqXJw",
+        "text": "Aquela amiga que gosta de bandido",
+        "likes": 5,
+        "timestamp": 1790185800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyczs8UP1KUctMy3vV4AaABAg",
+        "author": "@lancelotiger",
+        "author_id": "UCqfMG0htKOMmjKVTVvhbTpg",
+        "text": "Passei a semana toda esperando o seu react com os audios da espectro cinza",
+        "likes": 4,
+        "timestamp": 1790186400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxqtwo8jqZkAcCkckB4AaABAg",
+        "author": "@brunotozzinn7604",
+        "author_id": "UCD3-xJVkjy8wvD2iIo4fx7w",
+        "text": "kkk ta passando pano pra Glenda? Gente estranha do krl",
+        "likes": 4,
+        "timestamp": 1790186400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgynlsGskURLrT3efWJ4AaABAg",
+        "author": "@Sr.CaiojuliaBR",
+        "author_id": "UCa6mhueTnsR-GN9VOvSXKQw",
+        "text": "Audio vazado do MBL é mais engraçado na vez 99",
+        "likes": 3,
+        "timestamp": 1790186400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxqtwo8jqZkAcCkckB4AaABAg.Ab6KHvm0eOqAb6MQrReCV6",
+        "author": "@brunotozzinn7604",
+        "author_id": "UCD3-xJVkjy8wvD2iIo4fx7w",
+        "text": " @croezinha  quero que o renan e essa galera se foda. Mas vocês passando pano pra uma louca, dizendo inclusive que abusou do Renan, mostram o tipo de pessoas que vocês são e a hipocrisia do que dizem defender.",
+        "likes": 3,
+        "timestamp": 1790186400,
+        "parent_id": "Ugxqtwo8jqZkAcCkckB4AaABAg.Ab6KHvm0eOqAb6KxFX48_x",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxqtwo8jqZkAcCkckB4AaABAg.Ab6KHvm0eOqAb6MsNnX5YJ",
+        "author": "@deivysonneves1",
+        "author_id": "UC6kMBwezBrWDIrgNLeqMEug",
+        "text": "​ @brunotozzinn7604 ain bbxinho tá babinho pq falaram mal do pesidentixinho dele oin oin oin 😂😂😂😂😂😂😂😂😂😂",
+        "likes": 3,
+        "timestamp": 1790184960,
+        "parent_id": "Ugxqtwo8jqZkAcCkckB4AaABAg.Ab6KHvm0eOqAb6MQrReCV6",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxqtwo8jqZkAcCkckB4AaABAg.Ab6KHvm0eOqAb6KtFhfHDQ",
+        "author": "@JoséAnjos-c7s",
+        "author_id": "UCqdMco0_LfuzWC9DFZoqzqQ",
+        "text": "Meu ovo!",
+        "likes": 3,
+        "timestamp": 1790186400,
+        "parent_id": "Ugxqtwo8jqZkAcCkckB4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwnL_zqJ-JnTp71__R4AaABAg",
+        "author": "@tiagotavares1152",
+        "author_id": "UCT-u16P6V9DW44aHoa168yA",
+        "text": "Um espectro (molhado) ronda o MBL...",
+        "likes": 3,
+        "timestamp": 1790186400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwifaNGZibU5PZil-x4AaABAg",
+        "author": "@rafx_t",
+        "author_id": "UCXE4YzoBP3uFgWW2i2a8OJQ",
+        "text": "Você ouviu TODOS os áudios públicos? Com o professor de inglês, etc?! Só pelo metrópoles eu achei exagero, mas ouvindo tudo naquele doc q o mamaefalei lançou, era um potencial perigo mesmo ein. Eu certamente teria uma medida protetiva, ela se justificava nos áudios caso algo do tipo acontecesse. É assustador. Agora, evidentemente que não muda em nada as denúncias contra o MBL. São dois assuntos que não precisam ser excludentes.",
+        "likes": 2,
+        "timestamp": 1790187300,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw1SEaysnlI2hsBCAJ4AaABAg",
+        "author": "@portaldiogoalvino",
+        "author_id": "UCOGs4R94WvhOlV_gpckkW8A",
+        "text": "A Glenda é mau-caráter, entretanto, a Glenda não disse nada demais, foi apenas uma fala infeliz, nada além de uma fala estúpida. Em nenhum momento ela fala sério. Claramente ela não fala sério sobre a morte do cara.",
+        "likes": 2,
+        "timestamp": 1790186040,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw1SEaysnlI2hsBCAJ4AaABAg.Ab6OxbLcoi8Ab6Q-ZZ5Ia9",
+        "author": "@edu9980",
+        "author_id": "UCFjsggRssIILyuVQunkADQg",
+        "text": "Mano, eu não gosto do MBL, inclusive nesse caso The Phallic eu realmente acho(até porque é o que tudo indica) que tem alguma coisa ali. Mas ela falou bem mais de uma ou duas vezes de querer pelo menos fazer algum tipo mal com o cara, de imputar mentiras, difamar ele, e destruir a vida dele. É sério que não tem nada demais nisso? Não gosto de divisão de gênero, mas se fosse um cara e tivesse esse tipo de coisa vazada, vamos colocar alguém público também, que não levantasse suspeita, será que daria pra afirmar com clareza que ele não estaria falando sério? Ou ele seria um monstro antes mesmo de qualquer coisa?",
+        "likes": 2,
+        "timestamp": 1790186580,
+        "parent_id": "Ugw1SEaysnlI2hsBCAJ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxs7EfJqoSwYJchBxV4AaABAg",
+        "author": "@edu9980",
+        "author_id": "UCFjsggRssIILyuVQunkADQg",
+        "text": "Concordo que desviaram o assunto sobre o caso mais emblemático que é o do nosso The Phallic lá. Porém é incomum sim, uma pessoa falar DIVERSAS vezes de tirar vida ou tentar machucar alguém, pelo menos eu acho né? Nunca se sabe o que se passa na cabeça dos outros. Ele poderia ter segurança da CIA, Polícia federal que seja, ainda assim deveria ser algo grave. Nos áudios dá pra ver claramente alguém fora de si, toda hora falando coisas sem nexo, e dizendo planejar crimes contra o cara, e até fazendo as contas em caso de ser pega e condenada. Do mesmo jeito que você e eu, achamos absurdo o Mamãefalei insinuar que um trabalhador da comunidade fosse eliminado em vídeo, por mais que ninguém tenha ido lá e feito nada ou mesmo nos áudios dá Ucrânia e levamos isso a sério. Alguém falar as coisas que ela falou deveria ser algo pra no mínimo não ser tratado como piada também. Queria não ser taxado por achar estranho alguém falar que queria matar alguém repetidas vezes porque foi rejeitada ou sabe lá Deus o quê, mas acho que não vai rolar por aqui não KK",
+        "likes": 2,
+        "timestamp": 1790185080,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxqtwo8jqZkAcCkckB4AaABAg.Ab6KHvm0eOqAb6L4yDeczS",
+        "author": "@JoséAnjos-c7s",
+        "author_id": "UCqdMco0_LfuzWC9DFZoqzqQ",
+        "text": "​ @croezinha hablou! Bença!🥺",
+        "likes": 2,
+        "timestamp": 1790186400,
+        "parent_id": "Ugxqtwo8jqZkAcCkckB4AaABAg.Ab6KHvm0eOqAb6KxFX48_x",
+        "is_reply": true
+      },
+      {
+        "id": "UgyspaNatR95IN5Ggex4AaABAg",
+        "author": "@MatLuz",
+        "author_id": "UCUUpsPju0LqEp0WKeIoRnQw",
+        "text": "Boa tarde Crooo, café? 🐓☕",
+        "likes": 1,
+        "timestamp": 1790187600,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgyI6JkdS6geZA3xed54AaABAg",
+        "author": "@FilipeAguiarCarvalho",
+        "author_id": "UCNTjLObOxYmwgN3vFFQO1LQ",
+        "text": "2:42 Esse dedo não tá podre, Croe. Esse dedo necrosou e já tá fedendo.",
+        "likes": 0,
+        "timestamp": 1790187060,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgzcUxQ_pCEGZEz52Bp4AaABAg.Ab6KYDx1wY3Ab6RqzOd4Zp",
+        "author": "@NinjaskEmpaladorDePirateiros",
+        "author_id": "UCgVsCtJ_fyXEfgP4RuG-1Yg",
+        "text": "Mas ele já foi respondido e refutado à exaustão. Na mesma hora em que ele estava fazendo mais ilações criminosas, o Arthur e o Renato estavam no Vilela e falaram duas vezes no podcast sobre isso. Só cai nessas manipulações do Nando quem quer. E a Glenda chegou até a planejar a morte do Renan, tudo tá documentado no exposed no canal do Arthur",
+        "likes": 0,
+        "timestamp": 1790187540,
+        "parent_id": "UgzcUxQ_pCEGZEz52Bp4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzeRyPZKKKUVJaIGIV4AaABAg",
+        "author": "@antonioon3157",
+        "author_id": "UCCOfNzPGUElChQdlGR2SzMw",
+        "text": "\"conversou durante meses sobre a possibilidade de assassinar\"\nQuerer a pessoa morta e pensar em tirar a vida dessa pessoa são coisas diferentes.\nA Glenda tem que avaliar processar o metrópole",
+        "likes": 0,
+        "timestamp": 1790188286,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxY8CIiqRfHQyXCsoF4AaABAg",
+        "author": "@dantredogborsa7048",
+        "author_id": "UC_Lshl12dC0P5uLVHqHiJSQ",
+        "text": "Passar pano pra Glenda depois do vídeo de ontem é meio tenso hein",
+        "likes": 0,
+        "timestamp": 1790188260,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzN1nDNDOVxZKPiAXF4AaABAg",
+        "author": "@Icantdigestvegetable",
+        "author_id": "UC5xbDOXh3bQZHWLbZqJ8_yw",
+        "text": "Quero ler o documento de conquista embasado em Maquiavel que ela escreveu rsrsrsrs",
+        "likes": 0,
+        "timestamp": 1790188140,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgweDa3GOJCuLXQo6WF4AaABAg",
+        "author": "@saooran7364",
+        "author_id": "UC1Ebh_3Ox58L6oxWxBskG4w",
+        "text": "O futuro é passional",
+        "likes": 0,
+        "timestamp": 1790187900,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxPioLbaihELL6YkDh4AaABAg",
+        "author": "@mourafilho7402",
+        "author_id": "UCC_ZyWoxjIcIJMwBjIrOv8Q",
+        "text": "Quais são as denúncias do Nando Moura?",
+        "likes": 0,
+        "timestamp": 1790187900,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz6sd1eQrhFNwh71_54AaABAg",
+        "author": "@FilipeAguiarCarvalho",
+        "author_id": "UCNTjLObOxYmwgN3vFFQO1LQ",
+        "text": "Se a Glenda fosse de esquerda, não teria buscado inspiração em Maquiavel: Teria comprado o curso do Sassá e teria conquistado o cremoso.",
+        "likes": 0,
+        "timestamp": 1790187540,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy8ZkR1D8v2zz98a4t4AaABAg",
+        "author": "@Guga7CB",
+        "author_id": "UCvVC-GHZP99KWuXaw-Hcctg",
+        "text": "Não tem como saber quais eram as reais intenções dela, e simplesmente falar que nada é sério é fácil demais. Seguindo essa lógica não importa quais áudios vazem, basta agora todo mundo falar que era só brincadeira, pronto, agora todo mundo pode enviar qualquer tipo de áudio\n\n\"Estou disposta a mentir\", aqui no mínimo a máscara de honestidade intelectual dela caiu\n\nE pra quem gosta de bancar a inteligente, ela foi bastante idiota falando essas coisas. A inteligência dela aparentemente é inversamente proporcional à raiva que ela sente\n\nNo mais: que negócio esquisito vestir as roupas do cara, fazer corte de cabelo similar a ele, fazer jogos emocionais pra tratar a pessoa bem em um dia e no outro tratar mal pra causar confusão na pessoa, ficar colando fisicamente na pessoa mesmo depois da pessoa falar que não quer vc. Se tudo isso for verdade, que mulher esquisita \n\nA sorte é que ela é mulher, mesmo quando uma mulher é esquisita não falta homem querendo transar com ela\n\n\nTodo esse ódio simplesmente pq não conseguiu cavalgar no cara? Pq mesmo que ela diga que ela era ridicularizada por outras pessoas lá dentro, certamente ela suportaria tudo e ainda estaria no MBL se o Renan tivesse correspondido aos desejos sexuais dela, o ponto chave de virada foi o fora que ela tomou\n\nDito isso: o Ranan, o MBL e os militantes, são lixo, assim como os outros políticos, partidos e eleitores",
+        "likes": 0,
+        "timestamp": 1790187480,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwei6BwGrd-tjWGarh4AaABAg",
+        "author": "@Karl_NTC",
+        "author_id": "UCwwXNs5MnDcY3Vz3gRA3O1A",
+        "text": "mundinho Glenda varotto ❤",
+        "likes": 0,
+        "timestamp": 1790187480,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyI6JkdS6geZA3xed54AaABAg",
+        "author": "@FilipeAguiarCarvalho",
+        "author_id": "UCNTjLObOxYmwgN3vFFQO1LQ",
+        "text": "2:42 Esse dedo não tá podre, Croe. Esse dedo necrosou e já tá fedendo.",
+        "likes": 0,
+        "timestamp": 1790187060,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxCp50o_XQfId-RHzp4AaABAg",
+        "author": "@Lucas4-lass",
+        "author_id": "UCo8icNx0aH_Sq7rvPUswPyw",
+        "text": "Bahhhhh",
+        "likes": 0,
+        "timestamp": 1790186580,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx2VORzFelKEY2H8sB4AaABAg",
+        "author": "@artgamerbr",
+        "author_id": "UCwDinBzFfQxwt2NK6F9DkIA",
+        "text": "Eu sou de Carazinho/RS....Mas não conheço a Glenda. A cidade não é tão pequena quanto voces pensam...",
+        "likes": 0,
+        "timestamp": 1790186280,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "Ugxqtwo8jqZkAcCkckB4AaABAg.Ab6KHvm0eOqAb6PH_s0X_1",
+        "author": "@duzuba",
+        "author_id": "UCbHBwg-Dcp04cfflVEIXHYw",
+        "text": " @brunotozzinn7604  noticia crime urgente: audio comprometedor é mandado em whatsapp :face-blue-wide-eyes:",
+        "likes": 0,
+        "timestamp": 1790186220,
+        "parent_id": "Ugxqtwo8jqZkAcCkckB4AaABAg.Ab6KHvm0eOqAb6MQrReCV6",
+        "is_reply": true
+      },
+      {
+        "id": "UgzEMHuZpmlDKzy62gl4AaABAg.Ab6K6_4M1SaAb6SmCPxboK",
+        "author": "@locaobernardi",
+        "author_id": "UCqkQlO3z2fgERfshVt0KN7A",
+        "text": "​ @croezinha cê acredita nisso?",
+        "likes": 0,
+        "timestamp": 1790188020,
+        "parent_id": "UgzEMHuZpmlDKzy62gl4AaABAg.Ab6K6_4M1SaAb6KBFpjobN",
+        "is_reply": true
+      },
+      {
+        "id": "UgzbTGEhDZ_NjYTH-q14AaABAg",
+        "author": "@vitor2985",
+        "author_id": "UCv7f5y-t-Eb_fF9ewmzZVvA",
+        "text": "Boa tarde, croe",
+        "likes": 0,
+        "timestamp": 1790186400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyspaNatR95IN5Ggex4AaABAg",
+        "author": "@MatLuz",
+        "author_id": "UCUUpsPju0LqEp0WKeIoRnQw",
+        "text": "Boa tarde Crooo, café? 🐓☕",
+        "likes": 1,
+        "timestamp": 1790187600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzF2uMjY4emBcNMLBp4AaABAg",
+        "author": "@Cortedaesquerda",
+        "author_id": "UCGRyMsOiRZ52pMl3a8Q0Elg",
+        "text": "Mais uma vez o áudio sendo o maior inimigo do MBL",
+        "likes": 1,
+        "timestamp": 1790185320,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxQF3_X0OLozf1g7QB4AaABAg",
+        "author": "@patognomonico14",
+        "author_id": "UCruvt1fJTz0cABdWACEKDgA",
+        "text": "Mãe, tô na globo/corte!",
+        "likes": 1,
+        "timestamp": 1790186400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyczs8UP1KUctMy3vV4AaABAg.Ab6LXGMUihjAb6M6Snq4WQ",
+        "author": "@croezinha",
+        "author_id": "UCLBscKRHC2N1p6JG1RFvIng",
+        "text": "tá nas mõess",
+        "likes": 1,
+        "timestamp": 1790186400,
+        "parent_id": "Ugyczs8UP1KUctMy3vV4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzWmoUZ1FIsAYPWO9d4AaABAg",
+        "author": "@lucascorteiro",
+        "author_id": "UC7_KEWh91owWyBpkzdNwQDQ",
+        "text": "a maior não-defensora da esbegtro cinza",
+        "likes": 1,
+        "timestamp": 1790186400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwifaNGZibU5PZil-x4AaABAg",
+        "author": "@rafx_t",
+        "author_id": "UCXE4YzoBP3uFgWW2i2a8OJQ",
+        "text": "Você ouviu TODOS os áudios públicos? Com o professor de inglês, etc?! Só pelo metrópoles eu achei exagero, mas ouvindo tudo naquele doc q o mamaefalei lançou, era um potencial perigo mesmo ein. Eu certamente teria uma medida protetiva, ela se justificava nos áudios caso algo do tipo acontecesse. É assustador. Agora, evidentemente que não muda em nada as denúncias contra o MBL. São dois assuntos que não precisam ser excludentes.",
+        "likes": 2,
+        "timestamp": 1790187300,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw1SEaysnlI2hsBCAJ4AaABAg",
+        "author": "@portaldiogoalvino",
+        "author_id": "UCOGs4R94WvhOlV_gpckkW8A",
+        "text": "A Glenda é mau-caráter, entretanto, a Glenda não disse nada demais, foi apenas uma fala infeliz, nada além de uma fala estúpida. Em nenhum momento ela fala sério. Claramente ela não fala sério sobre a morte do cara.",
+        "likes": 2,
+        "timestamp": 1790186040,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw1SEaysnlI2hsBCAJ4AaABAg.Ab6OxbLcoi8Ab6Q-ZZ5Ia9",
+        "author": "@edu9980",
+        "author_id": "UCFjsggRssIILyuVQunkADQg",
+        "text": "Mano, eu não gosto do MBL, inclusive nesse caso The Phallic eu realmente acho(até porque é o que tudo indica) que tem alguma coisa ali. Mas ela falou bem mais de uma ou duas vezes de querer pelo menos fazer algum tipo mal com o cara, de imputar mentiras, difamar ele, e destruir a vida dele. É sério que não tem nada demais nisso? Não gosto de divisão de gênero, mas se fosse um cara e tivesse esse tipo de coisa vazada, vamos colocar alguém público também, que não levantasse suspeita, será que daria pra afirmar com clareza que ele não estaria falando sério? Ou ele seria um monstro antes mesmo de qualquer coisa?",
+        "likes": 2,
+        "timestamp": 1790186580,
+        "parent_id": "Ugw1SEaysnlI2hsBCAJ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxs7EfJqoSwYJchBxV4AaABAg",
+        "author": "@edu9980",
+        "author_id": "UCFjsggRssIILyuVQunkADQg",
+        "text": "Concordo que desviaram o assunto sobre o caso mais emblemático que é o do nosso The Phallic lá. Porém é incomum sim, uma pessoa falar DIVERSAS vezes de tirar vida ou tentar machucar alguém, pelo menos eu acho né? Nunca se sabe o que se passa na cabeça dos outros. Ele poderia ter segurança da CIA, Polícia federal que seja, ainda assim deveria ser algo grave. Nos áudios dá pra ver claramente alguém fora de si, toda hora falando coisas sem nexo, e dizendo planejar crimes contra o cara, e até fazendo as contas em caso de ser pega e condenada. Do mesmo jeito que você e eu, achamos absurdo o Mamãefalei insinuar que um trabalhador da comunidade fosse eliminado em vídeo, por mais que ninguém tenha ido lá e feito nada ou mesmo nos áudios dá Ucrânia e levamos isso a sério. Alguém falar as coisas que ela falou deveria ser algo pra no mínimo não ser tratado como piada também. Queria não ser taxado por achar estranho alguém falar que queria matar alguém repetidas vezes porque foi rejeitada ou sabe lá Deus o quê, mas acho que não vai rolar por aqui não KK",
+        "likes": 2,
+        "timestamp": 1790185080,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@YoungCarlosTupacShakur",
+        "likes": 0,
+        "h_char": 0.54,
+        "chars": 11,
+        "emoji_puro": false,
+        "texto": "Kkkkkkkk 😂😂"
+      },
+      {
+        "autor": "@Lucas4-lass",
+        "likes": 0,
+        "h_char": 1.15,
+        "chars": 7,
+        "emoji_puro": false,
+        "texto": "Bahhhhh"
+      },
+      {
+        "autor": "@JoséAnjos-c7s",
+        "likes": 3,
+        "h_char": 2.52,
+        "chars": 8,
+        "emoji_puro": false,
+        "texto": "Meu ovo!"
+      },
+      {
+        "autor": "@antonioon3157",
+        "likes": 0,
+        "h_char": 2.75,
+        "chars": 21,
+        "emoji_puro": false,
+        "texto": "😂😂😂😂😂😂😂😂😂😂😂\nAh, velho"
+      },
+      {
+        "autor": "@croezinha",
+        "likes": 1,
+        "h_char": 2.85,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "tá nas mõess"
+      },
+      {
+        "autor": "@croezinha",
+        "likes": 10,
+        "h_char": 2.92,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "ATÉ TU LOÇÃO"
+      },
+      {
+        "autor": "@OrichalcosGamer",
+        "likes": 0,
+        "h_char": 3.0,
+        "chars": 18,
+        "emoji_puro": false,
+        "texto": "nossa d+ adoreiiii"
+      },
+      {
+        "autor": "@vitor2985",
+        "likes": 0,
+        "h_char": 3.09,
+        "chars": 15,
+        "emoji_puro": false,
+        "texto": "Boa tarde, croe"
+      },
+      {
+        "autor": "@MatLuz",
+        "likes": 1,
+        "h_char": 3.47,
+        "chars": 25,
+        "emoji_puro": false,
+        "texto": "Boa tarde Crooo, café? 🐓☕"
+      },
+      {
+        "autor": "@lucascorteiro",
+        "likes": 11,
+        "h_char": 3.55,
+        "chars": 41,
+        "emoji_puro": false,
+        "texto": "crimes não ocorrem\nnada acontece\nfeijoada"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@j.franco1514",
+        "likes": 0,
+        "h_char": 4.56,
+        "chars": 1606,
+        "emoji_puro": false,
+        "texto": "Essa extrema direita me faz ter que ficar do lado de uma esquizo de centro direita que fala uma pá de bosta aaaaaaaaa. A Glenda é um disserviço, nem feminista a quenga é, o que ela mais faz em debate é defender homem e até soltar célebre frases como \"3stupr4d0r não tem intenção de ferir a sua vítima\" e tentar explicar 3stupr0 como um fenômeno meramente biologico porque \"ela é racional ao contrario desses feminista passionais que apelam pro emocional\".\nDai sai esse audio, que, por ser contra o fodido do Renan Santos de fato é uma besteira, o cara tem poder pra fazer ela sumir do mapa, é tipo uma onça falar que esta sendo ameaçada de morte por um gato domestico. PORÉM é um audio que tirado do contexto, e inserido nessa narrativa de \"olhem, feministas (COISA QUE ELA NÃO É) inventam falsas acusações quando um homem não corresponde ela\". \nE devo dizer que é infantil sim  arquitetar vingancinha por mais que nesse contexto sejam poderes desiguais. Eu até já me \"vinguei\" de ex que cometeu crime contra mim (ele só cometeu umas 4 infrações na maria da penha), mas que judicialmente era tarde pra provar algo ou era irrisório ao menos pra época (hoje acho que levariam mais a sério o fato dele ter namorado mina de 17 anos e ter senhas dela, ser controlador, etc) . Mas jamais usei de mentiras, apenas expus quem ele era mermo, ainda mais quando  começou a surgir reclamação de mulheres sobre ele. Quando a Glenda fala sobre inventar acusações de nazism0... Mona... Tem coisas reais pra falar sobre o Renan e se pá ele ser n4z1 nem é invenção não kkkkk. Tonha do c#r@lho (a Glenda, você é um anjo Crô)"
+      },
+      {
+        "autor": "@TheGios100",
+        "likes": 42,
+        "h_char": 4.5,
+        "chars": 208,
+        "emoji_puro": false,
+        "texto": "Melhor do que enfrentar as denuncias (pesadas tá?) do Nando Moura, o MBL prefere atacar a Glenda que só tava no periodo fértil.\nMais uma vez mostrando que o botão de emergência deles é bater em mulher KKKKKKK"
+      },
+      {
+        "autor": "@rafx_t",
+        "likes": 2,
+        "h_char": 4.49,
+        "chars": 431,
+        "emoji_puro": false,
+        "texto": "Você ouviu TODOS os áudios públicos? Com o professor de inglês, etc?! Só pelo metrópoles eu achei exagero, mas ouvindo tudo naquele doc q o mamaefalei lançou, era um potencial perigo mesmo ein. Eu certamente teria uma medida protetiva, ela se justificava nos áudios caso algo do tipo acontecesse. É assustador. Agora, evidentemente que não muda em nada as denúncias contra o MBL. São dois assuntos que não precisam ser excludentes."
+      },
+      {
+        "autor": "@EspiritoRevolucionário",
+        "likes": 6,
+        "h_char": 4.48,
+        "chars": 313,
+        "emoji_puro": false,
+        "texto": "Eu fico MUITO mais mal impressionada ainda com os virjolas do (o)missão / mbl. Apenas os HOMENS podem falar qualquer atrocidade, se uma mulher que eles aceitam no movimento para FINGIR que não odeiam todas as mulheres fala alguma asneira eles buscam uma forma de investigar e se possível condenar por algum crime."
+      },
+      {
+        "autor": "@edu9980",
+        "likes": 2,
+        "h_char": 4.46,
+        "chars": 1057,
+        "emoji_puro": false,
+        "texto": "Concordo que desviaram o assunto sobre o caso mais emblemático que é o do nosso The Phallic lá. Porém é incomum sim, uma pessoa falar DIVERSAS vezes de tirar vida ou tentar machucar alguém, pelo menos eu acho né? Nunca se sabe o que se passa na cabeça dos outros. Ele poderia ter segurança da CIA, Polícia federal que seja, ainda assim deveria ser algo grave. Nos áudios dá pra ver claramente alguém fora de si, toda hora falando coisas sem nexo, e dizendo planejar crimes contra o cara, e até fazendo as contas em caso de ser pega e condenada. Do mesmo jeito que você e eu, achamos absurdo o Mamãefalei insinuar que um trabalhador da comunidade fosse eliminado em vídeo, por mais que ninguém tenha ido lá e feito nada ou mesmo nos áudios dá Ucrânia e levamos isso a sério. Alguém falar as coisas que ela falou deveria ser algo pra no mínimo não ser tratado como piada também. Queria não ser taxado por achar estranho alguém falar que queria matar alguém repetidas vezes porque foi rejeitada ou sabe lá Deus o quê, mas acho que não vai rolar por aqui não KK"
+      },
+      {
+        "autor": "@croezinha",
+        "likes": 17,
+        "h_char": 4.46,
+        "chars": 45,
+        "emoji_puro": false,
+        "texto": "# OVULAÇÃO NÃO É CRIME\ne o futuro será guloso"
+      },
+      {
+        "autor": "@duzuba",
+        "likes": 0,
+        "h_char": 4.45,
+        "chars": 106,
+        "emoji_puro": false,
+        "texto": " @brunotozzinn7604  noticia crime urgente: audio comprometedor é mandado em whatsapp :face-blue-wide-eyes:"
+      },
+      {
+        "autor": "@NinjaskEmpaladorDePirateiros",
+        "likes": 0,
+        "h_char": 4.41,
+        "chars": 343,
+        "emoji_puro": false,
+        "texto": "Mas ele já foi respondido e refutado à exaustão. Na mesma hora em que ele estava fazendo mais ilações criminosas, o Arthur e o Renato estavam no Vilela e falaram duas vezes no podcast sobre isso. Só cai nessas manipulações do Nando quem quer. E a Glenda chegou até a planejar a morte do Renan, tudo tá documentado no exposed no canal do Arthur"
+      },
+      {
+        "autor": "@artgamerbr",
+        "likes": 0,
+        "h_char": 4.38,
+        "chars": 101,
+        "emoji_puro": false,
+        "texto": "Eu sou de Carazinho/RS....Mas não conheço a Glenda. A cidade não é tão pequena quanto voces pensam..."
+      },
+      {
+        "autor": "@edu9980",
+        "likes": 2,
+        "h_char": 4.35,
+        "chars": 615,
+        "emoji_puro": false,
+        "texto": "Mano, eu não gosto do MBL, inclusive nesse caso The Phallic eu realmente acho(até porque é o que tudo indica) que tem alguma coisa ali. Mas ela falou bem mais de uma ou duas vezes de querer pelo menos fazer algum tipo mal com o cara, de imputar mentiras, difamar ele, e destruir a vida dele. É sério que não tem nada demais nisso? Não gosto de divisão de gênero, mas se fosse um cara e tivesse esse tipo de coisa vazada, vamos colocar alguém público também, que não levantasse suspeita, será que daria pra afirmar com clareza que ele não estaria falando sério? Ou ele seria um monstro antes mesmo de qualquer coisa?"
+      }
+    ]
+  }
+}

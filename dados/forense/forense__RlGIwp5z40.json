@@ -1,0 +1,172 @@
+{
+  "total_messages": 70,
+  "video_id": "_RlGIwp5z40",
+  "telemetria": {
+    "total_com_timestamp": 70,
+    "total_sem_timestamp": 0,
+    "granularidade": {
+      "mensagens_com_timestamp": 70,
+      "resolucao_mediana_seg": 86400,
+      "pct_alinhado_a_hora": 0.0,
+      "pct_alinhado_a_dia": 0.0,
+      "buckets_distintos": 7,
+      "bucket_seg": 86400,
+      "cadencia_valida": false,
+      "motivo": "resolução temporal de 86400s → janelas de 24 h; cadência por minuto é inexistente"
+    },
+    "cadencia_valida": false,
+    "bucket_seg": 86400,
+    "picos_anomalos": [],
+    "distribuicao_horaria": [
+      {
+        "janela": "2026-11-01",
+        "unidade": "dia",
+        "mensagens": 18,
+        "pct": 25.71
+      },
+      {
+        "janela": "2026-11-03",
+        "unidade": "dia",
+        "mensagens": 12,
+        "pct": 17.14
+      },
+      {
+        "janela": "2026-11-04",
+        "unidade": "dia",
+        "mensagens": 12,
+        "pct": 17.14
+      },
+      {
+        "janela": "2026-10-31",
+        "unidade": "dia",
+        "mensagens": 12,
+        "pct": 17.14
+      },
+      {
+        "janela": "2026-11-05",
+        "unidade": "dia",
+        "mensagens": 11,
+        "pct": 15.71
+      },
+      {
+        "janela": "2026-11-02",
+        "unidade": "dia",
+        "mensagens": 4,
+        "pct": 5.71
+      },
+      {
+        "janela": "2026-10-27",
+        "unidade": "dia",
+        "mensagens": 1,
+        "pct": 1.43
+      }
+    ],
+    "periodo": {
+      "inicio": "2026-10-28 14:18:48",
+      "fim": "2026-11-06 00:48:48",
+      "duracao_minutos": 12150
+    },
+    "aviso": "resolução temporal de 86400s → janelas de 24 h; cadência por minuto é inexistente",
+    "mensagens_fora_do_zscore": 0
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.848,
+      "media_shannon_palavra": 3.23,
+      "media_herdans_c": 0.954,
+      "sinteticos_estimados": 3,
+      "organicos_estimados": 61
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 68,
+    "textos_unicos": 68,
+    "pares_jaccard_confirmados": 0,
+    "grupos_near_dup": 0,
+    "total_scripts_confirmados": 0,
+    "total_scripts_suspeitos": 0,
+    "total_ruido_filtrado": 0,
+    "total_exact_scripts": 0,
+    "scripts_coordenados_multi_autor": [],
+    "scripts_suspeitos": [],
+    "ruido_filtrado": [],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 39,
+    "autores_msg_unica": 29,
+    "total_perfis_suspeitos": 0,
+    "total_top_spammers": 2,
+    "total_contas_cadastradas": 0,
+    "top_spammers": [
+      {
+        "autor": "@daciolls",
+        "total_msgs": 10,
+        "entropia_char_media": 4.365,
+        "entropia_palavra_media": 4.664,
+        "ttr_global": 0.599,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@lucasdoliveira4463",
+        "total_msgs": 9,
+        "entropia_char_media": 3.799,
+        "entropia_palavra_media": 3.05,
+        "ttr_global": 0.731,
+        "single_topic_ratio": 0.111,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      }
+    ],
+    "perfis_suspeitos": [],
+    "contas_cadastradas_detectadas": []
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 3.848,
+      "media_shannon_palavra": 3.23,
+      "media_herdans_c": 0.954,
+      "sinteticos_estimados": 3,
+      "organicos_estimados": 61
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [],
+    "total_ttps_detectados": 0
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [
+      {
+        "id": "E5",
+        "descricao": "3 mensagens com entropia char < 2.2 bits (4.4% do corpus)",
+        "H1": "I",
+        "H2": "I",
+        "H3": "C"
+      }
+    ],
+    "inconsistencias": {
+      "H1": 1,
+      "H2": 1,
+      "H3": 0
+    },
+    "hipotese_vencedora": "H3: Operação de Influência Coordenada (CIB / Astroturfing)",
+    "confianca_pct": 73
+  }
+}

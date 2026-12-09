@@ -1,0 +1,1493 @@
+{
+  "video_id": "Hv2TY27C-H0",
+  "gerado_em": "2026-11-09 03:34:13 BRT",
+  "total_comentarios": 1000,
+  "autores_unicos": 835,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 1000,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@alexpatek8268",
+        "comentarios": 20
+      },
+      {
+        "autor": "@NandoMouraOficial",
+        "comentarios": 18
+      },
+      {
+        "autor": "@luisrodresso8070",
+        "comentarios": 14
+      },
+      {
+        "autor": "@Lomuri2003",
+        "comentarios": 7
+      },
+      {
+        "autor": "@Handersonvidal",
+        "comentarios": 7
+      },
+      {
+        "autor": "@hipocritabr7640",
+        "comentarios": 6
+      },
+      {
+        "autor": "@DanniloSouza",
+        "comentarios": 4
+      },
+      {
+        "autor": "@acervodavida",
+        "comentarios": 4
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 638,
+      "escarnio": 227,
+      "elogio": 90,
+      "tecnico": 30,
+      "indignacao": 15
+    },
+    "percentual": {
+      "neutro": 63.8,
+      "escarnio": 22.7,
+      "elogio": 9.0,
+      "tecnico": 3.0,
+      "indignacao": 1.5
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 144,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 60,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 9,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 6,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Carlos Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "STF",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Urna eletrônica",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Kássio Nunes Marques",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 67,
+    "comentarios_distintos": 54,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "00:00",
+        "segundos": 0,
+        "autor": "@gov.joshdoria1812",
+        "likes": 0,
+        "texto": "00:00 agora a cobra vai é fumar!"
+      },
+      {
+        "minuto": "01:30",
+        "segundos": 90,
+        "autor": "@porfiriodev",
+        "likes": 0,
+        "texto": "1:30 Nando graças aquele vídeo sério, eu tomei coragem e comecei a estudar alemão! Obg"
+      },
+      {
+        "minuto": "01:33",
+        "segundos": 93,
+        "autor": "@gaucho804",
+        "likes": 0,
+        "texto": "1:33 lógico q vídeo de propaganda de escola de inglês vai ter menos view..."
+      },
+      {
+        "minuto": "01:40",
+        "segundos": 100,
+        "autor": "@vlademiralmeida4405",
+        "likes": 0,
+        "texto": "@JohnNightingale 1:40"
+      },
+      {
+        "minuto": "01:46",
+        "segundos": 106,
+        "autor": "@Ujinro",
+        "likes": 0,
+        "texto": "1:46 essa que é a tal aplicação de gás Ozônio pra curar Covid? 🤔"
+      },
+      {
+        "minuto": "02:00",
+        "segundos": 120,
+        "autor": "@caiosoares8221",
+        "likes": 0,
+        "texto": "2:00 Isso não é perfume não em Nando. kkkkkk"
+      },
+      {
+        "minuto": "02:05",
+        "segundos": 125,
+        "autor": "@joaomendes147",
+        "likes": 0,
+        "texto": "2:05"
+      },
+      {
+        "minuto": "03:00",
+        "segundos": 180,
+        "autor": "@jhonathangomesdeoliveira4713",
+        "likes": 0,
+        "texto": "O vídeo começa 3:00"
+      },
+      {
+        "minuto": "03:08",
+        "segundos": 188,
+        "autor": "@samukabm",
+        "likes": 0,
+        "texto": "Nando em 3:08 quando aparecem as rotas tem duas bandeiras da França, o correto não seria uma da França e outra da Itália? Já que teus cursos também ensinam italiano. Abraços."
+      },
+      {
+        "minuto": "03:43",
+        "segundos": 223,
+        "autor": "@Lomuri2003",
+        "likes": 0,
+        "texto": "3:43 um dá view pro outro, todos saem ganhando kkk"
+      },
+      {
+        "minuto": "04:24",
+        "segundos": 264,
+        "autor": "@derselox7382",
+        "likes": 0,
+        "texto": "Momentos interessantes\n10:55\n4:24\n17:00"
+      },
+      {
+        "minuto": "04:27",
+        "segundos": 267,
+        "autor": "@Rick-bu9dr",
+        "likes": 0,
+        "texto": "4:27 kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "05:00",
+        "segundos": 300,
+        "autor": "@yuridominguez8953",
+        "likes": 0,
+        "texto": "Comentei isso ontem no vídeo do japa também. Tudo que você disse foi que não confia no MBL, e pra você eles são oportunistas.\n20:20 - nesse momento (que é o minuto 5:00 no vídeo do coreano) o que ele diz é basicamente o "
+      },
+      {
+        "minuto": "08:20",
+        "segundos": 500,
+        "autor": "@lucascorrea9464",
+        "likes": 0,
+        "texto": "8:20 porra, ataque dos bolsonaristas existe ainda viu nando!! Só ler os comentários!!!"
+      },
+      {
+        "minuto": "08:27",
+        "segundos": 507,
+        "autor": "@bonecoemchamas8000",
+        "likes": 0,
+        "texto": "8:27 o kim é japones"
+      },
+      {
+        "minuto": "08:49",
+        "segundos": 529,
+        "autor": "@francivaldoalves5016",
+        "likes": 0,
+        "texto": "8:49 naah eu tenho ó tiiiin tiiin kkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "08:50",
+        "segundos": 530,
+        "autor": "@slasemnome7270",
+        "likes": 0,
+        "texto": "8:50 KKKKKKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "10:55",
+        "segundos": 655,
+        "autor": "@derselox7382",
+        "likes": 0,
+        "texto": "Momentos interessantes\n10:55\n4:24\n17:00"
+      },
+      {
+        "minuto": "11:21",
+        "segundos": 681,
+        "autor": "@claudysilva3163",
+        "likes": 0,
+        "texto": "Melhor momento do vídeo: \"11:21\" -  ta aqui o gengivão, daqui a pouco vamos falar desse dia-bo\".."
+      },
+      {
+        "minuto": "11:37",
+        "segundos": 697,
+        "autor": "@CanalEmist3r",
+        "likes": 0,
+        "texto": "11:37 - Monitor da marca \"I got AGON, bitch!\"."
+      },
+      {
+        "minuto": "11:59",
+        "segundos": 719,
+        "autor": "@Handersonvidal",
+        "likes": 0,
+        "texto": "11:59 - Deixa de ser fraco rapaz, ataque o quê!\n12:00 - fui esfaqueado pelas costas por todos..."
+      },
+      {
+        "minuto": "12:00",
+        "segundos": 720,
+        "autor": "@Handersonvidal",
+        "likes": 0,
+        "texto": "11:59 - Deixa de ser fraco rapaz, ataque o quê!\n12:00 - fui esfaqueado pelas costas por todos..."
+      },
+      {
+        "minuto": "13:39",
+        "segundos": 819,
+        "autor": "@DanielCruz-sm6bw",
+        "likes": 0,
+        "texto": "13:39 melhor momento kkkkk"
+      },
+      {
+        "minuto": "15:40",
+        "segundos": 940,
+        "autor": "@AgtonBruno",
+        "likes": 0,
+        "texto": "15:40 humm essa zureba aí eh sei não 😆"
+      },
+      {
+        "minuto": "15:40",
+        "segundos": 940,
+        "autor": "@Lomuri2003",
+        "likes": 0,
+        "texto": "15:40 Metaforado Ao Vivo !"
+      },
+      {
+        "minuto": "16:04",
+        "segundos": 964,
+        "autor": "@kelton136",
+        "likes": 0,
+        "texto": "16:04 essa aqui não precisa nem ser especialista kkkkkkkk"
+      },
+      {
+        "minuto": "17:00",
+        "segundos": 1020,
+        "autor": "@derselox7382",
+        "likes": 0,
+        "texto": "Momentos interessantes\n10:55\n4:24\n17:00"
+      },
+      {
+        "minuto": "17:38",
+        "segundos": 1058,
+        "autor": "@bonecoemchamas8000",
+        "likes": 0,
+        "texto": "17:38 que p* é essa ?"
+      },
+      {
+        "minuto": "19:13",
+        "segundos": 1153,
+        "autor": "@cadu651",
+        "likes": 0,
+        "texto": "19:13 a beleza la"
+      },
+      {
+        "minuto": "20:13",
+        "segundos": 1213,
+        "autor": "@WilliamSilva-ox2xt",
+        "likes": 0,
+        "texto": "20:13 até 20:38 o vídeo poderia parar por aí, ele mesmo concordou sem querer com as críticas do Nando."
+      },
+      {
+        "minuto": "20:20",
+        "segundos": 1220,
+        "autor": "@yuridominguez8953",
+        "likes": 0,
+        "texto": "Comentei isso ontem no vídeo do japa também. Tudo que você disse foi que não confia no MBL, e pra você eles são oportunistas.\n20:20 - nesse momento (que é o minuto 5:00 no vídeo do coreano) o que ele diz é basicamente o "
+      },
+      {
+        "minuto": "20:36",
+        "segundos": 1236,
+        "autor": "@Matheus-wb6ql",
+        "likes": 0,
+        "texto": "20:36 então vc concorda comigo kkkkkkk"
+      },
+      {
+        "minuto": "20:38",
+        "segundos": 1238,
+        "autor": "@WilliamSilva-ox2xt",
+        "likes": 0,
+        "texto": "20:13 até 20:38 o vídeo poderia parar por aí, ele mesmo concordou sem querer com as críticas do Nando."
+      },
+      {
+        "minuto": "21:48",
+        "segundos": 1308,
+        "autor": "@Klauber-x4w",
+        "likes": 0,
+        "texto": "21:48 HAAHHAAHHHAHAHA essa cara 😂😂😂😂"
+      },
+      {
+        "minuto": "23:59",
+        "segundos": 1439,
+        "autor": "@ArthurAlbuquerque",
+        "likes": 0,
+        "texto": "23:59 : \"o Kim me respondeu aqui.. de forma educada... vou responder de forma educada também... \"\n\n00:00: \"deixe de ser moça, rapaz...\" \nHahahaahahhahahahahaha"
+      },
+      {
+        "minuto": "25:19",
+        "segundos": 1519,
+        "autor": "@Raijinfp",
+        "likes": 0,
+        "texto": "25:19 vá lá e tire as suas próprias conclusões"
+      },
+      {
+        "minuto": "25:19",
+        "segundos": 1519,
+        "autor": "@blogdaveia",
+        "likes": 0,
+        "texto": "25:19 \"Vai lá só ver as notas do meu cu\"\n\nKkkk que é isso Nando?"
+      },
+      {
+        "minuto": "25:20",
+        "segundos": 1520,
+        "autor": "@AlanSilva_Six",
+        "likes": 0,
+        "texto": "25:20 morri nessa parte kskasaskas"
+      },
+      {
+        "minuto": "25:20",
+        "segundos": 1520,
+        "autor": "@mrtayne",
+        "likes": 0,
+        "texto": "25:20 \n\nQuê? KKKKKKKKK"
+      },
+      {
+        "minuto": "25:20",
+        "segundos": 1520,
+        "autor": "@Lomuri2003",
+        "likes": 0,
+        "texto": "25:20 as notas dos meus c*s kkkk"
+      },
+      {
+        "minuto": "25:20",
+        "segundos": 1520,
+        "autor": "@Lomuri2003",
+        "likes": 0,
+        "texto": "25:20"
+      },
+      {
+        "minuto": "32:23",
+        "segundos": 1943,
+        "autor": "@nanamochi5446",
+        "likes": 0,
+        "texto": "32:23 \"Q porra é essa?!\" KKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "32:26",
+        "segundos": 1946,
+        "autor": "@Nothing23333",
+        "likes": 0,
+        "texto": "32:26 KKKKKKKKKJJJJJKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKJKKKKKKKKKKKKJJJJJKKKKKKKKKKKKKKKKKKJJJJJKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKJKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKJKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "33:06",
+        "segundos": 1986,
+        "autor": "@rafael_1187",
+        "likes": 0,
+        "texto": "pra quem vem sempre pelo meme tá ai 33:06 kkkk"
+      },
+      {
+        "minuto": "33:08",
+        "segundos": 1988,
+        "autor": "@higorcoimbra9804",
+        "likes": 0,
+        "texto": "33:08 KKKKKKKKKKK"
+      },
+      {
+        "minuto": "33:10",
+        "segundos": 1990,
+        "autor": "@henriquefritzlopes",
+        "likes": 0,
+        "texto": "33:10 O mangusto sofre kkkkkkkk"
+      },
+      {
+        "minuto": "33:11",
+        "segundos": 1991,
+        "autor": "@paulogabriel1393",
+        "likes": 0,
+        "texto": "33:11 melhor momento do vídeo Kkk"
+      },
+      {
+        "minuto": "33:12",
+        "segundos": 1992,
+        "autor": "@michelsouza938",
+        "likes": 0,
+        "texto": "33:12 KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK CARAMBA!!!!!!"
+      },
+      {
+        "minuto": "34:02",
+        "segundos": 2042,
+        "autor": "@vitormachado4605",
+        "likes": 0,
+        "texto": "34:02 assim como o Diego Rox eu também me enchi de política"
+      },
+      {
+        "minuto": "36:06",
+        "segundos": 2166,
+        "autor": "@caiosoares8221",
+        "likes": 0,
+        "texto": "36:06 \"Ai o próprio cão.\" Kkkkkkk"
+      },
+      {
+        "minuto": "36:35",
+        "segundos": 2195,
+        "autor": "@endersonrangel7387",
+        "likes": 0,
+        "texto": "36:35 \"Iai iaaaii\" kkkkkkkkkkkk"
+      },
+      {
+        "minuto": "36:49",
+        "segundos": 2209,
+        "autor": "@takifitoficial",
+        "likes": 0,
+        "texto": "Quando eu cliquei no vídeo, eu vi \"36:49\". Agora aos 56:20 que eu notei que se passaram 20 minutos e eu nem percebi, só pelo fato de que o Nando Moura fala de um jeito tão sensato que você consegue acompanhar o vídeo sem"
+      },
+      {
+        "minuto": "43:56",
+        "segundos": 2636,
+        "autor": "@lucasborges8538",
+        "likes": 0,
+        "texto": "43:56 Melhor parte KAKAKAKA"
+      },
+      {
+        "minuto": "44:09",
+        "segundos": 2649,
+        "autor": "@lucascorrea9464",
+        "likes": 0,
+        "texto": "44:09 VAI MUITA GENTE!!! PQ TEM MUITA GENTE DE OLHOS FECHADOS AINDA!!!!!!!"
+      },
+      {
+        "minuto": "49:40",
+        "segundos": 2980,
+        "autor": "@theflashreact4265",
+        "likes": 0,
+        "texto": "49:40\n“Nando, venha conhecer o MBL”\n“Eu não vou sair\nda minha casa para ver moleque feio” 😂😂😂😂"
+      },
+      {
+        "minuto": "49:53",
+        "segundos": 2993,
+        "autor": "@alexZ7000",
+        "likes": 0,
+        "texto": "49:53 AKKAKAKAKAAKKAAKAKKAKAKAKAKAKAKAKAK"
+      },
+      {
+        "minuto": "52:14",
+        "segundos": 3134,
+        "autor": "@matheusnobregadeabreu3170",
+        "likes": 0,
+        "texto": "52:14 passou uma mosca"
+      },
+      {
+        "minuto": "55:48",
+        "segundos": 3348,
+        "autor": "@DanielCruz-sm6bw",
+        "likes": 0,
+        "texto": "55:48 Nando não gosta de animes kkkkkk"
+      },
+      {
+        "minuto": "55:50",
+        "segundos": 3350,
+        "autor": "@kevdonato7549",
+        "likes": 0,
+        "texto": "55:50 \"sei que anime tu vê\" \nMorri KKKKKKKK"
+      },
+      {
+        "minuto": "55:50",
+        "segundos": 3350,
+        "autor": "@villat9349",
+        "likes": 0,
+        "texto": "55:50 Kim safadinho"
+      },
+      {
+        "minuto": "55:51",
+        "segundos": 3351,
+        "autor": "@MultiCarapina",
+        "likes": 0,
+        "texto": "\"Sei que anime que tu vê \" kkkkk \n55:51"
+      },
+      {
+        "minuto": "55:51",
+        "segundos": 3351,
+        "autor": "@lucas_slpro9183",
+        "likes": 0,
+        "texto": "55:51 vai virar meme \n\"Sei que anime que tu vê\"\n😂😂😂😂😂\nEsse Nando é um figuraça mesmo!"
+      },
+      {
+        "minuto": "55:51",
+        "segundos": 3351,
+        "autor": "@kenuysantana",
+        "likes": 0,
+        "texto": "55:51 KKKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "55:51",
+        "segundos": 3351,
+        "autor": "@glaubermuller8137",
+        "likes": 0,
+        "texto": "55:51 Também sei que anime que ele vê hauahauahaha"
+      },
+      {
+        "minuto": "55:52",
+        "segundos": 3352,
+        "autor": "@digosoneca",
+        "likes": 0,
+        "texto": "55:52 \"sei q tipo de anime q vc vê\" kklkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "56:20",
+        "segundos": 3380,
+        "autor": "@takifitoficial",
+        "likes": 0,
+        "texto": "Quando eu cliquei no vídeo, eu vi \"36:49\". Agora aos 56:20 que eu notei que se passaram 20 minutos e eu nem percebi, só pelo fato de que o Nando Moura fala de um jeito tão sensato que você consegue acompanhar o vídeo sem"
+      },
+      {
+        "minuto": "56:49",
+        "segundos": 3409,
+        "autor": "@darknesstrokes1504",
+        "likes": 0,
+        "texto": "Eu cheguei até aqui 56:49"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.922,
+    "h_char_mediana": 4.05,
+    "abaixo_limiar_sintetico": 26,
+    "reacao_afetiva_sem_conteudo": 3
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg",
+        "author": "@NandoMouraOficial",
+        "author_id": "UCOOCeqi5txwviDZ4M5W9QSg",
+        "text": "A SAIDA PARA O BRASIL É O AEROPORTO:\nhttps://cursosnandomoura.com/\nAMANHÃ PODE NÃO TER MAIS. A oportunidade é ESSA!!!",
+        "timestamp": 1632441600,
+        "like_count": 876,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLXKy_Jl3-",
+        "author": "@AK-Kessler0907",
+        "author_id": "UCfGi8M4EeII3yMpoISWl6Zg",
+        "text": "MOLECADA NÃO CAIAM NESSA.\nÓbvio que saber inglês é ÚTIL PRA CACETE.\nMas porra vender curso de Francês e Italiano pra pirralhos de 20 anos que mal portuguÊs sabem falar?\nCrianças sonhadoras que tem nada no currículo tão achando que vao cair na europa e virar classe média pq falam o idioma local? KKKKKKKK\nDá um tempo.",
+        "timestamp": 1632441600,
+        "like_count": 12,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLf-MPSJRT",
+        "author": "@DanniloSouza",
+        "author_id": "UCd6Knx9M1kWHQySbQwLmGnw",
+        "text": " @AK-Kessler0907  cara .....da de trabalhar daqui mesmo pela internet falando com pessoas que falam outro idioma que estão fora do Brasil. Ter conhecimento em outra língua não vai te dar uma vida melhor, mas com certeza vai abrir muitas outras portas de oportunidades e empregos que vc nem pensava em ter um dia. O que importa é se capacitar em tudo que puder, mulecada de 20 anos não é molecada, já são adultos e os que não tem já estão perto de ter uma família pra sustentar.",
+        "timestamp": 1632441600,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLYwEEGdLI",
+        "author": "@acervodavida",
+        "author_id": "UCd-cJ4ypEtm0N8WIrbgb6YA",
+        "text": "Nando Moura ,o seu grande problema é a prepotência, por mais que vá falar que não precisa de mim ou qualquer outro escrito de seu canal vc é um youtuber e conceguiu alcançar uma segurança financeira por meio desta ferramenta é deve respeito a cada inscrito aqui mas vc não é dono da verdade tem que assumir erros e fazer um mea culpa coisa que os caras que vc diz odiar fizeram, NAO DA PRA FICAR ACOMPANHANDO UM CANAL QUE DE UM CARA QUE ACHA QUE É O PANTEÃO DA VERDADE ABRAÇOS MINHA INSCRIÇÃO ESTA CANCELADA ,ESPERO QUE MELHORE PRA UM DIA QUEM SABE VOLTAR A SEGUILO..",
+        "timestamp": 1632441600,
+        "like_count": 7,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLXi3vDF9_",
+        "author": "@acervodavida",
+        "author_id": "UCd-cJ4ypEtm0N8WIrbgb6YA",
+        "text": "Cara o ataque é exatamente o Que vc diz que não fez chamando os caras de aproveitadores, acho que vc é o maior conteúdo de direita do Brasil mas vc tem que aceitar críticas sobre seus erros também...",
+        "timestamp": 1632441600,
+        "like_count": 6,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLZsSm0v50",
+        "author": "@Armeliogabriel-qe6yi",
+        "author_id": "UCYLgIt5fn-sUI3uAQF4JJug",
+        "text": "Essa sua birra com o mbl não faz sentido nenhum !!!!",
+        "timestamp": 1632441600,
+        "like_count": 3,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JL_xVAGUBh",
+        "author": "@BlackBirdAndre",
+        "author_id": "UCHAXtGK4KAH7EMM7ePKPEOw",
+        "text": "Acho que vc se precipitou na tua avaliação quanto a qualidade intelectual de teus ouvintes... O que eu penso dessa  diferença de views está mais ligado a espectativa que vc  mesmo criou em teu canal...e que, a propósito, gosto muito! O que quero dizer? Quando quero ouvir analises politicas eu procuro, entre vários outros, o Nando Moura. Eu moro, estudo e  trabalho desde 1999 entre USA e Canadá, portanto esse assunto de intercâmbio, novas culturas, nova lingua etc MUITO me interessa, mas quando eu quero procurar assuntos a respeito eu nao vou no canal do Nando Moura, vc acaba de criar esse mote para o teu canal e espera que tenha o mesmo número de visualizações? Sigo vários outros canais que criaram a FAMA de serem canais voltados ao ensino no exterior e etc e quando eles fazem um upload de um video alcançam centenas de milhares de visualizações de maneira quase instantânea, mas acredito que se esses canais soltassem um video sobre analise política teriam muito pouca aderência... acho que vc se precipitou na tua avaliação quanto a qualidade intelectual de teus ouvintes!",
+        "timestamp": 1632441600,
+        "like_count": 3,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLaoIsWlDN",
+        "author": "@caiofabio4989",
+        "author_id": "UCcAFPmgCRqP25sWKkt5SKTQ",
+        "text": "Nando você não vai responder o Pirulla que falou sobre você no podcast Em cima do muro?",
+        "timestamp": 1632441600,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLWJPjOyK1",
+        "author": "@rgz.retrogamezone",
+        "author_id": "UCsWNscMEAyQ1HPLXpSjW5rg",
+        "text": "que tal isso? https://www.youtube.com/watch?v=5HRTUteSoFY",
+        "timestamp": 1632441600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLY-Ek929u",
+        "author": "@luisrodresso8070",
+        "author_id": "UCx0zplMFCeaTtxGYYMmAvhg",
+        "text": "Nós lembra do Carteiro Ração !😀",
+        "timestamp": 1632441600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLZ1YeQd9X",
+        "author": "@Lomuri2003",
+        "author_id": "UC0oXzHHftim1_u0Xnh5DbDw",
+        "text": "Uruguai aí vou eu...",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLawkwvzCc",
+        "author": "@mouraolucas7",
+        "author_id": "UCd0QcAO2sZNsv_WEEPW4Abw",
+        "text": "Poderiam fazer uma Live",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLd8-AdZb7",
+        "author": "@Victtuuu",
+        "author_id": "UCQ6kE2ECRuM6TqKr0mx4haQ",
+        "text": "resumindo o vídeo, MBL dexa de ser fresco!",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLd8GX-9na",
+        "author": "@politiksispoker2362",
+        "author_id": "UCO-9RgQ-EyQ919d0Agyo2XA",
+        "text": "Aborto é a palavra errada, o certo é propriedade privada. Se o corpo da mulher não é propriedade privada da mulher então não existe propriedade privada no Brasil. Vc é homem, sequer poder ter filhos. O direito de escolha é INDIVIDUAL, vc pode ser contra ou a favor caso vc esteja envolvido em um caso diretamente sendo vc o dono do esperma que engravidou alguém. De onde te parece lógico um cara legislar em Brasilia ou em São Paulo sob o corpo, vida e mente de 55% da população. Quem vc pensa que é? Estamos falando de 120 milhões de mulheres tendo que lutar pelo direito ao próprio corpo e controle dos seus direitos reprodutivos e suas vidas.\n\nO direito de escolha incluí o não e o sim. Suas visões religiosas ou de qualquer outro não podem ser impostas a sociedade, maioria da população.\n\nO direito de escolha não é pauta de direita, esquerda, ou globalismo, é UM DIREITO. Se manca.,.. vai cuidar das tuas bolas murchas e da tua prostata\n\nConservador e caga para a vida dos vivos. Fica tentando lutar contra direitos de mulheres (e homens tb já que muitas vezes o homem passa por isso com a mulher, e no entanto caga e anda para estupro, pedofilia  já que jamais comenta a bizarrice da Idade de Concenso no Brasil ser 14 anos. Uma das mais baixas do mundo e por isso aqui tem tanto caso absurdo de pedofilia, tráfico humano e estupro.\n\nMulheres não têm direito de escolha, pena para estuprador é patetica, menor estuprador é julgado como menor e idade de concenso é 14 anos. O Brasil é uma merda para mulheres e realmente a saída é o aeroporto.\n\nO mais engraçado é que todos os países que idiotas como vc querem ir as mulheres têm direito de escolha. Vc é igual a Manuela D'avilla em NY ao invés de ir para Cuba.\n\nSuas saídas de aeroporto apontam para países que de conservadores nada têm. Cadê seu curso para ir para Arabia Saudita? Paquistão? Algum buraco na África?\n\nEUA, UK, Espanha, Italia, Alemanha... todos as mulheres têm direito de escolha que vc tanto luta para brasileiras jamais terem",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLf1-649ZL",
+        "author": "@terror4552",
+        "author_id": "UC2oFE43c_wbX9AIY99w0zvA",
+        "text": "Diga tudo isso para ele no debate senhor....",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLVIZpckTF",
+        "author": "@MGSoares100",
+        "author_id": "UClQ4yVkVwkXXM8TcRm_b-wQ",
+        "text": "Não seria melhor vcs dialogarem ao invés de ficar fazendo vídeo de um lado e do outro?",
+        "timestamp": 1632441600,
+        "like_count": 19,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLdzPOc-e2",
+        "author": "@DanniloSouza",
+        "author_id": "UCd6Knx9M1kWHQySbQwLmGnw",
+        "text": " @MGSoares100  tbm acho, mas foi isso que ele fez se vc não percebeu. Marcou pra conversarem depois da pandemia. É só ver o vídeo, tá lá.",
+        "timestamp": 1632441600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLZrPYy7ES",
+        "author": "@AK-Kessler0907",
+        "author_id": "UCfGi8M4EeII3yMpoISWl6Zg",
+        "text": " @TheBigFathher  Eu falo inglês fluentemente desde os 16 anos e sim, é muito útil.\nAgora vender curso prometendo uma vida \"maravilhosa no exterior\" é igual coach vendedor de sonhos.\nComo eu disse, chegar nos EUA falando Inglês fluente não é sinônimo de conseguir emprego legal.",
+        "timestamp": 1632441600,
+        "like_count": 4,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLWBFgBHvJ",
+        "author": "@Andre-oi3nw",
+        "author_id": "UChFR2Mi-U22OLQ41_cWqfjg",
+        "text": "Nando será que você pode recomendar uns livros de filosofia",
+        "timestamp": 1632441600,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugz8QCVFiBV7ZQIxcHB4AaABAg",
+        "author": "@JeffersonSilva-en3hu",
+        "author_id": "UCCDzKhyzCXtzBgvj8CS4SGg",
+        "text": "Por que no meio da Treta o youtube me recomendou o vídeo kkk",
+        "timestamp": 1758672000,
+        "like_count": 6,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzjpaKfKSCTg2tXBZB4AaABAg",
+        "author": "@wendellbruno2461",
+        "author_id": "UC1sU5rl_P3aF66q9d_NehcQ",
+        "text": "priquitito lirou kkkkkkkkkkkkkkkkkkkkk",
+        "timestamp": 1632441600,
+        "like_count": 7,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyL3ONzhwfxe3EvalF4AaABAg",
+        "author": "@josemarcosgusmaoornelas5751",
+        "author_id": "UC8kK1dPgk6VUYuiDAxslbgA",
+        "text": "Bom video ....principalmente se assistirem até o fim.",
+        "timestamp": 1632441600,
+        "like_count": 6,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxYsKsSZeiOoJpwi0p4AaABAg",
+        "author": "@matzzztraduções",
+        "author_id": "UCgVgHIetseQwnLje8swnEdw",
+        "text": "Coisas mais resistentes do mundo:\nAço\nDiamante\nTecla espaço do Nando Moura",
+        "timestamp": 1632441600,
+        "like_count": 50,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugyb32mngYAmJXX82C14AaABAg",
+        "author": "@abelardovanzoff8537",
+        "author_id": "UCU0ImxJdf1ijl6GeICuF5xg",
+        "text": "Essa foi boa o mangusta chega encolheu parecendo o Mickey mouse kkkkkkkkkkkkkkkkkkkkkkkk",
+        "timestamp": 1632441600,
+        "like_count": 3,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugzjl6ugMaC2ojhlR314AaABAg",
+        "author": "@washingtonsantos7255",
+        "author_id": "UCfVjaslUuSy8KcWMnEUaflQ",
+        "text": "\" Aonde eu falei que era um lixo ? \" Apesar que eu ache que é um lixo. KKKKKKKKKKKKKKKKK Nando é foda",
+        "timestamp": 1632441600,
+        "like_count": 14,
+        "reply_count": 0
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "Ugx2O4Sv0IRxVRbI1P14AaABAg",
+        "author": "@henriquefritzlopes",
+        "author_id": "UC9F_83pFcYmMFzCDhCxjmCA",
+        "text": "33:10 O mangusto sofre kkkkkkkk",
+        "timestamp": 1632441600,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwIc2lxcS-xD3LYcsp4AaABAg",
+        "author": "@michelsouza938",
+        "author_id": "UC-k714YZd9BCd3lxfjP0McQ",
+        "text": "33:12 KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK CARAMBA!!!!!!",
+        "timestamp": 1632441600,
+        "like_count": 7,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxKchAUA906oUQYKHZ4AaABAg",
+        "author": "@jhonathangomesdeoliveira4713",
+        "author_id": "UC2U8_WrduvHY6OMwLRAa0qQ",
+        "text": "O vídeo começa 3:00",
+        "timestamp": 1632441600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgymGBT7xE4orrPUJgx4AaABAg",
+        "author": "@MultiCarapina",
+        "author_id": "UCuHeDqRMuf3RAmIBL1VuxBQ",
+        "text": "\"Sei que anime que tu vê \" kkkkk \n55:51",
+        "timestamp": 1632441600,
+        "like_count": 10,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugz2GVob6GGKmQn5CTR4AaABAg",
+        "author": "@caiosoares8221",
+        "author_id": "UCj22_VqsjPgB8d_kZAwqghA",
+        "text": "36:06 \"Ai o próprio cão.\" Kkkkkkk",
+        "timestamp": 1632441600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxO23mxgJPnYpDtJsZ4AaABAg",
+        "author": "@WilliamSilva-ox2xt",
+        "author_id": "UCdRIKd4ao4kjvZBEf2XTLcQ",
+        "text": "20:13 até 20:38 o vídeo poderia parar por aí, ele mesmo concordou sem querer com as críticas do Nando.",
+        "timestamp": 1632441600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwFDz1WQ8spuxWnOwh4AaABAg",
+        "author": "@francivaldoalves5016",
+        "author_id": "UCkmxrzd5vvQlp6uGKvsrGCA",
+        "text": "8:49 naah eu tenho ó tiiiin tiiin kkkkkkkkkkkkkkkkk",
+        "timestamp": 1632441600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxQErnCdD1DUi13DXl4AaABAg",
+        "author": "@theflashreact4265",
+        "author_id": "UCzt3fCkklA1u-8WlImaya5Q",
+        "text": "49:40\n“Nando, venha conhecer o MBL”\n“Eu não vou sair\nda minha casa para ver moleque feio” 😂😂😂😂",
+        "timestamp": 1632441600,
+        "like_count": 17,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzcoLe8X-454bRt8XR4AaABAg",
+        "author": "@kevdonato7549",
+        "author_id": "UCrERiehsWFQFqVUcahULaGA",
+        "text": "55:50 \"sei que anime tu vê\" \nMorri KKKKKKKK",
+        "timestamp": 1632441600,
+        "like_count": 4,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwqLVk3mcm9_SShhtp4AaABAg",
+        "author": "@takifitoficial",
+        "author_id": "UCAmPRX9Bav6jJ5mSq3KaJhA",
+        "text": "Quando eu cliquei no vídeo, eu vi \"36:49\". Agora aos 56:20 que eu notei que se passaram 20 minutos e eu nem percebi, só pelo fato de que o Nando Moura fala de um jeito tão sensato que você consegue acompanhar o vídeo sem ficar exausto da mesmice. Parabéns Nando!",
+        "timestamp": 1632441600,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzrsQjVN6Bwn13V4Pp4AaABAg",
+        "author": "@ArthurAlbuquerque",
+        "author_id": "UCCvy2IdK9VzCfHkcWy-hp6w",
+        "text": "23:59 : \"o Kim me respondeu aqui.. de forma educada... vou responder de forma educada também... \"\n\n00:00: \"deixe de ser moça, rapaz...\" \nHahahaahahhahahahahaha",
+        "timestamp": 1632441600,
+        "like_count": 13,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxHnI-pVNIQnvmnKFJ4AaABAg",
+        "author": "@AgtonBruno",
+        "author_id": "UCI6zIa--XBm20wgY3wvJfBA",
+        "text": "15:40 humm essa zureba aí eh sei não 😆",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxJApDgslcrrUMZXtt4AaABAg",
+        "author": "@vitormachado4605",
+        "author_id": "UC1k8lJ5AYbUF-wstRDExrGw",
+        "text": "34:02 assim como o Diego Rox eu também me enchi de política",
+        "timestamp": 1632441600,
+        "like_count": 4,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxgsPSHMIjFQd1XPdl4AaABAg",
+        "author": "@Matheus-wb6ql",
+        "author_id": "UCkTBQMqo2hfrVRk-y2JzbNQ",
+        "text": "20:36 então vc concorda comigo kkkkkkk",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwvGcJoACzCViqC7sN4AaABAg",
+        "author": "@lucasborges8538",
+        "author_id": "UCD_jYWgW5mdIOiRNl5Ps6vw",
+        "text": "43:56 Melhor parte KAKAKAKA",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxTBYQwTY105NqMR3x4AaABAg",
+        "author": "@porfiriodev",
+        "author_id": "UCk8D96joyTo4Jwvw6rjTzgA",
+        "text": "1:30 Nando graças aquele vídeo sério, eu tomei coragem e comecei a estudar alemão! Obg",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyuhwNbS8KPzDC843p4AaABAg",
+        "author": "@lucascorrea9464",
+        "author_id": "UCXzJtzdefhrDQ3bqDwl84_g",
+        "text": "44:09 VAI MUITA GENTE!!! PQ TEM MUITA GENTE DE OLHOS FECHADOS AINDA!!!!!!!",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyUn1ivSzXFx4MX7QV4AaABAg",
+        "author": "@digosoneca",
+        "author_id": "UCWmC_eINWPycYUE14pCpRAQ",
+        "text": "55:52 \"sei q tipo de anime q vc vê\" kklkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwwR7FktsSy-OOvSSt4AaABAg",
+        "author": "@AlanSilva_Six",
+        "author_id": "UCs1n0RpGUCukE0AKcctPVQA",
+        "text": "25:20 morri nessa parte kskasaskas",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwut2qviynKsRFe3_14AaABAg",
+        "author": "@alexZ7000",
+        "author_id": "UCKWfKB465o24mhq3OsaFnJQ",
+        "text": "49:53 AKKAKAKAKAAKKAAKAKKAKAKAKAKAKAKAKAK",
+        "timestamp": 1632441600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx1Ky_wcWbBQkXjIE94AaABAg",
+        "author": "@villat9349",
+        "author_id": "UC_ODyyy0I2VScUvkAOiTucQ",
+        "text": "55:50 Kim safadinho",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugz9SjuOd7BPr-R3pSx4AaABAg",
+        "author": "@matheusnobregadeabreu3170",
+        "author_id": "UCcUKnQUrR4Xj11YF0m3oeHQ",
+        "text": "52:14 passou uma mosca",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwBTtcfeX8rTY-b2yF4AaABAg",
+        "author": "@lucas_slpro9183",
+        "author_id": "UCUgW6SvnJAoOajCSXHiFowg",
+        "text": "55:51 vai virar meme \n\"Sei que anime que tu vê\"\n😂😂😂😂😂\nEsse Nando é um figuraça mesmo!",
+        "timestamp": 1632441600,
+        "like_count": 6,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwiDNtvTpHleiEOwz14AaABAg",
+        "author": "@samukabm",
+        "author_id": "UCzmacjJH-8CNaRrUGjQDCEw",
+        "text": "Nando em 3:08 quando aparecem as rotas tem duas bandeiras da França, o correto não seria uma da França e outra da Itália? Já que teus cursos também ensinam italiano. Abraços.",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxWR4nRq7nBlGn_mBB4AaABAg",
+        "author": "@darknesstrokes1504",
+        "author_id": "UCAZKFbHDAfPIMtiPTbVTS0g",
+        "text": "Eu cheguei até aqui 56:49",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg",
+        "author": "@NandoMouraOficial",
+        "author_id": "UCOOCeqi5txwviDZ4M5W9QSg",
+        "text": "A SAIDA PARA O BRASIL É O AEROPORTO:\nhttps://cursosnandomoura.com/\nAMANHÃ PODE NÃO TER MAIS. A oportunidade é ESSA!!!",
+        "timestamp": 1632441600,
+        "like_count": 876,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLXKy_Jl3-",
+        "author": "@AK-Kessler0907",
+        "author_id": "UCfGi8M4EeII3yMpoISWl6Zg",
+        "text": "MOLECADA NÃO CAIAM NESSA.\nÓbvio que saber inglês é ÚTIL PRA CACETE.\nMas porra vender curso de Francês e Italiano pra pirralhos de 20 anos que mal portuguÊs sabem falar?\nCrianças sonhadoras que tem nada no currículo tão achando que vao cair na europa e virar classe média pq falam o idioma local? KKKKKKKK\nDá um tempo.",
+        "timestamp": 1632441600,
+        "like_count": 12,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLf-MPSJRT",
+        "author": "@DanniloSouza",
+        "author_id": "UCd6Knx9M1kWHQySbQwLmGnw",
+        "text": " @AK-Kessler0907  cara .....da de trabalhar daqui mesmo pela internet falando com pessoas que falam outro idioma que estão fora do Brasil. Ter conhecimento em outra língua não vai te dar uma vida melhor, mas com certeza vai abrir muitas outras portas de oportunidades e empregos que vc nem pensava em ter um dia. O que importa é se capacitar em tudo que puder, mulecada de 20 anos não é molecada, já são adultos e os que não tem já estão perto de ter uma família pra sustentar.",
+        "timestamp": 1632441600,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLYwEEGdLI",
+        "author": "@acervodavida",
+        "author_id": "UCd-cJ4ypEtm0N8WIrbgb6YA",
+        "text": "Nando Moura ,o seu grande problema é a prepotência, por mais que vá falar que não precisa de mim ou qualquer outro escrito de seu canal vc é um youtuber e conceguiu alcançar uma segurança financeira por meio desta ferramenta é deve respeito a cada inscrito aqui mas vc não é dono da verdade tem que assumir erros e fazer um mea culpa coisa que os caras que vc diz odiar fizeram, NAO DA PRA FICAR ACOMPANHANDO UM CANAL QUE DE UM CARA QUE ACHA QUE É O PANTEÃO DA VERDADE ABRAÇOS MINHA INSCRIÇÃO ESTA CANCELADA ,ESPERO QUE MELHORE PRA UM DIA QUEM SABE VOLTAR A SEGUILO..",
+        "timestamp": 1632441600,
+        "like_count": 7,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLXi3vDF9_",
+        "author": "@acervodavida",
+        "author_id": "UCd-cJ4ypEtm0N8WIrbgb6YA",
+        "text": "Cara o ataque é exatamente o Que vc diz que não fez chamando os caras de aproveitadores, acho que vc é o maior conteúdo de direita do Brasil mas vc tem que aceitar críticas sobre seus erros também...",
+        "timestamp": 1632441600,
+        "like_count": 6,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLZsSm0v50",
+        "author": "@Armeliogabriel-qe6yi",
+        "author_id": "UCYLgIt5fn-sUI3uAQF4JJug",
+        "text": "Essa sua birra com o mbl não faz sentido nenhum !!!!",
+        "timestamp": 1632441600,
+        "like_count": 3,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JL_xVAGUBh",
+        "author": "@BlackBirdAndre",
+        "author_id": "UCHAXtGK4KAH7EMM7ePKPEOw",
+        "text": "Acho que vc se precipitou na tua avaliação quanto a qualidade intelectual de teus ouvintes... O que eu penso dessa  diferença de views está mais ligado a espectativa que vc  mesmo criou em teu canal...e que, a propósito, gosto muito! O que quero dizer? Quando quero ouvir analises politicas eu procuro, entre vários outros, o Nando Moura. Eu moro, estudo e  trabalho desde 1999 entre USA e Canadá, portanto esse assunto de intercâmbio, novas culturas, nova lingua etc MUITO me interessa, mas quando eu quero procurar assuntos a respeito eu nao vou no canal do Nando Moura, vc acaba de criar esse mote para o teu canal e espera que tenha o mesmo número de visualizações? Sigo vários outros canais que criaram a FAMA de serem canais voltados ao ensino no exterior e etc e quando eles fazem um upload de um video alcançam centenas de milhares de visualizações de maneira quase instantânea, mas acredito que se esses canais soltassem um video sobre analise política teriam muito pouca aderência... acho que vc se precipitou na tua avaliação quanto a qualidade intelectual de teus ouvintes!",
+        "timestamp": 1632441600,
+        "like_count": 3,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLaoIsWlDN",
+        "author": "@caiofabio4989",
+        "author_id": "UCcAFPmgCRqP25sWKkt5SKTQ",
+        "text": "Nando você não vai responder o Pirulla que falou sobre você no podcast Em cima do muro?",
+        "timestamp": 1632441600,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLWJPjOyK1",
+        "author": "@rgz.retrogamezone",
+        "author_id": "UCsWNscMEAyQ1HPLXpSjW5rg",
+        "text": "que tal isso? https://www.youtube.com/watch?v=5HRTUteSoFY",
+        "timestamp": 1632441600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLY-Ek929u",
+        "author": "@luisrodresso8070",
+        "author_id": "UCx0zplMFCeaTtxGYYMmAvhg",
+        "text": "Nós lembra do Carteiro Ração !😀",
+        "timestamp": 1632441600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLZ1YeQd9X",
+        "author": "@Lomuri2003",
+        "author_id": "UC0oXzHHftim1_u0Xnh5DbDw",
+        "text": "Uruguai aí vou eu...",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLawkwvzCc",
+        "author": "@mouraolucas7",
+        "author_id": "UCd0QcAO2sZNsv_WEEPW4Abw",
+        "text": "Poderiam fazer uma Live",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgzEJWyDF51YHoZs0Qd4AaABAg.9JL_3HhIgh59JLcP46QxjF",
+        "author": "@alexpatek8268",
+        "author_id": "UCH1m5aebvNJGGmbwLLYcm9w",
+        "text": "O Arthur acabou de lançar um vídeo expondo crimes do Covas. Mas não, quem faz muito pelo Brasil mesmo é o Nando do alto de sua poltrona ajudando a eleger o Mito e o Gil Diniz...",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy7CsnluB27q6I_lcl4AaABAg",
+        "author": "@marianaviana5583",
+        "author_id": "UCbDAs3Je_xiX6mYVb9UALow",
+        "text": "Manifestações para endeusar pessoas nunca mais. Seja a pessoa honesta ou não. As pautas poderiam ser defendidas de outra forma.",
+        "timestamp": 1632441600,
+        "like_count": 4,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxJdveCjc1fN-kAaBx4AaABAg",
+        "author": "@joaomendes147",
+        "author_id": "UCVjdm9dQY0N8YseQQpNI6HA",
+        "text": "2:05",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyVubr4ATM12QnYDUt4AaABAg",
+        "author": "@pedromagalhaes88",
+        "author_id": "UCb7SIcJWWZe-r8yqOXQBhxw",
+        "text": "-Kim faz discurso\n-nando fala sobre o mbl\n-kim fala sobre nando reagindo ao vídeo dele\n-nando fala sobre o Mbl novamente\nE assim vai ser eternamente kkkkk",
+        "timestamp": 1632441600,
+        "like_count": 215,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwwFPc6lxDDmJBwtAh4AaABAg",
+        "author": "@romulobrito7448",
+        "author_id": "UCOlvfqDiTgy5gNp5Dy0ICQQ",
+        "text": "Única mudança que o Nando sofreu foi no penteado, kkkkkkkk",
+        "timestamp": 1632441600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugz4abz2MvLC1uViTut4AaABAg",
+        "author": "@pedrojunioroficial9426",
+        "author_id": "UCmNYcENwkmvHY0tmao4w6cw",
+        "text": "\"Me atacando\" kkkkkkkkkkkkk esse vídeo foi longo mas foi o melhor, me definiu sobre as eleições de 2018 🤝👏👏👏👏 continue com seu trabalho Nando, exorte o povoo, precisamos!",
+        "timestamp": 1632441600,
+        "like_count": 22,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxfxaLBHX30Ich9AT94AaABAg",
+        "author": "@Rafaeljs144",
+        "author_id": "UCR_QwkQzxfMfg16QPnb1skA",
+        "text": "Eu penso o mesmo que você sobre o MBL. Pra mim o vídeo do Kim resumiu em dizer que eles, são o que nega ser. OPORTUNISTAS",
+        "timestamp": 1632441600,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyzCqjlq6BUvWea2zx4AaABAg",
+        "author": "@HISTÓRIAAOVERSO",
+        "author_id": "UCwwlE7wNwK-X5YBxG5f5OnA",
+        "text": "Boldomaro traiu o povo no seu primeiro mes de governo.. NAO FOI NO 2 3 OU 4 QUE NANDO FAA FOI NO PRIMEIRO.",
+        "timestamp": 1632441600,
+        "like_count": 3,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwnMKCgB4yg5SRp0nd4AaABAg",
+        "author": "@pedroowin123",
+        "author_id": "UCtHtAvJAa6s1PP4jGdXYoYg",
+        "text": "Fiquei aqui trabalhando editando umas artes e ouvindo o video inteiro, conhecimento !!! sua recompensa não é aqui nando, relaxa!",
+        "timestamp": 1632441600,
+        "like_count": 4,
+        "reply_count": 0
+      },
+      {
+        "id": "UgybJfXMI6zddbN0Fzl4AaABAg",
+        "author": "@thusneldareifmichelin1719",
+        "author_id": "UCtqdge_GsggAARFRTiZc4jg",
+        "text": "Nando acho que VCS deveriam largar prá lá com estás picuinhas, e ficar lavando roupa suja nas redes, e sim se juntar contra estes crápulas que tomaram o poder! Vcs são os poucos que restaram pra nós representar.",
+        "timestamp": 1632441600,
+        "like_count": 157,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx1y1OY0AH4cILSSs94AaABAg",
+        "author": "@luizeduardo5175",
+        "author_id": "UCxrk3tSzjD6ONOPrWrePF_Q",
+        "text": "Todo vídeo do nando moura ele diz q é um dos mais importantes do canal kkkkkk!",
+        "timestamp": 1632441600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgynXyA6KWtPzlK_MQJ4AaABAg",
+        "author": "@rodrigoalmendros7765",
+        "author_id": "UCl8EbfQoTVNqlPMxWh5WsUQ",
+        "text": "50 minuto aí não aguento não KAKAKA, mas blz salve Nando 🤙🏻",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgzKXqxyjlf3KbeXVsF4AaABAg.9JLUfJT-8Ij9JLYwEEGdLI",
+        "author": "@acervodavida",
+        "author_id": "UCd-cJ4ypEtm0N8WIrbgb6YA",
+        "text": "Nando Moura ,o seu grande problema é a prepotência, por mais que vá falar que não precisa de mim ou qualquer outro escrito de seu canal vc é um youtuber e conceguiu alcançar uma segurança financeira por meio desta ferramenta é deve respeito a cada inscrito aqui mas vc não é dono da verdade tem que assumir erros e fazer um mea culpa coisa que os caras que vc diz odiar fizeram, NAO DA PRA FICAR ACOMPANHANDO UM CANAL QUE DE UM CARA QUE ACHA QUE É O PANTEÃO DA VERDADE ABRAÇOS MINHA INSCRIÇÃO ESTA CANCELADA ,ESPERO QUE MELHORE PRA UM DIA QUEM SABE VOLTAR A SEGUILO..",
+        "timestamp": 1632441600,
+        "like_count": 7,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugynp2ITlpTZmDS8eHN4AaABAg",
+        "author": "@LeoJirayia",
+        "author_id": "UC529wczeg7SG2ZN392z93Rg",
+        "text": "Eu vi até o fim . Resimendo o erro do KIM , não acompanhar o Nando  Moura. Ai o Japa fala besteira , acusa de coisas que ele desconhece. Vou dar o beneficio da duvida  a respeito do MBL , que acreditavam que tinham muitos  adptos de (( fecha congresso )) ,, sendo que a real era outra. Acredito que depois desse video , não há necessidade nem uma de haver conversa pois todos os pontos ja estão devidamente documentados em video . Agora so resta uma evolução .  Eu ainda acredito que exista algum tipo de milagre para esse pais . Talvez com 0.0001% de chance . Veremos neh . Precisamos de mais KIMs e de Nandos Mouras . Pessoalmente prefiro mais o Nando , mas é inegavel que o trabalho no KIM como pessoa , como politico , é perfeito dentro do DEVER que ele tem . Parabens ao KIM , parabens ao Nando . Mas o que precisamos agora é de um novo governo e sinceramente prefiro o MBL la  do que o (( MEU Presidente ....MEME )) . Prefiriria um Nando  Mas ainda não amadureceu essa força de literalmente mostrar o caminho pessoalmente.  E existe uma grande diferença entre , apontar o caminho , e pegar na mão e levar a pessoa para o caminho . Para quem nao entendeu , pegar na mão , me refiro , ao Nando Moura , ser politico , ir la dentro , fazer o que o Holyday , o KIM , o Arthur , fizeram que é lutar por um pais honrado , um pais sem hipocresias . Se o Nando Moura  é superior como pessoa  (( e eu acredito sim que o nivel de honra e etica é superior ) , a verdade que ainda falta para o Nando , ter a coragem  de mostrar mesmo, como deve ser. Por enquanto Nando MOura nao  é melhor que eu, pois eu tbm compartilho dos mesmos ideais de como a sociedade , como as pessoas devem se comportar como Seres Humanos , porem , nao tenho coragem de me candidatar e lutar , para que tudo deixe de apenas palavras. Isso o Nando tem que amadurecer. Falar é facil , mas para mim quem chega um ponto que se vc quer algo bem feito , façar vc mesmo . Nando se vc tivesse a coragem de ser politico , em teoria , vc poderia mostrar o CAMINHO , agora te pergunto , vc nao confia em politico , pq vc sabe que vai ser CORRUPTO ? pq vc vai se corromper ? Vc foge , do seu dever moral  por isso ? [ Dever moral , pois vc indica o caminho , mas o mesmo nao quer mostrar com sua vida ]  Enfim . Não estou atacando o NAndo Moura , apenas tentando dizer que chega uma hora que nos mesmos temos que fazer o que é certo e nao deixar no colo de outros . Eu quero ajudar as pessoas , quero que as pessoas tenham mais ajuda , nao posso deixar no colo dos outros . Entao eu estou me preparando para isso . Enfim . abçs exelente video , concordo com o que foi dito no video entendo seu lado .",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyQn2S3lHcazkEgMk14AaABAg",
+        "author": "@metalscent",
+        "author_id": "UCf5onkmgLOFkYJd6sIoc2Lw",
+        "text": "Acredito que não devem cometer o mesmo erro do passado. Antes de tudo, conversem sobre o que vcs concordam. Agora é a hora de enxergar o copo meio cheio.  Por enquanto, deixem as poucas divergências para um próximo momento. Não é hora de pormenores, não é hora de se atacarem. São outros tempos. Todos nós que estamos engajados nessa batalha erramos um momento ou outro. Estamos em guerra há anos contra esse sistema e vcs somam uma força incrivel. Têm milhões de seguidores. Vamos nos fortalecer, gente. Nando, vc se manteve fiel à seus princípios e assim deve ser. Converse com eles. Ouça e fale tudo que vcs juntos podem fazer para mudar isso. Conto com vcs.",
+        "timestamp": 1632441600,
+        "like_count": 34,
+        "reply_count": 0
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@davidlima3617",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 40,
+        "emoji_puro": false,
+        "texto": "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@hebert9999",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "😂😂😂"
+      },
+      {
+        "autor": "@garafc2",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "👍"
+      },
+      {
+        "autor": "@gabrieladias9684",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 16,
+        "emoji_puro": false,
+        "texto": "kkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@cleitongalvao1380",
+        "likes": 0,
+        "h_char": 0.34,
+        "chars": 16,
+        "emoji_puro": false,
+        "texto": "Kkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@JoaoVitor-sc2ss",
+        "likes": 0,
+        "h_char": 0.5,
+        "chars": 9,
+        "emoji_puro": false,
+        "texto": "Kkkkkkkkk"
+      },
+      {
+        "autor": "@Nothing23333",
+        "likes": 0,
+        "h_char": 0.71,
+        "chars": 177,
+        "emoji_puro": false,
+        "texto": "32:26 KKKKKKKKKJJJJJKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKJKKKKKKKKKKKKJJJJJKKKKKKKKKKKKKKKKKKJJJJJKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKJKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKJKKKKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@Rick-bu9dr",
+        "likes": 0,
+        "h_char": 0.74,
+        "chars": 36,
+        "emoji_puro": false,
+        "texto": "4:27 kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@slasemnome7270",
+        "likes": 0,
+        "h_char": 0.81,
+        "chars": 32,
+        "emoji_puro": false,
+        "texto": "8:50 KKKKKKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@Johnwellysonnm",
+        "likes": 0,
+        "h_char": 0.82,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "Klkkkkkkkkkk"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@kassildesopassarodefogo2534",
+        "likes": 0,
+        "h_char": 5.12,
+        "chars": 306,
+        "emoji_puro": false,
+        "texto": "Nando, de boas, mas os senhores não podem brincar de mimimi (tá bom).\n\nDEVEM SE UNIR CONTRA AQUELE ESTELIONATÁRIO DE M#®€@ QUE ESTÁ NA PRESIDÊNCIA!\nPense num nojo quando vi aquele vigarista estava na câmara discursando com cara de pau a vinda dos dois presidentes das casas começando pelo:\n- \"Até 2022\" 😬😬😬"
+      },
+      {
+        "autor": "@acervodavida",
+        "likes": 0,
+        "h_char": 5.07,
+        "chars": 567,
+        "emoji_puro": false,
+        "texto": "Nando Moura ,o seu grande problema é a prepotência, por mais que vá falar que não precisa de mim ou qualquer outro escrito de seu canal vc é um youtuber e conceguiu alcançar uma segurança financeira por meio desta ferramenta é deve respeito a cada inscrito aqui mas vc não é dono da verdade tem que assumir erros e fazer um mea culpa coisa que os caras que vc diz odiar fizeram, NAO DA PRA FICAR ACOMPANHANDO UM CANAL QUE DE UM CARA QUE ACHA QUE É O PANTEÃO DA VERDADE ABRAÇOS MINHA INSCRIÇÃO ESTA CANCELADA ,ESPERO QUE MELHORE PRA UM DIA QUEM SABE VOLTAR A SEGUILO.."
+      },
+      {
+        "autor": "@luizneto1888",
+        "likes": 0,
+        "h_char": 4.95,
+        "chars": 702,
+        "emoji_puro": false,
+        "texto": "Rapaz, para de falar de cristianismo e começa a viver o cristianismo. Para e veja o estrago que VOCÊ já fez apoiando e promovendo: ALLAN DOS SANTOS; JACARÉ DE TANGA; OLAVO DE CARVALHO; BOLSONAROS; BERNARDO KUSTER; CARTEIRO REAÇA; pra ficar só em alguns exemplos. E olha o que esses garotos já fizeram efetivamente pelo país! Eles não ficam aí com a bunda na cadeira vendendo cursos em proveito próprio. A mulecada deu muito mais a cara a tapa do que você, estão se provando na política e você fica procurando pêlo em ovo pra criticá-los? Rapaz, tem que tomar vergonha na cara e dar o braço a torcer... Ninguém é perfeito. Nem eles e nem você, mas estou pra ver alguém mais orgulhoso e vaidoso que você."
+      },
+      {
+        "autor": "@marcelr.m.989",
+        "likes": 0,
+        "h_char": 4.94,
+        "chars": 161,
+        "emoji_puro": false,
+        "texto": "E COMO SERIA O TIPO DE VÍDEOS DE VCS HOJE SE O HADDAD GANHASSE ??? A população sempre tem que escolher a merda que fede menos... PT? Nada pior que essa facção!!!"
+      },
+      {
+        "autor": "@AK-Kessler0907",
+        "likes": 0,
+        "h_char": 4.91,
+        "chars": 317,
+        "emoji_puro": false,
+        "texto": "MOLECADA NÃO CAIAM NESSA.\nÓbvio que saber inglês é ÚTIL PRA CACETE.\nMas porra vender curso de Francês e Italiano pra pirralhos de 20 anos que mal portuguÊs sabem falar?\nCrianças sonhadoras que tem nada no currículo tão achando que vao cair na europa e virar classe média pq falam o idioma local? KKKKKKKK\nDá um tempo."
+      },
+      {
+        "autor": "@AllandosPanos",
+        "likes": 0,
+        "h_char": 4.87,
+        "chars": 161,
+        "emoji_puro": false,
+        "texto": "Nando Moura da views. Vou lhe usar! Rs.\nAllan dos Santos, CAIU!\r\nAgora não adianta gritar: \r\nME AJUDA, MEEEU PREEESIDENTE!!!\r\nO Mito só tem olhos para o CENTRÃO."
+      },
+      {
+        "autor": "@ThiagoNOliveira",
+        "likes": 0,
+        "h_char": 4.84,
+        "chars": 142,
+        "emoji_puro": false,
+        "texto": "O Arthur falou que a data tinha mudado em um video sim Nando. Ele até cita você. Foi bem no final do video. https://youtu.be/b-k5WDJuosY?t=769"
+      },
+      {
+        "autor": "@NandoMouraOficial",
+        "likes": 0,
+        "h_char": 4.83,
+        "chars": 117,
+        "emoji_puro": false,
+        "texto": "A SAIDA PARA O BRASIL É O AEROPORTO:\nhttps://cursosnandomoura.com/\nAMANHÃ PODE NÃO TER MAIS. A oportunidade é ESSA!!!"
+      },
+      {
+        "autor": "@wmsfsr1373",
+        "likes": 0,
+        "h_char": 4.82,
+        "chars": 202,
+        "emoji_puro": false,
+        "texto": " @maxisdead2153  Direita, esquerda, centro... No fundo todos tem o mesmo plano. Poder, poder e mais poder. Não se ve ninguem discutindo ou querendo algo assim https://www.youtube.com/watch?v=g-X_ACmw8GY"
+      },
+      {
+        "autor": "@xdouglasgkx",
+        "likes": 0,
+        "h_char": 4.82,
+        "chars": 378,
+        "emoji_puro": false,
+        "texto": "Mas que car@lho. O Nando e o Kim não tem whatsapp não? Vão conversar lá ... O Nando fala do marketing do MBL mas faz o mesmo? O MBL não quer treta, mas vídeo falando do Nando?. sou muito mais do lado do MBL porém sempre escuto o Nando.. vcs querem o que? Um quer vender livro e o outro quer vender curso de idioma. É isso?. Vcs dois estão iguais.. PAREM COM ESSA MERDA DE TRETA."
+      }
+    ]
+  }
+}

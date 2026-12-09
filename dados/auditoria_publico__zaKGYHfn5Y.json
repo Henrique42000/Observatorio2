@@ -1,0 +1,877 @@
+{
+  "video_id": "_zaKGYHfn5Y",
+  "gerado_em": "2026-11-09 03:34:25 BRT",
+  "total_comentarios": 49,
+  "autores_unicos": 44,
+  "duracao_video_seg": 2325,
+  "curtidas": {
+    "total_likes": 201,
+    "media": 4.1,
+    "mediana": 0,
+    "maximo": 51,
+    "gini": 0.8289,
+    "pct_zero_likes": 55.1,
+    "concentracao_top5_pct": 69.2,
+    "concentracao_top10_pct": 91.0,
+    "concentracao_top10pct_pct": 62.2
+  },
+  "threads": {
+    "comentarios_raiz": 40,
+    "respostas": 9,
+    "taxa_resposta_pct": 18.4,
+    "raizes_com_resposta": 7,
+    "max_respostas_em_uma_raiz": 2,
+    "top_raizes": [
+      {
+        "raiz_id": "Ugz1z-3XX4Kme5pYrNp4AaABAg",
+        "autor_raiz": "@pedroklausing",
+        "respostas": 2,
+        "texto_raiz": "o maior problema do nando é que ele não tem noção do peso das denuncias dele, o cara fala na mesma intensidade as ligações do MBL com membros neonazistas e um t"
+      },
+      {
+        "raiz_id": "Ugz1z-3XX4Kme5pYrNp4AaABAg.Ab6MA24jXChAb6MJmFf9pt",
+        "autor_raiz": "@donizetevida2149",
+        "respostas": 2,
+        "texto_raiz": "Se fosse absurdo, MBL iria levar pra justiça"
+      },
+      {
+        "raiz_id": "UgyQylodY8Mv74xclt94AaABAg",
+        "autor_raiz": "@alangabriel3190",
+        "respostas": 1,
+        "texto_raiz": "Nando moura tenta ser moralista mas nuca indicou um político sem se arrepender depois"
+      },
+      {
+        "raiz_id": "UgyQylodY8Mv74xclt94AaABAg.Ab6NgtHDmv5Ab6OExXxR58",
+        "autor_raiz": "@EnemyDownPlayer",
+        "respostas": 1,
+        "texto_raiz": "E há possibilidade de indicar um político e não se arrepender depois? São antagônicos"
+      },
+      {
+        "raiz_id": "UgxhUyREqUxLM1vHDi94AaABAg",
+        "autor_raiz": "@carolineshanassis580",
+        "respostas": 1,
+        "texto_raiz": "Luide, minha cunhada é católica e de direita. Fala que é impossível ser católico e de esquerda. Você teria conteúdo católico de esquerda pra indicar? Falando es"
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@antonioon3157",
+        "respostas": 3
+      },
+      {
+        "autor": "@EnemyDownPlayer",
+        "respostas": 1
+      },
+      {
+        "autor": "@theratsunny",
+        "respostas": 1
+      },
+      {
+        "autor": "@marcothullyo1469",
+        "respostas": 1
+      },
+      {
+        "autor": "@donizetevida2149",
+        "respostas": 1
+      },
+      {
+        "autor": "@JoaquimNeto-p7h",
+        "respostas": 1
+      },
+      {
+        "autor": "@pedroklausing",
+        "respostas": 1
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@Jvitoralv77",
+        "comentarios": 2
+      },
+      {
+        "autor": "@Guisantz",
+        "comentarios": 1
+      },
+      {
+        "autor": "@senasenasenasenasena",
+        "comentarios": 1
+      },
+      {
+        "autor": "@vitormacedo13",
+        "comentarios": 1
+      },
+      {
+        "autor": "@RenatooLC",
+        "comentarios": 1
+      },
+      {
+        "autor": "@Heron-8ss",
+        "comentarios": 1
+      },
+      {
+        "autor": "@maycolsilva1115",
+        "comentarios": 1
+      },
+      {
+        "autor": "@Bombermix",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 27,
+      "escarnio": 11,
+      "elogio": 4,
+      "tecnico": 4,
+      "indignacao": 3
+    },
+    "percentual": {
+      "neutro": 55.1,
+      "escarnio": 22.4,
+      "elogio": 8.2,
+      "tecnico": 8.2,
+      "indignacao": 6.1
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 10,
+      "likes_acumulados": 40
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "STF",
+      "mencoes": 1,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 1,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 1,
+      "likes_acumulados": 10
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 1,
+    "comentarios_distintos": 1,
+    "faixas_decimais": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "03:41",
+        "segundos": 221,
+        "autor": "@bru-dd",
+        "likes": 2,
+        "texto": "3:41 luidi, esse escândalo do master é pluripartidario. O vorcaro quis se proteger de todos os lados. Na camara foi por um lado, no supremo foi por outro, na faria lima por outro, na bahia por outro... o cara foi um maes"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.955,
+    "h_char_mediana": 4.05,
+    "abaixo_limiar_sintetico": 0,
+    "reacao_afetiva_sem_conteudo": 0
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "Ugzp8SjFSfwd09-Lp0N4AaABAg",
+        "author": "@Jvitoralv77",
+        "author_id": "UCEJab9xQlBkmAMvkPDOHcAw",
+        "text": "Depois das eleições,o Nando Moura PRECISA fazer a Review do último Homem Aranha",
+        "likes": 51,
+        "timestamp": 1790184660,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz1F6TbgsIveEbMyvl4AaABAg",
+        "author": "@matheusroberto2076",
+        "author_id": "UCH7Jf0F2wvN0Rljrhg9ARNA",
+        "text": "O CARA FICOU DE QUATRO FALANDO DE NAZISMO WTF KKKKKKKKKKKKKKKKKKKKK",
+        "likes": 31,
+        "timestamp": 1790184840,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyxs5VCiv8x0tP1qOl4AaABAg",
+        "author": "@romvector",
+        "author_id": "UCUZbJjbw64jwjy4t4bxID6w",
+        "text": "vamos aproveitar a seção de comentários antes que os bots acordem. \ndaqui a pouco chega a tropa inteira pra atacar o mensageiro em coro, repetir a mesma frase com palavras diferentes e passar bem longe da inconveniência de responder à mensagem.",
+        "likes": 24,
+        "timestamp": 1790185140,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxSaV8SPkjEluEUULx4AaABAg",
+        "author": "@fsociety9999",
+        "author_id": "UCs4EvzoKh7ZxHzb6JpRSDVw",
+        "text": "É engraçado pq o MBL tá em campanha eleitoral, mas tá dedicando energia focada no Nando Moura. Aí ficaram uma semana prometendo uma \"bomba\", todo mundo cagou pro que saiu e agr vai ficar essa guerra de podcast até o dia da eleição.\n\nDito isso Nando Moura você está convidado para o podcast Broxada Sinistra",
+        "likes": 19,
+        "timestamp": 1790184720,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzGIVfwHwOiNN3AImR4AaABAg",
+        "author": "@luisvilla8402",
+        "author_id": "UCYSAwrQPhqrc98gx5Svwekw",
+        "text": "O que o Nando Moura fez nesse episódio do flow foi HISTÓRICO. \nO cara é muito showman, não tem jeito",
+        "likes": 14,
+        "timestamp": 1790185500,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw_TyDxo36yTIfAMnd4AaABAg",
+        "author": "@AcazSantos",
+        "author_id": "UC_6UPvdaXNiv9DD7YWwRZAQ",
+        "text": "nessa ai eu torço que a briga continua",
+        "likes": 11,
+        "timestamp": 1790184660,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyanwDlhn4KYPT6w0J4AaABAg",
+        "author": "@AntonioJose-sr4ni",
+        "author_id": "UC0LEpR0YXqpxr0dDulxYBqQ",
+        "text": "MBL tem que acabar",
+        "likes": 10,
+        "timestamp": 1790184660,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz1z-3XX4Kme5pYrNp4AaABAg",
+        "author": "@pedroklausing",
+        "author_id": "UC3x7b0jtnHr4sATCQFEmAAg",
+        "text": "o maior problema do nando é que ele não tem noção do peso das denuncias dele, o cara fala na mesma intensidade as ligações do MBL com membros neonazistas e um tweet do renan santos de 2011 exaltando admiração por deuses gregos KKKKKKKKKKKKKK",
+        "likes": 10,
+        "timestamp": 1790184600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyY-GwOGWEKL-BckR54AaABAg",
+        "author": "@yleomuniz",
+        "author_id": "UCfrIIys_WiHQp5lPDt2hPmw",
+        "text": "Gênio do entretenimento",
+        "likes": 8,
+        "timestamp": 1790184540,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw_TyDxo36yTIfAMnd4AaABAg.Ab6ME24ZCX4Ab6OEp88meo",
+        "author": "@marcothullyo1469",
+        "author_id": "UC4lles8gAokmRsMQcCRp2gQ",
+        "text": "Eu não. A briga é mt desproporcional\n\nInfluenciador que as vezes é mt babaca vs Os anticristos",
+        "likes": 5,
+        "timestamp": 1790185680,
+        "parent_id": "Ugw_TyDxo36yTIfAMnd4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyuAJxF2ekNRtXSCk94AaABAg",
+        "author": "@leonardocamargo4346",
+        "author_id": "UChzgpZ4-tuCnXH5-XDVSjMg",
+        "text": "esse já ta totó da cabeça",
+        "likes": 3,
+        "timestamp": 1790184600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyQylodY8Mv74xclt94AaABAg",
+        "author": "@alangabriel3190",
+        "author_id": "UCwGSbRtle28zP1GNUHjxBeA",
+        "text": "Nando moura tenta ser moralista mas nuca indicou um político sem se arrepender depois",
+        "likes": 2,
+        "timestamp": 1790185440,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz7jMGIFekScxi7sSR4AaABAg",
+        "author": "@bru-dd",
+        "author_id": "UCn_L5dqC5SSuZcSlHeBI6nA",
+        "text": "3:41 luidi, esse escândalo do master é pluripartidario. O vorcaro quis se proteger de todos os lados. Na camara foi por um lado, no supremo foi por outro, na faria lima por outro, na bahia por outro... o cara foi um maestro de politicos corruptos de todos os espectros.",
+        "likes": 2,
+        "timestamp": 1790185260,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxhUyREqUxLM1vHDi94AaABAg",
+        "author": "@carolineshanassis580",
+        "author_id": "UCa4jTeuzEQdoIrsbX-zmCpQ",
+        "text": "Luide, minha cunhada é católica e de direita. Fala que é impossível ser católico e de esquerda. Você teria conteúdo católico de esquerda pra indicar? Falando especificamente sobre o catolicismo tem muito mais a ver com a esquerda.",
+        "likes": 2,
+        "timestamp": 1790185260,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyO2mwINVhVXa8ufEh4AaABAg",
+        "author": "@LeandroCunha_85",
+        "author_id": "UCQgbUPcTvX2eZTx0a5Qev8g",
+        "text": "Nando Moura tinha que fazer show de stand up para evangélicos e direitistas.",
+        "likes": 2,
+        "timestamp": 1790184960,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxaqhtgWR8VM-_OMox4AaABAg",
+        "author": "@Bombermix",
+        "author_id": "UCUM3jG4VTzz6LKSrlP_Fliw",
+        "text": "N sentia um desconforto /vergonha alheia assim desde aquele episodio do the office que o michael scott oferece pagar a faculdade de toda a turma e n ter o dinheiro",
+        "likes": 1,
+        "timestamp": 1790185860,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwiWz5WYaMZSUaquqN4AaABAg",
+        "author": "@fa.de.crystal.beastx",
+        "author_id": "UCqBDciagZexhXr69_Ul1RyA",
+        "text": "Os caras vão ignorar as acusações kkkk vou só falar da loucura",
+        "likes": 1,
+        "timestamp": 1790185860,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzPq2hfy3-3uWK2mx14AaABAg",
+        "author": "@Guiguitt",
+        "author_id": "UC3vVEpsGnjH_QVjjuvQf5qA",
+        "text": "video: a\nLuide: corpo de cristo, catequese, espirito santo, igreja, excomungado\n\nkkkkkkkkkk",
+        "likes": 1,
+        "timestamp": 1790185680,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy1zI0F_tbwYmz7giJ4AaABAg",
+        "author": "@antonioon3157",
+        "author_id": "UCCOfNzPGUElChQdlGR2SzMw",
+        "text": "Devemos agradecer ao ódio do Nando Moura pelo ódio ao MBL.\nMBL é um dos candidatos a comandar o Bolsonarismo",
+        "likes": 1,
+        "timestamp": 1790185440,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw92a1HkV1v-PxrGxR4AaABAg",
+        "author": "@RamdomBrazilian",
+        "author_id": "UCAgLl6xc0yA0KaqdCFyPTVA",
+        "text": "A briga mais esquizofrênica possível. Tá dando pena de rir do Nando",
+        "likes": 1,
+        "timestamp": 1790185380,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugynv00KAuwRaQyblUl4AaABAg",
+        "author": "@ThiagoRiccelly",
+        "author_id": "UCV63UH19Wep5-v9Rt7s6AQg",
+        "text": "Um deleite.",
+        "likes": 1,
+        "timestamp": 1790184480,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgytZrtcj29NxixkX0p4AaABAg",
+        "author": "@rafaelvebercarvalho",
+        "author_id": "UCgY0W709IYmejfkyu6a3bnQ",
+        "text": "Já ficou maluco",
+        "likes": 1,
+        "timestamp": 1790184420,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyJTfS2pI7JWLL_1wJ4AaABAg",
+        "author": "@Guisantz",
+        "author_id": "UCGR3TdiRMl4jbOg6rbtgcvA",
+        "text": "Quando você MONARKA do jeito correto.",
+        "likes": 0,
+        "timestamp": 1790186076,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwDJLVKgH1osUcboP54AaABAg",
+        "author": "@senasenasenasenasena",
+        "author_id": "UCOPc4CRS7rdjovfH06KyP1A",
+        "text": "Os cowboy do agro, \nvamos tomar uma e ficar sabooor embriagado\ndentro da dodge ram com as boiadera de barretão\n\ndescendo até o chão",
+        "likes": 0,
+        "timestamp": 1790186100,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwIoMVMPUe8RgusbGx4AaABAg",
+        "author": "@vitormacedo13",
+        "author_id": "UCpchag--1i_unDpUg3S05Yw",
+        "text": "Totalmente pinel kkkk",
+        "likes": 0,
+        "timestamp": 1790186040,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "Ugz7jMGIFekScxi7sSR4AaABAg",
+        "author": "@bru-dd",
+        "author_id": "UCn_L5dqC5SSuZcSlHeBI6nA",
+        "text": "3:41 luidi, esse escândalo do master é pluripartidario. O vorcaro quis se proteger de todos os lados. Na camara foi por um lado, no supremo foi por outro, na faria lima por outro, na bahia por outro... o cara foi um maestro de politicos corruptos de todos os espectros.",
+        "likes": 2,
+        "timestamp": 1790185260,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgyJTfS2pI7JWLL_1wJ4AaABAg",
+        "author": "@Guisantz",
+        "author_id": "UCGR3TdiRMl4jbOg6rbtgcvA",
+        "text": "Quando você MONARKA do jeito correto.",
+        "likes": 0,
+        "timestamp": 1790186076,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwDJLVKgH1osUcboP54AaABAg",
+        "author": "@senasenasenasenasena",
+        "author_id": "UCOPc4CRS7rdjovfH06KyP1A",
+        "text": "Os cowboy do agro, \nvamos tomar uma e ficar sabooor embriagado\ndentro da dodge ram com as boiadera de barretão\n\ndescendo até o chão",
+        "likes": 0,
+        "timestamp": 1790186100,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwIoMVMPUe8RgusbGx4AaABAg",
+        "author": "@vitormacedo13",
+        "author_id": "UCpchag--1i_unDpUg3S05Yw",
+        "text": "Totalmente pinel kkkk",
+        "likes": 0,
+        "timestamp": 1790186040,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwzK7eQCg8zi8YIHsB4AaABAg",
+        "author": "@RenatooLC",
+        "author_id": "UCYpmI2yIX5jDiCx7HDpWMMw",
+        "text": "Eu amo o Nando Moura!\nComecei a assistir o vídeo no trabalho e quase fui demitido... nunca ri tanto.\nKkkkkkkkkkkkk",
+        "likes": 0,
+        "timestamp": 1790186040,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxFYb9B5bHzTLspHdl4AaABAg",
+        "author": "@Heron-8ss",
+        "author_id": "UC2kqY-uMy174XEv5vWlyq4A",
+        "text": "ROLIÇO (NOVAMENTE NÉ), BEM **CEVADO**, NUTRIDO, NO TALO",
+        "likes": 0,
+        "timestamp": 1790185980,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz54v-PoP2tVBNJKLh4AaABAg",
+        "author": "@maycolsilva1115",
+        "author_id": "UCtT7CX_nnM6T1yqM53i3CdA",
+        "text": "O mestres do capitalismo vai esgotar agora e vai ter que vender bem porque se o mbl ganhar na justiça ele vai ter que pagar uma grana.",
+        "likes": 0,
+        "timestamp": 1790185920,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyRpGPtDSuQLaFwhAB4AaABAg",
+        "author": "@PowerpuffBlito",
+        "author_id": "UCKDA2If782WQhsb2szHhanw",
+        "text": "O Nando Moura tá me lembrando o Trevor do GTA 5, o impressionante é que ele (provavelmente) não usa metanfetamina ou outras drogas pesadas.",
+        "likes": 0,
+        "timestamp": 1790185800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy_6f6BezFN-97g-wF4AaABAg",
+        "author": "@Jvitoralv77",
+        "author_id": "UCEJab9xQlBkmAMvkPDOHcAw",
+        "text": "Isso aqui tem que entrar no top3 performances do LuideVerso final do ano\n\nEsse maluco é um dos maiores showman do YouTube,totalmente dodói!",
+        "likes": 0,
+        "timestamp": 1790185800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyHQ0U5A92jeh7nVYN4AaABAg",
+        "author": "@diego.nicolato",
+        "author_id": "UC228fnrX72NShpTK4AMgtzQ",
+        "text": "Monark 2.0",
+        "likes": 0,
+        "timestamp": 1790185740,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz3DmLeU-OsestKv294AaABAg",
+        "author": "@GabrielSantos-hf6te",
+        "author_id": "UC0B_io3sXUpFqWJRIUaS2TQ",
+        "text": "E o prendeu matou pro Beraldo?",
+        "likes": 0,
+        "timestamp": 1790185440,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyQylodY8Mv74xclt94AaABAg.Ab6NgtHDmv5Ab6OExXxR58",
+        "author": "@EnemyDownPlayer",
+        "author_id": "UCZa_rSe05iIjuqcPkPrv93w",
+        "text": "E há possibilidade de indicar um político e não se arrepender depois? São antagônicos",
+        "likes": 0,
+        "timestamp": 1790185680,
+        "parent_id": "UgyQylodY8Mv74xclt94AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyQylodY8Mv74xclt94AaABAg.Ab6NgtHDmv5Ab6OTqPVVNa",
+        "author": "@antonioon3157",
+        "author_id": "UCCOfNzPGUElChQdlGR2SzMw",
+        "text": "​ @EnemyDownPlayer calma. Há diferença \nUma coisa é vc apoia um lixo que sempre foi lixo outra coisa é apoiar alguém que parecia íntegro e depois se mostrou lixo. \nNando apoiou Jair, MBL e acho que Moro. No que eles mudaram de lá pra cá?",
+        "likes": 0,
+        "timestamp": 1790185800,
+        "parent_id": "UgyQylodY8Mv74xclt94AaABAg.Ab6NgtHDmv5Ab6OExXxR58",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "Ugw9DFlmHUvxNJAU-aF4AaABAg",
+        "author": "@negativexp963",
+        "author_id": "UCEdMAhhYQjIhlc9UDz3raOg",
+        "text": "Alguém leva esse doidinho da praça a sério? Totalmente alucinado.",
+        "likes": 0,
+        "timestamp": 1790185020,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwxaJExozXcP813gt94AaABAg",
+        "author": "@Daniel_Pinheiro29",
+        "author_id": "UCPAAf3m8gfcgvxJblSTc75Q",
+        "text": "Esse corte do Celso Rocha de Barros foi perfeito",
+        "likes": 0,
+        "timestamp": 1790185020,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw46Rb0aLj-GAk_A4l4AaABAg",
+        "author": "@ViniciusSouza-jn1lv",
+        "author_id": "UCzYv17duxzvvmrtEdP7TEPw",
+        "text": "Orações e pornô, AMÉM!",
+        "likes": 0,
+        "timestamp": 1790184780,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyuHLT3Ik-yn9PwLmh4AaABAg",
+        "author": "@AdolfoNeto-s3l",
+        "author_id": "UCniD9WF4v7iQ-mxr5H0tWwg",
+        "text": "Quem ainda apoia o mbl depois de ver essa entrevista é da mesma laia do brigadeiro e Guto abortarias",
+        "likes": 0,
+        "timestamp": 1790184720,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzp8SjFSfwd09-Lp0N4AaABAg.Ab6MIkqetyEAb6P2MLrPLJ",
+        "author": "@theratsunny",
+        "author_id": "UCRrtNzgzK1vpQBqIYZ42aIw",
+        "text": "O cara precisa de terapia depois disso, meu deus eu to é com medo do que ele tá fazendo em casa com essa raiva toda",
+        "likes": 0,
+        "timestamp": 1790186100,
+        "parent_id": "Ugzp8SjFSfwd09-Lp0N4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz1z-3XX4Kme5pYrNp4AaABAg.Ab6MA24jXChAb6MJmFf9pt",
+        "author": "@donizetevida2149",
+        "author_id": "UCgbe4HP2w4W4m8zLce0nXvQ",
+        "text": "Se fosse absurdo, MBL iria levar pra justiça",
+        "likes": 0,
+        "timestamp": 1790184720,
+        "parent_id": "Ugz1z-3XX4Kme5pYrNp4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz1z-3XX4Kme5pYrNp4AaABAg.Ab6MA24jXChAb6N6YQd0ks",
+        "author": "@JoaquimNeto-p7h",
+        "author_id": "UCjivyrQQANN7l431b7eznXg",
+        "text": "​ @donizetevida2149 mas levou a justiça, inclusive a PF já intimou algumas pessoas",
+        "likes": 0,
+        "timestamp": 1790185080,
+        "parent_id": "Ugz1z-3XX4Kme5pYrNp4AaABAg.Ab6MA24jXChAb6MJmFf9pt",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz1z-3XX4Kme5pYrNp4AaABAg.Ab6MA24jXChAb6NDHOOsnd",
+        "author": "@pedroklausing",
+        "author_id": "UC3x7b0jtnHr4sATCQFEmAAg",
+        "text": " @donizetevida2149  tá atrasado meu amigo, tá rolando vários processos",
+        "likes": 0,
+        "timestamp": 1790185140,
+        "parent_id": "Ugz1z-3XX4Kme5pYrNp4AaABAg.Ab6MA24jXChAb6MJmFf9pt",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz1z-3XX4Kme5pYrNp4AaABAg.Ab6MA24jXChAb6OYKa-o6t",
+        "author": "@antonioon3157",
+        "author_id": "UCCOfNzPGUElChQdlGR2SzMw",
+        "text": "MBL fez denuncia crime contra o Nando e foi negado.",
+        "likes": 0,
+        "timestamp": 1790185860,
+        "parent_id": "Ugz1z-3XX4Kme5pYrNp4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxaqhtgWR8VM-_OMox4AaABAg",
+        "author": "@Bombermix",
+        "author_id": "UCUM3jG4VTzz6LKSrlP_Fliw",
+        "text": "N sentia um desconforto /vergonha alheia assim desde aquele episodio do the office que o michael scott oferece pagar a faculdade de toda a turma e n ter o dinheiro",
+        "likes": 1,
+        "timestamp": 1790185860,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwiWz5WYaMZSUaquqN4AaABAg",
+        "author": "@fa.de.crystal.beastx",
+        "author_id": "UCqBDciagZexhXr69_Ul1RyA",
+        "text": "Os caras vão ignorar as acusações kkkk vou só falar da loucura",
+        "likes": 1,
+        "timestamp": 1790185860,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzPq2hfy3-3uWK2mx14AaABAg",
+        "author": "@Guiguitt",
+        "author_id": "UC3vVEpsGnjH_QVjjuvQf5qA",
+        "text": "video: a\nLuide: corpo de cristo, catequese, espirito santo, igreja, excomungado\n\nkkkkkkkkkk",
+        "likes": 1,
+        "timestamp": 1790185680,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@ThiagoRiccelly",
+        "likes": 1,
+        "h_char": 2.85,
+        "chars": 11,
+        "emoji_puro": false,
+        "texto": "Um deleite."
+      },
+      {
+        "autor": "@yleomuniz",
+        "likes": 8,
+        "h_char": 3.08,
+        "chars": 23,
+        "emoji_puro": false,
+        "texto": "Gênio do entretenimento"
+      },
+      {
+        "autor": "@diego.nicolato",
+        "likes": 0,
+        "h_char": 3.17,
+        "chars": 10,
+        "emoji_puro": false,
+        "texto": "Monark 2.0"
+      },
+      {
+        "autor": "@samuverso",
+        "likes": 0,
+        "h_char": 3.24,
+        "chars": 35,
+        "emoji_puro": false,
+        "texto": "Orações e porno me pegou kkkkkkkkkk"
+      },
+      {
+        "autor": "@rafaelvebercarvalho",
+        "likes": 1,
+        "h_char": 3.24,
+        "chars": 15,
+        "emoji_puro": false,
+        "texto": "Já ficou maluco"
+      },
+      {
+        "autor": "@vitormacedo13",
+        "likes": 0,
+        "h_char": 3.26,
+        "chars": 21,
+        "emoji_puro": false,
+        "texto": "Totalmente pinel kkkk"
+      },
+      {
+        "autor": "@leonardocamargo4346",
+        "likes": 3,
+        "h_char": 3.35,
+        "chars": 25,
+        "emoji_puro": false,
+        "texto": "esse já ta totó da cabeça"
+      },
+      {
+        "autor": "@matheusroberto2076",
+        "likes": 31,
+        "h_char": 3.39,
+        "chars": 67,
+        "emoji_puro": false,
+        "texto": "O CARA FICOU DE QUATRO FALANDO DE NAZISMO WTF KKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@AntonioJose-sr4ni",
+        "likes": 10,
+        "h_char": 3.46,
+        "chars": 18,
+        "emoji_puro": false,
+        "texto": "MBL tem que acabar"
+      },
+      {
+        "autor": "@marcelomartins1110",
+        "likes": 0,
+        "h_char": 3.57,
+        "chars": 30,
+        "emoji_puro": false,
+        "texto": "Fernando Henrique é ateu carai"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@luisvilla8402",
+        "likes": 14,
+        "h_char": 4.68,
+        "chars": 100,
+        "emoji_puro": false,
+        "texto": "O que o Nando Moura fez nesse episódio do flow foi HISTÓRICO. \nO cara é muito showman, não tem jeito"
+      },
+      {
+        "autor": "@Jvitoralv77",
+        "likes": 51,
+        "h_char": 4.6,
+        "chars": 79,
+        "emoji_puro": false,
+        "texto": "Depois das eleições,o Nando Moura PRECISA fazer a Review do último Homem Aranha"
+      },
+      {
+        "autor": "@babiloniaNaosk8bb",
+        "likes": 0,
+        "h_char": 4.59,
+        "chars": 183,
+        "emoji_puro": false,
+        "texto": "O Nando m mndou muita verdades contra. Seit4 di4bolic4 mbl e seu amor por naz como CURTIS YARVIN  😶‍🌫️😶‍🌫️😶‍🌫️😶‍🌫️😶‍🌫️😶‍🌫️😶‍🌫️😶‍🌫️😶‍🌫️😶‍🌫️😶‍🌫️😶‍🌫️😶‍🌫️😶‍🌫️😶‍🌫️😶‍🌫️😶‍🌫️😶‍🌫️😶‍🌫️😶‍🌫️😶‍🌫️🤔"
+      },
+      {
+        "autor": "@antonioon3157",
+        "likes": 0,
+        "h_char": 4.58,
+        "chars": 237,
+        "emoji_puro": false,
+        "texto": "​ @EnemyDownPlayer calma. Há diferença \nUma coisa é vc apoia um lixo que sempre foi lixo outra coisa é apoiar alguém que parecia íntegro e depois se mostrou lixo. \nNando apoiou Jair, MBL e acho que Moro. No que eles mudaram de lá pra cá?"
+      },
+      {
+        "autor": "@marcothullyo1469",
+        "likes": 5,
+        "h_char": 4.41,
+        "chars": 94,
+        "emoji_puro": false,
+        "texto": "Eu não. A briga é mt desproporcional\n\nInfluenciador que as vezes é mt babaca vs Os anticristos"
+      },
+      {
+        "autor": "@JoaquimNeto-p7h",
+        "likes": 0,
+        "h_char": 4.38,
+        "chars": 82,
+        "emoji_puro": false,
+        "texto": "​ @donizetevida2149 mas levou a justiça, inclusive a PF já intimou algumas pessoas"
+      },
+      {
+        "autor": "@fsociety9999",
+        "likes": 19,
+        "h_char": 4.38,
+        "chars": 306,
+        "emoji_puro": false,
+        "texto": "É engraçado pq o MBL tá em campanha eleitoral, mas tá dedicando energia focada no Nando Moura. Aí ficaram uma semana prometendo uma \"bomba\", todo mundo cagou pro que saiu e agr vai ficar essa guerra de podcast até o dia da eleição.\n\nDito isso Nando Moura você está convidado para o podcast Broxada Sinistra"
+      },
+      {
+        "autor": "@PowerpuffBlito",
+        "likes": 0,
+        "h_char": 4.34,
+        "chars": 139,
+        "emoji_puro": false,
+        "texto": "O Nando Moura tá me lembrando o Trevor do GTA 5, o impressionante é que ele (provavelmente) não usa metanfetamina ou outras drogas pesadas."
+      },
+      {
+        "autor": "@RamdomBrazilian",
+        "likes": 1,
+        "h_char": 4.3,
+        "chars": 67,
+        "emoji_puro": false,
+        "texto": "A briga mais esquizofrênica possível. Tá dando pena de rir do Nando"
+      },
+      {
+        "autor": "@Jvitoralv77",
+        "likes": 0,
+        "h_char": 4.29,
+        "chars": 139,
+        "emoji_puro": false,
+        "texto": "Isso aqui tem que entrar no top3 performances do LuideVerso final do ano\n\nEsse maluco é um dos maiores showman do YouTube,totalmente dodói!"
+      }
+    ]
+  }
+}

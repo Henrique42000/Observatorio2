@@ -1,0 +1,769 @@
+{
+  "video_id": "oz4uhomQdqo",
+  "gerado_em": "2026-12-09 01:19:31 BRT",
+  "total_comentarios": 64,
+  "autores_unicos": 57,
+  "duracao_video_seg": 797,
+  "curtidas": {
+    "coletado": true,
+    "total_likes": 161,
+    "media": 2.52,
+    "mediana": 1,
+    "maximo": 20,
+    "gini": 0.718,
+    "pct_zero_likes": 43.8,
+    "concentracao_top5_pct": 46,
+    "concentracao_top10_pct": 65.8,
+    "concentracao_top10pct_pct": 54.7
+  },
+  "threads": {
+    "comentarios_raiz": 52,
+    "respostas": 12,
+    "taxa_resposta_pct": 18.8,
+    "raizes_com_resposta": 8,
+    "max_respostas_em_uma_raiz": 3,
+    "top_raizes": [
+      {
+        "raiz_id": "UgxBAex6VtHXQZ0_tah4AaABAg",
+        "autor_raiz": "@PietraParker",
+        "respostas": 3,
+        "texto_raiz": "Malevola bateu foi pouco"
+      },
+      {
+        "raiz_id": "Ugy5FPkC5tJ9DAMxo6p4AaABAg",
+        "autor_raiz": "@RYANBUSP",
+        "respostas": 2,
+        "texto_raiz": "ELA N ACEITA DEBOCHE"
+      },
+      {
+        "raiz_id": "UgyD1NmQINlKfOzrOK94AaABAg",
+        "autor_raiz": "@Madruga1601",
+        "respostas": 2,
+        "texto_raiz": "Teve 2 erros nesse caso: \n1º Ele não foi  preso \n2º Saiu vivo"
+      },
+      {
+        "raiz_id": "Ugyo3pfgxUrmZjg2v9p4AaABAg",
+        "autor_raiz": "@Jonas.G.A",
+        "respostas": 1,
+        "texto_raiz": "Eu achei que a integra inocentou ela."
+      },
+      {
+        "raiz_id": "Ugyzw4-ukOONctmPm0F4AaABAg",
+        "autor_raiz": "@luisaLinda-s9o",
+        "respostas": 1,
+        "texto_raiz": "DEUSAAAAA 👑👸"
+      },
+      {
+        "raiz_id": "Ugx5zIerIs1OrMkA2Ct4AaABAg",
+        "autor_raiz": "@felipeleal7048",
+        "respostas": 1,
+        "texto_raiz": "Uma diva ❤❤❤"
+      },
+      {
+        "raiz_id": "Ugwis5p9nbAyIcUAUvN4AaABAg",
+        "autor_raiz": "@JulioRamos-sm7ft",
+        "respostas": 1,
+        "texto_raiz": "Alguém me responde uma coisinha, \nEsse canal é de red PILL?"
+      },
+      {
+        "raiz_id": "Ugw8jTKYjOQYUY8If154AaABAg",
+        "autor_raiz": "@mariahelena3690",
+        "respostas": 1,
+        "texto_raiz": "Rainha é meu ovo"
+      }
+    ]
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 43,
+      "escarnio": 11,
+      "tecnico": 0,
+      "elogio": 10
+    },
+    "percentual": {
+      "neutro": 67.2,
+      "escarnio": 17.2,
+      "tecnico": 0,
+      "elogio": 15.6
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Malévola Alves",
+      "mencoes": 10,
+      "likes_acumulados": 47
+    },
+    {
+      "ator": "Megafone / Agressão Física",
+      "mencoes": 4,
+      "likes_acumulados": 26
+    },
+    {
+      "ator": "Engenheiro Léo",
+      "mencoes": 3,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "Polícia / Justiça / Lei",
+      "mencoes": 2,
+      "likes_acumulados": 13
+    },
+    {
+      "ator": "RedCast / Júnior Masters",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Transfobia / Pauta Trans",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Ricardo Ventura",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "Redpill / Conservadores",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 1,
+    "comentarios_distintos": 1,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "10:53",
+        "segundos": 653,
+        "autor": "@carloseduardo-ld9bo",
+        "likes": 0,
+        "texto": "10:53"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.31,
+    "h_char_mediana": 3.51,
+    "abaixo_limiar_sintetico": 2,
+    "reacao_afetiva_sem_conteudo": 4
+  },
+  "brigading": {
+    "aplicavel": true,
+    "fonte": "live_chat_replay",
+    "resolucao_mediana_seg": 1,
+    "minutos_distintos": 13,
+    "media_por_minuto": 4.08,
+    "picos_z_maior_3": []
+  },
+  "reviravoltas_ironicas": [],
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgxClpu_-7ue18rO3ah4AaABAg",
+        "author": "@thuryxzt",
+        "author_id": "UCgdpI890PBgiBdsEMibKNzw",
+        "text": "Eu não aceito debocheeeee",
+        "likes": 20,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "UgxBAex6VtHXQZ0_tah4AaABAg",
+        "author": "@PietraParker",
+        "author_id": "UC7X3otpl7o9yIAP2pvIVuVA",
+        "text": "Malevola bateu foi pouco",
+        "likes": 19,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "Ugy5FPkC5tJ9DAMxo6p4AaABAg",
+        "author": "@RYANBUSP",
+        "author_id": "UCUyg_bkGiSKsE-XAFQavC8w",
+        "text": "ELA N ACEITA DEBOCHE",
+        "likes": 17,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "UgyUdW1uMoKMJzJGFtB4AaABAg",
+        "author": "@Ernane.Reis1975",
+        "author_id": "UC6XdDAQQdf2aOMJDz4tMucw",
+        "text": "\"eu quero a polícia aqui agora\"...\nNINGUÉM LIGOU PRA POLÍCIA, PQ TAVA TODO MUNDO COM O CELULAR OCUPADO, FILMANDO. kkkkkkkk\nMalévola linda, em 2028 ti quero como vereadora, e em 2030, Deputada Federal!!!!!",
+        "likes": 9,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "Ugx5zIerIs1OrMkA2Ct4AaABAg",
+        "author": "@felipeleal7048",
+        "author_id": "UCVl_aQ_y42SF3TvwZlnAniQ",
+        "text": "Uma diva ❤❤❤",
+        "likes": 9,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "UgwYdNjBxat7_Wabx_x4AaABAg",
+        "author": "@DARKANGEL-BR",
+        "author_id": "UClBGgL3607F_EH7DNPovslw",
+        "text": "No primeiro ato de violência ja deviam ter encerrado o debate. mas dobraram a aposta e a coisa escalou.",
+        "likes": 7,
+        "timestamp": 1796573529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 dias"
+      },
+      {
+        "id": "Ugx4R8jeMVhwCmsJC7l4AaABAg",
+        "author": "@Eloávitória-s9x",
+        "author_id": "UCSPHrQC0XdCZXtJkjRmf7Bw",
+        "text": "Babado",
+        "likes": 7,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "UgycCPaGCtCr7khAIO14AaABAg",
+        "author": "@quesia7859",
+        "author_id": "UC3mIhMynT080KCDdhpTXKhg",
+        "text": "E diso que eu gosto briga bora malévola bora pate mesmo patrulha foi pouco",
+        "likes": 6,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "UgxVMX42NrlRX72rSyR4AaABAg",
+        "author": "@pedrosauro-j4e",
+        "author_id": "UCUzzLZew8u1WBBzhyC07e4g",
+        "text": "Jesus Cristo como Salvador, Ele é Deus e único caminho . So Jesus salva unico Deus vivo",
+        "likes": 6,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "UgykqYEPHUvEsce6Drp4AaABAg",
+        "author": "@atokyotoni",
+        "author_id": "UCFlsA62HqiY1k1mBoH_sUEg",
+        "text": "VIVA A RAINHA MALEVOLA ❤️💯",
+        "likes": 6,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "UgwnE1teuIxCa3N8sgF4AaABAg",
+        "author": "@Erickdacostagoncalves-g5z",
+        "author_id": "UCX_DDhkpzkZGGyocH_9v_tA",
+        "text": "Tou muito feliz",
+        "likes": 4,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "UgwF2nE8wwSHUJDFdxd4AaABAg",
+        "author": "@pedrotarre",
+        "author_id": "UCHPVJtRdPAbKlBWlruEVRCw",
+        "text": "Ela arrasou muitoooooooo",
+        "likes": 4,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "UgyD1NmQINlKfOzrOK94AaABAg",
+        "author": "@Madruga1601",
+        "author_id": "UC2AeXc8455-P0p7AeBaukkg",
+        "text": "Teve 2 erros nesse caso: \n1º Ele não foi  preso \n2º Saiu vivo",
+        "likes": 4,
+        "timestamp": 1796573529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 dias (editado)"
+      },
+      {
+        "id": "Ugwz4a9UMzwV0_MVn7F4AaABAg",
+        "author": "@augustoalberto4479",
+        "author_id": "UCxmFTRDfypZSIRaeMc5vEHw",
+        "text": "Foram muito agressivos com ela e desumanos. Ela tentou conversar numa boa.",
+        "likes": 4,
+        "timestamp": 1796573529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 dias"
+      },
+      {
+        "id": "Ugy5FPkC5tJ9DAMxo6p4AaABAg.Ae2ynnNCoklAe2zJQU-DCD",
+        "author": "@nobr3_smp",
+        "author_id": "UCyHdXWSiTGohhQkMfhA460A",
+        "text": "DIVAAAA",
+        "likes": 4,
+        "timestamp": 1796487129,
+        "parent_id": "Ugy5FPkC5tJ9DAMxo6p4AaABAg",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "UgzEaaxUMNg47BMbE3V4AaABAg",
+        "author": "@alvarorodrigolagerodrigo6307",
+        "author_id": "UC89iYv95Dv1TU7l_-elUkuw",
+        "text": "Respeito e inegociável independente ser hetero ou gay, trans e etc ....pra tudo há tempo e lugar . Repito respeito ao próximo e inegociável.",
+        "likes": 3,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias (editado)"
+      },
+      {
+        "id": "Ugyo3pfgxUrmZjg2v9p4AaABAg",
+        "author": "@Jonas.G.A",
+        "author_id": "UCOufYMJQEDkpp67AnPjpNUw",
+        "text": "Eu achei que a integra inocentou ela.",
+        "likes": 3,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "UgxWDGTfY2G2YympF9N4AaABAg",
+        "author": "@Erickdacostagoncalves-g5z",
+        "author_id": "UCX_DDhkpzkZGGyocH_9v_tA",
+        "text": "Ameiii malévola vc arrasou eu te amo !!!!sou seu fã ❤",
+        "likes": 3,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "UgxDl6ZdYpA125HEDKB4AaABAg",
+        "author": "@abners.a.2989",
+        "author_id": "UCZMgU9n5QD4n0eQioA8q9KA",
+        "text": "Leo separou na primeira briga e se fudeu na segunda 😂😂😂😂😂😂😂😂",
+        "likes": 2,
+        "timestamp": 1796573529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 dias"
+      },
+      {
+        "id": "UgyvI5soUm5NTNaadd54AaABAg",
+        "author": "@Argos.oficial01",
+        "author_id": "UCue-1AFQq_uym-LbY2tyYrA",
+        "text": "Direto na cabeça 😂😂😂",
+        "likes": 2,
+        "timestamp": 1796573529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 dias"
+      },
+      {
+        "id": "Ugyzw4-ukOONctmPm0F4AaABAg",
+        "author": "@luisaLinda-s9o",
+        "author_id": "UC2U80noCquG_KeQhwwvDVGA",
+        "text": "DEUSAAAAA 👑👸",
+        "likes": 2,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "UgyV3Eto6SfuxOk4TpZ4AaABAg",
+        "author": "@AnaJulia-jt8tw",
+        "author_id": "UCswI7Fq3M5joP2Ocsym_-tg",
+        "text": "Malévola vs 28",
+        "likes": 2,
+        "timestamp": 1796573529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 dias"
+      },
+      {
+        "id": "UgzgLCkradSjQq31Sx14AaABAg",
+        "author": "@caiocezar892",
+        "author_id": "UCifOllMN5Fx1Zk8jOhxUVpw",
+        "text": "MALÉVOLA MARAVILHOSA 🎉",
+        "likes": 2,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "UgwwGzFhsR_Q2plElHp4AaABAg",
+        "author": "@leonardopereira565",
+        "author_id": "UCdiiVez_fAv6gJTzx8CpkYg",
+        "text": "PASSADO",
+        "likes": 2,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "Ugw8jTKYjOQYUY8If154AaABAg",
+        "author": "@mariahelena3690",
+        "author_id": "UCy0Hk0boKWu9-K9J6baZi0w",
+        "text": "Rainha é meu ovo",
+        "likes": 2,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "Ugxiag-381qyIREnfAp4AaABAg",
+        "author": "@carloseduardo-ld9bo",
+        "author_id": "UCv-oKCDtkeMewkML4SRvftQ",
+        "text": "10:53",
+        "likes": 0,
+        "timestamp": 1796573529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 dias"
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgxEtbSa3a40Pe-e7WN4AaABAg",
+        "author": "@joaovictormartins9537",
+        "author_id": "UCsYDsndcFKHu_eyf75f1S0A",
+        "text": "NOSSA esse capa foi lindo kkkkkk",
+        "likes": 0,
+        "timestamp": 1796659929,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "UgwKsViuEWZd0IfHQP14AaABAg",
+        "author": "@edercavalcante7054",
+        "author_id": "UCkaIlheSN28Si33fx0TSNnQ",
+        "text": "A produção pediu a Deus por um espetáculo dantesco desse,se há culpado chama-se redecast.",
+        "likes": 0,
+        "timestamp": 1796573529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 dias"
+      },
+      {
+        "id": "UgzdElsd4TcxOSoa4YN4AaABAg",
+        "author": "@priscilaoliveira9635",
+        "author_id": "UC84I_smM0vrF51j1HFQiuEQ",
+        "text": "Eu Indo em todos os videos deixando meu engajamento para que o ministerio da cura chegue em todas as pessoas, malevola curando a transfobia do Engenheiro Leo! Batizado no megafone da fé!",
+        "likes": 0,
+        "timestamp": 1796573529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 dias"
+      },
+      {
+        "id": "UgzicqOnpi2Qi0gFjWp4AaABAg",
+        "author": "@marcospaulocunha532",
+        "author_id": "UC7fNl2dTWkfe316Pw8Eol5w",
+        "text": "huAUHAHUhuaHUAhu Hater que pede pra tirar foto no final ? Namoral, esses debates sao um lixo... e quem se sujeita a isso é pior ainda",
+        "likes": 0,
+        "timestamp": 1796573529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 dias"
+      },
+      {
+        "id": "Ugwm7Vgr90j_yDhlYHZ4AaABAg",
+        "author": "@dqvileyxh",
+        "author_id": "UCuCeXhUJTa2cOHww2T4rM4Q",
+        "text": "Bem feito , jogava a cadeira logo",
+        "likes": 0,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "UgwnZPiGDZx3d4Jrtxt4AaABAg",
+        "author": "@FoxCrazy54",
+        "author_id": "UCNrA07c2LrVe6vG5N0Lz7Sw",
+        "text": "Sério que as trans brasileira aplaude o que ela fez? \n\nEu tenho respeito, mas se isso for normal e exemplo de trans, eu e grande parte da população vamos ter outra visão a partir de agora",
+        "likes": 0,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "Ugx6gWa_aLUeEylvH-14AaABAg",
+        "author": "@caramelo24-f8r",
+        "author_id": "UC2LY6eBbTw7H2w_qjcFQLAw",
+        "text": "Malandro que merda 😂😂😂.",
+        "likes": 0,
+        "timestamp": 1796573529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 dias"
+      },
+      {
+        "id": "UgzJ49D0NXygP_RTDtJ4AaABAg",
+        "author": "@diegofabiano3487",
+        "author_id": "UCj_TOnWv25mBIO88PpgHnkQ",
+        "text": "Esse engenheiro é uma piada 😅",
+        "likes": 0,
+        "timestamp": 1796659929,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "Ugwis5p9nbAyIcUAUvN4AaABAg",
+        "author": "@JulioRamos-sm7ft",
+        "author_id": "UCsPWOW9t7fWb0yaHIv7s0qg",
+        "text": "Alguém me responde uma coisinha, \nEsse canal é de red PILL?",
+        "likes": 0,
+        "timestamp": 1796573529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 dias"
+      },
+      {
+        "id": "UgyYCgOaGEEnTAzSZXJ4AaABAg",
+        "author": "@Luciana-xc6vm",
+        "author_id": "UCd4BQL0rvB-c5UTX5sCBgOA",
+        "text": "Pedem respeito mas aos olhos internacionais é Vergonhoso,viva o PT seu conteúdo .....kkkk",
+        "likes": 0,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "UgyDunCvUZtcaUStzPZ4AaABAg",
+        "author": "@PauloCesar-yd1yf",
+        "author_id": "UC0MRw5kMI7dpqryIllTBzQg",
+        "text": "É terrível, redcast! Deixaram essa criminosa sair para conseguir se aproximar e pegar o objeto e jogar no Léo era para ter apartado ela de imediato, tirado ela dalí já, com toda a força possível! Conforme ia se passando, algumas pessoas simplesmente deixaram ela correr livremente para atacar Léo e arremessar objetos! Gente que agride, vocês já se coloquem de prontidão para apartar, com força total para apartar para que coisas piores não aconteçam, a agressão direta partiu de Malévola, era para ter empurrado ela para fora desse lugar de imediato!",
+        "likes": 0,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias (editado)"
+      },
+      {
+        "id": "UgzdGFALnbHeFYTHsrZ4AaABAg",
+        "author": "@MALU.FS10",
+        "author_id": "UCagHLSToG7fNLqu5l9f9bcA",
+        "text": "Mas a malévola não é um homem biológico?",
+        "likes": 0,
+        "timestamp": 1796573529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 dias"
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "Ugyo3pfgxUrmZjg2v9p4AaABAg.Ae3O2_YCogpAe4Sp-SDkRE",
+        "author": "@felipemaelmoreira5797",
+        "author_id": "UCRfQOZkN1WuMuluq79JlH9A",
+        "text": "Difícil discordar ...",
+        "likes": 2,
+        "timestamp": 1796573529,
+        "parent_id": "Ugyo3pfgxUrmZjg2v9p4AaABAg",
+        "tempo_relativo": "há 2 dias"
+      },
+      {
+        "id": "UgxeTr8rjbXWo0AYQcR4AaABAg",
+        "author": "@CasaCasa-n2w",
+        "author_id": "UC8NAO0BKDrFMbaC1VZOOPvg",
+        "text": "Não sou trans mas adoro gente que não leva desaforo. Já sou fã.",
+        "likes": 1,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "UgwEdeY2_wI4KryYfjB4AaABAg",
+        "author": "@patriciabk2263",
+        "author_id": "UC5PXJMkjJuF8n-P41Q_g6aw",
+        "text": "Façam um programa com Ricardo Ventura X 30 binários!!!",
+        "likes": 1,
+        "timestamp": 1796758929,
+        "parent_id": "root",
+        "tempo_relativo": "há 8 horas"
+      },
+      {
+        "id": "Ugy3bNFYohGYkdHRZOp4AaABAg",
+        "author": "@Luciana-xc6vm",
+        "author_id": "UCd4BQL0rvB-c5UTX5sCBgOA",
+        "text": "Só aceito dito a sua irmã, mãe ou .. avó... internet e foda!kkkk",
+        "likes": 1,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "Ugzaic0UG7PhcYMljBZ4AaABAg",
+        "author": "@fabriciosanches17",
+        "author_id": "UCy3eqW8zThwMQ98AqBhUyUQ",
+        "text": "Maravilhosa ! ❤",
+        "likes": 1,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "UgwdTfFWiSHj__h4J7B4AaABAg",
+        "author": "@colanagoma",
+        "author_id": "UC7ndGnkPCiknwiLR3vSnwvw",
+        "text": "Ela é muito boa! PQP! Virei fã kkkkkkkkkkkkkkkkk",
+        "likes": 1,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "UgwofFtK2x8LZjvP-C54AaABAg",
+        "author": "@SUPERFERNANDOXT",
+        "author_id": "UCTVQcAxiVzuwQArvpUrCKZw",
+        "text": "Melhores ou Piores Momentos?",
+        "likes": 1,
+        "timestamp": 1796659929,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "UgxXd_n-IBLsVpwg45h4AaABAg",
+        "author": "@allangamadesouza3346",
+        "author_id": "UCP5aeCwyq6JGWtm0-VVxf8g",
+        "text": "Fada sensata ♥️♥️",
+        "likes": 1,
+        "timestamp": 1796487129,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "UgxEFhE-aD1HAPLZiUt4AaABAg",
+        "author": "@JoseErivanaldo-f2c",
+        "author_id": "UCYmah5rjfsjQE4AY38c7GmA",
+        "text": "Eita babado",
+        "likes": 1,
+        "timestamp": 1796573529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 dias"
+      },
+      {
+        "id": "UgwS5R6Hd4Q2Ps9Vl_R4AaABAg",
+        "author": "@matheuschristian5802",
+        "author_id": "UCoPlnQn6d-R6-DCkJo4-BxQ",
+        "text": "tá assoando o bigode me quebrou",
+        "likes": 1,
+        "timestamp": 1796573529,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 dias"
+      },
+      {
+        "id": "Ugx5zIerIs1OrMkA2Ct4AaABAg.Ae2vB6YblQQAe3JisgIfIj",
+        "author": "@KENJICCL",
+        "author_id": "UCSfbEBsS-tAw_GaLcFWJ3gw",
+        "text": "????",
+        "likes": 1,
+        "timestamp": 1796487129,
+        "parent_id": "Ugx5zIerIs1OrMkA2Ct4AaABAg",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "UgxEtbSa3a40Pe-e7WN4AaABAg",
+        "author": "@joaovictormartins9537",
+        "author_id": "UCsYDsndcFKHu_eyf75f1S0A",
+        "text": "NOSSA esse capa foi lindo kkkkkk",
+        "likes": 0,
+        "timestamp": 1796659929,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "author": "@viniciusvasconcelos9206",
+        "h_char": 2.375,
+        "text": "Kkkkkkkkk eu amo"
+      },
+      {
+        "author": "@luisaLinda-s9o",
+        "h_char": 2.434,
+        "text": "DEUSAAAAA 👑👸"
+      },
+      {
+        "author": "@JoseErivanaldo-f2c",
+        "h_char": 2.845,
+        "text": "Eita babado"
+      },
+      {
+        "author": "@felipeleal7048",
+        "h_char": 2.855,
+        "text": "Uma diva ❤❤❤"
+      },
+      {
+        "author": "@pedrotarre",
+        "h_char": 2.948,
+        "text": "Ela arrasou muitoooooooo"
+      },
+      {
+        "author": "@zerosama6022",
+        "h_char": 3.096,
+        "text": "Qual deles?"
+      },
+      {
+        "author": "@guilhermegva",
+        "h_char": 3.128,
+        "text": "Que mira da Ma"
+      },
+      {
+        "author": "@allangamadesouza3346",
+        "h_char": 3.146,
+        "text": "Fada sensata ♥️♥️"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "author": "@Ernane.Reis1975",
+        "h_char": 4.984,
+        "text": "\"eu quero a polícia aqui agora\"...\nNINGUÉM LIGOU PRA POLÍCIA, PQ TAVA TODO MUNDO COM O CELULAR OCUPADO, FILMANDO. kkkkkkkk\nMalévola linda, em 2028 ti quero como vereadora, e em 203"
+      },
+      {
+        "author": "@nyzz.s",
+        "h_char": 4.28,
+        "text": "​ @matheuschristian5802  Ué..."
+      },
+      {
+        "author": "@marcospaulocunha532",
+        "h_char": 4.236,
+        "text": "huAUHAHUhuaHUAhu Hater que pede pra tirar foto no final ? Namoral, esses debates sao um lixo... e quem se sujeita a isso é pior ainda"
+      },
+      {
+        "author": "@patriciabk2263",
+        "h_char": 4.225,
+        "text": "Façam um programa com Ricardo Ventura X 30 binários!!!"
+      },
+      {
+        "author": "@Luciana-xc6vm",
+        "h_char": 4.221,
+        "text": "Pedem respeito mas aos olhos internacionais é Vergonhoso,viva o PT seu conteúdo .....kkkk"
+      },
+      {
+        "author": "@JulioRamos-sm7ft",
+        "h_char": 4.22,
+        "text": "Alguém me responde uma coisinha, \nEsse canal é de red PILL?"
+      },
+      {
+        "author": "@priscilaoliveira9635",
+        "h_char": 4.149,
+        "text": "Eu Indo em todos os videos deixando meu engajamento para que o ministerio da cura chegue em todas as pessoas, malevola curando a transfobia do Engenheiro Leo! Batizado no megafone "
+      },
+      {
+        "author": "@PauloCesar-yd1yf",
+        "h_char": 4.129,
+        "text": "É terrível, redcast! Deixaram essa criminosa sair para conseguir se aproximar e pegar o objeto e jogar no Léo era para ter apartado ela de imediato, tirado ela dalí já, com toda a "
+      }
+    ]
+  }
+}

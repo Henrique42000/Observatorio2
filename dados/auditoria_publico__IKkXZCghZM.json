@@ -1,0 +1,666 @@
+{
+  "video_id": "_IKkXZCghZM",
+  "gerado_em": "2026-12-09 01:19:31 BRT",
+  "total_comentarios": 33,
+  "autores_unicos": 21,
+  "duracao_video_seg": 14233,
+  "curtidas": {
+    "coletado": true,
+    "total_likes": 56,
+    "media": 1.7,
+    "mediana": 1,
+    "maximo": 8,
+    "gini": 0.601,
+    "pct_zero_likes": 36.4,
+    "concentracao_top5_pct": 51.8,
+    "concentracao_top10_pct": 73.2,
+    "concentracao_top10pct_pct": 44.6
+  },
+  "threads": {
+    "comentarios_raiz": 29,
+    "respostas": 4,
+    "taxa_resposta_pct": 12.1,
+    "raizes_com_resposta": 4,
+    "max_respostas_em_uma_raiz": 1,
+    "top_raizes": [
+      {
+        "raiz_id": "UgzQBwbnqv-nejF8lCp4AaABAg",
+        "autor_raiz": "@mariafernandanunes6147",
+        "respostas": 1,
+        "texto_raiz": "Verdade \nTentativa de assassinato \nVerdade."
+      },
+      {
+        "raiz_id": "Ugw-j8y-yGD-wSjHm9V4AaABAg",
+        "autor_raiz": "@thaiscarolinecarvalho6410",
+        "respostas": 1,
+        "texto_raiz": "Uma coisa que me aconteceu ontem. Perguntei ao chat gpt se realmente havia doutrinação de crianças palestinas pra matar judeus, ela trouxe a informação e foi tudo certo, mas, no fim ela me perguntou se eu tbm queria um comparativo de se Israel fazia o mesmo co"
+      },
+      {
+        "raiz_id": "UgxAH-PoPSy0ntcYZG14AaABAg",
+        "autor_raiz": "@fabiofranco5796",
+        "respostas": 1,
+        "texto_raiz": "Policial é policial 24h, todo policial anda armado mesmo de folga, não sei de onde você tirou que isso não é permitido ?"
+      },
+      {
+        "raiz_id": "UgwdZoBkKNMTje2xbop4AaABAg",
+        "autor_raiz": "@mariafernandanunes6147",
+        "respostas": 1,
+        "texto_raiz": "A IA só Domina quem ingnorante"
+      }
+    ]
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 30,
+      "escarnio": 3,
+      "tecnico": 0,
+      "elogio": 0
+    },
+    "percentual": {
+      "neutro": 90.9,
+      "escarnio": 9.1,
+      "tecnico": 0,
+      "elogio": 0
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Malévola Alves",
+      "mencoes": 4,
+      "likes_acumulados": 10
+    },
+    {
+      "ator": "Megafone / Agressão Física",
+      "mencoes": 2,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "Nando Moura",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Polícia / Justiça / Lei",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 0,
+    "comentarios_distintos": 0,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": []
+  },
+  "entropia": {
+    "h_char_media": 3.61,
+    "h_char_mediana": 3.8,
+    "abaixo_limiar_sintetico": 1,
+    "reacao_afetiva_sem_conteudo": 2
+  },
+  "brigading": {
+    "aplicavel": false,
+    "resolucao_mediana_seg": 604800,
+    "minutos_distintos": 0,
+    "media_por_minuto": 0,
+    "picos_z_maior_3": [],
+    "motivo": "resolução de 604800s impede leitura por minuto nos comentários permanentes"
+  },
+  "reviravoltas_ironicas": [],
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgzQBwbnqv-nejF8lCp4AaABAg",
+        "author": "@mariafernandanunes6147",
+        "author_id": "UCV-B7vJXo1KT8IiuGrS83NQ",
+        "text": "Verdade \nTentativa de assassinato \nVerdade.",
+        "likes": 8,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzWHfA0WO9mOxfQBMp4AaABAg",
+        "author": "@mariafernandanunes6147",
+        "author_id": "UCV-B7vJXo1KT8IiuGrS83NQ",
+        "text": "O homem já tá com medo de chamar o Malevulo de esse gajo",
+        "likes": 6,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwvHFAnsSSYgLqqp-54AaABAg",
+        "author": "@rogeriofreitas6051",
+        "author_id": "UCoQFoBelbMKIrUXwQpnk44w",
+        "text": "Malévola  é  homem  ,tem força  de homem",
+        "likes": 6,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxyiYzIyc6KW7Wp-lF4AaABAg",
+        "author": "@Negamanu1981",
+        "author_id": "UCB8TSIqU4Dh7e1XfQUXja2w",
+        "text": "Não vejo a hora de chegar a conta dela.",
+        "likes": 5,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugy9qg2T-Q-8pYdu4XZ4AaABAg",
+        "author": "@vanessamagalhaessp7531",
+        "author_id": "UC8FQKFOoQEVIH7KcLGHecFg",
+        "text": "Malévola tem que ser tirada do convívio da sociedade, é uma pessoa perigosa, vive totalmente fora da realidade.",
+        "likes": 4,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugw-j8y-yGD-wSjHm9V4AaABAg",
+        "author": "@thaiscarolinecarvalho6410",
+        "author_id": "UCN7DsQrv4o82rgHwSUo7bnA",
+        "text": "Uma coisa que me aconteceu ontem. Perguntei ao chat gpt se realmente havia doutrinação de crianças palestinas pra matar judeus, ela trouxe a informação e foi tudo certo, mas, no fim ela me perguntou se eu tbm queria um comparativo de se Israel fazia o mesmo com as crianças nas escolas. Eu sei que é super fácil de fazer essa conexão e ainda mais uma ia que deve responder sobre isso o tempo todo. Mas eu JURO que o tom e as palavras eram de como eu estivesse errada em perguntar.",
+        "likes": 3,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyELEKqaXKEypX9ich4AaABAg",
+        "author": "@Madruga1601",
+        "author_id": "UC2AeXc8455-P0p7AeBaukkg",
+        "text": "Uma pena que não pegou na boca, pelo menos ficaria uns dias sem falar besteira.",
+        "likes": 3,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugw-Xq5VRXt30XPucfx4AaABAg",
+        "author": "@IzaFerreirax",
+        "author_id": "UCwLInbVzijE4K3CbUlvcuAg",
+        "text": "Ótimo papo! Aprendi muito. 🤍",
+        "likes": 2,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwoOzMM4jdd_hkQaA94AaABAg",
+        "author": "@Eliane3738",
+        "author_id": "UC_3rlkZiN7sWPj_h7epGISg",
+        "text": "Ameiiiii Ricardo. Boa!",
+        "likes": 2,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgySH_XajnsuLTmxkol4AaABAg",
+        "author": "@mariafernandanunes6147",
+        "author_id": "UCV-B7vJXo1KT8IiuGrS83NQ",
+        "text": "Porquê que esse Malevulo não vem em Portugal???",
+        "likes": 2,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwMHsFhzZpzZstFBGV4AaABAg",
+        "author": "@daviandrade5445",
+        "author_id": "UCVq4P-MxEGApVCF3fiJFQjg",
+        "text": "Caramba, quanta frouxidão. Virou vítima só porque apanhou.",
+        "likes": 2,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwwS5H_vJxYyIXc_eR4AaABAg",
+        "author": "@mariafernandanunes6147",
+        "author_id": "UCV-B7vJXo1KT8IiuGrS83NQ",
+        "text": "Esse senhor com aquela pancada podia ter morrido \nNa hora! Europa \nSuíça,, Portugal,, Até Angola",
+        "likes": 2,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwSTqozQ0VOiTmtwrt4AaABAg",
+        "author": "@asiamedici",
+        "author_id": "UCICgfbila2eZ2f1JnBoRVnA",
+        "text": "Objetividade zero... cara mala! Pelo amor!",
+        "likes": 2,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas (editado)"
+      },
+      {
+        "id": "UgzQBwbnqv-nejF8lCp4AaABAg.AdZiMx-r1s8AdavCh61PQw",
+        "author": "@Madruga1601",
+        "author_id": "UC2AeXc8455-P0p7AeBaukkg",
+        "text": "Uma pena que não deu certo a tentativa.",
+        "likes": 2,
+        "timestamp": 1795277520,
+        "parent_id": "UgzQBwbnqv-nejF8lCp4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyR25dGtR0UivuV7Ax4AaABAg",
+        "author": "@anabeatriz8603",
+        "author_id": "UC2QkbcFzuQhmnVQg1Ps1uFA",
+        "text": "Cara PATETICO, bem feito... mereceu",
+        "likes": 1,
+        "timestamp": 1795623120,
+        "parent_id": "root",
+        "tempo_relativo": "há 13 dias"
+      },
+      {
+        "id": "UgyoHv_JUW0MceG2mjN4AaABAg",
+        "author": "@carolinelamelza7123",
+        "author_id": "UCJewDwxm0-JPYPgv2mPT6PQ",
+        "text": "Tentar matar TB já é demais né kkkkkk",
+        "likes": 1,
+        "timestamp": 1795623120,
+        "parent_id": "root",
+        "tempo_relativo": "há 13 dias"
+      },
+      {
+        "id": "UgxAH-PoPSy0ntcYZG14AaABAg",
+        "author": "@fabiofranco5796",
+        "author_id": "UC980RJd_Dy3hOCig43YnPoA",
+        "text": "Policial é policial 24h, todo policial anda armado mesmo de folga, não sei de onde você tirou que isso não é permitido ?",
+        "likes": 1,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugy09nlNDU325pr_dnx4AaABAg",
+        "author": "@mariafernandanunes6147",
+        "author_id": "UCV-B7vJXo1KT8IiuGrS83NQ",
+        "text": "Esse louco",
+        "likes": 1,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugw_nmCGtlPuC09ylpd4AaABAg",
+        "author": "@Madruga1601",
+        "author_id": "UC2AeXc8455-P0p7AeBaukkg",
+        "text": "Ele parece um louco falando! Ninguém entende o que ele fala.",
+        "likes": 1,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyPJ49SM8p6LF9diF54AaABAg",
+        "author": "@mariafernandanunes6147",
+        "author_id": "UCV-B7vJXo1KT8IiuGrS83NQ",
+        "text": "Criminoso",
+        "likes": 1,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugw5LNgFxOm79-ZF6DJ4AaABAg",
+        "author": "@filipexss",
+        "author_id": "UCt8D5oDRtSem5Ahm2IcEJcw",
+        "text": "Bando de pateticos eu riu da cara de vocês",
+        "likes": 1,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgyjQrd1dXiTQGAHIpB4AaABAg",
+        "author": "@ritacparise",
+        "author_id": "UCTHACK9QZ9bZfxmOq5ZCvmw",
+        "text": "Humanos são dotados de informações assim como a INTELGENCIA ARTIFICIAL. nós temos o poder de desição através das nossas informações o que nos diferencia são as emoções.",
+        "likes": 0,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugw2gkWvazTPYJ0hwCh4AaABAg",
+        "author": "@IzaFerreirax",
+        "author_id": "UCwLInbVzijE4K3CbUlvcuAg",
+        "text": "Quero o link e código da Nomad ✅",
+        "likes": 0,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxZwBkDp81uwHoxBv54AaABAg",
+        "author": "@geniodumal",
+        "author_id": "UC4l4zRz8KPFLJQfHi5eqeqA",
+        "text": "ele falando do consumo mas desde acabou as eleiçoes ele não mexeu mais no canal dele no youtube",
+        "likes": 0,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugyc-GSPEw7m0s7JTEN4AaABAg",
+        "author": "@daviandrade5445",
+        "author_id": "UCVq4P-MxEGApVCF3fiJFQjg",
+        "text": "Esse cara foi pra cima do Nando Moura que estava com a família. Levou legal",
+        "likes": 0,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ],
+    "com_timestamp": [],
+    "sem_likes": [
+      {
+        "id": "UgyjQrd1dXiTQGAHIpB4AaABAg",
+        "author": "@ritacparise",
+        "author_id": "UCTHACK9QZ9bZfxmOq5ZCvmw",
+        "text": "Humanos são dotados de informações assim como a INTELGENCIA ARTIFICIAL. nós temos o poder de desição através das nossas informações o que nos diferencia são as emoções.",
+        "likes": 0,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugw2gkWvazTPYJ0hwCh4AaABAg",
+        "author": "@IzaFerreirax",
+        "author_id": "UCwLInbVzijE4K3CbUlvcuAg",
+        "text": "Quero o link e código da Nomad ✅",
+        "likes": 0,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxZwBkDp81uwHoxBv54AaABAg",
+        "author": "@geniodumal",
+        "author_id": "UC4l4zRz8KPFLJQfHi5eqeqA",
+        "text": "ele falando do consumo mas desde acabou as eleiçoes ele não mexeu mais no canal dele no youtube",
+        "likes": 0,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugyc-GSPEw7m0s7JTEN4AaABAg",
+        "author": "@daviandrade5445",
+        "author_id": "UCVq4P-MxEGApVCF3fiJFQjg",
+        "text": "Esse cara foi pra cima do Nando Moura que estava com a família. Levou legal",
+        "likes": 0,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugwq_51DchjuJ-WKt4h4AaABAg",
+        "author": "@juvguimaraes5370",
+        "author_id": "UCYq0dlAubVbMPQeFS2gPj0A",
+        "text": "Malevola, este ser ou personagem já teve BO com o hair stylist Robson Souza em Alphaville/SP, foi presa no Egito por atentado a pudor e agora perde mais uma vez o controle e parte para agressão. Precisam parar de dar holofote para este tipo de ser desnecessario.",
+        "likes": 0,
+        "timestamp": 1795795920,
+        "parent_id": "root",
+        "tempo_relativo": "há 11 dias"
+      },
+      {
+        "id": "UgwdZoBkKNMTje2xbop4AaABAg",
+        "author": "@mariafernandanunes6147",
+        "author_id": "UCV-B7vJXo1KT8IiuGrS83NQ",
+        "text": "A IA só Domina quem ingnorante",
+        "likes": 0,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxAH-PoPSy0ntcYZG14AaABAg.AdZsvlUlADxAd_Dvm6Eaaa",
+        "author": "@grazzysouza3567",
+        "author_id": "UCkLoSJCzK_blV2T_fAAwyqw",
+        "text": "Era segurança . Nem todo segurança é policial.",
+        "likes": 0,
+        "timestamp": 1795277520,
+        "parent_id": "UgxAH-PoPSy0ntcYZG14AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwdZoBkKNMTje2xbop4AaABAg.AdZjHeHN0u1Ad_Byezr0wH",
+        "author": "@grazzysouza3567",
+        "author_id": "UCkLoSJCzK_blV2T_fAAwyqw",
+        "text": "IGNORANTE e não \"Ingnorante\"",
+        "likes": 0,
+        "timestamp": 1795277520,
+        "parent_id": "UgwdZoBkKNMTje2xbop4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgzQBwbnqv-nejF8lCp4AaABAg.AdZiMx-r1s8AdavCh61PQw",
+        "author": "@Madruga1601",
+        "author_id": "UC2AeXc8455-P0p7AeBaukkg",
+        "text": "Uma pena que não deu certo a tentativa.",
+        "likes": 2,
+        "timestamp": 1795277520,
+        "parent_id": "UgzQBwbnqv-nejF8lCp4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyR25dGtR0UivuV7Ax4AaABAg",
+        "author": "@anabeatriz8603",
+        "author_id": "UC2QkbcFzuQhmnVQg1Ps1uFA",
+        "text": "Cara PATETICO, bem feito... mereceu",
+        "likes": 1,
+        "timestamp": 1795623120,
+        "parent_id": "root",
+        "tempo_relativo": "há 13 dias"
+      },
+      {
+        "id": "UgyoHv_JUW0MceG2mjN4AaABAg",
+        "author": "@carolinelamelza7123",
+        "author_id": "UCJewDwxm0-JPYPgv2mPT6PQ",
+        "text": "Tentar matar TB já é demais né kkkkkk",
+        "likes": 1,
+        "timestamp": 1795623120,
+        "parent_id": "root",
+        "tempo_relativo": "há 13 dias"
+      },
+      {
+        "id": "UgxAH-PoPSy0ntcYZG14AaABAg",
+        "author": "@fabiofranco5796",
+        "author_id": "UC980RJd_Dy3hOCig43YnPoA",
+        "text": "Policial é policial 24h, todo policial anda armado mesmo de folga, não sei de onde você tirou que isso não é permitido ?",
+        "likes": 1,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugy09nlNDU325pr_dnx4AaABAg",
+        "author": "@mariafernandanunes6147",
+        "author_id": "UCV-B7vJXo1KT8IiuGrS83NQ",
+        "text": "Esse louco",
+        "likes": 1,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugw_nmCGtlPuC09ylpd4AaABAg",
+        "author": "@Madruga1601",
+        "author_id": "UC2AeXc8455-P0p7AeBaukkg",
+        "text": "Ele parece um louco falando! Ninguém entende o que ele fala.",
+        "likes": 1,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyPJ49SM8p6LF9diF54AaABAg",
+        "author": "@mariafernandanunes6147",
+        "author_id": "UCV-B7vJXo1KT8IiuGrS83NQ",
+        "text": "Criminoso",
+        "likes": 1,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugw5LNgFxOm79-ZF6DJ4AaABAg",
+        "author": "@filipexss",
+        "author_id": "UCt8D5oDRtSem5Ahm2IcEJcw",
+        "text": "Bando de pateticos eu riu da cara de vocês",
+        "likes": 1,
+        "timestamp": 1795709520,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgyjQrd1dXiTQGAHIpB4AaABAg",
+        "author": "@ritacparise",
+        "author_id": "UCTHACK9QZ9bZfxmOq5ZCvmw",
+        "text": "Humanos são dotados de informações assim como a INTELGENCIA ARTIFICIAL. nós temos o poder de desição através das nossas informações o que nos diferencia são as emoções.",
+        "likes": 0,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugw2gkWvazTPYJ0hwCh4AaABAg",
+        "author": "@IzaFerreirax",
+        "author_id": "UCwLInbVzijE4K3CbUlvcuAg",
+        "text": "Quero o link e código da Nomad ✅",
+        "likes": 0,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxZwBkDp81uwHoxBv54AaABAg",
+        "author": "@geniodumal",
+        "author_id": "UC4l4zRz8KPFLJQfHi5eqeqA",
+        "text": "ele falando do consumo mas desde acabou as eleiçoes ele não mexeu mais no canal dele no youtube",
+        "likes": 0,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugyc-GSPEw7m0s7JTEN4AaABAg",
+        "author": "@daviandrade5445",
+        "author_id": "UCVq4P-MxEGApVCF3fiJFQjg",
+        "text": "Esse cara foi pra cima do Nando Moura que estava com a família. Levou legal",
+        "likes": 0,
+        "timestamp": 1795277520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "author": "@mariafernandanunes6147",
+        "h_char": 2.725,
+        "text": "Criminoso"
+      },
+      {
+        "author": "@mariafernandanunes6147",
+        "h_char": 2.922,
+        "text": "Esse louco"
+      },
+      {
+        "author": "@Eliane3738",
+        "h_char": 3.482,
+        "text": "Ameiiiii Ricardo. Boa!"
+      },
+      {
+        "author": "@mariafernandanunes6147",
+        "h_char": 3.515,
+        "text": "Verdade \nTentativa de assassinato \nVerdade."
+      },
+      {
+        "author": "@Negamanu1981",
+        "h_char": 3.657,
+        "text": "Não vejo a hora de chegar a conta dela."
+      },
+      {
+        "author": "@carolinelamelza7123",
+        "h_char": 3.665,
+        "text": "Tentar matar TB já é demais né kkkkkk"
+      },
+      {
+        "author": "@rogeriofreitas6051",
+        "h_char": 3.673,
+        "text": "Malévola  é  homem  ,tem força  de homem"
+      },
+      {
+        "author": "@filipexss",
+        "h_char": 3.699,
+        "text": "Bando de pateticos eu riu da cara de vocês"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "author": "@ritacparise",
+        "h_char": 4.367,
+        "text": "Humanos são dotados de informações assim como a INTELGENCIA ARTIFICIAL. nós temos o poder de desição através das nossas informações o que nos diferencia são as emoções."
+      },
+      {
+        "author": "@mariafernandanunes6147",
+        "h_char": 4.31,
+        "text": "Esse senhor com aquela pancada podia ter morrido \nNa hora! Europa \nSuíça,, Portugal,, Até Angola"
+      },
+      {
+        "author": "@daviandrade5445",
+        "h_char": 4.278,
+        "text": "Caramba, quanta frouxidão. Virou vítima só porque apanhou."
+      },
+      {
+        "author": "@juvguimaraes5370",
+        "h_char": 4.197,
+        "text": "Malevola, este ser ou personagem já teve BO com o hair stylist Robson Souza em Alphaville/SP, foi presa no Egito por atentado a pudor e agora perde mais uma vez o controle e parte "
+      },
+      {
+        "author": "@thaiscarolinecarvalho6410",
+        "h_char": 4.162,
+        "text": "Uma coisa que me aconteceu ontem. Perguntei ao chat gpt se realmente havia doutrinação de crianças palestinas pra matar judeus, ela trouxe a informação e foi tudo certo, mas, no fi"
+      },
+      {
+        "author": "@anabeatriz8603",
+        "h_char": 4.147,
+        "text": "Cara PATETICO, bem feito... mereceu"
+      },
+      {
+        "author": "@fabiofranco5796",
+        "h_char": 4.14,
+        "text": "Policial é policial 24h, todo policial anda armado mesmo de folga, não sei de onde você tirou que isso não é permitido ?"
+      },
+      {
+        "author": "@grazzysouza3567",
+        "h_char": 4.101,
+        "text": "Era segurança . Nem todo segurança é policial."
+      }
+    ]
+  }
+}

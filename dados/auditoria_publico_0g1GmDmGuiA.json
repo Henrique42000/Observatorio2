@@ -1,0 +1,1156 @@
+{
+  "video_id": "0g1GmDmGuiA",
+  "gerado_em": "2026-11-09 03:33:48 BRT",
+  "total_comentarios": 676,
+  "autores_unicos": 494,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 676,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@artursouto8525",
+        "comentarios": 18
+      },
+      {
+        "autor": "@GuilhermeSantos-hq6vk",
+        "comentarios": 14
+      },
+      {
+        "autor": "@Luís_Santos-x8d",
+        "comentarios": 13
+      },
+      {
+        "autor": "@operadorsensato8043",
+        "comentarios": 10
+      },
+      {
+        "autor": "@hauenderson.santos",
+        "comentarios": 9
+      },
+      {
+        "autor": "@renatogonzaga1481",
+        "comentarios": 7
+      },
+      {
+        "autor": "@GabrielVoltolini-bj8pu",
+        "comentarios": 5
+      },
+      {
+        "autor": "@PlumeriaObtusa",
+        "comentarios": 5
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 509,
+      "escarnio": 84,
+      "tecnico": 33,
+      "elogio": 33,
+      "indignacao": 17
+    },
+    "percentual": {
+      "neutro": 75.3,
+      "escarnio": 12.4,
+      "tecnico": 4.9,
+      "elogio": 4.9,
+      "indignacao": 2.5
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 106,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 48,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 16,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 15,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 25,
+    "comentarios_distintos": 25,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "01:20",
+        "segundos": 80,
+        "autor": "@gustavohlim4",
+        "likes": 0,
+        "texto": "1:20 acredito que o Nando Moura não sabia. Posso ser ingênuo por pensar isso, mas acompanho o cara a uns 10 anos e tenho muito respeito por ele"
+      },
+      {
+        "minuto": "01:27",
+        "segundos": 87,
+        "autor": "@luisseveriano8082",
+        "likes": 0,
+        "texto": "1:27 O Nando Moura não foi chutado pelo MBL"
+      },
+      {
+        "minuto": "01:30",
+        "segundos": 90,
+        "autor": "@GlaydsonAlvesMoraes",
+        "likes": 0,
+        "texto": "Mano na boa, 1:30 acho que ele realmente não sabia. Creio inclusive que pelo enraizamento da religião aliado ao anticomunismo e ódio ao PT e também o discurso superficial do MBL sempre foi luta contra regalias de polític"
+      },
+      {
+        "minuto": "01:35",
+        "segundos": 95,
+        "autor": "@MrLhipe",
+        "likes": 0,
+        "texto": "1:35 Alegar que sempre foi isso e que o Nando sabia disso desde o início é no mínimo uma colocação de caráter duvidoso. Claramente de 2 a 3 anos pra cá o MBL vem mudando completamente o discurso"
+      },
+      {
+        "minuto": "07:35",
+        "segundos": 455,
+        "autor": "@MrBrenoLOL",
+        "likes": 0,
+        "texto": "respondendo sobre o minuto 7:35 \n\nparece que faz parte do projeto ficar testando os limites do absurdo no debate social, principalmente pelo cenário dado de instabilidade jurídica, estão testando a base"
+      },
+      {
+        "minuto": "08:56",
+        "segundos": 536,
+        "autor": "@ArchangeloGih",
+        "likes": 0,
+        "texto": "8:56 amor à cultura grega, incluindo os beijos."
+      },
+      {
+        "minuto": "12:04",
+        "segundos": 724,
+        "autor": "@Errante9296",
+        "likes": 0,
+        "texto": "12:04 Jacuzzi?,TEC? Isso passa uma vibe de:\n\n\"Jorge quer ser ne0naz1 mas sua mãe não deixa\""
+      },
+      {
+        "minuto": "14:10",
+        "segundos": 850,
+        "autor": "@Gabriel_Azv",
+        "likes": 0,
+        "texto": "14:10 toca num ponto muito curioso kkkkkkk. Nunca é uma pessoa superdotada, nunca é uma criança que foi direto pra o ensino superior de tão pika, nunca é uma pessoa que fez algo diferente dos outros; sequer chega a ser a"
+      },
+      {
+        "minuto": "14:20",
+        "segundos": 860,
+        "autor": "@venneficusmvs9297",
+        "likes": 0,
+        "texto": "14:20 essa parte deles quererem criar embriões para criar humanos super inteligentes é um tiro no pé pro regime deles pq eles vão criar seres humanos que serão contra o regime deles e serão esquerdistas kkkkkkkk pq quant"
+      },
+      {
+        "minuto": "15:01",
+        "segundos": 901,
+        "autor": "@PlumeriaObtusa",
+        "likes": 0,
+        "texto": "15:01 pra mim essa é a parte mais engraçada pq implica que eles são incells e que precisam de uma lei que garante que eles vão comer alguem.\nMas a parte mais legal, é que eles tem a certeza que eles vão passar no recorte"
+      },
+      {
+        "minuto": "23:25",
+        "segundos": 1405,
+        "autor": "@thiago32994",
+        "likes": 0,
+        "texto": "23:25 eu acho justo q ele esconda a cara dele, pq oque ele ta fazendo é mostrando a exata foto onde ele aparece para que nós sáibamos exatamente quem é, com menor risco legal"
+      },
+      {
+        "minuto": "26:56",
+        "segundos": 1616,
+        "autor": "@thabz3-thaba_3",
+        "likes": 0,
+        "texto": "tô muito Loka de cansada da volta do trampo \nou esta voz aqui  26:56 eh do raul sena ??? 😮\nsuper foi maLz aí se brisei total  e confundi !"
+      },
+      {
+        "minuto": "33:12",
+        "segundos": 1992,
+        "autor": "@jonas_mz2506",
+        "likes": 0,
+        "texto": "33:12 Esse tomou cachaça Ypioca"
+      },
+      {
+        "minuto": "34:30",
+        "segundos": 2070,
+        "autor": "@paulinverso",
+        "likes": 0,
+        "texto": "34:30 O MBL é isso desde 2013. Desde as jornadas de junho."
+      },
+      {
+        "minuto": "34:46",
+        "segundos": 2086,
+        "autor": "@ViniciusSepulchro",
+        "likes": 0,
+        "texto": "34:46 mas se ele falar q sempre foi ele vai se autoatacar, então \"se tornou\" depois q o herói nando saiu"
+      },
+      {
+        "minuto": "35:48",
+        "segundos": 2148,
+        "autor": "@luisotaviosouto5948",
+        "likes": 0,
+        "texto": "35:48 sobre a questão do ponto de congruência entre o trabalhismo e o nazismo, eu penso que é quase que \"natural\" que exista esse ponto de congruência pq racionalmente é o único elemento que consegue colar a concepção de"
+      },
+      {
+        "minuto": "40:25",
+        "segundos": 2425,
+        "autor": "@edvar18",
+        "likes": 0,
+        "texto": "40:25 Percebe-se à distância que esse nunca pisou na Inglaterra. Acho que foi o lugar com maior concentração de gente estúpida por metro quadrado em que já estive (nunca pisei nos EUA)."
+      },
+      {
+        "minuto": "40:33",
+        "segundos": 2433,
+        "autor": "@rogeriomiranda1579",
+        "likes": 0,
+        "texto": "40:33 bandeira do Império Romano. O cara quer retroceder 2000 anos."
+      },
+      {
+        "minuto": "40:34",
+        "segundos": 2434,
+        "autor": "@teoriafractal",
+        "likes": 0,
+        "texto": "40:34 Por isso que comigo, não tem conversa com MBLER. Cai fora da minha frente se você apoia essa bosta."
+      },
+      {
+        "minuto": "40:41",
+        "segundos": 2441,
+        "autor": "@viniciuslisboa9219",
+        "likes": 0,
+        "texto": "40:41 caralho"
+      },
+      {
+        "minuto": "41:10",
+        "segundos": 2470,
+        "autor": "@marcossouza4918",
+        "likes": 0,
+        "texto": "É um dos intelectuais do partido. Mais um cheio de opiniões preconceituosas e racistas. 41:10"
+      },
+      {
+        "minuto": "41:20",
+        "segundos": 2480,
+        "autor": "@marlls1989",
+        "likes": 0,
+        "texto": "41:20 quem fala essa besteira nunca conheceu o inglês médio, é tão ignorante quanto qq outro trabalhador alienado."
+      },
+      {
+        "minuto": "42:47",
+        "segundos": 2567,
+        "autor": "@DracoVanilla",
+        "likes": 0,
+        "texto": "42:47 Talvez também o Henry Ford"
+      },
+      {
+        "minuto": "43:00",
+        "segundos": 2580,
+        "autor": "@thiagogiordani2764",
+        "likes": 0,
+        "texto": "43:00 Olavo era só o tradutor"
+      },
+      {
+        "minuto": "49:45",
+        "segundos": 2985,
+        "autor": "@filipedesouzafonseca1838",
+        "likes": 0,
+        "texto": "49:45 \"Chegamos ao fim.\""
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.811,
+    "h_char_mediana": 4.08,
+    "abaixo_limiar_sintetico": 36,
+    "reacao_afetiva_sem_conteudo": 21
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgzERfDKw_Qwq7dyga14AaABAg",
+        "author": "@ricardoantunes1936",
+        "author_id": "UCQLxH-zWr28X3i9u3LwfmLg",
+        "text": "Que nojo de tudo isso",
+        "timestamp": 1790171580,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugz2M7IhyGtTNYmAqBN4AaABAg",
+        "author": "@0rodrigolima0",
+        "author_id": "UC92qQHdMhu8JQk31EFVKMTA",
+        "text": "CORJA",
+        "timestamp": 1790170980,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugwh_5za9RyaLPXOfjd4AaABAg",
+        "author": "@thiagopinheiro8549",
+        "author_id": "UC6_bXWCVVJj1_YQvsnU45Dw",
+        "text": "Chá revelação de fascista hahaha",
+        "timestamp": 1790169900,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgyiY3lN4anOJ3VKHoZ4AaABAg",
+        "author": "@PrimoPreto686",
+        "author_id": "UCNlsQrKVO3U0W9X7LlNUupQ",
+        "text": "trejeito de hitler",
+        "timestamp": 1790169780,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgySqPBfBu13HgIEl-54AaABAg",
+        "author": "@progfernando",
+        "author_id": "UC9wyMWthO4bIW4GBXlw7wdA",
+        "text": "Eu estou impresionado o quanto nazi esses caras são",
+        "timestamp": 1790168880,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgyCoWOL6bkydL__xqR4AaABAg",
+        "author": "@rogeriomiranda1579",
+        "author_id": "UCBnOj6Rd9PnxFb_8Cfjf81A",
+        "text": "40:33 bandeira do Império Romano. O cara quer retroceder 2000 anos.",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgxZXMYUqdKYfX_AvdN4AaABAg",
+        "author": "@thomasccpr",
+        "author_id": "UCxcfBuaqgY1G2eqlfBY1hIA",
+        "text": "É inacreditável o poder público brasileiro permitir que essas ideias circulem livremente. Eu espero que o dossiê do Nando Moura saia do campo de \"treta de internet\" e receba o devido valor legal para as autoridades. Loucura!",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "UgxZXMYUqdKYfX_AvdN4AaABAg.Ab5qf3U2IO5Ab5xP3Y4Naa",
+        "author": "@ogoiano62",
+        "author_id": "UCm2AXGtFjC5TLdxVNjLBcqA",
+        "text": "Ah mas tem gente grande peixe tucunaré mesmo no judiciario e na polícia militar dentro disso aí tudo.",
+        "timestamp": 1790171100,
+        "like_count": 0,
+        "parent": "UgxZXMYUqdKYfX_AvdN4AaABAg"
+      },
+      {
+        "id": "UgzCu9lHAACVi81Y3rV4AaABAg",
+        "author": "@hauenderson.santos",
+        "author_id": "UC0IBrbZCzAD_h_lX0e17veA",
+        "text": "Se vcs da Esquerda sabiam mesmo que MBL era isso aí, que eles tinham essas ligações todas com Neonazi, porque então não expuseram antes? Porque nao fizeram esse trabalho que o Nando ta fazendo? Correr atras de Podcast, procurar denuncias, ouvir ex membros do MBL, juntar provas etc... agora fica todo mundo pagando de sabichão, tirando um barato com a cara do sujeito que Ta FAZENDO O TRABALHO QUE VOCES DA ESQUERDA DEVERIAM ESTAR FAZENDO TAMBEM. Era pra vcs estarem revoltados assim como ele. A impressao que dá, que a Esquerda nesse País, só tem papo mesmo, bando de frouxos.",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgwreIMM0n4G97qKiGl4AaABAg",
+        "author": "@EsquizoVamp",
+        "author_id": "UCISdfoXnAoc89NHXkZ9uVXg",
+        "text": "caralho, eu tenho absoluta certeza que estou do lado certo.\n\na revolução é inevitável.",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgygKT-LuAFiiJvXg7x4AaABAg",
+        "author": "@rodrigomemofc",
+        "author_id": "UC_j5xVkq0AdzVjmjaS-ycFA",
+        "text": "nossa, alguém ainda tem duvida dos mbl serem neonhaze?",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgzOuzbhmD5NnT_jEcd4AaABAg",
+        "author": "@Victor-bq1gx",
+        "author_id": "UClF4_y8RGyARVmOOeNJntlw",
+        "text": "Não me choca em nada, o Missão é basicamente um chan em forma de partido político, cheio de incel e nazipardo que se odeia e redireciona o ódio pros outros kkkkkk",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "UgyHi9qWta9whlC32jZ4AaABAg",
+        "author": "@shiresk",
+        "author_id": "UCK_87-JQVj8AIJR0w0pHr6Q",
+        "text": "Se você ficou até  o \"Gentalha! Gentalha! Gentalha!\" curte aí.",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgyYD_XFB7mY8LnH-d54AaABAg",
+        "author": "@renattico",
+        "author_id": "UCkZzNipf9d1A1QuXD8WR6Jg",
+        "text": "Eu queria rir mas acho preocupante demais que tem gente, principalmente jovem, que entram nessa achando que é só zuera mas que se trata de nazismo puro",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "Ugz6wCtYjhvNtDxRo3l4AaABAg",
+        "author": "@wmsf2329",
+        "author_id": "UCr85L7s2K9BZeCxsa5KQ2NA",
+        "text": "“São adolescentes de quarenta anos”. Humberto Mattos tocou num ponto importante. Pode ver que nenhum deles é casado, ou pais de família normais, etc.",
+        "timestamp": 1790168400,
+        "like_count": 2,
+        "parent": "root"
+      },
+      {
+        "id": "UgwkZbXwUBuViJYdT8x4AaABAg",
+        "author": "@filipee__",
+        "author_id": "UCrQB527bzVi7y3hXujdwamg",
+        "text": "Um bando de latino do interior de SP e do Paraná kkkk",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "Ugw4DSqdcudV-WAZ0Ad4AaABAg",
+        "author": "@joaojahnke9684",
+        "author_id": "UCHIGEdKbeIZBHwtTm5RMsIQ",
+        "text": "\"Phallic Man\" parece o nome de algum vilão série C de algum super-herói",
+        "timestamp": 1790164800,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "Ugyx-H3yai6C8O7wjyB4AaABAg",
+        "author": "@churrinhas",
+        "author_id": "UCJBcJJEM2HQOtehUsHSnEvA",
+        "text": "ae na moral, o profs bem q podia fazer um asmr 😂❤",
+        "timestamp": 1790164800,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgwN0KPFSt2N3lUdDRZ4AaABAg",
+        "author": "@dinotesla",
+        "author_id": "UChS6bevnBuXkCaNuGSzKr-A",
+        "text": "A grande novidade do MBL É O BOM E VELHO FASCISMO...",
+        "timestamp": 1790161200,
+        "like_count": 2,
+        "parent": "root"
+      },
+      {
+        "id": "UgyJg0-_85jrelV94_V4AaABAg",
+        "author": "@shinjii182",
+        "author_id": "UC7IYjnQdk4DE82u_FY3Xy2Q",
+        "text": "Doidinho moura fazendo mais contra os neon que a esquerda",
+        "timestamp": 1790161200,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "UgyJg0-_85jrelV94_V4AaABAg.Ab5cakdnfdpAb5cvbOp7kQ",
+        "author": "@andreluisguimaraesdias457",
+        "author_id": "UCJFQUNXYr9clfhLkjRYwaLg",
+        "text": "sera que e por causa do assedio judicial 😊",
+        "timestamp": 1790161200,
+        "like_count": 1,
+        "parent": "UgyJg0-_85jrelV94_V4AaABAg"
+      },
+      {
+        "id": "UgyJg0-_85jrelV94_V4AaABAg.Ab5cakdnfdpAb5qhsep5Ew",
+        "author": "@shinjii182",
+        "author_id": "UC7IYjnQdk4DE82u_FY3Xy2Q",
+        "text": "​ @andreluisguimaraesdias457 para é ficar nas redes falando teoria msm entao",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "parent": "UgyJg0-_85jrelV94_V4AaABAg.Ab5cakdnfdpAb5cvbOp7kQ"
+      },
+      {
+        "id": "UgyJg0-_85jrelV94_V4AaABAg.Ab5cakdnfdpAb5rZMMA4FI",
+        "author": "@andreluisguimaraesdias457",
+        "author_id": "UCJFQUNXYr9clfhLkjRYwaLg",
+        "text": "​ @shinjii182 processo judicial e caro , nem todo mundo pode fica pagando advogado",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "parent": "UgyJg0-_85jrelV94_V4AaABAg.Ab5cakdnfdpAb5qhsep5Ew"
+      },
+      {
+        "id": "UgwCqnnR-Yz1izkqH7R4AaABAg",
+        "author": "@Filipe.Queiroz",
+        "author_id": "UCYVorDIdubGnz_QBH7cje6Q",
+        "text": "O vídeo é muito bom. Queria vídeos mais curtos pra postar no meu whats e Instagram. Tenho amigos simpatizantes do Renan e seria muito bom postar isso para mostrar pra eles a realidade desse povo nojento do MBL.",
+        "timestamp": 1790161200,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgzLPJ0J1V7I5wSGSXp4AaABAg",
+        "author": "@ViniciusSepulchro",
+        "author_id": "UCRPvkKetWtNNYBRuDr79gKw",
+        "text": "34:46 mas se ele falar q sempre foi ele vai se autoatacar, então \"se tornou\" depois q o herói nando saiu",
+        "timestamp": 1790161200,
+        "like_count": 0,
+        "parent": "root"
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgyCoWOL6bkydL__xqR4AaABAg",
+        "author": "@rogeriomiranda1579",
+        "author_id": "UCBnOj6Rd9PnxFb_8Cfjf81A",
+        "text": "40:33 bandeira do Império Romano. O cara quer retroceder 2000 anos.",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgzLPJ0J1V7I5wSGSXp4AaABAg",
+        "author": "@ViniciusSepulchro",
+        "author_id": "UCRPvkKetWtNNYBRuDr79gKw",
+        "text": "34:46 mas se ele falar q sempre foi ele vai se autoatacar, então \"se tornou\" depois q o herói nando saiu",
+        "timestamp": 1790161200,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugxd1kyCGimmjRjjAVN4AaABAg",
+        "author": "@thabz3-thaba_3",
+        "author_id": "UCGIWdPK3UaPXsCjbv26debg",
+        "text": "tô muito Loka de cansada da volta do trampo \nou esta voz aqui  26:56 eh do raul sena ??? 😮\nsuper foi maLz aí se brisei total  e confundi !",
+        "timestamp": 1790139600,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgyQj2GtWE_4yC94LD54AaABAg",
+        "author": "@Errante9296",
+        "author_id": "UCa_URoZDO-_-J5YhzIn6r5w",
+        "text": "12:04 Jacuzzi?,TEC? Isso passa uma vibe de:\n\n\"Jorge quer ser ne0naz1 mas sua mãe não deixa\"",
+        "timestamp": 1790132400,
+        "like_count": 2,
+        "parent": "root"
+      },
+      {
+        "id": "Ugx56Mc21LbyiIQx3Td4AaABAg",
+        "author": "@filipedesouzafonseca1838",
+        "author_id": "UCUCmrhhnCY7wZ79g8rqmc0g",
+        "text": "49:45 \"Chegamos ao fim.\"",
+        "timestamp": 1790128800,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgxGLExHj_SZxrgyrNd4AaABAg",
+        "author": "@venneficusmvs9297",
+        "author_id": "UCX2nhe-zZld3EKRIrhxMZ6g",
+        "text": "14:20 essa parte deles quererem criar embriões para criar humanos super inteligentes é um tiro no pé pro regime deles pq eles vão criar seres humanos que serão contra o regime deles e serão esquerdistas kkkkkkkk pq quanto mais se estuda mais de esquerda é kkkkk",
+        "timestamp": 1790125200,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "Ugweewlc-UpBdxz70-94AaABAg",
+        "author": "@marcossouza4918",
+        "author_id": "UC2L_O21TnfmEXjNn2z_rNKg",
+        "text": "É um dos intelectuais do partido. Mais um cheio de opiniões preconceituosas e racistas. 41:10",
+        "timestamp": 1790125200,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgyfP8KKBUR71eD3s1x4AaABAg",
+        "author": "@MrBrenoLOL",
+        "author_id": "UC5xUfb47uwLn-qDtQS0WnLQ",
+        "text": "respondendo sobre o minuto 7:35 \n\nparece que faz parte do projeto ficar testando os limites do absurdo no debate social, principalmente pelo cenário dado de instabilidade jurídica, estão testando a base",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugwf9E_Ubs82gB2T2DB4AaABAg",
+        "author": "@viniciuslisboa9219",
+        "author_id": "UCPQ7NYdd87PGNz5RlEFzEVQ",
+        "text": "40:41 caralho",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgxwTIOjETQYpGdPhMp4AaABAg",
+        "author": "@DracoVanilla",
+        "author_id": "UCPtHu9xz2Kb0osdqqWAw3jg",
+        "text": "42:47 Talvez também o Henry Ford",
+        "timestamp": 1790110800,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugzxo0_w9N-lItFFFRt4AaABAg",
+        "author": "@luisseveriano8082",
+        "author_id": "UCwqfT4gX46LeeQeg3LPAFeQ",
+        "text": "1:27 O Nando Moura não foi chutado pelo MBL",
+        "timestamp": 1790107200,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "UgzoCDA-W_oEvZE1zUN4AaABAg",
+        "author": "@thiago32994",
+        "author_id": "UCXGuR3E-aOkuNhLmJhAmdBA",
+        "text": "23:25 eu acho justo q ele esconda a cara dele, pq oque ele ta fazendo é mostrando a exata foto onde ele aparece para que nós sáibamos exatamente quem é, com menor risco legal",
+        "timestamp": 1790107200,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgwDvqVMQRFNLoO5fkh4AaABAg",
+        "author": "@edvar18",
+        "author_id": "UCe4hb9Cyr5fzX8GmrulOIlA",
+        "text": "40:25 Percebe-se à distância que esse nunca pisou na Inglaterra. Acho que foi o lugar com maior concentração de gente estúpida por metro quadrado em que já estive (nunca pisei nos EUA).",
+        "timestamp": 1790107200,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgyyiFNAGy8SZP5z4Ql4AaABAg",
+        "author": "@MrLhipe",
+        "author_id": "UC5suYi14n6eHc_ipU62yjQA",
+        "text": "1:35 Alegar que sempre foi isso e que o Nando sabia disso desde o início é no mínimo uma colocação de caráter duvidoso. Claramente de 2 a 3 anos pra cá o MBL vem mudando completamente o discurso",
+        "timestamp": 1790107200,
+        "like_count": 3,
+        "parent": "root"
+      },
+      {
+        "id": "UgxLEiwG34_fr2iM4254AaABAg",
+        "author": "@marlls1989",
+        "author_id": "UCcO9w5xa5tpVN0n4bFtiHlw",
+        "text": "41:20 quem fala essa besteira nunca conheceu o inglês médio, é tão ignorante quanto qq outro trabalhador alienado.",
+        "timestamp": 1790103600,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgykNFWp-C6KUFcj__N4AaABAg",
+        "author": "@paulinverso",
+        "author_id": "UC4tqL4XqY4xjfP30UIEBScQ",
+        "text": "34:30 O MBL é isso desde 2013. Desde as jornadas de junho.",
+        "timestamp": 1790103600,
+        "like_count": 2,
+        "parent": "root"
+      },
+      {
+        "id": "UgzuFbbLhWZ-bziKP4F4AaABAg",
+        "author": "@jonas_mz2506",
+        "author_id": "UC-RCgqGBpO9whmNpbGzk3eg",
+        "text": "33:12 Esse tomou cachaça Ypioca",
+        "timestamp": 1790103600,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "Ugw-f12uMZI6SkkU-nx4AaABAg",
+        "author": "@thiagogiordani2764",
+        "author_id": "UCDYk-HPHj7tdHCBDNjpfaPQ",
+        "text": "43:00 Olavo era só o tradutor",
+        "timestamp": 1790103600,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgwRfRTFkEpU7aM9_f14AaABAg",
+        "author": "@Gabriel_Azv",
+        "author_id": "UC2Py4arvMrB5-pNgU3qEDlg",
+        "text": "14:10 toca num ponto muito curioso kkkkkkk. Nunca é uma pessoa superdotada, nunca é uma criança que foi direto pra o ensino superior de tão pika, nunca é uma pessoa que fez algo diferente dos outros; sequer chega a ser alguém que escreve melhor que os outros. É sempre um zé que male-male completou o ensino médio numa escola qualquer e, quando muito, fez uma UNICU da vida",
+        "timestamp": 1790103600,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "UgwWswlAPyNoRS_3B7d4AaABAg",
+        "author": "@teoriafractal",
+        "author_id": "UCyIySI1nVVvDQs6HPpkLXDQ",
+        "text": "40:34 Por isso que comigo, não tem conversa com MBLER. Cai fora da minha frente se você apoia essa bosta.",
+        "timestamp": 1790100000,
+        "like_count": 15,
+        "parent": "root"
+      },
+      {
+        "id": "Ugzb9vDlCqhCjOe8kih4AaABAg",
+        "author": "@luisotaviosouto5948",
+        "author_id": "UCjlOCE5_01GC_8iRm6L9xiw",
+        "text": "35:48 sobre a questão do ponto de congruência entre o trabalhismo e o nazismo, eu penso que é quase que \"natural\" que exista esse ponto de congruência pq racionalmente é o único elemento que consegue colar a concepção de um desenvolvimento burguês em um contexto colonizado como o Brasileiro. Porém me parece que historicamente o ambiente político no Brasil tornou esse ponto de congruência difícil, até mesmo porque havia um movimento comunista forte que dificultava nazista safado se criar no Brasil. O medo que eu tenho é que eu vejo 2 coisas. Primeiro, o movimento comunista brasileiro hoje não é forte o bastante pra conter essa influência nazista sobre os trabalhistas; e segundo o que se chama de \"trabalhismo\" no Brasil hoje é uma versão re-re-re-reciclada do trabalhismo do século 20. A galera de forma geral é extremamente desqualificada. Eles só não parecem desqualificados pq a gente compara com os liberais e os liberais são o padrão de desqualificação, mas se vc pegar um Tamir, um Charlie Barkley, um Loconte, sei lá, essa galera tem um discursinho beeeeeeem rebaixado. E eu tenho um medo real que essa galera esteja servindo de palanque pro MBL. O influencer trabalhista vai lá e fala de nacionalismo, sem levar o debate a um nível maior de complexidade, deixa o jovem com a piroca na mão, vem o MBL e dá uma direção pra esse nacionalismo difuso. Eu tenho visto umas coisas que real me dá esse medo, e eu sinto dizer, mas acho que o trabalhismo no século 21 não vai chegar a ser nem sombra do que foi no século 20.",
+        "timestamp": 1790100000,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugz3qHn55LCtFWA5gLp4AaABAg",
+        "author": "@GlaydsonAlvesMoraes",
+        "author_id": "UC6RGta8FRpkESVUs2UAy8bA",
+        "text": "Mano na boa, 1:30 acho que ele realmente não sabia. Creio inclusive que pelo enraizamento da religião aliado ao anticomunismo e ódio ao PT e também o discurso superficial do MBL sempre foi luta contra regalias de políticos o que facilita o primeiro contato e veja bem, HOJE ele está direto mas não o era no início. E sinceramente acho sim que a esquerda está pecando nisso. Não sei se ele mudou de ideia hoje, quanto ao socialismo/comunismo.\nMas espero que tenha.",
+        "timestamp": 1790096400,
+        "like_count": 3,
+        "parent": "root"
+      },
+      {
+        "id": "UgzAtQsawXZGSnDKHHN4AaABAg",
+        "author": "@PlumeriaObtusa",
+        "author_id": "UCXYOmUHzW0yLACXw6Tzxlww",
+        "text": "15:01 pra mim essa é a parte mais engraçada pq implica que eles são incells e que precisam de uma lei que garante que eles vão comer alguem.\nMas a parte mais legal, é que eles tem a certeza que eles vão passar no recorte de QI kkkkkkkkkkkkkkkkkkkkk O bostileiro QI 83 é sempre o outro",
+        "timestamp": 1790096400,
+        "like_count": 5,
+        "parent": "root"
+      },
+      {
+        "id": "UgzCgGgDRh1OCU887px4AaABAg",
+        "author": "@ArchangeloGih",
+        "author_id": "UCVomufXF5lKLh1hhW2w6-5A",
+        "text": "8:56 amor à cultura grega, incluindo os beijos.",
+        "timestamp": 1790096400,
+        "like_count": 6,
+        "parent": "root"
+      },
+      {
+        "id": "Ugwb9Rt1Yfvd8ux4gdd4AaABAg",
+        "author": "@gustavohlim4",
+        "author_id": "UCfQcSq-q1_TdvttjLB-CKnw",
+        "text": "1:20 acredito que o Nando Moura não sabia. Posso ser ingênuo por pensar isso, mas acompanho o cara a uns 10 anos e tenho muito respeito por ele",
+        "timestamp": 1790096400,
+        "like_count": 4,
+        "parent": "root"
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgzERfDKw_Qwq7dyga14AaABAg",
+        "author": "@ricardoantunes1936",
+        "author_id": "UCQLxH-zWr28X3i9u3LwfmLg",
+        "text": "Que nojo de tudo isso",
+        "timestamp": 1790171580,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugz2M7IhyGtTNYmAqBN4AaABAg",
+        "author": "@0rodrigolima0",
+        "author_id": "UC92qQHdMhu8JQk31EFVKMTA",
+        "text": "CORJA",
+        "timestamp": 1790170980,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugwh_5za9RyaLPXOfjd4AaABAg",
+        "author": "@thiagopinheiro8549",
+        "author_id": "UC6_bXWCVVJj1_YQvsnU45Dw",
+        "text": "Chá revelação de fascista hahaha",
+        "timestamp": 1790169900,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgyiY3lN4anOJ3VKHoZ4AaABAg",
+        "author": "@PrimoPreto686",
+        "author_id": "UCNlsQrKVO3U0W9X7LlNUupQ",
+        "text": "trejeito de hitler",
+        "timestamp": 1790169780,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgySqPBfBu13HgIEl-54AaABAg",
+        "author": "@progfernando",
+        "author_id": "UC9wyMWthO4bIW4GBXlw7wdA",
+        "text": "Eu estou impresionado o quanto nazi esses caras são",
+        "timestamp": 1790168880,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgyCoWOL6bkydL__xqR4AaABAg",
+        "author": "@rogeriomiranda1579",
+        "author_id": "UCBnOj6Rd9PnxFb_8Cfjf81A",
+        "text": "40:33 bandeira do Império Romano. O cara quer retroceder 2000 anos.",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgxZXMYUqdKYfX_AvdN4AaABAg",
+        "author": "@thomasccpr",
+        "author_id": "UCxcfBuaqgY1G2eqlfBY1hIA",
+        "text": "É inacreditável o poder público brasileiro permitir que essas ideias circulem livremente. Eu espero que o dossiê do Nando Moura saia do campo de \"treta de internet\" e receba o devido valor legal para as autoridades. Loucura!",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "UgxZXMYUqdKYfX_AvdN4AaABAg.Ab5qf3U2IO5Ab5xP3Y4Naa",
+        "author": "@ogoiano62",
+        "author_id": "UCm2AXGtFjC5TLdxVNjLBcqA",
+        "text": "Ah mas tem gente grande peixe tucunaré mesmo no judiciario e na polícia militar dentro disso aí tudo.",
+        "timestamp": 1790171100,
+        "like_count": 0,
+        "parent": "UgxZXMYUqdKYfX_AvdN4AaABAg"
+      },
+      {
+        "id": "UgzCu9lHAACVi81Y3rV4AaABAg",
+        "author": "@hauenderson.santos",
+        "author_id": "UC0IBrbZCzAD_h_lX0e17veA",
+        "text": "Se vcs da Esquerda sabiam mesmo que MBL era isso aí, que eles tinham essas ligações todas com Neonazi, porque então não expuseram antes? Porque nao fizeram esse trabalho que o Nando ta fazendo? Correr atras de Podcast, procurar denuncias, ouvir ex membros do MBL, juntar provas etc... agora fica todo mundo pagando de sabichão, tirando um barato com a cara do sujeito que Ta FAZENDO O TRABALHO QUE VOCES DA ESQUERDA DEVERIAM ESTAR FAZENDO TAMBEM. Era pra vcs estarem revoltados assim como ele. A impressao que dá, que a Esquerda nesse País, só tem papo mesmo, bando de frouxos.",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgwreIMM0n4G97qKiGl4AaABAg",
+        "author": "@EsquizoVamp",
+        "author_id": "UCISdfoXnAoc89NHXkZ9uVXg",
+        "text": "caralho, eu tenho absoluta certeza que estou do lado certo.\n\na revolução é inevitável.",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgygKT-LuAFiiJvXg7x4AaABAg",
+        "author": "@rodrigomemofc",
+        "author_id": "UC_j5xVkq0AdzVjmjaS-ycFA",
+        "text": "nossa, alguém ainda tem duvida dos mbl serem neonhaze?",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgzOuzbhmD5NnT_jEcd4AaABAg",
+        "author": "@Victor-bq1gx",
+        "author_id": "UClF4_y8RGyARVmOOeNJntlw",
+        "text": "Não me choca em nada, o Missão é basicamente um chan em forma de partido político, cheio de incel e nazipardo que se odeia e redireciona o ódio pros outros kkkkkk",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "parent": "root"
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgxAy3TAlhsgrEw429N4AaABAg.Ab3qPJvbidAAb4y4h1NHL9",
+        "author": "@GuilhermeSantos-hq6vk",
+        "author_id": "UCeV9OUZnIVbm2v-DuNIeVOQ",
+        "text": "​ @nikolas4347 Ué mas é evidente que não se deve ser aberto a outras religiões, e é evidente que existe culturas melhores que outras.",
+        "timestamp": 1790139600,
+        "like_count": 0,
+        "parent": "UgxAy3TAlhsgrEw429N4AaABAg.Ab3qPJvbidAAb4A8FPLB05"
+      },
+      {
+        "id": "UgxAy3TAlhsgrEw429N4AaABAg.Ab3qPJvbidAAb4167g5vSy",
+        "author": "@Felipe_f",
+        "author_id": "UC1vFqRvVRKxMpi4Zq6VnUhA",
+        "text": "Não sei não, acho difícil.\nConcordo que só falta isso, mas isso eu acho bem difícil dele conseguir.",
+        "timestamp": 1790107200,
+        "like_count": 2,
+        "parent": "UgxAy3TAlhsgrEw429N4AaABAg"
+      },
+      {
+        "id": "UgxAy3TAlhsgrEw429N4AaABAg.Ab3qPJvbidAAb49iukZA84",
+        "author": "@leoarentz",
+        "author_id": "UC5ka8_Re5J2EyEatvTca-DA",
+        "text": " @Felipe_f  é aquele 1% que é o pulo no abismo pra essa galera. Pensar o \"caraca, imagine se eles de fato tão certos.\" e cair em cima.",
+        "timestamp": 1790114400,
+        "like_count": 0,
+        "parent": "UgxAy3TAlhsgrEw429N4AaABAg.Ab3qPJvbidAAb4167g5vSy"
+      },
+      {
+        "id": "UgxAy3TAlhsgrEw429N4AaABAg.Ab3qPJvbidAAb4IAlXvmFn",
+        "author": "@samuellimateixeira",
+        "author_id": "UCvxwyZlDKluNpdeR9Sk4TnQ",
+        "text": "Vocês são muito fáceis de ser enganados, o Nando não virou de esquerda, ACORDA. \nEssa briga com o mbl é apenas EGO.",
+        "timestamp": 1790118000,
+        "like_count": 2,
+        "parent": "UgxAy3TAlhsgrEw429N4AaABAg"
+      },
+      {
+        "id": "UgxAy3TAlhsgrEw429N4AaABAg.Ab3qPJvbidAAb4VkWdZoU9",
+        "author": "@Anne2026-s1f",
+        "author_id": "UCyRjE77SnigatnI_xKPHb5w",
+        "text": "​ @samuellimateixeira  Exato",
+        "timestamp": 1790125200,
+        "like_count": 0,
+        "parent": "UgxAy3TAlhsgrEw429N4AaABAg.Ab3qPJvbidAAb4IAlXvmFn"
+      },
+      {
+        "id": "UgxAy3TAlhsgrEw429N4AaABAg.Ab3qPJvbidAAb4a4DX4uj3",
+        "author": "@leoarentz",
+        "author_id": "UC5ka8_Re5J2EyEatvTca-DA",
+        "text": " @Anne2026-s1f  literalmente ngm falou isso",
+        "timestamp": 1790128800,
+        "like_count": 0,
+        "parent": "UgxAy3TAlhsgrEw429N4AaABAg.Ab3qPJvbidAAb4VkWdZoU9"
+      },
+      {
+        "id": "UgzXojJqcLwxXu7KVJh4AaABAg",
+        "author": "@Luiz-m7j3j",
+        "author_id": "UCHFQZNPQ3GGK0OjgR50d6xw",
+        "text": "É imprescindível que façamos pressão ao MP.",
+        "timestamp": 1790100000,
+        "like_count": 9,
+        "parent": "root"
+      },
+      {
+        "id": "Ugyimuvxikst0-sqGz14AaABAg",
+        "author": "@vish5465",
+        "author_id": "UCJwK4WvJzbH5xaVfAowns9Q",
+        "text": "Garfo encontrado na cozinha",
+        "timestamp": 1790100000,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgyGn-mRZR3BToMXFCZ4AaABAg",
+        "author": "@dereckweyner",
+        "author_id": "UCa38ryxcFHo1MXbKiVMee6g",
+        "text": "Comentário de engajamento!!!",
+        "timestamp": 1790100000,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugy3C4Gojab2ch3465d4AaABAg",
+        "author": "@Denial_1",
+        "author_id": "UCGRe6qgL7SWO1H629aYjvRg",
+        "text": "o desejo do Monark se realizou com o surgimento desse partido",
+        "timestamp": 1790100000,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugw-LXkHs7O4omGczkd4AaABAg",
+        "author": "@gscsilvavaladares7065",
+        "author_id": "UCkItjV0AUxeUMMZZD4vWtvw",
+        "text": "Muito novo para ver a revolução russa e muito velho para viajar ao espaço , mas bem na idade para ver o Humberto concordando com o ferrando Nando Moura.",
+        "timestamp": 1790100000,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "UgxyJvMIXrkExMpttiJ4AaABAg",
+        "author": "@filipicunha86",
+        "author_id": "UCx1pwhHHLCWjT0OLON_0Bcw",
+        "text": "MBL é fruto do desespero do PSDB.",
+        "timestamp": 1790100000,
+        "like_count": 2,
+        "parent": "root"
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@AnaPaula-gu7je",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 10,
+        "emoji_puro": true,
+        "texto": "👏👏👏👏👏👏👏👏👏👏"
+      },
+      {
+        "autor": "@JoãoGuilhermeBeltrão",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "🔥"
+      },
+      {
+        "autor": "@joaopauloferreira4142",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "🆙🆙🆙"
+      },
+      {
+        "autor": "@plantascia2845",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "❤❤🎉"
+      },
+      {
+        "autor": "@RodrigoPollefrone",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 11,
+        "emoji_puro": true,
+        "texto": "❤❤❤❤❤❤❤❤❤❤❤"
+      },
+      {
+        "autor": "@taisbaldon",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "❤"
+      },
+      {
+        "autor": "@alissoncari243",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "😮"
+      },
+      {
+        "autor": "@slartibartfast...",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "."
+      },
+      {
+        "autor": "@Luís_Santos-x8d",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 8,
+        "emoji_puro": true,
+        "texto": "????😂😂😂😂"
+      },
+      {
+        "autor": "@Luís_Santos-x8d",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "?😂"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@wagnercmmachado",
+        "likes": 0,
+        "h_char": 4.87,
+        "chars": 653,
+        "emoji_puro": false,
+        "texto": "Eu paralisei o vídeo a um minuto e 28 para comentar sobre o que ele falou que o partido se tornou esse lixo o mbl já começou assim aonde que ele tirou essa ideia da bunda? Todos eles já são fascistas desde sempre o que acontece é a tal da sobrevivência política as pessoas querem se descolar estão aproveitando para se descolar porque vai surgir m** as piores vai ter prisões e muitos por questão de sobrevivência querem descolar sua imagem do bolsonarismo e da lava jato de outros movimentos. Tá igual aquele funk : MALANDRAMENTCHEEEE NANDO MOURA MENINO MENINO INOCENTE 🤣🤣🤣🤣 A HORA QUE A M** ESTOURA SUA MENINA INOCENTE NUNCA FIZ MAL PARA GENTE KKKKKKK"
+      },
+      {
+        "autor": "@hauenderson.santos",
+        "likes": 0,
+        "h_char": 4.85,
+        "chars": 577,
+        "emoji_puro": false,
+        "texto": "Se vcs da Esquerda sabiam mesmo que MBL era isso aí, que eles tinham essas ligações todas com Neonazi, porque então não expuseram antes? Porque nao fizeram esse trabalho que o Nando ta fazendo? Correr atras de Podcast, procurar denuncias, ouvir ex membros do MBL, juntar provas etc... agora fica todo mundo pagando de sabichão, tirando um barato com a cara do sujeito que Ta FAZENDO O TRABALHO QUE VOCES DA ESQUERDA DEVERIAM ESTAR FAZENDO TAMBEM. Era pra vcs estarem revoltados assim como ele. A impressao que dá, que a Esquerda nesse País, só tem papo mesmo, bando de frouxos."
+      },
+      {
+        "autor": "@AntonioMalveira",
+        "likes": 0,
+        "h_char": 4.84,
+        "chars": 48,
+        "emoji_puro": false,
+        "texto": "https://youtu.be/0g1GmDmGuiA?si=rqJEd4AsUJRJ5oYr"
+      },
+      {
+        "autor": "@edsonramos9997",
+        "likes": 0,
+        "h_char": 4.73,
+        "chars": 163,
+        "emoji_puro": false,
+        "texto": "O MBL é muito pior que o bolsonarismo, são fascistas de verdade, com força. São a personificação da Stormfront. \"They just don't like the word \"Nazi\". That's all.\""
+      },
+      {
+        "autor": "@Luís_Santos-x8d",
+        "likes": 0,
+        "h_char": 4.72,
+        "chars": 722,
+        "emoji_puro": false,
+        "texto": "​ @luiszuuuu9713 primeiro que você já se auto-refutou você disse que o país \"caga\" pro trabalhador sendo o PT foi quem mais governou. Outra coisa, a educação pública é um lixo. O SUS é um sistema que está estagnado (não sou contra o SUS, pelo contrário, ele foi uma revolução. Mas o sistema é ruim). E o índice gene (índice de igualdade social) diminuiu no Brasil.\n\nEu dei o exemplo do PT porque são eles quem estão no poder, pois comparado aos outros \"movimentos\" que concorrem à presidência (Petismo, Bolsonarismo) o Missão é praticamente um Santo.\n\nO PT é sujo, já roubou bilhões de reais e manipula seus eleitores como se fossem zumbis. E vocês estão batendo no MBL por causa de um post do X? Vocês são tão ignorantes."
+      },
+      {
+        "autor": "@igorgierlinger",
+        "likes": 0,
+        "h_char": 4.7,
+        "chars": 420,
+        "emoji_puro": false,
+        "texto": "eu também já ando investigado esses neonazis do MBL-Missão... o neonazismo deles é, num termo mais preciso tecnicamente \"NEONAZISMO TECNOFEUDALISTA\", pois eles são ligados aos tecnofeudalistas dos Estragos Unidos, onde Curtis Yarvin. Eu não consigo colar links aqui nos comentários, mas recomendo a matéria do Projeto Brief sobre o Partido Missão, no site do projetobrief a matéria 'A geração que o missão quer recrutar'"
+      },
+      {
+        "autor": "@brenoguilherme5887",
+        "likes": 0,
+        "h_char": 4.64,
+        "chars": 120,
+        "emoji_puro": false,
+        "texto": " @waychelb9439  O ódio do Nando por Nazistas é mais forte que o por Comunistas, o que é admirável pra alguém de direita."
+      },
+      {
+        "autor": "@mesquitatm",
+        "likes": 0,
+        "h_char": 4.64,
+        "chars": 132,
+        "emoji_puro": false,
+        "texto": "o mbl foi muito é IDIOTA de comprar briga com o NANDO MOURA. Cara, se tem um maluco que eu não quero ter como inimigo, é esse MALUCO"
+      },
+      {
+        "autor": "@andresousa7434",
+        "likes": 0,
+        "h_char": 4.63,
+        "chars": 554,
+        "emoji_puro": false,
+        "texto": "​​ @GuilhermeSantos-hq6vk n tô falando disso. Tô falando que na metade de 2024 já se denunciava o MBL pelas paradas do Ben Pontes com o Vicky Vanilla e Curtis Yarvin. Nando Moura NUNCA mencionou isso. Ele só dá atenção pras merdas de certas pessoas depois que apanha delas. Tudo o que ele denuncia hoje (falas problemáticas do Arthur e Renan, votos do Kim) aconteceram antes de ele dedicar a vida pra \"investigar\" os caras. E quando aconteceram, ele ia em podcast pra brigar com geral e defender eles se fingindo de sonso. Nada a ver com o que você disse"
+      },
+      {
+        "autor": "@Errante9296",
+        "likes": 0,
+        "h_char": 4.63,
+        "chars": 91,
+        "emoji_puro": false,
+        "texto": "12:04 Jacuzzi?,TEC? Isso passa uma vibe de:\n\n\"Jorge quer ser ne0naz1 mas sua mãe não deixa\""
+      }
+    ]
+  }
+}

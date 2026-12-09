@@ -1,0 +1,98 @@
+{
+  "total_messages": 6,
+  "video_id": "jrASkbBOn2o",
+  "telemetria": {
+    "total_com_timestamp": 6,
+    "total_sem_timestamp": 0,
+    "picos_anomalos": [],
+    "distribuicao_horaria": [],
+    "periodo": {
+      "inicio": "2026-09-29 00:00:00",
+      "fim": "2026-09-29 08:00:00",
+      "duracao_minutos": 480
+    }
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.934,
+      "media_shannon_palavra": 4.083,
+      "media_herdans_c": 0.975,
+      "sinteticos_estimados": 0,
+      "organicos_estimados": 6
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 6,
+    "textos_unicos": 6,
+    "pares_jaccard_confirmados": 0,
+    "grupos_near_dup": 0,
+    "scripts_coordenados_multi_autor": [],
+    "scripts_suspeitos": [],
+    "ruido_filtrado": [],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 5,
+    "autores_msg_unica": 4,
+    "top_spammers": [],
+    "perfis_suspeitos": [],
+    "contas_cadastradas_detectadas": [
+      {
+        "autor": "@lukas-s4v6t",
+        "author_id": "UCJ0f0lYtKZCQeVRsH4kW4pA",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 57.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@marcaopenas7329",
+        "author_id": "UCk8FfnEhPQ9RHx3Z4aZ7aBA",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 72.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      }
+    ]
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 3.934,
+      "media_shannon_palavra": 4.083,
+      "media_herdans_c": 0.975,
+      "sinteticos_estimados": 0,
+      "organicos_estimados": 6
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [],
+    "total_ttps_detectados": 0
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [],
+    "inconsistencias": {
+      "H1": 0,
+      "H2": 0,
+      "H3": 0
+    },
+    "hipotese_vencedora": "H1: Reação Popular Orgânica e Espontânea",
+    "confianca_pct": null
+  }
+}

@@ -1,0 +1,1650 @@
+{
+  "video_id": "-owfqNoJk4A",
+  "gerado_em": "2026-11-09 03:33:48 BRT",
+  "total_comentarios": 568,
+  "autores_unicos": 490,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 568,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@sothsofth760",
+        "comentarios": 7
+      },
+      {
+        "autor": "@LucianoAlves-q8t",
+        "comentarios": 7
+      },
+      {
+        "autor": "@Sabrina.611",
+        "comentarios": 6
+      },
+      {
+        "autor": "@nicoly34",
+        "comentarios": 5
+      },
+      {
+        "autor": "@FuneralDay",
+        "comentarios": 5
+      },
+      {
+        "autor": "@momo_0224",
+        "comentarios": 5
+      },
+      {
+        "autor": "@kkiiraaz",
+        "comentarios": 4
+      },
+      {
+        "autor": "@cabellu",
+        "comentarios": 4
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 366,
+      "escarnio": 166,
+      "elogio": 30,
+      "tecnico": 4,
+      "indignacao": 2
+    },
+    "percentual": {
+      "neutro": 64.4,
+      "escarnio": 29.2,
+      "elogio": 5.3,
+      "tecnico": 0.7,
+      "indignacao": 0.4
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Carlos Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 117,
+    "comentarios_distintos": 107,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "00:06",
+        "segundos": 6,
+        "autor": "@GomesSs77",
+        "likes": 0,
+        "texto": "0:06 que porra é essa? kkkkkkkk tomei um susto"
+      },
+      {
+        "minuto": "00:33",
+        "segundos": 33,
+        "autor": "@Cpssal",
+        "likes": 0,
+        "texto": "0:33 O cara tá de mochila mano. Não existe a possibilidade de ser por conta disso?"
+      },
+      {
+        "minuto": "00:42",
+        "segundos": 42,
+        "autor": "@Rafael_PDS",
+        "likes": 0,
+        "texto": "0:42 vamos lá, já trabalhei como segurança, e o problema não é ele ser negro, ou ter esse cabelo loiro ridículo, o verdadeiro problema é que ele tá de mochila, dá pra ver a alça no ombro direito kkkkkkkkkkkk (a gente não"
+      },
+      {
+        "minuto": "00:53",
+        "segundos": 53,
+        "autor": "@JJJJJ-x7t",
+        "likes": 0,
+        "texto": "0:53 o maior sonho do oprimido é se tornar um opressor\nO segurança sendo mais retinto que o belo rapaz"
+      },
+      {
+        "minuto": "01:00",
+        "segundos": 60,
+        "autor": "@leostrikbr3603",
+        "likes": 0,
+        "texto": "1:00 \nRealmente roupa não diz nada, mas passa uma mensagem"
+      },
+      {
+        "minuto": "01:00",
+        "segundos": 60,
+        "autor": "@patriciabs8703",
+        "likes": 0,
+        "texto": "1:00 Eu sendo branca com cara de CLT passando por isso kkkkkkkkkk\nMuitas vezes tive vontade de fazer igual o mano do vídeo, mas não tenho paciência e sou desaforada"
+      },
+      {
+        "minuto": "01:21",
+        "segundos": 81,
+        "autor": "@GraxaimDuMatu",
+        "likes": 0,
+        "texto": "1:21 Olha Capataz! Passa fome!!!"
+      },
+      {
+        "minuto": "01:24",
+        "segundos": 84,
+        "autor": "@MarcoStarh",
+        "likes": 0,
+        "texto": "1:24 Chamava pra carregar as compras"
+      },
+      {
+        "minuto": "01:31",
+        "segundos": 91,
+        "autor": "@Pião034",
+        "likes": 0,
+        "texto": "1:31 eles te leva ate a saida ! 😂"
+      },
+      {
+        "minuto": "01:45",
+        "segundos": 105,
+        "autor": "@kaitoyoutubebr",
+        "likes": 0,
+        "texto": "1:45 ele está circulando"
+      },
+      {
+        "minuto": "01:50",
+        "segundos": 110,
+        "autor": "@gowndono5964",
+        "likes": 0,
+        "texto": "1:50 e tem sulista médio q diz q o sul n é racista, se dizem q o norte é burro/pobre por causa da esquerda então eles são assim por causa da direita?!"
+      },
+      {
+        "minuto": "01:55",
+        "segundos": 115,
+        "autor": "@Kimelly-s7z",
+        "likes": 0,
+        "texto": "1:55 aconteceu algo parecido com meu irmão; ele já foi mais claro que eu, só que é queimadinho do sol pois trabalha muito. Ele tava esperando o Uber para sair do shopping, pediu para ir buscar na frente e não dentro, sim"
+      },
+      {
+        "minuto": "02:04",
+        "segundos": 124,
+        "autor": "@lixohumano4717",
+        "likes": 0,
+        "texto": "2:04 onde já, racismo não existe"
+      },
+      {
+        "minuto": "02:24",
+        "segundos": 144,
+        "autor": "@fringontv",
+        "likes": 0,
+        "texto": "2:24 tem como processar sim, racismo é crime inafiançável"
+      },
+      {
+        "minuto": "02:38",
+        "segundos": 158,
+        "autor": "@Eduardosanctus",
+        "likes": 0,
+        "texto": "2:38 obviamente é o sofá quem está participando"
+      },
+      {
+        "minuto": "03:22",
+        "segundos": 202,
+        "autor": "@brunnoarians",
+        "likes": 0,
+        "texto": "3:22 👀"
+      },
+      {
+        "minuto": "03:30",
+        "segundos": 210,
+        "autor": "@BardoOGirinal",
+        "likes": 0,
+        "texto": "parece a voz do abel do gta rp 3:30"
+      },
+      {
+        "minuto": "03:30",
+        "segundos": 210,
+        "autor": "@samu.A123",
+        "likes": 0,
+        "texto": "3:30 calma, ela tem família mano"
+      },
+      {
+        "minuto": "03:31",
+        "segundos": 211,
+        "autor": "@LD-xs3ve",
+        "likes": 0,
+        "texto": "3:31 Nessa hora eu falaria na cara mesmo. A pessoa tá pedindo, tá provocando, eu vou falar mesmo uai, vou ficar aguentando desaforo calado? Claro que não. Falaria e com provas ainda. Quem procura acha, e quem fala o que "
+      },
+      {
+        "minuto": "03:47",
+        "segundos": 227,
+        "autor": "@anacamposs2",
+        "likes": 0,
+        "texto": "3:47 assim é bem pior"
+      },
+      {
+        "minuto": "04:49",
+        "segundos": 289,
+        "autor": "@AnekoF90",
+        "likes": 0,
+        "texto": "4:49 a mulher já começou o dia com aquela humilhação básica, e o cara nem precisou fazer barraco kkkkkkkkkkkkkkkkk."
+      },
+      {
+        "minuto": "04:56",
+        "segundos": 296,
+        "autor": "@xMeuOvo",
+        "likes": 0,
+        "texto": "4:56 KKKKKKKKKKKKKKKKKKKk"
+      },
+      {
+        "minuto": "05:12",
+        "segundos": 312,
+        "autor": "@nicoly34",
+        "likes": 0,
+        "texto": "5:12 😂😂😂😂"
+      },
+      {
+        "minuto": "05:20",
+        "segundos": 320,
+        "autor": "@h.m3563",
+        "likes": 0,
+        "texto": "5:20 fake demais skaksask"
+      },
+      {
+        "minuto": "05:35",
+        "segundos": 335,
+        "autor": "@BobEscovaQuadrada",
+        "likes": 0,
+        "texto": "5:35  FAKE , ela mesma inventou a pergunta e os perfis falsos"
+      },
+      {
+        "minuto": "05:35",
+        "segundos": 335,
+        "autor": "@rapbt96",
+        "likes": 0,
+        "texto": "Esse do 5:35 é a parte da internet que me dá raiva, a mulher fala um nome qualquer (Aline) posta print sem foto, sem nada, cria um contexto e a grande maioria acredita nisso? Pqp"
+      },
+      {
+        "minuto": "05:52",
+        "segundos": 352,
+        "autor": "@henriquezottis7316",
+        "likes": 0,
+        "texto": "05:52 a gurizada do canal ta caindo em muito vídeo fake pra vender privacy pqp, é o 3 que eu vejo esse mês kkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "06:00",
+        "segundos": 360,
+        "autor": "@marianna.allves",
+        "likes": 0,
+        "texto": "6:00 Jantou!!!"
+      },
+      {
+        "minuto": "06:02",
+        "segundos": 362,
+        "autor": "@aIanzoka",
+        "likes": 0,
+        "texto": "6:02 acho que deve ser fake"
+      },
+      {
+        "minuto": "06:10",
+        "segundos": 370,
+        "autor": "@nachtmahr6354",
+        "likes": 0,
+        "texto": "06:10 continua sem conteudo algum, na boa"
+      },
+      {
+        "minuto": "06:15",
+        "segundos": 375,
+        "autor": "@LusCas17",
+        "likes": 0,
+        "texto": "6:15 Acho que a Aline já sabia que marido comentava os Stories dela, por isso a chamou de gorda assim do nada kkk"
+      },
+      {
+        "minuto": "06:50",
+        "segundos": 410,
+        "autor": "@umfulano5676",
+        "likes": 0,
+        "texto": "6:50 100% defesa do Francisco 😂😂😂"
+      },
+      {
+        "minuto": "07:04",
+        "segundos": 424,
+        "autor": "@analuizasousa7234",
+        "likes": 0,
+        "texto": "07:04 e ele de camisa branca para o pronunciamento"
+      },
+      {
+        "minuto": "07:04",
+        "segundos": 424,
+        "autor": "@nachthimmel",
+        "likes": 0,
+        "texto": "7:04 nem tinha passado pela minha mente, mas com essa reação suspeita e justificativas excessivas sem nem ser questionado... Sei não hein Chico, se entregou. Já bastava odiar pobre 😢"
+      },
+      {
+        "minuto": "07:23",
+        "segundos": 443,
+        "autor": "@Shichi_erisu",
+        "likes": 0,
+        "texto": "7:23 chico miseravel cortou o video"
+      },
+      {
+        "minuto": "07:31",
+        "segundos": 451,
+        "autor": "@cabellu",
+        "likes": 0,
+        "texto": "7:31. É exatamente isso que fiz com os meus quando eram pequenos, Chicolas. Era lei de Talião, mermão, \"Olho por olho, dente por dente\". Toma lá, da cá. Minha geração foi assim, igual o Eddie Murphy naquela cena de \"Prof"
+      },
+      {
+        "minuto": "07:37",
+        "segundos": 457,
+        "autor": "@Tito.084",
+        "likes": 0,
+        "texto": "7:37 sempre que tentei zoar de volta os mlk queriam partir pra briga, nunca fiz amizade assim kkkkkk"
+      },
+      {
+        "minuto": "08:00",
+        "segundos": 480,
+        "autor": "@AnaLarissaaaaaaaa",
+        "likes": 0,
+        "texto": "8:00 eu e o Chico sendo os únicos a ri disso KAKAKAKAKKAKA"
+      },
+      {
+        "minuto": "08:00",
+        "segundos": 480,
+        "autor": "@dieysvanpereira7000",
+        "likes": 0,
+        "texto": "8:00 meu sobrinho em uma epoca que esta bem ruim da depressao, ficava cabisbaixo na sala de aula, uma menina chegou perto dele com uma chupeta e falou para ee pegar, ele se levantou, um mlk de 13 anos e 80 kg, pegou essa"
+      },
+      {
+        "minuto": "08:12",
+        "segundos": 492,
+        "autor": "@GusOLS",
+        "likes": 0,
+        "texto": "8:12 \"A mãe dela teve que levar ela no psicólogo 😃\""
+      },
+      {
+        "minuto": "08:16",
+        "segundos": 496,
+        "autor": "@jjoaoll75",
+        "likes": 0,
+        "texto": "8:16 - pesou o clima"
+      },
+      {
+        "minuto": "08:24",
+        "segundos": 504,
+        "autor": "@gleidsonvinicius3765",
+        "likes": 0,
+        "texto": "teve essa semana kkk o cara tocou campahia do vizinho pra baixar o som... o vizinho ignorou... na segunda ou terceira tentativa o vizinho do barulho começou a dar tiro kkk 8:24"
+      },
+      {
+        "minuto": "08:34",
+        "segundos": 514,
+        "autor": "@DaviResende17",
+        "likes": 0,
+        "texto": "8:34 do nada a Cainã kkkkk'"
+      },
+      {
+        "minuto": "08:40",
+        "segundos": 520,
+        "autor": "@OliverBR7733",
+        "likes": 0,
+        "texto": "8:40 e pior q nem foi bem elaborado kkkkkk só foi"
+      },
+      {
+        "minuto": "08:40",
+        "segundos": 520,
+        "autor": "@EmillyRB09",
+        "likes": 0,
+        "texto": "8:40 fiqui assustada com o caina fazendo isso kkk ela tem um canal aqui no youtube"
+      },
+      {
+        "minuto": "08:40",
+        "segundos": 520,
+        "autor": "@matejsshsnsmedalike1915",
+        "likes": 0,
+        "texto": "8:40 em pleno século 2026 ainda tem nego que não sabe da regra, nunca use foto de luto ao argumentar contra alguém, se não vai chorar."
+      },
+      {
+        "minuto": "08:42",
+        "segundos": 522,
+        "autor": "@Limoeiraa",
+        "likes": 0,
+        "texto": "8:42 Caralho a Caine do Aqueles Jogos do nadaaa"
+      },
+      {
+        "minuto": "08:44",
+        "segundos": 524,
+        "autor": "@AnekoF90",
+        "likes": 0,
+        "texto": "8:44 mas aí é burro pra caralho, o cara quer zoar e deixa uma parada dessas no perfil KKKKKKKKKKKKKKKK. \n\nUma das regras pra zoar alguém na internet, não deixe NADA pessoal no teu perfil. Quanto menos informação, menos c"
+      },
+      {
+        "minuto": "09:19",
+        "segundos": 559,
+        "autor": "@nickolasssssss",
+        "likes": 0,
+        "texto": "09:19 existe dois problemas, o meu e o do seu irmão 😅"
+      },
+      {
+        "minuto": "09:40",
+        "segundos": 580,
+        "autor": "@poliramalho",
+        "likes": 0,
+        "texto": "9:40 na verdade quando a pastora fala \"ele não vê o que vc tem\" parece que ela está se referindo a Deus e não a Renata."
+      },
+      {
+        "minuto": "09:47",
+        "segundos": 587,
+        "autor": "@solractm3468",
+        "likes": 0,
+        "texto": "9:47  a pastora não estava falando ele se referindo a Deus?"
+      },
+      {
+        "minuto": "09:49",
+        "segundos": 589,
+        "autor": "@israellopestv",
+        "likes": 0,
+        "texto": "9:49 esse Ygor Alburquerque devolve constrangimento como também faz kkkk"
+      },
+      {
+        "minuto": "09:53",
+        "segundos": 593,
+        "autor": "@Izk7p",
+        "likes": 0,
+        "texto": "9:53 Muie com zovo? 😂"
+      },
+      {
+        "minuto": "10:00",
+        "segundos": 600,
+        "autor": "@rekzao",
+        "likes": 0,
+        "texto": "10:00 oxi, a mulher chamou Deus de \"ele\", não? Mano passou vergonha e postou, e o pior é que ainda saiu como certo kkkkk"
+      },
+      {
+        "minuto": "10:20",
+        "segundos": 620,
+        "autor": "@desincrivel",
+        "likes": 0,
+        "texto": "10:20 chamar de ele ou ela até vai mais elu... é de fuder 😂😂😂"
+      },
+      {
+        "minuto": "10:30",
+        "segundos": 630,
+        "autor": "@Afonso99NK",
+        "likes": 0,
+        "texto": "10:30 se é só uma palavra, porque fazem tanta questão que falem kkkkkk?"
+      },
+      {
+        "minuto": "10:30",
+        "segundos": 630,
+        "autor": "@kio6028",
+        "likes": 0,
+        "texto": "10:30 mas o mesmo não vale o contrário?\nQuem fez o showzinho foi o cara, ele foi estérico \nE no fim é só uma palavra foda-se"
+      },
+      {
+        "minuto": "10:36",
+        "segundos": 636,
+        "autor": "@vitor102",
+        "likes": 0,
+        "texto": "10:36 Concordo q é fácil, mas isso é uma gentileza, n obrigação. Tem a liberdade da tiazinha de usar ou o pronome apropriado, e o desconforto da pessoa trans quando n é atendido, como um dos 2 aparenta sofrer mais, vc te"
+      },
+      {
+        "minuto": "10:40",
+        "segundos": 640,
+        "autor": "@m.h.s.c99",
+        "likes": 0,
+        "texto": "10:40 tá mais que certíssimo esse divo em devolver o constrangimento pra cima dessa irmã, esses crentes vivem falando por aí que Deus é amor mas não seguem o mandamento basico previsto em Mateus 22 : 39 (Amarás o teu pró"
+      },
+      {
+        "minuto": "10:41",
+        "segundos": 641,
+        "autor": "@dudutelles8375",
+        "likes": 0,
+        "texto": "10:41\" Deus é amor\" não tem absolutamente nada a ver com isso, o amor de Deus se mostra na exortação para levar ao arrependimento do irmão, não aceitar incondicionalmente"
+      },
+      {
+        "minuto": "10:47",
+        "segundos": 647,
+        "autor": "@somh_oner",
+        "likes": 0,
+        "texto": "10:47 ele/ela é muito mais saudável que elu/delu"
+      },
+      {
+        "minuto": "10:50",
+        "segundos": 650,
+        "autor": "@pcasdroid",
+        "likes": 0,
+        "texto": "10:50 esse não deu troco foi só mimimi 😂"
+      },
+      {
+        "minuto": "11:04",
+        "segundos": 664,
+        "autor": "@sou_zaalm",
+        "likes": 0,
+        "texto": "11:04 achei militância demais, essa galera tem que tirar a cabeça do Twitter"
+      },
+      {
+        "minuto": "11:05",
+        "segundos": 665,
+        "autor": "@nataliavaliati",
+        "likes": 0,
+        "texto": "11:05 Lacrou. E com razão."
+      },
+      {
+        "minuto": "11:28",
+        "segundos": 688,
+        "autor": "@leandro2030",
+        "likes": 0,
+        "texto": "11:28 akkakaka aí foi foda"
+      },
+      {
+        "minuto": "11:42",
+        "segundos": 702,
+        "autor": "@R41ug4",
+        "likes": 0,
+        "texto": "11:42 eu sou igual o Maicon"
+      },
+      {
+        "minuto": "11:49",
+        "segundos": 709,
+        "autor": "@renananan",
+        "likes": 0,
+        "texto": "11:49 fran transcendeu nessa referência KKKKKK"
+      },
+      {
+        "minuto": "12:20",
+        "segundos": 740,
+        "autor": "@rodrigueswk27",
+        "likes": 0,
+        "texto": "12:20 \"eu não queria ser machista mas, vou ser mesmo assim\" 😂😂😂😂"
+      },
+      {
+        "minuto": "12:20",
+        "segundos": 740,
+        "autor": "@SPD_Jamaica",
+        "likes": 0,
+        "texto": "12:20 obrigado ja sei oq falar quando meu amigo me chamar de havaiana de saci"
+      },
+      {
+        "minuto": "12:45",
+        "segundos": 765,
+        "autor": "@gegezudo",
+        "likes": 0,
+        "texto": "12:45 se eu passo e tem uma treta dessa na rua eu até paro pra ouvir kakakakkaa"
+      },
+      {
+        "minuto": "12:58",
+        "segundos": 778,
+        "autor": "@FernandaSantos-uu4jy",
+        "likes": 0,
+        "texto": "12:58 já me questionaram tbm se eu tava filmando sem avisar e eu só tava desbloqueando o app do banco pra fazer um Pix, tava tentando pegar o ângulo certo do meu rosto 😂😂.\n Ps: hj em dia não dá pra duvidar se tem alguém "
+      },
+      {
+        "minuto": "13:00",
+        "segundos": 780,
+        "autor": "@weslkitmaker1173",
+        "likes": 0,
+        "texto": "13:00 Aline: \"Ah é Francisco? conte-me mais\" 🤣🤣🤣"
+      },
+      {
+        "minuto": "13:03",
+        "segundos": 783,
+        "autor": "@akilinda",
+        "likes": 0,
+        "texto": "O tema do vídeo é quase como uma terapia. Agora eu fiquei choked com o comentário do chico 13:03 já e o Maicon tentou salvar de cair no machismo, daí o outro vem e entrega o que todo mundo tava pensando, mas não podem co"
+      },
+      {
+        "minuto": "13:05",
+        "segundos": 785,
+        "autor": "@ludmilabeeee",
+        "likes": 0,
+        "texto": "13:05  essa sequência de comentários  kkkkkkkkkkk barriga doendo de tanto rir"
+      },
+      {
+        "minuto": "13:09",
+        "segundos": 789,
+        "autor": "@DrummondTabaccoCompany",
+        "likes": 0,
+        "texto": "13:09kkkkkk"
+      },
+      {
+        "minuto": "13:10",
+        "segundos": 790,
+        "autor": "@ixlunee",
+        "likes": 0,
+        "texto": "13:10 me quebrou mt kkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "13:10",
+        "segundos": 790,
+        "autor": "@alefs.5980",
+        "likes": 0,
+        "texto": "13:10 a substituição do Guss pelo DigusBlack foi triste no começo mais essencial pra minha alegria nesse momento kkkkk"
+      },
+      {
+        "minuto": "13:11",
+        "segundos": 791,
+        "autor": "@JoaoSousa-to3oo",
+        "likes": 0,
+        "texto": "13:11 KSKSKSKAKAKAKAKAKAK PORRAAAAAAA"
+      },
+      {
+        "minuto": "13:11",
+        "segundos": 791,
+        "autor": "@gghoul4444",
+        "likes": 0,
+        "texto": "13:11 kkkkkkkkkkkkkkkkkkkkkkkkkkk ta de chico pae?"
+      },
+      {
+        "minuto": "13:12",
+        "segundos": 792,
+        "autor": "@nagroncia1813",
+        "likes": 0,
+        "texto": "13:12 \"eu não queria srr machista...\" \nNãooooo"
+      },
+      {
+        "minuto": "13:12",
+        "segundos": 792,
+        "autor": "@joaocarlosferreiraguimarae4454",
+        "likes": 0,
+        "texto": "13:12 eu não queria ser machista... MAS-"
+      },
+      {
+        "minuto": "13:12",
+        "segundos": 792,
+        "autor": "@madaa-g7b",
+        "likes": 0,
+        "texto": "13:12 KKKKKKKKKKKKKKKKKKKKKKKKK é digo você foi"
+      },
+      {
+        "minuto": "13:12",
+        "segundos": 792,
+        "autor": "@karinadovalle7550",
+        "likes": 0,
+        "texto": "13:12 foi muito"
+      },
+      {
+        "minuto": "13:13",
+        "segundos": 793,
+        "autor": "@JanQLyrics",
+        "likes": 0,
+        "texto": "13:13 Carai Digo, pegou pesado kkkkkkkkkkkkkkkkkkkkkkkkk \"Calma ai, Neymar\" kkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "13:13",
+        "segundos": 793,
+        "autor": "@luisdeichmann2274",
+        "likes": 0,
+        "texto": "13:13 dhigo lenda kkkkkkkkkkkk"
+      },
+      {
+        "minuto": "13:14",
+        "segundos": 794,
+        "autor": "@cabellu",
+        "likes": 0,
+        "texto": "13:14. Cara eu já tava pensando que se aqui no público do Maicon, tiver os mimimizentos, poderiam dizer que o Chicolas tava sendo \"meio\" machist4 ou xeno até, por ter falado alguns segundos antes, sobre a mulher querer u"
+      },
+      {
+        "minuto": "13:18",
+        "segundos": 798,
+        "autor": "@caradebatata472",
+        "likes": 0,
+        "texto": "13:18 é uma possibilidade, uai kkkk a TPM mexe com nosso emocional"
+      },
+      {
+        "minuto": "13:20",
+        "segundos": 800,
+        "autor": "@zeeneh",
+        "likes": 0,
+        "texto": "13:20 calma aí neymar KKKKKKKKKKK"
+      },
+      {
+        "minuto": "13:20",
+        "segundos": 800,
+        "autor": "@kbelinho027",
+        "likes": 0,
+        "texto": "13:20 tá de Chico kkkk lembrei disso na hora"
+      },
+      {
+        "minuto": "13:35",
+        "segundos": 815,
+        "autor": "@FuneralDay",
+        "likes": 0,
+        "texto": "13:35 depois dessa eu passa o dia ofendendo ela 😂😂😂"
+      },
+      {
+        "minuto": "13:56",
+        "segundos": 836,
+        "autor": "@israellopestv",
+        "likes": 0,
+        "texto": "13:56 ela também é baiana igual o blogueiro que lacrou com a pastora kkk"
+      },
+      {
+        "minuto": "13:58",
+        "segundos": 838,
+        "autor": "@karinadovalle7550",
+        "likes": 0,
+        "texto": "13:58 uma baiana nao tem freio"
+      },
+      {
+        "minuto": "14:14",
+        "segundos": 854,
+        "autor": "@uVictorSilva",
+        "likes": 0,
+        "texto": "14:14 como assim a casa do patrão acabou e o maicon n postou? nem lembrava mais desse ngc"
+      },
+      {
+        "minuto": "14:15",
+        "segundos": 855,
+        "autor": "@RATOXICO171",
+        "likes": 0,
+        "texto": "14:15 não defendo grosseria, mas esse programa merece. Esse poadcast é extremamaente preconceituoso e crítico como se fossem deuses julgando os participantes pra \"hypar\" já que o programa é um lix.o. Aí a muié já foi sab"
+      },
+      {
+        "minuto": "14:39",
+        "segundos": 879,
+        "autor": "@FuneralDay",
+        "likes": 0,
+        "texto": "14:39 oh olha olha nem tem umilhao e quer falar 😂😂 ooia óia óia óia óia óia"
+      },
+      {
+        "minuto": "15:02",
+        "segundos": 902,
+        "autor": "@sonis-o3d",
+        "likes": 0,
+        "texto": "15:02 o pior é saber que naquele contexto, ela era a que tava certa"
+      },
+      {
+        "minuto": "15:05",
+        "segundos": 905,
+        "autor": "@FuneralDay",
+        "likes": 0,
+        "texto": "15:05 nova personagem do Rancho do Maia"
+      },
+      {
+        "minuto": "15:18",
+        "segundos": 918,
+        "autor": "@Cháseervas",
+        "likes": 0,
+        "texto": "15:18 tá chapada ,só pode 😂😂"
+      },
+      {
+        "minuto": "15:38",
+        "segundos": 938,
+        "autor": "@nkz9777",
+        "likes": 0,
+        "texto": "15:38 - No caso ele devolveu o constrangimento, faltou um pedaço no começo em que ela insiste em falar do peso dele (e ele nao queria), dai ele devolve o foco de que ela tb emagreceu falando que era imensa… depois ela de"
+      },
+      {
+        "minuto": "15:48",
+        "segundos": 948,
+        "autor": "@CassianoCom2s",
+        "likes": 0,
+        "texto": "15:48 Puro suco de \"Arte de ter razão - Arthur Schopenhauer\""
+      },
+      {
+        "minuto": "15:59",
+        "segundos": 959,
+        "autor": "@cabellu",
+        "likes": 0,
+        "texto": "15:59. Eufemismo puro. kkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "17:32",
+        "segundos": 1052,
+        "autor": "@isabellaaguiaresbell1291",
+        "likes": 0,
+        "texto": "17:32 RORAIMA aparecendo no vídeo do maiconnnn🎉🎉🎉🎉🎉🎉🎉"
+      },
+      {
+        "minuto": "17:32",
+        "segundos": 1052,
+        "autor": "@ProjectSkulldrich",
+        "likes": 0,
+        "texto": "17:32 Eu teria respondido algo como - \"O presente eu já comprei, vou entregar quando ela voltar, porque foi comprar cigarro\""
+      },
+      {
+        "minuto": "18:00",
+        "segundos": 1080,
+        "autor": "@arianeguedes01",
+        "likes": 0,
+        "texto": "18:00 tbm pesou o clima Kkkk😂😂😂"
+      },
+      {
+        "minuto": "18:09",
+        "segundos": 1089,
+        "autor": "@cauaalves4519",
+        "likes": 0,
+        "texto": "18:09 \n\n\"Lucas, acho que se eu fosse comprar um presente pra ele só se fosse cigarro\"\n😂😂"
+      },
+      {
+        "minuto": "18:53",
+        "segundos": 1133,
+        "autor": "@lukadolla",
+        "likes": 0,
+        "texto": "18:53 kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "18:54",
+        "segundos": 1134,
+        "autor": "@DanPierre",
+        "likes": 0,
+        "texto": "18:54 o video teve seu próprio constrangimento aqui kkkkkkkkk"
+      },
+      {
+        "minuto": "18:54",
+        "segundos": 1134,
+        "autor": "@Pedrorp84",
+        "likes": 0,
+        "texto": "18:54 \" Se eu visse meu pai me seguindo eu também ia ficar com medo\" 😂😂😂😂😂😂😂😂"
+      },
+      {
+        "minuto": "18:56",
+        "segundos": 1136,
+        "autor": "@Stellzer_Thorloveyou",
+        "likes": 0,
+        "texto": "18:56 pprt 😂😂😂😂😂"
+      },
+      {
+        "minuto": "19:46",
+        "segundos": 1186,
+        "autor": "@nicoly34",
+        "likes": 0,
+        "texto": "19:46 😂😂 o Loko"
+      },
+      {
+        "minuto": "20:27",
+        "segundos": 1227,
+        "autor": "@yasminduarte2465",
+        "likes": 0,
+        "texto": "20:27 a mulher pisou na repórter com classe!"
+      },
+      {
+        "minuto": "20:50",
+        "segundos": 1250,
+        "autor": "@rafac6521",
+        "likes": 0,
+        "texto": "20:50 esse é claramente combinado kkkk"
+      },
+      {
+        "minuto": "21:00",
+        "segundos": 1260,
+        "autor": "@luismiguelmoreira9663",
+        "likes": 0,
+        "texto": "21:00 maicon, fala devagar pfv não sei falar corrido"
+      },
+      {
+        "minuto": "21:04",
+        "segundos": 1264,
+        "autor": "@lixohumano4717",
+        "likes": 0,
+        "texto": "21:04 que mulher que noa para ksks"
+      },
+      {
+        "minuto": "21:17",
+        "segundos": 1277,
+        "autor": "@luizzanellatto19",
+        "likes": 0,
+        "texto": "21:17 pensei que ele ia soltar um \"parei de comer a galinha da sua mãe\" kkkkkk"
+      },
+      {
+        "minuto": "21:32",
+        "segundos": 1292,
+        "autor": "@Ana_szz",
+        "likes": 0,
+        "texto": "21:32 KKKKKKKKKKKKKKKKKKKKK porra eu amo o jacquin"
+      },
+      {
+        "minuto": "21:58",
+        "segundos": 1318,
+        "autor": "@cabellu",
+        "likes": 0,
+        "texto": "21:58. Juro que entendi... \"Digolas, Chicolas e Cocacolas\". kkkkkkkkkkkkkkkk"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.647,
+    "h_char_mediana": 3.92,
+    "abaixo_limiar_sintetico": 37,
+    "reacao_afetiva_sem_conteudo": 15
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "author": "@kerenlevine7481",
+        "author_id": "UCR6TR8zMRJfhafnuA2W8FpQ",
+        "text": "O brasil é um pais onde muitos seguranças nao tem nem uma arma de fogo, mas gostam de seguir pessoas nas lojas. Qual o sentido?",
+        "like_count": 0,
+        "published_time": 1789162620
+      },
+      {
+        "author": "@DedeLima-yp4kd",
+        "author_id": "UCPTfFM1C3YTxYksrpHsn7JA",
+        "text": "A pastora não ta errada  não  doa quem doe e isso não foi constrangedor pra ela não",
+        "like_count": 0,
+        "published_time": 1789162140
+      },
+      {
+        "author": "@DaviResende17",
+        "author_id": "UCa5j25zrJiMtWwA7eDdNsXg",
+        "text": "8:34 do nada a Cainã kkkkk'",
+        "like_count": 0,
+        "published_time": 1789161300
+      },
+      {
+        "author": "@GusOLS",
+        "author_id": "UCJIVAHFOacyaGLWOXTD-HMw",
+        "text": "8:12 \"A mãe dela teve que levar ela no psicólogo 😃\"",
+        "like_count": 0,
+        "published_time": 1789160400
+      },
+      {
+        "author": "@vitor102",
+        "author_id": "UCFf6yrqtgGWeHPW3Lr-sdSQ",
+        "text": "10:36 Concordo q é fácil, mas isso é uma gentileza, n obrigação. Tem a liberdade da tiazinha de usar ou o pronome apropriado, e o desconforto da pessoa trans quando n é atendido, como um dos 2 aparenta sofrer mais, vc tende a tratar a tiazinha como errada, mas a violação da liberdade dela(q por enquanto é so na forma de tratar como tabu, mas com esse tipo de lógica jaja vira lei) é mt pior q uma pessoa com um desvio grave de comportamento q foi lembrada da realidade.",
+        "like_count": 0,
+        "published_time": 1789160400
+      },
+      {
+        "author": "@lods_alone",
+        "author_id": "UCykiUK_eu5WI1VotoVniD3w",
+        "text": "Não sei se no caso desse rapaz foi racismo, não querendo ofender ninguém, mas acontecia direto comigo também, toda vez o mesmo segurança ficava me seguindo eu ia pra um corredor o cara tava lá, eu ia pro outro lá longe o cara tava lá dnv, e olha que eu sempre ia no mercado toda sexta feira, o maluco parecia o pai do chris naquela cena ( se você se for pra aquele corredor eu vou estar lá, se você ir pro outro eu vou estar lá). Cara é uma situação meio chata",
+        "like_count": 0,
+        "published_time": 1789160400
+      },
+      {
+        "author": "@silvitomm5534",
+        "author_id": "UCwxmgQEsxRTH7gRDtqTp7OA",
+        "text": "Nao e racismo pq o seguranca tb é negao ue",
+        "like_count": 0,
+        "published_time": 1789156800
+      },
+      {
+        "author": "@LeouluzOld",
+        "author_id": "UCPithZ2h4x6zjiAyeqGTppA",
+        "text": "faltou o video do meninho que é zuado por uma moça possivelmente a mae dele, e ele fala: \"Eu nao tenho nada pra falar de voce, voce é perfeita!\"",
+        "like_count": 0,
+        "published_time": 1789156800
+      },
+      {
+        "author": "@aranhaplaygames",
+        "author_id": "UC4sZ_RuU8B-iJX8mhN3wUDQ",
+        "text": "Mesmo que o perfil não tenha nada, vai dizer que não tem coragem nem de colocar a foto no perfil de tão feio kkkkk",
+        "like_count": 0,
+        "published_time": 1789156800
+      },
+      {
+        "author": "@foreigndismal",
+        "author_id": "UCEa7feJQK88tRWQXhbQLnGQ",
+        "text": "Faz um vídeo sobre o esquadrão da moda Maicon, seria bem dahora ver vcs comentarem sobre o julgamento deles, abraço",
+        "like_count": 0,
+        "published_time": 1789153200
+      },
+      {
+        "author": "@JJJJJ-x7t",
+        "author_id": "UCMh__DD89ABjWCOC5NLVAuA",
+        "text": "0:53 o maior sonho do oprimido é se tornar um opressor\nO segurança sendo mais retinto que o belo rapaz",
+        "like_count": 0,
+        "published_time": 1789153200
+      },
+      {
+        "author": "@nagroncia1813",
+        "author_id": "UCutqnTdLPcqGtJfoENKQadA",
+        "text": "13:12 \"eu não queria srr machista...\" \nNãooooo",
+        "like_count": 0,
+        "published_time": 1789149600
+      },
+      {
+        "author": "@thaynafreitas3426",
+        "author_id": "UCOZ9fZgcU3iDCmKjcw3GkxA",
+        "text": "O Chico contando a maior atrocidade com um sorriso no rosto, é demais 😂😂😂😂😂😂😂😂😂",
+        "like_count": 0,
+        "published_time": 1789149600
+      },
+      {
+        "author": "@thaynafreitas3426",
+        "author_id": "UCOZ9fZgcU3iDCmKjcw3GkxA",
+        "text": "Tá se explicando demais hein, Chico?! Kkkkkkkkkkkkk",
+        "like_count": 0,
+        "published_time": 1789149600
+      },
+      {
+        "author": "@pcasdroid",
+        "author_id": "UCv7vceiFdLXi54d_7s94ZLQ",
+        "text": "10:50 esse não deu troco foi só mimimi 😂",
+        "like_count": 0,
+        "published_time": 1789146000
+      },
+      {
+        "author": "@Cpssal",
+        "author_id": "UCwl0WnuHfjq-m2tfuNG7otw",
+        "text": "0:33 O cara tá de mochila mano. Não existe a possibilidade de ser por conta disso?",
+        "like_count": 0,
+        "published_time": 1789142400
+      },
+      {
+        "author": "@XBruno3246",
+        "author_id": "UCHuGuaPAvFF6GqYR2qM5OQg",
+        "text": "É sim po kk",
+        "like_count": 0,
+        "published_time": 1789153200
+      },
+      {
+        "author": "@JJJJJ-x7t",
+        "author_id": "UCMh__DD89ABjWCOC5NLVAuA",
+        "text": "Sou branc e nunca me ocorreu",
+        "like_count": 0,
+        "published_time": 1789153200
+      },
+      {
+        "author": "@yurigabriel-d3s",
+        "author_id": "UCiOpq98JE7ksaygUHvsKn6Q",
+        "text": "Video satisfatório",
+        "like_count": 0,
+        "published_time": 1789142400
+      },
+      {
+        "author": "@victorribeiro2431",
+        "author_id": "UCQyyEgfK4JmaxbmwE3xwmRw",
+        "text": "O Jaquin e o Neto me pareceu mais amigos brincando do que uma resposta atravessada 😂😂😂",
+        "like_count": 0,
+        "published_time": 1789142400
+      },
+      {
+        "author": "@riclearaujo885",
+        "author_id": "UC4FmbRl3jTTneCDM0zACcHw",
+        "text": "Já posso almoçar",
+        "like_count": 0,
+        "published_time": 1789142400
+      },
+      {
+        "author": "@CassianoCom2s",
+        "author_id": "UC9Xet66tayfeZqYTSeEVz-w",
+        "text": "15:48 Puro suco de \"Arte de ter razão - Arthur Schopenhauer\"",
+        "like_count": 0,
+        "published_time": 1789142400
+      },
+      {
+        "author": "@claudineiborgesjunior8319",
+        "author_id": "UCBbEu4OyXztGhrbLPkxr-xQ",
+        "text": "Coitado do marido, tomou por tabela 😅",
+        "like_count": 0,
+        "published_time": 1789142400
+      },
+      {
+        "author": "@LinhaaDOtempoo",
+        "author_id": "UC0RfZIwOWhccz_MB4KIq2Rg",
+        "text": "eu dividi o ap com um amigo por um tempo e sempre q a gente ia no mercado fazer a compra do mês ele falava \"o segurança só não vai me seguir pq eu to com vc\" eu imagino como deve ser horrível vc ir em um lugar e já ser pré definido como alguém q vai roubar por causa da cor da sua pele",
+        "like_count": 0,
+        "published_time": 1789138800
+      },
+      {
+        "author": "@hevertonaraujo3939",
+        "author_id": "UCY5ZBoj7etnXvAYHDV6LlYw",
+        "text": "Eu deveria ter feito isso quando o segurança do Super Show começou a me seguir",
+        "like_count": 0,
+        "published_time": 1789138800
+      }
+    ],
+    "com_timestamp": [
+      {
+        "author": "@DaviResende17",
+        "author_id": "UCa5j25zrJiMtWwA7eDdNsXg",
+        "text": "8:34 do nada a Cainã kkkkk'",
+        "like_count": 0,
+        "published_time": 1789161300
+      },
+      {
+        "author": "@GusOLS",
+        "author_id": "UCJIVAHFOacyaGLWOXTD-HMw",
+        "text": "8:12 \"A mãe dela teve que levar ela no psicólogo 😃\"",
+        "like_count": 0,
+        "published_time": 1789160400
+      },
+      {
+        "author": "@vitor102",
+        "author_id": "UCFf6yrqtgGWeHPW3Lr-sdSQ",
+        "text": "10:36 Concordo q é fácil, mas isso é uma gentileza, n obrigação. Tem a liberdade da tiazinha de usar ou o pronome apropriado, e o desconforto da pessoa trans quando n é atendido, como um dos 2 aparenta sofrer mais, vc tende a tratar a tiazinha como errada, mas a violação da liberdade dela(q por enquanto é so na forma de tratar como tabu, mas com esse tipo de lógica jaja vira lei) é mt pior q uma pessoa com um desvio grave de comportamento q foi lembrada da realidade.",
+        "like_count": 0,
+        "published_time": 1789160400
+      },
+      {
+        "author": "@JJJJJ-x7t",
+        "author_id": "UCMh__DD89ABjWCOC5NLVAuA",
+        "text": "0:53 o maior sonho do oprimido é se tornar um opressor\nO segurança sendo mais retinto que o belo rapaz",
+        "like_count": 0,
+        "published_time": 1789153200
+      },
+      {
+        "author": "@nagroncia1813",
+        "author_id": "UCutqnTdLPcqGtJfoENKQadA",
+        "text": "13:12 \"eu não queria srr machista...\" \nNãooooo",
+        "like_count": 0,
+        "published_time": 1789149600
+      },
+      {
+        "author": "@pcasdroid",
+        "author_id": "UCv7vceiFdLXi54d_7s94ZLQ",
+        "text": "10:50 esse não deu troco foi só mimimi 😂",
+        "like_count": 0,
+        "published_time": 1789146000
+      },
+      {
+        "author": "@Cpssal",
+        "author_id": "UCwl0WnuHfjq-m2tfuNG7otw",
+        "text": "0:33 O cara tá de mochila mano. Não existe a possibilidade de ser por conta disso?",
+        "like_count": 0,
+        "published_time": 1789142400
+      },
+      {
+        "author": "@CassianoCom2s",
+        "author_id": "UC9Xet66tayfeZqYTSeEVz-w",
+        "text": "15:48 Puro suco de \"Arte de ter razão - Arthur Schopenhauer\"",
+        "like_count": 0,
+        "published_time": 1789142400
+      },
+      {
+        "author": "@rodrigueswk27",
+        "author_id": "UCV5QGlnN8oiq7qH_o4jaXVA",
+        "text": "12:20 \"eu não queria ser machista mas, vou ser mesmo assim\" 😂😂😂😂",
+        "like_count": 0,
+        "published_time": 1789124400
+      },
+      {
+        "author": "@DanPierre",
+        "author_id": "UCxG8DQ_mHMCmKfVTGIOhsAQ",
+        "text": "18:54 o video teve seu próprio constrangimento aqui kkkkkkkkk",
+        "like_count": 6,
+        "published_time": 1789092000
+      },
+      {
+        "author": "@ixlunee",
+        "author_id": "UC6RbddUofOEziG4-EWzbwfw",
+        "text": "13:10 me quebrou mt kkkkkkkkkkkkkkkkkkkkkk",
+        "like_count": 0,
+        "published_time": 1789088400
+      },
+      {
+        "author": "@OliverBR7733",
+        "author_id": "UC_F3oUezwzBxqJZPbkvL66A",
+        "text": "8:40 e pior q nem foi bem elaborado kkkkkk só foi",
+        "like_count": 1,
+        "published_time": 1789084800
+      },
+      {
+        "author": "@Pedrorp84",
+        "author_id": "UCG_4-J9pEDFou2hZ_m-DvHw",
+        "text": "18:54 \" Se eu visse meu pai me seguindo eu também ia ficar com medo\" 😂😂😂😂😂😂😂😂",
+        "like_count": 0,
+        "published_time": 1789084800
+      },
+      {
+        "author": "@BardoOGirinal",
+        "author_id": "UCpyN_MzXxB0iEUEGrU9f4QQ",
+        "text": "parece a voz do abel do gta rp 3:30",
+        "like_count": 0,
+        "published_time": 1789084800
+      },
+      {
+        "author": "@Limoeiraa",
+        "author_id": "UC6mDDjewrGNvlE_FKEO2OlQ",
+        "text": "8:42 Caralho a Caine do Aqueles Jogos do nadaaa",
+        "like_count": 0,
+        "published_time": 1789084800
+      },
+      {
+        "author": "@Izk7p",
+        "author_id": "UCteiNbf02fXw6CQv1jiI53Q",
+        "text": "9:53 Muie com zovo? 😂",
+        "like_count": 0,
+        "published_time": 1789084800
+      },
+      {
+        "author": "@dudutelles8375",
+        "author_id": "UCD9tIBEVQvEY-q_Hgl1ah2Q",
+        "text": "10:41\" Deus é amor\" não tem absolutamente nada a ver com isso, o amor de Deus se mostra na exortação para levar ao arrependimento do irmão, não aceitar incondicionalmente",
+        "like_count": 1,
+        "published_time": 1789084800
+      },
+      {
+        "author": "@rafac6521",
+        "author_id": "UCeT4ZBcVw0ItM5eGeBjV6vg",
+        "text": "20:50 esse é claramente combinado kkkk",
+        "like_count": 0,
+        "published_time": 1789084800
+      },
+      {
+        "author": "@leandro2030",
+        "author_id": "UC6vjWbCYd1-qMuR5i8hmRSw",
+        "text": "11:28 akkakaka aí foi foda",
+        "like_count": 1,
+        "published_time": 1789084800
+      },
+      {
+        "author": "@alefs.5980",
+        "author_id": "UCjvtq77nEKIHydg0mL8Zs0Q",
+        "text": "13:10 a substituição do Guss pelo DigusBlack foi triste no começo mais essencial pra minha alegria nesse momento kkkkk",
+        "like_count": 0,
+        "published_time": 1789084800
+      },
+      {
+        "author": "@JoaoSousa-to3oo",
+        "author_id": "UCF9nyCyQmN2fGpUz-uljEMg",
+        "text": "13:11 KSKSKSKAKAKAKAKAKAK PORRAAAAAAA",
+        "like_count": 0,
+        "published_time": 1789084800
+      },
+      {
+        "author": "@FernandaSantos-uu4jy",
+        "author_id": "UCiHyv7d11Od6UokqeYurM_g",
+        "text": "12:58 já me questionaram tbm se eu tava filmando sem avisar e eu só tava desbloqueando o app do banco pra fazer um Pix, tava tentando pegar o ângulo certo do meu rosto 😂😂.\n Ps: hj em dia não dá pra duvidar se tem alguém alguém gravando sem aviso pra postar, eu odiaria que acontecesse comigo",
+        "like_count": 0,
+        "published_time": 1788998400
+      },
+      {
+        "author": "@analuizasousa7234",
+        "author_id": "UC3ngEnVumVx4CbSp6G58L8w",
+        "text": "07:04 e ele de camisa branca para o pronunciamento",
+        "like_count": 0,
+        "published_time": 1788998400
+      },
+      {
+        "author": "@AnaLarissaaaaaaaa",
+        "author_id": "UCiVE8_05gxwYZtLcZK587Mg",
+        "text": "8:00 eu e o Chico sendo os únicos a ri disso KAKAKAKAKKAKA",
+        "like_count": 0,
+        "published_time": 1788998400
+      },
+      {
+        "author": "@Afonso99NK",
+        "author_id": "UCZzkpyLMu6n3cSMpBJdt_TQ",
+        "text": "10:30 se é só uma palavra, porque fazem tanta questão que falem kkkkkk?",
+        "like_count": 1,
+        "published_time": 1788998400
+      }
+    ],
+    "sem_likes": [
+      {
+        "author": "@kerenlevine7481",
+        "author_id": "UCR6TR8zMRJfhafnuA2W8FpQ",
+        "text": "O brasil é um pais onde muitos seguranças nao tem nem uma arma de fogo, mas gostam de seguir pessoas nas lojas. Qual o sentido?",
+        "like_count": 0,
+        "published_time": 1789162620
+      },
+      {
+        "author": "@DedeLima-yp4kd",
+        "author_id": "UCPTfFM1C3YTxYksrpHsn7JA",
+        "text": "A pastora não ta errada  não  doa quem doe e isso não foi constrangedor pra ela não",
+        "like_count": 0,
+        "published_time": 1789162140
+      },
+      {
+        "author": "@DaviResende17",
+        "author_id": "UCa5j25zrJiMtWwA7eDdNsXg",
+        "text": "8:34 do nada a Cainã kkkkk'",
+        "like_count": 0,
+        "published_time": 1789161300
+      },
+      {
+        "author": "@GusOLS",
+        "author_id": "UCJIVAHFOacyaGLWOXTD-HMw",
+        "text": "8:12 \"A mãe dela teve que levar ela no psicólogo 😃\"",
+        "like_count": 0,
+        "published_time": 1789160400
+      },
+      {
+        "author": "@vitor102",
+        "author_id": "UCFf6yrqtgGWeHPW3Lr-sdSQ",
+        "text": "10:36 Concordo q é fácil, mas isso é uma gentileza, n obrigação. Tem a liberdade da tiazinha de usar ou o pronome apropriado, e o desconforto da pessoa trans quando n é atendido, como um dos 2 aparenta sofrer mais, vc tende a tratar a tiazinha como errada, mas a violação da liberdade dela(q por enquanto é so na forma de tratar como tabu, mas com esse tipo de lógica jaja vira lei) é mt pior q uma pessoa com um desvio grave de comportamento q foi lembrada da realidade.",
+        "like_count": 0,
+        "published_time": 1789160400
+      },
+      {
+        "author": "@lods_alone",
+        "author_id": "UCykiUK_eu5WI1VotoVniD3w",
+        "text": "Não sei se no caso desse rapaz foi racismo, não querendo ofender ninguém, mas acontecia direto comigo também, toda vez o mesmo segurança ficava me seguindo eu ia pra um corredor o cara tava lá, eu ia pro outro lá longe o cara tava lá dnv, e olha que eu sempre ia no mercado toda sexta feira, o maluco parecia o pai do chris naquela cena ( se você se for pra aquele corredor eu vou estar lá, se você ir pro outro eu vou estar lá). Cara é uma situação meio chata",
+        "like_count": 0,
+        "published_time": 1789160400
+      },
+      {
+        "author": "@silvitomm5534",
+        "author_id": "UCwxmgQEsxRTH7gRDtqTp7OA",
+        "text": "Nao e racismo pq o seguranca tb é negao ue",
+        "like_count": 0,
+        "published_time": 1789156800
+      },
+      {
+        "author": "@LeouluzOld",
+        "author_id": "UCPithZ2h4x6zjiAyeqGTppA",
+        "text": "faltou o video do meninho que é zuado por uma moça possivelmente a mae dele, e ele fala: \"Eu nao tenho nada pra falar de voce, voce é perfeita!\"",
+        "like_count": 0,
+        "published_time": 1789156800
+      },
+      {
+        "author": "@aranhaplaygames",
+        "author_id": "UC4sZ_RuU8B-iJX8mhN3wUDQ",
+        "text": "Mesmo que o perfil não tenha nada, vai dizer que não tem coragem nem de colocar a foto no perfil de tão feio kkkkk",
+        "like_count": 0,
+        "published_time": 1789156800
+      },
+      {
+        "author": "@foreigndismal",
+        "author_id": "UCEa7feJQK88tRWQXhbQLnGQ",
+        "text": "Faz um vídeo sobre o esquadrão da moda Maicon, seria bem dahora ver vcs comentarem sobre o julgamento deles, abraço",
+        "like_count": 0,
+        "published_time": 1789153200
+      },
+      {
+        "author": "@JJJJJ-x7t",
+        "author_id": "UCMh__DD89ABjWCOC5NLVAuA",
+        "text": "0:53 o maior sonho do oprimido é se tornar um opressor\nO segurança sendo mais retinto que o belo rapaz",
+        "like_count": 0,
+        "published_time": 1789153200
+      },
+      {
+        "author": "@nagroncia1813",
+        "author_id": "UCutqnTdLPcqGtJfoENKQadA",
+        "text": "13:12 \"eu não queria srr machista...\" \nNãooooo",
+        "like_count": 0,
+        "published_time": 1789149600
+      }
+    ],
+    "faixa_media": [
+      {
+        "author": "@cabellu",
+        "author_id": "UC1PTz6FW_NcQw4GR_DJhG0g",
+        "text": "15:59. Eufemismo puro. kkkkkkkkkkkkkk",
+        "like_count": 2,
+        "published_time": 1788825600
+      },
+      {
+        "author": "@cabellu",
+        "author_id": "UC1PTz6FW_NcQw4GR_DJhG0g",
+        "text": "13:14. Cara eu já tava pensando que se aqui no público do Maicon, tiver os mimimizentos, poderiam dizer que o Chicolas tava sendo \"meio\" machist4 ou xeno até, por ter falado alguns segundos antes, sobre a mulher querer uma treta, ae na sequência o Digolas, manda essa. kkkkkkkkkkkkkkkkkkkkkkk",
+        "like_count": 1,
+        "published_time": 1788825600
+      },
+      {
+        "author": "@moreragumo",
+        "author_id": "UCKgpKr4fPS0wvwbEjbI7Q8Q",
+        "text": "Queria muito saber de onde o editor tira ideia para as imagens dos participantes KKKKKKKKK do chicola sempre é foda",
+        "like_count": 0,
+        "published_time": 1788825600
+      },
+      {
+        "author": "@cabellu",
+        "author_id": "UC1PTz6FW_NcQw4GR_DJhG0g",
+        "text": "7:31. É exatamente isso que fiz com os meus quando eram pequenos, Chicolas. Era lei de Talião, mermão, \"Olho por olho, dente por dente\". Toma lá, da cá. Minha geração foi assim, igual o Eddie Murphy naquela cena de \"Professor Aloprado\" que ele arrebenta com o cara do stand up, devolvendo as piadas melhor que as do cara. Na minha época nem existia esse termo \"bulling\", era tudo na zoeira, um zoando o outro e tava tudo certo. Não havia espaço pra esse sofrimento todo. Sempre ensinei pros meu filho e filhas que, o cara que faz bulling, só o faz, pq tem platéia. Se vc fizer ele ficar mais constrangido que vc diante da própria platéia, ele desiste. E se for aqueles fdp, que querem partir pras vias de fato, ae é hora de falar comigo e com a direção da escola no caso. Mas comigo era melhor. Nunca precisou, a não ser uma vez que um mlk chutou a mochila dele, mas ae eu dei uma enquadrada no mlk no dia seguinte, que brochou e \"quetou\" o facho rapidinho. Nunca mais mexeu com ele.",
+        "like_count": 3,
+        "published_time": 1788825600
+      },
+      {
+        "author": "@stayghostloveskaiser",
+        "author_id": "UCRpbACHDSAWLE780VBzwpPw",
+        "text": "Eu devia ter agido igual a sobrinha do Chico 😂 ñ seria presa e ainda ia prevenir futuros incidentes",
+        "like_count": 1,
+        "published_time": 1788825600
+      },
+      {
+        "author": "@israellopestv",
+        "author_id": "UCEdkeBcXMt7pqiv3wLLCR1w",
+        "text": "13:56 ela também é baiana igual o blogueiro que lacrou com a pastora kkk",
+        "like_count": 0,
+        "published_time": 1788825600
+      },
+      {
+        "author": "@israellopestv",
+        "author_id": "UCEdkeBcXMt7pqiv3wLLCR1w",
+        "text": "9:49 esse Ygor Alburquerque devolve constrangimento como também faz kkkk",
+        "like_count": 1,
+        "published_time": 1788825600
+      },
+      {
+        "author": "@jjoaoll75",
+        "author_id": "UCKmXxY12l4hzFBpGs1UomQg",
+        "text": "8:16 - pesou o clima",
+        "like_count": 2,
+        "published_time": 1788825600
+      },
+      {
+        "author": "@alice-xr2tq",
+        "author_id": "UCGNGXelfYooZvv8_iamJ6bQ",
+        "text": "Maicon passa uma manteiga de cacau nos lábios kk",
+        "like_count": 1,
+        "published_time": 1788825600
+      },
+      {
+        "author": "@luismiguelmoreira9663",
+        "author_id": "UCA4xo-cAj8PosuozpPhlOpQ",
+        "text": "21:00 maicon, fala devagar pfv não sei falar corrido",
+        "like_count": 1,
+        "published_time": 1788825600
+      },
+      {
+        "author": "@Wakarimasen69",
+        "author_id": "UCHICx4EmpFjo1q2z_pIUQnQ",
+        "text": "Já assisti pode apagar",
+        "like_count": 0,
+        "published_time": 1788825600
+      },
+      {
+        "author": "@oidiomafacil",
+        "author_id": "UCIo92mmzle_Jcok--Ha5OsQ",
+        "text": "O que o Jacquin disse ao Neto ?",
+        "like_count": 0,
+        "published_time": 1788825600
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "author": "@brmce",
+        "author_id": "UC84YIU46rLMIN-t9UpRJ53A",
+        "text": "Esse clima que voces conseguem criar, de amigos reunidos conversando, sem ficarem cortando uns aos outros, com humor de qualidade e todos respeitando a opiniao de todos, mesmo na brincadeira, é espetacular e está bem em falta hoje. Parabéns pelo canal e principalmente pela equipe!",
+        "like_count": 33,
+        "published_time": 1788912000
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@aba_de_comentarios",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "😮"
+      },
+      {
+        "autor": "@thzinxs9449",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "😂😂😂"
+      },
+      {
+        "autor": "@taedocinho",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "😢"
+      },
+      {
+        "autor": "@nicoly34",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "😂😂"
+      },
+      {
+        "autor": "@Davidatitudeinteligente4195",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "😂😂😂"
+      },
+      {
+        "autor": "@nicoly34",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 5,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂😂"
+      },
+      {
+        "autor": "@higorolegario7697",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 5,
+        "emoji_puro": true,
+        "texto": "❤👊🏻👊🏻"
+      },
+      {
+        "autor": "@Rg3ok",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 8,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂😂😂😂😂"
+      },
+      {
+        "autor": "@Castruos",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "🎉"
+      },
+      {
+        "autor": "@nicolymanis",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 5,
+        "emoji_puro": false,
+        "texto": "KKKKK"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@MestreWesley",
+        "likes": 0,
+        "h_char": 4.81,
+        "chars": 441,
+        "emoji_puro": false,
+        "texto": "O único ai q não valeu foi a do ELU DELU, comigo não tem essa, não cedo a militância WOKEs de pronomezinho KKKK, o cara já está errado em quere vir usar bíblia, qm não vive a bíblia não tem DIREITO, PODER e MORAL de usar a bíblia, até pq Deus é amor mas tbm é JUSTIÇA, depois da morte Deus não poupará os promíscuos, está escrito, é direto para o submundo KKKK, não ficaria calado não, seria horas de bate boca até o WOKE cansar e ir embora."
+      },
+      {
+        "autor": "@Wolf-ds6es",
+        "likes": 0,
+        "h_char": 4.73,
+        "chars": 217,
+        "emoji_puro": false,
+        "texto": "Imagine ser chamado na casa da pessoa pra pregar e ainda receber encheção de saco pq chamou o joberval de ele kkkkkkkkkkkkkkkk PIADA É A GENTALHA DEFENDENDO, obvio QUE ERA O DEMONIO AGINDO NELA. KKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@PercyMr1",
+        "likes": 0,
+        "h_char": 4.69,
+        "chars": 77,
+        "emoji_puro": false,
+        "texto": "Rapaz, você precisa fazer um vídeo sobre o jornalismo baiano. TEM MUITA COISA"
+      },
+      {
+        "autor": "@claudenirsiilva",
+        "likes": 0,
+        "h_char": 4.54,
+        "chars": 349,
+        "emoji_puro": false,
+        "texto": "Quem se identifica curte! \n\nFala Maiconzera, então, queria te pedir encarecidamente que você pudesse falar sobre as pessoas que folgam durante a semana e são muito criticadas por isso! Exemplo: eu ir beber numa segunda sendo que eu tô na minha folga kkkk não quero passar e ver alguém olhando e pensando: ala bebendo na segunda \n\n\n\nTO NA MINHA FOLGA"
+      },
+      {
+        "autor": "@vlad_sp645",
+        "likes": 0,
+        "h_char": 4.54,
+        "chars": 90,
+        "emoji_puro": false,
+        "texto": "esse ultimo era facil refutar se deus fez 2 sexos nao existe o 3 PROSSEGUIMOS NOSSA ORAÇÃO"
+      },
+      {
+        "autor": "@cabellu",
+        "likes": 0,
+        "h_char": 4.51,
+        "chars": 983,
+        "emoji_puro": false,
+        "texto": "7:31. É exatamente isso que fiz com os meus quando eram pequenos, Chicolas. Era lei de Talião, mermão, \"Olho por olho, dente por dente\". Toma lá, da cá. Minha geração foi assim, igual o Eddie Murphy naquela cena de \"Professor Aloprado\" que ele arrebenta com o cara do stand up, devolvendo as piadas melhor que as do cara. Na minha época nem existia esse termo \"bulling\", era tudo na zoeira, um zoando o outro e tava tudo certo. Não havia espaço pra esse sofrimento todo. Sempre ensinei pros meu filho e filhas que, o cara que faz bulling, só o faz, pq tem platéia. Se vc fizer ele ficar mais constrangido que vc diante da própria platéia, ele desiste. E se for aqueles fdp, que querem partir pras vias de fato, ae é hora de falar comigo e com a direção da escola no caso. Mas comigo era melhor. Nunca precisou, a não ser uma vez que um mlk chutou a mochila dele, mas ae eu dei uma enquadrada no mlk no dia seguinte, que brochou e \"quetou\" o facho rapidinho. Nunca mais mexeu com ele."
+      },
+      {
+        "autor": "@cabellu",
+        "likes": 0,
+        "h_char": 4.51,
+        "chars": 292,
+        "emoji_puro": false,
+        "texto": "13:14. Cara eu já tava pensando que se aqui no público do Maicon, tiver os mimimizentos, poderiam dizer que o Chicolas tava sendo \"meio\" machist4 ou xeno até, por ter falado alguns segundos antes, sobre a mulher querer uma treta, ae na sequência o Digolas, manda essa. kkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@AnekoF90",
+        "likes": 0,
+        "h_char": 4.5,
+        "chars": 250,
+        "emoji_puro": false,
+        "texto": "8:44 mas aí é burro pra caralho, o cara quer zoar e deixa uma parada dessas no perfil KKKKKKKKKKKKKKKK. \n\nUma das regras pra zoar alguém na internet, não deixe NADA pessoal no teu perfil. Quanto menos informação, menos coisas dá pra usar contra você."
+      },
+      {
+        "autor": "@cinthyavalente8437",
+        "likes": 0,
+        "h_char": 4.48,
+        "chars": 184,
+        "emoji_puro": false,
+        "texto": "Passo pano pra sobrinha do Chico. Só parei de sofrer bullying de MENINOS quando quebrei o braço de um. Resolveu. Depois fiquei sabendo que o cara era afim de mim. Devia ter batido mais"
+      },
+      {
+        "autor": "@ValentinadeAlmeidaMelo-s5y",
+        "likes": 0,
+        "h_char": 4.47,
+        "chars": 201,
+        "emoji_puro": false,
+        "texto": "Eu já ia dizer \" nao entendi\" pq onde eu moro chupeta também pode ser pirulito. Então eu fiquei, ué mas ela queria ser legal com ele....só depois eu fui lembrar que chupeta é para bebês também KKKKKKKK"
+      }
+    ]
+  }
+}

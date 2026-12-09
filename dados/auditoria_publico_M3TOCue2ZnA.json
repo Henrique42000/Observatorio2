@@ -1,0 +1,655 @@
+{
+  "video_id": "M3TOCue2ZnA",
+  "gerado_em": "2026-11-09 03:34:17 BRT",
+  "total_comentarios": 30,
+  "autores_unicos": 26,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 9,
+    "media": 0.3,
+    "mediana": 0.0,
+    "maximo": 4,
+    "gini": 0.8556,
+    "pct_zero_likes": 80.0,
+    "concentracao_top5_pct": 88.9,
+    "concentracao_top10_pct": 100.0,
+    "concentracao_top10pct_pct": 66.7
+  },
+  "threads": {
+    "comentarios_raiz": 30,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@VictorSilva-gp5lf",
+        "comentarios": 3
+      },
+      {
+        "autor": "@wandsonmarques9741",
+        "comentarios": 3
+      },
+      {
+        "autor": "@Hmendes-q8x",
+        "comentarios": 1
+      },
+      {
+        "autor": "@camilaperuginidasilva8072",
+        "comentarios": 1
+      },
+      {
+        "autor": "@joaovitormatiola8995",
+        "comentarios": 1
+      },
+      {
+        "autor": "@MarcosSilva-bq9xv",
+        "comentarios": 1
+      },
+      {
+        "autor": "@ValciderlanhotmailcomCarneiro",
+        "comentarios": 1
+      },
+      {
+        "autor": "@E4aC",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 19,
+      "escarnio": 4,
+      "indignacao": 4,
+      "tecnico": 2,
+      "elogio": 1
+    },
+    "percentual": {
+      "neutro": 63.3,
+      "escarnio": 13.3,
+      "indignacao": 13.3,
+      "tecnico": 6.7,
+      "elogio": 3.3
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "André Mendonça",
+      "mencoes": 5,
+      "likes_acumulados": 4
+    },
+    {
+      "ator": "STF",
+      "mencoes": 4,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Alexandre de Moraes",
+      "mencoes": 4,
+      "likes_acumulados": 4
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 3,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "Carlos Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Dark Horse",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Tarcísio de Freitas",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 2,
+    "comentarios_distintos": 1,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "02:03",
+        "segundos": 123,
+        "autor": "@VictorSilva-gp5lf",
+        "likes": 0,
+        "texto": "2:03 uma das competências dele é impedir que a PF não vaze  ???? Onde tá escrito isso ? Kkk"
+      },
+      {
+        "minuto": "05:35",
+        "segundos": 335,
+        "autor": "@VictorSilva-gp5lf",
+        "likes": 0,
+        "texto": "5:35 é impressão minha ou ele tá cheio de raivinha só por que o xandão tá sendo exposto como o grande corrupto que ele é ?"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.966,
+    "h_char_mediana": 4.04,
+    "abaixo_limiar_sintetico": 0,
+    "reacao_afetiva_sem_conteudo": 0
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "author": "@otaviobob2",
+        "text": "Moraes nunca foi confiável. Nem ele, nem Gilmar, nem Toffoli, nem Fucks, nem menos ainda Mendonça e Nunes. Sobrou pouca gente nessa corte.",
+        "likes": 4,
+        "time": null
+      },
+      {
+        "author": "@MTkr19",
+        "text": "Engraçado os bolsonaristas achando que isso de alguma forma inocenta o retardado por ter tentado golpe de estado com minuta na gaveta e plano pra matar a oposição.",
+        "likes": 1,
+        "time": null
+      },
+      {
+        "author": "@guilhermebessa6856",
+        "text": "Estou vindo di futuro. Caiu Alexandre. Bolsonaro presidente, brasil acabou",
+        "likes": 1,
+        "time": null
+      },
+      {
+        "author": "@wandsonmarques9741",
+        "text": "Essa TV coiote é bem alinhada com ideias da esquerda, veja como ele está incomodando com o vazamento das mensagens",
+        "likes": 1,
+        "time": null
+      },
+      {
+        "author": "@jlklira",
+        "text": "Vc ta chateado por causa desses vazamentos?",
+        "likes": 1,
+        "time": null
+      },
+      {
+        "author": "@wandsonmarques9741",
+        "text": "Essa TV coiote é bem alinhada com ideias da esquerda, veja como ele está incomodando com o vazamento das mensagens",
+        "likes": 1,
+        "time": null
+      },
+      {
+        "author": "@Hmendes-q8x",
+        "text": "Imagina por o seu cargo à prova por causa de um  banqueiro tosco, idiota…",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@camilaperuginidasilva8072",
+        "text": "Um país que acha que o vazamento de msg é pior do que os trambiques de um ministro do stf com o maior ladrao do país, nós estamos perdidos",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@joaovitormatiola8995",
+        "text": "Se interna.",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@MarcosSilva-bq9xv",
+        "text": "Não vazou, ele levantou o sigilo.  Compreenderam a diferença?!",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@ValciderlanhotmailcomCarneiro",
+        "text": "Vc vai perder o pix cara! Para de falar nisso. Kkkkk",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@E4aC",
+        "text": "Que Silent Hill é esse, Brunão? 🤣\nAmo seus vídeos, bjs 😘",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@joaopaulocalife8813",
+        "text": "O contrato com o escritório de advocacia da Viviane envolvia dinheiros público . ?\nO Vorcaro é o grande pacificador do Brasil , distribuia dinheiro da esquerda à direita, se fosse candidato à presidência votaria nele",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@vica4661",
+        "text": "Flávio foi o cara que mandou um áudio todo camarada pedindo dinheiro para o Vorcaro. Esse escândalo só aproxima Moraes dos bolsonaros",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@VictorSilva-gp5lf",
+        "text": "5:35 é impressão minha ou ele tá cheio de raivinha só por que o xandão tá sendo exposto como o grande corrupto que ele é ?",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@VictorSilva-gp5lf",
+        "text": "2:03 uma das competências dele é impedir que a PF não vaze  ???? Onde tá escrito isso ? Kkk",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@VictorSilva-gp5lf",
+        "text": "Que horas o Lula vai sair em defesa dele, em nome da democracia  ? 🤣🤣🤣🤣🤣",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@morinaldorinaldo8108",
+        "text": "Comentário superado pelos acontecimentos",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@pedrohenrique28694",
+        "text": "Quem passa pano pra isso, e defende a continuidade dele no cargo não tem moral para criticar oq ocorreu no dark horse",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@cesartigre",
+        "text": "Alexandre não tem que se afastar do STF, ele tem que ser preso. Mendonça está chupando bala com isso.",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@deusamait",
+        "text": "Gostei do Bruno pistola 😅",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@senhorterrivel6326",
+        "text": "O coyote é tão embaçado no trabalho dele que até a câmera sente",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@terezinhaquadros3867",
+        "text": "Andre Mendonça está cavando a nulidade do processo, adotando falhas processuais ao nao seguir os ritos da Constituição. \nSimplesmente vai anular o processo e todos ficarao livres, Vorcaro, Flavio, políticos, ministros do STF. \nÉ caso pensado pois burro ele nao é",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@Tarsi_3001",
+        "text": "Viximaria",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@rosariow6973",
+        "text": "A extrema direita vai atacar com tudo para tomar o poder",
+        "likes": 0,
+        "time": null
+      }
+    ],
+    "com_timestamp": [
+      {
+        "author": "@VictorSilva-gp5lf",
+        "text": "5:35 é impressão minha ou ele tá cheio de raivinha só por que o xandão tá sendo exposto como o grande corrupto que ele é ?",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@VictorSilva-gp5lf",
+        "text": "2:03 uma das competências dele é impedir que a PF não vaze  ???? Onde tá escrito isso ? Kkk",
+        "likes": 0,
+        "time": null
+      }
+    ],
+    "sem_likes": [
+      {
+        "author": "@Hmendes-q8x",
+        "text": "Imagina por o seu cargo à prova por causa de um  banqueiro tosco, idiota…",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@camilaperuginidasilva8072",
+        "text": "Um país que acha que o vazamento de msg é pior do que os trambiques de um ministro do stf com o maior ladrao do país, nós estamos perdidos",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@joaovitormatiola8995",
+        "text": "Se interna.",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@MarcosSilva-bq9xv",
+        "text": "Não vazou, ele levantou o sigilo.  Compreenderam a diferença?!",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@ValciderlanhotmailcomCarneiro",
+        "text": "Vc vai perder o pix cara! Para de falar nisso. Kkkkk",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@E4aC",
+        "text": "Que Silent Hill é esse, Brunão? 🤣\nAmo seus vídeos, bjs 😘",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@joaopaulocalife8813",
+        "text": "O contrato com o escritório de advocacia da Viviane envolvia dinheiros público . ?\nO Vorcaro é o grande pacificador do Brasil , distribuia dinheiro da esquerda à direita, se fosse candidato à presidência votaria nele",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@vica4661",
+        "text": "Flávio foi o cara que mandou um áudio todo camarada pedindo dinheiro para o Vorcaro. Esse escândalo só aproxima Moraes dos bolsonaros",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@VictorSilva-gp5lf",
+        "text": "5:35 é impressão minha ou ele tá cheio de raivinha só por que o xandão tá sendo exposto como o grande corrupto que ele é ?",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@VictorSilva-gp5lf",
+        "text": "2:03 uma das competências dele é impedir que a PF não vaze  ???? Onde tá escrito isso ? Kkk",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@VictorSilva-gp5lf",
+        "text": "Que horas o Lula vai sair em defesa dele, em nome da democracia  ? 🤣🤣🤣🤣🤣",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@morinaldorinaldo8108",
+        "text": "Comentário superado pelos acontecimentos",
+        "likes": 0,
+        "time": null
+      }
+    ],
+    "faixa_media": [
+      {
+        "author": "@VictorSilva-gp5lf",
+        "text": "2:03 uma das competências dele é impedir que a PF não vaze  ???? Onde tá escrito isso ? Kkk",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@VictorSilva-gp5lf",
+        "text": "Que horas o Lula vai sair em defesa dele, em nome da democracia  ? 🤣🤣🤣🤣🤣",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@morinaldorinaldo8108",
+        "text": "Comentário superado pelos acontecimentos",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@pedrohenrique28694",
+        "text": "Quem passa pano pra isso, e defende a continuidade dele no cargo não tem moral para criticar oq ocorreu no dark horse",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@cesartigre",
+        "text": "Alexandre não tem que se afastar do STF, ele tem que ser preso. Mendonça está chupando bala com isso.",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@deusamait",
+        "text": "Gostei do Bruno pistola 😅",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@senhorterrivel6326",
+        "text": "O coyote é tão embaçado no trabalho dele que até a câmera sente",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@terezinhaquadros3867",
+        "text": "Andre Mendonça está cavando a nulidade do processo, adotando falhas processuais ao nao seguir os ritos da Constituição. \nSimplesmente vai anular o processo e todos ficarao livres, Vorcaro, Flavio, políticos, ministros do STF. \nÉ caso pensado pois burro ele nao é",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@Tarsi_3001",
+        "text": "Viximaria",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@rosariow6973",
+        "text": "A extrema direita vai atacar com tudo para tomar o poder",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@mariaschermanther9741",
+        "text": "Jura😂😅\nÉ abertamente de esquerda. Se perdeu por aqui?",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@cesarferesacfdm55",
+        "text": "Quanto o COAF pegou na conta do Moraes ou da Viviane barci? Mendonça tá enroscado com dois e meio milhão no instituto pertencente a ele pagos pelo Tarcísio.",
+        "likes": 0,
+        "time": null
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@Tarsi_3001",
+        "likes": 0,
+        "h_char": 2.42,
+        "chars": 9,
+        "emoji_puro": false,
+        "texto": "Viximaria"
+      },
+      {
+        "autor": "@joaovitormatiola8995",
+        "likes": 0,
+        "h_char": 2.92,
+        "chars": 11,
+        "emoji_puro": false,
+        "texto": "Se interna."
+      },
+      {
+        "autor": "@rosariow6973",
+        "likes": 0,
+        "h_char": 3.49,
+        "chars": 56,
+        "emoji_puro": false,
+        "texto": "A extrema direita vai atacar com tudo para tomar o poder"
+      },
+      {
+        "autor": "@deusamait",
+        "likes": 0,
+        "h_char": 3.62,
+        "chars": 25,
+        "emoji_puro": false,
+        "texto": "Gostei do Bruno pistola 😅"
+      },
+      {
+        "autor": "@jlklira",
+        "likes": 1,
+        "h_char": 3.71,
+        "chars": 43,
+        "emoji_puro": false,
+        "texto": "Vc ta chateado por causa desses vazamentos?"
+      },
+      {
+        "autor": "@morinaldorinaldo8108",
+        "likes": 0,
+        "h_char": 3.77,
+        "chars": 40,
+        "emoji_puro": false,
+        "texto": "Comentário superado pelos acontecimentos"
+      },
+      {
+        "autor": "@mariaschermanther9741",
+        "likes": 0,
+        "h_char": 3.79,
+        "chars": 53,
+        "emoji_puro": false,
+        "texto": "Jura😂😅\nÉ abertamente de esquerda. Se perdeu por aqui?"
+      },
+      {
+        "autor": "@VictorSilva-gp5lf",
+        "likes": 0,
+        "h_char": 3.84,
+        "chars": 72,
+        "emoji_puro": false,
+        "texto": "Que horas o Lula vai sair em defesa dele, em nome da democracia  ? 🤣🤣🤣🤣🤣"
+      },
+      {
+        "autor": "@martavinha9375",
+        "likes": 0,
+        "h_char": 3.84,
+        "chars": 63,
+        "emoji_puro": false,
+        "texto": "ANDRE MENDONÇA TIROU O SIGILO DAS MENSAGENS...NAO FOI VAZAMENTO"
+      },
+      {
+        "autor": "@pedrohenrique28694",
+        "likes": 0,
+        "h_char": 3.96,
+        "chars": 117,
+        "emoji_puro": false,
+        "texto": "Quem passa pano pra isso, e defende a continuidade dele no cargo não tem moral para criticar oq ocorreu no dark horse"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@VictorSilva-gp5lf",
+        "likes": 0,
+        "h_char": 4.59,
+        "chars": 91,
+        "emoji_puro": false,
+        "texto": "2:03 uma das competências dele é impedir que a PF não vaze  ???? Onde tá escrito isso ? Kkk"
+      },
+      {
+        "autor": "@VictorSilva-gp5lf",
+        "likes": 0,
+        "h_char": 4.35,
+        "chars": 122,
+        "emoji_puro": false,
+        "texto": "5:35 é impressão minha ou ele tá cheio de raivinha só por que o xandão tá sendo exposto como o grande corrupto que ele é ?"
+      },
+      {
+        "autor": "@viainsight",
+        "likes": 0,
+        "h_char": 4.34,
+        "chars": 198,
+        "emoji_puro": false,
+        "texto": "Esse realmente é o país do não dá em nada. É evidente que Alexandre de Moraes é, no mínimo do mínimo, uma pessoa altamente suspeita de prática de crimes utilizando-se da condição de Ministro do STF."
+      },
+      {
+        "autor": "@cesartigre",
+        "likes": 0,
+        "h_char": 4.34,
+        "chars": 101,
+        "emoji_puro": false,
+        "texto": "Alexandre não tem que se afastar do STF, ele tem que ser preso. Mendonça está chupando bala com isso."
+      },
+      {
+        "autor": "@cesarferesacfdm55",
+        "likes": 0,
+        "h_char": 4.29,
+        "chars": 156,
+        "emoji_puro": false,
+        "texto": "Quanto o COAF pegou na conta do Moraes ou da Viviane barci? Mendonça tá enroscado com dois e meio milhão no instituto pertencente a ele pagos pelo Tarcísio."
+      },
+      {
+        "autor": "@otaviobob2",
+        "likes": 4,
+        "h_char": 4.28,
+        "chars": 138,
+        "emoji_puro": false,
+        "texto": "Moraes nunca foi confiável. Nem ele, nem Gilmar, nem Toffoli, nem Fucks, nem menos ainda Mendonça e Nunes. Sobrou pouca gente nessa corte."
+      },
+      {
+        "autor": "@terezinhaquadros3867",
+        "likes": 0,
+        "h_char": 4.26,
+        "chars": 262,
+        "emoji_puro": false,
+        "texto": "Andre Mendonça está cavando a nulidade do processo, adotando falhas processuais ao nao seguir os ritos da Constituição. \nSimplesmente vai anular o processo e todos ficarao livres, Vorcaro, Flavio, políticos, ministros do STF. \nÉ caso pensado pois burro ele nao é"
+      },
+      {
+        "autor": "@MarcosSilva-bq9xv",
+        "likes": 0,
+        "h_char": 4.25,
+        "chars": 62,
+        "emoji_puro": false,
+        "texto": "Não vazou, ele levantou o sigilo.  Compreenderam a diferença?!"
+      },
+      {
+        "autor": "@E4aC",
+        "likes": 0,
+        "h_char": 4.23,
+        "chars": 56,
+        "emoji_puro": false,
+        "texto": "Que Silent Hill é esse, Brunão? 🤣\nAmo seus vídeos, bjs 😘"
+      },
+      {
+        "autor": "@guilhermebessa6856",
+        "likes": 1,
+        "h_char": 4.19,
+        "chars": 74,
+        "emoji_puro": false,
+        "texto": "Estou vindo di futuro. Caiu Alexandre. Bolsonaro presidente, brasil acabou"
+      }
+    ]
+  }
+}

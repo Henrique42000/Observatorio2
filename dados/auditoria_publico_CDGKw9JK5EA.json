@@ -1,0 +1,939 @@
+{
+  "video_id": "CDGKw9JK5EA",
+  "gerado_em": "2026-11-09 03:33:56 BRT",
+  "total_comentarios": 381,
+  "autores_unicos": 322,
+  "duracao_video_seg": 524,
+  "curtidas": {
+    "total_likes": 1371,
+    "media": 3.6,
+    "mediana": 0,
+    "maximo": 175,
+    "gini": 0.8755,
+    "pct_zero_likes": 53.3,
+    "concentracao_top5_pct": 43.0,
+    "concentracao_top10_pct": 57.8,
+    "concentracao_top10pct_pct": 79.7
+  },
+  "threads": {
+    "comentarios_raiz": 257,
+    "respostas": 124,
+    "taxa_resposta_pct": 32.5,
+    "raizes_com_resposta": 58,
+    "max_respostas_em_uma_raiz": 16,
+    "top_raizes": [
+      {
+        "raiz_id": "Ugz6nCp0ss_w4xc4bh94AaABAg",
+        "autor_raiz": "@JohnBatista2015",
+        "respostas": 16,
+        "texto_raiz": "Pq as pessoas criticam tanto o Zezé? O cara é sucesso e tem personalidade forte,não tendo medo ou receio de falar o que pensa!"
+      },
+      {
+        "raiz_id": "UgyKFihKAvojeQotg054AaABAg",
+        "autor_raiz": "@aparecidomachado7824",
+        "respostas": 7,
+        "texto_raiz": "O cara é bilionário.. talentoso..ajuda hospitais..tem fazenda pra cuidar de animais.. jamais imaginei que esse cara fosse tão bom"
+      },
+      {
+        "raiz_id": "Ugw3EFH9KLeaTRf4LVZ4AaABAg",
+        "autor_raiz": "@kevincastro8108",
+        "respostas": 6,
+        "texto_raiz": "eu sou do piauí, morei por 19 anos em são paulo, trabalhei  10 anso em Alphaville,  nas melhores churrascarias e  Reataurantes da região. conheci o váriios famo"
+      },
+      {
+        "raiz_id": "UgyKFihKAvojeQotg054AaABAg.A_XLt9o12TzAaE5nGdQYHP",
+        "autor_raiz": "@CR12yt",
+        "respostas": 6,
+        "texto_raiz": "Kkkk quando era pobre, precisou de ajuda e a Rita Cadillac ajudou ele, emprestando até uma jaqueta que ele tirou a foto da capa de um cd. \n\nAnos depois , o cara"
+      },
+      {
+        "raiz_id": "Ugx2uOcjgzuhb2Ni7YF4AaABAg",
+        "autor_raiz": "@leilacastro6145",
+        "respostas": 5,
+        "texto_raiz": "Muito triste hj ver esse corte e lembrar do dia que o rick falou que o zeze quem estendeu a mão pra ele quando ele mais precisou.  Descanse em paz rick"
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@marcellinha1138",
+        "respostas": 13
+      },
+      {
+        "autor": "@donadacozinhasolidaria.6490",
+        "respostas": 4
+      },
+      {
+        "autor": "@CR12yt",
+        "respostas": 4
+      },
+      {
+        "autor": "@MembroIPDA",
+        "respostas": 4
+      },
+      {
+        "autor": "@RenatoMPSantos",
+        "respostas": 2
+      },
+      {
+        "autor": "@antoniomanoel3434",
+        "respostas": 2
+      },
+      {
+        "autor": "@Sueli-Fischer",
+        "respostas": 2
+      },
+      {
+        "autor": "@abelharainha0720",
+        "respostas": 2
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@manoellima7412",
+        "comentarios": 2
+      },
+      {
+        "autor": "@cestmagnifique7932",
+        "comentarios": 2
+      },
+      {
+        "autor": "@JoseMariaDelima-ob1fv",
+        "comentarios": 2
+      },
+      {
+        "autor": "@adolfolosekann372",
+        "comentarios": 2
+      },
+      {
+        "autor": "@LailaMartes-zu5ic",
+        "comentarios": 2
+      },
+      {
+        "autor": "@onoventista",
+        "comentarios": 2
+      },
+      {
+        "autor": "@helenicesantos1218",
+        "comentarios": 2
+      },
+      {
+        "autor": "@jorgefranco46",
+        "comentarios": 2
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 282,
+      "elogio": 49,
+      "escarnio": 32,
+      "indignacao": 9,
+      "tecnico": 9
+    },
+    "percentual": {
+      "neutro": 74.0,
+      "elogio": 12.9,
+      "escarnio": 8.4,
+      "indignacao": 2.4,
+      "tecnico": 2.4
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Lula",
+      "mencoes": 4,
+      "likes_acumulados": 7
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 3,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "Eduardo Bolsonaro",
+      "mencoes": 2,
+      "likes_acumulados": 8
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 5,
+    "comentarios_distintos": 5,
+    "faixas_decimais": [
+      0,
+      0,
+      1,
+      0,
+      2,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "02:37",
+        "segundos": 157,
+        "autor": "@RangelAdelar",
+        "likes": 0,
+        "texto": "Pessoal tem que cuidar pra não idólatra as pessoas todos irão pro julgamento final aquele que seu nome estiver no livro da vida ira pro céu ,e para isso teremos que ser batizados nas águas em nome do senhor Jesus Cristo,"
+      },
+      {
+        "minuto": "04:05",
+        "segundos": 245,
+        "autor": "@jonasrufino7823",
+        "likes": 2,
+        "texto": "O assunto do video começa em 4:05"
+      },
+      {
+        "minuto": "04:12",
+        "segundos": 252,
+        "autor": "@madacangussu9842",
+        "likes": 0,
+        "texto": "Nossa! 4:12 o rapaz entrega o vinho e fala que o Rick não está mais aqui, sendo que esta entrevista foi do dia 11. 😮"
+      },
+      {
+        "minuto": "05:01",
+        "segundos": 301,
+        "autor": "@lucasalmeida6899",
+        "likes": 1,
+        "texto": "5:01, \"eu quero que você ouve\"."
+      },
+      {
+        "minuto": "06:07",
+        "segundos": 367,
+        "autor": "@adrianoavosdosquenaopodemfalar",
+        "likes": 1,
+        "texto": "Eu nunca vi Chitaozinho e Xororo falando de jatinho, de 6:07 navío de alphaville o Zeze ta SEM voz e já deu."
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.893,
+    "h_char_mediana": 4.05,
+    "abaixo_limiar_sintetico": 8,
+    "reacao_afetiva_sem_conteudo": 8
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgyKFihKAvojeQotg054AaABAg",
+        "author": "@aparecidomachado7824",
+        "author_id": "UClThJ3um1sXcKGEQre0Av5g",
+        "text": "O cara é bilionário.. talentoso..ajuda hospitais..tem fazenda pra cuidar de animais.. jamais imaginei que esse cara fosse tão bom",
+        "likes": 175,
+        "timestamp": 1787788800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx2uOcjgzuhb2Ni7YF4AaABAg",
+        "author": "@leilacastro6145",
+        "author_id": "UCqo_3fJFpkeZqjKvTzobjtg",
+        "text": "Muito triste hj ver esse corte e lembrar do dia que o rick falou que o zeze quem estendeu a mão pra ele quando ele mais precisou.  Descanse em paz rick",
+        "likes": 144,
+        "timestamp": 1790121600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz6nCp0ss_w4xc4bh94AaABAg",
+        "author": "@JohnBatista2015",
+        "author_id": "UCy00a5bS6amZ_hEe9JiT7AA",
+        "text": "Pq as pessoas criticam tanto o Zezé? O cara é sucesso e tem personalidade forte,não tendo medo ou receio de falar o que pensa!",
+        "likes": 124,
+        "timestamp": 1787788800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw3EFH9KLeaTRf4LVZ4AaABAg",
+        "author": "@kevincastro8108",
+        "author_id": "UCUrjrzDaBDd-zUBN6UhxbRQ",
+        "text": "eu sou do piauí, morei por 19 anos em são paulo, trabalhei  10 anso em Alphaville,  nas melhores churrascarias e  Reataurantes da região. conheci o váriios famosos la, principalmente o Zezé e o Rick, o Zezé é um  car sensacional, humilde, gente boa, que tratava a gente super bem, o Rick, simplesmente um lixo em pessoa.",
+        "likes": 85,
+        "timestamp": 1787788800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwvRrgrI61wzvrQbMF4AaABAg",
+        "author": "@saramarques27",
+        "author_id": "UCow3spdt7jb0Qk3GMHRFrTg",
+        "text": "Rick foi grato ao Zezé,  inclusive esta até no feed do Rick expressando a gratidao ao amigo ❤",
+        "likes": 62,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw1JCp2oKZ3lFjHV0F4AaABAg",
+        "author": "@jacque_Solar6037",
+        "author_id": "UCtruT8c8ztfQEDe-gtXyw4A",
+        "text": "CONCORDO,O PIOR SENTIMENTO DO SER HUMANO É A INGRATIDÃO,O MELHOR SENTIMENTO DO SER HUMANO É A GRATIDÃO!!",
+        "likes": 58,
+        "timestamp": 1790121600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxz-FEcabGHxHcQKJd4AaABAg",
+        "author": "@wanderleirodrigues7791",
+        "author_id": "UC4YIRujdppWOiFOinvq-p_A",
+        "text": "Zezé é um cara abençoado! Merece tudo que conquistou com seu talento e esforço! Que Deus o abençoe hoje e sempre!!!!",
+        "likes": 45,
+        "timestamp": 1789516800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxZlpJwvplmcT8HR8x4AaABAg",
+        "author": "@edneiaeugenio4469",
+        "author_id": "UCfMXhXy-W5r_LlXCkIsd5tg",
+        "text": "Zeze. Só gratidão pelo rick. Que Deus abençoe 😢😢😢😢😢",
+        "likes": 39,
+        "timestamp": 1790121600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxLaQddCbeCUvyZR2h4AaABAg",
+        "author": "@marciocarneiro2316",
+        "author_id": "UCKG81AGzG-o2Tjq4Hdj0EVg",
+        "text": "Maior Artista Brasileiro Da História, Onde Esse cara Vai Lota já fui 13 shows Zezé e Luciano e 2 shows Zezé Rústico,  Muito Obrigado Mirosmar Camargo",
+        "likes": 36,
+        "timestamp": 1787788800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwtcEBuuhbZw1PjKf14AaABAg",
+        "author": "@Silva.Adr.2027",
+        "author_id": "UCND9MBXcwO5cp9d8cvbUb7g",
+        "text": "Nunca mais alguém vai fazer a inovação e sucesso igual Zezé de Camargo e Luciano fizeram. Estão imortalizados na história da música. Eternos. Já fui em shows e olha que sou músico.... é impressionante e uma barbaridade. Puta som",
+        "likes": 25,
+        "timestamp": 1787788800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz6nCp0ss_w4xc4bh94AaABAg.A_R1JQvVsFRA_UY7-CcztT",
+        "author": "@albertomassolinetomassoli6392",
+        "author_id": "UCoaas2-plz3VkxoqEQQFhPA",
+        "text": "E nítido o Zezé vai ser criticado sempre  por sua opinião política, estamos vivendo um tempo que não se pode falar o que pensa.",
+        "likes": 21,
+        "timestamp": 1787788800,
+        "parent_id": "Ugz6nCp0ss_w4xc4bh94AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyGcHIewoXhLxwh5Ld4AaABAg",
+        "author": "@VjMarcosSobradinhoDF",
+        "author_id": "UCHCzQVgtDD4bZvrXUaPxZwA",
+        "text": "Esse cara e um exemplo de Brasileiro, humano, sincero, cara que trabalha produz, e traz muitas emoçoes a nos brasileiros parabens ZEZE vc e top",
+        "likes": 18,
+        "timestamp": 1788048000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy72gasaTG6DlEhhcd4AaABAg",
+        "author": "@valeriaprete193",
+        "author_id": "UCg2zQTOJs8RIKJ2hEqOf3hw",
+        "text": "Zezé é um artista completo,um ser humano extraordinário, o talento dele é indiscutível,cantor, compositor, protetor dos animais,no começo eu fiquei com pé atrás da graci,mas hoje ela surpreendeu todos,com sua simpatia, mãezona, super parceria,um casal que admiro muito!\nDeus continue abençoando a vida de vocês e essa família abençoada!❤🙌🏼🌹",
+        "likes": 18,
+        "timestamp": 1787788800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxtrGlOVxHFHGNU7ed4AaABAg",
+        "author": "@lopeslanda",
+        "author_id": "UCsM03offrlOvquDN-siH9Zw",
+        "text": "Rik fez certo Zezé, talvez se você não fosse essa ponte, ele nunca teria sido conhecido, ou retardamento no tempo,  aquele que recebe , ter gratidão próspera, e faz com que aquele que ajudou, prosperar também,  Rik grande cara.❤",
+        "likes": 16,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzszKpvjaTdfLQWpN14AaABAg",
+        "author": "@ailtonsilvadesouza7772",
+        "author_id": "UCwfEaxOGiCafB8YXo9tPu6w",
+        "text": "Tá ae, pra quem não gosta do Zezé: grande cantor, grande artista, grande ser humano! Por que mesmo será que ainda tem gente que não gosta?",
+        "likes": 15,
+        "timestamp": 1787788800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyKFihKAvojeQotg054AaABAg.A_XLt9o12TzAaE5nGdQYHP",
+        "author": "@CR12yt",
+        "author_id": "UCycfJnQTLmACS13pR9E4KTQ",
+        "text": "Kkkk quando era pobre, precisou de ajuda e a Rita Cadillac ajudou ele, emprestando até uma jaqueta que ele tirou a foto da capa de um cd. \n\nAnos depois , o cara fingiu que a Rita nem existia , o cara falar de ingratidão e ser um mais escroto ainda.\n\nO que esperar de um cara que traiu a mulher que comeu farinha nas vacas magras né? Bilionário? Quando ficar doente o dinheiro dele não vai salvar ele. \n\n\nDinheiro não é nada",
+        "likes": 14,
+        "timestamp": 1788652800,
+        "parent_id": "UgyKFihKAvojeQotg054AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyFs0C0aCsZLPy3haN4AaABAg",
+        "author": "@GoldImports-p7h",
+        "author_id": "UCrNOrfqTGLnGN2cKv_mI6kQ",
+        "text": "O cara põe a foto do Zezé e do Rick já pensa que é treta.",
+        "likes": 13,
+        "timestamp": 1787788800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwMQY0cP3Z-6RYTfHN4AaABAg",
+        "author": "@niltonoliveira8070",
+        "author_id": "UC1GrKi-MT7pj463rmxOhN0w",
+        "text": "Sou fã do Zezé e também do Rick. Acho top a galera do sertanejo. Agora com o posicionamento dele contra os PTrevas, ficou melhor ainda. Zezé vc me representa 🇧🇷",
+        "likes": 12,
+        "timestamp": 1788048000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwBbgwz3giIFxX08_l4AaABAg",
+        "author": "@valtercarvalho5526",
+        "author_id": "UCEAurkoEKaxNwFzFu5OX-vg",
+        "text": "Quando o sujeito gosta do que faz, têm dificuldade de deixar. É uma razão de viver. Se parar, não é feliz.",
+        "likes": 12,
+        "timestamp": 1787788800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyKFihKAvojeQotg054AaABAg.A_XLt9o12TzAaXzp9_aSZA",
+        "author": "@BeatrizChagas-x5u",
+        "author_id": "UCYDbxk9kO21qUpzUKkJsyZA",
+        "text": "Quem nunca errou atira a primeira pedra",
+        "likes": 12,
+        "timestamp": 1789257600,
+        "parent_id": "UgyKFihKAvojeQotg054AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwn_md2vNlNB4AD_HN4AaABAg",
+        "author": "@luizantoniocosta1469",
+        "author_id": "UCyehyeUpmYZHEn5bEPWQjZw",
+        "text": "Homenagem Ricki e Zezé, sentimento de perda solidariedade à família e amigos",
+        "likes": 11,
+        "timestamp": 1790121600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw3EFH9KLeaTRf4LVZ4AaABAg.A_dDXaFvXe-Ab5qnDJw-Hx",
+        "author": "@SebastiaoMoreira-x5g",
+        "author_id": "UCiXKu2sNcu52p9VeYLpBwQg",
+        "text": "Zezé  é  top em td.",
+        "likes": 11,
+        "timestamp": 1790208000,
+        "parent_id": "Ugw3EFH9KLeaTRf4LVZ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwb05KKRACPGw0WFHh4AaABAg",
+        "author": "@IsabelAlkmim",
+        "author_id": "UCRDmMBmGuTofXJnETdocA_Q",
+        "text": "Olha quem fala de ingratidao, vc foi muito ingrato c a Zilu",
+        "likes": 11,
+        "timestamp": 1787788800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxLvWe7FrfAzYJ-Rmh4AaABAg",
+        "author": "@jonatancardoso4510",
+        "author_id": "UCN3QDlx7CYUjD-y3m_6gzwg",
+        "text": "Zezé uma lenda viva! Assim como Ronaldinho Gaúcho é uma lenda",
+        "likes": 10,
+        "timestamp": 1787788800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwdUZVZXzk1zyh1eV54AaABAg",
+        "author": "@luisfelipeferreiradeolivei1757",
+        "author_id": "UCNTbl1-XFSseDg-7L2Dvp3w",
+        "text": "O Zezé e um exemplo o cara bom e ponto final .",
+        "likes": 10,
+        "timestamp": 1787788800,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgyOjiGYPUDSrOTe72t4AaABAg",
+        "author": "@jonasrufino7823",
+        "author_id": "UCuZ7MYDdkwWWc44K5Cu9UOA",
+        "text": "O assunto do video começa em 4:05",
+        "likes": 2,
+        "timestamp": 1788048000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwT4qQzs56NCzDhNOF4AaABAg",
+        "author": "@lucasalmeida6899",
+        "author_id": "UCATdNVyaHAOImxVhYvFGdWg",
+        "text": "5:01, \"eu quero que você ouve\".",
+        "likes": 1,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyVTb7GXc57SWsVPIZ4AaABAg",
+        "author": "@adrianoavosdosquenaopodemfalar",
+        "author_id": "UC-mnFnOS7zl5xW_DIZ7NWLA",
+        "text": "Eu nunca vi Chitaozinho e Xororo falando de jatinho, de 6:07 navío de alphaville o Zeze ta SEM voz e já deu.",
+        "likes": 1,
+        "timestamp": 1787788800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwiuuwcy-kHa-HKBr14AaABAg",
+        "author": "@RangelAdelar",
+        "author_id": "UC7_nmctfo-C18WAdir0iyEw",
+        "text": "Pessoal tem que cuidar pra não idólatra as pessoas todos irão pro julgamento final aquele que seu nome estiver no livro da vida ira pro céu ,e para isso teremos que ser batizados nas águas em nome do senhor Jesus Cristo,para perdão dos nossos pecados, quem não nasce da água e do espírito não pode ver o Reino dos céu ,não importa se for rico ou pobre todos irão pro julgamento final com dinheiro ou sem dinheiro \nDiante de Deus são todos iguais,só a diferença é aquele que é batizado nas águas em nome de Jesus para perdão dos pecados...atos 2:37",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzzzukr7L8l5mOvqTF4AaABAg",
+        "author": "@madacangussu9842",
+        "author_id": "UCnrhMT_KH9d9T5Y05Je1jDQ",
+        "text": "Nossa! 4:12 o rapaz entrega o vinho e fala que o Rick não está mais aqui, sendo que esta entrevista foi do dia 11. 😮",
+        "likes": 0,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgwO-guwindhU90bYmp4AaABAg",
+        "author": "@orlandosoaressaxflautaofic8796",
+        "author_id": "UCVSnE26n4kp2i9QiaHlpJPg",
+        "text": "Vc escuta Milton Nascimento, Emílio Santiago e escuta esse Zezé ,fica muito difícil.",
+        "likes": 0,
+        "timestamp": 1790485200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwZHZ_Jp56BTS_ZWoV4AaABAg",
+        "author": "@ErickMoreiira",
+        "author_id": "UCovOh5CzEuez0FSjaJ-7rwQ",
+        "text": "Coitado, dias depois dessa entrevista, o cara morre",
+        "likes": 0,
+        "timestamp": 1790481600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzHoStkrpBETQgZXBB4AaABAg",
+        "author": "@edoar7202",
+        "author_id": "UC9eHpIf1ZK5pRzco87Dl0wQ",
+        "text": "Zezé reaça!",
+        "likes": 0,
+        "timestamp": 1790478000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgypxdBu6vgYbbKqgB94AaABAg",
+        "author": "@AnaClaudia-px5vc",
+        "author_id": "UC9aISPXu7IMtcegPiQo7jwg",
+        "text": "E começaram na pobreza...",
+        "likes": 0,
+        "timestamp": 1790474400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz9X1MEr65QLuZVHVp4AaABAg",
+        "author": "@ChristianideSouzaVieiradaSilva",
+        "author_id": "UCAEbB59dt3AMiTRY2g34dCQ",
+        "text": "Um mês atrás ...",
+        "likes": 0,
+        "timestamp": 1790467200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyEwmPL3EFmnicLp7J4AaABAg",
+        "author": "@pedrodarela1465",
+        "author_id": "UC0TkFSGF9eDMxtVPaJk7WfQ",
+        "text": "Mirosmar faz uma música para Rik",
+        "likes": 0,
+        "timestamp": 1790467200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwOY8ujJXD2-CAi6st4AaABAg",
+        "author": "@josecarlosnogueira2334",
+        "author_id": "UCVaPtIbIZL0vgsacZ2DRc-w",
+        "text": "❤❤❤❤❤❤❤",
+        "likes": 0,
+        "timestamp": 1790463600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyLnNl25Ok1aN6m2ph4AaABAg",
+        "author": "@julianosouza3468",
+        "author_id": "UC2nkh4nTUcstauGFBUjTKFw",
+        "text": "Simplesmente ganância",
+        "likes": 0,
+        "timestamp": 1790463600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxqohS29wKq1xnM-g54AaABAg",
+        "author": "@rubensmarques3800",
+        "author_id": "UChb5Jhejs4XBg0FUjZta6mw",
+        "text": "Cadê o luciano",
+        "likes": 0,
+        "timestamp": 1790463600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxHVqZeBLrRTT_1PsJ4AaABAg",
+        "author": "@CassianoWorkPrev",
+        "author_id": "UC-B1Ezn7GaL_lUgJLBxaZ1Q",
+        "text": "Para quê  colocar esse titulo  ? , nada ver",
+        "likes": 0,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxFXphs_GvE1HgGdzh4AaABAg",
+        "author": "@manoellima7412",
+        "author_id": "UCG7lrhJie0DIpcjJNTCOMiQ",
+        "text": "Só ouço música que adora ao meu Jesus!",
+        "likes": 0,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzzkR52_ehJwQpIk254AaABAg",
+        "author": "@manoellima7412",
+        "author_id": "UCG7lrhJie0DIpcjJNTCOMiQ",
+        "text": "Escutei muito Zezé dicamargo, hoje só ouço música que adora ao Senhor Jesus..",
+        "likes": 0,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgwwJuW2yPlyXw12pa54AaABAg",
+        "author": "@zepc",
+        "author_id": "UCGm19-C2CL2LhaoCqLI-H-Q",
+        "text": "aposentado",
+        "likes": 0,
+        "timestamp": 1787788800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwRELBhWsF7ORfvXWV4AaABAg",
+        "author": "@jaimepestana3124",
+        "author_id": "UCurwKhk7ULs32ybwKqq8vww",
+        "text": "Pessoa mais ingrata que manchou sua história foi ZEZÉ de camargo. O cara saiu do nada pra prosperidade e se alia ao maior monstro da história recente do Brasil jair Messias bolsonaro.  ZEZÉ só pensa no bolso e mesa dele. Os outros ! Deixa pra lá.",
+        "likes": 0,
+        "timestamp": 1787788800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwRELBhWsF7ORfvXWV4AaABAg.A_V-QAVj349A_XMWxDTyyR",
+        "author": "@aparecidomachado7824",
+        "author_id": "UClThJ3um1sXcKGEQre0Av5g",
+        "text": "Vc é doente .os canalhas também envelhecem..a prova é vc",
+        "likes": 0,
+        "timestamp": 1787788800,
+        "parent_id": "UgwRELBhWsF7ORfvXWV4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyOMvDWjdmd-5sY4pJ4AaABAg",
+        "author": "@leonaldorodrigues8108",
+        "author_id": "UC1PJJpV7Zd3fq-OUN5wpguQ",
+        "text": "As pessoas vao para um lado. Ele vai para outro. Sera que ele sabe o que é inovar. Ou só sabe falar mesmo?",
+        "likes": 0,
+        "timestamp": 1787788800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx-3HDO7jBxW6lvCSN4AaABAg",
+        "author": "@evandrolima2328",
+        "author_id": "UCyk3FDUKtLhGxaBUiARpzxA",
+        "text": "Vai se fuder quando tá no algemas é tudo tranquilo",
+        "likes": 0,
+        "timestamp": 1787788800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxKxnmCDnADgaFrgK54AaABAg.A_TSOzjdjZLA_UzPLzLR1x",
+        "author": "@EronildoSilva-l7p",
+        "author_id": "UCQY0ZkOze3winUfVlHmY0SA",
+        "text": "Que piada 😂😂😂",
+        "likes": 0,
+        "timestamp": 1787788800,
+        "parent_id": "UgxKxnmCDnADgaFrgK54AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxKxnmCDnADgaFrgK54AaABAg.A_TSOzjdjZLA_VG4SJMoEo",
+        "author": "@sammarruda5983",
+        "author_id": "UCLxeaWhuG6fzisOzLfjeH-g",
+        "text": "Gado detectado",
+        "likes": 0,
+        "timestamp": 1787788800,
+        "parent_id": "UgxKxnmCDnADgaFrgK54AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxKxnmCDnADgaFrgK54AaABAg.A_TSOzjdjZLA_Xi-YW4viq",
+        "author": "@plotps",
+        "author_id": "UCDm_6nmb3j7pv1lz1mC1Hkw",
+        "text": "Vai dar o rabo pro bolsonaro então paizão kkkk",
+        "likes": 0,
+        "timestamp": 1787788800,
+        "parent_id": "UgxKxnmCDnADgaFrgK54AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwb05KKRACPGw0WFHh4AaABAg.A_StEG_HlSDA_UW9n29_3O",
+        "author": "@CeliaMara-s8r",
+        "author_id": "UCeddWn-OKpfmEC0hSBm5LuA",
+        "text": "Ingratidão faz parte do caráter dele, mais ingrato do que esse homem foi aff",
+        "likes": 0,
+        "timestamp": 1787788800,
+        "parent_id": "Ugwb05KKRACPGw0WFHh4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwb05KKRACPGw0WFHh4AaABAg.A_StEG_HlSDA_U_CYoSBBl",
+        "author": "@miltongoncalvesgoncalves334",
+        "author_id": "UCKgWeVWR1yz-4aBkUQDMoFg",
+        "text": "Eu jamais gravaria um nome de um homem no meu corpo ainda mais desses cantores que hoje em dia só pensam no próprio umbigo",
+        "likes": 0,
+        "timestamp": 1787788800,
+        "parent_id": "Ugwb05KKRACPGw0WFHh4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzszKpvjaTdfLQWpN14AaABAg.A_Sn60KVV8CA_XOqjNSY1r",
+        "author": "@eliomarviana1015",
+        "author_id": "UCQk3Vn-G4Q3OXdUlgh8JqWQ",
+        "text": "Eu mesmo cresci nos anos 90 ouvindo Zezé e Luciano,são musicas históricas,mas de alguns anos para cá ele está ficando cada vez mais chato,desde a separação, depois se envolveu em política,eu acho que artistas não precisa se envolver com política! Faça igual o Cantor Daniel que até hj nunca se envolveu com política, etc.\nO Daniel para me é exemplo de cantor,de homem de família, um cara q.sempre teve um orgulho imenso pelo pai,em fim,o Daniel até aqui tem o meu respeito com uma nota 10.",
+        "likes": 0,
+        "timestamp": 1787788800,
+        "parent_id": "UgzszKpvjaTdfLQWpN14AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxZ0C71zB7Zk6Txn654AaABAg.A_STLVcVfJSA_XMQ7OK1aa",
+        "author": "@aparecidomachado7824",
+        "author_id": "UClThJ3um1sXcKGEQre0Av5g",
+        "text": "Deixa de ser fresco",
+        "likes": 0,
+        "timestamp": 1787788800,
+        "parent_id": "UgxZ0C71zB7Zk6Txn654AaABAg",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@josecarlosnogueira2334",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 7,
+        "emoji_puro": true,
+        "texto": "❤❤❤❤❤❤❤"
+      },
+      {
+        "autor": "@soniafranchini4823",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 12,
+        "emoji_puro": true,
+        "texto": "👏👏👏👏👏👏👏👏👏👏👏👏"
+      },
+      {
+        "autor": "@RenatoMPSantos",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "?"
+      },
+      {
+        "autor": "@SophiaCarvalho-v7z",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "😢"
+      },
+      {
+        "autor": "@Majotwal",
+        "likes": 1,
+        "h_char": 0.0,
+        "chars": 15,
+        "emoji_puro": true,
+        "texto": "🤢🤮🤢🤮🤢🤮🤢🤮🤢🤮🤮🤮🤮🤮🤮"
+      },
+      {
+        "autor": "@RockTabsguitar",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "❤❤❤"
+      },
+      {
+        "autor": "@ligdarodriguesligda2216",
+        "likes": 2,
+        "h_char": 0.0,
+        "chars": 11,
+        "emoji_puro": true,
+        "texto": "👏🏻👏🏻👏🏻👏🏻👏🏻🙏"
+      },
+      {
+        "autor": "@jualvessantos3638",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 6,
+        "emoji_puro": true,
+        "texto": "❤❤❤❤❤❤"
+      },
+      {
+        "autor": "@patriciamaltez851",
+        "likes": 1,
+        "h_char": 2.42,
+        "chars": 11,
+        "emoji_puro": false,
+        "texto": "Te amo zeze"
+      },
+      {
+        "autor": "@sammarruda5983",
+        "likes": 0,
+        "h_char": 2.72,
+        "chars": 14,
+        "emoji_puro": false,
+        "texto": "Gado detectado"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@vanmarques2825",
+        "likes": 0,
+        "h_char": 4.94,
+        "chars": 131,
+        "emoji_puro": false,
+        "texto": "Eu nem me dei o trabalho de assistir.. ZEZÉ FALANDO DE INGRATIDÃO ?? kkkkkk piada ZILU MANDOU LEMBRANÇAS SEU....  D E S C A R A D O"
+      },
+      {
+        "autor": "@MarthaBarreto-j5z",
+        "likes": 0,
+        "h_char": 4.75,
+        "chars": 747,
+        "emoji_puro": false,
+        "texto": "Zezé teve momentos que eu fiquei triste com você, mas sabendo que ninguém é perfeito como eu não sou perfeito aprendi a relevar as atitudes no meu próximo.\nMás atualmente principalmente no dia de hoje 26 de setembro de 2026 passei a te admirar o que você nunca pôs a boca no trombone para fazer propaganda de você mesmo, mas ouvi vários testemunhos o quanto você é generoso.\nQue o Senhor Jesus Cristo me perdoe pelos meus pensamentos antigos e agradeço a Deus por ouvir Coisas lindas sobre você. Eu uso agora autoridade que Jesus Cristo me deu de te abençoar não somente você toda sua família e pedir a Deus que vos guardem e livre de todo mal em nome de Jesus Cristo. ME PERDOE PELA MINHA PEQUENEZ AINDA BEM QUE HOJE QUE EU POSSO ME ARREPENDER❤❤❤"
+      },
+      {
+        "autor": "@kikobichobicho5631",
+        "likes": 1,
+        "h_char": 4.66,
+        "chars": 114,
+        "emoji_puro": false,
+        "texto": "Os caras põem uma capa e a história é completamente outra.LAMENTÁVEL. Já tinha visto no Piunti. já vou bloquear..."
+      },
+      {
+        "autor": "@Jardileide-n7f9k",
+        "likes": 7,
+        "h_char": 4.65,
+        "chars": 96,
+        "emoji_puro": false,
+        "texto": "Mas olha o tipo de gente  FRACASSADA\nque critica ele.\nIsso já diz tudo.\nEsse homem é fantástico!"
+      },
+      {
+        "autor": "@marciocarneiro2316",
+        "likes": 36,
+        "h_char": 4.63,
+        "chars": 149,
+        "emoji_puro": false,
+        "texto": "Maior Artista Brasileiro Da História, Onde Esse cara Vai Lota já fui 13 shows Zezé e Luciano e 2 shows Zezé Rústico,  Muito Obrigado Mirosmar Camargo"
+      },
+      {
+        "autor": "@katysantos9627",
+        "likes": 1,
+        "h_char": 4.58,
+        "chars": 131,
+        "emoji_puro": false,
+        "texto": "Zezé falando de INGRATIDÃO??\n\nE o que ele fez com a Zilu foi o que ?? Ainda esculhambou com ela depois da separação 🤦🏻‍♀️🤦🏻‍♀️🤦🏻‍♀️"
+      },
+      {
+        "autor": "@ritadebrito_2",
+        "likes": 0,
+        "h_char": 4.58,
+        "chars": 91,
+        "emoji_puro": false,
+        "texto": "Fazer show com playback é fácil, faz até 100 por noite.  Agora quero ver cantar sem voz 🤣🤣🤣"
+      },
+      {
+        "autor": "@abelharainha0720",
+        "likes": 0,
+        "h_char": 4.56,
+        "chars": 202,
+        "emoji_puro": false,
+        "texto": "​ @marcellinha1138 Você tá falando dessa entrevista?? Não percebeu que o Rick ainda estava vivo??\nOu você queria que o Zezé chamasse a imprensa para dar \"uma entrevista decente\" após a partida do Rick??"
+      },
+      {
+        "autor": "@fjose63",
+        "likes": 0,
+        "h_char": 4.55,
+        "chars": 80,
+        "emoji_puro": false,
+        "texto": " @UMO2010UMO  É pra ter mais visualização!!  Uma pena que o canal precise disso."
+      },
+      {
+        "autor": "@jonyeletronics1549",
+        "likes": 1,
+        "h_char": 4.51,
+        "chars": 231,
+        "emoji_puro": false,
+        "texto": "Impressionante lá na Época das vacas magras, onde não se tinha dinheiro nem para voltar pra casa, quem foi o Anjo que ajudou..Esse foi Zezé di Camargo..Rick sempre muito grato ah Zezé..Ah Gratidão é um dos sentimentos mais bonitos."
+      }
+    ]
+  }
+}

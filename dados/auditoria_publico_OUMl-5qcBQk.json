@@ -1,0 +1,941 @@
+{
+  "video_id": "OUMl-5qcBQk",
+  "gerado_em": "2026-11-09 03:34:18 BRT",
+  "total_comentarios": 224,
+  "autores_unicos": 153,
+  "duracao_video_seg": 1730,
+  "curtidas": {
+    "total_likes": 641,
+    "media": 2.86,
+    "mediana": 0.0,
+    "maximo": 77,
+    "gini": 0.8362,
+    "pct_zero_likes": 52.2,
+    "concentracao_top5_pct": 43.5,
+    "concentracao_top10_pct": 56.3,
+    "concentracao_top10pct_pct": 71.0
+  },
+  "threads": {
+    "comentarios_raiz": 110,
+    "respostas": 114,
+    "taxa_resposta_pct": 50.9,
+    "raizes_com_resposta": 72,
+    "max_respostas_em_uma_raiz": 8,
+    "top_raizes": [
+      {
+        "raiz_id": "UgwcuuTMHaL01Dan5Ol4AaABAg",
+        "autor_raiz": "@esquizolandiaaa",
+        "respostas": 8,
+        "texto_raiz": "Você é um idiota, cara! Com toda certeza o Nando moura vai cair depois dessa. Certeza que ele deve estar muito nervoso. Renan Santos é o mais preparado para 202"
+      },
+      {
+        "raiz_id": "UgzQP0CXQNYQqmVw9c14AaABAg",
+        "autor_raiz": "@JonhKennedybr",
+        "respostas": 7,
+        "texto_raiz": "Se o MBL tá de um lado eu automáticamente tô do outro"
+      },
+      {
+        "raiz_id": "Ugx4RqSim4v-avy7Ofl4AaABAg.Ab67wjGTfGSAb6KBEGapnW",
+        "autor_raiz": "@DihdLima",
+        "respostas": 6,
+        "texto_raiz": " @krampos3720 e cadê os prints, áudios e documentos que provam claramente que o Nando planejou com eles o assassinato do Renan santos? Suposto fato esse que o A"
+      },
+      {
+        "raiz_id": "UgxOMtzF0UYhvr6tJut4AaABAg",
+        "autor_raiz": "@gabrsccp30",
+        "respostas": 6,
+        "texto_raiz": "Análise muito honesta! Tava pensando em me desinscrever do canal, mas depois dessa vou ficar. Vou votar no Renan, mas gosto de ver gente fazendo crítica que faz"
+      },
+      {
+        "raiz_id": "UgxjTfQce4ggQG54IL94AaABAg",
+        "autor_raiz": "@Manuel_Peralta",
+        "respostas": 3,
+        "texto_raiz": "Renatão ja falou no Vilela quem é o falic man e o Emanuel!"
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@acaohorizontal",
+        "respostas": 24
+      },
+      {
+        "autor": "@neverbeingmysewf",
+        "respostas": 5
+      },
+      {
+        "autor": "@FelipeSP2026",
+        "respostas": 5
+      },
+      {
+        "autor": "@themountainking6314",
+        "respostas": 4
+      },
+      {
+        "autor": "@VitorRs4-ft8wy",
+        "respostas": 3
+      },
+      {
+        "autor": "@SafariPlanetario",
+        "respostas": 3
+      },
+      {
+        "autor": "@Peter65000-t",
+        "respostas": 2
+      },
+      {
+        "autor": "@hyraxz1",
+        "respostas": 2
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@tomribeiro7519",
+        "comentarios": 3
+      },
+      {
+        "autor": "@acaohorizontal",
+        "comentarios": 2
+      },
+      {
+        "autor": "@vitorsouza8832",
+        "comentarios": 2
+      },
+      {
+        "autor": "@mateuslessa7179",
+        "comentarios": 2
+      },
+      {
+        "autor": "@marcaopenas7329",
+        "comentarios": 2
+      },
+      {
+        "autor": "@kuroro_z",
+        "comentarios": 2
+      },
+      {
+        "autor": "@esquizolandiaaa",
+        "comentarios": 2
+      },
+      {
+        "autor": "@jgw99",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 144,
+      "escarnio": 58,
+      "tecnico": 9,
+      "indignacao": 7,
+      "elogio": 6
+    },
+    "percentual": {
+      "neutro": 64.3,
+      "escarnio": 25.9,
+      "tecnico": 4.0,
+      "indignacao": 3.1,
+      "elogio": 2.7
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 65,
+      "likes_acumulados": 313
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 27,
+      "likes_acumulados": 71
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 11,
+      "likes_acumulados": 51
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 6,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 3,
+      "likes_acumulados": 9
+    },
+    {
+      "ator": "STF",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 3,
+    "comentarios_distintos": 3,
+    "faixas_decimais": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "04:14",
+        "segundos": 254,
+        "autor": "@lucasneres119",
+        "likes": 1,
+        "texto": "4:14 engeek é cadelinha do mbl ja percebi a tempos, o canal dele é ate legal mas esse bissexualismo é tenso"
+      },
+      {
+        "minuto": "10:28",
+        "segundos": 628,
+        "autor": "@vitorsouza8832",
+        "likes": 1,
+        "texto": "10:28  cuidado  se não vai vir a fanbase dele  para te apedrejar  sem saber como funcionam  a  situação ."
+      },
+      {
+        "minuto": "21:53",
+        "segundos": 1313,
+        "autor": "@perrykkjj",
+        "likes": 0,
+        "texto": "21:53  é exatamente isso. \n\nNessa briga, eu vejo o Nando Moura com argumentos mais sólidos, até pq ele basicamente usa frases de gente do MBL pra embasar suas teses, mas a questão não é essa.\n\nNo momento em que um PARTID"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.95,
+    "h_char_mediana": 4.07,
+    "abaixo_limiar_sintetico": 6,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "Ugx4RqSim4v-avy7Ofl4AaABAg",
+        "author": "@vorcarochad",
+        "author_id": "UC6oxXTCf_tD8FWB6cBdedoQ",
+        "text": "Mbl falando o video todo da glenda e um rodapé falando do nando moura e uma coisa que nem envolve ele diretamente kkkkkkk",
+        "likes": 77,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyq-0aDYj3DwCFujCd4AaABAg",
+        "author": "@voji_0",
+        "author_id": "UC3ebQU18f9hybQoGkEExuzA",
+        "text": "briga na serie C da politica",
+        "likes": 64,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzQP0CXQNYQqmVw9c14AaABAg",
+        "author": "@JonhKennedybr",
+        "author_id": "UC8T705GQrC4i58xeK2y8oqg",
+        "text": "Se o MBL tá de um lado eu automáticamente tô do outro",
+        "likes": 58,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwPI0vD4uUCcXVnR4R4AaABAg",
+        "author": "@tomribeiro7519",
+        "author_id": "UCYcnn62NkboMYXs1KyFZ5gw",
+        "text": "Uma hora o MBL apanhava, outra hora o Nando batia! Kkkkkkkkk",
+        "likes": 40,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxasr__Z9JqmZGPKX94AaABAg",
+        "author": "@kuroro_z",
+        "author_id": "UCaTjm-TwWihRSECG91XsUPQ",
+        "text": "Mbl cansa até de falar, ngm tanka o movimento bora Lula",
+        "likes": 40,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwY5GLi0XqtMDvKVgp4AaABAg",
+        "author": "@eriksouza9912",
+        "author_id": "UCQZeCVJk9KF32A2B_uEONCA",
+        "text": "Esse tal de The Phallic Man deve ser quem lava o dinheiro pro MBL... 🤫",
+        "likes": 29,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwRxg4A_zvSazP-T8Z4AaABAg.Ab63a2OcT97Ab64F9pmtQd",
+        "author": "@acaohorizontal",
+        "author_id": "UC4z5OsOcltedh3iZKYJ2UcA",
+        "text": "Cara, a única coisa q importa de vdd é que o advogado do mbl fez um documento falando que o phallic man é o herdeiro de um bilionário, esse cara é neonazi e apoia o mbl, o renan santos e o braço direito dele foram para os eua e supostamente se encontraram com esse phallic man, enquanto diziam que não sabiam quem ele era. E esse cara n é só um seguidor do renan santos, e sim um patrocinador do partido. N adianta nem perder tempo com o resto pq é muita informação partida e espalhada. E NINGUÉM DO MBL ta respondendo quem é o emanuel/phallicman pq eles sabem q n podem mexer com um patrocinador bilionário.",
+        "likes": 17,
+        "timestamp": 1790294400,
+        "parent_id": "UgwRxg4A_zvSazP-T8Z4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyiJ4CS9xENX3kn5xd4AaABAg",
+        "author": "@pettersondiniz6734",
+        "author_id": "UCar16E9frt0D2x4jSuQG9Bw",
+        "text": "Mano, acabei de ver no instagram, o brief chegou pra galera. Todos comentando em massa a mesma coisa: \"Estão falando que o Renan está junto com esse cara, mas na verdade ele mesmo quem denunciou ele. O Renan é o denunciante do perfil.\" kkkkkkkk",
+        "likes": 12,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxLbJIGkEW64bCnfnJ4AaABAg",
+        "author": "@danielferss",
+        "author_id": "UCSfs4fth4t_sDHBr-SW0Bgw",
+        "text": "agora posso almoçar tranquilo ouvindo minhas fofocas políticas",
+        "likes": 12,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw1IIxoPJbPts07fEh4AaABAg",
+        "author": "@OLeafaR1337",
+        "author_id": "UCMVyAGCtCGoILsZ2KysbWjw",
+        "text": "Com certeza um exposed do M13L",
+        "likes": 12,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx4RqSim4v-avy7Ofl4AaABAg.Ab67wjGTfGSAb6FUudTHQR",
+        "author": "@krampos3720",
+        "author_id": "UCOFJqMoaxwr1OhWB8UZYmsQ",
+        "text": "Literalmente envolve ele, o mesmo cara que o Nando levou pro podcast era o cara que estava conversando com a Espectro, que disse que nao poderia ser encontrado pq morava em uma favela então estava livre para caluniar, que negociou cargo de assessor e o cara que tem acesso aos e-mail do Nando moura, Nando Moura sabia de tudo, sabia das falsas acusações e que as noticias estavam sendo forjadas e mesmo assim preferiu difamar doque ser a favor da verdade",
+        "likes": 10,
+        "timestamp": 1790294400,
+        "parent_id": "Ugx4RqSim4v-avy7Ofl4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxOMtzF0UYhvr6tJut4AaABAg",
+        "author": "@gabrsccp30",
+        "author_id": "UC65Oq1zw0pRV98bpa9yGw3w",
+        "text": "Análise muito honesta! Tava pensando em me desinscrever do canal, mas depois dessa vou ficar. Vou votar no Renan, mas gosto de ver gente fazendo crítica que faz sentido e com honestidade. É importante pra não ficar alienado e achando que quem vc apoia é perfeito e nunca erra em nada",
+        "likes": 10,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx4RqSim4v-avy7Ofl4AaABAg.Ab67wjGTfGSAb68BvZZZw-",
+        "author": "@acaohorizontal",
+        "author_id": "UC4z5OsOcltedh3iZKYJ2UcA",
+        "text": "Pse kkkk achei mt fraco",
+        "likes": 9,
+        "timestamp": 1790294400,
+        "parent_id": "Ugx4RqSim4v-avy7Ofl4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwZO4FZmEMg2Wih5Kd4AaABAg",
+        "author": "@Palestra.Italia",
+        "author_id": "UCGPwQKpe_SzO_066Oa2M-Xg",
+        "text": "Eu só vi o Nando se humilhando de 4 na mesa , alucinando totalmente",
+        "likes": 8,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzN2yLGUNsbip-WIGd4AaABAg",
+        "author": "@acaohorizontal",
+        "author_id": "UC4z5OsOcltedh3iZKYJ2UcA",
+        "text": "Informação importante... A pessoa que todos nós sabemos que é o phallic man tinha um pequeno canal no youtube com um documentário narrato por ele em alemão, o nome do canal era o nome real dele. Ele apagou o vídeo e eu comentei no vídeo dele sobre o nassim taleb que o vídeo dele já havia sido salvo e ele deletou o canal. Se ele não é o phallic man pq ele deletaria tudo, pq o linked in dele seria desativado? A VOZ dele no vídeo do nando moura é a mesma voz do phallic man (inclusive com os trejeitos). Gente, eu sei que não da pra falar no vídeo, mas sejam honestos. Eles sabem quem é o emanuel, eles sabem que é o phallic man e eles não se importam (mesmo q o mbl n seja nazi) pq eles querem grana, eles querem poder e não importa de onde essa grana venha. O fundão eleitoral deixou isso bem claro. Um dia o monstro vai engolir vocês e vocês dirão \"não fomos avisados\" e eu direi, como já falei antes do bolsonaro: Eu avisei! Estudem bitcoin, salvem-se e tentem salvar apenas sua família.\nTodos os partidos desse país fariam a mesma coisa, pq eles já fazem. Comunistas, socialistas, nacional socialistas, fascistas ou como vcs queiram chamar... todos querem estar no poder e usar o seu tempo de vida para financiar o projeto deles.",
+        "likes": 8,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx4RqSim4v-avy7Ofl4AaABAg.Ab67wjGTfGSAb6KBEGapnW",
+        "author": "@DihdLima",
+        "author_id": "UCQc9eTx4P-ws_SLAdSKeR4Q",
+        "text": " @krampos3720 e cadê os prints, áudios e documentos que provam claramente que o Nando planejou com eles o assassinato do Renan santos? Suposto fato esse que o Arthur é o Mamato ressaltaram várias vezes no video.",
+        "likes": 8,
+        "timestamp": 1790294400,
+        "parent_id": "Ugx4RqSim4v-avy7Ofl4AaABAg.Ab67wjGTfGSAb6FUudTHQR",
+        "is_reply": true
+      },
+      {
+        "id": "UgwRxg4A_zvSazP-T8Z4AaABAg",
+        "author": "@Jason_Ross",
+        "author_id": "UCQcSE7GJ4GmeDXzlpv09Hxg",
+        "text": "Alguém tem um resumão dessa bomba?",
+        "likes": 8,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwEJyreZxGwAHbqGvN4AaABAg",
+        "author": "@nathancarneiro6895",
+        "author_id": "UCg6KVdw8Wf6ySX-fSBhZWPg",
+        "text": "Esse vídeo merece uma cachaça Ypioca pra comemorar, uma das mais antigas do Brasil com 180 anos de história.",
+        "likes": 7,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz6J6vA6qbt82IiXvh4AaABAg",
+        "author": "@Wuedt20",
+        "author_id": "UCaW_9C-0FJ7fCVmjGFU5I8Q",
+        "text": "viewer de longa data aqui, teu semblante ta bem pra baixo, cuidado com o consumo de politica alisson tmj",
+        "likes": 7,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwcuuTMHaL01Dan5Ol4AaABAg",
+        "author": "@esquizolandiaaa",
+        "author_id": "UCmRJN7T7D8n2bGSCg6Mv5kA",
+        "text": "Você é um idiota, cara! Com toda certeza o Nando moura vai cair depois dessa. Certeza que ele deve estar muito nervoso. Renan Santos é o mais preparado para 2026",
+        "likes": 7,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxv3NESFHARhrjKsMF4AaABAg",
+        "author": "@militvmseparatistpavlistarvm",
+        "author_id": "UCrEBwhtuMk0NqUExdM3LVpg",
+        "text": "É isso aí man, sempre contra os políticos, ainda mais no caso do mblixo que vive fazendo merda!!!",
+        "likes": 6,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwY5GLi0XqtMDvKVgp4AaABAg.Ab6IO3T4Z9bAb6K-wF4QWJ",
+        "author": "@acaohorizontal",
+        "author_id": "UC4z5OsOcltedh3iZKYJ2UcA",
+        "text": "tem q ver com os caba",
+        "likes": 6,
+        "timestamp": 1790294400,
+        "parent_id": "UgwY5GLi0XqtMDvKVgp4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx4aXsQhroZPPw8Hsh4AaABAg",
+        "author": "@Rondinelly",
+        "author_id": "UCrVBiY4CJs5TJYPk58EX2Fw",
+        "text": "É.... realidade não é o forte do MBL...",
+        "likes": 6,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzn44e2uSpJ8QpsXDB4AaABAg",
+        "author": "@almanacgrauer",
+        "author_id": "UCLJE_2QdpB1adU_2VIWeJhw",
+        "text": "Pera ae paizao, que thumb satanica eh essa??! kkkkkkkkkkk",
+        "likes": 6,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx2fEWUiAeOuK2_sS54AaABAg.Ab63Ve9ViXmAb63wyVZuh5",
+        "author": "@acaohorizontal",
+        "author_id": "UC4z5OsOcltedh3iZKYJ2UcA",
+        "text": "ent pq estão respondendo o cara? ngm liga ou vc queria q ngm ligasse?",
+        "likes": 6,
+        "timestamp": 1790294400,
+        "parent_id": "Ugx2fEWUiAeOuK2_sS54AaABAg",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgxQzSgGqh1TFUN0mzN4AaABAg",
+        "author": "@vitorsouza8832",
+        "author_id": "UC0aUC5HU2jpXHtdSjBdKAVw",
+        "text": "10:28  cuidado  se não vai vir a fanbase dele  para te apedrejar  sem saber como funcionam  a  situação .",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx8i82_CsHyazvq1094AaABAg",
+        "author": "@lucasneres119",
+        "author_id": "UCtVNaKDAiwoTJ_HGvvxsyrg",
+        "text": "4:14 engeek é cadelinha do mbl ja percebi a tempos, o canal dele é ate legal mas esse bissexualismo é tenso",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyeRDStngZmUsZGyw54AaABAg",
+        "author": "@perrykkjj",
+        "author_id": "UCGMz06JzMISnjs5rJxLjLxg",
+        "text": "21:53  é exatamente isso. \n\nNessa briga, eu vejo o Nando Moura com argumentos mais sólidos, até pq ele basicamente usa frases de gente do MBL pra embasar suas teses, mas a questão não é essa.\n\nNo momento em que um PARTIDO, com toda uma estrutura, militância engajada em redes sociais, lideranças que já possuem cargos públicos de relevância nacional, sentem necessidade de deixar campanhas eleitorais de lado pra responder um ÚNICO cara ( tem relevância sim eu sei ), o NM já conseguiu o que queria. Ele já plantou a semente da discórdia em vários simpatizantes, basta ver os comentários do último vídeo do Renato Battista, exigindo uma resposta sobre quem é o tal do Emanuel. Por ser seguidor do Nando Moura, sei que ele não está fazendo tudo isso por ser altruísta, e sim por ego. Mas, mesmo nesse contexto, ele possui ótima base argumentativa, pois, repetindo, são falas dos próprios membros do MBL.\n\nConfesso que, a essa altura do campeonato, faltando poucos dias pra eleição e com o notório estrago que o NM fez na campanha do MBL, eu vou assistir os podcasts e vídeos dessa briga apenas por resenha. Discutir com ambos os lados é loucura, ninguém vai mudar de opinião a essa altura kkkkk\n\nÓtimo video, ganhou um inscrito.",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgyKUrlARorgqgiaoVB4AaABAg",
+        "author": "@jgw99",
+        "author_id": "UCwxfcLET1as9x9eq-DMKsCA",
+        "text": "Flávio ganha Lula será preso ! Renan não chega nem em 20% 😅",
+        "likes": 0,
+        "timestamp": 1790384400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgykEDlcOiU5Bw8t1eN4AaABAg",
+        "author": "@wellingtonsouza7516",
+        "author_id": "UCkVTC0xzsL90NxFo-R2TeeA",
+        "text": "Até as crianças estão abandonando o barco dos moleques",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzt_o-h-Gqc2UYTavF4AaABAg",
+        "author": "@senhorterrivel6326",
+        "author_id": "UCzr43TI8ngy0-TBHISxRtOw",
+        "text": "Muito bom ver gente mau caráter sendo humilhada",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzSFT5LxK6Mt-wPRBh4AaABAg",
+        "author": "@lucasssss135",
+        "author_id": "UCze_7CSK57UaBEzAhNGkn8g",
+        "text": "Faz um vídeo sobre o Renan Santos fazendo o mesmo discurso do PT falando pra \"cancelar candidatura do Flávio/eleição\" alegando interveniência dos EUA. Ancapsu fez um vídeo disso também, o título é \"Lula peticiona ação do golpe e direciona para Dino questão sobre interferência americana\". \n\n\nTão alegando que tem cidadão americano apostando na vitória do Flávio no Polymarket e impulsionado vídeo em rede social nos EUA, que isso seria \"interferência\".",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzJHiOax4rOqKqfusV4AaABAg",
+        "author": "@lucasferreiradefreitas8940",
+        "author_id": "UCQu1r4H5wN3c4ze5MKtVMEw",
+        "text": "Então, eu não defendo ninguem aqui. Mas do tamanho que o Nando é, falando todas essas coisas na internet e o MBL não respondesse nada, não concorda que todo mundo estaria querendo uma resposta do MBL? \nAi se eles ficam calados, então é verdade. Se respondem, é um grupo político contra uma pessoa. Ai ser político só se ferra, mesmo se estiverem certos.",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzJHiOax4rOqKqfusV4AaABAg.Ab8dOr1yO3-Ab8nhZuMtOC",
+        "author": "@acaohorizontal",
+        "author_id": "UC4z5OsOcltedh3iZKYJ2UcA",
+        "text": "É só responder quem é o emanuel kkk",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "UgzJHiOax4rOqKqfusV4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwDJLnErXPtVpY_lUl4AaABAg",
+        "author": "@victoro6829",
+        "author_id": "UCwVp-27aL38TyVsVbuvH0dQ",
+        "text": "Não sei onde o MBL apanhou tanto, eu ainda vou votar no partido missão. 🤷‍♂️",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwDJLnErXPtVpY_lUl4AaABAg.Ab8b5tK1E9fAbCNvor1EZX",
+        "author": "@neverbeingmysewf",
+        "author_id": "UCcx4bsvHEk2zNMsrqC9vmKw",
+        "text": "idiota é assim mesmo",
+        "likes": 0,
+        "timestamp": 1790388000,
+        "parent_id": "UgwDJLnErXPtVpY_lUl4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw9CJf4DTzuaHFkmsZ4AaABAg",
+        "author": "@marte_noumenon",
+        "author_id": "UChVDUyrfriDo4bmsdJiYbgw",
+        "text": "cabra não tinha aquele vídeo/vod seu conversando com um anarquista clássico? acho que era Binho o nome do outro cabra, to procurando mas não acho",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw9CJf4DTzuaHFkmsZ4AaABAg.Ab8WDDwI6EcAbDUu8Jp9Vc",
+        "author": "@acaohorizontal",
+        "author_id": "UC4z5OsOcltedh3iZKYJ2UcA",
+        "text": "foi removido por algum motivo, tb n acho mais",
+        "likes": 0,
+        "timestamp": 1790427600,
+        "parent_id": "Ugw9CJf4DTzuaHFkmsZ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzhR3M5k_vau0zdc-54AaABAg",
+        "author": "@Azrael_Modenese",
+        "author_id": "UCnVQzoghei9f0vSD1WUs5Ww",
+        "text": "Nando Moura moggou os betas do movimento bora lula",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwWRDelbrqjPK9YXid4AaABAg",
+        "author": "@Garra_Black",
+        "author_id": "UCRxQQg3Ns-sFCcsb3YdHVgg",
+        "text": "Não importa o lado, mas isso tudo é deprimente, bando de egocêntricos e narcisistas.",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgzQP0CXQNYQqmVw9c14AaABAg.Ab63AQxzR_MAb64D1V-S2H",
+        "author": "@kuroro_z",
+        "author_id": "UCaTjm-TwWihRSECG91XsUPQ",
+        "text": "Nah nah, é bom ver os bonobos brigarem",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "UgzQP0CXQNYQqmVw9c14AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzQP0CXQNYQqmVw9c14AaABAg.Ab63AQxzR_MAb69JCRSRM-",
+        "author": "@Diego-uw5zw",
+        "author_id": "UCFG-tU1uJK7bqsb2xbnbg-A",
+        "text": "mesmo se for do lula ? kkkk eu nem gosto desses caras ai, to toecendo pela briga... nando moura, mbl, flavio racahdinha, lula ladrão, essa glenda ai feminzai.. n se salva nenhum tamaluco... so pelo entretenimento mesmo",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "UgzQP0CXQNYQqmVw9c14AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzQP0CXQNYQqmVw9c14AaABAg.Ab63AQxzR_MAb69wpAodtr",
+        "author": "@deraldinamiliuma9427",
+        "author_id": "UClPKH2n8vmZt4ahB0F0AkAQ",
+        "text": "eu também...",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "UgzQP0CXQNYQqmVw9c14AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzQP0CXQNYQqmVw9c14AaABAg.Ab63AQxzR_MAb6CLgxdfOg",
+        "author": "@Pedal40",
+        "author_id": "UCpR-t9qJB-MwLeT13l7w5Cw",
+        "text": "Eu estou torcendo pra BRIGA kkkk",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "UgzQP0CXQNYQqmVw9c14AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzQP0CXQNYQqmVw9c14AaABAg.Ab63AQxzR_MAb6Lze7Ny8M",
+        "author": "@DoctorSex69-e9x",
+        "author_id": "UCfmyRY37tUOjRv8-DE58jCg",
+        "text": " @victorpagotto  \"nao fale mal do meu chico linguiça\" 😭😭😭",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "UgzQP0CXQNYQqmVw9c14AaABAg.Ab63AQxzR_MAb6Acjk720v",
+        "is_reply": true
+      },
+      {
+        "id": "UgyNol7XRIKxWVMrj814AaABAg",
+        "author": "@esquizolandiaaa",
+        "author_id": "UCmRJN7T7D8n2bGSCg6Mv5kA",
+        "text": "Você é um idiota, cara! Com toda certeza o MBL vai cair depois dessa. Certeza que eles devem estar muito nervosos. Renan Santos é o mais lixo para 2026",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwcuuTMHaL01Dan5Ol4AaABAg.Ab634dkqclmAb68UxxgRQZ",
+        "author": "@moisessouza9200",
+        "author_id": "UC6ZcCW1iQjKzai41iah7E5w",
+        "text": "​ @acaohorizontal mas n ironicamente deve ter uma intersecção entre o Nick Land e alguns pensadores do MBL. Na verdade, tenho quase certeza que ouvi o Nando ou alguém citar rapidamente o nome dele.\n\nSe alguém souber, pode comentar a respeito",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "UgwcuuTMHaL01Dan5Ol4AaABAg.Ab634dkqclmAb64MufIUi_",
+        "is_reply": true
+      },
+      {
+        "id": "UgwcuuTMHaL01Dan5Ol4AaABAg.Ab634dkqclmAb6Aoc4V3yV",
+        "author": "@victorpagotto",
+        "author_id": "UC0rP4fkCypWHtgonKX3hbgA",
+        "text": " @daniloalves4918  Por que é pior?",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "UgwcuuTMHaL01Dan5Ol4AaABAg.Ab634dkqclmAb68E87g_cV",
+        "is_reply": true
+      },
+      {
+        "id": "UgwcuuTMHaL01Dan5Ol4AaABAg.Ab634dkqclmAb6Ekqj-1Hv",
+        "author": "@Jamalzynho",
+        "author_id": "UCQCn07DWTRhZSMgI1eVmehw",
+        "text": "Fragmentado purinho 😂",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "UgwcuuTMHaL01Dan5Ol4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwcuuTMHaL01Dan5Ol4AaABAg.Ab634dkqclmAb6GVe6VRx4",
+        "author": "@FelipeSP2026",
+        "author_id": "UC8Vi0VhmPPz4v8zRsLgSdTQ",
+        "text": "Calma felinaaaaaaaa. Fica triste nao. Renanzinho serie C da politica nao passa de margem de erro",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "UgwcuuTMHaL01Dan5Ol4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxLbJIGkEW64bCnfnJ4AaABAg.Ab62BkPK888Ab6XRdCxph6",
+        "author": "@SafariPlanetario",
+        "author_id": "UC3Pl1CwkDCIUOLbRrZqLXtg",
+        "text": "pior lugar pra ver, só vai ter 1 lado o lado do esquisito",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "UgxLbJIGkEW64bCnfnJ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwWNce4-hrd40H4iHl4AaABAg",
+        "author": "@Rafael-AM87",
+        "author_id": "UCVgGKDaPgwCLEo2mdxE3mzA",
+        "text": "Nando moura é vil, é perverso. Ele dá rasteira se necessário. Não é a toa que ele está só. \nNessa novela eram os personagens: Nando Moura, Kim, MBL, Brigadeiro, Andre Guedes e Danilo. Ninguém, repito, ninguém ficou do lado dele. Porque ficou mais q evidente que o motivo de sua ação era único e simplesmente para proveito próprio. Andre Guedes tem o canal dele como uma fonte de renda e Nando fez campanha de desinscrição. Sem dó. Sabe o que ele tá fazendo coma Glenda? ele tá tratando a menina nos podcasts como uma (literalmente) uma fud1d4 e falando q não tem nada a ver com o que ela falou.\n\nPRESTEM ATENÇÃO:\nEstamos em um país que tem STF corrompido, Parlamento tomado pelo Centrão, 2 últimos presidentes foram os piores da história, estamos em eleição com líderes de pesquisa q não participam de debates, um banqueiro comprou as lideranças dos 3 poderes. \nE a maior ameaça vem de de um grupo onde as piores críticas são morais? Pq legais não temos nada.\nDetalhe: seus delatores e maiores inimigos são duas pessoas de personalidade totalmente desequilibrada e fragilizada,  que não sabem lidar com a negação. Curioso, não?",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgwWNce4-hrd40H4iHl4AaABAg",
+        "author": "@Rafael-AM87",
+        "author_id": "UCVgGKDaPgwCLEo2mdxE3mzA",
+        "text": "Nando moura é vil, é perverso. Ele dá rasteira se necessário. Não é a toa que ele está só. \nNessa novela eram os personagens: Nando Moura, Kim, MBL, Brigadeiro, Andre Guedes e Danilo. Ninguém, repito, ninguém ficou do lado dele. Porque ficou mais q evidente que o motivo de sua ação era único e simplesmente para proveito próprio. Andre Guedes tem o canal dele como uma fonte de renda e Nando fez campanha de desinscrição. Sem dó. Sabe o que ele tá fazendo coma Glenda? ele tá tratando a menina nos podcasts como uma (literalmente) uma fud1d4 e falando q não tem nada a ver com o que ela falou.\n\nPRESTEM ATENÇÃO:\nEstamos em um país que tem STF corrompido, Parlamento tomado pelo Centrão, 2 últimos presidentes foram os piores da história, estamos em eleição com líderes de pesquisa q não participam de debates, um banqueiro comprou as lideranças dos 3 poderes. \nE a maior ameaça vem de de um grupo onde as piores críticas são morais? Pq legais não temos nada.\nDetalhe: seus delatores e maiores inimigos são duas pessoas de personalidade totalmente desequilibrada e fragilizada,  que não sabem lidar com a negação. Curioso, não?",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxyJEM40Sb3uvpFSMd4AaABAg",
+        "author": "@Salve.suaAlma",
+        "author_id": "UCOygVF1Es8XeHVqjz0BeUxg",
+        "text": "eu acho que vcs que forum humiliado . o cara provou tudo ... o carra é o terror dos baba ovo de poitico",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@user-dh9rg3ml1w",
+        "likes": 1,
+        "h_char": 0.0,
+        "chars": 6,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂😂😂"
+      },
+      {
+        "autor": "@acaohorizontal",
+        "likes": 5,
+        "h_char": 1.0,
+        "chars": 8,
+        "emoji_puro": false,
+        "texto": "hahahaha"
+      },
+      {
+        "autor": "@cangikawow",
+        "likes": 0,
+        "h_char": 1.25,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "aimmmm"
+      },
+      {
+        "autor": "@acaohorizontal",
+        "likes": 0,
+        "h_char": 1.41,
+        "chars": 8,
+        "emoji_puro": false,
+        "texto": "Kakakaka"
+      },
+      {
+        "autor": "@acaohorizontal",
+        "likes": 1,
+        "h_char": 1.92,
+        "chars": 8,
+        "emoji_puro": false,
+        "texto": "Calma ✋️"
+      },
+      {
+        "autor": "@matheuslorrenzzetti3118",
+        "likes": 1,
+        "h_char": 2.12,
+        "chars": 22,
+        "emoji_puro": false,
+        "texto": "realmente kkkkkkkkkkkk"
+      },
+      {
+        "autor": "@DarkTenebroso",
+        "likes": 1,
+        "h_char": 2.41,
+        "chars": 103,
+        "emoji_puro": false,
+        "texto": "o cara sozinho f0d3eu  com esse partidinho kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@Gotinha123",
+        "likes": 0,
+        "h_char": 2.81,
+        "chars": 8,
+        "emoji_puro": false,
+        "texto": "Link pfv"
+      },
+      {
+        "autor": "@flaviosouto1",
+        "likes": 0,
+        "h_char": 2.85,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "Mbl derreteu"
+      },
+      {
+        "autor": "@deraldinamiliuma9427",
+        "likes": 0,
+        "h_char": 2.85,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "eu também..."
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@acaohorizontal",
+        "likes": 3,
+        "h_char": 5.13,
+        "chars": 524,
+        "emoji_puro": false,
+        "texto": "⚠ATENÇÃO⚠\r\nCurso do Editor Fabuloso CUPOM 40%:  ALISSON https://pay.hotmart.com/E97929384I?offDiscount=Alisson\r\nQuem pensa enriquece 45% de desconto: https://link.amazon/B04qYBK3g\r\nMais esperto que o diabo: https://link.amazon/B0hXVoiZB\r\nChave pix: alissonnerespix@outlook.com\r\nDoações pelo livepix:  https://livepix.gg/agnykai\r\nComprando qualquer coisa na amazon desde que você entre por esse link de associado: https://amzn.to/4bQ5tU0\r\n📚Lista completa de Leitura para iniciantes no libertarianismo 》https://amzn.to/4qczxzm"
+      },
+      {
+        "autor": "@CartoonsEComicsStudio",
+        "likes": 2,
+        "h_char": 4.9,
+        "chars": 111,
+        "emoji_puro": false,
+        "texto": "O Problema é que as Conversas da Glenda são só Uma Fofoca de Ex, a do MBL é relação Com Um LITERAL NEO NAZISTA."
+      },
+      {
+        "autor": "@PELOPES-x2n",
+        "likes": 0,
+        "h_char": 4.83,
+        "chars": 163,
+        "emoji_puro": false,
+        "texto": "​ @filippesantos4125 estúpida? 975 mil visualizações da última vez que vi no flow, já deve ter passado dos 1M agora, funcionou viu kkkk e fingir que não é burrice!"
+      },
+      {
+        "autor": "@Shyguypreto",
+        "likes": 0,
+        "h_char": 4.73,
+        "chars": 257,
+        "emoji_puro": false,
+        "texto": "Não vou assistir porque provavelmente é militante! PORÉM NESSA o Nando venceu ! Aliás, a bomba do MBL tem um crime da espectro de assédio e um crime do professor ART 153 vazar vídeos. SÓ! NESSA O Nando venceu e você provavelmente está mentindo no seu vídeo."
+      },
+      {
+        "autor": "@hyraxz1",
+        "likes": 0,
+        "h_char": 4.66,
+        "chars": 312,
+        "emoji_puro": false,
+        "texto": "​​ @randomyoutubecommenter4 O número 14 faz parte do 14/88 \"Quatorze Palavras\" de um slogan racista, enquanto o 88 codifica a saudação \"Heil Hitler\".\n\nMas pelo que observei na análise do companheiro do vídeo. Caso você use isso contra o MBL eles vão atacar você e não a mensagem que você está levando sobre eles."
+      },
+      {
+        "autor": "@marcossantana4259",
+        "likes": 1,
+        "h_char": 4.65,
+        "chars": 143,
+        "emoji_puro": false,
+        "texto": "​ @scarhughes3789  kkkkkk mano, o MBL ter caras que fazem parte da equipe que são nazi, e não expulsar esse cara, ja é no mínimo conivência poh"
+      },
+      {
+        "autor": "@casaeinterior6776",
+        "likes": 2,
+        "h_char": 4.64,
+        "chars": 239,
+        "emoji_puro": false,
+        "texto": "Quem acredita em Nando Moura hoje em dia tem que desligar o cérebro kkkk!!!!\nQuerer meter um \"ele é nazista\" em pleno 2026 é de fuder em. \nEles ja dizeram quem é EMANUEL, é tão irrelevante que ninguem liga, só os gado de  batalha mesmo kkk"
+      },
+      {
+        "autor": "@erikapretel8568",
+        "likes": 1,
+        "h_char": 4.56,
+        "chars": 120,
+        "emoji_puro": false,
+        "texto": " @DihdLima já está tudo com a polícia, bora aguardar as investigações? Ou vc acha que eles colocaram TUDO naquele vídeo?"
+      },
+      {
+        "autor": "@Rafael-AM87",
+        "likes": 1,
+        "h_char": 4.56,
+        "chars": 1127,
+        "emoji_puro": false,
+        "texto": "Nando moura é vil, é perverso. Ele dá rasteira se necessário. Não é a toa que ele está só. \nNessa novela eram os personagens: Nando Moura, Kim, MBL, Brigadeiro, Andre Guedes e Danilo. Ninguém, repito, ninguém ficou do lado dele. Porque ficou mais q evidente que o motivo de sua ação era único e simplesmente para proveito próprio. Andre Guedes tem o canal dele como uma fonte de renda e Nando fez campanha de desinscrição. Sem dó. Sabe o que ele tá fazendo coma Glenda? ele tá tratando a menina nos podcasts como uma (literalmente) uma fud1d4 e falando q não tem nada a ver com o que ela falou.\n\nPRESTEM ATENÇÃO:\nEstamos em um país que tem STF corrompido, Parlamento tomado pelo Centrão, 2 últimos presidentes foram os piores da história, estamos em eleição com líderes de pesquisa q não participam de debates, um banqueiro comprou as lideranças dos 3 poderes. \nE a maior ameaça vem de de um grupo onde as piores críticas são morais? Pq legais não temos nada.\nDetalhe: seus delatores e maiores inimigos são duas pessoas de personalidade totalmente desequilibrada e fragilizada,  que não sabem lidar com a negação. Curioso, não?"
+      },
+      {
+        "autor": "@WackyRaces1.0",
+        "likes": 2,
+        "h_char": 4.54,
+        "chars": 165,
+        "emoji_puro": false,
+        "texto": "​​ @VitorRs4-ft8wy  Mas uma coisa é certa. Voto em qualquer um , menos no Renan. O Renan tem um projeto de ser aquilo que o Lula nunca foi. Um ditador , Narcisista ."
+      }
+    ]
+  }
+}

@@ -1,0 +1,807 @@
+{
+  "video_id": "_aBPb26GIoY",
+  "gerado_em": "2026-11-09 03:34:25 BRT",
+  "total_comentarios": 116,
+  "autores_unicos": 78,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 116,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@bazalto7014",
+        "comentarios": 9
+      },
+      {
+        "autor": "@weslleyboavida1589",
+        "comentarios": 6
+      },
+      {
+        "autor": "@damndevilnocap",
+        "comentarios": 6
+      },
+      {
+        "autor": "@caiohenrique4007",
+        "comentarios": 4
+      },
+      {
+        "autor": "@Leirbagtsu",
+        "comentarios": 4
+      },
+      {
+        "autor": "@brianflausinos",
+        "comentarios": 3
+      },
+      {
+        "autor": "@nightmare-vz1sz",
+        "comentarios": 3
+      },
+      {
+        "autor": "@josevitor2919",
+        "comentarios": 2
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 71,
+      "escarnio": 20,
+      "indignacao": 12,
+      "elogio": 8,
+      "tecnico": 5
+    },
+    "percentual": {
+      "neutro": 61.2,
+      "escarnio": 17.2,
+      "indignacao": 10.3,
+      "elogio": 6.9,
+      "tecnico": 4.3
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 28,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 27,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 5,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 3,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "TSE",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 2,
+    "comentarios_distintos": 2,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "06:01",
+        "segundos": 361,
+        "autor": "@Leirbagtsu",
+        "likes": 0,
+        "texto": "6:01 O Igor está assumindo que Podpáhzou total e não faz mais nem questão de se atualizar sobre os convidados que vão no programa dele. Ou ele tá mentindo."
+      },
+      {
+        "minuto": "15:29",
+        "segundos": 929,
+        "autor": "@EduOliveyra1993",
+        "likes": 0,
+        "texto": "15:29 Aí mostra pra esse cara que o Nando consegue acesso até a coisas que estão em segredo de justiça pra atacar o MBL mesmo com causa ganha, e esse merda deve falar: \"maix é difetentiii, elii naum é pulitico\" eu nem co"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 4.071,
+    "h_char_mediana": 4.165,
+    "abaixo_limiar_sintetico": 0,
+    "reacao_afetiva_sem_conteudo": 0
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgzmNyYECkyLG-saAfV4AaABAg",
+        "author": "@TROLLprofissional",
+        "author_id": "UCQKsRHe2MuH7KfgAPpcm9NQ",
+        "text": "RENAN passa pano pra nazista e pronto tá provado , OTÁRIO",
+        "timestamp": 1790571600,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgzmhGqbVOYRKYfiZGF4AaABAg",
+        "author": "@TARS_0392",
+        "author_id": "UCb5S8DJis1KtIRZzpnLkzGQ",
+        "text": "O que o Petryste faz é um truque retórico MUITO canalha, mas também muito conhecido: a famosa falsa equivalência. Ele tenta fazer parecer que o caso do Renan e o caso de um Zé Ruela qualquer ser perseguido pelo PT por chamar o Lula de ladrão. Porque ele é ladrão. Ele é corrupto. Foi condenado em múltiplas instâncias por isso e chegou a puxar cadeia!\nNÃO!\nTenta você, Petry, chamar o Lula de estuprador no seu canal para você ver o que acontece. Tenta chamar o Lula de NAZISTA para você ver o que acontece. O Renan foi chamado dos dois por esse bosta do Nando Moura e está coberto de razão em ir para cima dele, simplesmente porque ELE NÃO É! Ele não é estuprador e nem nazista, caralho! NÃO É A MESMA COISA!",
+        "timestamp": 1790560800,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugyblx80JWfo8kVcVsp4AaABAg",
+        "author": "@pegetox1",
+        "author_id": "UCLn0mzS0W4G9MtH68dbdysQ",
+        "text": "Eu vi isso e fiquei enojado, eu se fosse o MBL nunca mais ia no 3 irmãos, Petry e no flow limitaria demais qualquer visita.",
+        "timestamp": 1790557200,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugw08wJ45VJ6VsceY2R4AaABAg",
+        "author": "@bielgameplaysbrasil3182",
+        "author_id": "UCi_zC7c_YKt25rtcYTPL0Eg",
+        "text": "Q poha é essa mano esses CR falou merda d mais",
+        "timestamp": 1790557200,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgxRDOc6Jh1lKW-IGhZ4AaABAg",
+        "author": "@AAAAAAAAAAAAA9886",
+        "author_id": "UCp2tqicnZg8x4bV4n4C6Qsg",
+        "text": "Hypem o video.",
+        "timestamp": 1790553600,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "UgwNW8U_rqMm7Vun4j94AaABAg",
+        "author": "@caiohenrique4007",
+        "author_id": "UCU60TfHu-vgvJFSOt4xgmdg",
+        "text": "Uma amizade dessa é pior que muito inimigo.",
+        "timestamp": 1790553600,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgwZGwF_hJ43Nr-rGZF4AaABAg",
+        "author": "@recipientevaziodiego",
+        "author_id": "UCKwY7boPvDYmApP4haURFSw",
+        "text": "Mau caráter é quem acha aceitável defender quem está ligado a neonazistas que abertamente são neonazistas",
+        "timestamp": 1790550000,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugx2hGBZ8OyuHnf05Fp4AaABAg",
+        "author": "@denisd5480",
+        "author_id": "UCMOnyERxT40xsDCyY2WGiyQ",
+        "text": "E se essa perseguição do Nando fosse com eles? O Igor é um verdadeiro fdp por ele passou por algo parecido com o Monark e veio chorar que quase perdeu  canal . Acho que o pessoal do Missão pega leve de mais com esses ratos , por mim se esta pra ticando crimes em podcast , é pra denunciar sim e fds esses bostas ( que não são burros não ! ) são sim , maus carater.",
+        "timestamp": 1790542800,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugz1eZLm8d4ejh79JMB4AaABAg",
+        "author": "@dr.adernil",
+        "author_id": "UCHNUlXYXX0CpqgZkNiBh9oA",
+        "text": "O Petryste fala que é para ignorar, mas uma PIADA do Impera ele chorou por 1 mês, foi falar com todos os amiguinhos em comum. Imagina se fosse em cima dele imputando Bigodismo e Estudo por 1 ano seguido, com uma base de imbecis de 3 milhões. O Pardo nem 500 mil seguidores tem, o \"humorista\" chorou por conta de uma piadinha.",
+        "timestamp": 1790539200,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugz-HQdgFtsyV8uwOzV4AaABAg",
+        "author": "@PeedroJesus",
+        "author_id": "UCwSc_xqQN6S295RXl4C9OMw",
+        "text": "Mandar uma mensagem para o monark ele nunca errou em relação ao igor.",
+        "timestamp": 1790539200,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugzn1_yXDFvEAbFeJqF4AaABAg",
+        "author": "@Alexx_MM",
+        "author_id": "UClMUgntIdzK88KxNcwcjYAg",
+        "text": "A mesa da Longhouse ai kkkkkkkkkkkk",
+        "timestamp": 1790539200,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "UgymAgMh0wMOZBd8II94AaABAg",
+        "author": "@josevitor2919",
+        "author_id": "UC6swFzK6LFCfXWfTK2fRtKA",
+        "text": "O Igor me decepcionou demais. Até a forma de ficar falando \"os caras\" e \"o cara\", fala os nomes porra. Passou do ponto da ignorância e opinião burra, é mal caratismo. Não pediram para defender o mbl e nem para não darem palco pro nando, só avisaram de possíveis consequências para preparar por coleguismo. Para no fim serem acusados dessa forma covarde. Sério mesmo, a reação do Renan foi perfeita.",
+        "timestamp": 1790539200,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgwzZ2J1t_r7NaQuUxF4AaABAg",
+        "author": "@anthonyrodrigues9629",
+        "author_id": "UCGoEREtm5HnzihumonNjuHg",
+        "text": "A desonestidade desses caras da raiva\n\nNando jogando sujo pra caralho e os caras tudo passando pano\n\nQue nojo desses vermes",
+        "timestamp": 1790535600,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgyXmiFMfPce3WDIAUF4AaABAg",
+        "author": "@almir8444",
+        "author_id": "UC6IMmElO9cH_2oSgXNpGOdg",
+        "text": "O problema do MBL é tratar essa gente com muita boa vontade. Teriam que ter simplesmente notificado os podcasts da intenção do Nando em utilizá-los como instrumento para cometimento de crimes. Caso, sabendo dessa intenção, permitissem fazer parte disso, era só acionar o TSE para responsabilizar tanto o Nando quanto quem forneceu instrumentos para a prática criminosa.",
+        "timestamp": 1790528400,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "UgxRGLVYbrMfKI8zFEN4AaABAg",
+        "author": "@Myway_88-x6x",
+        "author_id": "UCtE75_EGmrqiRi4w90cBgow",
+        "text": "Kkkk Igor sempre foi mau caráter.",
+        "timestamp": 1790528400,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugw53BaYPXb4WY-8JnR4AaABAg",
+        "author": "@collanieri",
+        "author_id": "UCuF5PoPNtVWRKXaCKFdWaUA",
+        "text": "4 sonso, ou se fazem de sonsos.. mas o petry é o que eu menos espero dai.. o 3k é uma boneca.. o gordão, um jumento.. só o renatinho salvaria. Mas calou-se.. consentiu..",
+        "timestamp": 1790528400,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugy56WPBwIpa3Rt2TjF4AaABAg",
+        "author": "@vladvale",
+        "author_id": "UCV9ojF92STZtJ7tDQIAxBnQ",
+        "text": "Ninguém do partido deve pisar na bosta desses podcasts mais...",
+        "timestamp": 1790524800,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "UgzAMWKtbn0JNk6kQxJ4AaABAg",
+        "author": "@hackermultex",
+        "author_id": "UCsHyo9Ll1VVVEK20etQOMRg",
+        "text": "Se for PT foda se pode se defender que lógica é essa Petry seu filho da Puta",
+        "timestamp": 1790524800,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgxyI8a2zz5QIflq5nR4AaABAg",
+        "author": "@eurodrigoribeiro",
+        "author_id": "UCX62yef8BuGq-nNdHh_8WMw",
+        "text": "Petry é tão desonesto quanto Nando",
+        "timestamp": 1790524800,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugw9CUY_L5933a4K1814AaABAg",
+        "author": "@Peppers8508",
+        "author_id": "UCBaKKIL4pHceAus4mXW1SFQ",
+        "text": "Petri é um idiota,\nO Rodrigão é um frouxo, na frente dos caras afinou igual uma moça.",
+        "timestamp": 1790521200,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "UgxaU2Y5D0WMxrE44Lt4AaABAg",
+        "author": "@canalcarioca7777",
+        "author_id": "UCFYWLsroOugj2Zlle2NbTeA",
+        "text": "Infelizmente na política o Jogo e sempre o mais sujo possível",
+        "timestamp": 1790521200,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugxcm7Iq9crcBzNfCp94AaABAg",
+        "author": "@weslleyboavida1589",
+        "author_id": "UCvvgYauy80dNQeVKTmNmfFA",
+        "text": "Falar que o Renan Santos foi acusado de estupro é crime desde quando ?",
+        "timestamp": 1790521200,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugxcm7Iq9crcBzNfCp94AaABAg.AbGGRf8_xqaAbGVd17QGS4",
+        "author": "@nickolasramon6778",
+        "author_id": "UCiyjcqluRldwyIvvPoOyXHw",
+        "text": "uma coisa é falar que é acusado outra coisa é chama-lo, não caia nessas falácias nandistas",
+        "timestamp": 1790528400,
+        "like_count": 0,
+        "parent": "Ugxcm7Iq9crcBzNfCp94AaABAg"
+      },
+      {
+        "id": "Ugxcm7Iq9crcBzNfCp94AaABAg.AbGGRf8_xqaAbGXr0g2jf_",
+        "author": "@weslleyboavida1589",
+        "author_id": "UCvvgYauy80dNQeVKTmNmfFA",
+        "text": "​ @nickolasramon6778 me mostra um vídeo ou postagem do Nando chamando Renan Santos de estuprador",
+        "timestamp": 1790528400,
+        "like_count": 0,
+        "parent": "Ugxcm7Iq9crcBzNfCp94AaABAg.AbGGRf8_xqaAbGVd17QGS4"
+      },
+      {
+        "id": "Ugxcm7Iq9crcBzNfCp94AaABAg.AbGGRf8_xqaAbHG_baNuxH",
+        "author": "@caiohenrique4007",
+        "author_id": "UCU60TfHu-vgvJFSOt4xgmdg",
+        "text": "Qual o intuito de falar que alguem foi acusado de estupro (sem falar que a denuncia falsa foi retirada e a mulher pediu desculpas) em um video que vc ta falando que essa pessoa comete varios outros crimes? Talvez seja deixar a duvida na audiencia de que talvez ele seja um estuprador?...",
+        "timestamp": 1790553600,
+        "like_count": 0,
+        "parent": "Ugxcm7Iq9crcBzNfCp94AaABAg"
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgxIyDcoJJ24_Th6xYp4AaABAg",
+        "author": "@Leirbagtsu",
+        "author_id": "UCv5KIjCh_wRjn72J7Q2jzMw",
+        "text": "6:01 O Igor está assumindo que Podpáhzou total e não faz mais nem questão de se atualizar sobre os convidados que vão no programa dele. Ou ele tá mentindo.",
+        "timestamp": 1790467200,
+        "like_count": 2,
+        "parent": "root"
+      },
+      {
+        "id": "UgyC6IdefNkdhUK8bsR4AaABAg",
+        "author": "@EduOliveyra1993",
+        "author_id": "UCR5LJgO2K_Kya0nnVxonlUQ",
+        "text": "15:29 Aí mostra pra esse cara que o Nando consegue acesso até a coisas que estão em segredo de justiça pra atacar o MBL mesmo com causa ganha, e esse merda deve falar: \"maix é difetentiii, elii naum é pulitico\" eu nem conhecia esse cara mas o cinismo dele irrita.",
+        "timestamp": 1790467200,
+        "like_count": 3,
+        "parent": "root"
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgzmNyYECkyLG-saAfV4AaABAg",
+        "author": "@TROLLprofissional",
+        "author_id": "UCQKsRHe2MuH7KfgAPpcm9NQ",
+        "text": "RENAN passa pano pra nazista e pronto tá provado , OTÁRIO",
+        "timestamp": 1790571600,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgzmhGqbVOYRKYfiZGF4AaABAg",
+        "author": "@TARS_0392",
+        "author_id": "UCb5S8DJis1KtIRZzpnLkzGQ",
+        "text": "O que o Petryste faz é um truque retórico MUITO canalha, mas também muito conhecido: a famosa falsa equivalência. Ele tenta fazer parecer que o caso do Renan e o caso de um Zé Ruela qualquer ser perseguido pelo PT por chamar o Lula de ladrão. Porque ele é ladrão. Ele é corrupto. Foi condenado em múltiplas instâncias por isso e chegou a puxar cadeia!\nNÃO!\nTenta você, Petry, chamar o Lula de estuprador no seu canal para você ver o que acontece. Tenta chamar o Lula de NAZISTA para você ver o que acontece. O Renan foi chamado dos dois por esse bosta do Nando Moura e está coberto de razão em ir para cima dele, simplesmente porque ELE NÃO É! Ele não é estuprador e nem nazista, caralho! NÃO É A MESMA COISA!",
+        "timestamp": 1790560800,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugyblx80JWfo8kVcVsp4AaABAg",
+        "author": "@pegetox1",
+        "author_id": "UCLn0mzS0W4G9MtH68dbdysQ",
+        "text": "Eu vi isso e fiquei enojado, eu se fosse o MBL nunca mais ia no 3 irmãos, Petry e no flow limitaria demais qualquer visita.",
+        "timestamp": 1790557200,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugw08wJ45VJ6VsceY2R4AaABAg",
+        "author": "@bielgameplaysbrasil3182",
+        "author_id": "UCi_zC7c_YKt25rtcYTPL0Eg",
+        "text": "Q poha é essa mano esses CR falou merda d mais",
+        "timestamp": 1790557200,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgxRDOc6Jh1lKW-IGhZ4AaABAg",
+        "author": "@AAAAAAAAAAAAA9886",
+        "author_id": "UCp2tqicnZg8x4bV4n4C6Qsg",
+        "text": "Hypem o video.",
+        "timestamp": 1790553600,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "UgwNW8U_rqMm7Vun4j94AaABAg",
+        "author": "@caiohenrique4007",
+        "author_id": "UCU60TfHu-vgvJFSOt4xgmdg",
+        "text": "Uma amizade dessa é pior que muito inimigo.",
+        "timestamp": 1790553600,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgwZGwF_hJ43Nr-rGZF4AaABAg",
+        "author": "@recipientevaziodiego",
+        "author_id": "UCKwY7boPvDYmApP4haURFSw",
+        "text": "Mau caráter é quem acha aceitável defender quem está ligado a neonazistas que abertamente são neonazistas",
+        "timestamp": 1790550000,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugx2hGBZ8OyuHnf05Fp4AaABAg",
+        "author": "@denisd5480",
+        "author_id": "UCMOnyERxT40xsDCyY2WGiyQ",
+        "text": "E se essa perseguição do Nando fosse com eles? O Igor é um verdadeiro fdp por ele passou por algo parecido com o Monark e veio chorar que quase perdeu  canal . Acho que o pessoal do Missão pega leve de mais com esses ratos , por mim se esta pra ticando crimes em podcast , é pra denunciar sim e fds esses bostas ( que não são burros não ! ) são sim , maus carater.",
+        "timestamp": 1790542800,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugz1eZLm8d4ejh79JMB4AaABAg",
+        "author": "@dr.adernil",
+        "author_id": "UCHNUlXYXX0CpqgZkNiBh9oA",
+        "text": "O Petryste fala que é para ignorar, mas uma PIADA do Impera ele chorou por 1 mês, foi falar com todos os amiguinhos em comum. Imagina se fosse em cima dele imputando Bigodismo e Estudo por 1 ano seguido, com uma base de imbecis de 3 milhões. O Pardo nem 500 mil seguidores tem, o \"humorista\" chorou por conta de uma piadinha.",
+        "timestamp": 1790539200,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugz-HQdgFtsyV8uwOzV4AaABAg",
+        "author": "@PeedroJesus",
+        "author_id": "UCwSc_xqQN6S295RXl4C9OMw",
+        "text": "Mandar uma mensagem para o monark ele nunca errou em relação ao igor.",
+        "timestamp": 1790539200,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugzn1_yXDFvEAbFeJqF4AaABAg",
+        "author": "@Alexx_MM",
+        "author_id": "UClMUgntIdzK88KxNcwcjYAg",
+        "text": "A mesa da Longhouse ai kkkkkkkkkkkk",
+        "timestamp": 1790539200,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "UgymAgMh0wMOZBd8II94AaABAg",
+        "author": "@josevitor2919",
+        "author_id": "UC6swFzK6LFCfXWfTK2fRtKA",
+        "text": "O Igor me decepcionou demais. Até a forma de ficar falando \"os caras\" e \"o cara\", fala os nomes porra. Passou do ponto da ignorância e opinião burra, é mal caratismo. Não pediram para defender o mbl e nem para não darem palco pro nando, só avisaram de possíveis consequências para preparar por coleguismo. Para no fim serem acusados dessa forma covarde. Sério mesmo, a reação do Renan foi perfeita.",
+        "timestamp": 1790539200,
+        "like_count": 0,
+        "parent": "root"
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgyQvMFPDfm5WQmzbvx4AaABAg",
+        "author": "@damndevilnocap",
+        "author_id": "UCQNK1Fc0BevLOK-wEVY6pew",
+        "text": "Petry quase chora com o impera zoando ele, imagina se perseguissem a família dele e acusarem ele de estu... E naz... KKKKKK nmrl os cara se faz, o que mais me irrita é forçarem a \"neutralidade\"",
+        "timestamp": 1790467200,
+        "like_count": 17,
+        "parent": "root"
+      },
+      {
+        "id": "UgyQvMFPDfm5WQmzbvx4AaABAg.AbF12ZwRAG9AbH8CMCQE7z",
+        "author": "@SicMundusCreatus3st",
+        "author_id": "UCFJJU9MHrIuTm1tTmJzth3g",
+        "text": "Ia se churrascar na primeira oportunidade, essa pose de desapegado, ponderado e debochado não engana ninguém, essa boneca teve sorte que o Impera é de boa",
+        "timestamp": 1790550000,
+        "like_count": 4,
+        "parent": "UgyQvMFPDfm5WQmzbvx4AaABAg"
+      },
+      {
+        "id": "UgyQvMFPDfm5WQmzbvx4AaABAg.AbF12ZwRAG9AbHGJdP9i3h",
+        "author": "@damndevilnocap",
+        "author_id": "UCQNK1Fc0BevLOK-wEVY6pew",
+        "text": "​ @SicMundusCreatus3st impera ainda tava na resenha light KKKKKKK",
+        "timestamp": 1790553600,
+        "like_count": 1,
+        "parent": "UgyQvMFPDfm5WQmzbvx4AaABAg.AbF12ZwRAG9AbH8CMCQE7z"
+      },
+      {
+        "id": "UgyQvMFPDfm5WQmzbvx4AaABAg.AbF12ZwRAG9AbFPK-YuOlZ",
+        "author": "@Leirbagtsu",
+        "author_id": "UCv5KIjCh_wRjn72J7Q2jzMw",
+        "text": "O Petryste iria se churrascar.",
+        "timestamp": 1790467200,
+        "like_count": 0,
+        "parent": "UgyQvMFPDfm5WQmzbvx4AaABAg"
+      },
+      {
+        "id": "UgyQvMFPDfm5WQmzbvx4AaABAg.AbF12ZwRAG9AbFazuigMpO",
+        "author": "@bernardoaspas8035",
+        "author_id": "UCxafZFQs1tIfPqFcqwuYZZg",
+        "text": "Rapaz o Impera chamou ele de “Petriste” e disse que ele era dominado pela esposa esquerdista, o cara ficou puto com MBL, é sempre que tem oportunidade fala mal. O que me deixa puto é que Arthur, Renan e Renato ficam pagando pau pra esses fdp.",
+        "timestamp": 1790467200,
+        "like_count": 0,
+        "parent": "UgyQvMFPDfm5WQmzbvx4AaABAg"
+      },
+      {
+        "id": "UgyxoafPIoeziHMWL7d4AaABAg",
+        "author": "@HenrySGoldIX",
+        "author_id": "UCqGNgmcKVowFF2hlYim0eXQ",
+        "text": "Depois que esse eleição passar, se o MBL tiver um pingo de amor e respeito próprio, eles deveriam se afastar desses vermes fdps. Não faz sentido manter amizade com esses caras",
+        "timestamp": 1790467200,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "UgxDrv8iwvr28Lura2V4AaABAg",
+        "author": "@damndevilnocap",
+        "author_id": "UCQNK1Fc0BevLOK-wEVY6pew",
+        "text": "Nmrl como o petry tem tanto público? Como ele chegou ate ai? Tudo que eu vi dele até hoje não me tirou nenhuma risada, como isso pode ser considerado um comediante?",
+        "timestamp": 1790467200,
+        "like_count": 3,
+        "parent": "root"
+      },
+      {
+        "id": "UgxDrv8iwvr28Lura2V4AaABAg.AbF0CXzyQ8rAbFPx0RmpjC",
+        "author": "@Leirbagtsu",
+        "author_id": "UCv5KIjCh_wRjn72J7Q2jzMw",
+        "text": "Pq ele lia história dos outros.",
+        "timestamp": 1790467200,
+        "like_count": 1,
+        "parent": "UgxDrv8iwvr28Lura2V4AaABAg"
+      },
+      {
+        "id": "UgxDrv8iwvr28Lura2V4AaABAg.AbF0CXzyQ8rAbG57Pw-Wum",
+        "author": "@damndevilnocap",
+        "author_id": "UCQNK1Fc0BevLOK-wEVY6pew",
+        "text": "​ @Leirbagtsu nmrl? KKKKK",
+        "timestamp": 1790514000,
+        "like_count": 0,
+        "parent": "UgxDrv8iwvr28Lura2V4AaABAg.AbF0CXzyQ8rAbFPx0RmpjC"
+      },
+      {
+        "id": "UgxDrv8iwvr28Lura2V4AaABAg.AbF0CXzyQ8rAbGJ4y60Buq",
+        "author": "@Leirbagtsu",
+        "author_id": "UCv5KIjCh_wRjn72J7Q2jzMw",
+        "text": "​​​ @damndevilnocap  Sim, o quadro que geral gostava do podcast dele era ele lendo história dos ouvintes, e realmente era engraçado pq tinham histórias boas. Ele como comediante sempre foi fraco, mas ele criou uma comunidadezinha muito bacana ao redor do podcast dele. Aí depois surge o Flow, ele ganha holofote, cresce a comunidade e deixa de interagir como interagia antes, aí que ele perdeu totalmente a graça msm, ficou só os apaixonadinhos.",
+        "timestamp": 1790521200,
+        "like_count": 0,
+        "parent": "UgxDrv8iwvr28Lura2V4AaABAg.AbF0CXzyQ8rAbG57Pw-Wum"
+      },
+      {
+        "id": "UgxDrv8iwvr28Lura2V4AaABAg.AbF0CXzyQ8rAbFQgteZhup",
+        "author": "@atm9696",
+        "author_id": "UCtDwcDFpLm9wWVFqYXqMgOw",
+        "text": "A melhor parte é saber que ele mesmo não saberia responder essas perguntas...",
+        "timestamp": 1790467200,
+        "like_count": 1,
+        "parent": "UgxDrv8iwvr28Lura2V4AaABAg"
+      },
+      {
+        "id": "UgxDrv8iwvr28Lura2V4AaABAg.AbF0CXzyQ8rAbG5Kr9C2L-",
+        "author": "@damndevilnocap",
+        "author_id": "UCQNK1Fc0BevLOK-wEVY6pew",
+        "text": "​ @atm9696  difícil é achar algo que o petryste saiba responder KKKKKK",
+        "timestamp": 1790514000,
+        "like_count": 0,
+        "parent": "UgxDrv8iwvr28Lura2V4AaABAg.AbF0CXzyQ8rAbFQgteZhup"
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgxyMCmSYuye0jt5ZVd4AaABAg",
+        "author": "@bazalto7014",
+        "author_id": "UCemExYBVRVvH_sRjNYBE5oQ",
+        "text": "opa tudo bem, então eu acredito que o nando moura está no direito de atacar um partido politico. Obviamente acho errado o que ele fez com a irmã do renan, porem não e por conta desse erro que todas as acusaçoes contra o partido missão tem que ser anuladas",
+        "timestamp": 1790467200,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "Ugzi0TIskb4neZhfbH14AaABAg",
+        "author": "@edersonbarra3582",
+        "author_id": "UCQY825JG9nzjFlVN-GNvXLA",
+        "text": "O Renato falou na cara do Rodrigão que já havia contado a ele sobre o caso em que o grupo do NM havia tentado tirar a guarda da sobrinha do Renan. Mesmo assim, nesse podcast, o Rodrigão se fez de cínico e fingiu não saber o motivo da revolta do grupo em relação ao Nando. Isso, para mim deixa claro que essa atitude foi mau-caratismo mesmo.",
+        "timestamp": 1790467200,
+        "like_count": 69,
+        "parent": "root"
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@MarcelloRocha14",
+        "likes": 0,
+        "h_char": 2.32,
+        "chars": 9,
+        "emoji_puro": false,
+        "texto": "BASED 🇧🇷🐆"
+      },
+      {
+        "autor": "@tremor_3969",
+        "likes": 0,
+        "h_char": 2.52,
+        "chars": 7,
+        "emoji_puro": false,
+        "texto": "Nojento"
+      },
+      {
+        "autor": "@Pandin-mp1ig",
+        "likes": 0,
+        "h_char": 2.73,
+        "chars": 15,
+        "emoji_puro": false,
+        "texto": "💪🏻👏🏻boa tio gin"
+      },
+      {
+        "autor": "@FelyMissionaria",
+        "likes": 0,
+        "h_char": 3.1,
+        "chars": 13,
+        "emoji_puro": false,
+        "texto": "Hypem o vídeo"
+      },
+      {
+        "autor": "@Alexx_MM",
+        "likes": 0,
+        "h_char": 3.11,
+        "chars": 35,
+        "emoji_puro": false,
+        "texto": "A mesa da Longhouse ai kkkkkkkkkkkk"
+      },
+      {
+        "autor": "@nickolasramon6778",
+        "likes": 0,
+        "h_char": 3.24,
+        "chars": 17,
+        "emoji_puro": false,
+        "texto": "percebi isso tmbm"
+      },
+      {
+        "autor": "@AAAAAAAAAAAAA9886",
+        "likes": 0,
+        "h_char": 3.25,
+        "chars": 14,
+        "emoji_puro": false,
+        "texto": "Hypem o video."
+      },
+      {
+        "autor": "@Leirbagtsu",
+        "likes": 0,
+        "h_char": 3.47,
+        "chars": 30,
+        "emoji_puro": false,
+        "texto": "O Petryste iria se churrascar."
+      },
+      {
+        "autor": "@nightmare-vz1sz",
+        "likes": 0,
+        "h_char": 3.51,
+        "chars": 46,
+        "emoji_puro": false,
+        "texto": "Mal começou o video e ja comecei concordando 😅"
+      },
+      {
+        "autor": "@leandrohonda6140",
+        "likes": 0,
+        "h_char": 3.59,
+        "chars": 34,
+        "emoji_puro": false,
+        "texto": "Aposto que tu tem menos de 16 anos"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@TARS_0392",
+        "likes": 0,
+        "h_char": 4.73,
+        "chars": 709,
+        "emoji_puro": false,
+        "texto": "O que o Petryste faz é um truque retórico MUITO canalha, mas também muito conhecido: a famosa falsa equivalência. Ele tenta fazer parecer que o caso do Renan e o caso de um Zé Ruela qualquer ser perseguido pelo PT por chamar o Lula de ladrão. Porque ele é ladrão. Ele é corrupto. Foi condenado em múltiplas instâncias por isso e chegou a puxar cadeia!\nNÃO!\nTenta você, Petry, chamar o Lula de estuprador no seu canal para você ver o que acontece. Tenta chamar o Lula de NAZISTA para você ver o que acontece. O Renan foi chamado dos dois por esse bosta do Nando Moura e está coberto de razão em ir para cima dele, simplesmente porque ELE NÃO É! Ele não é estuprador e nem nazista, caralho! NÃO É A MESMA COISA!"
+      },
+      {
+        "autor": "@Morse_TheCode",
+        "likes": 0,
+        "h_char": 4.67,
+        "chars": 159,
+        "emoji_puro": false,
+        "texto": " @bazalto7014  \"o nando mostra provas, provas não precisam ser necessariamente verdadeiras\"\nSIM PRECISAM SER VERDADEIRAS, se não for verdadeira não é prova krl"
+      },
+      {
+        "autor": "@Tada-nobukatsu",
+        "likes": 0,
+        "h_char": 4.63,
+        "chars": 271,
+        "emoji_puro": false,
+        "texto": "Quais acusações você acha que ainda se mantém? Sobre Emanuel/the phallic man? Isso aí agora está nas mãos da polícia, já que o próprio MBL entregou as provas à polícia. Eu também achei estranho, mas agora não tem mais o que fazer além de deixar a polícia fazer o trabalho"
+      },
+      {
+        "autor": "@caiohenrique4007",
+        "likes": 0,
+        "h_char": 4.48,
+        "chars": 918,
+        "emoji_puro": false,
+        "texto": " @U_Wall  Só pra explicar o bglh do alcool, o Kim fez uma contenção de danos, o governo tinha base pra aprovar o primeiro, mas ele negociou a não obstrução pra votarem contra e fazer uma alteração que seria um meio termo. O primeiro projeto era pra colocar um limite de 30%, mas o CNPE poderia aumentar pra o que quiser pra atingir metas de descarbonização. Então proporam colocar um teto maior, mediante o exame tecnico, e sem o CNPE poder aumentar além disso. Basicamente, na lei ta um teto de 35%, mas tem que ter um estudo pra comprovar a viabilidade dessa mistura, e só assim esse valor vai poder ser implementado. Por enquanto fizeram testes e colocaram o limite de 32%, não foi aprovado o limite de 35%. E 32% vai ter um rendimento pior que 30% mas impede que aumentem pra 40. Dito isso, vc preferia se ele só votasse contra, os 30% fossem aprovados, e o CNPE aumentasse pra 37% por causa de emissão de carbono?"
+      },
+      {
+        "autor": "@vswho6907",
+        "likes": 0,
+        "h_char": 4.48,
+        "chars": 686,
+        "emoji_puro": false,
+        "texto": "Bota pouco nisso, eu vi um monte de arr0mb@d0, filho da p*t@, fazendo desdém da situação do Renan dizendo que ele tava bravinho e não existia provas sobre essa parada da sobrinha dele.\n\nIrmão, olha o nível que chegou essa p0rr@, envolveram a família do cara, ele ficou doido da cabeça com razão, e tem que ouvir de um doente mental igual o Nando Moura, que ele é só um cidadão questionando tudo e estão censurando ele porque ele \"só\" está chamando abertamente os caras de n@zista, um cara branco chamando uns pardos de n@zi... e a prova do cara é o famoso: \"falaro\", porque tal pessoa deu like num comentário aleatório de um r3t4rdado que até então, não sabiam que flertava com n@zismo."
+      },
+      {
+        "autor": "@cr1621",
+        "likes": 0,
+        "h_char": 4.46,
+        "chars": 380,
+        "emoji_puro": false,
+        "texto": "​ @bazalto7014  mas no caso de uma acusação de estupro, a prova tem que ser objetiva, não existem interpretações. Sobre a acusação de nazismo, já existe mais subjetividade, as \"provas\" do Nando nesse assunto é falar de Curtis Yarvin, das tatuagens do Renan e algumas ideias do Renan, sem contar que ele distorce as coisas e fica os dias igual um maluco perseguindo a galera do MBL"
+      },
+      {
+        "autor": "@dr.adernil",
+        "likes": 0,
+        "h_char": 4.46,
+        "chars": 325,
+        "emoji_puro": false,
+        "texto": "O Petryste fala que é para ignorar, mas uma PIADA do Impera ele chorou por 1 mês, foi falar com todos os amiguinhos em comum. Imagina se fosse em cima dele imputando Bigodismo e Estudo por 1 ano seguido, com uma base de imbecis de 3 milhões. O Pardo nem 500 mil seguidores tem, o \"humorista\" chorou por conta de uma piadinha."
+      },
+      {
+        "autor": "@damndevilnocap",
+        "likes": 0,
+        "h_char": 4.45,
+        "chars": 70,
+        "emoji_puro": false,
+        "texto": "​ @atm9696  difícil é achar algo que o petryste saiba responder KKKKKK"
+      },
+      {
+        "autor": "@Morse_TheCode",
+        "likes": 0,
+        "h_char": 4.44,
+        "chars": 179,
+        "emoji_puro": false,
+        "texto": "​ @bazalto7014   não existe prova falsa nem em tribunal, pq em tribunal o linguajar técnico é evidência, e mesmo as evidências têm que ser verdadeiras senão elas não são admitidas"
+      },
+      {
+        "autor": "@Abner_TNT",
+        "likes": 0,
+        "h_char": 4.44,
+        "chars": 549,
+        "emoji_puro": false,
+        "texto": " @bazalto7014  Concordo que isso tem que ser investigado, mas acho errado ele afirmar e ficar fazendo todo o escandalo que ele faz (inclusive utilizando informações que são confirmadamente falsas ou tiradas de contexto), mas concordo que a forma que o MBL/Missão lida com criticas é pessima e precisa ser melhorada. (Muitas vezes simples perguntas já conseguem tirar do serio alguns dos membros ou apoiadores) Mas também acho que muita gente minimiza o que o nando moura faz e fala dizendo que \"são apenas criticas, ele é SÓ um professor de musica\"."
+      }
+    ]
+  }
+}

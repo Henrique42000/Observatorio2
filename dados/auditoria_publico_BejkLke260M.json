@@ -1,0 +1,558 @@
+{
+  "video_id": "BejkLke260M",
+  "gerado_em": "2026-11-09 03:33:56 BRT",
+  "total_comentarios": 50,
+  "autores_unicos": 29,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 50,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@CristianeVictor-b2e",
+        "comentarios": 13
+      },
+      {
+        "autor": "@RoseMilanesi",
+        "comentarios": 5
+      },
+      {
+        "autor": "@mariaoswaldinasoares6149",
+        "comentarios": 3
+      },
+      {
+        "autor": "@carlafabianasilvacosta4661",
+        "comentarios": 2
+      },
+      {
+        "autor": "@carlosfaria860",
+        "comentarios": 2
+      },
+      {
+        "autor": "@GirleideMendes19",
+        "comentarios": 2
+      },
+      {
+        "autor": "@ExpediçãoMatrizLojasNovolare",
+        "comentarios": 1
+      },
+      {
+        "autor": "@thelmaalmeida5530",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 17,
+      "tecnico": 11,
+      "indignacao": 11,
+      "elogio": 8,
+      "escarnio": 3
+    },
+    "percentual": {
+      "neutro": 34.0,
+      "tecnico": 22.0,
+      "indignacao": 22.0,
+      "elogio": 16.0,
+      "escarnio": 6.0
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "STF",
+      "mencoes": 8,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "André Mendonça",
+      "mencoes": 3,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 3,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Alexandre de Moraes",
+      "mencoes": 3,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 0,
+    "comentarios_distintos": 0,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": []
+  },
+  "entropia": {
+    "h_char_media": 4.087,
+    "h_char_mediana": 4.12,
+    "abaixo_limiar_sintetico": 0,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "author": "@ExpediçãoMatrizLojasNovolare",
+        "text": "Estou achando que não vai haver eleição .  Eles só dobram as apostas , e nós como boas ovelhas , sempre de cabeça baixa , depois desta do dino , e a complacência do faccim , o próximo passo e prender ou colocar inelegível o Flávio  !  🧟",
+        "like_count": 0
+      },
+      {
+        "author": "@thelmaalmeida5530",
+        "text": "O André  Mendonça  está Lento Demais. \nPor que  não PRENDE o filhote de RATAZANA?   Está esperando fugir de novo para lugar mais distante?",
+        "like_count": 0
+      },
+      {
+        "author": "@cristiannunes768",
+        "text": "2:15:50 O Manolo? Mas o cara nem parece tão inteligente assim. Achava que ele só vendia produtos pra brocha! Como a gente se surpreende com as pessoas né?😢😢😢",
+        "like_count": 0
+      },
+      {
+        "author": "@marcelossoares1710",
+        "text": "A mais alta corte brasileira corrompida, perderam a vergonha, bora Sr Fachin, entrega logo essa cadeira de presidente pro dino, xandão .,:.",
+        "like_count": 0
+      },
+      {
+        "author": "@eduardopinheiro2546",
+        "text": "E a 🤐🅰️🅱️?",
+        "like_count": 0
+      },
+      {
+        "author": "@mariaoswaldinasoares6149",
+        "text": "Infelizmente temos uma Facção de alta periculariedade no STF E EXECUTIVO",
+        "like_count": 0
+      },
+      {
+        "author": "@mariaoswaldinasoares6149",
+        "text": "PRECISAMOS PARAR O BRASIL.....CHEGA DE IMPUNIDADE DOS CORRUPTOS DA PRAÇA DO TRÊS PODRES PODERES",
+        "like_count": 0
+      },
+      {
+        "author": "@mariaoswaldinasoares6149",
+        "text": "O ministro Edson Fraquin não terá pulso forte contra o comunista Flávio Dino 😢😢😢STF ANTRO DE PERDIÇÃO",
+        "like_count": 0
+      },
+      {
+        "author": "@RoseMilanesi",
+        "text": "O Gilmar Mendes fazendo tudo ao mando do Lula.",
+        "like_count": 0
+      },
+      {
+        "author": "@RoseMilanesi",
+        "text": "Se não tiver eleição o Lula permanece no poder?",
+        "like_count": 0
+      },
+      {
+        "author": "@docinhodeaninha9907",
+        "text": "É possivel cassar ou impeachnar o Alcolumbre,",
+        "like_count": 0
+      },
+      {
+        "author": "@RoseMilanesi",
+        "text": "Não confio no Fachin ele não vai fazer nada de útil ele e o Lula são aliados.",
+        "like_count": 0
+      },
+      {
+        "author": "@RoseMilanesi",
+        "text": "A nossa República está em jogo e corre um grande risco.",
+        "like_count": 0
+      },
+      {
+        "author": "@RoseMilanesi",
+        "text": "O Supremo é uma desonra nacional.",
+        "like_count": 0
+      },
+      {
+        "author": "@padmasherab.Vajrayana",
+        "text": "Passando mal com essas noticias da politica e do stf. A partir de hj estou bloqueando todo noticiário sobre eleições,  politicos, 3 poderes em toda web. Estou preservando minha saúde,  esse país da um passo a frente e 10 passos para trás.  Circo de horrores.",
+        "like_count": 0
+      },
+      {
+        "author": "@carlafabianasilvacosta4661",
+        "text": "Parabéns para o ministro André Mendonça, Alexandre de Moraes é assassino",
+        "like_count": 0
+      },
+      {
+        "author": "@carlafabianasilvacosta4661",
+        "text": "Gratidão e  parabéns pelo excelente trabalho",
+        "like_count": 0
+      },
+      {
+        "author": "@leiaaraujo9183",
+        "text": "Marinho sempre correto e sensato. Acho que temos que manter essa linha de buscar exigir do Fachin a limpeza do STF e eleger os melhores pra fazer a nossa parte pra que tenha votos pra tirar o Moraes caso o STF não faça o que é preciso. Não adianta desespero de querer fazer as coisas na brutalidade que só vão dar razão aos que dizem que a direita é golpista. Temos que ser mais inteligentes.",
+        "like_count": 0
+      },
+      {
+        "author": "@ananascimento5971",
+        "text": "A Bruna diz que a direita não tem mais ativistas. Estão em formação. Passamos décadas sob a juventude esquerdista e truculenta das universidades. Temos políticos jovens agora. Não será pra mim. Talvez para os meus netos. Iniciamos com erros óbvios porque somos \"crianças\" diante da experiência que eles têm. A mudança começa nas salas de aula com VALORES. É lá o 1° passo.",
+        "like_count": 0
+      },
+      {
+        "author": "@s4mp4io",
+        "text": "Conteúdo do Cláudio Dantas está excelente, e olha que eu consumo bastante conteúdo político. Parabéns",
+        "like_count": 0
+      },
+      {
+        "author": "@marylanderWorld",
+        "text": "CLAUDIO DANTAS🙌 Sempre acreditei no seu sucesso independente! Que maravilha ver o seu canal tendo tamanha audiência!👏👏👏 O povo brasileiro está bem acordado!🇧🇷🥰🙌🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷AMO🇧🇷🇧🇷🇧🇷",
+        "like_count": 0
+      },
+      {
+        "author": "@WaniaBorges-n8r",
+        "text": "Graças a Deus temos você, com sua sabedoria jurídica e que realmente fala o que deve ser feito, pena que ninguém te escuta. Só o povo nas ruas pra tirar os bandidos do STF!",
+        "like_count": 1
+      },
+      {
+        "author": "@LuizCarlosDelfino-q1m",
+        "text": "POR ÓBVIO QUE VÃO TENTAR TUDO... CASO CONTRÁRIO ELES E INCLUSIVE FAMILIARES SERÃO PRESOS. POR ÓBVIO QUE NÃO QUEREM ISSO...",
+        "like_count": 0
+      },
+      {
+        "author": "@carlosfaria860",
+        "text": "Cláudio Dantas falou tudo sobre a cartinha dos empresários, que ao meu ver tem o mesmo peso que o andar nas 4 linhas de Bolsonaro: não vale absolutamente nada.\nNão estamos numa democracia, onde o diálogo vale alguma coisa.",
+        "like_count": 1
+      },
+      {
+        "author": "@carlosfaria860",
+        "text": "Um comunista que tinha em sua sala de governadoria, uma bandeira da foice com martelo, não convenceu os senadores na sabatina do senado, sobre suas intenções no STF?",
+        "like_count": 0
+      }
+    ],
+    "com_timestamp": [],
+    "sem_likes": [
+      {
+        "author": "@ExpediçãoMatrizLojasNovolare",
+        "text": "Estou achando que não vai haver eleição .  Eles só dobram as apostas , e nós como boas ovelhas , sempre de cabeça baixa , depois desta do dino , e a complacência do faccim , o próximo passo e prender ou colocar inelegível o Flávio  !  🧟",
+        "like_count": 0
+      },
+      {
+        "author": "@thelmaalmeida5530",
+        "text": "O André  Mendonça  está Lento Demais. \nPor que  não PRENDE o filhote de RATAZANA?   Está esperando fugir de novo para lugar mais distante?",
+        "like_count": 0
+      },
+      {
+        "author": "@cristiannunes768",
+        "text": "2:15:50 O Manolo? Mas o cara nem parece tão inteligente assim. Achava que ele só vendia produtos pra brocha! Como a gente se surpreende com as pessoas né?😢😢😢",
+        "like_count": 0
+      },
+      {
+        "author": "@marcelossoares1710",
+        "text": "A mais alta corte brasileira corrompida, perderam a vergonha, bora Sr Fachin, entrega logo essa cadeira de presidente pro dino, xandão .,:.",
+        "like_count": 0
+      },
+      {
+        "author": "@eduardopinheiro2546",
+        "text": "E a 🤐🅰️🅱️?",
+        "like_count": 0
+      },
+      {
+        "author": "@mariaoswaldinasoares6149",
+        "text": "Infelizmente temos uma Facção de alta periculariedade no STF E EXECUTIVO",
+        "like_count": 0
+      },
+      {
+        "author": "@mariaoswaldinasoares6149",
+        "text": "PRECISAMOS PARAR O BRASIL.....CHEGA DE IMPUNIDADE DOS CORRUPTOS DA PRAÇA DO TRÊS PODRES PODERES",
+        "like_count": 0
+      },
+      {
+        "author": "@mariaoswaldinasoares6149",
+        "text": "O ministro Edson Fraquin não terá pulso forte contra o comunista Flávio Dino 😢😢😢STF ANTRO DE PERDIÇÃO",
+        "like_count": 0
+      },
+      {
+        "author": "@RoseMilanesi",
+        "text": "O Gilmar Mendes fazendo tudo ao mando do Lula.",
+        "like_count": 0
+      },
+      {
+        "author": "@RoseMilanesi",
+        "text": "Se não tiver eleição o Lula permanece no poder?",
+        "like_count": 0
+      },
+      {
+        "author": "@docinhodeaninha9907",
+        "text": "É possivel cassar ou impeachnar o Alcolumbre,",
+        "like_count": 0
+      },
+      {
+        "author": "@RoseMilanesi",
+        "text": "Não confio no Fachin ele não vai fazer nada de útil ele e o Lula são aliados.",
+        "like_count": 0
+      }
+    ],
+    "faixa_media": [
+      {
+        "author": "@s4mp4io",
+        "text": "Conteúdo do Cláudio Dantas está excelente, e olha que eu consumo bastante conteúdo político. Parabéns",
+        "like_count": 0
+      },
+      {
+        "author": "@marylanderWorld",
+        "text": "CLAUDIO DANTAS🙌 Sempre acreditei no seu sucesso independente! Que maravilha ver o seu canal tendo tamanha audiência!👏👏👏 O povo brasileiro está bem acordado!🇧🇷🥰🙌🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷AMO🇧🇷🇧🇷🇧🇷",
+        "like_count": 0
+      },
+      {
+        "author": "@WaniaBorges-n8r",
+        "text": "Graças a Deus temos você, com sua sabedoria jurídica e que realmente fala o que deve ser feito, pena que ninguém te escuta. Só o povo nas ruas pra tirar os bandidos do STF!",
+        "like_count": 1
+      },
+      {
+        "author": "@LuizCarlosDelfino-q1m",
+        "text": "POR ÓBVIO QUE VÃO TENTAR TUDO... CASO CONTRÁRIO ELES E INCLUSIVE FAMILIARES SERÃO PRESOS. POR ÓBVIO QUE NÃO QUEREM ISSO...",
+        "like_count": 0
+      },
+      {
+        "author": "@carlosfaria860",
+        "text": "Cláudio Dantas falou tudo sobre a cartinha dos empresários, que ao meu ver tem o mesmo peso que o andar nas 4 linhas de Bolsonaro: não vale absolutamente nada.\nNão estamos numa democracia, onde o diálogo vale alguma coisa.",
+        "like_count": 1
+      },
+      {
+        "author": "@carlosfaria860",
+        "text": "Um comunista que tinha em sua sala de governadoria, uma bandeira da foice com martelo, não convenceu os senadores na sabatina do senado, sobre suas intenções no STF?",
+        "like_count": 0
+      },
+      {
+        "author": "@remalocury",
+        "text": "Rogerio Marinho tem razão, o que esse governo está querendo é o caos, assim eles cancelam a eleição, dando desculpa que a direita queria dar um golpe.",
+        "like_count": 0
+      },
+      {
+        "author": "@CristianeVictor-b2e",
+        "text": "TAÍ OUTROS PROBLEMAS CIDADÃOS, BOICOTE TOTAL AOS COMPARSAS DA DITADURA CRIMINOSA TIPO: MAGAZINE LUIZA,E OUTRAS EMPRESAS, MÍDIAS A SBT TEM SIDO DAS PIORES, JORNAIS TIPO ESTADÃO NEM OLHA!",
+        "like_count": 0
+      },
+      {
+        "author": "@kintaldafartura7619",
+        "text": "O 22 vai ganhar os senadores de direita vão ajeitar esse Lindo país que foi sequestrados pelos arruaceiros disfarçados de gente que presta.",
+        "like_count": 0
+      },
+      {
+        "author": "@hudsonjosegomes4519",
+        "text": "VITÓRIA ES!\nSE ESTIVÉSSEMOS NO JAPÃO TERÍAMOS UM SUICÍDIO COLETIVO POR PARTES DE ALGUNS MINISTROS DO STF...",
+        "like_count": 0
+      },
+      {
+        "author": "@CristianeVictor-b2e",
+        "text": "Ahhh TIRA ÁLCOOLUMBRIGA ELE É CRIMINOSO COMO PACHECUZÃO😅",
+        "like_count": 0
+      },
+      {
+        "author": "@CristianeVictor-b2e",
+        "text": "SIM😊SEM PARALISAÇÃO 😢O TEMPO DISSO JÁ PASSOU...MAS MANIFESTAÇÕES NACIONAIS TODOS OS DOMINGOS, PEDINDO IMPCHIMENT DE MINISTROS CRIMINOSOS",
+        "like_count": 0
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@eduardopinheiro2546",
+        "likes": 0,
+        "h_char": 2.32,
+        "chars": 10,
+        "emoji_puro": true,
+        "texto": "E a 🤐🅰️🅱️?"
+      },
+      {
+        "autor": "@AmarildoNunes-g9w",
+        "likes": 0,
+        "h_char": 3.3,
+        "chars": 26,
+        "emoji_puro": false,
+        "texto": "FFF força capitão 🇧🇷 22222"
+      },
+      {
+        "autor": "@LucianoFerrs",
+        "likes": 0,
+        "h_char": 3.48,
+        "chars": 35,
+        "emoji_puro": false,
+        "texto": "eles insistem em blindar os ladrões"
+      },
+      {
+        "autor": "@CristianeVictor-b2e",
+        "likes": 0,
+        "h_char": 3.81,
+        "chars": 117,
+        "emoji_puro": false,
+        "texto": "SENADOR ROGÉRIO MARINHO, ESSES  CRIMINOSOS DO PODER TERRORISTAS, SABEM QUEM SÃO E O QUE OS ESPERA SE DIREITA GANHAR 😮"
+      },
+      {
+        "autor": "@RoseMilanesi",
+        "likes": 0,
+        "h_char": 3.87,
+        "chars": 47,
+        "emoji_puro": false,
+        "texto": "Se não tiver eleição o Lula permanece no poder?"
+      },
+      {
+        "autor": "@mariaoswaldinasoares6149",
+        "likes": 0,
+        "h_char": 3.88,
+        "chars": 95,
+        "emoji_puro": false,
+        "texto": "PRECISAMOS PARAR O BRASIL.....CHEGA DE IMPUNIDADE DOS CORRUPTOS DA PRAÇA DO TRÊS PODRES PODERES"
+      },
+      {
+        "autor": "@carlafabianasilvacosta4661",
+        "likes": 0,
+        "h_char": 3.88,
+        "chars": 44,
+        "emoji_puro": false,
+        "texto": "Gratidão e  parabéns pelo excelente trabalho"
+      },
+      {
+        "autor": "@carlafabianasilvacosta4661",
+        "likes": 0,
+        "h_char": 3.89,
+        "chars": 72,
+        "emoji_puro": false,
+        "texto": "Parabéns para o ministro André Mendonça, Alexandre de Moraes é assassino"
+      },
+      {
+        "autor": "@RoseMilanesi",
+        "likes": 0,
+        "h_char": 3.9,
+        "chars": 33,
+        "emoji_puro": false,
+        "texto": "O Supremo é uma desonra nacional."
+      },
+      {
+        "autor": "@RoseMilanesi",
+        "likes": 0,
+        "h_char": 3.92,
+        "chars": 46,
+        "emoji_puro": false,
+        "texto": "O Gilmar Mendes fazendo tudo ao mando do Lula."
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@thelmaalmeida5530",
+        "likes": 0,
+        "h_char": 4.68,
+        "chars": 138,
+        "emoji_puro": false,
+        "texto": "O André  Mendonça  está Lento Demais. \nPor que  não PRENDE o filhote de RATAZANA?   Está esperando fugir de novo para lugar mais distante?"
+      },
+      {
+        "autor": "@mariaoswaldinasoares6149",
+        "likes": 0,
+        "h_char": 4.62,
+        "chars": 101,
+        "emoji_puro": false,
+        "texto": "O ministro Edson Fraquin não terá pulso forte contra o comunista Flávio Dino 😢😢😢STF ANTRO DE PERDIÇÃO"
+      },
+      {
+        "autor": "@ananascimento5971",
+        "likes": 0,
+        "h_char": 4.56,
+        "chars": 372,
+        "emoji_puro": false,
+        "texto": "A Bruna diz que a direita não tem mais ativistas. Estão em formação. Passamos décadas sob a juventude esquerdista e truculenta das universidades. Temos políticos jovens agora. Não será pra mim. Talvez para os meus netos. Iniciamos com erros óbvios porque somos \"crianças\" diante da experiência que eles têm. A mudança começa nas salas de aula com VALORES. É lá o 1° passo."
+      },
+      {
+        "autor": "@CristianeVictor-b2e",
+        "likes": 0,
+        "h_char": 4.55,
+        "chars": 146,
+        "emoji_puro": false,
+        "texto": "TEM CIDADÃOS BRASILEIROS DIGNOS QUE acreditam que FACHIN VAI FAZER ALGO DECENTE????  A 😢😢REALIDADE é QUE ESTAMOS VIVENDO 😮GOLPE DE ESTADO😮É GUERRA"
+      },
+      {
+        "autor": "@mariaoswaldinasoares6149",
+        "likes": 0,
+        "h_char": 4.51,
+        "chars": 72,
+        "emoji_puro": false,
+        "texto": "Infelizmente temos uma Facção de alta periculariedade no STF E EXECUTIVO"
+      },
+      {
+        "autor": "@marylanderWorld",
+        "likes": 0,
+        "h_char": 4.49,
+        "chars": 183,
+        "emoji_puro": false,
+        "texto": "CLAUDIO DANTAS🙌 Sempre acreditei no seu sucesso independente! Que maravilha ver o seu canal tendo tamanha audiência!👏👏👏 O povo brasileiro está bem acordado!🇧🇷🥰🙌🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷AMO🇧🇷🇧🇷🇧🇷"
+      },
+      {
+        "autor": "@CristianeVictor-b2e",
+        "likes": 0,
+        "h_char": 4.47,
+        "chars": 128,
+        "emoji_puro": false,
+        "texto": "O FACCHIN não foi Humilhado o PRÓPRIO SE HUMILHOU DEIXANDO CLARO \"  SOU CRIMINOSO COVARDE\" HIENA RINDO COM SEUS IGUAIS E SE CALA"
+      },
+      {
+        "autor": "@cristiannunes768",
+        "likes": 0,
+        "h_char": 4.46,
+        "chars": 157,
+        "emoji_puro": false,
+        "texto": "2:15:50 O Manolo? Mas o cara nem parece tão inteligente assim. Achava que ele só vendia produtos pra brocha! Como a gente se surpreende com as pessoas né?😢😢😢"
+      },
+      {
+        "autor": "@WaniaBorges-n8r",
+        "likes": 0,
+        "h_char": 4.39,
+        "chars": 172,
+        "emoji_puro": false,
+        "texto": "Graças a Deus temos você, com sua sabedoria jurídica e que realmente fala o que deve ser feito, pena que ninguém te escuta. Só o povo nas ruas pra tirar os bandidos do STF!"
+      },
+      {
+        "autor": "@ExpediçãoMatrizLojasNovolare",
+        "likes": 0,
+        "h_char": 4.35,
+        "chars": 236,
+        "emoji_puro": false,
+        "texto": "Estou achando que não vai haver eleição .  Eles só dobram as apostas , e nós como boas ovelhas , sempre de cabeça baixa , depois desta do dino , e a complacência do faccim , o próximo passo e prender ou colocar inelegível o Flávio  !  🧟"
+      }
+    ]
+  }
+}

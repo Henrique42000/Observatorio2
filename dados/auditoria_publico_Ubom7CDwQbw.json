@@ -1,0 +1,1009 @@
+{
+  "video_id": "Ubom7CDwQbw",
+  "gerado_em": "2026-11-09 03:34:21 BRT",
+  "total_comentarios": 125,
+  "autores_unicos": 82,
+  "duracao_video_seg": 519,
+  "curtidas": {
+    "total_likes": 515,
+    "media": 4.12,
+    "mediana": 2,
+    "maximo": 56,
+    "gini": 0.6806,
+    "pct_zero_likes": 27.2,
+    "concentracao_top5_pct": 28.9,
+    "concentracao_top10_pct": 44.7,
+    "concentracao_top10pct_pct": 49.9
+  },
+  "threads": {
+    "comentarios_raiz": 67,
+    "respostas": 58,
+    "taxa_resposta_pct": 46.4,
+    "raizes_com_resposta": 36,
+    "max_respostas_em_uma_raiz": 5,
+    "top_raizes": [
+      {
+        "raiz_id": "UgwG15yPNAFTgJ9Q6ZZ4AaABAg",
+        "autor_raiz": "@snufkin_andarilho_555",
+        "respostas": 5,
+        "texto_raiz": "Não é cidadão contra partido, o Nando Moura tem mais dinheiro e alcance que muita gente do MBL, se ele faz uma difamação contra alguém como o Orlando Lima, e el"
+      },
+      {
+        "raiz_id": "UgyFl7yq2CWAJHg1xlx4AaABAg.AbDcT1oVEZNAbDgP0mwpG-",
+        "autor_raiz": "@larasouza5435",
+        "respostas": 5,
+        "texto_raiz": "​ @tomas_louco o cara sobe em cima da mesa fica de quatro 👍🏼"
+      },
+      {
+        "raiz_id": "UgxmnPTeRAbaS-uouYJ4AaABAg.AbDbbezIjIqAbDhQ8urjQo",
+        "autor_raiz": "@gastonriesgo",
+        "respostas": 4,
+        "texto_raiz": "​ @jabazap mas é engraçado notar que eles (principalmente o mais magro e com cabelo) é ou era relativamente simpático ao mbl antes do nando ir no podcast e joga"
+      },
+      {
+        "raiz_id": "UgxuGusN9es8p8YfH2t4AaABAg",
+        "autor_raiz": "@snufkin_andarilho_555",
+        "respostas": 3,
+        "texto_raiz": "Mas será que o Renan Santos não tem seus motivos? Acho que a gente deveria escutar o lado do MBL também"
+      },
+      {
+        "raiz_id": "UgyFl7yq2CWAJHg1xlx4AaABAg",
+        "autor_raiz": "@Pelé_88",
+        "respostas": 3,
+        "texto_raiz": "Pra odiar o Renan tem que gostar desse lixo do Nando Moura?"
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@Veronica.Oliveira",
+        "respostas": 5
+      },
+      {
+        "autor": "@MariluZica-s2u",
+        "respostas": 4
+      },
+      {
+        "autor": "@jabazap",
+        "respostas": 4
+      },
+      {
+        "autor": "@JosuéMagno-x2i",
+        "respostas": 3
+      },
+      {
+        "autor": "@SSiemel",
+        "respostas": 3
+      },
+      {
+        "autor": "@gastonriesgo",
+        "respostas": 3
+      },
+      {
+        "autor": "@vitormrmr",
+        "respostas": 2
+      },
+      {
+        "autor": "@marcaopenas7329",
+        "respostas": 2
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@immany5562",
+        "comentarios": 3
+      },
+      {
+        "autor": "@lucasssss135",
+        "comentarios": 2
+      },
+      {
+        "autor": "@LuisAntonioThomazi",
+        "comentarios": 2
+      },
+      {
+        "autor": "@vitormrmr",
+        "comentarios": 2
+      },
+      {
+        "autor": "@anthrax2413",
+        "comentarios": 2
+      },
+      {
+        "autor": "@snufkin_andarilho_555",
+        "comentarios": 2
+      },
+      {
+        "autor": "@JVvsRicci",
+        "comentarios": 1
+      },
+      {
+        "autor": "@augustogava6243",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 78,
+      "escarnio": 27,
+      "indignacao": 9,
+      "elogio": 7,
+      "tecnico": 4
+    },
+    "percentual": {
+      "neutro": 62.4,
+      "escarnio": 21.6,
+      "indignacao": 7.2,
+      "elogio": 5.6,
+      "tecnico": 3.2
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 35,
+      "likes_acumulados": 143
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 17,
+      "likes_acumulados": 77
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 3,
+      "likes_acumulados": 14
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 2,
+      "likes_acumulados": 9
+    },
+    {
+      "ator": "Kássio Nunes Marques",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 3
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 7,
+    "comentarios_distintos": 6,
+    "faixas_decimais": [
+      1,
+      0,
+      0,
+      0,
+      2,
+      0,
+      3,
+      0,
+      1,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "00:23",
+        "segundos": 23,
+        "autor": "@jeantyrrr",
+        "likes": 1,
+        "texto": "0:23 o terceiro é o convidado😅\nTa assistindo tanto video de felina que ta fazendo mal.😂"
+      },
+      {
+        "minuto": "04:09",
+        "segundos": 249,
+        "autor": "@edmilsonoliveira4810",
+        "likes": 1,
+        "texto": "4:09 puta audiência em kkkk"
+      },
+      {
+        "minuto": "04:10",
+        "segundos": 250,
+        "autor": "@vitormrmr",
+        "likes": 1,
+        "texto": "4:10 nem as candidatas mulher fazem esse escarcéu"
+      },
+      {
+        "minuto": "05:16",
+        "segundos": 316,
+        "autor": "@tomas_louco",
+        "likes": 1,
+        "texto": "5:16 ei zezo, na verdade tem um corte dessa conversa que o Renan santos fala sobre esse tal de Emanuel \nÉ melhor que você procure, mas o Renan basicamente falou que ele era um apoiador do missão que pouco falou com ele, "
+      },
+      {
+        "minuto": "05:36",
+        "segundos": 336,
+        "autor": "@sky1n0",
+        "likes": 2,
+        "texto": "5:36 Quando o bicho pega bota culpa no cara, tá certo KKKKKKK quando fica feio agir nem bando de animal, ficar tudo feliz com a censura que a merda desse partido tá fazendo e daí cair na real que ficou feio pra imagem de"
+      },
+      {
+        "minuto": "05:37",
+        "segundos": 337,
+        "autor": "@ArthurCCSS",
+        "likes": 0,
+        "texto": "5:37 Diga-se de passagem, ele já tá meio acostumado com isso 😂😂"
+      },
+      {
+        "minuto": "07:15",
+        "segundos": 435,
+        "autor": "@vitormrmr",
+        "likes": 0,
+        "texto": "7:15 um expurgo"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.89,
+    "h_char_mediana": 4.1,
+    "abaixo_limiar_sintetico": 4,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "Ugw8EO3dUR-4S0W1Fep4AaABAg",
+        "author": "@Condescendente-W",
+        "author_id": "UC1A7aCO_6pXptga_wmVcyaA",
+        "text": "\"Quem nos critica é criminoso\"\n\nSão crianças brincando de política.",
+        "likes": 56,
+        "timestamp": 1790427600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxGAoxRTfGM6LL-HQR4AaABAg",
+        "author": "@alexandrerezende2807",
+        "author_id": "UC5VcErpbM5n8TUdgjG8B5-w",
+        "text": "Os caras são muito autoritários, com essa atitude só perdem votos.",
+        "likes": 37,
+        "timestamp": 1790427600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzYj37NjA7_CtneSGl4AaABAg",
+        "author": "@fredbarradas4606",
+        "author_id": "UCBF3Ddc5lC-8oncUkyTWCVQ",
+        "text": "Pensei que não fosse possível, mas a baixa qualidade dos políticos do MBL me espanta.",
+        "likes": 19,
+        "timestamp": 1790431200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwOpyyzHxO0VyY0ozt4AaABAg",
+        "author": "@EduardoSantos-xp2tc",
+        "author_id": "UCD9DyRidGwx99tVgKjq1GVg",
+        "text": "É pior q seita",
+        "likes": 19,
+        "timestamp": 1790427600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzhdMRYXKdWnoiqAnp4AaABAg",
+        "author": "@jabazap",
+        "author_id": "UCq6-p4IdNJ5VRYDlTtd9feg",
+        "text": "E o mamato \"eu quero te preservar\". Como se um apresentador de podcast precisasse de babá. É uma cachorrada sem tamanho.",
+        "likes": 18,
+        "timestamp": 1790427600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxmG5nYZHdDve19EEJ4AaABAg",
+        "author": "@MathSKS",
+        "author_id": "UCEqK9ThMs5rfqPGqgc5ZCuw",
+        "text": "Eu acho incrível que TODO MUNDO ta errado, so o MBL e o Missao q estao certos em tudo\n\nEles sao os pobres coitados e as vitimas, mesmo tendo uma porrada de video e tweet deles fazendo e falando todo tipo de merda, mas eles são sempre certos",
+        "likes": 17,
+        "timestamp": 1790431200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwbtXlmIS1vYlmNNhp4AaABAg",
+        "author": "@kevinjorgelopes",
+        "author_id": "UCPiqhREVO1jgOLCpfBQ_ptQ",
+        "text": "Força Zezo na luta contra o lixo do MBL",
+        "likes": 17,
+        "timestamp": 1790427600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzJg2ZHwJBnWB3HD_F4AaABAg",
+        "author": "@SSiemel",
+        "author_id": "UCFPT0E6ypWmuJiRkg1jPJtQ",
+        "text": "O Sojado santos dando chilique 😂",
+        "likes": 16,
+        "timestamp": 1790427600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzGzW9RlQQReJpwZCR4AaABAg",
+        "author": "@weslleyboavida1589",
+        "author_id": "UCvvgYauy80dNQeVKTmNmfFA",
+        "text": "Agora tão acusando o Nando de querer a guarda da sobrinha do Renan Santos 😂😂😂😂😂😂😂😂",
+        "likes": 16,
+        "timestamp": 1790427600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxwGCk2SxVZr-4sxFR4AaABAg",
+        "author": "@_Tezoro_",
+        "author_id": "UCnGfVH_3JBpUf8PZUidEyRA",
+        "text": "Renato Batista não, \"Cool de Areia\" kkkkkkkkkk",
+        "likes": 15,
+        "timestamp": 1790431200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzCOGKe0jwT6S8a1Od4AaABAg",
+        "author": "@immany5562",
+        "author_id": "UCbApVE3f-0TBuc3aA5kgnLw",
+        "text": "Os caras não deviam nem ter ido falar com o Renan, vergonhoso…..",
+        "likes": 14,
+        "timestamp": 1790431200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxmnPTeRAbaS-uouYJ4AaABAg",
+        "author": "@RonertoN7",
+        "author_id": "UCBE6EAv5wmG5TxLtxoZNxQw",
+        "text": "ué, os caras foram na caravana para serem enquadrados e humilhados por politicos? é isso msm?\nse for isso mesmo, bem feito pra eles, espero que abram os olhos",
+        "likes": 13,
+        "timestamp": 1790427600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwewb59w1XNZP-4cp54AaABAg",
+        "author": "@immany5562",
+        "author_id": "UCbApVE3f-0TBuc3aA5kgnLw",
+        "text": "Tudo que o Nando Moura falou ele mostrou os caras falando às asneiras.  Não tem como passar pano.",
+        "likes": 12,
+        "timestamp": 1790431200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgybyFxmECWhzrQxUc94AaABAg",
+        "author": "@nadaprafala",
+        "author_id": "UCbP_nE3C6WkDLCvkFLsFBxw",
+        "text": "Caramba, tenho o mesmo pensamento, vão rebaixar o Junito, provavelmente ele vai ficar puto e pode começar a soltar podres do MBL",
+        "likes": 12,
+        "timestamp": 1790431200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxRK-At7RDhkth9DZ94AaABAg",
+        "author": "@Tsts-w1s",
+        "author_id": "UC_XtfYJPPKTijNvowYbKaMQ",
+        "text": "Isso é pq n tem o poder. Por enquanto é tapa na cara, depois é prendeu mamou.",
+        "likes": 11,
+        "timestamp": 1790427600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwJOZpVLm1y--OqQH94AaABAg",
+        "author": "@torne-secatolico4217",
+        "author_id": "UC064zIEe6qqKWdiTTY7ILKg",
+        "text": "Ow meoow, tão me acusando de usar bot meoow, logo eu que tenho irmã lutando pela tutela de alguém meoow",
+        "likes": 10,
+        "timestamp": 1790434800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzJwSUqVqLBiRl-V7J4AaABAg",
+        "author": "@verdadeiroirmaodogemeseduu179",
+        "author_id": "UCPluBn8F6zb3wNGJdHn5T1Q",
+        "text": "Ontem eu vi um vídeo do um cara fazendo mamãe falei com os militantes do mbl e adivinha o que aconteceu kkkk.",
+        "likes": 10,
+        "timestamp": 1790431200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwGqYzYwytewes3DRt4AaABAg",
+        "author": "@immany5562",
+        "author_id": "UCbApVE3f-0TBuc3aA5kgnLw",
+        "text": "Candidato de internet, o cara não tem emocional, ele não tem o dom para ser um líder do povo",
+        "likes": 9,
+        "timestamp": 1790431200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxuGusN9es8p8YfH2t4AaABAg.AbDcVeD87QgAbDd9N9gNoX",
+        "author": "@HyakuSh1ki",
+        "author_id": "UCM2kcQZTEy-rUu9wCmxXklQ",
+        "text": "O mbl muda a história toda vez que se explicam, não tem como escutar os caras.",
+        "likes": 8,
+        "timestamp": 1790427600,
+        "parent_id": "UgxuGusN9es8p8YfH2t4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzGzW9RlQQReJpwZCR4AaABAg.AbDbsJEZSqAAbDeeUEl8oL",
+        "author": "@SSiemel",
+        "author_id": "UCFPT0E6ypWmuJiRkg1jPJtQ",
+        "text": "Herói\n\nTirar uma criança da família santos é salvá-la 😂",
+        "likes": 8,
+        "timestamp": 1790431200,
+        "parent_id": "UgzGzW9RlQQReJpwZCR4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzGzW9RlQQReJpwZCR4AaABAg.AbDbsJEZSqAAbDiR_mZ5hB",
+        "author": "@Alex-d1f5e",
+        "author_id": "UCg-8LQQaSUADLNlXE47YLFQ",
+        "text": "Amanhã eles revelam que o Nando Moura estava na Ilha do Epstein. Depois vão revelar que foi o Nando que desviveu a Marielle.\nNando Moura Hipotético.",
+        "likes": 7,
+        "timestamp": 1790431200,
+        "parent_id": "UgzGzW9RlQQReJpwZCR4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw1q7D8-Ewc8N7cE3t4AaABAg",
+        "author": "@lukas-s4v6t",
+        "author_id": "UCJ0f0lYtKZCQeVRsH4kW4pA",
+        "text": "O nível de ego dessa galera: Não querem ser criticados kkkkk. Vários perfis de esquerda criticando o Flávio e o Flávio cagando e andando e do mesmo jeito acontece com o Lula. Só o MBL não gosta de ser questionado. Tudo isso serviu para mostrar quem é o MBL de verdade: Um bando de caras egocêntricos que não têm inteligência emocional e extremistas. \n\n\nPercebam que a turma do MBL nunca rebate o que o Nando fala e sim tenta descredibilizar o Nando como pessoa. Já os fãs tentam usar desculpas estúpidas como \"Yarvin é judeu, logo não é extremista\" ou seja, ignoram toda a critica embasada do Nando, tirando do UC um argumento que só serve para tentar defender o político de estimação.",
+        "likes": 6,
+        "timestamp": 1790431200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxuGusN9es8p8YfH2t4AaABAg.AbDcVeD87QgAbDf1BYbcnE",
+        "author": "@jabazap",
+        "author_id": "UCq6-p4IdNJ5VRYDlTtd9feg",
+        "text": "Você tem o seu direito de se compadecer com o MBL, mas não espere que os outros tenham essa boa vontade, especialmente o Nando Moura que o Renan disse explicitamente que queria fazer ele sofrer até os últimos dias da vida dele.",
+        "likes": 6,
+        "timestamp": 1790431200,
+        "parent_id": "UgxuGusN9es8p8YfH2t4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxTRPOBSBd1GqSWP6N4AaABAg",
+        "author": "@anthrax2413",
+        "author_id": "UCvgDeuMmGIjedHEi_xkxVoA",
+        "text": "Quer dizer que pro Arthur, \"cavalidade\" (suponho que seja cavalheirismo) só vale quando os dois lados praticam. Mas eles podem atacar todo mundo, chamar de bandido, de criminoso, que vai acabar com a pessoa, que vai matar. O Flavio mesmo é atacado o tempo todo por eles, mesmo após o cara se solidarizar com a censura que sofreram do Toffoli. O Renan disse em live que acabaria com o Zema se este ficasse no caminho deles, sendo que o Zema nunca nem falou um A deles. \nEssa turma é muito canalha",
+        "likes": 5,
+        "timestamp": 1790431200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwG15yPNAFTgJ9Q6ZZ4AaABAg.AbDdbjAuJwKAbDevqvvEAH",
+        "author": "@karlaescopelli2428",
+        "author_id": "UCNo6FxCItUE1Ub2_z4h6z8g",
+        "text": "Hahahhahaaaaa. Chora mais, felina, mas não manda áudio pq eu quero que vcs se lasquem!!",
+        "likes": 5,
+        "timestamp": 1790431200,
+        "parent_id": "UgwG15yPNAFTgJ9Q6ZZ4AaABAg",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgxMqbyz6-Gv8dtN6dl4AaABAg",
+        "author": "@MR.CL0WN777",
+        "author_id": "UCIUA2NgI3GcFM3cf6thnv5g",
+        "text": "Zezo e nesse video ai da carava o Rodrigão faz pequenos questionamentos e os caras já vão ficando desconfortáveis \nolha a estratégia do Renato no minuto 49:58 já estava falando que o Rodrigão era leva e traz, o pessoal falava mal dele nos bastidores... e o Rodrigão disse no minuto 54:57 que não levariam EX- MBLS no podcast! blz o podcast é dele mas os caras não querem ouvir o outro lado da moeda é só a narrativa do MBL.",
+        "likes": 2,
+        "timestamp": 1790434800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgysC61ifc0Lxz-ryCp4AaABAg",
+        "author": "@sky1n0",
+        "author_id": "UCW44Go-WBJ3rbOAUI2tBJ5A",
+        "text": "5:36 Quando o bicho pega bota culpa no cara, tá certo KKKKKKK quando fica feio agir nem bando de animal, ficar tudo feliz com a censura que a merda desse partido tá fazendo e daí cair na real que ficou feio pra imagem deles daí tem que botar culpa no Renato KKKKKKKK não que o Renato não tenha culpa, ele tem sim! Mas que é engraçado é.",
+        "likes": 2,
+        "timestamp": 1790427600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzyzRmRsiBlNRG6DWl4AaABAg",
+        "author": "@edmilsonoliveira4810",
+        "author_id": "UCw4e2b2WQUcRPycjNOZVaWw",
+        "text": "4:09 puta audiência em kkkk",
+        "likes": 1,
+        "timestamp": 1790434800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw4py71q3QOkhor_ad4AaABAg",
+        "author": "@vitormrmr",
+        "author_id": "UCN-JSC4RcKVy1UdLGWDI4mg",
+        "text": "4:10 nem as candidatas mulher fazem esse escarcéu",
+        "likes": 1,
+        "timestamp": 1790431200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyALqRQTXAv8BE7JK14AaABAg",
+        "author": "@tomas_louco",
+        "author_id": "UCsc2_wzkbSSbKlAavJKpQuA",
+        "text": "5:16 ei zezo, na verdade tem um corte dessa conversa que o Renan santos fala sobre esse tal de Emanuel \nÉ melhor que você procure, mas o Renan basicamente falou que ele era um apoiador do missão que pouco falou com ele, mas ele contradisse desesperadamente o documento que o Nando tinha pego porque ele disse que era meramente um doador, e que não apoiava nada que o cara falava como phallic man, novamente se contradizendo\nEu quero que você procure esse clipe pra ver se vale comentar",
+        "likes": 1,
+        "timestamp": 1790431200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxXkT59yQhSIx8q6RV4AaABAg",
+        "author": "@jeantyrrr",
+        "author_id": "UCgvcIe4ccLOGSGztZZkboyg",
+        "text": "0:23 o terceiro é o convidado😅\nTa assistindo tanto video de felina que ta fazendo mal.😂",
+        "likes": 1,
+        "timestamp": 1790431200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzfmg-M4IDtKQRSd814AaABAg",
+        "author": "@ArthurCCSS",
+        "author_id": "UC3s-ewRfoVuN45ZQKwIhGeA",
+        "text": "5:37 Diga-se de passagem, ele já tá meio acostumado com isso 😂😂",
+        "likes": 0,
+        "timestamp": 1790434800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgymyJGh5-q8ceXX0kd4AaABAg",
+        "author": "@vitormrmr",
+        "author_id": "UCN-JSC4RcKVy1UdLGWDI4mg",
+        "text": "7:15 um expurgo",
+        "likes": 0,
+        "timestamp": 1790431200,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgyXRHN31VBJx-0k9t54AaABAg",
+        "author": "@augustogava6243",
+        "author_id": "UCfJJR3NGDkuKcv9TfTRVY2Q",
+        "text": "Tu e tão sujo que nem postou corte completo fez corte do corte, pqp",
+        "likes": 0,
+        "timestamp": 1790442120,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxVNmp9jeoOYA81kPB4AaABAg",
+        "author": "@OCaraComumYT",
+        "author_id": "UCkSVRfYC_io6DSkrwt3LwCg",
+        "text": "3 irmãos o terceiro é o convidado por isso o nome.\n\nAgora se eu fosse o dono do podcast quando o Renan falou \"Eu só sirvo para dar audiência \" Naquela hora eu sairia do ônibus e cancelaria a entrevista, 2500 pessoas assistindo apenas, se lascar.",
+        "likes": 0,
+        "timestamp": 1790440500,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxFCdlQYQACWI3JBqh4AaABAg",
+        "author": "@Andarilho1974",
+        "author_id": "UC0rKMVBCe3O-FSjEHHTWgjQ",
+        "text": "\"Não vamos questionar nada.\n\nDepois que chegarmos ao poder, e tivermos poder de mandar matar qualquer um que classificarmos como faccionados, ai sim, você aparece e critica. Mas não agora.\"\n\nDu Pau.",
+        "likes": 0,
+        "timestamp": 1790438400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx3rbq9irv_CeuQiPh4AaABAg",
+        "author": "@suaintro6007",
+        "author_id": "UCFjsmLQiMYbTgd6rUcw-6NQ",
+        "text": "o MBL infelizmente se tornou o grupo político mais sem noção, tudo alimentado por um bando de Enzos Cabaços de condomínio 😅😅😅",
+        "likes": 0,
+        "timestamp": 1790438400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxlES-VWDA_rux_I4h4AaABAg",
+        "author": "@FelipeDRom",
+        "author_id": "UCkh-V2e3y4Hry6HsGQVCs1Q",
+        "text": "Quero ver esses áudios e provas que disseram que têm.\nSe for verdade, aí é uma canalhice pura usar a criança. Se for mentira, precisam ser penalizados urgentemente por usar a própria sobrinha para se vitimizar. Atualmente, não duvido de nenhuma das hipóteses",
+        "likes": 0,
+        "timestamp": 1790438400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzfmg-M4IDtKQRSd814AaABAg",
+        "author": "@ArthurCCSS",
+        "author_id": "UC3s-ewRfoVuN45ZQKwIhGeA",
+        "text": "5:37 Diga-se de passagem, ele já tá meio acostumado com isso 😂😂",
+        "likes": 0,
+        "timestamp": 1790434800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzLm4qxlqqFs2rfMD54AaABAg",
+        "author": "@jaderZK",
+        "author_id": "UCpf-5SlIeMe4t91yWTKZwrw",
+        "text": "Que nojo do mamato, ta sempre de risadinha",
+        "likes": 0,
+        "timestamp": 1790434800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxFe-ZctI4VMCF5hgN4AaABAg.AbDmSrv2hBmAbDnJjquzOY",
+        "author": "@KinzelCS",
+        "author_id": "UC85LtQyeVugS49OVafKSmMA",
+        "text": "eu ia comentar isso kkkkk",
+        "likes": 0,
+        "timestamp": 1790434800,
+        "parent_id": "UgxFe-ZctI4VMCF5hgN4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzv9JMd1i2Fpo1flnV4AaABAg.AbDmFXJgCFBAbE-8aLo0dh",
+        "author": "@Veronica.Oliveira",
+        "author_id": "UCpoSN_DjhC0aGcVvLM7MXLQ",
+        "text": "E o Nando respondeu a um comentário sobre isso falando que era mentira, o pai da criança procurou ele, e disse que não via mais a filha que era um tipo de sequestro.",
+        "likes": 0,
+        "timestamp": 1790440920,
+        "parent_id": "Ugzv9JMd1i2Fpo1flnV4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy9JixrautU7FBgUoF4AaABAg",
+        "author": "@JosuéMagno-x2i",
+        "author_id": "UCE7z1c7rrdI-geq6UyHbM2A",
+        "text": "Oncinha é tudo mau caráter, não querem volta no Bolsonaro filho(que eu odeio) porque processa,mas passa pano para a censura que o missão está fazendo",
+        "likes": 0,
+        "timestamp": 1790431200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxwGCk2SxVZr-4sxFR4AaABAg.AbDhs3K9lSxAbDujtGLkWa",
+        "author": "@amadeusagripino6862",
+        "author_id": "UCmZugNs1jtVbgtCqY4rWTXQ",
+        "text": "DI LA CE RA DO kkkkkkkkkk",
+        "likes": 0,
+        "timestamp": 1790438400,
+        "parent_id": "UgxwGCk2SxVZr-4sxFR4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxwGCk2SxVZr-4sxFR4AaABAg.AbDhs3K9lSxAbDwxCOqHPQ",
+        "author": "@Veronica.Oliveira",
+        "author_id": "UCpoSN_DjhC0aGcVvLM7MXLQ",
+        "text": "😂😂😂😂",
+        "likes": 0,
+        "timestamp": 1790438400,
+        "parent_id": "UgxwGCk2SxVZr-4sxFR4AaABAg",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "Ugw8EO3dUR-4S0W1Fep4AaABAg.AbDb3d7QMs7AbDuX55WP1N",
+        "author": "@PABLOCARRIELPEDROSO2004",
+        "author_id": "UCC1evVp8jgaAumGqC8dBRHw",
+        "text": " @marcaopenas7329 verdade essa rolha de poço não vai ganhar nem para síndico de prédio.",
+        "likes": 1,
+        "timestamp": 1790438400,
+        "parent_id": "Ugw8EO3dUR-4S0W1Fep4AaABAg.AbDb3d7QMs7AbDuGWrJz1b",
+        "is_reply": true
+      },
+      {
+        "id": "Ugymz44JnyUyYKR5ufp4AaABAg",
+        "author": "@VirgilBoladão",
+        "author_id": "UCqy7g8bi9ct1XzKeDOz4a8g",
+        "text": "O MBL me lembra mto os Nzts antes de chegarem ao poder nos anos 30.",
+        "likes": 2,
+        "timestamp": 1790434800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzV24JJ9ExGRWJ9aRR4AaABAg",
+        "author": "@andreslide7851",
+        "author_id": "UCtRkRXR05Diaol-8Wxhk_jg",
+        "text": "Povo estranho esse do MBL",
+        "likes": 2,
+        "timestamp": 1790434800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxMqbyz6-Gv8dtN6dl4AaABAg",
+        "author": "@MR.CL0WN777",
+        "author_id": "UCIUA2NgI3GcFM3cf6thnv5g",
+        "text": "Zezo e nesse video ai da carava o Rodrigão faz pequenos questionamentos e os caras já vão ficando desconfortáveis \nolha a estratégia do Renato no minuto 49:58 já estava falando que o Rodrigão era leva e traz, o pessoal falava mal dele nos bastidores... e o Rodrigão disse no minuto 54:57 que não levariam EX- MBLS no podcast! blz o podcast é dele mas os caras não querem ouvir o outro lado da moeda é só a narrativa do MBL.",
+        "likes": 2,
+        "timestamp": 1790434800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyWYDD5dNvUTUgxVOd4AaABAg",
+        "author": "@Yujim-WS",
+        "author_id": "UCZOYYniCxY1du_LOe-XzNFQ",
+        "text": "\"É você que dá audiência pra todo mundo, essa que é a merda.\" \n\nRenan Prantos, pra mim admitiu que não queria que o Nando fosse aos podcasts. Pra mim não está mais no falaro.",
+        "likes": 2,
+        "timestamp": 1790434800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzdTbIrXHfGESS0Sdt4AaABAg",
+        "author": "@opiniãonalinha",
+        "author_id": "UCcsqzy7TdnAhF258uJ1Nv4Q",
+        "text": "tem gente do MBL dizendo que o Nando que pagou pra colocar os Bots ate o Brigadeiro disse que o Nando ta usando isso é um nané essse brigadeiro e ainda ele dizendo que o Nando ta forjando documentos kkkkk",
+        "likes": 2,
+        "timestamp": 1790431200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx9hRs9HUF1p-WBK8x4AaABAg",
+        "author": "@leandrotavares8195",
+        "author_id": "UCw15mTaRUyilSosHtxz3E3Q",
+        "text": "Eles mesmos ficam se sabotando",
+        "likes": 2,
+        "timestamp": 1790431200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwmUGgRZr1R8fBlUGd4AaABAg",
+        "author": "@mateusfs111",
+        "author_id": "UCbdR4BvuNMx_tCm_5a91DXA",
+        "text": "ZezoWeg é um criminoso. \nAssinado: MBL 😂",
+        "likes": 2,
+        "timestamp": 1790431200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwG15yPNAFTgJ9Q6ZZ4AaABAg.AbDdbjAuJwKAbDjNp4Bp_Y",
+        "author": "@JosuéMagno-x2i",
+        "author_id": "UCE7z1c7rrdI-geq6UyHbM2A",
+        "text": "É um cidadão contra um partido sim,acorda cara",
+        "likes": 2,
+        "timestamp": 1790431200,
+        "parent_id": "UgwG15yPNAFTgJ9Q6ZZ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgysC61ifc0Lxz-ryCp4AaABAg",
+        "author": "@sky1n0",
+        "author_id": "UCW44Go-WBJ3rbOAUI2tBJ5A",
+        "text": "5:36 Quando o bicho pega bota culpa no cara, tá certo KKKKKKK quando fica feio agir nem bando de animal, ficar tudo feliz com a censura que a merda desse partido tá fazendo e daí cair na real que ficou feio pra imagem deles daí tem que botar culpa no Renato KKKKKKKK não que o Renato não tenha culpa, ele tem sim! Mas que é engraçado é.",
+        "likes": 2,
+        "timestamp": 1790427600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzJg2ZHwJBnWB3HD_F4AaABAg.AbDd0WkxtubAbDuz0rqC80",
+        "author": "@SSiemel",
+        "author_id": "UCFPT0E6ypWmuJiRkg1jPJtQ",
+        "text": "​ @ArthurCCSS 😂😂😂\nPior q tem q tomar cuidado mesmo \nEle pode morder o saco",
+        "likes": 2,
+        "timestamp": 1790438400,
+        "parent_id": "UgzJg2ZHwJBnWB3HD_F4AaABAg.AbDd0WkxtubAbDqia8SiPT",
+        "is_reply": true
+      },
+      {
+        "id": "UgyFl7yq2CWAJHg1xlx4AaABAg.AbDcT1oVEZNAbDiiKi07Cf",
+        "author": "@josueworkout",
+        "author_id": "UCnMWmvsl_fVO2efSSYJYVJA",
+        "text": "​ @larasouza5435 grande argumento felina kkkkk",
+        "likes": 2,
+        "timestamp": 1790431200,
+        "parent_id": "UgyFl7yq2CWAJHg1xlx4AaABAg.AbDcT1oVEZNAbDgP0mwpG-",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgxpWLulG6gqXiJEmgl4AaABAg.AbDgljke7v5AbDhDxfNukV",
+        "author": "@vitormrmr",
+        "author_id": "UCN-JSC4RcKVy1UdLGWDI4mg",
+        "text": "O Nando errou em vários momentos contra o Chief. Mas acredito que em algum momento essa treta do mbl pode forçar uma reconciliação de ambos",
+        "likes": 1,
+        "timestamp": 1790431200,
+        "parent_id": "UgxpWLulG6gqXiJEmgl4AaABAg",
+        "is_reply": true
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@Veronica.Oliveira",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 4,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂"
+      },
+      {
+        "autor": "@Valentina_Bittencourt",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 31,
+        "emoji_puro": false,
+        "texto": "KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@Ogbrlmonteiro",
+        "likes": 1,
+        "h_char": 0.5,
+        "chars": 9,
+        "emoji_puro": false,
+        "texto": "Kkkkkkkkk"
+      },
+      {
+        "autor": "@MG-GSG",
+        "likes": 0,
+        "h_char": 0.81,
+        "chars": 4,
+        "emoji_puro": false,
+        "texto": "oiii"
+      },
+      {
+        "autor": "@amadeusagripino6862",
+        "likes": 0,
+        "h_char": 2.46,
+        "chars": 25,
+        "emoji_puro": false,
+        "texto": "DI LA CE RA DO kkkkkkkkkk"
+      },
+      {
+        "autor": "@JosuéMagno-x2i",
+        "likes": 1,
+        "h_char": 2.7,
+        "chars": 26,
+        "emoji_puro": false,
+        "texto": "Kkkkkkkkkkkk, tenho dó não"
+      },
+      {
+        "autor": "@lucasssss135",
+        "likes": 1,
+        "h_char": 2.97,
+        "chars": 15,
+        "emoji_puro": false,
+        "texto": "Futuro é guloso"
+      },
+      {
+        "autor": "@vitormrmr",
+        "likes": 4,
+        "h_char": 3.08,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "Totalitários"
+      },
+      {
+        "autor": "@FranciscoAlves-o8v",
+        "likes": 1,
+        "h_char": 3.15,
+        "chars": 23,
+        "emoji_puro": false,
+        "texto": "Não eu n gosto dos dois"
+      },
+      {
+        "autor": "@LuisAntonioThomazi",
+        "likes": 3,
+        "h_char": 3.24,
+        "chars": 16,
+        "emoji_puro": false,
+        "texto": "Estilo Jim Jones"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@rafaelzinhoo1000",
+        "likes": 0,
+        "h_char": 4.68,
+        "chars": 389,
+        "emoji_puro": false,
+        "texto": "​ @gastonriesgo também foi meio que um DIREITO DE RESPOSTA, vamos lembrar que o Renato (ou MAMATO ou Cool de areia..) estava DESESPERADO querendo estar no mesmo podcast que o Nando for para responder as falas do Nando, ele quer o mesmo espaço. Então   esses 2 dos três irmãos já aproveitaram que já iam na caravana/ônibus e já começaram a conversar com eles dando esse direito de resposta."
+      },
+      {
+        "autor": "@lukas-s4v6t",
+        "likes": 6,
+        "h_char": 4.54,
+        "chars": 685,
+        "emoji_puro": false,
+        "texto": "O nível de ego dessa galera: Não querem ser criticados kkkkk. Vários perfis de esquerda criticando o Flávio e o Flávio cagando e andando e do mesmo jeito acontece com o Lula. Só o MBL não gosta de ser questionado. Tudo isso serviu para mostrar quem é o MBL de verdade: Um bando de caras egocêntricos que não têm inteligência emocional e extremistas. \n\n\nPercebam que a turma do MBL nunca rebate o que o Nando fala e sim tenta descredibilizar o Nando como pessoa. Já os fãs tentam usar desculpas estúpidas como \"Yarvin é judeu, logo não é extremista\" ou seja, ignoram toda a critica embasada do Nando, tirando do UC um argumento que só serve para tentar defender o político de estimação."
+      },
+      {
+        "autor": "@robertfonseca08",
+        "likes": 3,
+        "h_char": 4.53,
+        "chars": 97,
+        "emoji_puro": false,
+        "texto": "​ @larasouza5435 qual é o problema? O MBL tem congresso com o Salsicha de espadinha e ta tudo bem"
+      },
+      {
+        "autor": "@MR.CL0WN777",
+        "likes": 2,
+        "h_char": 4.53,
+        "chars": 423,
+        "emoji_puro": false,
+        "texto": "Zezo e nesse video ai da carava o Rodrigão faz pequenos questionamentos e os caras já vão ficando desconfortáveis \nolha a estratégia do Renato no minuto 49:58 já estava falando que o Rodrigão era leva e traz, o pessoal falava mal dele nos bastidores... e o Rodrigão disse no minuto 54:57 que não levariam EX- MBLS no podcast! blz o podcast é dele mas os caras não querem ouvir o outro lado da moeda é só a narrativa do MBL."
+      },
+      {
+        "autor": "@marcaopenas7329",
+        "likes": 0,
+        "h_char": 4.47,
+        "chars": 172,
+        "emoji_puro": false,
+        "texto": "Exato, certos nichos obscuros do MBL sempre diziam \"precisamos de um novo Cesar, um novo Napoleão\" é sério que veem nesse inútil desequilibrado um líder pra mudar a nação ?"
+      },
+      {
+        "autor": "@sky1n0",
+        "likes": 2,
+        "h_char": 4.45,
+        "chars": 336,
+        "emoji_puro": false,
+        "texto": "5:36 Quando o bicho pega bota culpa no cara, tá certo KKKKKKK quando fica feio agir nem bando de animal, ficar tudo feliz com a censura que a merda desse partido tá fazendo e daí cair na real que ficou feio pra imagem deles daí tem que botar culpa no Renato KKKKKKKK não que o Renato não tenha culpa, ele tem sim! Mas que é engraçado é."
+      },
+      {
+        "autor": "@Maggotsilva",
+        "likes": 1,
+        "h_char": 4.45,
+        "chars": 285,
+        "emoji_puro": false,
+        "texto": "Nada Isso ai tudo É estratégico pra Aparecer a Qualquer Custo e Divulgar o Nome Do partido. Mais uma Parte Podre do Sistema.Atual. o Mbl foram Alimentados por Ongs Americanas Pra Servir Ocupar o Espaço de uma Terceira via real Autentica Com preocupação reais Com Soberania e Segurança."
+      },
+      {
+        "autor": "@saquei106",
+        "likes": 3,
+        "h_char": 4.42,
+        "chars": 262,
+        "emoji_puro": false,
+        "texto": "eu não acho que eles vão fazer autocrítica nenhuma, o Renan arrogante como ele é, vai dizer que o Brasil não quer mudar e dana-se, a única militância que resta pro MBL são esses extremistas burros, pq quem vê os pobres deixa os caras, então eles já tão sem saída"
+      },
+      {
+        "autor": "@eericc-ee8gt",
+        "likes": 0,
+        "h_char": 4.41,
+        "chars": 211,
+        "emoji_puro": false,
+        "texto": "O problema do Nando é que ele é incoerente igual os lixos do MBL, nesse 3 irmãos ele teve a cara de pau de dizer que nunca chamou o Chief de N4zista e R4cista. E ainda vai ter gente que acredita nessa fala dele."
+      },
+      {
+        "autor": "@lucasssss135",
+        "likes": 3,
+        "h_char": 4.4,
+        "chars": 454,
+        "emoji_puro": false,
+        "texto": "Po Zezo, faz um vídeo sobre o Missão adotando a mesma estratégia do PT, de tentar criar narrativa de interferência americana na eleição. Pra tentar tirar o Flávio/cancelar a eleição. \n\n\nTão afirmando interferência, pq deputados americanos aleatórios postaram no perfil pessoal deles uma print falando que o Flávio Bolsonaro estava em 1 lugar na Polymarket (site de apostas internacional). \n\nAí o MBL e o PT tão tentando falar que isso seria interferência"
+      }
+    ]
+  }
+}

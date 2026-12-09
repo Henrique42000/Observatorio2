@@ -1,0 +1,498 @@
+{
+  "total_messages": 3131,
+  "video_id": "l9OvedoJ_Qk",
+  "telemetria": {
+    "total_com_timestamp": 3131,
+    "total_sem_timestamp": 0,
+    "picos_anomalos": [],
+    "distribuicao_horaria": [],
+    "periodo": {
+      "inicio": "2026-08-21 21:00:00",
+      "fim": "2026-09-04 19:10:00",
+      "duracao_minutos": 20050
+    }
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.957,
+      "media_shannon_palavra": 3.493,
+      "media_herdans_c": 0.977,
+      "sinteticos_estimados": 16,
+      "organicos_estimados": 2866
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 3030,
+    "textos_unicos": 2938,
+    "pares_jaccard_confirmados": 148,
+    "grupos_near_dup": 32,
+    "scripts_coordenados_multi_autor": [
+      {
+        "texto_amostra": "Flávio Bolsonaro 22",
+        "ocorrencias": 4,
+        "autores_distintos": 2,
+        "razao_autores": 0.5,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 4
+      },
+      {
+        "texto_amostra": "Renan Santos 14",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Pra quem não sabe esse ai apoiou o Lula em 2022 e é do partido do caneta azul.",
+        "ocorrencias": 7,
+        "autores_distintos": 1,
+        "razao_autores": 0.143,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 1
+      },
+      {
+        "texto_amostra": "Porque você vota no Flávio Bolsonaro no segundo turno?",
+        "ocorrencias": 2,
+        "autores_distintos": 1,
+        "razao_autores": 0.5,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      }
+    ],
+    "scripts_suspeitos": [
+      {
+        "texto_amostra": "Tem meu voto",
+        "ocorrencias": 17,
+        "autores_distintos": 17,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 6
+      },
+      {
+        "texto_amostra": "Meu voto é dele",
+        "ocorrencias": 11,
+        "autores_distintos": 11,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 5
+      },
+      {
+        "texto_amostra": "Ganhou meu voto",
+        "ocorrencias": 8,
+        "autores_distintos": 8,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 6
+      },
+      {
+        "texto_amostra": "Meu Presidente",
+        "ocorrencias": 7,
+        "autores_distintos": 7,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "Meu candidato",
+        "ocorrencias": 7,
+        "autores_distintos": 7,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 4
+      },
+      {
+        "texto_amostra": "já tem meu voto.",
+        "ocorrencias": 7,
+        "autores_distintos": 7,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 4
+      },
+      {
+        "texto_amostra": "7️⃣0️⃣🇧🇷✅🧠",
+        "ocorrencias": 5,
+        "autores_distintos": 5,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 5
+      },
+      {
+        "texto_amostra": "Meu voto é seu!",
+        "ocorrencias": 4,
+        "autores_distintos": 4,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Vou votar nele!!!",
+        "ocorrencias": 4,
+        "autores_distintos": 4,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 4
+      },
+      {
+        "texto_amostra": "Augusto Cury 70",
+        "ocorrencias": 4,
+        "autores_distintos": 4,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "Meu melhor  candidato",
+        "ocorrencias": 4,
+        "autores_distintos": 4,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 4
+      },
+      {
+        "texto_amostra": "Parabéns Augusto Cury",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "Meu voto e dele",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Muito bom",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "👏👏👏👏👏👏👏👏👏👏",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 3
+      }
+    ],
+    "ruido_filtrado": [],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 2217,
+    "autores_msg_unica": 1751,
+    "top_spammers": [
+      {
+        "autor": "@GabrielLincon-on9hm",
+        "total_msgs": 50,
+        "entropia_char_media": 3.853,
+        "entropia_palavra_media": 2.178,
+        "ttr_global": 0.517,
+        "single_topic_ratio": 0.46,
+        "suspeito": false
+      },
+      {
+        "autor": "@alitheiabrasil9008",
+        "total_msgs": 31,
+        "entropia_char_media": 4.173,
+        "entropia_palavra_media": 4.885,
+        "ttr_global": 0.163,
+        "single_topic_ratio": 0.097,
+        "suspeito": false
+      },
+      {
+        "autor": "@ricardovieira5550",
+        "total_msgs": 16,
+        "entropia_char_media": 4.128,
+        "entropia_palavra_media": 3.963,
+        "ttr_global": 0.473,
+        "single_topic_ratio": 0.125,
+        "suspeito": false
+      },
+      {
+        "autor": "@iaraqaiabi",
+        "total_msgs": 14,
+        "entropia_char_media": 4.2,
+        "entropia_palavra_media": 4.001,
+        "ttr_global": 0.542,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@mizadabbadia6652",
+        "total_msgs": 13,
+        "entropia_char_media": 3.947,
+        "entropia_palavra_media": 2.358,
+        "ttr_global": 0.52,
+        "single_topic_ratio": 0.385,
+        "suspeito": false
+      },
+      {
+        "autor": "@dscopy9840",
+        "total_msgs": 13,
+        "entropia_char_media": 4.182,
+        "entropia_palavra_media": 4.236,
+        "ttr_global": 0.099,
+        "single_topic_ratio": 0.077,
+        "suspeito": false
+      },
+      {
+        "autor": "@dropxxxxx",
+        "total_msgs": 13,
+        "entropia_char_media": 4.032,
+        "entropia_palavra_media": 3.816,
+        "ttr_global": 0.681,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@frantavares8481",
+        "total_msgs": 11,
+        "entropia_char_media": 3.699,
+        "entropia_palavra_media": 2.826,
+        "ttr_global": 0.788,
+        "single_topic_ratio": 0.091,
+        "suspeito": false
+      },
+      {
+        "autor": "@nelson_souza_neto",
+        "total_msgs": 11,
+        "entropia_char_media": 4.246,
+        "entropia_palavra_media": 4.269,
+        "ttr_global": 0.552,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@kesiaraquelb3775",
+        "total_msgs": 10,
+        "entropia_char_media": 3.647,
+        "entropia_palavra_media": 3.004,
+        "ttr_global": 0.656,
+        "single_topic_ratio": 0.3,
+        "suspeito": false
+      },
+      {
+        "autor": "@daisydaisydaisy6806",
+        "total_msgs": 10,
+        "entropia_char_media": 3.909,
+        "entropia_palavra_media": 2.666,
+        "ttr_global": 0.595,
+        "single_topic_ratio": 0.2,
+        "suspeito": false
+      },
+      {
+        "autor": "@egarcia.",
+        "total_msgs": 9,
+        "entropia_char_media": 4.35,
+        "entropia_palavra_media": 4.625,
+        "ttr_global": 0.1,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@manuelmessias536",
+        "total_msgs": 9,
+        "entropia_char_media": 2.876,
+        "entropia_palavra_media": 1.836,
+        "ttr_global": 0.865,
+        "single_topic_ratio": 0.444,
+        "suspeito": false
+      },
+      {
+        "autor": "@edsonborges8164",
+        "total_msgs": 9,
+        "entropia_char_media": 4.303,
+        "entropia_palavra_media": 4.352,
+        "ttr_global": 0.49,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@maricordeiro7008",
+        "total_msgs": 9,
+        "entropia_char_media": 4.184,
+        "entropia_palavra_media": 3.82,
+        "ttr_global": 0.649,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@nilmaoliveiradasilva4603",
+        "total_msgs": 9,
+        "entropia_char_media": 4.506,
+        "entropia_palavra_media": 4.333,
+        "ttr_global": 0.486,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@RFM04",
+        "total_msgs": 8,
+        "entropia_char_media": 3.631,
+        "entropia_palavra_media": 1.965,
+        "ttr_global": 0.643,
+        "single_topic_ratio": 0.625,
+        "suspeito": false
+      },
+      {
+        "autor": "@silviopaz..970",
+        "total_msgs": 8,
+        "entropia_char_media": 3.934,
+        "entropia_palavra_media": 3.142,
+        "ttr_global": 0.674,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@CristianeVictor-b2e",
+        "total_msgs": 8,
+        "entropia_char_media": 4.126,
+        "entropia_palavra_media": 4.169,
+        "ttr_global": 0.752,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@luabeserra_jorn51",
+        "total_msgs": 7,
+        "entropia_char_media": 3.652,
+        "entropia_palavra_media": 2.734,
+        "ttr_global": 0.79,
+        "single_topic_ratio": 0.143,
+        "suspeito": false
+      }
+    ],
+    "perfis_suspeitos": [
+      {
+        "autor": "@lucimarsaturnino9773",
+        "total_msgs": 5,
+        "entropia_char_media": 3.956,
+        "entropia_palavra_media": 2.0,
+        "ttr_global": 0.25,
+        "single_topic_ratio": 1.0,
+        "suspeito": true
+      },
+      {
+        "autor": "@misaelabner5613",
+        "total_msgs": 2,
+        "entropia_char_media": 1.585,
+        "entropia_palavra_media": 0.0,
+        "ttr_global": 0.5,
+        "single_topic_ratio": 1.0,
+        "suspeito": true
+      },
+      {
+        "autor": "@leilaayala3861",
+        "total_msgs": 2,
+        "entropia_char_media": 1.741,
+        "entropia_palavra_media": 1.0,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 1.0,
+        "suspeito": true
+      },
+      {
+        "autor": "@lucianavidal5284",
+        "total_msgs": 2,
+        "entropia_char_media": 0.0,
+        "entropia_palavra_media": 0.0,
+        "ttr_global": 0,
+        "single_topic_ratio": 1.0,
+        "suspeito": true
+      },
+      {
+        "autor": "@saraoliveira2964",
+        "total_msgs": 2,
+        "entropia_char_media": 1.855,
+        "entropia_palavra_media": 1.404,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 0.5,
+        "suspeito": true
+      },
+      {
+        "autor": "@IsabelDiasHeringerSilva",
+        "total_msgs": 2,
+        "entropia_char_media": 1.945,
+        "entropia_palavra_media": 1.292,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 0.5,
+        "suspeito": true
+      }
+    ]
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 3.957,
+      "media_shannon_palavra": 3.493,
+      "media_herdans_c": 0.977,
+      "sinteticos_estimados": 16,
+      "organicos_estimados": 2866
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [
+      {
+        "ttp_id": "T0015",
+        "nome": "Astroturfing (Consenso Artificial)",
+        "evidencia": "4 frases quase-idênticas (J≥0.75) disparadas por ≥3 perfis distintos; 0 scripts de cópia exata multi-autor",
+        "grau_certeza": "82%",
+        "classificacao": "ALTO"
+      },
+      {
+        "ttp_id": "T0019",
+        "nome": "Influence Bots / Controlled Accounts",
+        "evidencia": "6 perfis com alto volume + baixa diversidade léxica (single-topic ratio > 70%) — padrão consistente com bots ou conta controlada",
+        "grau_certeza": "89%",
+        "classificacao": "ALTO"
+      }
+    ],
+    "total_ttps_detectados": 2
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [
+      {
+        "id": "E1",
+        "descricao": "4 frases quase-idênticas (J≥0.75) compartilhadas por até 2 autores distintos",
+        "H1": "I",
+        "H2": "I",
+        "H3": "C"
+      },
+      {
+        "id": "E3",
+        "descricao": "6 perfis com comportamento suspeito (volume alto + single-topic > 70%)",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      }
+    ],
+    "inconsistencias": {
+      "H1": 2,
+      "H2": 1,
+      "H3": 0
+    },
+    "hipotese_vencedora": "H3: Operação de Influência Coordenada (CIB / Astroturfing)",
+    "confianca_pct": 81
+  }
+}

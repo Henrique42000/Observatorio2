@@ -1,0 +1,448 @@
+{
+  "total_messages": 306,
+  "video_id": "caMwq9bsL0o",
+  "telemetria": {
+    "total_com_timestamp": 306,
+    "total_sem_timestamp": 0,
+    "picos_anomalos": [
+      {
+        "minuto": "01:00",
+        "mensagens": 93,
+        "zscore": 3.47
+      },
+      {
+        "minuto": "00:00",
+        "mensagens": 82,
+        "zscore": 3.01
+      }
+    ],
+    "distribuicao_horaria": [],
+    "periodo": {
+      "inicio": "2026-09-25 00:00:00",
+      "fim": "2026-09-25 03:32:00",
+      "duracao_minutos": 212
+    }
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 4.071,
+      "media_shannon_palavra": 3.89,
+      "media_herdans_c": 0.964,
+      "sinteticos_estimados": 3,
+      "organicos_estimados": 284
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 300,
+    "textos_unicos": 298,
+    "pares_jaccard_confirmados": 3,
+    "grupos_near_dup": 3,
+    "scripts_coordenados_multi_autor": [],
+    "scripts_suspeitos": [
+      {
+        "texto_amostra": "PETRY único boot e tu com COuOL dando boot 😅😅😅😅 na baqueta 😂😂😂😂 Igor e PETRY e o gord ao e tudo boi ",
+        "ocorrencias": 4,
+        "autores_distintos": 4,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Nando Moura é agente político e imputou crime de N@zi, isso é grave! É pesado; se um maluco ataca o ",
+        "ocorrencias": 2,
+        "autores_distintos": 1,
+        "razao_autores": 0.5,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Petry esquece o mérito e pensa numa padaria",
+        "ocorrencias": 2,
+        "autores_distintos": 1,
+        "razao_autores": 0.5,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      }
+    ],
+    "ruido_filtrado": [],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 162,
+    "autores_msg_unica": 107,
+    "top_spammers": [
+      {
+        "autor": "@gustavoenrique3377",
+        "total_msgs": 17,
+        "entropia_char_media": 4.315,
+        "entropia_palavra_media": 5.015,
+        "ttr_global": 0.449,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@tiago-brandao",
+        "total_msgs": 13,
+        "entropia_char_media": 4.105,
+        "entropia_palavra_media": 3.664,
+        "ttr_global": 0.651,
+        "single_topic_ratio": 0.154,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@erikapretel8568",
+        "total_msgs": 10,
+        "entropia_char_media": 4.049,
+        "entropia_palavra_media": 3.842,
+        "ttr_global": 0.65,
+        "single_topic_ratio": 0.1,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@elizianenogueira179",
+        "total_msgs": 7,
+        "entropia_char_media": 4.172,
+        "entropia_palavra_media": 3.75,
+        "ttr_global": 0.734,
+        "single_topic_ratio": 0.0,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@MatGs-d5l",
+        "total_msgs": 6,
+        "entropia_char_media": 3.513,
+        "entropia_palavra_media": 3.106,
+        "ttr_global": 0.789,
+        "single_topic_ratio": 0.333,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@academiadekonohaoficial",
+        "total_msgs": 6,
+        "entropia_char_media": 4.548,
+        "entropia_palavra_media": 4.363,
+        "ttr_global": 0.654,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@alancorrea6772",
+        "total_msgs": 6,
+        "entropia_char_media": 4.198,
+        "entropia_palavra_media": 3.582,
+        "ttr_global": 0.572,
+        "single_topic_ratio": 0.167,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@MatheusColt1",
+        "total_msgs": 6,
+        "entropia_char_media": 3.828,
+        "entropia_palavra_media": 3.041,
+        "ttr_global": 0.596,
+        "single_topic_ratio": 0.333,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@Gabriel-uh4ek",
+        "total_msgs": 6,
+        "entropia_char_media": 3.594,
+        "entropia_palavra_media": 2.281,
+        "ttr_global": 0.583,
+        "single_topic_ratio": 0.167,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@otaviosilvasouza2677",
+        "total_msgs": 5,
+        "entropia_char_media": 4.376,
+        "entropia_palavra_media": 5.594,
+        "ttr_global": 0.584,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@cecillyana5508",
+        "total_msgs": 5,
+        "entropia_char_media": 4.161,
+        "entropia_palavra_media": 3.678,
+        "ttr_global": 0.661,
+        "single_topic_ratio": 0.2,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@TechIgor",
+        "total_msgs": 5,
+        "entropia_char_media": 4.426,
+        "entropia_palavra_media": 5.442,
+        "ttr_global": 0.592,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      }
+    ],
+    "perfis_suspeitos": [
+      {
+        "autor": "@elizianenogueira179",
+        "total_msgs": 7,
+        "entropia_char_media": 4.172,
+        "entropia_palavra_media": 3.75,
+        "ttr_global": 0.734,
+        "single_topic_ratio": 0.0,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@MatheusColt1",
+        "total_msgs": 6,
+        "entropia_char_media": 3.828,
+        "entropia_palavra_media": 3.041,
+        "ttr_global": 0.596,
+        "single_topic_ratio": 0.333,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@renanbertolini2446",
+        "total_msgs": 3,
+        "entropia_char_media": 4.413,
+        "entropia_palavra_media": 4.467,
+        "ttr_global": 0.681,
+        "single_topic_ratio": 0.0,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@FMID1313",
+        "total_msgs": 3,
+        "entropia_char_media": 3.953,
+        "entropia_palavra_media": 2.359,
+        "ttr_global": 0.706,
+        "single_topic_ratio": 0.333,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@danilocavalcanti3564",
+        "total_msgs": 3,
+        "entropia_char_media": 4.342,
+        "entropia_palavra_media": 4.61,
+        "ttr_global": 0.685,
+        "single_topic_ratio": 0.0,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@CÉSAR_MININOTTI",
+        "total_msgs": 2,
+        "entropia_char_media": 1.632,
+        "entropia_palavra_media": 1.161,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 0.5,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@Joseph-r3m9l",
+        "total_msgs": 2,
+        "entropia_char_media": 1.979,
+        "entropia_palavra_media": 1.661,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 0.5,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@Neew_ng",
+        "total_msgs": 2,
+        "entropia_char_media": 1.728,
+        "entropia_palavra_media": 1.0,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 1.0,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@murillophillipe4223",
+        "total_msgs": 2,
+        "entropia_char_media": 4.311,
+        "entropia_palavra_media": 5.72,
+        "ttr_global": 0.785,
+        "single_topic_ratio": 0.0,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      }
+    ],
+    "contas_cadastradas_detectadas": [
+      {
+        "autor": "@empreendedordanet7100",
+        "author_id": "UCRQ683rXaVgLxcEsSYG7y2w",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 23.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@elizianenogueira179",
+        "author_id": "UCH42UPulHsKx0ozrQC8v4Ag",
+        "total_msgs_aqui": 7,
+        "joined_date": "Inscreveu-se em 21 de abr. de 2020",
+        "imc_score": 65.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@HenriqueDihh",
+        "author_id": "UCiBSivF6YGa2VpP6YeGSJUQ",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 70.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@renanbertolini2446",
+        "author_id": "UC9V4RW0O7caU1b9IQJ3yrtQ",
+        "total_msgs_aqui": 3,
+        "joined_date": "Indisponível",
+        "imc_score": 15.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@victorartuzi",
+        "author_id": "UCYzEz3lFvxOnxbKJipqAVPQ",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 23.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@simao1902",
+        "author_id": "UCWMO0DHaVzjyUr_t9tIpE8w",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 33.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@MatheusColt1",
+        "author_id": "UCxpstBgar7pU9LUNG9LW5FQ",
+        "total_msgs_aqui": 6,
+        "joined_date": "Indisponível",
+        "imc_score": 70.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@FMID1313",
+        "author_id": "UCnGuyrdKUX_3TYbqEIVd_zg",
+        "total_msgs_aqui": 3,
+        "joined_date": "Indisponível",
+        "imc_score": 30.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@danilocavalcanti3564",
+        "author_id": "UCzCAEh0kdvlpyWmm7fF5cfg",
+        "total_msgs_aqui": 3,
+        "joined_date": "Indisponível",
+        "imc_score": 23.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@murillophillipe4223",
+        "author_id": "UC-hKdri-4uE_qrYCX-P_C-Q",
+        "total_msgs_aqui": 2,
+        "joined_date": "Indisponível",
+        "imc_score": 15.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      }
+    ]
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 4.071,
+      "media_shannon_palavra": 3.89,
+      "media_herdans_c": 0.964,
+      "sinteticos_estimados": 3,
+      "organicos_estimados": 284
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [
+      {
+        "ttp_id": "T0019",
+        "nome": "Influence Bots / Controlled Accounts",
+        "evidencia": "9 perfis com alto volume + baixa diversidade léxica (single-topic ratio > 70%) — padrão consistente com bots ou conta controlada",
+        "grau_certeza": "99%",
+        "classificacao": "CRÍTICO"
+      },
+      {
+        "ttp_id": "T0042",
+        "nome": "Platform Abuse / Weaponized Moderation",
+        "evidencia": "2 picos anômalos de tráfego (Z > 3.0) detectados, padrão típico de flooding/reporting coordenado em burst",
+        "grau_certeza": "75%",
+        "classificacao": "MÉDIO"
+      }
+    ],
+    "total_ttps_detectados": 2
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [
+      {
+        "id": "E3",
+        "descricao": "9 perfis com comportamento suspeito (volume alto + single-topic > 70%)",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      },
+      {
+        "id": "E4",
+        "descricao": "2 picos anômalos (Z-score máx = 3.5) em janelas de 1 minuto",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      }
+    ],
+    "inconsistencias": {
+      "H1": 2,
+      "H2": 0,
+      "H3": 0
+    },
+    "hipotese_vencedora": "H2: Militância Emocional Sem Coordenação Central",
+    "confianca_pct": null
+  }
+}

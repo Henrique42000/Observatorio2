@@ -1,0 +1,625 @@
+{
+  "video_id": "z3uc9ndLWJA",
+  "gerado_em": "2026-11-09 03:34:50 BRT",
+  "total_comentarios": 189,
+  "autores_unicos": 114,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 189,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@alexdalpino6833",
+        "comentarios": 11
+      },
+      {
+        "autor": "@talkcortes70",
+        "comentarios": 7
+      },
+      {
+        "autor": "@marcosmpj1370",
+        "comentarios": 7
+      },
+      {
+        "autor": "@canaldogadotupiniquim",
+        "comentarios": 6
+      },
+      {
+        "autor": "@ww07ff",
+        "comentarios": 5
+      },
+      {
+        "autor": "@patriciamendes8953",
+        "comentarios": 5
+      },
+      {
+        "autor": "@QuemercomoDeus",
+        "comentarios": 4
+      },
+      {
+        "autor": "@morganagomes508",
+        "comentarios": 4
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 134,
+      "tecnico": 18,
+      "escarnio": 18,
+      "elogio": 10,
+      "indignacao": 9
+    },
+    "percentual": {
+      "neutro": 70.9,
+      "tecnico": 9.5,
+      "escarnio": 9.5,
+      "elogio": 5.3,
+      "indignacao": 4.8
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Lula",
+      "mencoes": 5,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Donald Trump",
+      "mencoes": 3,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 2,
+    "comentarios_distintos": 2,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "05:30",
+        "segundos": 330,
+        "autor": "@jalc884",
+        "likes": 0,
+        "texto": "5:30 Infelizmente nosso governo, e isso inclui Executivo e Legislativo, estão nas mãos das big techs estadunidenses. Ou vcs acham que não sabiam pra quem estão entregando os dados do Fundeb e do ITA?"
+      },
+      {
+        "minuto": "15:30",
+        "segundos": 930,
+        "autor": "@vicenteamn2291",
+        "likes": 0,
+        "texto": "15:30 imposto é roubo, so serve pra ser desviado."
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.949,
+    "h_char_mediana": 4.13,
+    "abaixo_limiar_sintetico": 5,
+    "reacao_afetiva_sem_conteudo": 2
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "author": "@talkcortes70",
+        "text": "Increva-se no canal para me ajudar na meta de 100 mil inscritos ❤️",
+        "like_count": 8,
+        "published_at": null
+      },
+      {
+        "author": "@Valesthar",
+        "text": "china não tem a visão imperialista de projetar poder pro resto do mundo? eles estão tentando fazer 6 porta aviões e estão espalhando bases pela áfrica, tentaram até fazer algumas na américa do sul mas os eua barraram ... a china não cresce muito as asinhas pra fora do quintal deles, porque tem uma penca de bases dos eua no mar do sul da china esperando só o laranjão mandar um vai, eles vão ter que brigar com os eua a india e basicamente todo o sudeste asiático se quiserem sair do pacífico...",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@miguelangelo2914",
+        "text": "Depois de ouvir tudo isso, minha oração só pode ser a seguinte: que pessoas tão seriamente comprometidas com o desenvolvimento do Brasil e do povo brasileiro, como os professores Kobori e Nicolelis, sejam ouvidos pelas gerações mais novas! O Brasil tem jeito!",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@JoaoPaulo-ps6hx",
+        "text": "Eles têm um protótipo de máquina, mas em que estágio?\nMuito cedo para afirmar algo!",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@lauramuller8770",
+        "text": "EUA nao esta sacrificando seu povo...esta dizimando",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@IversenMaou",
+        "text": "Accountability? Auditoria? Cui bono? Pra q fio? A parada é desvirtua a finalidade da representação monetária (dinheiro) pra acúmulo infinito (montantes + montantes + montantes +...) até o armageddon climático ceifar em massa e a representação cambial voltar a ser só papel pintado de bicho pra nois limpar o cu e aumentar o fogo da fogueira quando quebrar de vez as geopolissociedades. Viva o neoliberalismo geopolissociossuicida do necroceno e seus DEUSES necróticos.",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@FelipeGenuino",
+        "text": "já que o dr falou de psicopatas, queria com todo respeito perguntar ao Dr Nicolelis o que aconteceu na Praça da Paz Celestial na China. $$$$$ nao existe comunista gratis galera.",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@rudistoria",
+        "text": "Que video horrivel, uns falando por cima dos outros , parece crianca em escola",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@J-Baz",
+        "text": "É incrível como brasileiro gosta de ser trouxa e cai no papo desses \"cientistas\" amam propaganda chinesa.\nTodo ano tem noticia que a China  envolvendo energia de fusão nuclear, e quebra de monopólio da ASML.\n\nPorém, na prática, não se vê esses avanços.",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@franciscooliveira-bz7ww",
+        "text": "Esse tiozinho comparando deepseek com gemini aiaiaa. Esse entende em kk",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@Mephistopheles_Phelestophinto",
+        "text": "E viva a tradicionalíssima família cristã conservadora brasileira!\nFonte do nosso atraso em todos os sentidos.",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@antoniochitsumba192",
+        "text": "Brasil têm tudo para dar certo.",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@JunioCavalcant",
+        "text": "A mentalidade das famílias donas dos bancos que sequestraram o País não tem a menor intenção de ver esse país bem...com equilíbrio e felicidade..eles desejam o caos da sociedade brasileira...o inferno..a dor...o ódio...essas malditas famílias ( Itaú.. Bradesco e os demais) e essas famílias lucram e irão lucrar horrores eternamente...e.. repito...o lúcifer Fernando Henrique Cardoso está vinculado com esses banqueiros. Entenderam?",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@Genin_lider_anbu",
+        "text": "Lula pegou empréstimo com todos esses bancos para pagar a dívida com o FMI, com juros muito piores que o do FMI, se alguem entregou o Brasil para essas familias de bancos foi Lula, só para criar a narrativa fajuta e retardada pra enganar a militancia ignorante, nem o FHC quis fazer essa burrice, pq sabia da consequência.\nHoje Brasil esta ai escravos de uma dívida que vai em breve ser maior que o PIB, que seguirá demandando de juros elevadissimos para alimentar os bancos e rentistas. Uma pena que o fanatismo doentio que intoxica o cérebro da esquerda impede que eles vejam q muitas decisões do Lula e dos petistas foderam muito com o pais, mas como eles foram vítimas de uma lavagem cerebral muito forte, são incapazes de ver erros e falhas no deus pagão politico que criaram para venerar.",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@JunioCavalcant",
+        "text": "Quando o professor falou a palavra: Neoliberal..da até arrepio! Que grande merda o maldito Fernando Henrique Cardoso liberou...e abriu a caixa de Pandora. Com esse lixo de narrativa Neoliberal..ela só serve como discurso para Fuder o Brasil.. porém os neoliberais estão bilionários. Entenderam?",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@zegunisenpai2863",
+        "text": "mercado de ação é igual no Brasil, aqui a gente só é mais conservador, suga do trabalho precario com lucros exorbitantes pro investidor e o estado fica de fora, estado so entra se falir, fraude, pra da uma ajudada ne os ricos n podem ficar desamparados, mas aqui é mamata pessoal, não vai na empresa privada, olha a americanas mesmo o leman deu golpe de bilhoes nos investidores, vai nas estatais e fortalece o brasil, vcs vao ganhar dinheiro",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@bordincoachcursos.officeyo2034",
+        "text": "RG R A T A 🙏",
+        "like_count": 1,
+        "published_at": null
+      },
+      {
+        "author": "@gladistonyferreira",
+        "text": "nicolelis visceral",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@AntonioCSantos-c6k",
+        "text": "Esses aí chupam o Xi sem dó.",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@magrincesar6597",
+        "text": "Kobori é ciências bruta 🎉",
+        "like_count": 4,
+        "published_at": null
+      },
+      {
+        "author": "@emanous",
+        "text": "isso é um micro ondas seus veio careca",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@himatslimapereira8593",
+        "text": "Brasil é um país ridículo, quem decide o destino fica de 4 para potências estrangeiras e faz carinha de vadia.",
+        "like_count": 1,
+        "published_at": null
+      },
+      {
+        "author": "@josiemattos",
+        "text": "Mas, se com um governo progressista, a gente já tem uma palantir tomando conta da nossa segurança, imaginemos o que aconteceria se a extrema direita chegasse ao poder, agora? Socorro!!! É desesperador 😱",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@nutrileonardoproenca8812",
+        "text": "Cara que discussão de alto nível! 🎉👏🏼👏🏼👏🏼 pena que do jeito q tá o Brasil 🇧🇷 hoje poucos usuários aqui vão se interessar ou mesmo compreender a profundidade e riqueza dessa discussão",
+        "like_count": 2,
+        "published_at": null
+      },
+      {
+        "author": "@talkcortes70",
+        "text": "Obrigado pelo feedback e pelo comentário, cada comentário ajuda muito o canal ❤️",
+        "like_count": 0,
+        "published_at": null
+      }
+    ],
+    "com_timestamp": [
+      {
+        "author": "@vicenteamn2291",
+        "text": "15:30 imposto é roubo, so serve pra ser desviado.",
+        "like_count": 1,
+        "published_at": null
+      },
+      {
+        "author": "@jalc884",
+        "text": "5:30 Infelizmente nosso governo, e isso inclui Executivo e Legislativo, estão nas mãos das big techs estadunidenses. Ou vcs acham que não sabiam pra quem estão entregando os dados do Fundeb e do ITA?",
+        "like_count": 10,
+        "published_at": null
+      }
+    ],
+    "sem_likes": [
+      {
+        "author": "@talkcortes70",
+        "text": "Increva-se no canal para me ajudar na meta de 100 mil inscritos ❤️",
+        "like_count": 8,
+        "published_at": null
+      },
+      {
+        "author": "@Valesthar",
+        "text": "china não tem a visão imperialista de projetar poder pro resto do mundo? eles estão tentando fazer 6 porta aviões e estão espalhando bases pela áfrica, tentaram até fazer algumas na américa do sul mas os eua barraram ... a china não cresce muito as asinhas pra fora do quintal deles, porque tem uma penca de bases dos eua no mar do sul da china esperando só o laranjão mandar um vai, eles vão ter que brigar com os eua a india e basicamente todo o sudeste asiático se quiserem sair do pacífico...",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@miguelangelo2914",
+        "text": "Depois de ouvir tudo isso, minha oração só pode ser a seguinte: que pessoas tão seriamente comprometidas com o desenvolvimento do Brasil e do povo brasileiro, como os professores Kobori e Nicolelis, sejam ouvidos pelas gerações mais novas! O Brasil tem jeito!",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@JoaoPaulo-ps6hx",
+        "text": "Eles têm um protótipo de máquina, mas em que estágio?\nMuito cedo para afirmar algo!",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@lauramuller8770",
+        "text": "EUA nao esta sacrificando seu povo...esta dizimando",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@IversenMaou",
+        "text": "Accountability? Auditoria? Cui bono? Pra q fio? A parada é desvirtua a finalidade da representação monetária (dinheiro) pra acúmulo infinito (montantes + montantes + montantes +...) até o armageddon climático ceifar em massa e a representação cambial voltar a ser só papel pintado de bicho pra nois limpar o cu e aumentar o fogo da fogueira quando quebrar de vez as geopolissociedades. Viva o neoliberalismo geopolissociossuicida do necroceno e seus DEUSES necróticos.",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@FelipeGenuino",
+        "text": "já que o dr falou de psicopatas, queria com todo respeito perguntar ao Dr Nicolelis o que aconteceu na Praça da Paz Celestial na China. $$$$$ nao existe comunista gratis galera.",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@rudistoria",
+        "text": "Que video horrivel, uns falando por cima dos outros , parece crianca em escola",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@J-Baz",
+        "text": "É incrível como brasileiro gosta de ser trouxa e cai no papo desses \"cientistas\" amam propaganda chinesa.\nTodo ano tem noticia que a China  envolvendo energia de fusão nuclear, e quebra de monopólio da ASML.\n\nPorém, na prática, não se vê esses avanços.",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@franciscooliveira-bz7ww",
+        "text": "Esse tiozinho comparando deepseek com gemini aiaiaa. Esse entende em kk",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@Mephistopheles_Phelestophinto",
+        "text": "E viva a tradicionalíssima família cristã conservadora brasileira!\nFonte do nosso atraso em todos os sentidos.",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@antoniochitsumba192",
+        "text": "Brasil têm tudo para dar certo.",
+        "like_count": 0,
+        "published_at": null
+      }
+    ],
+    "faixa_media": [
+      {
+        "author": "@talkcortes70",
+        "text": "Obrigado pelo comentário, ajuda muito o canal ❤",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@jonasdesantana4224",
+        "text": "O Brasil é dirigido por idiotas e entreguistas. O Lula ou é cego ou foi cooptado",
+        "like_count": 1,
+        "published_at": null
+      },
+      {
+        "author": "@alexdalpino6833",
+        "text": "Você devia estudar a históra da microeletrônica no Brasil e da reserva de mercado de informática para descobrir porque ela falhou quando o Collor abriu as portas para importação, começou a reconhecer patentes e combater pirataria e os empresários passaram de fabricantes a importadores e revendas.",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@womeralvesgmes8880",
+        "text": "Dr. Nicolelis tem toda razão quando fala do viralatismo da classe que decide o futuro do nosso país.",
+        "like_count": 63,
+        "published_at": null
+      },
+      {
+        "author": "@alexdalpino6833",
+        "text": "Se você fala da Faria Lima e da Fiesp, sim.",
+        "like_count": 7,
+        "published_at": null
+      },
+      {
+        "author": "@moreira.roberto.junior",
+        "text": "Não é viralatismo, tem gente muito rica que precisa da população ignorante para continuar rico",
+        "like_count": 3,
+        "published_at": null
+      },
+      {
+        "author": "@gameZonr",
+        "text": " @moreira.roberto.junior  Essa é toda verdade concatenada. Se o eu e os players estao ricos e dominando, pra que mudar?",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@Glitchtv0",
+        "text": "​ @moreira.roberto.junior não só isso, eles são muito ricos vendendo soja, não querem que o dinheiro do Brasil seja investido em outra coisa",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@moreira.roberto.junior",
+        "text": "​ @Glitchtv0 ou seja, a população tem que continuar ignorante para eles lucrarem",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@juniorpamplona",
+        "text": "Chama-se políticos, sem ignorantes nenhum se elege",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@alexextreme3026",
+        "text": "Mas quem entregou pra palantir foi taxxad   inclusive incentivando a vinda de datacenter esquerda sendo esquerda faz um mnte de M  depois aimmmm foi o BOZO.",
+        "like_count": 2,
+        "published_at": null
+      },
+      {
+        "author": "@rafaelSX23",
+        "text": "Nós temos a pior elite do mundo",
+        "like_count": 0,
+        "published_at": null
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@QuemercomoDeus",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 10,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂😂👌👍👋🙏🏿"
+      },
+      {
+        "autor": "@joaodarochasilvafilho3786",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 8,
+        "emoji_puro": true,
+        "texto": "😂🤣😅😃😄😀😆😁"
+      },
+      {
+        "autor": "@isacsantoscabral5099",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 21,
+        "emoji_puro": false,
+        "texto": "kkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@matiassilva-n3y",
+        "likes": 0,
+        "h_char": 0.41,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "Kkkkkkkkkkkk"
+      },
+      {
+        "autor": "@bordincoachcursos.officeyo2034",
+        "likes": 0,
+        "h_char": 1.92,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "RG R A T A 🙏"
+      },
+      {
+        "autor": "@DraIlzaBorgesPereira",
+        "likes": 0,
+        "h_char": 2.58,
+        "chars": 15,
+        "emoji_puro": false,
+        "texto": "Só tops 👏👏👏👏👏👏👏"
+      },
+      {
+        "autor": "@alexdalpino6833",
+        "likes": 0,
+        "h_char": 2.58,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "Tolice"
+      },
+      {
+        "autor": "@QuemercomoDeus",
+        "likes": 0,
+        "h_char": 2.75,
+        "chars": 16,
+        "emoji_puro": false,
+        "texto": "Muito bom 👋👋👋👋👋👌"
+      },
+      {
+        "autor": "@matiassilva-n3y",
+        "likes": 0,
+        "h_char": 2.85,
+        "chars": 13,
+        "emoji_puro": false,
+        "texto": "Vai pra China"
+      },
+      {
+        "autor": "@canaldogadotupiniquim",
+        "likes": 0,
+        "h_char": 2.9,
+        "chars": 16,
+        "emoji_puro": false,
+        "texto": "Menos, menos ..."
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@ww07ff",
+        "likes": 0,
+        "h_char": 4.93,
+        "chars": 287,
+        "emoji_puro": false,
+        "texto": "Getúlio Vargas criou: CNC, CNP, Petrobras, Vale, CSN, CHESF, FNM, Alcalis, Eletrobrás, BNDES, ITA & CTA (berço da Embraer), Sistema S (SENAI, SESI...), IBGE, MTIC, CAPES e CLT. Viva o Trabalhismo Brasileiro, movimento político que mais gerou prosperidade pro trabalhador brasileiro! 🇧🇷 🌹"
+      },
+      {
+        "autor": "@luizalbertosohniaydos7167",
+        "likes": 0,
+        "h_char": 4.89,
+        "chars": 715,
+        "emoji_puro": false,
+        "texto": "\"THE COLLAPSE OF COMMUNIST CHINA\" 🇨🇳\n•ACTIVIST POST•\nJames Rickards . May 13, 2025\n\n(...) \"China’s economy relies on the exploitation of World Trade Organization (WTO) membership, low U.S. tariffs and Wall Street greed that supplies China with capital to go with their slave labor system. All of that is now coming to an end.\n\nTrump’s tariffs will demolish the role of the WTO. The SEC may revoke reporting exemptions currently available to Chinese companies listed in U.S. markets. Wall Street will be regulated in such a way that capital will flow to new investment in the U.S. and not to China. The result will be a body blow to China’s ambitions to grow economically and to finance its military ambitions.\"(...)"
+      },
+      {
+        "autor": "@heliowestphalia6848",
+        "likes": 0,
+        "h_char": 4.81,
+        "chars": 427,
+        "emoji_puro": false,
+        "texto": "Absurdo O Brasil Fazer Contrato \nCom Essa Do Psychopathic Pete Tiel.\n\nEsse Cara Mudou Lá Pra Argentina Depois Que Instalou Flock Camera Surveillance Pra Todo USA. Mas Na Florida, O Governo Desinstalou Todas Depois De Mto Reclamações Do Povo.\n\nPlano Desses Lucerferianos E Implementação De AI Pra Causar Escravidão, Depopulação Ao Trans-Humanism. Assim Pra Ficar Com O Riqueza Natural Do Mundo So Pra Eles E Seus Marionetes, 1%."
+      },
+      {
+        "autor": "@QuemercomoDeus",
+        "likes": 0,
+        "h_char": 4.77,
+        "chars": 58,
+        "emoji_puro": false,
+        "texto": "https://youtube.com/shorts/3bPMoonSQ6c?is=yTDOuSH0HrpVfVyP"
+      },
+      {
+        "autor": "@canaldogadotupiniquim",
+        "likes": 0,
+        "h_char": 4.61,
+        "chars": 178,
+        "emoji_puro": false,
+        "texto": "E vc diz \"I Love You Trump!\"? VC apoia um país que rouba QQ país em troca de \"democracia\"? Democracia por petróleo? Aliás, viva sem seu iPhone ou QQ outro aparelho em sua casa..."
+      },
+      {
+        "autor": "@LuizFilipe-br",
+        "likes": 0,
+        "h_char": 4.58,
+        "chars": 473,
+        "emoji_puro": false,
+        "texto": "​ @adriankeibord2  a China está passando por várias crises também (populacional, imobiliária, trabalhista), só que lá nada é divulgado , e os EUA é o país mais noticiado do mundo... O Nicolelis é um gênio mas tá muito estranho essa campanha contra os EUA e esse deslumbre todo com a China. Tem estimativas  que o PIB da China é uns 30% menor do que é divulgado por eles... ainda tem muita pobreza lá também, mas existem cidades modelos realmente muito bem desenvolvidas ..."
+      },
+      {
+        "autor": "@ericreed4535",
+        "likes": 0,
+        "h_char": 4.58,
+        "chars": 154,
+        "emoji_puro": false,
+        "texto": "​ @talkcortes70 Que disjnformacao.  DUV não é EUV.  Vcs exageraram demais.  Tá preocupado do dolar 😂.  A china tem desafios enormes.  Continua exagerando."
+      },
+      {
+        "autor": "@FazzaLohan",
+        "likes": 0,
+        "h_char": 4.55,
+        "chars": 375,
+        "emoji_puro": false,
+        "texto": "Não é verdade. A ASML continua com o monopólio absoluto das máquinas comerciais EUV (mais avançadas). O avanço recente da China foi em máquinas DUV (geração anterior), conseguindo produzir chips nacionais para driblar as sanções dos EUA. Embora tenham protótipos de laboratório para a tecnologia EUV, transformar isso em uma produção industrial em massa ainda vai levar anos."
+      },
+      {
+        "autor": "@FabioCapela",
+        "likes": 0,
+        "h_char": 4.55,
+        "chars": 1624,
+        "emoji_puro": false,
+        "texto": "A China já publica mais que o dobro de pesquisa científica do que os EUA. Na lista da Nature de universidades por produção científica, nove entre as dez universidades mais produtivas são Chinesas; a única de fora da China é Harvard, que aparece em terceiro lugar. Em alguns setores do conhecimento a China publica mais pesquisa científica, inclusive pesquisas de alto impacto, que o resto do mundo somado.\n\nE a China já registra bem mais patentes por ano que os EUA também; seguindo o ritmo atual, em alguns anos a China passa os EUA mesmo no acumulado de patentes válidas.\n\nOu seja, essa ideia de que a China só copia é bem defasada; hoje ela lidera na criação de conhecimento e inovação. O motivo básico é que a China forma, sem exagero, umas 10x mais engenheiros do que os EUA, e de quebra tem um percentual bem maior de seus engenheiros indo trabalhar com engenharia, enquanto nos EUA grande parte dos engenheiros vão trabalhar com finanças. É por isso que, por exemplo, a BYD sozinha consegue manter um corpo de engenheiros maior do que o de toda a indústria automobilística dos EUA, e a CATL consegue ter mais engenheiros que praticamente todas as fabricantes de bateria de fora da China somadas.\n\nAliás, sobre os números econômicos, China não segue os mesmos critérios para o cálculo do PIB que os EUA — os EUA contam no PIB muitas coisas que a China não considera. Se fosse calcular o PIB dos EUA usando os critérios chineses, a China provavelmente já teria passado os EUA mesmo no PIB nominal (porque no de paridade de poder de compra, que é o melhor para medir capacidade de produção, a China já passou faz tempo)."
+      },
+      {
+        "autor": "@LuizFilipe-br",
+        "likes": 0,
+        "h_char": 4.52,
+        "chars": 636,
+        "emoji_puro": false,
+        "texto": "a China está passando por várias crises também (populacional, imobiliária, trabalhista), só que lá nada é divulgado , e os EUA é o país mais noticiado do mundo... O Nicolelis é um gênio mas tá muito estranho essa campanha contra os EUA e esse deslumbre todo com a China. Tem estimativas  que o PIB da China é uns 30% menor do que é divulgado por eles... ainda tem muita pobreza lá também, mas existem cidades modelos realmente muito bem desenvolvidas ... Ele ainda fala como se os EUA não tivesse produzindo mais nada, mas os EUA continua produzindo os avanços tecnológicos no mundo ... a China ainda continua como uma boa copiadora ..."
+      }
+    ]
+  }
+}

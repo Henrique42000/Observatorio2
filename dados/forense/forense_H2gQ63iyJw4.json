@@ -1,0 +1,266 @@
+{
+  "total_messages": 281,
+  "video_id": "H2gQ63iyJw4",
+  "telemetria": {
+    "total_mensagens": 281,
+    "fonte_picos": "comentarios_permanentes",
+    "mensagens_live_chat": 0,
+    "resolucao_mediana_seg": 604800,
+    "intervalo_inicio": "2026-11-25 00:00:00",
+    "intervalo_fim": "2026-12-03 00:00:00",
+    "distribuicao_temporal": [
+      {
+        "janela": "2026-11-25",
+        "unidade": "d",
+        "mensagens": 272,
+        "pct": 96.8
+      },
+      {
+        "janela": "2026-11-26",
+        "unidade": "d",
+        "mensagens": 7,
+        "pct": 2.49
+      },
+      {
+        "janela": "2026-11-27",
+        "unidade": "d",
+        "mensagens": 1,
+        "pct": 0.36
+      },
+      {
+        "janela": "2026-12-03",
+        "unidade": "d",
+        "mensagens": 1,
+        "pct": 0.36
+      }
+    ],
+    "picos_anomalos": [],
+    "total_picos": 0,
+    "max_zscore": 0,
+    "total_com_timestamp": 281,
+    "total_sem_timestamp": 0,
+    "periodo": {
+      "inicio": "2026-11-25 00:00:00",
+      "fim": "2026-12-03 00:00:00",
+      "duracao_minutos": null
+    }
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.959,
+      "media_shannon_palavra": 3.81,
+      "media_herdans_c": 0.969,
+      "sinteticos_estimados": 2,
+      "reacao_afetiva": 1,
+      "organicos_estimados": 263
+    },
+    "distribuicao_percentual": {
+      "sinteticos_pct": 0.71,
+      "afetivos_pct": 0.36,
+      "organicos_pct": 93.59
+    }
+  },
+  "near_duplicates": {
+    "metodo": "MinHash(128) + LSH(16x8) + Jaccard>=0.75",
+    "elegiveis": 265,
+    "pares_confirmados": 0,
+    "scripts_coordenados_multi_autor": [],
+    "scripts_suspeitos": [],
+    "exact_scripts": [],
+    "ruido_filtrado": 0,
+    "total_textos_analisados": 281,
+    "textos_unicos": 265,
+    "pares_jaccard_confirmados": 0
+  },
+  "profiling_autores": {
+    "autores_unicos": 224,
+    "media_msgs_por_autor": 1.25,
+    "perfis_suspeitos_total": 0,
+    "top_spammers": [
+      {
+        "autor": "@MocaiberIgor",
+        "author_id": "UCTKNMGH735iIjbgRY3HPczw",
+        "total_mensagens": 5,
+        "total_likes": 4,
+        "h_char_medio": 3.474,
+        "ttr": 0.828,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.172,
+        "suspeito": false,
+        "total_msgs": 5,
+        "entropia_char_media": 3.474,
+        "ttr_global": 0.828
+      },
+      {
+        "autor": "@eddninja1",
+        "author_id": "UCwawjFKdFfae2JRhK3W3gZA",
+        "total_mensagens": 5,
+        "total_likes": 3,
+        "h_char_medio": 3.734,
+        "ttr": 0.919,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.081,
+        "suspeito": false,
+        "total_msgs": 5,
+        "entropia_char_media": 3.734,
+        "ttr_global": 0.919
+      },
+      {
+        "autor": "@Polimata.Expert",
+        "author_id": "UC-HcsrQ4y8puET_4OUKBKvw",
+        "total_mensagens": 5,
+        "total_likes": 1,
+        "h_char_medio": 3.975,
+        "ttr": 0.689,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.311,
+        "suspeito": false,
+        "total_msgs": 5,
+        "entropia_char_media": 3.975,
+        "ttr_global": 0.689
+      },
+      {
+        "autor": "@MrGabs132",
+        "author_id": "UCizfdkFq5IZvPYzG2QSCfZA",
+        "total_mensagens": 4,
+        "total_likes": 8,
+        "h_char_medio": 4.221,
+        "ttr": 0.683,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.317,
+        "suspeito": false,
+        "total_msgs": 4,
+        "entropia_char_media": 4.221,
+        "ttr_global": 0.683
+      }
+    ],
+    "watchlist_icd203_hits": [
+      {
+        "author": "@RafaelSalvador-e8u",
+        "author_id": "UCUwuMaYiBbfs9VCuaxdPPzA",
+        "mensagens": 1,
+        "likes": 8,
+        "score_wl": 53,
+        "categoria": "Perfil com Padrão Inorgânico Suspeito"
+      },
+      {
+        "author": "@ranierea4650",
+        "author_id": "UCsGusMd0g342vobty2GoGhQ",
+        "mensagens": 3,
+        "likes": 4,
+        "score_wl": 15,
+        "categoria": "Perfil com Padrão Inorgânico Suspeito"
+      },
+      {
+        "author": "@viabespazzi",
+        "author_id": "UCLHCwD4C5Phywp5gs3aX3Cw",
+        "mensagens": 1,
+        "likes": 1,
+        "score_wl": 15,
+        "categoria": "Perfil com Padrão Inorgânico Suspeito"
+      },
+      {
+        "author": "@Helena-m5i1b",
+        "author_id": "UCIBHnUCTxA3gLFbr_2I5m4w",
+        "mensagens": 1,
+        "likes": 2,
+        "score_wl": 33,
+        "categoria": "Ator Cross-Video Coordenado"
+      },
+      {
+        "author": "@zeno1172",
+        "author_id": "UCbbxbZrDmANbv8c9dlhB8CQ",
+        "mensagens": 1,
+        "likes": 1,
+        "score_wl": 68,
+        "categoria": "Perfil com Padrão Inorgânico Suspeito"
+      }
+    ],
+    "total_autores": 224,
+    "total_perfis_suspeitos": 0,
+    "autores_msg_unica": 220
+  },
+  "rede_coordenacao": {
+    "nos_autores": 0,
+    "nos_scripts": 0,
+    "arestas": 0,
+    "densidade": 0,
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0
+  },
+  "clusters": {
+    "total": 0
+  },
+  "disarm_ttps": {
+    "total": 1,
+    "ttps": [
+      {
+        "id": "T0019",
+        "nome": "Influence Bots / Contas Watchlist",
+        "evidencia": "0.7% sintéticos (H<2,2); 5 hits Watchlist ICD-203",
+        "ttp_id": "T0019",
+        "grau_certeza": "75%"
+      }
+    ]
+  },
+  "ach_heuer": {
+    "hipotese_vencedora": "H2_MILITANCIA_POLARIZACAO_ORGANICA",
+    "codigo": "H2",
+    "confianca": 0.65,
+    "inconsistencias": {
+      "H1": 2,
+      "H2": 0,
+      "H3": 5
+    },
+    "evidencias": [
+      {
+        "criterio": "Sem scripts multi-autor",
+        "valor": 0,
+        "H1": "C",
+        "H2": "C",
+        "H3": "I",
+        "id": "E1",
+        "descricao": "Sem scripts multi-autor (valor: 0)"
+      },
+      {
+        "criterio": "Entropia orgânica (H_char >= 3.2)",
+        "valor": 3.959,
+        "H1": "C",
+        "H2": "C",
+        "H3": "I",
+        "id": "E2",
+        "descricao": "Entropia orgânica (H_char >= 3.2) (valor: 3.959)"
+      },
+      {
+        "criterio": "Mensagens sintéticas <10%",
+        "valor": "0.7%",
+        "H1": "C",
+        "H2": "C",
+        "H3": "I",
+        "id": "E3",
+        "descricao": "Mensagens sintéticas <10% (valor: 0.7%)"
+      },
+      {
+        "criterio": "Watchlist ICD-203 (>=5)",
+        "valor": 5,
+        "H1": "I",
+        "H2": "C",
+        "H3": "C",
+        "id": "E4",
+        "descricao": "Watchlist ICD-203 (>=5) (valor: 5)"
+      },
+      {
+        "criterio": "Poucos spammers (<3)",
+        "valor": 0,
+        "H1": "C",
+        "H2": "C",
+        "H3": "I",
+        "id": "E5",
+        "descricao": "Poucos spammers (<3) (valor: 0)"
+      }
+    ],
+    "confianca_pct": 65
+  }
+}

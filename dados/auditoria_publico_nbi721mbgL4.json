@@ -1,0 +1,639 @@
+{
+  "video_id": "nbi721mbgL4",
+  "gerado_em": "2026-11-09 03:34:39 BRT",
+  "total_comentarios": 100,
+  "autores_unicos": 70,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 100,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@peixaralho",
+        "comentarios": 4
+      },
+      {
+        "autor": "@AiiToma",
+        "comentarios": 4
+      },
+      {
+        "autor": "@gatinpeladinmiau",
+        "comentarios": 3
+      },
+      {
+        "autor": "@dr.livesey5162",
+        "comentarios": 3
+      },
+      {
+        "autor": "@CLTH4N0S6x1",
+        "comentarios": 3
+      },
+      {
+        "autor": "@dannielnegao",
+        "comentarios": 3
+      },
+      {
+        "autor": "@Pedro-pc1qx",
+        "comentarios": 3
+      },
+      {
+        "autor": "@Lucascreed-fm9",
+        "comentarios": 3
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 64,
+      "escarnio": 33,
+      "tecnico": 2,
+      "elogio": 1
+    },
+    "percentual": {
+      "neutro": 64.0,
+      "escarnio": 33.0,
+      "tecnico": 2.0,
+      "elogio": 1.0
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Globo",
+      "mencoes": 3,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 4,
+    "comentarios_distintos": 4,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "01:15",
+        "segundos": 75,
+        "autor": "@NiaToTheBeyond",
+        "likes": 0,
+        "texto": "1:15 Luan não confia no Defante, mas \"confia\" no Ronaldinho que já chamou a mãe dele de puta e é ingrato pra caralho KKKKKKKK"
+      },
+      {
+        "minuto": "01:18",
+        "segundos": 78,
+        "autor": "@PAVÊxGLOB",
+        "likes": 0,
+        "texto": "1:18 Oxi, e tá errado? É o farmex vazex do Defante."
+      },
+      {
+        "minuto": "04:56",
+        "segundos": 296,
+        "autor": "@playakiro",
+        "likes": 0,
+        "texto": "4:56 \"o meu jeito nao é entretenimento\" falou o cara que ficou famoso dando gritinho forçado ... então beleza, agencias.. n precisam mais contratar esse mano para entretenimento/propagandas ja q ele se ofende com isso"
+      },
+      {
+        "minuto": "09:12",
+        "segundos": 552,
+        "autor": "@freddysan6170",
+        "likes": 0,
+        "texto": "09:12 me lembrou uma antiga Tumb do Sidão do Game, do homem aranha 😂😂😂"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.769,
+    "h_char_mediana": 3.89,
+    "abaixo_limiar_sintetico": 3,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "author": "@lucas.fgamer2725",
+        "text": "Nem todo preto mais sempre um preto",
+        "like_count": 0,
+        "timestamp": 1788911520
+      },
+      {
+        "author": "@MidoAFK",
+        "text": "Resumindo: dois idiotas brigando por nada",
+        "like_count": 0,
+        "timestamp": 1788911460
+      },
+      {
+        "author": "@hebert2036",
+        "text": "homofobia não foi, mas que foi esculacho o maluco ficar gravando um completo desconhecido, zoando e berrando igual um macaco , foi filha da putagem kkkkkkkkk, tinha que ser a cor da maldade kkkkkkkkk pa ri",
+        "like_count": 0,
+        "timestamp": 1788909540
+      },
+      {
+        "author": "@taisonluckyrony",
+        "text": "O cara se esforçando pra n tomar Strike",
+        "like_count": 0,
+        "timestamp": 1788909180
+      },
+      {
+        "author": "@Shikkan1504",
+        "text": "Gosto que o carioca é aproveitador, fala merda de todo mundo, mas se reclamar \"Não, que a gente é assim, não pode reclamar\" cara meteu o loco chorando em vídeo, mas carioca é fdp simKKKKKKKKKKKKKKK",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@playakiro",
+        "text": "4:56 \"o meu jeito nao é entretenimento\" falou o cara que ficou famoso dando gritinho forçado ... então beleza, agencias.. n precisam mais contratar esse mano para entretenimento/propagandas ja q ele se ofende com isso",
+        "like_count": 3,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@playakiro",
+        "text": "Mlk foi zuado pq parecia um personagem do concord e foi pra internet chorar....\ne esse outro mlk tinha q se fder memo ja tava na hora, tosco pacarai nos conteudos em geral",
+        "like_count": 15,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@peixaralho",
+        "text": "Pior q o gay nem chorou pô nem faz auê n disse q ia processe nem nada só comentou sobre ocorrido pq viralizou foi mais macho que o favelado chorão",
+        "like_count": 0,
+        "timestamp": 1788908520
+      },
+      {
+        "author": "@ViníciusRies-G",
+        "text": "Que jogo é esse de fundo no começo do vídeo?",
+        "like_count": 0,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@vermelho8169",
+        "text": "Muito engraçado ver todos os lgbt no tt chamando o mlk de preto sujo, o sonho do oprimido é ser o opressor",
+        "like_count": 3,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@gatinpeladinmiau",
+        "text": "Se fosse em 1945 n ia ter isso ai 😂",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@peixaralho",
+        "text": " @gatinpeladinmiau a gente n era nazista mlk nos tudo é latino miscigenado ia pro caldeirão igual",
+        "like_count": 0,
+        "timestamp": 1788908580
+      },
+      {
+        "author": "@monk_hppy",
+        "text": "Porra se eu fosse seguido por umas sombras pretas dessas ficaria com medo tbm, não é nem por medo de roubo",
+        "like_count": 7,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@dr.livesey5162",
+        "text": "as maldade preta kkkkk",
+        "like_count": 0,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@samuraiderua96",
+        "text": "Era pa ri e no final foi parar no jornal nacional e perdeu tudo",
+        "like_count": 6,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@thelawsofscourge",
+        "text": "agora ele larga de ser otário KKKKKKKKKKKKKK",
+        "like_count": 0,
+        "timestamp": 1788901200
+      },
+      {
+        "author": "@noxtrox",
+        "text": "vi4d0 da globo se fazendo de vitimista kkkkkkk novidade, ridiculos.",
+        "like_count": 3,
+        "timestamp": 1788901200
+      },
+      {
+        "author": "@thelawsofscourge",
+        "text": "O cara só estava andando, e ainda é o errado",
+        "like_count": 5,
+        "timestamp": 1788901200
+      },
+      {
+        "author": "@babboe4305",
+        "text": "JJKKKKKKKKKKKKKKK pra você ver, por isso não se da pra confiar em membro da calvoesfera, o cérebro dos mano já não funciona a muito tempo",
+        "like_count": 2,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@Felipe69140",
+        "text": "​ @thelawsofscourge  o favelado tá errado, mas o cara falando q é homofobia também pqp",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@CLTH4N0S6x1",
+        "text": "​ @thelawsofscourge  na mente desses caras vc tem que ser zoado humilhado e estupr@d0 sem reclamar se n vc é um boneca e mimizento.",
+        "like_count": 0,
+        "timestamp": 1788909960
+      },
+      {
+        "author": "@dannielnegao",
+        "text": "Maluco vestido de Aladdin",
+        "like_count": 2,
+        "timestamp": 1788901200
+      },
+      {
+        "author": "@victorlima329",
+        "text": "O problema de vocês é achar que deu esse b.o todo só por causa da zuação da roupa, o buraco é tipo muito mais em baixo, vocês se passam muito para não ver as coisas.",
+        "like_count": 1,
+        "timestamp": 1788901200
+      },
+      {
+        "author": "@dr.livesey5162",
+        "text": "foi por causa de guê então?",
+        "like_count": 0,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@dannielnegao",
+        "text": "Krl o Not parece que tá tendo um derrame enquanto fala vsfd",
+        "like_count": 3,
+        "timestamp": 1788901200
+      }
+    ],
+    "com_timestamp": [
+      {
+        "author": "@playakiro",
+        "text": "4:56 \"o meu jeito nao é entretenimento\" falou o cara que ficou famoso dando gritinho forçado ... então beleza, agencias.. n precisam mais contratar esse mano para entretenimento/propagandas ja q ele se ofende com isso",
+        "like_count": 3,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@NiaToTheBeyond",
+        "text": "1:15 Luan não confia no Defante, mas \"confia\" no Ronaldinho que já chamou a mãe dele de puta e é ingrato pra caralho KKKKKKKK",
+        "like_count": 1,
+        "timestamp": 1788901200
+      },
+      {
+        "author": "@PAVÊxGLOB",
+        "text": "1:18 Oxi, e tá errado? É o farmex vazex do Defante.",
+        "like_count": 1,
+        "timestamp": 1788897600
+      },
+      {
+        "author": "@freddysan6170",
+        "text": "09:12 me lembrou uma antiga Tumb do Sidão do Game, do homem aranha 😂😂😂",
+        "like_count": 0,
+        "timestamp": 1788897600
+      }
+    ],
+    "sem_likes": [
+      {
+        "author": "@lucas.fgamer2725",
+        "text": "Nem todo preto mais sempre um preto",
+        "like_count": 0,
+        "timestamp": 1788911520
+      },
+      {
+        "author": "@MidoAFK",
+        "text": "Resumindo: dois idiotas brigando por nada",
+        "like_count": 0,
+        "timestamp": 1788911460
+      },
+      {
+        "author": "@hebert2036",
+        "text": "homofobia não foi, mas que foi esculacho o maluco ficar gravando um completo desconhecido, zoando e berrando igual um macaco , foi filha da putagem kkkkkkkkk, tinha que ser a cor da maldade kkkkkkkkk pa ri",
+        "like_count": 0,
+        "timestamp": 1788909540
+      },
+      {
+        "author": "@taisonluckyrony",
+        "text": "O cara se esforçando pra n tomar Strike",
+        "like_count": 0,
+        "timestamp": 1788909180
+      },
+      {
+        "author": "@Shikkan1504",
+        "text": "Gosto que o carioca é aproveitador, fala merda de todo mundo, mas se reclamar \"Não, que a gente é assim, não pode reclamar\" cara meteu o loco chorando em vídeo, mas carioca é fdp simKKKKKKKKKKKKKKK",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@playakiro",
+        "text": "4:56 \"o meu jeito nao é entretenimento\" falou o cara que ficou famoso dando gritinho forçado ... então beleza, agencias.. n precisam mais contratar esse mano para entretenimento/propagandas ja q ele se ofende com isso",
+        "like_count": 3,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@playakiro",
+        "text": "Mlk foi zuado pq parecia um personagem do concord e foi pra internet chorar....\ne esse outro mlk tinha q se fder memo ja tava na hora, tosco pacarai nos conteudos em geral",
+        "like_count": 15,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@peixaralho",
+        "text": "Pior q o gay nem chorou pô nem faz auê n disse q ia processe nem nada só comentou sobre ocorrido pq viralizou foi mais macho que o favelado chorão",
+        "like_count": 0,
+        "timestamp": 1788908520
+      },
+      {
+        "author": "@ViníciusRies-G",
+        "text": "Que jogo é esse de fundo no começo do vídeo?",
+        "like_count": 0,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@vermelho8169",
+        "text": "Muito engraçado ver todos os lgbt no tt chamando o mlk de preto sujo, o sonho do oprimido é ser o opressor",
+        "like_count": 3,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@gatinpeladinmiau",
+        "text": "Se fosse em 1945 n ia ter isso ai 😂",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@peixaralho",
+        "text": " @gatinpeladinmiau a gente n era nazista mlk nos tudo é latino miscigenado ia pro caldeirão igual",
+        "like_count": 0,
+        "timestamp": 1788908580
+      }
+    ],
+    "faixa_media": [
+      {
+        "author": "@rianoliveira5392",
+        "text": "Esse Not lembra hazbin hotel, fica forçando palavrão KKKKKKKKKKKKKKKKK",
+        "like_count": 2,
+        "timestamp": 1788894000
+      },
+      {
+        "author": "@gloomyspectre",
+        "text": "Esse not nem pra escrever um roteiro, só fala qualquer merda kkkkkkkkkk",
+        "like_count": 43,
+        "timestamp": 1788894000
+      },
+      {
+        "author": "@AiiToma",
+        "text": "Se ele escrevesse um roteiro seria pior ainda KKKKKKKKKK",
+        "like_count": 6,
+        "timestamp": 1788901200
+      },
+      {
+        "author": "@MagrãoSinistrooo",
+        "text": "Mais espontâneo que isso não existe",
+        "like_count": 3,
+        "timestamp": 1788897600
+      },
+      {
+        "author": "@danieldiniz2669",
+        "text": "E fica engraçado espontaneamente 🫣",
+        "like_count": 1,
+        "timestamp": 1788897600
+      },
+      {
+        "author": "@AiiToma",
+        "text": "​@danieldiniz2669 não sei aonde",
+        "like_count": 5,
+        "timestamp": 1788901200
+      },
+      {
+        "author": "@dr.livesey5162",
+        "text": "roteiro é coisa de ytber mainstream",
+        "like_count": 0,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@G-MAN-m1n",
+        "text": "Mlk não sabe nem falar, imagina escrever kkkkkkkkk, pá ri",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@Saulo8566",
+        "text": "Vocês estão perdendo muito a mão, cara. Não dá pra zoar quem a gente não conhece. O cara não fez uma brincadeira com um amigo, ele literalmente começou a gritar e cercar um desconhecido no meio da rua só por atenção e \"entretenimento\". É sério que vocês acham que isso é normal e é só pa ri? Que dá pra ficar incomodando pessoas na rua a troco de view? Foda-se que o cara é da Globo e que usou a carta da homofobia, esse tipo de conteúdo é coisa de retardado e se você apoia você tem qi 83 e devia voltar pra selva",
+        "like_count": 2,
+        "timestamp": 1788894000
+      },
+      {
+        "author": "@Feersoaares",
+        "text": "Muito feio esse not Deus é maior!",
+        "like_count": 1,
+        "timestamp": 1788894000
+      },
+      {
+        "author": "@denyfixe1000",
+        "text": "Not é brabo",
+        "like_count": 1,
+        "timestamp": 1788894000
+      },
+      {
+        "author": "@Luqkkkkj",
+        "text": "Pq esse Qi de gorila foi zoar uma pessoa desconhecida de graça tbm?, Eu acho é bem feito, IRL de carente do krl, esse fdp ainda vai ajudar a colocar mais censura na net vai vendo KKKKKKKKKK.",
+        "like_count": 1,
+        "timestamp": 1788894000
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@Aksmgz",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "😂😂😂"
+      },
+      {
+        "autor": "@Douglasz2z",
+        "likes": 0,
+        "h_char": 0.44,
+        "chars": 282,
+        "emoji_puro": false,
+        "texto": "ELE ENGOLE E SEGUI KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@peixaralho",
+        "likes": 0,
+        "h_char": 2.0,
+        "chars": 4,
+        "emoji_puro": false,
+        "texto": "Pprt"
+      },
+      {
+        "autor": "@denyfixe1000",
+        "likes": 0,
+        "h_char": 2.73,
+        "chars": 11,
+        "emoji_puro": false,
+        "texto": "Not é brabo"
+      },
+      {
+        "autor": "@Kgdt7",
+        "likes": 0,
+        "h_char": 2.95,
+        "chars": 9,
+        "emoji_puro": false,
+        "texto": "\"Pobrema\""
+      },
+      {
+        "autor": "@thelawsofscourge",
+        "likes": 0,
+        "h_char": 2.98,
+        "chars": 44,
+        "emoji_puro": false,
+        "texto": "agora ele larga de ser otário KKKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@dr.livesey5162",
+        "likes": 0,
+        "h_char": 3.01,
+        "chars": 22,
+        "emoji_puro": false,
+        "texto": "as maldade preta kkkkk"
+      },
+      {
+        "autor": "@Pedro-pc1qx",
+        "likes": 0,
+        "h_char": 3.09,
+        "chars": 16,
+        "emoji_puro": false,
+        "texto": "O vascaino rayan"
+      },
+      {
+        "autor": "@AiiToma",
+        "likes": 0,
+        "h_char": 3.09,
+        "chars": 16,
+        "emoji_puro": false,
+        "texto": "Luta entre titãs"
+      },
+      {
+        "autor": "@Pennoso",
+        "likes": 0,
+        "h_char": 3.24,
+        "chars": 26,
+        "emoji_puro": false,
+        "texto": "em resumo: é frescura memo"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@danieldiniz2669",
+        "likes": 0,
+        "h_char": 4.68,
+        "chars": 163,
+        "emoji_puro": false,
+        "texto": "Mlk se os cara só tivessem visto o cara e mandado um  \"TA POHA ALADIN MENO\" ia ser engraçado pra krl e cabou fi sem forçar o humor ali e gritar igual um UGA BUGA 😱"
+      },
+      {
+        "autor": "@Luqkkkkj",
+        "likes": 0,
+        "h_char": 4.46,
+        "chars": 190,
+        "emoji_puro": false,
+        "texto": "Pq esse Qi de gorila foi zoar uma pessoa desconhecida de graça tbm?, Eu acho é bem feito, IRL de carente do krl, esse fdp ainda vai ajudar a colocar mais censura na net vai vendo KKKKKKKKKK."
+      },
+      {
+        "autor": "@NiaToTheBeyond",
+        "likes": 0,
+        "h_char": 4.44,
+        "chars": 125,
+        "emoji_puro": false,
+        "texto": "1:15 Luan não confia no Defante, mas \"confia\" no Ronaldinho que já chamou a mãe dele de puta e é ingrato pra caralho KKKKKKKK"
+      },
+      {
+        "autor": "@Saulo8566",
+        "likes": 0,
+        "h_char": 4.42,
+        "chars": 514,
+        "emoji_puro": false,
+        "texto": "Vocês estão perdendo muito a mão, cara. Não dá pra zoar quem a gente não conhece. O cara não fez uma brincadeira com um amigo, ele literalmente começou a gritar e cercar um desconhecido no meio da rua só por atenção e \"entretenimento\". É sério que vocês acham que isso é normal e é só pa ri? Que dá pra ficar incomodando pessoas na rua a troco de view? Foda-se que o cara é da Globo e que usou a carta da homofobia, esse tipo de conteúdo é coisa de retardado e se você apoia você tem qi 83 e devia voltar pra selva"
+      },
+      {
+        "autor": "@MERRICKDLL",
+        "likes": 0,
+        "h_char": 4.4,
+        "chars": 143,
+        "emoji_puro": false,
+        "texto": "​​ @rodrigoizzy_ eu disse que apoio? Só tô falando que cancelaram o cara falando de homofobia e nao vi nenhum ataque homofóbico apenas bulpying"
+      },
+      {
+        "autor": "@danilopereira6907",
+        "likes": 0,
+        "h_char": 4.4,
+        "chars": 85,
+        "emoji_puro": false,
+        "texto": "Alguém da um alô pro not ir em um fonoaudiólogo, faz ate bem pra didática nos vídeos."
+      },
+      {
+        "autor": "@Felipe69140",
+        "likes": 0,
+        "h_char": 4.36,
+        "chars": 213,
+        "emoji_puro": false,
+        "texto": "O problema é q são 3 favelados vindo pra cima de vc e rindo da sua cara igual mongoloides, vc também não gostaria. É diferente de ser zoado na internet ou pelos amigos\n\n(E a parte da homofobia é só frescura mesmo)"
+      },
+      {
+        "autor": "@nocturne8518",
+        "likes": 0,
+        "h_char": 4.29,
+        "chars": 236,
+        "emoji_puro": false,
+        "texto": " @MERRICKDLL  Se tivessem cancelado só por ele ter feito bullying nao iria ter dado em nada e o retardado iria continuar fazendo merda. Pelo menos sendo cancelado por homofobia ele tomou perma ban e vai parar de fazer esse conteudo lixo"
+      },
+      {
+        "autor": "@Lucascreed-fm9",
+        "likes": 0,
+        "h_char": 4.27,
+        "chars": 92,
+        "emoji_puro": false,
+        "texto": "Esse Not é da msm laia, os dois n vale um grão de arroz.\nLixos que estão dando hora extra!!!"
+      },
+      {
+        "autor": "@Felipe69140",
+        "likes": 0,
+        "h_char": 4.26,
+        "chars": 86,
+        "emoji_puro": false,
+        "texto": "​ @thelawsofscourge  o favelado tá errado, mas o cara falando q é homofobia também pqp"
+      }
+    ]
+  }
+}

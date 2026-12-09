@@ -1,0 +1,311 @@
+{
+  "total_messages": 241,
+  "video_id": "tqcLu2rKCo4",
+  "telemetria": {
+    "total_mensagens": 241,
+    "fonte_picos": "comentarios_permanentes",
+    "mensagens_live_chat": 0,
+    "resolucao_mediana_seg": 604800,
+    "intervalo_inicio": "2026-11-25 00:00:00",
+    "intervalo_fim": "2026-12-07 00:00:00",
+    "distribuicao_temporal": [
+      {
+        "janela": "2026-11-25",
+        "unidade": "d",
+        "mensagens": 197,
+        "pct": 81.74
+      },
+      {
+        "janela": "2026-11-26",
+        "unidade": "d",
+        "mensagens": 32,
+        "pct": 13.28
+      },
+      {
+        "janela": "2026-11-27",
+        "unidade": "d",
+        "mensagens": 8,
+        "pct": 3.32
+      },
+      {
+        "janela": "2026-12-07",
+        "unidade": "d",
+        "mensagens": 2,
+        "pct": 0.83
+      },
+      {
+        "janela": "2026-12-06",
+        "unidade": "d",
+        "mensagens": 1,
+        "pct": 0.41
+      },
+      {
+        "janela": "2026-11-30",
+        "unidade": "d",
+        "mensagens": 1,
+        "pct": 0.41
+      }
+    ],
+    "picos_anomalos": [],
+    "total_picos": 0,
+    "max_zscore": 0,
+    "total_com_timestamp": 241,
+    "total_sem_timestamp": 0,
+    "periodo": {
+      "inicio": "2026-11-25 00:00:00",
+      "fim": "2026-12-07 00:00:00",
+      "duracao_minutos": null
+    }
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.824,
+      "media_shannon_palavra": 3.367,
+      "media_herdans_c": 0.978,
+      "sinteticos_estimados": 2,
+      "reacao_afetiva": 5,
+      "organicos_estimados": 218
+    },
+    "distribuicao_percentual": {
+      "sinteticos_pct": 0.83,
+      "afetivos_pct": 2.07,
+      "organicos_pct": 90.46
+    }
+  },
+  "near_duplicates": {
+    "metodo": "MinHash(128) + LSH(16x8) + Jaccard>=0.75",
+    "elegiveis": 219,
+    "pares_confirmados": 6,
+    "scripts_coordenados_multi_autor": [
+      {
+        "texto_canonico": "Quando faz tum já é certo 🙅🏽‍♀️",
+        "ocorrencias": 3,
+        "autores_unicos": 3,
+        "autores": [
+          "@BrendaFalcão-w3y",
+          "@Leomala69",
+          "@lorencamedeiros9178"
+        ],
+        "classificacao": "script_coordenado",
+        "texto_amostra": "Quando faz tum já é certo 🙅🏽‍♀️",
+        "autores_distintos": 3,
+        "razao_autores": 1,
+        "variacoes_distintas": 1
+      }
+    ],
+    "scripts_suspeitos": [
+      {
+        "texto_canonico": "Não confunda a reação do oprimido com a violência do opressor",
+        "ocorrencias": 2,
+        "autores_unicos": 2,
+        "autores": [
+          "@BenMontagna",
+          "@thesamuely"
+        ],
+        "classificacao": "suspeito"
+      }
+    ],
+    "exact_scripts": [
+      {
+        "texto_canonico": "Quando faz tum já é certo 🙅🏽‍♀️",
+        "ocorrencias": 3,
+        "autores_unicos": 3,
+        "autores": [
+          "@BrendaFalcão-w3y",
+          "@Leomala69",
+          "@lorencamedeiros9178"
+        ],
+        "classificacao": "script_coordenado"
+      }
+    ],
+    "ruido_filtrado": 2,
+    "total_textos_analisados": 241,
+    "textos_unicos": 219,
+    "pares_jaccard_confirmados": 6
+  },
+  "profiling_autores": {
+    "autores_unicos": 184,
+    "media_msgs_por_autor": 1.31,
+    "perfis_suspeitos_total": 2,
+    "top_spammers": [
+      {
+        "autor": "@maryrabelo.s.wagner8346",
+        "author_id": "UCvr4q3C44oLURhiLtFH-mjg",
+        "total_mensagens": 14,
+        "total_likes": 26,
+        "h_char_medio": 3.672,
+        "ttr": 0.674,
+        "duplicatas_internas": 2,
+        "single_topic_ratio": 0.326,
+        "suspeito": true,
+        "total_msgs": 14,
+        "entropia_char_media": 3.672,
+        "ttr_global": 0.674
+      },
+      {
+        "autor": "@HenriqueRaposoHenryClaro",
+        "author_id": "UCKHsmYYnKDGEl5bDNhvZT_Q",
+        "total_mensagens": 8,
+        "total_likes": 2,
+        "h_char_medio": 3.83,
+        "ttr": 0.829,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.171,
+        "suspeito": true,
+        "total_msgs": 8,
+        "entropia_char_media": 3.83,
+        "ttr_global": 0.829
+      },
+      {
+        "autor": "@JRPage07",
+        "author_id": "UCENTOWmAbb2tmYh1ZpopfnQ",
+        "total_mensagens": 5,
+        "total_likes": 17,
+        "h_char_medio": 3.803,
+        "ttr": 0.768,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.232,
+        "suspeito": false,
+        "total_msgs": 5,
+        "entropia_char_media": 3.803,
+        "ttr_global": 0.768
+      },
+      {
+        "autor": "@TheGoldWilson",
+        "author_id": "UCtxexqjNIJIbAc5syep2TZA",
+        "total_mensagens": 4,
+        "total_likes": 224,
+        "h_char_medio": 4.265,
+        "ttr": 0.664,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.336,
+        "suspeito": false,
+        "total_msgs": 4,
+        "entropia_char_media": 4.265,
+        "ttr_global": 0.664
+      },
+      {
+        "autor": "@TeuIrmãoVelho",
+        "author_id": "UCIBCX0g0IE_1tTvvB4aHVfw",
+        "total_mensagens": 4,
+        "total_likes": 6,
+        "h_char_medio": 4.369,
+        "ttr": 0.78,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.22,
+        "suspeito": false,
+        "total_msgs": 4,
+        "entropia_char_media": 4.369,
+        "ttr_global": 0.78
+      },
+      {
+        "autor": "@kayzzen",
+        "author_id": "UCY1SwOSIYX9HIaZ8ZarfX-g",
+        "total_mensagens": 4,
+        "total_likes": 0,
+        "h_char_medio": 4.306,
+        "ttr": 0.774,
+        "duplicatas_internas": 1,
+        "single_topic_ratio": 0.226,
+        "suspeito": false,
+        "total_msgs": 4,
+        "entropia_char_media": 4.306,
+        "ttr_global": 0.774
+      }
+    ],
+    "watchlist_icd203_hits": [],
+    "total_autores": 184,
+    "total_perfis_suspeitos": 2,
+    "autores_msg_unica": 178
+  },
+  "rede_coordenacao": {
+    "nos_autores": 5,
+    "nos_scripts": 2,
+    "arestas": 5,
+    "densidade": 0.5,
+    "frases_coordenadas": 2,
+    "autores_na_rede": 5,
+    "arestas_total": 5,
+    "atores_multi_frase": 0
+  },
+  "clusters": {
+    "total": 2
+  },
+  "disarm_ttps": {
+    "total": 2,
+    "ttps": [
+      {
+        "id": "T0015",
+        "nome": "Astroturfing / Copy-Paste Coordenado",
+        "evidencia": "1 script(s) multi-autor confirmado(s)",
+        "ttp_id": "T0015",
+        "grau_certeza": "70%"
+      },
+      {
+        "id": "T0038",
+        "nome": "Segunda Tela / Marcação Temporal",
+        "evidencia": "8 comentários com timestamp (8 citações)",
+        "ttp_id": "T0038",
+        "grau_certeza": "70%"
+      }
+    ]
+  },
+  "ach_heuer": {
+    "hipotese_vencedora": "H2_MILITANCIA_POLARIZACAO_ORGANICA",
+    "codigo": "H2",
+    "confianca": 0.65,
+    "inconsistencias": {
+      "H1": 1,
+      "H2": 0,
+      "H3": 4
+    },
+    "evidencias": [
+      {
+        "criterio": "Scripts multi-autor (1)",
+        "valor": 1,
+        "H1": "I",
+        "H2": "C",
+        "H3": "C",
+        "id": "E1",
+        "descricao": "Scripts multi-autor (1) (valor: 1)"
+      },
+      {
+        "criterio": "Entropia orgânica (H_char >= 3.2)",
+        "valor": 3.824,
+        "H1": "C",
+        "H2": "C",
+        "H3": "I",
+        "id": "E2",
+        "descricao": "Entropia orgânica (H_char >= 3.2) (valor: 3.824)"
+      },
+      {
+        "criterio": "Mensagens sintéticas <10%",
+        "valor": "0.8%",
+        "H1": "C",
+        "H2": "C",
+        "H3": "I",
+        "id": "E3",
+        "descricao": "Mensagens sintéticas <10% (valor: 0.8%)"
+      },
+      {
+        "criterio": "Watchlist ICD-203 (0)",
+        "valor": 0,
+        "H1": "C",
+        "H2": "C",
+        "H3": "I",
+        "id": "E4",
+        "descricao": "Watchlist ICD-203 (0) (valor: 0)"
+      },
+      {
+        "criterio": "Poucos spammers (<3)",
+        "valor": 2,
+        "H1": "C",
+        "H2": "C",
+        "H3": "I",
+        "id": "E5",
+        "descricao": "Poucos spammers (<3) (valor: 2)"
+      }
+    ],
+    "confianca_pct": 65
+  }
+}

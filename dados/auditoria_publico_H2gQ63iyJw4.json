@@ -1,0 +1,720 @@
+{
+  "video_id": "H2gQ63iyJw4",
+  "gerado_em": "2026-12-09T05:15:10.839Z",
+  "total_comentarios": 281,
+  "autores_unicos": 224,
+  "duracao_video_seg": 1827,
+  "curtidas": {
+    "coletado": true,
+    "total_likes": 1011,
+    "media": 3.6,
+    "mediana": 0,
+    "maximo": 149,
+    "gini": 0.8697,
+    "pct_zero_likes": 54.1,
+    "concentracao_top5_pct": 45.1,
+    "concentracao_top10_pct": 61.6
+  },
+  "threads": {
+    "comentarios_raiz": 181,
+    "respostas": 100,
+    "taxa_resposta_pct": 35.6,
+    "raizes_com_resposta": 52,
+    "max_respostas_em_uma_raiz": 7,
+    "top_raizes": [
+      {
+        "raiz_id": "UgzfDF3NfKS56B7Yw5h4AaABAg",
+        "autor_raiz": "@beviol",
+        "respostas": 7,
+        "texto_raiz": "Cara, eu ainda acho que é um ERRO manter o Engenheiro léo no Missão..."
+      },
+      {
+        "raiz_id": "Ugw4gG8wyBsU8gGcP7R4AaABAg",
+        "autor_raiz": "@sandrosoares01",
+        "respostas": 7,
+        "texto_raiz": "O Renan continua soberbo , isso não é nada bom."
+      },
+      {
+        "raiz_id": "Ugz1olPG6TnApbT2jE14AaABAg",
+        "autor_raiz": "@brunocarvalho550",
+        "respostas": 6,
+        "texto_raiz": "O engenheiro Léo vai ferrar esses caras ainda"
+      },
+      {
+        "raiz_id": "UgzfDF3NfKS56B7Yw5h4AaABAg.AdZiTykXb4fAdZqI6dOQnO",
+        "autor_raiz": "@Victor-fr3me",
+        "respostas": 5,
+        "texto_raiz": "estranho, quando ele foi bater na cara de um youtuber que estava apenas questionando vocês ficaram do lado dele, vai entender os gados do mijão."
+      },
+      {
+        "raiz_id": "UgyXj56jr2AqvVvCXvZ4AaABAg.AdZx7IcMhhrAd_ChPKZHmy",
+        "autor_raiz": "@MrGabs132",
+        "respostas": 5,
+        "texto_raiz": "​ @eddninja1  Fez sim. O Renato Batista foi o candidato a deputado estadual com mais votos, não sendo eleito por uma cláusula do sistema eleitoral. O partido foi criado esse ano, não se pode ser precoce."
+      },
+      {
+        "raiz_id": "UgzfDF3NfKS56B7Yw5h4AaABAg.AdZiTykXb4fAdZrjuNZ4T2",
+        "autor_raiz": "@joaosnoww",
+        "respostas": 4,
+        "texto_raiz": "​ @Victor-fr3me  maior parte do público NÃO FICOU"
+      },
+      {
+        "raiz_id": "UgwCBjrrri3or-eYpK94AaABAg",
+        "autor_raiz": "@lucas.burgos",
+        "respostas": 4,
+        "texto_raiz": "Um movimento que dedica grande parte do seu tempo para brigar com um tal de Nando Moura e uma tal de Malévola, não está pronto para assumir qualquer responsabilidade política de um país continental. Não basta “não ser co"
+      },
+      {
+        "raiz_id": "UgwrlZuAxbZ8efQCpip4AaABAg",
+        "autor_raiz": "@danielsian380",
+        "respostas": 4,
+        "texto_raiz": "14:45 começa aqui"
+      }
+    ]
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 166,
+      "escarnio": 31,
+      "indignacao": 9,
+      "elogio": 24,
+      "tecnico": 51
+    },
+    "percentual": {
+      "neutro": 59.1,
+      "escarnio": 11,
+      "indignacao": 3.2,
+      "elogio": 8.5,
+      "tecnico": 18.1
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Engenheiro Léo / MBL",
+      "mencoes": 109,
+      "pct": 38.8,
+      "likes_total": 638
+    },
+    {
+      "ator": "Bolsonaro / Lula / Política",
+      "mencoes": 24,
+      "pct": 8.5,
+      "likes_total": 26
+    },
+    {
+      "ator": "Felca / Nando / Ben Mendes",
+      "mencoes": 9,
+      "pct": 3.2,
+      "likes_total": 70
+    },
+    {
+      "ator": "Polícia / Justiça / Lei",
+      "mencoes": 6,
+      "pct": 2.1,
+      "likes_total": 4
+    },
+    {
+      "ator": "Malévola Alves",
+      "mencoes": 3,
+      "pct": 1.1,
+      "likes_total": 47
+    },
+    {
+      "ator": "RedCast / Red Pill",
+      "mencoes": 2,
+      "pct": 0.7,
+      "likes_total": 5
+    },
+    {
+      "ator": "Luide / Cauê / Ian / Jones",
+      "mencoes": 1,
+      "pct": 0.4,
+      "likes_total": 1
+    },
+    {
+      "ator": "3vê / Convidados / Haters",
+      "mencoes": 1,
+      "pct": 0.4,
+      "likes_total": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 5,
+    "comentarios_distintos": 5,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      1,
+      2,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "segundos": 885,
+        "minuto": "14:45",
+        "autor": "@danielsian380",
+        "likes": 14,
+        "trecho": "14:45 começa aqui"
+      },
+      {
+        "segundos": 969,
+        "minuto": "16:09",
+        "autor": "@matheusgaldino2932",
+        "likes": 1,
+        "trecho": "16:09 leo é uma das pessoas mais abjetas e execraveis que eu ja vi aparecer na internet kkkkkk\nMas é só um gordinho fofinho amavel destitelando odio em todo mun"
+      },
+      {
+        "segundos": 1439,
+        "minuto": "23:59",
+        "autor": "@thiagoassis5546",
+        "likes": 1,
+        "trecho": "As 23:59:  Claytinho é um imbecil\nApós Claytinho elogiar o Missão. \n00:00: O Claytinho nos surpreendeu com a preocupação com os temas do seu Governo. O Renan se"
+      },
+      {
+        "segundos": 700,
+        "minuto": "11:40",
+        "autor": "@ViniciusSouzaSeg",
+        "likes": 0,
+        "trecho": "O trecho de 11:40 para frente é simplesmente genial e é o mundo adulto galera."
+      },
+      {
+        "segundos": 799,
+        "minuto": "13:19",
+        "autor": "@rafapereiraoliveira",
+        "likes": 0,
+        "trecho": "13:19 q tal tentar converter o Nando Moura... ? 😊\n\nMas aí fica uma questão interessante: será que você também estaria disposto a reconhecer as contradições e o"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.959,
+    "h_char_mediana": 4.06,
+    "abaixo_limiar_sintetico": 2,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": false,
+    "resolucao_mediana_seg": 604800,
+    "picos_z_maior_3": []
+  },
+  "reviravoltas_ironicas": [],
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgzfDF3NfKS56B7Yw5h4AaABAg",
+        "author": "@beviol",
+        "likes": 149,
+        "is_reply": false,
+        "text": "Cara, eu ainda acho que é um ERRO manter o Engenheiro léo no Missão...",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgyVYZj_3ZbyqpHtKuR4AaABAg",
+        "author": "@dionmlm",
+        "likes": 103,
+        "is_reply": false,
+        "text": "O engenheiro Léo foi a pior aquisição do missão",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugz1olPG6TnApbT2jE14AaABAg",
+        "author": "@brunocarvalho550",
+        "likes": 90,
+        "is_reply": false,
+        "text": "O engenheiro Léo vai ferrar esses caras ainda",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugw4gG8wyBsU8gGcP7R4AaABAg",
+        "author": "@sandrosoares01",
+        "likes": 68,
+        "is_reply": false,
+        "text": "O Renan continua soberbo , isso não é nada bom.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugyjm9sk7QDMZ5SXkIF4AaABAg",
+        "author": "@thiagorafaelpinto",
+        "likes": 46,
+        "is_reply": false,
+        "text": "É um ERRO abrir as portas pra esse doente! Eng. Léo é um desiquilibrado que gosta de levantar o dedinho e dar \"voz de comando\" que nem uma loca. \nEspero que eu esteja muito errado e que esse cara não ferre a vida de vocês (e Nós... que estamos apoiando o Missão).",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgwCBjrrri3or-eYpK94AaABAg",
+        "author": "@lucas.burgos",
+        "likes": 46,
+        "is_reply": false,
+        "text": "Um movimento que dedica grande parte do seu tempo para brigar com um tal de Nando Moura e uma tal de Malévola, não está pronto para assumir qualquer responsabilidade política de um país continental. Não basta “não ser corrupto”",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugw6RQOarV0soB52wWl4AaABAg",
+        "author": "@Hyagofreire",
+        "likes": 40,
+        "is_reply": false,
+        "text": "O engenheiro Léo é uma criatura publica ridícula. E o Renan achar que ele é uma pessoa muito \"gostavel\", diz muito sobre o afastamento que algumas pessoas querem manter do Missão. Triste viu.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgyXj56jr2AqvVvCXvZ4AaABAg",
+        "author": "@viniiciuslm",
+        "likes": 32,
+        "is_reply": false,
+        "text": "Sei la, o mbl ja foi pra mim, tem mais gente envolvida em merda do que candidato eleito, isso nao e nada bom.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugz7APtWoAoY7KWSlop4AaABAg",
+        "author": "@ThanosWasRightt",
+        "likes": 25,
+        "is_reply": false,
+        "text": "Engenheiro leo e Renato podem dar as mãos e pular fora do movimento, dois truculentos que só causam ódio",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzfDF3NfKS56B7Yw5h4AaABAg.AdZiTykXb4fAdZqI6dOQnO",
+        "author": "@Victor-fr3me",
+        "likes": 24,
+        "is_reply": true,
+        "text": "estranho, quando ele foi bater na cara de um youtuber que estava apenas questionando vocês ficaram do lado dele, vai entender os gados do mijão.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgxJyCCbhPNfg_Hwj0l4AaABAg",
+        "author": "@soppanavoz",
+        "likes": 21,
+        "is_reply": false,
+        "text": "Tu te tornas ETERNAMENTE responsávelpor aquilo que cativas... E vcs cativaram os EngLéo da vida. Que NÃO, não são boas pessoas.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgwrlZuAxbZ8efQCpip4AaABAg",
+        "author": "@danielsian380",
+        "likes": 14,
+        "is_reply": false,
+        "text": "14:45 começa aqui",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgyPuGk9cR58DOiaFI94AaABAg",
+        "author": "@alexandreg5771",
+        "likes": 12,
+        "is_reply": false,
+        "text": "Entenderam né,  ele ta sempre certo, errado foi os eleitores que nao votaram nele e o deixou com menos de 3%",
+        "tempo_relativo": "2 weeks ago (edited)"
+      },
+      {
+        "id": "UgzkK0ofr4urnC5ICsd4AaABAg",
+        "author": "@Wagner-t6l",
+        "likes": 11,
+        "is_reply": false,
+        "text": "Meu Deus, para de usar cogumelos. O cara tá em uma viagem que só ele entende. Que murro essa eleição. Está perdidão",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugwe0sNvaE2MCWsUbnV4AaABAg",
+        "author": "@OKaipora",
+        "likes": 9,
+        "is_reply": false,
+        "text": "Se o Missão quiser se popularizar e ter mais credibilizade perante a sociedade, precisa evitar gente tipo o Eng Léo. O cara não tem a menor capacidade de debater igual gente e só afasta pessoas do Missão",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgyTfBUHo7rpL8eTV914AaABAg",
+        "author": "@LucianoGilli",
+        "likes": 9,
+        "is_reply": false,
+        "text": "Engenheiro Léo bateu no Nando Moura e oque vcs fizeram ? \nIsso mostra como funcionária o prendeu matou . Resumindo, se for amigo da corte pode tudo.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugycl1-JT75XapWPv1x4AaABAg",
+        "author": "@mikebueno6044",
+        "likes": 9,
+        "is_reply": false,
+        "text": "A pergunta é, o que esse cara agrega? Ele mesmo deveria pedir pra sair",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgytpW3m7bYTNnBRd9N4AaABAg",
+        "author": "@JoaoHenrique02",
+        "likes": 9,
+        "is_reply": false,
+        "text": "O eng leo tem comentários eugenistas cara, para de fingir de bobo. Ele é disso aí pra muito pior",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzFUvrR8Oy1x-55KJB4AaABAg",
+        "author": "@rax1971",
+        "likes": 9,
+        "is_reply": false,
+        "text": "O que eu acho interessante é que no dia que o indivíduo sai do movimento e começa a critica-los, esses elogios vão tudo de ralo abaixo.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzfDF3NfKS56B7Yw5h4AaABAg.AdZiTykXb4fAdZrjuNZ4T2",
+        "author": "@joaosnoww",
+        "likes": 9,
+        "is_reply": true,
+        "text": "​ @Victor-fr3me  maior parte do público NÃO FICOU",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugz7APtWoAoY7KWSlop4AaABAg.AdZj6MhykKdAdZvxqpjE1p",
+        "author": "@DenysMalta-k2e",
+        "likes": 9,
+        "is_reply": true,
+        "text": "É isso. Ta faltando olhar no espelho. A atuação de Ben Mendes, Pihauy e Engenheiro Leo não se difere em NADA do Bolsonarismo que tanto criticam, tanto que todos esses bradaram que a eleição foi fraude. Não dá pra entender porque insistem nisso, descrédito total.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgwKFstBnlSyj8XXJjh4AaABAg",
+        "author": "@RafaelSalvador-e8u",
+        "likes": 8,
+        "is_reply": false,
+        "text": "Eng. Léo fez 6 mil votos, caras. Isso é menos voto que vereador de cidade pequena. Pensem nisso. É o cara mais IMPOPULAR do planeta Terra, sem apoiador nenhum, sem fã nenhum. Aura negativa.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgwdM3kNctCk1EA5Rbx4AaABAg",
+        "author": "@isaacpereiradocouto999",
+        "likes": 8,
+        "is_reply": false,
+        "text": "Que papo estranho é esse Renam ta ficando esquisito",
+        "tempo_relativo": "2 weeks ago (edited)"
+      },
+      {
+        "id": "Ugw4gG8wyBsU8gGcP7R4AaABAg.AdZiCFsYoKmAdZjsNVn3uB",
+        "author": "@vanessaxavier434",
+        "likes": 8,
+        "is_reply": true,
+        "text": "O problema do Renan que ele não aceita, quem foi eleito dizendo que é de direita e bolsonarista, e ele que tem um partido não conseguiu, ele tem raiva disso tanto que ele tá acenando pra esquerda",
+        "tempo_relativo": "2 weeks ago (edited)"
+      },
+      {
+        "id": "UgxO1Dts_urZSq7hphV4AaABAg",
+        "author": "@VP-98",
+        "likes": 7,
+        "is_reply": false,
+        "text": "Engenheiro Léo deveria ser expulso, não cometam esse erro. O partido não precisa disso para crescer, Eng Léo é mais parecido com o Pavanatto do que com qualquer um do movimento. Não decepcionem os seus eleitores.",
+        "tempo_relativo": "2 weeks ago"
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgwrlZuAxbZ8efQCpip4AaABAg",
+        "author": "@danielsian380",
+        "likes": 14,
+        "is_reply": false,
+        "text": "14:45 começa aqui",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugzt1JCo6_1rUwd21t14AaABAg",
+        "author": "@matheusgaldino2932",
+        "likes": 1,
+        "is_reply": false,
+        "text": "16:09 leo é uma das pessoas mais abjetas e execraveis que eu ja vi aparecer na internet kkkkkk\nMas é só um gordinho fofinho amavel destitelando odio em todo mundo que discorda dele\nTao fofo 🥰😍",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgxDogTPIyJVvqqMd6p4AaABAg",
+        "author": "@thiagoassis5546",
+        "likes": 1,
+        "is_reply": false,
+        "text": "As 23:59:  Claytinho é um imbecil\nApós Claytinho elogiar o Missão. \n00:00: O Claytinho nos surpreendeu com a preocupação com os temas do seu Governo. O Renan se perdeu depois de ser seguido pela Anita. Essa postura que ele esta tendo vai fazer o Missão ser minúsculo daqui pra frente.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzrGZEApjYPobsllf94AaABAg",
+        "author": "@ViniciusSouzaSeg",
+        "likes": 0,
+        "is_reply": false,
+        "text": "O trecho de 11:40 para frente é simplesmente genial e é o mundo adulto galera.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgymRlnUSUnKzu8snXN4AaABAg",
+        "author": "@rafapereiraoliveira",
+        "likes": 0,
+        "is_reply": false,
+        "text": "13:19 q tal tentar converter o Nando Moura... ? 😊\n\nMas aí fica uma questão interessante: será que você também estaria disposto a reconhecer as contradições e os erros de pessoas da sua própria bolha? Teria que admitir que o Guto, o Engenheiro e outros também podem estar equivocados? Ou essa disposição só vale quando a crítica vem de alguém de fora?\n\nPorque reconhecer erros exige coerência, independentemente de quem os comete. Não faz muito sentido cobrar reflexão dos outros e, ao mesmo tempo, criar exceções para aqueles com quem você concorda.\n\nE, convenhamos, parece que o carinha de Embu não entra nessa mesma disposição, né? 😊\n\nTalvez a maior reflexão seja justamente essa: o quanto você tem a ganhar quando deixa de defender pessoas ou grupos incondicionalmente e passa a reconhecer os erros, inclusive de quem está do seu próprio lado. Isso, sim, é pensamento crítico.",
+        "tempo_relativo": "2 weeks ago"
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "Ugz7Qae7papwHpgfy2p4AaABAg",
+        "author": "@anselmaazevedo1980",
+        "likes": 0,
+        "is_reply": false,
+        "text": "A cada vídeo eu te admiro mais.  Espero que esta onda cresça e traga uma consciência política pra população.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgxRPGN6Y9uCDGBpe0F4AaABAg",
+        "author": "@DomNoroeste",
+        "likes": 0,
+        "is_reply": false,
+        "text": "finalmente perceberam. Muito bom!",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzrGZEApjYPobsllf94AaABAg",
+        "author": "@ViniciusSouzaSeg",
+        "likes": 0,
+        "is_reply": false,
+        "text": "O trecho de 11:40 para frente é simplesmente genial e é o mundo adulto galera.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgwJPyT39yczi0jQhbZ4AaABAg",
+        "author": "@amariapa",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Se você não se envolve em relacionamentos errados, você nem consegue reconhecer quando encontra o certo.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgwEO3asFx6ADze_oa94AaABAg",
+        "author": "@marceloluizdasilva1982",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Cleitinho tá apoiando vcs, ele é um cara bom",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzOWfZXncYdgjbtraF4AaABAg",
+        "author": "@brunobiondo4427",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Negócio é tapa na cara, depois é prendeu matou - engeleia.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzmRp8-Tf4wMGoINxp4AaABAg",
+        "author": "@LND01199",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Agora é tapa na cara depois é sangrou chorou",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzyXnXrtiIw8G-G3tx4AaABAg",
+        "author": "@JaimeFreoli",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Ir pra esses debates especialmente do lado do vários contra um não serve pra absolutamente nada, é aquela história de não se deve brigar com um anão, pq bater no anão é covardia e apanhar do anão é humilhação, não sai nada de positivo pra você.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzfVrXYfc7tBWs3T2l4AaABAg",
+        "author": "@disminliguido",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Caralho o Renan tava on fire na live. Foda",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugy04bP8hKM5Wgx-KeJ4AaABAg",
+        "author": "@DaniiEasy",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Porra tanto de sinal pra afastar o cara kkk, é igual na campanha a gente avisa que estão errando dps que dá merda eles fazem algo.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzvfX0U4xJ2wpqW-Tx4AaABAg",
+        "author": "@MatheusSantistaa",
+        "likes": 0,
+        "is_reply": false,
+        "text": "O que mais chama a atenção no MBL não é nem o trabalho político 😂😂😂",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgyCxVbdE9a9w1TYx3B4AaABAg",
+        "author": "@leandrovca7580",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Primeiro é tapa na cara, depois é prendeu, matou. kkkk",
+        "tempo_relativo": "2 weeks ago"
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgyVYZj_3ZbyqpHtKuR4AaABAg.AdZlZ2P8sW2AdbYD2BlagC",
+        "author": "@maikolrosano6909",
+        "likes": 1,
+        "is_reply": true,
+        "text": "E o piaui ?",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugw6RQOarV0soB52wWl4AaABAg.Ad_DEZbeJDEAdbZG2_ViXR",
+        "author": "@gandralf",
+        "likes": 1,
+        "is_reply": true,
+        "text": "Não sei se foi o caso, mas uma pessoa pode ser uma coisa ao vivo e a cores na relação pessoal e outra nas redes ou militância no trato da oposição.\n\nIndependente disso, a origem na treta sabota o MBL. Parece que eles estão fazendo essa reflexão, o que é muito, muito bom.",
+        "tempo_relativo": "2 weeks ago (edited)"
+      },
+      {
+        "id": "Ugw6RQOarV0soB52wWl4AaABAg.Ad_DEZbeJDEAdba0xtptHZ",
+        "author": "@Hyagofreire",
+        "likes": 1,
+        "is_reply": true,
+        "text": " @gandralf   concordo com você. Por isso minha crítica foi a respeito da pessoa pública. Oque ele performa na Internet é ridículo. Partindo do princípio que seja uma performance... se ele for realmente assim... ai é outra história.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugz1olPG6TnApbT2jE14AaABAg.AdZjLmX_4p2Ad_Y-BpwpII",
+        "author": "@SlowHourClub",
+        "likes": 1,
+        "is_reply": true,
+        "text": "Só ele? A maioria é desse estilo 😂",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgwCBjrrri3or-eYpK94AaABAg.AdZrTHLaushAd_Fhp60_cO",
+        "author": "@miguel2109-m1c",
+        "likes": 1,
+        "is_reply": true,
+        "text": " @lucas.burgos  Concordo com você. No entanto, arthur e os demais reconheceram e ja se arrependeram por dar moral a esses caras. O fato deles arrependerem e seguirem em frente sem dar ibope a essa galera, assim o Renan fez no video, mostra amadurecimento da parte deles. Dito isso, são novos, não são corruptos e tem as melhores propostas...",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzkK0ofr4urnC5ICsd4AaABAg.AdZy9zmLVcpAd_3G1hz6GN",
+        "author": "@matheusgaldino2932",
+        "likes": 1,
+        "is_reply": true,
+        "text": "Lkkkkkkkkkkkkkkkk perdi",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgwrlZuAxbZ8efQCpip4AaABAg.AdZrN4dq-LBAdZrj800c47",
+        "author": "@cdf-0303",
+        "likes": 1,
+        "is_reply": true,
+        "text": "Obrigada!",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgwrlZuAxbZ8efQCpip4AaABAg.AdZrN4dq-LBAd_7xzTk5OV",
+        "author": "@matheustavares2877",
+        "likes": 1,
+        "is_reply": true,
+        "text": "Obrigado mano !",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzK6j9oXKEjS93jWct4AaABAg.AdZnj7tggWQAd_4AojZcym",
+        "author": "@IanKairo-to1mh",
+        "likes": 1,
+        "is_reply": true,
+        "text": "krl, serio q tu achava produtivo debater assunto trans? da uma de pavanato? o renan sempre foi contra o mbl ir em debates, ele fala isso a anos, tu começou acompanhar agora?",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgwtRTS9IrO5qSSYrDF4AaABAg.AdZnlw4XshWAd_zEP9gE-E",
+        "author": "@Polimata.Expert",
+        "likes": 1,
+        "is_reply": true,
+        "text": "É uma pena que pra ser carismático tenha que ser o Lula ou o Bolsonaro. Temos muitas pessoas com bom temperamento, com excelentes ideias e honestas que ficam relegadas às sombras de populistas corruptos, mas \"carismáticos\". Gosto de pessoas como esse novo Renan, ele é carismático para o meu tipo de personalidade.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgxwzYsiEVFzPTuayRp4AaABAg.AdZis9RQX9IAdZlHJz8ioH",
+        "author": "@Dinho_Gentileza",
+        "likes": 1,
+        "is_reply": true,
+        "text": " @TioRean  É isso. Senti até uma feminilidade mais aflorada nele. Um frescor, uma voz mais doce, uma escolha de palavras mais feminina, uma mão mais solta enquanto fala... Aquela coisa meio Gilberto Gil, Caetano Veloso sabe. A paz... invadiu o meu córassãumm",
+        "tempo_relativo": "2 weeks ago (edited)"
+      },
+      {
+        "id": "Ugxx3ueB2o_czPFxMit4AaABAg.AdZj2hLbbSlAdZsE9WQaCc",
+        "author": "@felipecel",
+        "likes": 1,
+        "is_reply": true,
+        "text": "deve ser muita má vontade em interpretar o que escutou...",
+        "tempo_relativo": "2 weeks ago"
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menores_nao_afetivos": [
+      {
+        "author": "@kassiussouza9745",
+        "h_char": 1.585,
+        "text": "MAIS????????"
+      },
+      {
+        "author": "@matheusgaldino2932",
+        "h_char": 1.741,
+        "text": "Lkkkkkkkkkkkkkkkk perdi"
+      },
+      {
+        "author": "@tim4s",
+        "h_char": 2.322,
+        "text": "Exato"
+      },
+      {
+        "author": "@italoandrade8651",
+        "h_char": 2.522,
+        "text": "Parece?"
+      },
+      {
+        "author": "@eddninja1",
+        "h_char": 2.531,
+        "text": "​ @MrGabs132 😂😂😂😂😂😂😂😂😂"
+      },
+      {
+        "author": "@fel0k",
+        "h_char": 2.722,
+        "text": "tendi nada"
+      },
+      {
+        "author": "@suemygmail",
+        "h_char": 2.725,
+        "text": "Arrasou!!"
+      },
+      {
+        "author": "@MocaiberIgor",
+        "h_char": 2.821,
+        "text": "Jovem sensível 😂😂😂😂😂"
+      }
+    ],
+    "maiores": [
+      {
+        "author": "@aruacorrea989",
+        "h_char": 5.251,
+        "text": "Pra quem tiver curiosidade, a religião dos GUARANI MBYA:\nhttps://youtu.be/y5T7saDQjts?si=SO03_CCKoidaWUN1"
+      },
+      {
+        "author": "@eddninja1",
+        "h_char": 4.621,
+        "text": "​ @xxdarkkamuxx8346 Não sabia que lhe devia satisfação. Sorry!!"
+      },
+      {
+        "author": "@MissaoAvanca",
+        "h_char": 4.582,
+        "text": "✅Como Ganhar Dinheiro com Cortes do MBL: https://bit.ly/inevitavel_curso"
+      },
+      {
+        "author": "@cassiusverriribeiro5819",
+        "h_char": 4.536,
+        "text": "Renan, você tá MUITO LOUCO! O eng. Léo precisa é MUITO fazer essas coisas na internet, se não ele some, vira mais um ninguém.\nAcompanho bastante você, vejo que "
+      },
+      {
+        "author": "@eddninja1",
+        "h_char": 4.521,
+        "text": "Eugenia, Aborto, Xenofobia, Racismo dos seus candidatos. Já está bom para achar esse partido uma M, igual ou pior que PT e PL. ​ @hauranijose5567 "
+      }
+    ]
+  }
+}

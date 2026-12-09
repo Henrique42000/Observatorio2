@@ -1,0 +1,314 @@
+{
+  "video_id": "jrASkbBOn2o",
+  "gerado_em": "2026-11-09 03:34:36 BRT",
+  "total_comentarios": 6,
+  "autores_unicos": 5,
+  "duracao_video_seg": 9543,
+  "curtidas": {
+    "total_likes": 21,
+    "media": 3.5,
+    "mediana": 3.5,
+    "maximo": 9,
+    "gini": 0.4365,
+    "pct_zero_likes": 16.7,
+    "concentracao_top5_pct": 100.0,
+    "concentracao_top10_pct": 100.0,
+    "concentracao_top10pct_pct": 42.9
+  },
+  "threads": {
+    "comentarios_raiz": 6,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@spartaeagleofeyes",
+        "comentarios": 2
+      },
+      {
+        "autor": "@RobertoPrecursor",
+        "comentarios": 1
+      },
+      {
+        "autor": "@lukas-s4v6t",
+        "comentarios": 1
+      },
+      {
+        "autor": "@abdulmohamed6358",
+        "comentarios": 1
+      },
+      {
+        "autor": "@marcaopenas7329",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 3,
+      "escarnio": 3
+    },
+    "percentual": {
+      "neutro": 50.0,
+      "escarnio": 50.0
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Renan Santos",
+      "mencoes": 3,
+      "likes_acumulados": 16
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 2,
+      "likes_acumulados": 13
+    },
+    {
+      "ator": "MBL",
+      "mencoes": 2,
+      "likes_acumulados": 13
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 1,
+      "likes_acumulados": 4
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 1,
+    "comentarios_distintos": 1,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "57:32",
+        "segundos": 3452,
+        "autor": "@spartaeagleofeyes",
+        "likes": 0,
+        "texto": "57:32 o NOOOOS  é legal 😂😂😂😂\nHauahahahaa"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.893,
+    "h_char_mediana": 4.04,
+    "abaixo_limiar_sintetico": 0,
+    "reacao_afetiva_sem_conteudo": 0
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "Ugwmwu44_oN-ehaQI6d4AaABAg",
+        "author": "@marcaopenas7329",
+        "author_id": "UCk8FfnEhPQ9RHx3Z4aZ7aBA",
+        "text": "Objetivo do Renan e MBL no geral é roubar a posiçao em que os bolsonaro se encontram hj em dia. Querem ser os donos da direita brasileira. Ter uma multidão fidelizada aos milhões defendendo em todos os lugares, enquanto eles fazem as merdas deles em paz, nível the boys mesmo. Kkkkk\n\nPor isso entraram em choque quando viram o Marçal fazendo isso com 1/10 do esforço que eles fazem.",
+        "likes": 9,
+        "timestamp": 1790654400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyDx6avlpqtXaSrkOV4AaABAg",
+        "author": "@lukas-s4v6t",
+        "author_id": "UCJ0f0lYtKZCQeVRsH4kW4pA",
+        "text": "Falei sobre o Vilela até no canal do Nando Moura, desde o início da treta dele com o MBL: O Vilela vive dando biscoito a eles enquanto foi lacrar contra o Bora Bill\nSim, a direita adora isso desde a ascensão do Bolsonaro. \nNão tem como passar pano pro bolsonarismo, os mesmos defendiam com desejo  ditadura militar enquanto no discurso falam em pró-liberdade, além de não se importar com casos de racismo, já que a direita considera \"mimimi\".\nSeria bom se o Zezo postasse uma  série sobre cada membro do MBL, tipo: Um vídeo só sobre as cagadas do Arthur, outro do Renan, outro do Renato, etc. É bom que já deixa evidente e de forma mais organizada as críticas a eles.\nRenan, Bolsonaro, Lula, etc fazem parte da velha política, onde a diferença é a lataria. Toda essa turma tem de praxe mentir, ser cínico, hipócrita e mau caráter. Enquanto o povo não entender que é para parar de acreditar em políticos, depois do MBL irá surgir mais outros grupos políticos fazendo as mesmas coisas absurdas e as tais pessoas ditas \"sou questionador de políticos\" irá adotar esses próximos sucessores como políticos de estimação.",
+        "likes": 4,
+        "timestamp": 1790665200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzKqChe7p2sQOtQbGh4AaABAg",
+        "author": "@spartaeagleofeyes",
+        "author_id": "UCqDhefQncNhw0VwpdQi3gpA",
+        "text": "01:07:52 zezo acho que seria bom fazer esse compilado ainda mais agora que tem muita gente vendo os candidatos no geral.\nTem um do junito falando pra militância não questionar e que é pra passar pano faz twmpo que eu não vejo aquele",
+        "likes": 4,
+        "timestamp": 1790650800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyKVB82XqDyvuAfFJF4AaABAg",
+        "author": "@abdulmohamed6358",
+        "author_id": "UCNhkC15PG8oAoy19sQ1KATw",
+        "text": "renan tomou na jabiraca",
+        "likes": 3,
+        "timestamp": 1790654400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyJ9tNnlmrNp6xaXll4AaABAg",
+        "author": "@RobertoPrecursor",
+        "author_id": "UCV4MC1g8VoTU36YwKOhnuJQ",
+        "text": "Voto útil no Flávio ❤",
+        "likes": 1,
+        "timestamp": 1790679600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzybjswq9cKSjKVuWx4AaABAg",
+        "author": "@spartaeagleofeyes",
+        "author_id": "UCqDhefQncNhw0VwpdQi3gpA",
+        "text": "57:32 o NOOOOS  é legal 😂😂😂😂\nHauahahahaa",
+        "likes": 0,
+        "timestamp": 1790650800,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "Ugzybjswq9cKSjKVuWx4AaABAg",
+        "author": "@spartaeagleofeyes",
+        "author_id": "UCqDhefQncNhw0VwpdQi3gpA",
+        "text": "57:32 o NOOOOS  é legal 😂😂😂😂\nHauahahahaa",
+        "likes": 0,
+        "timestamp": 1790650800,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "Ugzybjswq9cKSjKVuWx4AaABAg",
+        "author": "@spartaeagleofeyes",
+        "author_id": "UCqDhefQncNhw0VwpdQi3gpA",
+        "text": "57:32 o NOOOOS  é legal 😂😂😂😂\nHauahahahaa",
+        "likes": 0,
+        "timestamp": 1790650800,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@RobertoPrecursor",
+        "likes": 1,
+        "h_char": 3.12,
+        "chars": 21,
+        "emoji_puro": false,
+        "texto": "Voto útil no Flávio ❤"
+      },
+      {
+        "autor": "@abdulmohamed6358",
+        "likes": 3,
+        "h_char": 3.3,
+        "chars": 23,
+        "emoji_puro": false,
+        "texto": "renan tomou na jabiraca"
+      },
+      {
+        "autor": "@spartaeagleofeyes",
+        "likes": 0,
+        "h_char": 3.67,
+        "chars": 40,
+        "emoji_puro": false,
+        "texto": "57:32 o NOOOOS  é legal 😂😂😂😂\nHauahahahaa"
+      },
+      {
+        "autor": "@lukas-s4v6t",
+        "likes": 4,
+        "h_char": 4.41,
+        "chars": 1113,
+        "emoji_puro": false,
+        "texto": "Falei sobre o Vilela até no canal do Nando Moura, desde o início da treta dele com o MBL: O Vilela vive dando biscoito a eles enquanto foi lacrar contra o Bora Bill\nSim, a direita adora isso desde a ascensão do Bolsonaro. \nNão tem como passar pano pro bolsonarismo, os mesmos defendiam com desejo  ditadura militar enquanto no discurso falam em pró-liberdade, além de não se importar com casos de racismo, já que a direita considera \"mimimi\".\nSeria bom se o Zezo postasse uma  série sobre cada membro do MBL, tipo: Um vídeo só sobre as cagadas do Arthur, outro do Renan, outro do Renato, etc. É bom que já deixa evidente e de forma mais organizada as críticas a eles.\nRenan, Bolsonaro, Lula, etc fazem parte da velha política, onde a diferença é a lataria. Toda essa turma tem de praxe mentir, ser cínico, hipócrita e mau caráter. Enquanto o povo não entender que é para parar de acreditar em políticos, depois do MBL irá surgir mais outros grupos políticos fazendo as mesmas coisas absurdas e as tais pessoas ditas \"sou questionador de políticos\" irá adotar esses próximos sucessores como políticos de estimação."
+      },
+      {
+        "autor": "@spartaeagleofeyes",
+        "likes": 4,
+        "h_char": 4.41,
+        "chars": 232,
+        "emoji_puro": false,
+        "texto": "01:07:52 zezo acho que seria bom fazer esse compilado ainda mais agora que tem muita gente vendo os candidatos no geral.\nTem um do junito falando pra militância não questionar e que é pra passar pano faz twmpo que eu não vejo aquele"
+      },
+      {
+        "autor": "@marcaopenas7329",
+        "likes": 9,
+        "h_char": 4.45,
+        "chars": 382,
+        "emoji_puro": false,
+        "texto": "Objetivo do Renan e MBL no geral é roubar a posiçao em que os bolsonaro se encontram hj em dia. Querem ser os donos da direita brasileira. Ter uma multidão fidelizada aos milhões defendendo em todos os lugares, enquanto eles fazem as merdas deles em paz, nível the boys mesmo. Kkkkk\n\nPor isso entraram em choque quando viram o Marçal fazendo isso com 1/10 do esforço que eles fazem."
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@marcaopenas7329",
+        "likes": 9,
+        "h_char": 4.45,
+        "chars": 382,
+        "emoji_puro": false,
+        "texto": "Objetivo do Renan e MBL no geral é roubar a posiçao em que os bolsonaro se encontram hj em dia. Querem ser os donos da direita brasileira. Ter uma multidão fidelizada aos milhões defendendo em todos os lugares, enquanto eles fazem as merdas deles em paz, nível the boys mesmo. Kkkkk\n\nPor isso entraram em choque quando viram o Marçal fazendo isso com 1/10 do esforço que eles fazem."
+      },
+      {
+        "autor": "@spartaeagleofeyes",
+        "likes": 4,
+        "h_char": 4.41,
+        "chars": 232,
+        "emoji_puro": false,
+        "texto": "01:07:52 zezo acho que seria bom fazer esse compilado ainda mais agora que tem muita gente vendo os candidatos no geral.\nTem um do junito falando pra militância não questionar e que é pra passar pano faz twmpo que eu não vejo aquele"
+      },
+      {
+        "autor": "@lukas-s4v6t",
+        "likes": 4,
+        "h_char": 4.41,
+        "chars": 1113,
+        "emoji_puro": false,
+        "texto": "Falei sobre o Vilela até no canal do Nando Moura, desde o início da treta dele com o MBL: O Vilela vive dando biscoito a eles enquanto foi lacrar contra o Bora Bill\nSim, a direita adora isso desde a ascensão do Bolsonaro. \nNão tem como passar pano pro bolsonarismo, os mesmos defendiam com desejo  ditadura militar enquanto no discurso falam em pró-liberdade, além de não se importar com casos de racismo, já que a direita considera \"mimimi\".\nSeria bom se o Zezo postasse uma  série sobre cada membro do MBL, tipo: Um vídeo só sobre as cagadas do Arthur, outro do Renan, outro do Renato, etc. É bom que já deixa evidente e de forma mais organizada as críticas a eles.\nRenan, Bolsonaro, Lula, etc fazem parte da velha política, onde a diferença é a lataria. Toda essa turma tem de praxe mentir, ser cínico, hipócrita e mau caráter. Enquanto o povo não entender que é para parar de acreditar em políticos, depois do MBL irá surgir mais outros grupos políticos fazendo as mesmas coisas absurdas e as tais pessoas ditas \"sou questionador de políticos\" irá adotar esses próximos sucessores como políticos de estimação."
+      },
+      {
+        "autor": "@spartaeagleofeyes",
+        "likes": 0,
+        "h_char": 3.67,
+        "chars": 40,
+        "emoji_puro": false,
+        "texto": "57:32 o NOOOOS  é legal 😂😂😂😂\nHauahahahaa"
+      },
+      {
+        "autor": "@abdulmohamed6358",
+        "likes": 3,
+        "h_char": 3.3,
+        "chars": 23,
+        "emoji_puro": false,
+        "texto": "renan tomou na jabiraca"
+      },
+      {
+        "autor": "@RobertoPrecursor",
+        "likes": 1,
+        "h_char": 3.12,
+        "chars": 21,
+        "emoji_puro": false,
+        "texto": "Voto útil no Flávio ❤"
+      }
+    ]
+  }
+}

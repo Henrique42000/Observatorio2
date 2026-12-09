@@ -1,0 +1,631 @@
+{
+  "video_id": "6CCI571-ljM",
+  "gerado_em": "2026-12-09 01:19:33 BRT",
+  "total_comentarios": 24,
+  "autores_unicos": 21,
+  "duracao_video_seg": 8797,
+  "curtidas": {
+    "coletado": true,
+    "total_likes": 70,
+    "media": 2.92,
+    "mediana": 2,
+    "maximo": 11,
+    "gini": 0.524,
+    "pct_zero_likes": 20.8,
+    "concentracao_top5_pct": 54.3,
+    "concentracao_top10_pct": 80,
+    "concentracao_top10pct_pct": 38.6
+  },
+  "threads": {
+    "comentarios_raiz": 19,
+    "respostas": 5,
+    "taxa_resposta_pct": 20.8,
+    "raizes_com_resposta": 1,
+    "max_respostas_em_uma_raiz": 5,
+    "top_raizes": [
+      {
+        "raiz_id": "UgxbUiCLpZWYvQT0Vyt4AaABAg",
+        "autor_raiz": "@andreplanet2000",
+        "respostas": 5,
+        "texto_raiz": "Mas o \"Não Minta pra Mim\" não acabou? 🤔"
+      }
+    ]
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 19,
+      "escarnio": 4,
+      "tecnico": 0,
+      "elogio": 1
+    },
+    "percentual": {
+      "neutro": 79.2,
+      "escarnio": 16.7,
+      "tecnico": 0,
+      "elogio": 4.2
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Megafone / Agressão Física",
+      "mencoes": 3,
+      "likes_acumulados": 8
+    },
+    {
+      "ator": "Ricardo Ventura",
+      "mencoes": 3,
+      "likes_acumulados": 12
+    },
+    {
+      "ator": "RedCast / Júnior Masters",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "Transfobia / Pauta Trans",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 2,
+    "comentarios_distintos": 2,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "citacoes": [
+      {
+        "minuto": "01:10:43",
+        "segundos": 4243,
+        "autor": "@Nayaraccorreia",
+        "likes": 7,
+        "texto": "1:10:43 mas aqui eu não vi assim. Nenhuma mulher gosta de falar de bigode em si. Chamamos buço. Por isso ela ficou ofendida e eles falaram para atingir sim"
+      },
+      {
+        "minuto": "02:15:59",
+        "segundos": 8159,
+        "autor": "@JFCF76",
+        "likes": 0,
+        "texto": "2:15:59 tanto que há o famoso ditado “Mulher de bigode nem o diabo pode”"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.75,
+    "h_char_mediana": 3.88,
+    "abaixo_limiar_sintetico": 0,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": true,
+    "fonte": "live_chat_replay",
+    "resolucao_mediana_seg": 1,
+    "minutos_distintos": 137,
+    "media_por_minuto": 2.91,
+    "picos_z_maior_3": [
+      {
+        "janela": "02:11",
+        "mensagens": 9,
+        "z_score": 3.59,
+        "media_janela": 2.91
+      }
+    ]
+  },
+  "reviravoltas_ironicas": [],
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "Ugw9YY9r2Jd_oyL4vWN4AaABAg",
+        "author": "@elianereisdejesus9525",
+        "author_id": "UC3U6P6Wl0JIbCB6mBr-0ymg",
+        "text": "Esta pessoa é um desserviço para sociedade",
+        "likes": 11,
+        "timestamp": 1796659976,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "Ugwgnr8FmSKBVON-ADB4AaABAg",
+        "author": "@melinerosaa",
+        "author_id": "UCIJxDDKEqLUV6bpEQIS-hJg",
+        "text": "Estou rindo alto, Ricardo Ventura e Jonas estão engraçados hoje 😂",
+        "likes": 9,
+        "timestamp": 1796659976,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "UgyJ3bKJkAN9GISYm_14AaABAg",
+        "author": "@lilicarvalho6134",
+        "author_id": "UCSO2lkKe81_wwPr-EAXB3mQ",
+        "text": "Ele deveria ser banido das redes pois não acrescenta em nada e ainda faz crimes",
+        "likes": 7,
+        "timestamp": 1796659976,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "UgzZLUD7qPikeIFCgRZ4AaABAg",
+        "author": "@Nayaraccorreia",
+        "author_id": "UCayWzsNKoKQTDXKy3Y523hg",
+        "text": "1:10:43 mas aqui eu não vi assim. Nenhuma mulher gosta de falar de bigode em si. Chamamos buço. Por isso ela ficou ofendida e eles falaram para atingir sim",
+        "likes": 7,
+        "timestamp": 1796659976,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "UgxNrxJ61jkAFOQKddZ4AaABAg",
+        "author": "@luianamassy5953",
+        "author_id": "UCMIyYFHs5XcRmO623G24NJQ",
+        "text": "E a maior parte do pessoal sentado a ver a mulher ( trans) a agredir o rapaz 😮",
+        "likes": 4,
+        "timestamp": 1796722976,
+        "parent_id": "root",
+        "tempo_relativo": "há 18 horas"
+      },
+      {
+        "id": "UgwRFHARbgK-5IMnXlF4AaABAg",
+        "author": "@marciatt4626",
+        "author_id": "UCqG2Rtlq2H6gqYA_PgDfMAg",
+        "text": "Tem a voz da Hericka Hilton",
+        "likes": 4,
+        "timestamp": 1796659976,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "UgyUU8SLd6XgdrWs4Y14AaABAg",
+        "author": "@jjjjjjj17",
+        "author_id": "UC704bipGTtelVdqGXzBK3yg",
+        "text": "Você ignorando ele falando para ela dar um tapa nele, aiai patético lkkk",
+        "likes": 4,
+        "timestamp": 1796659976,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "UgzIqcPK5UP0h0WKYep4AaABAg",
+        "author": "@leoalgumacoisa",
+        "author_id": "UCbCcJlJj712kJn93yAG9vSA",
+        "text": "Que video ridiculo, o cara totalmente influenciado pelo odio/tesao que tem em pessoas trans",
+        "likes": 4,
+        "timestamp": 1796659976,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "Ugx5JoHNJLZFwnwjDo54AaABAg",
+        "author": "@guiltyxyt",
+        "author_id": "UCPwGTit_sXH8VYCeFPBgMlw",
+        "text": "Queira eu estar errado, mas esse é o problema da pessoa se sentir privilegiada, tudo vira motivo para acusar o outro de algo mesmo que não seja.",
+        "likes": 3,
+        "timestamp": 1796733776,
+        "parent_id": "root",
+        "tempo_relativo": "há 15 horas"
+      },
+      {
+        "id": "Ugxvv3Odaxs1t0ei58x4AaABAg",
+        "author": "@TheTaais",
+        "author_id": "UC8Hq1q53wQMYK12izcZed7Q",
+        "text": "Olha já tinha ranço dessa pessoa agora multiplicou …não tem argumentos só ataca se vitimiza não aceita uma ideia ou seja uma pessoa é insuportável.",
+        "likes": 3,
+        "timestamp": 1796744576,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 horas"
+      },
+      {
+        "id": "Ugyuw7TGvGkhkcoNvnx4AaABAg",
+        "author": "@lilicarvalho6134",
+        "author_id": "UCSO2lkKe81_wwPr-EAXB3mQ",
+        "text": "Da palco não ventura! Capaz de vc ser agredido e ameaçado de várias formas",
+        "likes": 3,
+        "timestamp": 1796659976,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "UgxbUiCLpZWYvQT0Vyt4AaABAg",
+        "author": "@andreplanet2000",
+        "author_id": "UCP2hpq1Tab8BvhnlnanSNDQ",
+        "text": "Mas o \"Não Minta pra Mim\" não acabou? 🤔",
+        "likes": 2,
+        "timestamp": 1796659976,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "UgzzDhErJUSBARNz74J4AaABAg",
+        "author": "@klysmanpatrick8651",
+        "author_id": "UCjaPzObJWSqLmoe_pJlk8Hw",
+        "text": "Diva dms",
+        "likes": 2,
+        "timestamp": 1796659976,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "UgxbUiCLpZWYvQT0Vyt4AaABAg.Ae7vnMtmUsxAe82W44gAtS",
+        "author": "@Nayaraccorreia",
+        "author_id": "UCayWzsNKoKQTDXKy3Y523hg",
+        "text": " @CristineMaria-p5h nossa, as vezes eu fico brava com o Ricardo por ele falar dos binários… mas eu vejo uns comentários que ó… \nA pessoa só leu o título do vídeo em que ele explica, e aí vem nos comentários cobrar como se ele estivesse fazendo errado. Ele explicou tudo. Mas o povo só sabe 1x0…😒😒",
+        "likes": 2,
+        "timestamp": 1796659976,
+        "parent_id": "UgxbUiCLpZWYvQT0Vyt4AaABAg",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "UgzdDYFctLE_asufpgp4AaABAg",
+        "author": "@Lutudoépossivel",
+        "author_id": "UCTx3Hfa3rCJycMHbtROOkvw",
+        "text": "Gente eu já trabalhei com mais de uma mulher trans, duas delas inclusive eram casadas e super respeitadas no ambiente de trabalho tinham amizade conosco normalmente, as irmãs evangélicas conversavam com elas, elas pediam oração as irmãs oravam por elas. Então eu nunca vou entender essa questão de q não tem oportunidade de trabalho, outras trabalhavam e faziam faculdade, a pessoa vai para prostituição por opção.",
+        "likes": 1,
+        "timestamp": 1796744576,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 horas"
+      },
+      {
+        "id": "UgyS1Efh4TPock3SXWp4AaABAg",
+        "author": "@danielagomes5673",
+        "author_id": "UC95AfQT0GV1mMLv99N8pOOg",
+        "text": "Que ser humano triste\nRedcast é outra merda",
+        "likes": 1,
+        "timestamp": 1796744576,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 horas (editado)"
+      },
+      {
+        "id": "UgzgSuitxM9x7ZEO3rJ4AaABAg",
+        "author": "@ElisPresente-u1w",
+        "author_id": "UCInWA4k-iasmW7zd7II5Jrw",
+        "text": "🎉",
+        "likes": 1,
+        "timestamp": 1796659976,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "UgxbUiCLpZWYvQT0Vyt4AaABAg.Ae7vnMtmUsxAe7vt4iWZmg",
+        "author": "@CristineMaria-p5h",
+        "author_id": "UChPNh4I-bzYk6MZH-J4hH-Q",
+        "text": "Acho que era trollagem com a gsnte😂😂😂😂",
+        "likes": 1,
+        "timestamp": 1796659976,
+        "parent_id": "UgxbUiCLpZWYvQT0Vyt4AaABAg",
+        "tempo_relativo": "há 1 dia (editado)"
+      },
+      {
+        "id": "UgxbUiCLpZWYvQT0Vyt4AaABAg.Ae7vnMtmUsxAe8hE84JVdq",
+        "author": "@CristineMaria-p5h",
+        "author_id": "UChPNh4I-bzYk6MZH-J4hH-Q",
+        "text": "​ @Nayaraccorreia  kkkkkkkk é assim mesmo amiga",
+        "likes": 1,
+        "timestamp": 1796704976,
+        "parent_id": "UgxbUiCLpZWYvQT0Vyt4AaABAg",
+        "tempo_relativo": "há 23 horas"
+      },
+      {
+        "id": "UgxqWB5UihIFYjaz14B4AaABAg",
+        "author": "@lisarbmoura",
+        "author_id": "UC_r8VJjRs5tOyVQo6D9Bkqw",
+        "text": "Agressão é agressão em TDS os seres humanos... isso aí sem separar...lei é lei pra todos.. tão simples se funcionasse 😅",
+        "likes": 0,
+        "timestamp": 1796755376,
+        "parent_id": "root",
+        "tempo_relativo": "há 9 horas"
+      },
+      {
+        "id": "UgzA-RZore8ap10QSud4AaABAg",
+        "author": "@JFCF76",
+        "author_id": "UCTBnMuV2NElcqnX-ILYy04g",
+        "text": "2:15:59 tanto que há o famoso ditado “Mulher de bigode nem o diabo pode”",
+        "likes": 0,
+        "timestamp": 1796784176,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 hora"
+      },
+      {
+        "id": "Ugz96h5jXWYNTUNY1AB4AaABAg",
+        "author": "@NaluLima-w8k",
+        "author_id": "UCl7GtvdNHZzw4QW_2HkW92Q",
+        "text": "Não conseguir assistir",
+        "likes": 0,
+        "timestamp": 1796769776,
+        "parent_id": "root",
+        "tempo_relativo": "há 5 horas"
+      },
+      {
+        "id": "UgxbUiCLpZWYvQT0Vyt4AaABAg.Ae7vnMtmUsxAe8OuOHiLlK",
+        "author": "@deborafranca8473",
+        "author_id": "UC7GgNo0GoL_PqXkEu2NNkLg",
+        "text": "Não acabou. Apenas mudou o nome e o formato. Agora o canal vai ser Estúdios Ventura. Dentro do canal haverá vários programas.",
+        "likes": 0,
+        "timestamp": 1796659976,
+        "parent_id": "UgxbUiCLpZWYvQT0Vyt4AaABAg",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "UgxbUiCLpZWYvQT0Vyt4AaABAg.Ae7vnMtmUsxAeAXiC4Pw4I",
+        "author": "@sarafeitosa7312",
+        "author_id": "UC43aGj_WtGrHsilWE5P_bpw",
+        "text": "Não, ele foi expandido.",
+        "likes": 0,
+        "timestamp": 1796766176,
+        "parent_id": "UgxbUiCLpZWYvQT0Vyt4AaABAg",
+        "tempo_relativo": "há 6 horas"
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgzZLUD7qPikeIFCgRZ4AaABAg",
+        "author": "@Nayaraccorreia",
+        "author_id": "UCayWzsNKoKQTDXKy3Y523hg",
+        "text": "1:10:43 mas aqui eu não vi assim. Nenhuma mulher gosta de falar de bigode em si. Chamamos buço. Por isso ela ficou ofendida e eles falaram para atingir sim",
+        "likes": 7,
+        "timestamp": 1796659976,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "UgzA-RZore8ap10QSud4AaABAg",
+        "author": "@JFCF76",
+        "author_id": "UCTBnMuV2NElcqnX-ILYy04g",
+        "text": "2:15:59 tanto que há o famoso ditado “Mulher de bigode nem o diabo pode”",
+        "likes": 0,
+        "timestamp": 1796784176,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 hora"
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgxqWB5UihIFYjaz14B4AaABAg",
+        "author": "@lisarbmoura",
+        "author_id": "UC_r8VJjRs5tOyVQo6D9Bkqw",
+        "text": "Agressão é agressão em TDS os seres humanos... isso aí sem separar...lei é lei pra todos.. tão simples se funcionasse 😅",
+        "likes": 0,
+        "timestamp": 1796755376,
+        "parent_id": "root",
+        "tempo_relativo": "há 9 horas"
+      },
+      {
+        "id": "UgzA-RZore8ap10QSud4AaABAg",
+        "author": "@JFCF76",
+        "author_id": "UCTBnMuV2NElcqnX-ILYy04g",
+        "text": "2:15:59 tanto que há o famoso ditado “Mulher de bigode nem o diabo pode”",
+        "likes": 0,
+        "timestamp": 1796784176,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 hora"
+      },
+      {
+        "id": "UgxbUiCLpZWYvQT0Vyt4AaABAg.Ae7vnMtmUsxAe8OuOHiLlK",
+        "author": "@deborafranca8473",
+        "author_id": "UC7GgNo0GoL_PqXkEu2NNkLg",
+        "text": "Não acabou. Apenas mudou o nome e o formato. Agora o canal vai ser Estúdios Ventura. Dentro do canal haverá vários programas.",
+        "likes": 0,
+        "timestamp": 1796659976,
+        "parent_id": "UgxbUiCLpZWYvQT0Vyt4AaABAg",
+        "tempo_relativo": "há 1 dia"
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "Ugxvv3Odaxs1t0ei58x4AaABAg",
+        "author": "@TheTaais",
+        "author_id": "UC8Hq1q53wQMYK12izcZed7Q",
+        "text": "Olha já tinha ranço dessa pessoa agora multiplicou …não tem argumentos só ataca se vitimiza não aceita uma ideia ou seja uma pessoa é insuportável.",
+        "likes": 3,
+        "timestamp": 1796744576,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 horas"
+      },
+      {
+        "id": "Ugyuw7TGvGkhkcoNvnx4AaABAg",
+        "author": "@lilicarvalho6134",
+        "author_id": "UCSO2lkKe81_wwPr-EAXB3mQ",
+        "text": "Da palco não ventura! Capaz de vc ser agredido e ameaçado de várias formas",
+        "likes": 3,
+        "timestamp": 1796659976,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "UgxbUiCLpZWYvQT0Vyt4AaABAg",
+        "author": "@andreplanet2000",
+        "author_id": "UCP2hpq1Tab8BvhnlnanSNDQ",
+        "text": "Mas o \"Não Minta pra Mim\" não acabou? 🤔",
+        "likes": 2,
+        "timestamp": 1796659976,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "UgzzDhErJUSBARNz74J4AaABAg",
+        "author": "@klysmanpatrick8651",
+        "author_id": "UCjaPzObJWSqLmoe_pJlk8Hw",
+        "text": "Diva dms",
+        "likes": 2,
+        "timestamp": 1796659976,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "UgxbUiCLpZWYvQT0Vyt4AaABAg.Ae7vnMtmUsxAe82W44gAtS",
+        "author": "@Nayaraccorreia",
+        "author_id": "UCayWzsNKoKQTDXKy3Y523hg",
+        "text": " @CristineMaria-p5h nossa, as vezes eu fico brava com o Ricardo por ele falar dos binários… mas eu vejo uns comentários que ó… \nA pessoa só leu o título do vídeo em que ele explica, e aí vem nos comentários cobrar como se ele estivesse fazendo errado. Ele explicou tudo. Mas o povo só sabe 1x0…😒😒",
+        "likes": 2,
+        "timestamp": 1796659976,
+        "parent_id": "UgxbUiCLpZWYvQT0Vyt4AaABAg",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "UgzdDYFctLE_asufpgp4AaABAg",
+        "author": "@Lutudoépossivel",
+        "author_id": "UCTx3Hfa3rCJycMHbtROOkvw",
+        "text": "Gente eu já trabalhei com mais de uma mulher trans, duas delas inclusive eram casadas e super respeitadas no ambiente de trabalho tinham amizade conosco normalmente, as irmãs evangélicas conversavam com elas, elas pediam oração as irmãs oravam por elas. Então eu nunca vou entender essa questão de q não tem oportunidade de trabalho, outras trabalhavam e faziam faculdade, a pessoa vai para prostituição por opção.",
+        "likes": 1,
+        "timestamp": 1796744576,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 horas"
+      },
+      {
+        "id": "UgyS1Efh4TPock3SXWp4AaABAg",
+        "author": "@danielagomes5673",
+        "author_id": "UC95AfQT0GV1mMLv99N8pOOg",
+        "text": "Que ser humano triste\nRedcast é outra merda",
+        "likes": 1,
+        "timestamp": 1796744576,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 horas (editado)"
+      },
+      {
+        "id": "UgzgSuitxM9x7ZEO3rJ4AaABAg",
+        "author": "@ElisPresente-u1w",
+        "author_id": "UCInWA4k-iasmW7zd7II5Jrw",
+        "text": "🎉",
+        "likes": 1,
+        "timestamp": 1796659976,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "UgxbUiCLpZWYvQT0Vyt4AaABAg.Ae7vnMtmUsxAe7vt4iWZmg",
+        "author": "@CristineMaria-p5h",
+        "author_id": "UChPNh4I-bzYk6MZH-J4hH-Q",
+        "text": "Acho que era trollagem com a gsnte😂😂😂😂",
+        "likes": 1,
+        "timestamp": 1796659976,
+        "parent_id": "UgxbUiCLpZWYvQT0Vyt4AaABAg",
+        "tempo_relativo": "há 1 dia (editado)"
+      },
+      {
+        "id": "UgxbUiCLpZWYvQT0Vyt4AaABAg.Ae7vnMtmUsxAe8hE84JVdq",
+        "author": "@CristineMaria-p5h",
+        "author_id": "UChPNh4I-bzYk6MZH-J4hH-Q",
+        "text": "​ @Nayaraccorreia  kkkkkkkk é assim mesmo amiga",
+        "likes": 1,
+        "timestamp": 1796704976,
+        "parent_id": "UgxbUiCLpZWYvQT0Vyt4AaABAg",
+        "tempo_relativo": "há 23 horas"
+      },
+      {
+        "id": "UgxqWB5UihIFYjaz14B4AaABAg",
+        "author": "@lisarbmoura",
+        "author_id": "UC_r8VJjRs5tOyVQo6D9Bkqw",
+        "text": "Agressão é agressão em TDS os seres humanos... isso aí sem separar...lei é lei pra todos.. tão simples se funcionasse 😅",
+        "likes": 0,
+        "timestamp": 1796755376,
+        "parent_id": "root",
+        "tempo_relativo": "há 9 horas"
+      },
+      {
+        "id": "UgzA-RZore8ap10QSud4AaABAg",
+        "author": "@JFCF76",
+        "author_id": "UCTBnMuV2NElcqnX-ILYy04g",
+        "text": "2:15:59 tanto que há o famoso ditado “Mulher de bigode nem o diabo pode”",
+        "likes": 0,
+        "timestamp": 1796784176,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 hora"
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "author": "@klysmanpatrick8651",
+        "h_char": 3,
+        "text": "Diva dms"
+      },
+      {
+        "author": "@NaluLima-w8k",
+        "h_char": 3.607,
+        "text": "Não conseguir assistir"
+      },
+      {
+        "author": "@CristineMaria-p5h",
+        "h_char": 3.616,
+        "text": "Acho que era trollagem com a gsnte😂😂😂😂"
+      },
+      {
+        "author": "@CristineMaria-p5h",
+        "h_char": 3.623,
+        "text": "​ @Nayaraccorreia  kkkkkkkk é assim mesmo amiga"
+      },
+      {
+        "author": "@sarafeitosa7312",
+        "h_char": 3.729,
+        "text": "Não, ele foi expandido."
+      },
+      {
+        "author": "@elianereisdejesus9525",
+        "h_char": 3.732,
+        "text": "Esta pessoa é um desserviço para sociedade"
+      },
+      {
+        "author": "@lilicarvalho6134",
+        "h_char": 3.748,
+        "text": "Ele deveria ser banido das redes pois não acrescenta em nada e ainda faz crimes"
+      },
+      {
+        "author": "@luianamassy5953",
+        "h_char": 3.77,
+        "text": "E a maior parte do pessoal sentado a ver a mulher ( trans) a agredir o rapaz 😮"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "author": "@Nayaraccorreia",
+        "h_char": 4.343,
+        "text": " @CristineMaria-p5h nossa, as vezes eu fico brava com o Ricardo por ele falar dos binários… mas eu vejo uns comentários que ó… \nA pessoa só leu o título do vídeo em que ele explica"
+      },
+      {
+        "author": "@Nayaraccorreia",
+        "h_char": 4.257,
+        "text": "1:10:43 mas aqui eu não vi assim. Nenhuma mulher gosta de falar de bigode em si. Chamamos buço. Por isso ela ficou ofendida e eles falaram para atingir sim"
+      },
+      {
+        "author": "@JFCF76",
+        "h_char": 4.237,
+        "text": "2:15:59 tanto que há o famoso ditado “Mulher de bigode nem o diabo pode”"
+      },
+      {
+        "author": "@deborafranca8473",
+        "h_char": 4.211,
+        "text": "Não acabou. Apenas mudou o nome e o formato. Agora o canal vai ser Estúdios Ventura. Dentro do canal haverá vários programas."
+      },
+      {
+        "author": "@Lutudoépossivel",
+        "h_char": 4.18,
+        "text": "Gente eu já trabalhei com mais de uma mulher trans, duas delas inclusive eram casadas e super respeitadas no ambiente de trabalho tinham amizade conosco normalmente, as irmãs evang"
+      },
+      {
+        "author": "@TheTaais",
+        "h_char": 4.166,
+        "text": "Olha já tinha ranço dessa pessoa agora multiplicou …não tem argumentos só ataca se vitimiza não aceita uma ideia ou seja uma pessoa é insuportável."
+      },
+      {
+        "author": "@melinerosaa",
+        "h_char": 4.057,
+        "text": "Estou rindo alto, Ricardo Ventura e Jonas estão engraçados hoje 😂"
+      },
+      {
+        "author": "@lilicarvalho6134",
+        "h_char": 4.045,
+        "text": "Da palco não ventura! Capaz de vc ser agredido e ameaçado de várias formas"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1760 @@
+{
+  "video_id": "bsa5kxoWFn4",
+  "gerado_em": "2026-11-09 03:34:29 BRT",
+  "total_comentarios": 5152,
+  "autores_unicos": 2836,
+  "duracao_video_seg": 944,
+  "curtidas": {
+    "total_likes": 35777,
+    "media": 6.94,
+    "mediana": 0.0,
+    "maximo": 3700,
+    "gini": 0.9423,
+    "pct_zero_likes": 58.7,
+    "concentracao_top5_pct": 32.4,
+    "concentracao_top10_pct": 44.7,
+    "concentracao_top10pct_pct": 90.9
+  },
+  "threads": {
+    "comentarios_raiz": 2172,
+    "respostas": 2980,
+    "taxa_resposta_pct": 57.8,
+    "raizes_com_resposta": 1025,
+    "max_respostas_em_uma_raiz": 53,
+    "top_raizes": [
+      {
+        "raiz_id": "UgxE26tlDl8_A0gL7oZ4AaABAg.Ab9swxeXmmnAb9yqZD_Qg7",
+        "autor_raiz": "@thalesalexandre3853",
+        "respostas": 53,
+        "texto_raiz": " @Thlls  Sim, vária evidências. Inclusive dando fama a Holiday (Negro) Jota (Negro) Guto Zacarias (Negro) Paulo Cruz (Negro). Paulo Cruz inclusive indicado no p"
+      },
+      {
+        "raiz_id": "Ugw6uWUhJ3LcK3ePW3l4AaABAg",
+        "autor_raiz": "@galileu_galilei7",
+        "respostas": 53,
+        "texto_raiz": "o arroz subiu 3% e passou o renan santos nas pesquisas"
+      },
+      {
+        "raiz_id": "UgxE26tlDl8_A0gL7oZ4AaABAg.Ab9swxeXmmnAbAEwHOTvjk",
+        "autor_raiz": "@Leacim-z9b",
+        "respostas": 47,
+        "texto_raiz": "​ @hazmitt n cara, nada aver ksksksks ninguem do MBL falou besteira em relação ao nazismo"
+      },
+      {
+        "raiz_id": "UgxnKukAwYr6myCFd454AaABAg",
+        "autor_raiz": "@MrLukaps",
+        "respostas": 40,
+        "texto_raiz": "Alguém te acusa de ser nazista, falando para milhares de pessoas, e o certo é ignorar? genial..."
+      },
+      {
+        "raiz_id": "UgxE26tlDl8_A0gL7oZ4AaABAg",
+        "autor_raiz": "@Junin_costa3105",
+        "respostas": 40,
+        "texto_raiz": "O Igor quase perdeu um podcast porque foi acusado de ser nazista, não entende o porque os caras se defendem de um grupo todo acusado de ser nazista, é ser uma m"
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@Aprimeiraeaultima",
+        "respostas": 36
+      },
+      {
+        "autor": "@fsocietyy99",
+        "respostas": 35
+      },
+      {
+        "autor": "@cortesdamissão014",
+        "respostas": 29
+      },
+      {
+        "autor": "@marcaopenas7329",
+        "respostas": 26
+      },
+      {
+        "autor": "@Adrian-wg8iy",
+        "respostas": 26
+      },
+      {
+        "autor": "@vnc428",
+        "respostas": 24
+      },
+      {
+        "autor": "@ailtonhilario6529",
+        "respostas": 24
+      },
+      {
+        "autor": "@cirynalata3612",
+        "respostas": 23
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@997RDS",
+        "comentarios": 7
+      },
+      {
+        "autor": "@h20Lc",
+        "comentarios": 5
+      },
+      {
+        "autor": "@EMC-l3n",
+        "comentarios": 5
+      },
+      {
+        "autor": "@Tratoia",
+        "comentarios": 4
+      },
+      {
+        "autor": "@inglesdobrabo",
+        "comentarios": 4
+      },
+      {
+        "autor": "@rogeriosvs3678",
+        "comentarios": 4
+      },
+      {
+        "autor": "@cortesdamissão014",
+        "comentarios": 4
+      },
+      {
+        "autor": "@denisestumpf3674",
+        "comentarios": 3
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 3044,
+      "escarnio": 1075,
+      "indignacao": 476,
+      "tecnico": 379,
+      "elogio": 178
+    },
+    "percentual": {
+      "neutro": 59.1,
+      "escarnio": 20.9,
+      "indignacao": 9.2,
+      "tecnico": 7.4,
+      "elogio": 3.5
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 1414,
+      "likes_acumulados": 8676
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 653,
+      "likes_acumulados": 7405
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 206,
+      "likes_acumulados": 403
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 87,
+      "likes_acumulados": 181
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 48,
+      "likes_acumulados": 126
+    },
+    {
+      "ator": "TSE",
+      "mencoes": 34,
+      "likes_acumulados": 48
+    },
+    {
+      "ator": "STF",
+      "mencoes": 18,
+      "likes_acumulados": 26
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 11,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 7,
+      "likes_acumulados": 3
+    },
+    {
+      "ator": "Eduardo Bolsonaro",
+      "mencoes": 5,
+      "likes_acumulados": 5
+    },
+    {
+      "ator": "Alexandre de Moraes",
+      "mencoes": 5,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Kássio Nunes Marques",
+      "mencoes": 3,
+      "likes_acumulados": 4
+    },
+    {
+      "ator": "Donald Trump",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Tarcísio de Freitas",
+      "mencoes": 2,
+      "likes_acumulados": 7
+    },
+    {
+      "ator": "Cauê Moura",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "Carlos Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Valdemar Costa Neto",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "André Mendonça",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "New York Times",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 65,
+    "comentarios_distintos": 53,
+    "faixas_decimais": [
+      7,
+      3,
+      2,
+      5,
+      8,
+      4,
+      5,
+      11,
+      11,
+      9
+    ],
+    "citacoes": [
+      {
+        "minuto": "00:00",
+        "segundos": 0,
+        "autor": "@beni9682",
+        "likes": 3,
+        "texto": "MBL 23:59 -> \"Quem é Nando Moura? Nem sei quem é, irrelevante\"\nMBL 00:00 -> \"Nando Moura tem que ser preso e impedido de falar!\"\n\nQuem não deve, não teme, né?"
+      },
+      {
+        "minuto": "00:01",
+        "segundos": 1,
+        "autor": "@JardimRafael",
+        "likes": 0,
+        "texto": "00:01 bot atrapalha o entrevistado 09:58 teve convidado que colocou bot pra se promover/ não é uma pessoa é um grupo e eles nao estão \"batendo\" estão coetendo crimes."
+      },
+      {
+        "minuto": "00:01",
+        "segundos": 1,
+        "autor": "@JardimRafael",
+        "likes": 0,
+        "texto": "00:01 bot atrapalha o entrevistado 09:58 teve convidado que colocou bot pra se promover/ hipocrisia pura"
+      },
+      {
+        "minuto": "00:01",
+        "segundos": 1,
+        "autor": "@JardimRafael",
+        "likes": 1,
+        "texto": "00:01 bot atrapalha o entrevistado 09:58 teve convidado que colocou bot pra se promover/hipocrisia pura"
+      },
+      {
+        "minuto": "00:10",
+        "segundos": 10,
+        "autor": "@jntferreira22",
+        "likes": 0,
+        "texto": "0:10 Rapaziada, Vejam a resposta do nando moura por favor."
+      },
+      {
+        "minuto": "00:48",
+        "segundos": 48,
+        "autor": "@danielrabelo7786",
+        "likes": 0,
+        "texto": "0:48 Abertura de the office 😂😂😂😂😂😂"
+      },
+      {
+        "minuto": "01:20",
+        "segundos": 80,
+        "autor": "@golden.2555",
+        "likes": 0,
+        "texto": "1:20 o Nando que é o mais provavel de botar os bots, ele tem problema de cabeça e ainda no meio do flow se gabou de pegar mais views que o vilela, usou a numero de views para falar que é superior há \"renato, arthur do va"
+      },
+      {
+        "minuto": "01:36",
+        "segundos": 96,
+        "autor": "@Buga714",
+        "likes": 1,
+        "texto": "1:36 do jeito q o NM é, é perigoso ele ter colocado de propósito pra falar q foi o pessoal q fez pra prejudicar ele..."
+      },
+      {
+        "minuto": "01:45",
+        "segundos": 105,
+        "autor": "@PinguinPutasso",
+        "likes": 0,
+        "texto": "1:45 Vcs falam como se não conhecessem o Nando Moura. O bicho tá louco, cara. Como que não é viavel ele comprar bot pra ele mesmo? Pra ele, ele está certo! Ele TEM que fazer sucesso, pq na cabeça do maluco ELE ESTA CERTO"
+      },
+      {
+        "minuto": "02:00",
+        "segundos": 120,
+        "autor": "@997RDS",
+        "likes": 0,
+        "texto": "02:00 será?"
+      },
+      {
+        "minuto": "03:12",
+        "segundos": 192,
+        "autor": "@cesarendrigo5538",
+        "likes": 0,
+        "texto": "3:12  Corta para o post do Nando Moura: \n“ATINGI 1M em 16 horas!!!” \nToca a música do The Office."
+      },
+      {
+        "minuto": "04:30",
+        "segundos": 270,
+        "autor": "@charleslopescardoso5637",
+        "likes": 2,
+        "texto": "4:30 não Igor agora os caras tem um meio de colocar Bot de graça, nos canais de Flame de games eles colocam direto!."
+      },
+      {
+        "minuto": "04:57",
+        "segundos": 297,
+        "autor": "@joabemoreira.",
+        "likes": 1,
+        "texto": "4:57 eles devem pensar que todo mundo fora do omissão é burro, eles seguem canais das felinas babam ovo das panteras e do nada começam a falar indiano apoiando os concorrentes do omissão 😂😂"
+      },
+      {
+        "minuto": "05:14",
+        "segundos": 314,
+        "autor": "@PseudoGamerr",
+        "likes": 0,
+        "texto": "assunto 05:14"
+      },
+      {
+        "minuto": "05:30",
+        "segundos": 330,
+        "autor": "@rodrigosantana4769",
+        "likes": 1,
+        "texto": "05:30 deixar um cara te chamar de nazista e estuprador sem nenhum contraditório durante 3 horas pode ser um bom motivo para se preocupar, não acha? \n\nSe o Nando Moura está certo nessa história e não se trata de uma birra"
+      },
+      {
+        "minuto": "05:30",
+        "segundos": 330,
+        "autor": "@anailsonsantosmota9459",
+        "likes": 0,
+        "texto": "5:30 quando era pra bater na Dilma, o MBL, Nando Moura e Bolsonaro estavam todos de mãos dadas, tirando fotinho com Eduardo Cunha e tal. De repente Nando Moura percebe que essa galera é antidemocrática... Quando levou o "
+      },
+      {
+        "minuto": "05:43",
+        "segundos": 343,
+        "autor": "@FelipeRodrigues-hh3su",
+        "likes": 0,
+        "texto": "Alguém conseguiu pegar o frame do minuto 5:43 para me dizer o que é a mensagem subliminar? 😅"
+      },
+      {
+        "minuto": "06:25",
+        "segundos": 385,
+        "autor": "@truepedrodoria",
+        "likes": 0,
+        "texto": "6:25, cara ta chamando os outros de nazista e não sei mais oq. E ta lá \"fazendo os bagulho dele\" kkk"
+      },
+      {
+        "minuto": "06:50",
+        "segundos": 410,
+        "autor": "@king0ttahoo",
+        "likes": 1,
+        "texto": "6:50 plmd o MBL indo atrás do Nando???? Bro vc não viu oque tá acontecendo não? É justamente o contrário, o Nando conseguia citar o MBL em vídeo q n tinha NADA HAVER, e agora estamos vendo um caso de conspiração de CRIME"
+      },
+      {
+        "minuto": "06:53",
+        "segundos": 413,
+        "autor": "@jhonatamalcantara8311",
+        "likes": 0,
+        "texto": "6:53 Nando Moura tá a quase dois anos atribuindo ao MBL e seus apoiadores os crimes mais hediondos da humanidade, Nazismo, Estupro e entre outras. Quando alguém se revolta contra essa merda vcs dizem que a militância é v"
+      },
+      {
+        "minuto": "06:57",
+        "segundos": 417,
+        "autor": "@davisolar_",
+        "likes": 1,
+        "texto": "06:57 o cara monta uma quadrilha para imputar notícias falsas enquanto ele mesmo faz centenas de vídeos insinuando que os caras são nazis, mas ele é só um professor de música solitário tmnc"
+      },
+      {
+        "minuto": "07:00",
+        "segundos": 420,
+        "autor": "@eddyjr.3074",
+        "likes": 15,
+        "texto": "7:00 Ai não Igor, vc fala assim até alguém começar a tentar fuder o flow ou sua família. A imprensa sempre pergunta se o Renan é Nazi por causa desse cara."
+      },
+      {
+        "minuto": "07:13",
+        "segundos": 433,
+        "autor": "@rogeriosvs3678",
+        "likes": 10,
+        "texto": "7:13 não considero \"minusculizidade\" Igor vc sabe muito bem oq uma imputação de nazismo pode causar"
+      },
+      {
+        "minuto": "07:30",
+        "segundos": 450,
+        "autor": "@Bds_Bruno",
+        "likes": 0,
+        "texto": "7:30 só o Vilela msm."
+      },
+      {
+        "minuto": "07:40",
+        "segundos": 460,
+        "autor": "@ricardodefreitashomrich7736",
+        "likes": 0,
+        "texto": "Claramente o Flow vai receber o MBL, por isso Igor se enrolou a 07:40"
+      },
+      {
+        "minuto": "08:31",
+        "segundos": 511,
+        "autor": "@celsoantonio322",
+        "likes": 1,
+        "texto": "8:31 OS KRA LÁ?? 😂😂"
+      },
+      {
+        "minuto": "08:52",
+        "segundos": 532,
+        "autor": "@JoãoVictorFerreira-v1i",
+        "likes": 0,
+        "texto": "Estranho que \"OS CARAS\" falaram :\nPode deixar, não vai ninguém aí não.\n(Contexto da porrada no Nando, isso é uma quadrilha) 8:52"
+      },
+      {
+        "minuto": "09:04",
+        "segundos": 544,
+        "autor": "@MarcoCorrea-v1x",
+        "likes": 0,
+        "texto": "9:04 nao se faça de sonso 😅"
+      },
+      {
+        "minuto": "09:20",
+        "segundos": 560,
+        "autor": "@NeoZephyrun",
+        "likes": 0,
+        "texto": "9:20 ai o Igor falou de forma errada dando a entender que o MBL tentou ameaçar ou algo do tipo provavelmente por não ter entendido na hora, mas esse alerta ai do \" cuidado \" é por conta da decisão proibir o Nando de cham"
+      },
+      {
+        "minuto": "09:41",
+        "segundos": 581,
+        "autor": "@paulotorregiani7447",
+        "likes": 0,
+        "texto": "Gosto de uma velha frase \"quem não deve, não teme\". 9:41"
+      },
+      {
+        "minuto": "09:58",
+        "segundos": 598,
+        "autor": "@JardimRafael",
+        "likes": 0,
+        "texto": "00:01 bot atrapalha o entrevistado 09:58 teve convidado que colocou bot pra se promover/ não é uma pessoa é um grupo e eles nao estão \"batendo\" estão coetendo crimes."
+      },
+      {
+        "minuto": "09:58",
+        "segundos": 598,
+        "autor": "@JardimRafael",
+        "likes": 0,
+        "texto": "00:01 bot atrapalha o entrevistado 09:58 teve convidado que colocou bot pra se promover/ hipocrisia pura"
+      },
+      {
+        "minuto": "09:58",
+        "segundos": 598,
+        "autor": "@JardimRafael",
+        "likes": 1,
+        "texto": "00:01 bot atrapalha o entrevistado 09:58 teve convidado que colocou bot pra se promover/hipocrisia pura"
+      },
+      {
+        "minuto": "10:42",
+        "segundos": 642,
+        "autor": "@costec222",
+        "likes": 1,
+        "texto": "10:42 você mesmo reconheceu que há convidados que contratam bots pra se promover. Fora que ao final da live Nando fez questão de perguntar quanto foi a audiência, e também na comunidade dele, fez questão de mostrar print"
+      },
+      {
+        "minuto": "11:06",
+        "segundos": 666,
+        "autor": "@thiagomarques760",
+        "likes": 0,
+        "texto": "11:06  do mesmo jeito que eu n entendo a raiva que Nando tem deles"
+      },
+      {
+        "minuto": "11:06",
+        "segundos": 666,
+        "autor": "@uneverforgett",
+        "likes": 1,
+        "texto": "11:06 como assim vc não sabe cara, está tendo o maior bafafá do cara estar ARTICULANDO e infiltrando pessoas pra implantar mentiras dentro de um movimento que só quer melhorar o país em que vivemos, tenho muitas críticas"
+      },
+      {
+        "minuto": "11:07",
+        "segundos": 667,
+        "autor": "@997RDS",
+        "likes": 0,
+        "texto": "11:07 iniciar os outros a matar um membro do seu partido, mas é claro a justificativa qualquer medida técnica contra esse lixo... Se tem demência?"
+      },
+      {
+        "minuto": "11:20",
+        "segundos": 680,
+        "autor": "@mcerqueiraa",
+        "likes": 25,
+        "texto": "11:20 mas olha o docie que fizeram... serio, eu achava que estavam pegabdo pesado com o Nando, mas serio, olha o que os caras tem sobre ele, olha o que o cara estava fazendo. É loucura, serio...."
+      },
+      {
+        "minuto": "11:25",
+        "segundos": 685,
+        "autor": "@joaoooooo14",
+        "likes": 12,
+        "texto": "11:25 po como o Igor não tá entendendo? Ele mais do que ninguém deveria entender essa parada. O cara tá fazendo de tudo pra manchar a imagem do partido querendo associar com naz***, e ele que passou pelo episódio do Mona"
+      },
+      {
+        "minuto": "11:35",
+        "segundos": 695,
+        "autor": "@997RDS",
+        "likes": 0,
+        "texto": "11:35 o igor é o único realmente imparcial nessa mesa, os outros só tão ali fingindo ser técnico mas tão totalmente de um lado e tentando empurrar isso pro igor kk q ridículo cara kk"
+      },
+      {
+        "minuto": "11:46",
+        "segundos": 706,
+        "autor": "@rogeriosvs3678",
+        "likes": 2,
+        "texto": "11:46 seu um cara tá falando que vc é nazist@, estu@@@dor e imputando esses crimes a o candidato a presidência do partido tem que tomar as medidas legais sobre.\nMas como resolver o Nando que incita as pessoas a promovere"
+      },
+      {
+        "minuto": "11:50",
+        "segundos": 710,
+        "autor": "@derireis1097",
+        "likes": 0,
+        "texto": "11:50 cadê essas ameaças kkkkkk fala pra ele mostrar, desde que ele tomou uns tapinhas na cara do engenheiro Leo o cara ta com medo de sombra alheia."
+      },
+      {
+        "minuto": "12:05",
+        "segundos": 725,
+        "autor": "@guilhermedeoliveirabarreto1872",
+        "likes": 2,
+        "texto": "A comunidade do Nando é engajada. Eu abro pra ver os vídeos dele todo dia entre 12:05-12:20 durante o trabalho manual que eu faço."
+      },
+      {
+        "minuto": "12:15",
+        "segundos": 735,
+        "autor": "@Sr.Comentarista0",
+        "likes": 0,
+        "texto": "12:15 deixa falar que \"somos nazistas\"\n\nNossa Petry... pqp kkkk\nA galera é bem idiota.\nNAZISTA MORRE, INDEPEDENTE SE FOR VERDADE OU NÃO \n\nVOCÊS TÃO PASSANDO PANO PRA BANDIDO COMO NANDO MOURA, MESMO COM OS ÁUDIOS DELE FAL"
+      },
+      {
+        "minuto": "12:20",
+        "segundos": 740,
+        "autor": "@guilhermedeoliveirabarreto1872",
+        "likes": 2,
+        "texto": "A comunidade do Nando é engajada. Eu abro pra ver os vídeos dele todo dia entre 12:05-12:20 durante o trabalho manual que eu faço."
+      },
+      {
+        "minuto": "12:50",
+        "segundos": 770,
+        "autor": "@joaoteixeira2",
+        "likes": 0,
+        "texto": "12:50 Desde quando o MBL é um partido? Não vi em nenhum momento o Missão soltar nota ou postar algo nas redes próprias do Nando Moura."
+      },
+      {
+        "minuto": "12:52",
+        "segundos": 772,
+        "autor": "@Alexandre_Dr",
+        "likes": 1,
+        "texto": "12:52   SERIO? VC INJUSTO ALGUEM QUE É ACUSADO DE NAZ1SM0 SE DEFENDA? RAPAZ, QUE MUNDO É ESSE Q TAMOS VIVENDO..."
+      },
+      {
+        "minuto": "12:54",
+        "segundos": 774,
+        "autor": "@997RDS",
+        "likes": 0,
+        "texto": "12:54 cidadão uma porra, o cara é um articulador político faz anos e todos sabem disso, não seja canalha, esse merda tem grana pra porra e articula grupos e pessoa faz muito tempo, não finge q não sabe"
+      },
+      {
+        "minuto": "13:00",
+        "segundos": 780,
+        "autor": "@gus8518",
+        "likes": 0,
+        "texto": "13:00 O próprio Nando Moura aparentemente tá comprando uma briga judicial com o MBL então só é chumbo trocado."
+      },
+      {
+        "minuto": "13:05",
+        "segundos": 785,
+        "autor": "@FredericoPapa",
+        "likes": 0,
+        "texto": "13:05 PQP, o cara tinha um GRUPO CRIMINOSO, com INFILTRADOS, plano de assassinato, e vcs acham que era só seguir a vida ???"
+      },
+      {
+        "minuto": "13:55",
+        "segundos": 835,
+        "autor": "@ITALUUUUUSSSSS",
+        "likes": 24,
+        "texto": "13:55, Ou seja, segundo o Petry, se alguém te acusar dos piores crimes hediondos possível, mesmo sendo uma figura pública, você não deve jamais se defender de uma acusação pesada, você como figura pública tem que correr "
+      },
+      {
+        "minuto": "13:58",
+        "segundos": 838,
+        "autor": "@samuelporto4308",
+        "likes": 0,
+        "texto": "13:58 cara o pertry é um cara inteligente mas ele tá analisando e argumentando como uma mula acéfala"
+      },
+      {
+        "minuto": "13:59",
+        "segundos": 839,
+        "autor": "@GiovaniCosta95",
+        "likes": 0,
+        "texto": "Po, ou vcs estão se fazendo 13:59 né possível. PT faz isso, literalmente isso, todos os partidos perseguem CPF vei kkkkk\nOu é burrice ou canalhice, né possível. A questão do MBL e o Nando é antigo e o Nando não só inflam"
+      },
+      {
+        "minuto": "14:00",
+        "segundos": 840,
+        "autor": "@KaioAlvesofc",
+        "likes": 0,
+        "texto": "oq o petry falou ali nos 14:00 min, é a pura realidade. vc não pode descer o nível p tentar bater em uma pessoa relativamente menor que vc. eu fiz uma critica a isso no vídeo q o mamae falei fez do nando moura, vários mi"
+      },
+      {
+        "minuto": "14:00",
+        "segundos": 840,
+        "autor": "@wallacecaixeta3504",
+        "likes": 0,
+        "texto": "14:00 quem é esse? Pqp que cara sem noção"
+      },
+      {
+        "minuto": "14:04",
+        "segundos": 844,
+        "autor": "@997RDS",
+        "likes": 0,
+        "texto": "14:04 segue tua vida.. Até o cara q vc ignorou manipular um retardado pra t matar... Anran, super inteligente."
+      },
+      {
+        "minuto": "14:17",
+        "segundos": 857,
+        "autor": "@edimarip",
+        "likes": 1,
+        "texto": "Queria muito ver a reação do Petri se um dia o Nando ficasse todo dia por mais de um ano acusando ele de ser nazi e por exemplo pegando esse frame dos 14:17 onde o Petri estica a mão pro alto e ficasse insinuando \"OLHAAA"
+      },
+      {
+        "minuto": "14:34",
+        "segundos": 874,
+        "autor": "@Meoow05",
+        "likes": 1,
+        "texto": "14:34 Esse cara adora dar uma de João sem braço pra tentar passar um pano MBL."
+      },
+      {
+        "minuto": "14:41",
+        "segundos": 881,
+        "autor": "@Wilian-devv",
+        "likes": 0,
+        "texto": "14:41 petry foi cirurgico demais, oque me desanimou do MISSÃO foi isso, ele viraram um partido, políticos, e ainda fazem coisas e agem como se fossem pessoas comuns.    \n\nSendo que quem quer ser um deputado, presidente e"
+      },
+      {
+        "minuto": "14:50",
+        "segundos": 890,
+        "autor": "@dennissacciotti5217",
+        "likes": 0,
+        "texto": "14:50 o Petry me da raiva com esse discurso IMBECIL! quem entra para a política não deixa de ser humano cara, pqp! As acusações do Nando não são de hoje, começaram antes de exister A MISSÃO e outra, o Nando não é um mero"
+      },
+      {
+        "minuto": "15:01",
+        "segundos": 901,
+        "autor": "@tvpalavrasagrada",
+        "likes": 0,
+        "texto": "15:01 ta mas pera aí, alquem me faz uma acusação eu não posso responder pq sou maior que o outro cara ,isso não existe,até pq ja vimos até o bolsonaro faze gabinete do odio só que obvio o sinples de acredita vai mais lon"
+      },
+      {
+        "minuto": "15:03",
+        "segundos": 903,
+        "autor": "@DiegoJFonseca",
+        "likes": 0,
+        "texto": "Bot mineiro por cá, o trem é de 13 as 15, porque eu ficaria até 15:03"
+      },
+      {
+        "minuto": "15:05",
+        "segundos": 905,
+        "autor": "@997RDS",
+        "likes": 0,
+        "texto": "15:05 exatamente, o nando também não é mais um indivíduo, eles tem também todo esse poder e grana q vc falou e fez essa escolha, não seja hipócrita fingindo q é apenas um cidadão"
+      },
+      {
+        "minuto": "15:25",
+        "segundos": 925,
+        "autor": "@Gabriel_Azv",
+        "likes": 0,
+        "texto": "15:25 Discordo completamente sobre questão de maturidade. Na verdade eu diria que é até bem lógico.\nNo início pode ter sido imaturidade, mas agora eles sabem que essa é a forma de se comunicar com o público deles e expan"
+      },
+      {
+        "minuto": "15:44",
+        "segundos": 944,
+        "autor": "@astrologo.pedrobrann",
+        "likes": 0,
+        "texto": "Alguém sabe o que aparece naquele flash aos 15:44?"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 4.094,
+    "h_char_mediana": 4.21,
+    "abaixo_limiar_sintetico": 67,
+    "reacao_afetiva_sem_conteudo": 22
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "Ugw6uWUhJ3LcK3ePW3l4AaABAg",
+        "author": "@galileu_galilei7",
+        "author_id": "UCs_ERtv4pvRvJs7NQvjjDeg",
+        "text": "o arroz subiu 3% e passou o renan santos nas pesquisas",
+        "likes": 3700,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx1sJGthXmgmZQfDV14AaABAg",
+        "author": "@DUDU_TURBO",
+        "author_id": "UCTadJrk6KhAw7UIRWfBWc0w",
+        "text": "\"São fáceis porque são bots\"\nArthur do Pal",
+        "likes": 3000,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzj-5KBGgHFcbjV7yF4AaABAg",
+        "author": "@UrsinhoZero_alcool",
+        "author_id": "UCy5KaxifoxZfwLYwheSoboA",
+        "text": "Deixa só o Arthur saber disso, imagine uma Padaria",
+        "likes": 2000,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwQJiV8Khjxz8-E8wx4AaABAg",
+        "author": "@jailsonfernandes3162",
+        "author_id": "UC4RKE4fOhOWP-YjS_wYHNbg",
+        "text": "Agora o MBL vai pega birra do flow!!",
+        "likes": 1600,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwegomPt6nhze5ShYp4AaABAg",
+        "author": "@shimizu3481",
+        "author_id": "UCOKlFIjrKO2VmwgrGcBosJA",
+        "text": "calma igor, o arthur vai te explicar, imagina uma padaria",
+        "likes": 1300,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxp1O58LYmr7Wa97DN4AaABAg",
+        "author": "@fandoswolves",
+        "author_id": "UCf8jKTnLqqe3nRzEIcMgKDQ",
+        "text": "Esse missao é claramente uma milícia virtual",
+        "likes": 1200,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxNMvFPaopsNMbiyul4AaABAg",
+        "author": "@rafaelvenanciobarbos",
+        "author_id": "UCY-vVVDEdv4AY-Evx-GXlzA",
+        "text": "Igor pisando em ovos, fosse o Monark tinha esplanado geral😅",
+        "likes": 1000,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxE26tlDl8_A0gL7oZ4AaABAg",
+        "author": "@Junin_costa3105",
+        "author_id": "UClp06dm3fyYh57fIap2I58w",
+        "text": "O Igor quase perdeu um podcast porque foi acusado de ser nazista, não entende o porque os caras se defendem de um grupo todo acusado de ser nazista, é ser uma mula",
+        "likes": 923,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgylBABK6WJUt-bCX5J4AaABAg",
+        "author": "@nikkinoise1",
+        "author_id": "UCUxjVfmzMwnWy2KDtqFKGUA",
+        "text": "A margem de erro passou o Renan.",
+        "likes": 631,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxnKukAwYr6myCFd454AaABAg",
+        "author": "@MrLukaps",
+        "author_id": "UCT14FNqNPXdEexSUTY7Kqcw",
+        "text": "Alguém te acusa de ser nazista, falando para milhares de pessoas, e o certo é ignorar? genial...",
+        "likes": 621,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwYiWM1EXnqhPdWD-h4AaABAg",
+        "author": "@Juliangazzotto",
+        "author_id": "UC62xtmL3vDskI8bcgzRdVxA",
+        "text": "Vcs esqueceram de imaginar se tudo isso acontecesse em uma padaria…",
+        "likes": 613,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyLmIHjAbX-G-qlr8V4AaABAg",
+        "author": "@umjogadorqualquer5055",
+        "author_id": "UCFFa4gXn1FrUgp0ffq1rgnw",
+        "text": "Oras oras, qual grupo será que enviou os bots?",
+        "likes": 607,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz4COHc_PlD4nsgidB4AaABAg",
+        "author": "@Claudi6",
+        "author_id": "UC0mQirOudvg3VOvwx1c2O4Q",
+        "text": "MBL é a seita. Movimento do Bumbum Livre",
+        "likes": 591,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxfz0UEthAOlKG4NGt4AaABAg",
+        "author": "@intransition8548",
+        "author_id": "UCPNLoECP3fMl_Ip6E4qoLZg",
+        "text": "Não esquçam que o Eng. Léo fez tocaia pro Nando Moura e deu um tapa na cara dele",
+        "likes": 451,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyDi6qE2Hl7vsIeiJt4AaABAg",
+        "author": "@vitortevez4681",
+        "author_id": "UCdYf_bo53JaJM6sVedE8hQw",
+        "text": "O problema é que ele não está sendo só o louquinho que fala o que vem a cabeça, ele apresenta prova, mensagem e falas deles mesmo então aí não dá para ignorar.",
+        "likes": 241,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzbe_sOP0h85HJAy-t4AaABAg",
+        "author": "@PedroAugusto-su8xp",
+        "author_id": "UCWxHL0bcq3TsYlUlfiLfJdw",
+        "text": "Esse Igor se fazendo de João sem braço",
+        "likes": 239,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxloH5G02bFtxDCG3R4AaABAg",
+        "author": "@renrib",
+        "author_id": "UCxHDt3xR39iGNYTIFUciSug",
+        "text": "Se não foi o convidado, me explica por que no final do episódio do Flow o Nando Moura fez questão de perguntar quantos views tinham dado e ainda disse \"uns 100 mil, né?\" \n\nNunca duvidem da burrice do Nando Moura.",
+        "likes": 239,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxV05U0T5pe5DU0d3R4AaABAg",
+        "author": "@Gui_costa_keys",
+        "author_id": "UCMTMzh1dZlNWzmlPYo3qPTw",
+        "text": "O Igor claramente não sabe do que ta falando, pregar uma pecha de nazista em alguem é uma sentença de morte (literalmente), olha oque aconteceu com charlie kirk.",
+        "likes": 228,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz-9ntKUaaaGfaXJIp4AaABAg",
+        "author": "@Gabie556",
+        "author_id": "UCfMwPkJpe15d-_YMJ5YKPsw",
+        "text": "Irmão não é possível que esses cara não tão vendo oque o Nando COMPROVADAMENTE tá fazendo por traz dos panos",
+        "likes": 219,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw-SW1PaiKRyYSPSsx4AaABAg",
+        "author": "@ale_nas_x",
+        "author_id": "UCU9NlxAXteRGkup6NleQEBg",
+        "text": "se os caras já são autoritarios assim agora imagina quando chegarem ao poder?",
+        "likes": 198,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw5xGI7Gd_RyoCbGpd4AaABAg",
+        "author": "@lazarohenrrike",
+        "author_id": "UCDHv-I7DU1VFjpg4ufSz6Kg",
+        "text": "Igor quase perdeu um podcast porque foi acusado de ser nazista, não entende o porque os caras se defendem de forma ultra rigida pelo mesmo assunto ? pelo amor de deus viu !",
+        "likes": 198,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwQJiV8Khjxz8-E8wx4AaABAg.Ab9sujUGSxDAb9v-su9f8c",
+        "author": "@inceptionize1",
+        "author_id": "UCPDWoIu1CQwE75kNi7Obgtg",
+        "text": "Sim, afinal cumêro o Mamato 😢",
+        "likes": 197,
+        "timestamp": 1790380800,
+        "parent_id": "UgwQJiV8Khjxz8-E8wx4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxp7JDIdJyhdVg1xmt4AaABAg",
+        "author": "@LorDudugama",
+        "author_id": "UCPCa8TfJIL6pJwpCyQk7u4A",
+        "text": "Quase perdeu o podcast por ser acusado de nazista, e não entende o MBL ficar puto com o Nando Moura",
+        "likes": 195,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyJ6JQ3TBfk6dQTJ8J4AaABAg",
+        "author": "@k1cassi402",
+        "author_id": "UC8ktHUgT5CiReaq2f1kT9LA",
+        "text": "O nando chama os cara de estuprador e nazista e o igor ta falando que não sabe da onde vem a raiva?",
+        "likes": 188,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwJ8WiAtBEQRv1GaHN4AaABAg",
+        "author": "@affonsoguerreiro8054",
+        "author_id": "UCM9EWoe-kvQZHSaPbxhOKqQ",
+        "text": "O mbl está conseguindo a façanha de ser odiado por todos.",
+        "likes": 187,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgzZrIJji-5Q3UMl2w14AaABAg",
+        "author": "@mcerqueiraa",
+        "author_id": "UC2GRQ7f5Lbfsq6zcFUP8DUw",
+        "text": "11:20 mas olha o docie que fizeram... serio, eu achava que estavam pegabdo pesado com o Nando, mas serio, olha o que os caras tem sobre ele, olha o que o cara estava fazendo. É loucura, serio....",
+        "likes": 25,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgynYQhXSuYnXR8GFMN4AaABAg",
+        "author": "@ITALUUUUUSSSSS",
+        "author_id": "UC_DlTPIcHv8bIvvIYLYspaA",
+        "text": "13:55, Ou seja, segundo o Petry, se alguém te acusar dos piores crimes hediondos possível, mesmo sendo uma figura pública, você não deve jamais se defender de uma acusação pesada, você como figura pública tem que correr o risco de ser acusado e ameaçado por outras pessoas, ao inves de se defender do crime de calúnia e difamação 😂,  cara que piada velho, ele acusou teu amigo Danilo Gentili de cúmplice de neonazi, cara, acorda pra vida",
+        "likes": 24,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxNGab5B9utRkmmRcJ4AaABAg",
+        "author": "@eddyjr.3074",
+        "author_id": "UCh5bk0nvbJi5w9PHlHKHhLw",
+        "text": "7:00 Ai não Igor, vc fala assim até alguém começar a tentar fuder o flow ou sua família. A imprensa sempre pergunta se o Renan é Nazi por causa desse cara.",
+        "likes": 15,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgygHDegdPeRKxKjnyB4AaABAg",
+        "author": "@joaoooooo14",
+        "author_id": "UCAxhgZTczRPfYKHL1xuVehg",
+        "text": "11:25 po como o Igor não tá entendendo? Ele mais do que ninguém deveria entender essa parada. O cara tá fazendo de tudo pra manchar a imagem do partido querendo associar com naz***, e ele que passou pelo episódio do Monark não tá entendendo? 😂\n\nEdit: antes que venham me xingar dizendo que tô defendendo os caras. Nesse caso, eu tô partindo do pressuposto de que os caras da Missão estão com a razão. Se eles não forem o que o Nando diz, estão certos em fazer de tudo pra calar o cara, porque, querendo ou não, associar qualquer um à naz*** é colocar a reputação da pessoa em jogo. Até hoje tem gente que não vai no Flow por causa do episódio do Monark, que acha que o cara é naz***. Enfim, eu acho que eles precisam ter o direito de resposta. Se for comprovado os crimes, aí que se lasque mesmo.",
+        "likes": 12,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxg9yiHQn16SGQ-vah4AaABAg",
+        "author": "@rogeriosvs3678",
+        "author_id": "UCIljPdw90RUrjHjOWKcCk9g",
+        "text": "7:13 não considero \"minusculizidade\" Igor vc sabe muito bem oq uma imputação de nazismo pode causar",
+        "likes": 10,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgypTaJMxXAdpQuhZBd4AaABAg",
+        "author": "@beni9682",
+        "author_id": "UCeanaaKjCHElCXfW9HvGnAg",
+        "text": "MBL 23:59 -> \"Quem é Nando Moura? Nem sei quem é, irrelevante\"\nMBL 00:00 -> \"Nando Moura tem que ser preso e impedido de falar!\"\n\nQuem não deve, não teme, né?",
+        "likes": 3,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw554PSlzlSvaQT2Pl4AaABAg",
+        "author": "@charleslopescardoso5637",
+        "author_id": "UCncLnlTUFO8K4M48HVM1S0Q",
+        "text": "4:30 não Igor agora os caras tem um meio de colocar Bot de graça, nos canais de Flame de games eles colocam direto!.",
+        "likes": 2,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyQTKA3c7hnG3lL_UR4AaABAg",
+        "author": "@rogeriosvs3678",
+        "author_id": "UCIljPdw90RUrjHjOWKcCk9g",
+        "text": "11:46 seu um cara tá falando que vc é nazist@, estu@@@dor e imputando esses crimes a o candidato a presidência do partido tem que tomar as medidas legais sobre.\nMas como resolver o Nando que incita as pessoas a promoverem esse discurso?",
+        "likes": 2,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyHE-DBSfUPXcex71B4AaABAg.Ab9vCmx9fKQAb9wmnXct9s",
+        "author": "@guilhermedeoliveirabarreto1872",
+        "author_id": "UCwwB6eh3KHVf6Em1WcTzKQA",
+        "text": "A comunidade do Nando é engajada. Eu abro pra ver os vídeos dele todo dia entre 12:05-12:20 durante o trabalho manual que eu faço.",
+        "likes": 2,
+        "timestamp": 1790380800,
+        "parent_id": "UgyHE-DBSfUPXcex71B4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwgYDkWGhLbw4YFw-t4AaABAg",
+        "author": "@king0ttahoo",
+        "author_id": "UCy38GvHgYQymzTwEAxPRAdw",
+        "text": "6:50 plmd o MBL indo atrás do Nando???? Bro vc não viu oque tá acontecendo não? É justamente o contrário, o Nando conseguia citar o MBL em vídeo q n tinha NADA HAVER, e agora estamos vendo um caso de conspiração de CRIMES, com o nome do Nando no meio, querendo imputar coisa errada no missão, aqui falou merda em Igor, tnc, quem é o perseguidor é o Nando, ele já fez isso com meio mundo de gente na internet, ele pega alguém pra Cristo, ele não muda o conteúdo dele é só ódio ódio ódio em todo video e ele reclama de não crescer mais na net? Vtnc ele devia estar contente de ainda ter otario que ouve ele",
+        "likes": 1,
+        "timestamp": 1790373600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwWu4_U01t3Uxf3XkB4AaABAg",
+        "author": "@costec222",
+        "author_id": "UCJEmzIxHIM4yoBIWgt7bKDg",
+        "text": "10:42 você mesmo reconheceu que há convidados que contratam bots pra se promover. Fora que ao final da live Nando fez questão de perguntar quanto foi a audiência, e também na comunidade dele, fez questão de mostrar print dos views.",
+        "likes": 1,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzhw63fl47Rk8qnc3x4AaABAg",
+        "author": "@rodrigosantana4769",
+        "author_id": "UC8DXqQlXwSusi_SFb7mLdRA",
+        "text": "05:30 deixar um cara te chamar de nazista e estuprador sem nenhum contraditório durante 3 horas pode ser um bom motivo para se preocupar, não acha? \n\nSe o Nando Moura está certo nessa história e não se trata de uma birra pessoal motivada por ego, por que ele não faz todas essas acusações na cara dos membros do MBL e os deixa enrolados para responder? Será que é porque ele seria completamente exposto?",
+        "likes": 1,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzb7sTe148biI7d6Ip4AaABAg",
+        "author": "@Meoow05",
+        "author_id": "UCpvEtX-KjAAgSD8fcIgeG3A",
+        "text": "14:34 Esse cara adora dar uma de João sem braço pra tentar passar um pano MBL.",
+        "likes": 1,
+        "timestamp": 1790352000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzR_A8xfEkbUL5ycr54AaABAg",
+        "author": "@Alexandre_Dr",
+        "author_id": "UCU0IQr1_7CmvR7l5r5BodgQ",
+        "text": "12:52   SERIO? VC INJUSTO ALGUEM QUE É ACUSADO DE NAZ1SM0 SE DEFENDA? RAPAZ, QUE MUNDO É ESSE Q TAMOS VIVENDO...",
+        "likes": 1,
+        "timestamp": 1790352000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy5hrSgHD95aa_xTBp4AaABAg.AbAryAcXc3QAbAxiSpLWON",
+        "author": "@JardimRafael",
+        "author_id": "UCIt50JywNTQITOgXCa8xcIA",
+        "text": "00:01 bot atrapalha o entrevistado 09:58 teve convidado que colocou bot pra se promover/hipocrisia pura",
+        "likes": 1,
+        "timestamp": 1790380800,
+        "parent_id": "Ugy5hrSgHD95aa_xTBp4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwXl2JNRwNyG3QOq_x4AaABAg",
+        "author": "@davisolar_",
+        "author_id": "UC0Uz5D3d3uW8V0CmQXezvHg",
+        "text": "06:57 o cara monta uma quadrilha para imputar notícias falsas enquanto ele mesmo faz centenas de vídeos insinuando que os caras são nazis, mas ele é só um professor de música solitário tmnc",
+        "likes": 1,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxLGuj_lbqNXuz4dl54AaABAg",
+        "author": "@joabemoreira.",
+        "author_id": "UCbYoy0c23_uYM8S8eYIMjHw",
+        "text": "4:57 eles devem pensar que todo mundo fora do omissão é burro, eles seguem canais das felinas babam ovo das panteras e do nada começam a falar indiano apoiando os concorrentes do omissão 😂😂",
+        "likes": 1,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwH-cfaOrMRQuWJaGN4AaABAg",
+        "author": "@uneverforgett",
+        "author_id": "UCGT2-v-5vw2fx5bOErVtCdQ",
+        "text": "11:06 como assim vc não sabe cara, está tendo o maior bafafá do cara estar ARTICULANDO e infiltrando pessoas pra implantar mentiras dentro de um movimento que só quer melhorar o país em que vivemos, tenho muitas críticas ao MBL, principalmente com a continuação do Guto e do Brigadeiro no partido, mas o cara bate nas coisas mais banais e mentirosas que existe, o cara tava atacando um projeto de levar AGUA pro nordeste, aonde o MP averiguou que não houve irregularidade alguma, e instrumentalizou uma psicopata com graves problemas mentais pra atacar o Renan, ou vocês são muito burros ou se fazem de sonsos. porque não é possível tamanha incompetência pra pessoas que trabalham com internet o dia todo NÃO FAZER IDÉIA do que ta acontecendo.",
+        "likes": 1,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx1-O2ImWfmx3twDQZ4AaABAg",
+        "author": "@edimarip",
+        "author_id": "UCAZcimup-iURY1VLIiVOWsQ",
+        "text": "Queria muito ver a reação do Petri se um dia o Nando ficasse todo dia por mais de um ano acusando ele de ser nazi e por exemplo pegando esse frame dos 14:17 onde o Petri estica a mão pro alto e ficasse insinuando \"OLHAAAA LAAA APITO DE CACHORRO PRA NAZIII!!!\". Eu duvido que ele iria falar \"ah é só ignorar o nobre cidadão. Deixa ele la\".",
+        "likes": 1,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzhyLfgYpbNqW6wDk94AaABAg",
+        "author": "@Buga714",
+        "author_id": "UCFBQLnzl9WOAr7-8k0F8Hbw",
+        "text": "1:36 do jeito q o NM é, é perigoso ele ter colocado de propósito pra falar q foi o pessoal q fez pra prejudicar ele...",
+        "likes": 1,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxeRYmVuBJ1-rk5mtN4AaABAg",
+        "author": "@celsoantonio322",
+        "author_id": "UCXieokgtO2QLtxvrFESBhoQ",
+        "text": "8:31 OS KRA LÁ?? 😂😂",
+        "likes": 1,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzde9BFb0MBoToeRS94AaABAg",
+        "author": "@derireis1097",
+        "author_id": "UCHFiOGSdvGk_0o2evjg5Yww",
+        "text": "11:50 cadê essas ameaças kkkkkk fala pra ele mostrar, desde que ele tomou uns tapinhas na cara do engenheiro Leo o cara ta com medo de sombra alheia.",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgykH-3H6IzLUF_LYIZ4AaABAg.AbBnHGuFW7WAbCQObBqYwR",
+        "author": "@FoxyLiberty",
+        "author_id": "UCM3rvQIBnTFIdGJFtoVlmJA",
+        "text": " @KNBoladin  até ontem às 23:59h, o Dando Boura era carne e unha com o MBL. Acho que nem preciso dizer mais nada.",
+        "likes": 0,
+        "timestamp": 1790391600,
+        "parent_id": "UgykH-3H6IzLUF_LYIZ4AaABAg.AbBnHGuFW7WAbBtVlgTwrn",
+        "is_reply": true
+      },
+      {
+        "id": "UgxkkGvatRGrYWcqFjR4AaABAg",
+        "author": "@jntferreira22",
+        "author_id": "UC2XxX_JlDr-Yh1nipHfhFjQ",
+        "text": "0:10 Rapaziada, Vejam a resposta do nando moura por favor.",
+        "likes": 0,
+        "timestamp": 1790370000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwvytDct1lYefVJCVJ4AaABAg",
+        "author": "@FelipeRodrigues-hh3su",
+        "author_id": "UC-DZL5GPUMgx9Q6hjIETfmA",
+        "text": "Alguém conseguiu pegar o frame do minuto 5:43 para me dizer o que é a mensagem subliminar? 😅",
+        "likes": 0,
+        "timestamp": 1790366400,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgyVRwb4pAa50Nbj84p4AaABAg",
+        "author": "@ShadTek",
+        "author_id": "UCzjhcCKCvsRnIi3AIVE4Ohg",
+        "text": "Não é só um comunicador falando mal glr, e o cara acusando o partido inteiro de nazista, ai tem que ficar em silêncio? O cara chama de nazista e é só pra \"Ah blz?\" O cara cria um rede de pessoas pra falar mal e incriminar todos do partido/movimento e é só pra falar \"ah blz\"?. Desculpa glr me poupe",
+        "likes": 0,
+        "timestamp": 1790430354,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyNN_ybxP1vieyvjN94AaABAg",
+        "author": "@carlosguilherme9096",
+        "author_id": "UCxxGgbPLNVh4idGmz9ASKvw",
+        "text": "SIMPLESMENTE O NANDO MOURA COMEÇOU E AGORA NÃO AGUENTOU A PRESSÃO !! QUEM PROCURA ACHA MANO AGORA ELE QUE AGUENTE ! OS CARAS FAZEM MAIOR TRAMOIA CONTRA O MBL E NO FINAL OS CARAS QUE FORAM TRAMADOS VIRAM OS VILÕES KKK PURO SUCO DE BRASIL ESSE EPISODIO DO FLOW AI !!",
+        "likes": 0,
+        "timestamp": 1790428920,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyIM62t9qiLP4vVEnJ4AaABAg",
+        "author": "@pgustavomendes",
+        "author_id": "UC8-G4YjJku3rr_OoMkAWFJA",
+        "text": "Três irmãos,  quem são esses anônimos??",
+        "likes": 0,
+        "timestamp": 1790427060,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyccyDTZndKYX-gnT94AaABAg",
+        "author": "@Nando-yc8nd",
+        "author_id": "UCMXxAlKaNZgumWq31F7mGZQ",
+        "text": "Porra voces acham legal, ficar sendo chamado de Nazistas caralho? Porra vocês estão bebados.",
+        "likes": 0,
+        "timestamp": 1790427600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwNcCsGoNdTW5bftnN4AaABAg",
+        "author": "@SeverinaXiqueXique-i7k",
+        "author_id": "UC9u-rO2qZLl3sdoTqXCrQow",
+        "text": "O Igor se esqueceu muito rápido, o que pode causar falsas acusações.",
+        "likes": 0,
+        "timestamp": 1790427600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw7kV0pZkmlNBgORth4AaABAg",
+        "author": "@MatheusRibeiro-hs2em",
+        "author_id": "UC1TTXeIQFgYkvTrKxRPo4_w",
+        "text": "100% baseado em achismos. Qual intuito de falar tudo isso sem provas?",
+        "likes": 0,
+        "timestamp": 1790424000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgypC1zOjN4R4A3OSM14AaABAg",
+        "author": "@mk_trippin",
+        "author_id": "UCstbywFtRG-28b_KsOyWiFg",
+        "text": "Eles não foram os responsáveis pelo impeachment da Dilma, eles levantaram bandeira e se assumiram como tal, mas já tínhamos vários grupos no face e no whats organizando protestos, foram diversos protestos inclusive...",
+        "likes": 0,
+        "timestamp": 1790424000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwCHmhB-DZIsXpA-Yx4AaABAg",
+        "author": "@roger_888",
+        "author_id": "UC1emZnkeMI8AhwItO1szIeA",
+        "text": "MBL iníciou bem em 2014 depois só fez merda, é mais do mesmo.",
+        "likes": 0,
+        "timestamp": 1790420400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxUB_x9UGQNdYoWG814AaABAg",
+        "author": "@tiagosoares2331",
+        "author_id": "UCzss-aYyg5fXbTvfFphpQpg",
+        "text": "Pesquisem sobre a teoria da Internet morta. Atualmente de 35% á 55% dos conteúdos didponibilizados na internet sao feitos por IAs e BOTs. Agora tire as suas proprias conclusões.",
+        "likes": 0,
+        "timestamp": 1790395200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwKgVWOBOTuzLyVvEV4AaABAg",
+        "author": "@matheusfunky",
+        "author_id": "UCGWsJHZiJEPXLRJt_vVSsqQ",
+        "text": "É só imaginar uma padaria",
+        "likes": 0,
+        "timestamp": 1790395200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzhe5vtT0LQDcmNPMl4AaABAg.AbC_2b83QPgAbDdgpbglAm",
+        "author": "@Gusttavo1967",
+        "author_id": "UCDM8ahRrrGWzz2qdQa-WUaQ",
+        "text": "Mas os gados aonde tem um video sobre mbl caem em peso são insuportável",
+        "likes": 0,
+        "timestamp": 1790429160,
+        "parent_id": "Ugzhe5vtT0LQDcmNPMl4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx813myet_BrIbY0U54AaABAg",
+        "author": "@Pastor_da_rebelião",
+        "author_id": "UCwrSjDuctiJ3gnrcPlbhomg",
+        "text": "Sem contar que eu, por exemplo, entrei 3x pra TENTAR ASSISTIR o Nando e não consegui.",
+        "likes": 0,
+        "timestamp": 1790395200,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgxE26tlDl8_A0gL7oZ4AaABAg.Ab9swxeXmmnAb9wXWlCsln",
+        "author": "@felipebarras",
+        "author_id": "UCEw7G_SV5SHN4paHUEqzBCw",
+        "text": "O Igor se veste que nem o Mussolini em público ou bate palma pra escritor nazista dos EUA também?",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "UgxE26tlDl8_A0gL7oZ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxE26tlDl8_A0gL7oZ4AaABAg.Ab9swxeXmmnAbA2zNrcE5J",
+        "author": "@CleviRNT",
+        "author_id": "UCg_0ye4wtcCJ86sZeD-j8ig",
+        "text": "Exatamente",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "UgxE26tlDl8_A0gL7oZ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxE26tlDl8_A0gL7oZ4AaABAg.Ab9swxeXmmnAbAJR5NDVHY",
+        "author": "@ZeldaVerde",
+        "author_id": "UCRexIRY3bTiWHeytjtkVbYA",
+        "text": "bem colocado né",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "UgxE26tlDl8_A0gL7oZ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxE26tlDl8_A0gL7oZ4AaABAg.Ab9swxeXmmnAbAScGPyEnZ",
+        "author": "@enzopires8567",
+        "author_id": "UCt3BIZ0wP8nFg1KPlDQxSsQ",
+        "text": "Brother, os caras deram palco pra um sujeito que é abertamente defensor de arianismo (Curtis Yarvin). Tu pode não concordar, mas as críticas e alegações não são infindáveis.",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "UgxE26tlDl8_A0gL7oZ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxE26tlDl8_A0gL7oZ4AaABAg.Ab9swxeXmmnAbB3YdjlEJR",
+        "author": "@elvissantos3821",
+        "author_id": "UCi83CGj2tjQPThBSei-kPWg",
+        "text": "​​ @enzopires8567  Fake news Curtis Yarvin não tem qualquer relação ou posicionamento com o Arianismo, o cara é um tecnocrata (nada a ver com nazismo), visão dele propõe que governos sejam gerenciados por elites técnicasl. Tu pode discorda, mas é essa a opinião dele (inclusive o cara é Judeu), para vc ver o tamanho da birra do Nando.",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "UgxE26tlDl8_A0gL7oZ4AaABAg.Ab9swxeXmmnAbAScGPyEnZ",
+        "is_reply": true
+      },
+      {
+        "id": "UgxE26tlDl8_A0gL7oZ4AaABAg.Ab9swxeXmmnAbBk3JqVB1A",
+        "author": "@enzopires8567",
+        "author_id": "UCt3BIZ0wP8nFg1KPlDQxSsQ",
+        "text": "​ @elvissantos3821 Meu brother, tem vídeo, vídeo do próprio Curtis Yarvin estimulando que os homens tenham mulheres arianas. O cara acredita que as pessoas devam ser catalogadas com base em predisposição genética. Qual é a definição teórica desse tipo de coisa, você pode me dizer?",
+        "likes": 0,
+        "timestamp": 1790366400,
+        "parent_id": "UgxE26tlDl8_A0gL7oZ4AaABAg.Ab9swxeXmmnAbB3YdjlEJR",
+        "is_reply": true
+      },
+      {
+        "id": "UgxE26tlDl8_A0gL7oZ4AaABAg.Ab9swxeXmmnAbBpuOom2oR",
+        "author": "@elvissantos3821",
+        "author_id": "UCi83CGj2tjQPThBSei-kPWg",
+        "text": "​​ @enzopires8567  compartilha aí para a gente ver, não tem nenhuma relação dele com o Nazismo (que eu tenha visto).\n\n Agora isso é muito fácil de se fazer com qualquer um, por exemplo: Nando já compartilhou e elogiou um perfil (cujo o nome não vou lembrar agora de cabeça, me desculpa)  que já fez declaração e post nazista, agora o Nando nunca apoiou isso, mas já compartilhou vários  post do cara lá que fez, e aí ? Podemos chamar o gnomo de nazista por isso ? (Claro que não, mas ele faria e usaria só esse fato para criar falsas associações, esse é o modos operantes dele).\n\nUm ex íntegrante da antiga banda do Nando já foi preso e condenado por crime de pedófili@, se eu puxar aqui, com toda certeza do mundo vou achar fotos e vídeos das antigas do Nando com ele, bebendo, rindo  inclusive o elogiando, falando bem dele (e aí Nando é pedofel# por isso ? Não, mas eu conseguiria fazer um monte de cortes só com esse fato).\n\nO pai do Nando já foi político (de esquerda inclusive) e já pegou verba de cabinete, e aí ele era um \"mamador\" também? (Claro que não, que fique bem claro, mas o pai dele enquanto político pegou dinheiro público e o Nando nunca falou nada de seu pai, mas já falou de terceiros alegando que foi imoral), esse tipo de associação canalha dá para fazer com qualquer um que seja figura pública.\n\nA verdade é mais tosca e sem graça possível, Nando pegou birra dos caras e agora fica igual uma criança mimada fazendo cortes e falsas associações. \nO exposed do MBL mostrou o acessor do Nando com o tal Gustavo (que o Nando levou para o Flow) planejando notícias falsas para incriminar os caras, assumindo que usava perfil falso para denegrir o Renan, confessando que trabalhava com o Nando, e o pior Gustavo oferece cargo de cabinete para o tal do Vini que era um criminoso de internet que a polícia não o pegava por morar numa comunidade, e era quem vazava dados sigilosos dos integrantes do partido que o Nando usava para atacar o movimento depois que ele  vazava tudo, o pior ",
+        "likes": 0,
+        "timestamp": 1790370000,
+        "parent_id": "UgxE26tlDl8_A0gL7oZ4AaABAg.Ab9swxeXmmnAbB3YdjlEJR",
+        "is_reply": true
+      },
+      {
+        "id": "UgxE26tlDl8_A0gL7oZ4AaABAg.Ab9swxeXmmnAbAd0Sy3yHy",
+        "author": "@Freidenker2",
+        "author_id": "UCOOlm1Q2kzIevYsyExFBJxg",
+        "text": "Ué, mbl não fez isso justamente com o Chief? A diferença é que com o mbl tem provas de que eles tem ligação.",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "UgxE26tlDl8_A0gL7oZ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxE26tlDl8_A0gL7oZ4AaABAg.Ab9swxeXmmnAbAr1MJG9uI",
+        "author": "@XessLaTV",
+        "author_id": "UCGfQIGGGBcIxRqxpUCuvvCw",
+        "text": "Acreditando que o MBL é nazista já cabe certidão de PCD",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "UgxE26tlDl8_A0gL7oZ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxE26tlDl8_A0gL7oZ4AaABAg.Ab9swxeXmmnAbAtGUFWhRh",
+        "author": "@fernandobraz9821",
+        "author_id": "UCD-Hfa-ODFLwblxFkdfZQbQ",
+        "text": "Daí e só não ser nazista krl kkkkkkkkk",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "UgxE26tlDl8_A0gL7oZ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxE26tlDl8_A0gL7oZ4AaABAg.Ab9swxeXmmnAbAtla0wVor",
+        "author": "@XessLaTV",
+        "author_id": "UCGfQIGGGBcIxRqxpUCuvvCw",
+        "text": " @fernandobraz9821  foda. Chama eles de nazista com nome, e leva processo tb. Foda sua turma de gado de batalha. Alguns dizem que „Nando não chama eles de nazista“ enquanto outros dizem „eles soa nazista“\n\n\nQuais ideias e ideais nazistas eles defendem? Me explica aí.  Se tornaram até esquerdista rotulando todo mundo de  nazi. Patético. E quando são confrontadas só resta dizer „quem é Emanuel“ pra não interagir com os argumentos - apesar dessa pergunta ter sido respondida muitas vezes já. Isso já é certidão de pcd",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "UgxE26tlDl8_A0gL7oZ4AaABAg.Ab9swxeXmmnAbAtGUFWhRh",
+        "is_reply": true
+      },
+      {
+        "id": "UgxE26tlDl8_A0gL7oZ4AaABAg.Ab9swxeXmmnAbAyivWsJN_",
+        "author": "@elvissantos3821",
+        "author_id": "UCi83CGj2tjQPThBSei-kPWg",
+        "text": "Pensei a mesma coisa, ele é muito sonso na moral.",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "UgxE26tlDl8_A0gL7oZ4AaABAg",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgxUMPitvqshDZOTzwN4AaABAg",
+        "author": "@guimazorra",
+        "author_id": "UCnEU8HWEiwtm6z42gp_IDyA",
+        "text": "Igor, me admira você, um cara que é tão capaz, não ter entendido o modus operandi do Nando Moura. Tudo o que ele faz com todas as pessoas que ele arrumou briga na internet só tem um objetivo: esqueirar a audiência para aumentar as visualizações do canal dele pra ele vender curso. Se você não entender isso até agora, não é possível. Não é o MBL, um grupo que conseguiu ajudar a derrubar um presidente, que está perseguindo o Nando Moura. Foi o próprio Nando Moura que buscou isso. Foi o Nando Moura que iniciou todas as brigas com o MBL e o MBL tá respondendo. Eu acompanho ambos desde o início!\nNão é possível que você não tenha conseguido entender isso até agora. Agora, se você chamou o Nando Moura aí, o mínimo que você tem que fazer é chamar o Mamãe Falei e o Renato Batista pra eles se defenderem. Porque senão, cara, você tá cometendo um erro abismal! O homem de verdade ouve os dois lados!\n\nObs: partido missão não fala nada sobre o Nando moura!\nNão confundam é Mbl X Nando.\n\nPetry não conseguiu entender isso até hoje é complicado em pqp...😂😂😂\n\nObs2: O PT nao sabe como funciona a Internet? Meu deus 🤦🏻‍♂️\n\nObs3: os quatro marmanjos enganados pelo Nando Moura!\n😂😂😂 na moral",
+        "likes": 31,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyMvQ2h8rywz20lUpV4AaABAg.Ab9wWxvUfkBAb9zzsVpMpE",
+        "author": "@renanvieira1900",
+        "author_id": "UCsflqkAohKYmKrpqaokCu3Q",
+        "text": "Sim, o Igor, dono do maior podcast do Brasil, não sabe nada, quem sabe é o Cezar Machado que vê todas as lives do Renan Santos kkkkkkkk",
+        "likes": 21,
+        "timestamp": 1790380800,
+        "parent_id": "UgyMvQ2h8rywz20lUpV4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwegomPt6nhze5ShYp4AaABAg.Ab9zGUQ7TT-AbAwP-oP6A6",
+        "author": "@mateussouzamt6888",
+        "author_id": "UChCIpy-cd1GzXmtHBTCQKDQ",
+        "text": "Todos esses erros do partido omissão, são erros privados e vocês não deveriam saber, agora que sabem “imagine uma padaria”😂",
+        "likes": 9,
+        "timestamp": 1790380800,
+        "parent_id": "UgwegomPt6nhze5ShYp4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz8fEHuOefLdShjqwp4AaABAg",
+        "author": "@vivianegsv4",
+        "author_id": "UCeQ8vvZ92I9m1fPNb4QzkbA",
+        "text": "De onde foi que o Petry tirou que uma pessoa que se torna político deixa de ter um CPF. Não é possível que eles pensam msm que não foi o Nando que botou esses bots e que nenhum deles não sabe que foi o Nando que começou essa briga por birra como disse a espectro cinza. O próprio Nando postou um vídeo no canal dele fazendo reuniões com ex-MBL pra conspirar contra o movimento com mentiras. Pelo amor viu, perdi 15 minutos da minha vida assistindo esse corte. Espero que o Flow tenha bons advogados e recursos se houver alguma punição do TSE, pq a ordem judicial é do TSE e não do MBL ou da Missão.",
+        "likes": 6,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxE26tlDl8_A0gL7oZ4AaABAg.Ab9swxeXmmnAbA5nE6r47U",
+        "author": "@luccabattaglin2001",
+        "author_id": "UCpOAwiTiyDDICcTbBlvkcIg",
+        "text": "​ @Ademir.Asantos Infelizmente já passou do ponto do argumento mano, vc viu que o cara tem quadrilha de difamação, fica vendo ele mostrar videozinho recortado no podcast no próprio pc, enquanto sobe na mesa e pede migalhas de atenção, e todas as denuncias são feitas por outras pessoas nunca no CPF dele (que estão literalmente se fodendo agora), e vc cai nesse papo ainda mano.... Até o Emanuel já foi respondido e a denúncia protocolada, então a esse ponto cara Infelizmente vc precisa buscar ajuda sua bolha ta te cegando cara.",
+        "likes": 6,
+        "timestamp": 1790380800,
+        "parent_id": "UgxE26tlDl8_A0gL7oZ4AaABAg.Ab9swxeXmmnAb9yqZD_Qg7",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxl6db8BcwYs2BpDjB4AaABAg",
+        "author": "@thomasbordeaux",
+        "author_id": "UCmf5fCVqeqEnfPEOGKesM9Q",
+        "text": "Muita gente viu o exposed do MBL ou cortes dele e foram pra live por um tempo pra ver se teria um pronunciamento ou se ia ficar só chamando de nazista. Eu mesmo entrei duas vezes e achei o Nando péssimo, não me surpreendeu, mas o Igor foi patético, fingir que tá chorando de rir do cara ter sido estuprado e apelidado de cu de areia. Eu não sou fiscal de piada, não acho que tenha limite pro humor, mas me soou maldade pura, nem acrescenta ao debate ou sequer prejudica a reputação do movimento, é só uma imbecilidade que eu até poderia esperar de uma criança de 10 anos na quinta seria, mas de um velho que diz ironicamente diz odiar pré-adolescente que é exatamente o que ele se parece.. outra coisa, é um partido que acabou de nascer, eles tem que mostrar a que a que vieram e não se defender ou não responder a acusações desse tipo soariam uma tentativa de abafar o caso, eu mesmo espero uma resposta e eles não escondem, eles dão luz às acusações e levam a justiça, afinal, muitos veem um corte ou outro, já na justiça as duas partes mostram todo o que se tem sobre o caso e há um veredito. O Nando e todos vocês sabem o impacto que tem a acusação, mesmo ela sendo falsa, já a retratação não tem o mesmo alcance. Aí um monte de gente cria repulsa aos caras pq foram plantando essas coisas na cabeça dele, no final ele só sabe que não gosta, ou que acha que são nazistas mas não sabem bem o pq, dessa forma vão inviabilizando o projeto de vida deles. Duvidar se esse projeto tem realmente boas intenções, se eles vão manter o posicionamento depois de chegarem ao poder é legítimo, mas assassinato infundado e até criminoso de reputação é sujo demais. honestamente eu esperava mais, me senti assistindo o podpah.",
+        "likes": 3,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyIWlO3UIno3vRTjCt4AaABAg",
+        "author": "@RodrigoGarcia14B",
+        "author_id": "UCC_WIzI9X1Qs4Xgl59MPeJg",
+        "text": "Bossal Moura literalmente foi atrás do cara que agrediu a irmã do Renan, pra pagar ele pra tentar a guarda da filha, tirar da mãe, que foi agredida, e vcs NÃO SABEM PQ?",
+        "likes": 2,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwRGLE5VTymZG8OSv54AaABAg.AbA-pH9rkMyAbCGD_5cG5i",
+        "author": "@pedroadrianodeandrad",
+        "author_id": "UC9O8LbLQcG8B-iizrZhNDgQ",
+        "text": "Imputando o que? Os caras do partido curte postagem nazista, convidam um nazista para dar palestra, tem relações escancaradas com um neonazista sem contar com outros, usam verba publica pra p**** (Renan mesmo falou), vão contra o discurso de não usar verba publica (fundão), candidato a deputado falou abertamente que vendia droga e levou um individuo para ser desvivido pelo tribunal do trafico, tem candidatos eugenistas, candidatos que defendem direitos reprodutivos especiais para individuos \"privilegiados\", deputado que é contra aborto mas queria que a ex companheira fizesse um aborto. Amigão, não adianta, ta bem claro pra todo o pais ver, só QI negativo ou mal intencionado (cumplice) acredita nessa groselha desse partideco... E se der tudo certo vão eleger ninguem e esse partido vai de arrasta. Ah é, esqueci de falar tudo isso com prova (audio, video, foto...) então tu pode falar o que tu quiser a realidade não vai mudar...Sem contar que perderam ações judiciais contra o Nando Moura que tentava censurar ele, kkkkkkkkkkkkkkkkkkkk. Tomaram uma até do próprio procurador.",
+        "likes": 2,
+        "timestamp": 1790384400,
+        "parent_id": "UgwRGLE5VTymZG8OSv54AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxpXtjMRac5We_SLNl4AaABAg.Ab9rU1luDDAAb9sUZQLk6G",
+        "author": "@fsocietyy99",
+        "author_id": "UCs4EvzoKh7ZxHzb6JpRSDVw",
+        "text": "Irmão as pessoas assistiram o vídeo do Arthur, inclusive o Petry que tá na mesa\n\nAs pessoas só não compraram a narrativa. Aquele vídeo é um amontoado de nada com trilha de suspense, estética de exposed e narração do Arthur fazendo afirmações. Não convenceu ninguém fora da bolha de vcs, se tivesse provado que o cara era um criminoso terrorista líder de quadrilha, todo mundo tinha cancelado os podcasts com ele. Como não deu certo plano B foi fazer intimidação velada de denuncia no TSE, e como os caras resistiram, mandaram bot pra cortar engajamento ferrando o trampo de podcasters que eles dizem ser amigos. \n\nEra só vcs terem ignorado o Nando Moura e focado na campanha. Agora foi um tiro no pé. A narrativa de vocês só não colou e o Nando teve momentos de holofote pra atacar vcs.",
+        "likes": 2,
+        "timestamp": 1790380800,
+        "parent_id": "UgxpXtjMRac5We_SLNl4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzWspfFaWxcBrVlcQ14AaABAg.Ab9qO2NLEewAb9vihdO5CG",
+        "author": "@cortesdamissão014",
+        "author_id": "UCl9C-Gxtp0LEsaPcSskgBow",
+        "text": "Ficar tranquilão, enquanto as ruas se enchem de \"felinas\",  vcs se recolhem à insignificância dentro da net, que a gente já está quase monopolizando🥱 O FUTURO É NOSSO...",
+        "likes": 2,
+        "timestamp": 1790380800,
+        "parent_id": "UgzWspfFaWxcBrVlcQ14AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzWspfFaWxcBrVlcQ14AaABAg.Ab9qO2NLEewAb9wUnzLbo9",
+        "author": "@guilhermedeoliveirabarreto1872",
+        "author_id": "UCwwB6eh3KHVf6Em1WcTzKQA",
+        "text": "​ @cortesdamissão014 cê não sabe escrever \"poço\" e quer falar do nando moura?",
+        "likes": 2,
+        "timestamp": 1790380800,
+        "parent_id": "UgzWspfFaWxcBrVlcQ14AaABAg.Ab9qO2NLEewAb9vsCjI0fa",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx6A2U5YGgUsoGE4LZ4AaABAg",
+        "author": "@JVvsRicci",
+        "author_id": "UCNzMtRKdyy-c-suYwJwrt5w",
+        "text": "Ah mano, vcs vão me perdoar, mas falar q foi o MBL o principal responsavel pelo impeachment da dilma é muito fora da realidade.\nVcs tem noção de q os caras estão no auge da popularidade e o principal candidato deles tem TRES FUCKING PORCENTO??? Como caralhos os caras na epoca da dilma foram os principais responsaveis por derrubar ela sendo que, no AUGE deles , NÃO TEM NEM 10% de INTENÇÃO DE VOTO??? \nO fato é: independente se eles tivessem se pronunciado ou não, as pessoas iriam para as ruas. Pessoal esquece q naquela epoca n tinha esse sentimento de bolsonarismo e defesa do petismo como tem hoje. N existia essa polarização e TODO MUNDO tava puto com o governo. O maior erro das pessoas é achar q o Brasil naquela epoca era igual agora.\nNaquela epoca, a galera ia para rua por aumento no preço do onibus. Hj em dia, se algo nesse sentido acontece, tem quem defenda.\n\nPra quem discorda, por favor me responde, naboa msm, se hj em dia o Renan, O FUCKING CANDIDATO A PRESIDENTE, tem essa intenção, alguém realmente acredita q o povo sabia quem caralhos é Renan Santos e MBL? Se o MBL fosse tão influente, pq sempre são os mesmos eleitos? Todo ano de eleição tem nome novo, mas sempre são os mesmos eleitos. \n No maximo, o povo sabia q mamae falei apanhava em escola e faculdade kkkkk isso é, quem assistia video politica no youtube.",
+        "likes": 1,
+        "timestamp": 1790384400,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@GeorggeSouza",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "🎉🎉"
+      },
+      {
+        "autor": "@RevPauloFalkaniere",
+        "likes": 1,
+        "h_char": 0.0,
+        "chars": 5,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂😂"
+      },
+      {
+        "autor": "@Juliano301280",
+        "likes": 1,
+        "h_char": -0.0,
+        "chars": 15,
+        "emoji_puro": false,
+        "texto": "kkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@jessicalemos3913",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 10,
+        "emoji_puro": false,
+        "texto": "KKKKKKKKKK"
+      },
+      {
+        "autor": "@Bananananicavlog",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 7,
+        "emoji_puro": true,
+        "texto": "👀👀👀👀👀👀👀"
+      },
+      {
+        "autor": "@drt-f4n",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 4,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂"
+      },
+      {
+        "autor": "@ChrisGoldfield",
+        "likes": 1,
+        "h_char": -0.0,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "kkkkkk"
+      },
+      {
+        "autor": "@pedrolima3088",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 20,
+        "emoji_puro": false,
+        "texto": "KKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@cicinhoMDS",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 17,
+        "emoji_puro": false,
+        "texto": "kkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@bestbuild-b7z",
+        "likes": 6,
+        "h_char": -0.0,
+        "chars": 22,
+        "emoji_puro": false,
+        "texto": "KKKKKKKKKKKKKKKKKKKKKK"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@MarioUezu-z8z",
+        "likes": 0,
+        "h_char": 5.1,
+        "chars": 254,
+        "emoji_puro": false,
+        "texto": "Se vc acompanhou a evolução do MBL/MISSAO de 2015 até agora  é-se não entendeu até hoje  a linha política deles meu caro é melhor vc se internar porque vc tem um grande poblema cognitivo já viu né. RENAN SANTOS PRESIDENTE KIM KATAGIRE FEDERAL E MINISTRO."
+      },
+      {
+        "autor": "@Daan_Plague",
+        "likes": 9,
+        "h_char": 5.08,
+        "chars": 314,
+        "emoji_puro": false,
+        "texto": "​ @pandinha312  qual crime que ele imputou? kkkkkkkkk\nVocês até agora não perceberam isso? \nQuem diz que ele imputou crime foram os líderes do MBL, mas ele não imputou nada, ele disse fatos de quem TEM GENTE LA DENTRO QUE FLERTA COM ISSO, QUE GOSTA DISSO. E isso é fato mano, os próprios membros já assumiram isso."
+      },
+      {
+        "autor": "@Sr.Comentarista0",
+        "likes": 0,
+        "h_char": 5.08,
+        "chars": 233,
+        "emoji_puro": false,
+        "texto": "12:15 deixa falar que \"somos nazistas\"\n\nNossa Petry... pqp kkkk\nA galera é bem idiota.\nNAZISTA MORRE, INDEPEDENTE SE FOR VERDADE OU NÃO \n\nVOCÊS TÃO PASSANDO PANO PRA BANDIDO COMO NANDO MOURA, MESMO COM OS ÁUDIOS DELE FALANDO BESTEIRA"
+      },
+      {
+        "autor": "@wagnerderlian292",
+        "likes": 1,
+        "h_char": 5.07,
+        "chars": 300,
+        "emoji_puro": false,
+        "texto": "Meu Deus, é uma flexão mental q vc6 tao fazendo, Nando LITERALMENTE, acuma os membros do MBL de nazismo e os caralho, e pelo amor de Deus, quem \"ataca\" o nando n é o PARTIDO POLITICO, é A PORRA DO MOVIMENTO BRASIL LIVRE, tem algumas pessoas q fazem parte dos 2, mas os 2 NÃO SÃO A MESMA COISA. JESUS!"
+      },
+      {
+        "autor": "@daftgaspareto",
+        "likes": 0,
+        "h_char": 5.06,
+        "chars": 235,
+        "emoji_puro": false,
+        "texto": "Ouvir o Petry falar que o Nando Moura é um cara falando \"pra base dele\" me deu nojo. O Nando Moura FEZ NOTÍCIA CRIMINOSA FALSA NO THE INTERCEPT UM JORNAL GLOBAL! \nOdeia o MBL? Blz Petry, mas admite em vez de ficar com discurso covarde."
+      },
+      {
+        "autor": "@euaex4380",
+        "likes": 0,
+        "h_char": 5.04,
+        "chars": 89,
+        "emoji_puro": false,
+        "texto": " @pedrolima8499  Essa gangue aqui kkkk\nhttps://www.youtube.com/watch?v=lmqQ_MvErmE&t=154s"
+      },
+      {
+        "autor": "@NeferpitouUu",
+        "likes": 1,
+        "h_char": 5.03,
+        "chars": 151,
+        "emoji_puro": false,
+        "texto": "nando moura diz que fara de tudo pra foder o MBL\n\nlógica do seguidor fanático do mbl: ''OLHA A PROVA DEFINITIVA QUE FOI O NANDO MOURA!!''\nse toca irmão"
+      },
+      {
+        "autor": "@OPregadorr",
+        "likes": 1,
+        "h_char": 5.01,
+        "chars": 113,
+        "emoji_puro": false,
+        "texto": "​ @rodrigojesus9118 Quem falou que esse cara é gênio? O cara se acha espertão por te lido A REVOLUÇÃO DOS BICHOS."
+      },
+      {
+        "autor": "@daftgaspareto",
+        "likes": 0,
+        "h_char": 5.0,
+        "chars": 561,
+        "emoji_puro": false,
+        "texto": "Nando Moura acusa os caras de nazismo criminalmente. Na cabeça desses caras isso é certo? O Petry foi o primeiro a apontar o dedo na cara do Flow e sair defendendo o Monark por acusação injusta. \n\nO bagulho é que eles não gostam do MBL e do Missão e isso NÃO TEM PROBLEMA ALGUM. O problema é ficarem atrás de um discursinho TOTALMENTE BROXA desse. \n\nOuvir o Petry falar que o Nando Moura é um cara falando \"pra base dele\" me deu nojo. O Nando Moura FEZ NOTÍCIA CRIMINOSA FALSA NO THE INTERCEPT UM JORNAL GLOBAL! \nOdeia o MBL? Blz Petry, mas admita seu pau-mole."
+      },
+      {
+        "autor": "@PedroPalheta-hg9wn",
+        "likes": 2,
+        "h_char": 5.0,
+        "chars": 138,
+        "emoji_puro": false,
+        "texto": "​ @thalesalexandre3853 te incomoda mais o cara ficar de 4 na mesa do que os absurdos que um grupo POLITICO(QUE NOS PAGAMOS) faze. E dizem?"
+      }
+    ]
+  }
+}

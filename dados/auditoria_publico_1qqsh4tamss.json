@@ -1,0 +1,1562 @@
+{
+  "video_id": "1qqsh4tamss",
+  "gerado_em": "2026-11-09 03:33:48 BRT",
+  "total_comentarios": 1260,
+  "autores_unicos": 1152,
+  "duracao_video_seg": 663,
+  "curtidas": {
+    "total_likes": 8428,
+    "media": 6.69,
+    "mediana": 0.0,
+    "maximo": 2000,
+    "gini": 0.98,
+    "pct_zero_likes": 79.1,
+    "concentracao_top5_pct": 57.9,
+    "concentracao_top10_pct": 77.7,
+    "concentracao_top10pct_pct": 98.2
+  },
+  "threads": {
+    "comentarios_raiz": 1089,
+    "respostas": 171,
+    "taxa_resposta_pct": 13.6,
+    "raizes_com_resposta": 73,
+    "max_respostas_em_uma_raiz": 32,
+    "top_raizes": [
+      {
+        "raiz_id": "UgxzPaSshX8Cq5TyZqV4AaABAg",
+        "autor_raiz": "@akalashoproprio",
+        "respostas": 32,
+        "texto_raiz": "A Bianca ainda não aprendeu como investir? Pqp já é o 25° vídeo e ela pergunta"
+      },
+      {
+        "raiz_id": "UgwAWBlGCKGdtvlQfE54AaABAg",
+        "autor_raiz": "@carrodereview",
+        "respostas": 19,
+        "texto_raiz": "nunca torci tanto pra um video acabar, forças petry, não deve ter sido fácil"
+      },
+      {
+        "raiz_id": "UgygRID6y4lrfKIbR_t4AaABAg",
+        "autor_raiz": "@ruffy_kaizen",
+        "respostas": 11,
+        "texto_raiz": "esses foram os 11 minutos mais sérios da minha vida."
+      },
+      {
+        "raiz_id": "Ugw4m4L9yNFFlcYU5UV4AaABAg",
+        "autor_raiz": "@williansantos5998",
+        "respostas": 9,
+        "texto_raiz": "O carisma é do painel de login do gov Brasil"
+      },
+      {
+        "raiz_id": "UgyafDXV_5tv_DtGW194AaABAg.A_mWHpC_SjvA_mtKEssJ-O",
+        "autor_raiz": "@ArtistaIndependente-r6u",
+        "respostas": 6,
+        "texto_raiz": "​​ @RenanWalt777 \nSabe nada mano ele e o cassius são péssimos mesmo. Rafinha Bastos é de esquerda e é engraçado, o Léo lins e mais da direita e é engraçado."
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@Aberinkula9",
+        "respostas": 6
+      },
+      {
+        "autor": "@eunaotenhon0me708",
+        "respostas": 4
+      },
+      {
+        "autor": "@guilhermehonrio1449",
+        "respostas": 3
+      },
+      {
+        "autor": "@gabrielvitoria6665",
+        "respostas": 3
+      },
+      {
+        "autor": "@RenanWalt777",
+        "respostas": 3
+      },
+      {
+        "autor": "@ArtistaIndependente-r6u",
+        "respostas": 3
+      },
+      {
+        "autor": "@SendoContraoAlgoritmo",
+        "respostas": 2
+      },
+      {
+        "autor": "@gleisonbatista9962",
+        "respostas": 2
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@ConcursoPúblico-k6e",
+        "comentarios": 4
+      },
+      {
+        "autor": "@Bradockomédio",
+        "comentarios": 4
+      },
+      {
+        "autor": "@darkrose.sekmet",
+        "comentarios": 3
+      },
+      {
+        "autor": "@diegosousa08",
+        "comentarios": 3
+      },
+      {
+        "autor": "@OhDonPianooo",
+        "comentarios": 2
+      },
+      {
+        "autor": "@john.doe30",
+        "comentarios": 2
+      },
+      {
+        "autor": "@phjV2",
+        "comentarios": 2
+      },
+      {
+        "autor": "@wallwalkingdog",
+        "comentarios": 2
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 926,
+      "escarnio": 261,
+      "elogio": 49,
+      "tecnico": 17,
+      "indignacao": 7
+    },
+    "percentual": {
+      "neutro": 73.5,
+      "escarnio": 20.7,
+      "elogio": 3.9,
+      "tecnico": 1.3,
+      "indignacao": 0.6
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 8,
+      "likes_acumulados": 4
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 7,
+      "likes_acumulados": 9
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 6,
+      "likes_acumulados": 4
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 5,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "MBL",
+      "mencoes": 3,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "Carlos Bolsonaro",
+      "mencoes": 2,
+      "likes_acumulados": 3
+    },
+    {
+      "ator": "Eduardo Bolsonaro",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "STF",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Cauê Moura",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Donald Trump",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "Michelle Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 56,
+    "comentarios_distintos": 50,
+    "faixas_decimais": [
+      0,
+      2,
+      6,
+      7,
+      7,
+      9,
+      2,
+      1,
+      10,
+      12
+    ],
+    "citacoes": [
+      {
+        "minuto": "01:49",
+        "segundos": 109,
+        "autor": "@lolla21",
+        "likes": 17,
+        "texto": "1:49 mas... o lollapalooza é a céu aberto... 🫤"
+      },
+      {
+        "minuto": "02:12",
+        "segundos": 132,
+        "autor": "@goncalocabalheiro1897",
+        "likes": 0,
+        "texto": "aguentei ate 2:12. foi mal nao deu p continuar"
+      },
+      {
+        "minuto": "02:14",
+        "segundos": 134,
+        "autor": "@Bradockomédio",
+        "likes": 10,
+        "texto": "2:14 mano isso não tem graça nenhuma,que cara mais chato isso não teria graça em época alguma da humanidade 😢"
+      },
+      {
+        "minuto": "02:28",
+        "segundos": 148,
+        "autor": "@sil20415",
+        "likes": 7,
+        "texto": "2:28 e eu já to enjoada"
+      },
+      {
+        "minuto": "02:30",
+        "segundos": 150,
+        "autor": "@digaosouls",
+        "likes": 0,
+        "texto": "Desculpe, não consegui passar dos 2:30 volto no próximo, até mais"
+      },
+      {
+        "minuto": "02:41",
+        "segundos": 161,
+        "autor": "@andressafhileapa",
+        "likes": 0,
+        "texto": "2:41  o stalker do Petry fantasiado pedindo pra limpar o jardim do Cassius"
+      },
+      {
+        "minuto": "02:45",
+        "segundos": 165,
+        "autor": "@RS-lh7zu",
+        "likes": 4,
+        "texto": "Ri mais do stitch em 2:45 do que com qualquer tentativa de piada do Cassius até hoje"
+      },
+      {
+        "minuto": "03:00",
+        "segundos": 180,
+        "autor": "@rafamoska",
+        "likes": 5,
+        "texto": "Petry, comecei a assistir e desistir nos primeiros 3:00 minutos.. me desculpe. Não deu! Vou tentar terminar outra hora."
+      },
+      {
+        "minuto": "03:27",
+        "segundos": 207,
+        "autor": "@crackshmoker7080",
+        "likes": 0,
+        "texto": "3:27\n\nEsse daí n é aquele vereador q n sabe falar e debateu com a Michelle?"
+      },
+      {
+        "minuto": "03:40",
+        "segundos": 220,
+        "autor": "@iijao-f3x",
+        "likes": 0,
+        "texto": "3:40 pq achou ruim man? os caras, incluindo voce, nao votaram no papai querendo picanha? KKKKKKKKKKKKKKKKKK ficou sem jeito ne"
+      },
+      {
+        "minuto": "04:08",
+        "segundos": 248,
+        "autor": "@alguem9701",
+        "likes": 0,
+        "texto": "4:08 essa foi boa. Kkkkkkk"
+      },
+      {
+        "minuto": "04:10",
+        "segundos": 250,
+        "autor": "@Bradockomédio",
+        "likes": 0,
+        "texto": "4:10 mano como assim?quem gosta de rachadinha. \nO bagulho é um papo sério e o cara quer fazer piada???\nPéssimo como humorista 😢"
+      },
+      {
+        "minuto": "04:16",
+        "segundos": 256,
+        "autor": "@PedroExKatyusho",
+        "likes": 0,
+        "texto": "4:16 - 4:23 essa foi boa"
+      },
+      {
+        "minuto": "04:22",
+        "segundos": 262,
+        "autor": "@GalGaleno-q5j",
+        "likes": 0,
+        "texto": "4:22 pô, Petry... Sério? Ficou até dissonante você falar mal do cara humor pânico e meter uma piada genitalista dessas"
+      },
+      {
+        "minuto": "04:23",
+        "segundos": 263,
+        "autor": "@PedroExKatyusho",
+        "likes": 0,
+        "texto": "4:16 - 4:23 essa foi boa"
+      },
+      {
+        "minuto": "04:27",
+        "segundos": 267,
+        "autor": "@zuntinii",
+        "likes": 0,
+        "texto": "4:27 nossa achei que ele ia se entregar falando que era a rachadinha com funcionário fantasma e tal"
+      },
+      {
+        "minuto": "04:43",
+        "segundos": 283,
+        "autor": "@licatecam43",
+        "likes": 0,
+        "texto": "Fora que em 4:43 ele copiou a piada porque quem faz esse tipo de edição é o gaveta nos vídeos do jovem nerd."
+      },
+      {
+        "minuto": "04:50",
+        "segundos": 290,
+        "autor": "@edlasantos1509",
+        "likes": 0,
+        "texto": "Petry você é muito bom pra sintetizar e definir a farsa. (4:50-5:10)"
+      },
+      {
+        "minuto": "04:50",
+        "segundos": 290,
+        "autor": "@Cadinkk",
+        "likes": 0,
+        "texto": "4:50 santinelli de direita"
+      },
+      {
+        "minuto": "04:52",
+        "segundos": 292,
+        "autor": "@mosquitinho101",
+        "likes": 6,
+        "texto": "4:52  Esse cara é o Santineli da direita"
+      },
+      {
+        "minuto": "05:10",
+        "segundos": 310,
+        "autor": "@edlasantos1509",
+        "likes": 0,
+        "texto": "Petry você é muito bom pra sintetizar e definir a farsa. (4:50-5:10)"
+      },
+      {
+        "minuto": "05:24",
+        "segundos": 324,
+        "autor": "@thiagolima8181",
+        "likes": 0,
+        "texto": "5:24 nofa, quem diria que quem prega ódio teria o ódio devolvido não é mesmo?????"
+      },
+      {
+        "minuto": "05:33",
+        "segundos": 333,
+        "autor": "@MarcuusVRCD",
+        "likes": 0,
+        "texto": "5:33 Aqui a piada foi porque ele sempre diz que gay tem HIV, ai é sobre usar camisinha e transar com gay e não se infectar. Ele não para de passar vergonha."
+      },
+      {
+        "minuto": "05:44",
+        "segundos": 344,
+        "autor": "@carlospadiglia",
+        "likes": 1,
+        "texto": "5:44  O que?? Arte milenar de comer cool de esquerdista???\nMe ensina 🥰"
+      },
+      {
+        "minuto": "05:45",
+        "segundos": 345,
+        "autor": "@lamarcos100",
+        "likes": 0,
+        "texto": "5:45 é uma art milenar… 😂😂"
+      },
+      {
+        "minuto": "05:48",
+        "segundos": 348,
+        "autor": "@MaurícioCordeiro-w1t",
+        "likes": 0,
+        "texto": "Fui até os 5:48. É muito ruim"
+      },
+      {
+        "minuto": "05:50",
+        "segundos": 350,
+        "autor": "@rogerio8207",
+        "likes": 0,
+        "texto": "5:50 a piada não seria usar camisinha pra não ter filho esquerdista? só deus sabe oq se passa na mente desse maluco"
+      },
+      {
+        "minuto": "05:54",
+        "segundos": 354,
+        "autor": "@coronelzaratustra",
+        "likes": 0,
+        "texto": "5:54 continue com a sátira da propaganda EU FIZ MERDA, FIZ MERDA. É sensacional"
+      },
+      {
+        "minuto": "05:56",
+        "segundos": 356,
+        "autor": "@Srta.Lataliza",
+        "likes": 2,
+        "texto": "5:56 Senti que o Petri já está cansado de explicar como cuidar das finanças🧐"
+      },
+      {
+        "minuto": "05:56",
+        "segundos": 356,
+        "autor": "@Tvclipz26",
+        "likes": 0,
+        "texto": "5:56\nErrado! \nO certo é: Renan, Renan, Renan… errei !"
+      },
+      {
+        "minuto": "06:20",
+        "segundos": 380,
+        "autor": "@joaofranca7485",
+        "likes": 3,
+        "texto": "6:20 dor física"
+      },
+      {
+        "minuto": "06:58",
+        "segundos": 418,
+        "autor": "@kkyubey",
+        "likes": 6,
+        "texto": "6:58 eu quero chorar pqp"
+      },
+      {
+        "minuto": "07:37",
+        "segundos": 457,
+        "autor": "@kawanaraujo2927",
+        "likes": 0,
+        "texto": "7:37 Em \"o menino do pijama listrado\" o pessoal só fica triste quando o n4z15t4 morre"
+      },
+      {
+        "minuto": "08:35",
+        "segundos": 515,
+        "autor": "@carlospadiglia",
+        "likes": 3,
+        "texto": "8:35 Aguentei demais..."
+      },
+      {
+        "minuto": "08:57",
+        "segundos": 537,
+        "autor": "@Bradockomédio",
+        "likes": 0,
+        "texto": "8:57 the greatest shits of cassius ogro. 😢"
+      },
+      {
+        "minuto": "08:58",
+        "segundos": 538,
+        "autor": "@ElLoboLoko",
+        "likes": 2,
+        "texto": "8:58 todo esse vídeo era pra alcançar esse objetivo, abraçar outro homem e ficar pulando feliz, sem ser julgado."
+      },
+      {
+        "minuto": "09:05",
+        "segundos": 545,
+        "autor": "@primaziajuamendeskaztilhar-u7n",
+        "likes": 0,
+        "texto": "desculpe, desisti em 09:05. vou ficar bebado agora, preciso esquecer do seu madruga de direita😭"
+      },
+      {
+        "minuto": "09:12",
+        "segundos": 552,
+        "autor": "@giovanniluiz4782",
+        "likes": 0,
+        "texto": "Meu recorde foi 9:12 - não consigo ver mais"
+      },
+      {
+        "minuto": "09:17",
+        "segundos": 557,
+        "autor": "@ViralSora-p3u",
+        "likes": 1,
+        "texto": "9:17 isso explica muito a obsessão dele em afirmar que gays são de esquerda. Assim como o Monark tava na obsessão em ver trans em tudo ele tá nessa.\n\nNo dia que essa cara se assumir a vida dele vai melhorar."
+      },
+      {
+        "minuto": "09:20",
+        "segundos": 560,
+        "autor": "@PedroSantana-r5g",
+        "likes": 11,
+        "texto": "9:20 odeio concordar...."
+      },
+      {
+        "minuto": "09:20",
+        "segundos": 560,
+        "autor": "@rafaelrigoni5969",
+        "likes": 0,
+        "texto": "09:20 what ?"
+      },
+      {
+        "minuto": "09:35",
+        "segundos": 575,
+        "autor": "@Woorrth",
+        "likes": 0,
+        "texto": "9:35 - meuamigo, edição do kwai"
+      },
+      {
+        "minuto": "09:43",
+        "segundos": 583,
+        "autor": "@nikoboco1",
+        "likes": 0,
+        "texto": "9:43 lembrando q esse mlk q ta com o Cassius nesse minuto é o Ben Pontes q é amiguinho daquele N4Z1 Vicky Vanilla, direita sendo bem representada ne..."
+      },
+      {
+        "minuto": "09:44",
+        "segundos": 584,
+        "autor": "@saorikido2",
+        "likes": 0,
+        "texto": "9:44 ai que isso"
+      },
+      {
+        "minuto": "10:11",
+        "segundos": 611,
+        "autor": "@pedro_lucas_bernardo",
+        "likes": 7,
+        "texto": "10:11 que nojo"
+      },
+      {
+        "minuto": "10:23",
+        "segundos": 623,
+        "autor": "@rodrigoaguiar9220",
+        "likes": 0,
+        "texto": "E esse sinal ai do 10:23 ... 😮"
+      },
+      {
+        "minuto": "10:25",
+        "segundos": 625,
+        "autor": "@joaofranca7485",
+        "likes": 9,
+        "texto": "10:25 a imitação da Bianca KKKKKK"
+      },
+      {
+        "minuto": "10:28",
+        "segundos": 628,
+        "autor": "@minhocanacabeca",
+        "likes": 0,
+        "texto": "10:28 Isso foi simples, porém engraçado."
+      },
+      {
+        "minuto": "10:34",
+        "segundos": 634,
+        "autor": "@mayconnascimento5897",
+        "likes": 7,
+        "texto": "10:34  isso aqui resume tudo."
+      },
+      {
+        "minuto": "10:37",
+        "segundos": 637,
+        "autor": "@naopostovideos",
+        "likes": 6,
+        "texto": "10:37 aquele finalzinho com coice fora do timing irônico que é pra esculachar ainda mais esse ser lamentável até na edição, lindo de se ver"
+      },
+      {
+        "minuto": "10:39",
+        "segundos": 639,
+        "autor": "@LP.420",
+        "likes": 0,
+        "texto": "10:39 \nEle tá parecendo o kash Patel diretor do fbi lkkk"
+      },
+      {
+        "minuto": "10:42",
+        "segundos": 642,
+        "autor": "@ColonDee.",
+        "likes": 0,
+        "texto": "10:42 kkkkkk pqp"
+      },
+      {
+        "minuto": "10:43",
+        "segundos": 643,
+        "autor": "@1viniciusfonseca",
+        "likes": 1,
+        "texto": "10:43 perdi"
+      },
+      {
+        "minuto": "10:43",
+        "segundos": 643,
+        "autor": "@dufrensmit",
+        "likes": 0,
+        "texto": "10:43 única parte do vídeo que eu esbocei uma sorrisa"
+      },
+      {
+        "minuto": "10:44",
+        "segundos": 644,
+        "autor": "@contraexploracaoimperialista",
+        "likes": 0,
+        "texto": "10:44 ta mais no timing ainda q o do ogro lkkkkkk"
+      },
+      {
+        "minuto": "11:03",
+        "segundos": 663,
+        "autor": "@rafaelrosa724",
+        "likes": 3,
+        "texto": "Por gentileza devolva esses 11:03 que perdi de vida"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.757,
+    "h_char_mediana": 3.93,
+    "abaixo_limiar_sintetico": 48,
+    "reacao_afetiva_sem_conteudo": 18
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgxzPaSshX8Cq5TyZqV4AaABAg",
+        "author": "@akalashoproprio",
+        "author_id": "UC45JzqGLyT89nYJ8bsk3wJQ",
+        "text": "A Bianca ainda não aprendeu como investir? Pqp já é o 25° vídeo e ela pergunta",
+        "likes": 2000,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwAWBlGCKGdtvlQfE54AaABAg",
+        "author": "@carrodereview",
+        "author_id": "UCUBTwlpNFzf9M5-H6R2b2MA",
+        "text": "nunca torci tanto pra um video acabar, forças petry, não deve ter sido fácil",
+        "likes": 944,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzcCxwf_B_AuqzhOEp4AaABAg",
+        "author": "@lliass",
+        "author_id": "UCUoWh8Lk7yjxgnDX0_BM4iQ",
+        "text": "Pensei que a bianca ia esquecer de perguntar como o Petry investe a grana dele",
+        "likes": 720,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgygRID6y4lrfKIbR_t4AaABAg",
+        "author": "@ruffy_kaizen",
+        "author_id": "UCbJ2yiodNFjgzfH-C30_rPQ",
+        "text": "esses foram os 11 minutos mais sérios da minha vida.",
+        "likes": 681,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxuyDcKQHTEhMobxxt4AaABAg",
+        "author": "@jaborsabuft",
+        "author_id": "UCjeM-cXzJcDaSjJTh2QjBZw",
+        "text": "Hoje o AD foi a melhor parte do video.",
+        "likes": 539,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzF0dIR7k6ExAKtUbt4AaABAg",
+        "author": "@BubbleGum_00",
+        "author_id": "UCLtpK-VdFO5ZWDqRheZ38vg",
+        "text": "Atenção: contém dor física",
+        "likes": 527,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw4m4L9yNFFlcYU5UV4AaABAg",
+        "author": "@williansantos5998",
+        "author_id": "UCvIkAxdDRUioFojN22Z30Pw",
+        "text": "O carisma é do painel de login do gov Brasil",
+        "likes": 389,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxzPaSshX8Cq5TyZqV4AaABAg.A_mTZidMJxkA_ma3hor002",
+        "author": "@Alex-d1f5e",
+        "author_id": "UCg-8LQQaSUADLNlXE47YLFQ",
+        "text": "Esquece o investimento, foca na padaria",
+        "likes": 287,
+        "timestamp": 1787616000,
+        "parent_id": "UgxzPaSshX8Cq5TyZqV4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyLJobZR9b8QyzbrIZ4AaABAg",
+        "author": "@Alex-d1f5e",
+        "author_id": "UCg-8LQQaSUADLNlXE47YLFQ",
+        "text": "\"Eu sou cristão, a minha mãe me ensinou a amar o próximo.\"\n– Ben \"amigo do vicky vanilla\" Pontes",
+        "likes": 264,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzWv-cHI00pb-Btyc94AaABAg",
+        "author": "@adriann_0",
+        "author_id": "UCt_OWxmvla4F7KM-AGdRmVA",
+        "text": "Timing do editor é de 7 dias úteis",
+        "likes": 198,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyWInvTg5unozhxCaN4AaABAg",
+        "author": "@brunooliveira4620",
+        "author_id": "UCgvU0FsHvS5MwZHgtrWgS2A",
+        "text": "Porra Petry, você ta de brincadeira de fazer a gente assistir isso... exijo um pedido de desculpas formal, meus olhos sangraram, sinto uma câimbra na alma",
+        "likes": 140,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzyD8DItJf9XRp1Xl54AaABAg",
+        "author": "@XBruno3246",
+        "author_id": "UCHuGuaPAvFF6GqYR2qM5OQg",
+        "text": "Parabéns para a Notorius por deixar o Petry fazer a propaganda do jeito dele\n\nDeixa muito mais marcante",
+        "likes": 111,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugycc0RVIXr4D7yzJjF4AaABAg",
+        "author": "@lucasjv4913",
+        "author_id": "UCFL8cnO81HZ2s4wmKgEoAbA",
+        "text": "Já vi velórios mais animado que esse vídeo,  \"comediante\"",
+        "likes": 111,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxzPaSshX8Cq5TyZqV4AaABAg.A_mTZidMJxkA_mdBhLaJry",
+        "author": "@McFlurry8764",
+        "author_id": "UCO5skIhxMnSmsRmlwguIl0g",
+        "text": "​ @Alex-d1f5e padaria? Mas o nando moura tem mais influencia nos padeiros que o aborteiro Leo cara!",
+        "likes": 66,
+        "timestamp": 1787616000,
+        "parent_id": "UgxzPaSshX8Cq5TyZqV4AaABAg.A_mTZidMJxkA_ma3hor002",
+        "is_reply": true
+      },
+      {
+        "id": "UgxsC6gF70wrGSP42wR4AaABAg",
+        "author": "@gustavolopes8308",
+        "author_id": "UCm3ij1AQd-f0fp0Ak1BnXSg",
+        "text": "Esse conteúdo do Cassios Ogro deveria vir com um selo dizendo: \"Alto em Cringe\"",
+        "likes": 64,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyJ8ebVLTVEqj8BhKV4AaABAg",
+        "author": "@Gabriel-uh4ek",
+        "author_id": "UCfGmQNaSSLHSpf-rh2H_V1w",
+        "text": "Eu não conhecia o Cassius ogro, você destruiu meu dia Petry!",
+        "likes": 60,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzrtaIqKXvNyHu63ql4AaABAg",
+        "author": "@prokizzin",
+        "author_id": "UC57vJcQbKz4c1uRIpw7k3eA",
+        "text": "Hoje eu pensei em vídeo novo do petry falando de cassius ogro e teve. Eu devia ter apostado no tigrinho",
+        "likes": 57,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxzPaSshX8Cq5TyZqV4AaABAg.A_mTZidMJxkA_mZen5fPu-",
+        "author": "@Graslili",
+        "author_id": "UCuUNhX5D9hPU6guJknxNsFw",
+        "text": "TDAH é foda irmão",
+        "likes": 55,
+        "timestamp": 1787616000,
+        "parent_id": "UgxzPaSshX8Cq5TyZqV4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyOzGKmxlj0lpZ9aJR4AaABAg",
+        "author": "@xarope9171",
+        "author_id": "UCAe5hgKCnv11_pgsEO8tHLw",
+        "text": "Eu fiquei com a impressão que o Cassius tentou fazer uma espécie de \"Repórter Doidão\" só que muito ruim, pq ele esqueceu do detalhe que o Repórter Doidão funciona pq é o Defante fazendo, e como o Cassius Ogro tem o carisma de uma porta só piora a situação kkkkkkkkkkkkkk",
+        "likes": 49,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyvtW-j9WRaCcGEX5B4AaABAg",
+        "author": "@cleiton__zZ",
+        "author_id": "UCdGzKVEI0d4dgRBiL25xNUg",
+        "text": "Genial o Timing do cavalo no final kkkkkkkkkk",
+        "likes": 41,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy5F9FgvJUZL0jfxW54AaABAg",
+        "author": "@AlbertoOliveira-d9j",
+        "author_id": "UC1Oefm9kYiiJ5ZWsd40P_wA",
+        "text": "14 segundos e 0 likes. Pode fechar esse quiosque",
+        "likes": 41,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxzPaSshX8Cq5TyZqV4AaABAg.A_mTZidMJxkA_mevauzUtu",
+        "author": "@guilhermevercetti3816",
+        "author_id": "UC8s1-Lb0DKTURMxYofvZRbw",
+        "text": "É que ela fez merda",
+        "likes": 39,
+        "timestamp": 1787616000,
+        "parent_id": "UgxzPaSshX8Cq5TyZqV4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz8cvW8CUAKjwWHyCB4AaABAg",
+        "author": "@SomenteBOB",
+        "author_id": "UC_XVyqWueVwgaUnvsNxvvAA",
+        "text": "Levar o ogro a sério é complicado Arthur kkkkkk tem que deixar ele no campo da imaginação KKKKKKKKK ele imagina ser comediante kkkk",
+        "likes": 37,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxzPaSshX8Cq5TyZqV4AaABAg.A_mTZidMJxkA_mjJCW8IIc",
+        "author": "@mateusperigrino5417",
+        "author_id": "UCeTiavMTxb9FsxYHEni1JOA",
+        "text": "Você não entendeu direito? Ela foi muito clara: \"ARTHUR, ARTHUR, ARTHUR, FIZ MERDA, FIZ MERDA, FIZ MERDA\"... ✋️😔✋️",
+        "likes": 31,
+        "timestamp": 1787616000,
+        "parent_id": "UgxzPaSshX8Cq5TyZqV4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxeqF7g5vC6r1aLiW14AaABAg",
+        "author": "@AwesomeChannelBabeee",
+        "author_id": "UCOIOErxS2y9AjpeEQhXV5Uw",
+        "text": "O nosso grande heroi sem ego e sem timming",
+        "likes": 29,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgzoAwVAiKKVkT32lvd4AaABAg",
+        "author": "@lolla21",
+        "author_id": "UCxq8ap9YkE3T7KcWXJdt3UQ",
+        "text": "1:49 mas... o lollapalooza é a céu aberto... 🫤",
+        "likes": 17,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzfbIs_PoA3FOeBxgp4AaABAg",
+        "author": "@PedroSantana-r5g",
+        "author_id": "UC1aX6F494obONT3Poiu8wBA",
+        "text": "9:20 odeio concordar....",
+        "likes": 11,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxzwLQdJV15D9KGQjh4AaABAg",
+        "author": "@Bradockomédio",
+        "author_id": "UCtvc_dkYJhIt_Z4X5XA6lTw",
+        "text": "2:14 mano isso não tem graça nenhuma,que cara mais chato isso não teria graça em época alguma da humanidade 😢",
+        "likes": 10,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwfQxJ5N3vFXkudBtl4AaABAg",
+        "author": "@joaofranca7485",
+        "author_id": "UCb6pw-ITFmdXovjgPquqjoQ",
+        "text": "10:25 a imitação da Bianca KKKKKK",
+        "likes": 9,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxvTyzD_XARsUO17D94AaABAg",
+        "author": "@mayconnascimento5897",
+        "author_id": "UCRQpTwrFGD5K01vPxMvAx4A",
+        "text": "10:34  isso aqui resume tudo.",
+        "likes": 7,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxy8B328QL2BwlDHWR4AaABAg",
+        "author": "@pedro_lucas_bernardo",
+        "author_id": "UCWcXca-M-WUh7tzB4ykLEvg",
+        "text": "10:11 que nojo",
+        "likes": 7,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgziRi0tVQsGkxGYTwZ4AaABAg",
+        "author": "@sil20415",
+        "author_id": "UCbHiJqQRusUZJPWYyZCmMDw",
+        "text": "2:28 e eu já to enjoada",
+        "likes": 7,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxcNh8E5_eqTkMwOY14AaABAg",
+        "author": "@naopostovideos",
+        "author_id": "UCAfNppVyxiZa5tX1Lolej5A",
+        "text": "10:37 aquele finalzinho com coice fora do timing irônico que é pra esculachar ainda mais esse ser lamentável até na edição, lindo de se ver",
+        "likes": 6,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyafDXV_5tv_DtGW194AaABAg",
+        "author": "@mosquitinho101",
+        "author_id": "UC-k3xEIX61MZQ1LUa3f7pqg",
+        "text": "4:52  Esse cara é o Santineli da direita",
+        "likes": 6,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwJA9jqaHTeKvR4Awx4AaABAg",
+        "author": "@kkyubey",
+        "author_id": "UCh1YuAQGabrf7ndOd3ucm3w",
+        "text": "6:58 eu quero chorar pqp",
+        "likes": 6,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyOVaYuyn--oMIkhnN4AaABAg",
+        "author": "@rafamoska",
+        "author_id": "UCMThiNUmJGUOq2U191OIV1Q",
+        "text": "Petry, comecei a assistir e desistir nos primeiros 3:00 minutos.. me desculpe. Não deu! Vou tentar terminar outra hora.",
+        "likes": 5,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzGM8UkhTwieQ17ODR4AaABAg",
+        "author": "@RS-lh7zu",
+        "author_id": "UCxoLECeGpEzM4NXKZT0rHnw",
+        "text": "Ri mais do stitch em 2:45 do que com qualquer tentativa de piada do Cassius até hoje",
+        "likes": 4,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzbUjlKjvGDOTtBB494AaABAg",
+        "author": "@rafaelrosa724",
+        "author_id": "UCjqjaZYWQkzb5w-3UydQTPA",
+        "text": "Por gentileza devolva esses 11:03 que perdi de vida",
+        "likes": 3,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwzUs6D0vjx6_k28Ex4AaABAg",
+        "author": "@joaofranca7485",
+        "author_id": "UCb6pw-ITFmdXovjgPquqjoQ",
+        "text": "6:20 dor física",
+        "likes": 3,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyWInvTg5unozhxCaN4AaABAg.A_mV5_chNPqA_ptKoaFQk8",
+        "author": "@carlospadiglia",
+        "author_id": "UCPZi1Q36SH3ePSwPlqvja1A",
+        "text": "8:35 Aguentei demais...",
+        "likes": 3,
+        "timestamp": 1787616000,
+        "parent_id": "UgyWInvTg5unozhxCaN4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzVBWdTXHyRHBLAj4J4AaABAg",
+        "author": "@Srta.Lataliza",
+        "author_id": "UCdqzV8UClYYAZAddnT0TTIw",
+        "text": "5:56 Senti que o Petri já está cansado de explicar como cuidar das finanças🧐",
+        "likes": 2,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwBN77CwemGzVm2BaV4AaABAg",
+        "author": "@ElLoboLoko",
+        "author_id": "UClwstTnLx4lApO9oBJuscIA",
+        "text": "8:58 todo esse vídeo era pra alcançar esse objetivo, abraçar outro homem e ficar pulando feliz, sem ser julgado.",
+        "likes": 2,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxKN3UL2J0H-w93-gB4AaABAg",
+        "author": "@carlospadiglia",
+        "author_id": "UCPZi1Q36SH3ePSwPlqvja1A",
+        "text": "5:44  O que?? Arte milenar de comer cool de esquerdista???\nMe ensina 🥰",
+        "likes": 1,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyjYHlnDPxkfisCE5N4AaABAg",
+        "author": "@1viniciusfonseca",
+        "author_id": "UCnDbT_MTgP6NG8-CQYkyzCQ",
+        "text": "10:43 perdi",
+        "likes": 1,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxf-0rgpugSRJAB_Ul4AaABAg",
+        "author": "@ViralSora-p3u",
+        "author_id": "UCXhqpcmJQTF6O09H2itwBnQ",
+        "text": "9:17 isso explica muito a obsessão dele em afirmar que gays são de esquerda. Assim como o Monark tava na obsessão em ver trans em tudo ele tá nessa.\n\nNo dia que essa cara se assumir a vida dele vai melhorar.",
+        "likes": 1,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyurY2LNseeAFcGtnh4AaABAg",
+        "author": "@MaurícioCordeiro-w1t",
+        "author_id": "UCAoy91UexRkH8B7VN_e_yfQ",
+        "text": "Fui até os 5:48. É muito ruim",
+        "likes": 0,
+        "timestamp": 1788480000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxg-DmNrJfQ-Ax2sM54AaABAg",
+        "author": "@goncalocabalheiro1897",
+        "author_id": "UCrjpCJg_Vp8wNIO43q4UztQ",
+        "text": "aguentei ate 2:12. foi mal nao deu p continuar",
+        "likes": 0,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyVB6pG8TWjWmeqkyJ4AaABAg",
+        "author": "@rodrigoaguiar9220",
+        "author_id": "UCf9OnyYVpfvnoBRLhoXtBPw",
+        "text": "E esse sinal ai do 10:23 ... 😮",
+        "likes": 0,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz5l7uKLooHA6gf_ON4AaABAg",
+        "author": "@MarcuusVRCD",
+        "author_id": "UCln0Oqdb_c2aGxQYWLfW7hA",
+        "text": "5:33 Aqui a piada foi porque ele sempre diz que gay tem HIV, ai é sobre usar camisinha e transar com gay e não se infectar. Ele não para de passar vergonha.",
+        "likes": 0,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzV526jAy6_HPbMMSR4AaABAg",
+        "author": "@lamarcos100",
+        "author_id": "UCErnChabl386qptuTQIed_w",
+        "text": "5:45 é uma art milenar… 😂😂",
+        "likes": 0,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "Ugypek7K0QypOZ_LNbJ4AaABAg",
+        "author": "@ENTRANDONAMENTEPODCAST",
+        "author_id": "UC-2cug8fhmGPYJR4foLR6oQ",
+        "text": "O time de repórter da rua não pode ser lento igual o dele, o cara fala como se tivesse com ovos na boca 😂😂",
+        "likes": 0,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy2GJJPxSniPMk-J3t4AaABAg",
+        "author": "@gabrielmoreira6505",
+        "author_id": "UCwwk6lynmDT8Rf9HCyvd9uQ",
+        "text": "cara eu nao gosto desse cara tbm nao mas se vc nao gosta pq vc ta palco e reage ao video dele !gosto do seu canal mas vc como comediante ta no mesmo nivel ! bom era o abner!",
+        "likes": 0,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxj8POgSDzNMn7D-NB4AaABAg",
+        "author": "@NappaMusicPSY",
+        "author_id": "UCfls5zlwGo5eMhsrPFhc8pA",
+        "text": "você que é engraçado Arthur kkkkkkkkkkkkkkkkkkkkkkk playboy chorão",
+        "likes": 0,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzNCWzrAzytUHHGCnN4AaABAg",
+        "author": "@Johnsan--",
+        "author_id": "UCgPAMXN-hhv6D-SepWIDcGg",
+        "text": "Cassius Ogro é o Santinelli da pseudo direita mblista",
+        "likes": 0,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwL6rxwKhRdTPafagF4AaABAg",
+        "author": "@wilsonthiagoEngenheiro",
+        "author_id": "UCNCl4WTM4vC3-fQXjA5ZoiQ",
+        "text": "caralho petry ta amargurado hein, pqp, bom mesmo eh essas merdas de react q vc faz?",
+        "likes": 0,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxkk2QZS-SxPjlEdi94AaABAg",
+        "author": "@luisfeliperochabarbosa2614",
+        "author_id": "UCOQcwyMRONJpKBc5vkSnDoQ",
+        "text": "Peguei depressão.",
+        "likes": 0,
+        "timestamp": 1790121600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwXXfiixlP0MfwIFQV4AaABAg",
+        "author": "@tiagob5961",
+        "author_id": "UC-HLXCaA7mtU647_nvg-z6g",
+        "text": "Arthur como q vc faz pra cuidar das suas finanças",
+        "likes": 0,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw0P40nPNmLGxbF2TR4AaABAg",
+        "author": "@celitogoomes",
+        "author_id": "UCmxxDNNoQDz0z6fk_bTejBw",
+        "text": "ou me chama pro seu podcast pra eu zuar o Kaçius com vc, por favor =]",
+        "likes": 0,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwEMfkUrrKL85Hf9hV4AaABAg",
+        "author": "@vitor756",
+        "author_id": "UCSpM5QGHXEwGvSUN9umdztw",
+        "text": "dor fisica é pouco pqp",
+        "likes": 0,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz8L6vbos3oh_TBOLl4AaABAg",
+        "author": "@jonathan.augusto",
+        "author_id": "UCnR48BIF1WxtzYkDGr7aWvA",
+        "text": "A piada da Marielli foi boa kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+        "likes": 0,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwoBoA-gW11ThwsCBx4AaABAg",
+        "author": "@gilmarguitar",
+        "author_id": "UC6qm-dxzAIdix6_mIcrXfhg",
+        "text": "Só assisti por causa do Cassius.",
+        "likes": 0,
+        "timestamp": 1789948800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxbpPpmcYBG7F-YWdF4AaABAg",
+        "author": "@Zudomon120",
+        "author_id": "UC5CcPIySD4twVL-3vlDCf8A",
+        "text": "A profissão do cara é ser comediante. MDS",
+        "likes": 0,
+        "timestamp": 1789948800,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "Ugw0N_kiLh9RkwbwmtN4AaABAg",
+        "author": "@karolfreitas9200",
+        "author_id": "UCst_zXzxspzckI8tBESy6gg",
+        "text": "Nem sou de direita e já achei total vergonha alheia",
+        "likes": 0,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxCTvFrmM15wl1124B4AaABAg",
+        "author": "@nathantulio9738",
+        "author_id": "UC0cM-NJwXsnGjkT-XuEDrkw",
+        "text": "Eu consegui rir mais do react do Arthur",
+        "likes": 0,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx5yVeqsIps0dIkBDd4AaABAg",
+        "author": "@Cadinkk",
+        "author_id": "UCH8PWEPD9No-218N8ZQDTaA",
+        "text": "4:50 santinelli de direita",
+        "likes": 0,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwQXIa1fRPEzfcS4tl4AaABAg",
+        "author": "@nathancamarada",
+        "author_id": "UCwxQppJS69wEZg-cE7CK0NA",
+        "text": "Mano, não é ruim, é horrível",
+        "likes": 0,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxcofUy9mSkQg2i1vB4AaABAg",
+        "author": "@jacquipaiva",
+        "author_id": "UCSgassUDPtXyOJvyMdCS1MA",
+        "text": "Tem uns caras que só de olhar repara-se ser daqueles que tem apenas 2 neurônios.",
+        "likes": 0,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxzf7-FGlFjLfbl2Lh4AaABAg",
+        "author": "@tangerchef6662",
+        "author_id": "UCGtQEi3NW8In0sW_m2e3BwQ",
+        "text": "Fiquei com pena da Mariana tentando explicar na moral",
+        "likes": 0,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx11v012ylkgx_8WAB4AaABAg",
+        "author": "@mauriciodls",
+        "author_id": "UCzmO7ZMpXfpV_SWhdmq_G3Q",
+        "text": "Petry não sabe que o bem Pontes é na zis ta?",
+        "likes": 0,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyWhBRPqlDMr4Al5-d4AaABAg",
+        "author": "@eureddreads",
+        "author_id": "UC3dXkFDHNrYzZYzE5Jy5JVg",
+        "text": "COMENTÁRIO DA ESPOSA DO PETRY: \"Mano, que triste\"  resumiu todo o video 😂😂😂😂😂😂",
+        "likes": 0,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx1Ih_6emDHRYmpMB94AaABAg",
+        "author": "@marilu7355",
+        "author_id": "UCi64ey2cxcnTAF_PnlpZ4fg",
+        "text": "Não assistam esse video, eu desenvolvi depressão dps de assistir isso",
+        "likes": 0,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzjVF_kHhD6bHgvE9F4AaABAg",
+        "author": "@jaozinpoggers",
+        "author_id": "UCVfz_1TYTmhMysj-RD8JG-Q",
+        "text": "Esse vídeo do cara que está sendo reagido é de 2012?",
+        "likes": 0,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwje1C0wQ3u0_85olp4AaABAg",
+        "author": "@bolasete2165",
+        "author_id": "UCXab6hRhVTOlmuPdw5aXdkA",
+        "text": "Nossa que coisa esquisita...eu não sei definir o que eu senti nesse vídeo, eu já achava duro assistir o programa dele com vários retardados incluindo a Gótica do MBL se metendo a Zé Graça, agora com ele nas ruas pelando saco de direitista e achando que ta sendo super ofensivo eu só consigo sentir pena... não da nem pra ser atingido pelas merdas que ele fala porque além de muito ruim não faz o mínimo sentido é só um cara bobo gritando sozinho no meio da rua... chega a ser desesperador a atenção e o reconhecimento que ele quer e não tem, esse cara é minúsculo...",
+        "likes": 0,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx6EeGs_uaBWBOSq5d4AaABAg",
+        "author": "@ilannalins",
+        "author_id": "UCRROfSlbviYCU4v8xDc3NxA",
+        "text": "quase gorfei",
+        "likes": 0,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgyuZ8xZJYkMgrePa8l4AaABAg",
+        "author": "@marcos-o-paiva",
+        "author_id": "UCcLDehIE1-aF6U6lPUcm-_A",
+        "text": "Pô Petry, mancada. Acho que o cara só não sabe editar video!",
+        "likes": 0,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzpBGQihtJ7xfSipzJ4AaABAg",
+        "author": "@renancosta2874",
+        "author_id": "UCp2uR9VB-BVDCSjHgKJFtzA",
+        "text": "O editor não saber fazer uma edição estilo pânico é tipo um cozinheiro profissional não saber fazer um bife",
+        "likes": 0,
+        "timestamp": 1787616000,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@daniloscataloni1613",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "😭😭😭"
+      },
+      {
+        "autor": "@corteserecortescast6870",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "😥"
+      },
+      {
+        "autor": "@Bluetheshark",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 7,
+        "emoji_puro": true,
+        "texto": "🐀 🐀 🐀 🐀"
+      },
+      {
+        "autor": "@JoaoVictor-to7yc",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 19,
+        "emoji_puro": false,
+        "texto": "KKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@alanbarbosa2636",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 5,
+        "emoji_puro": true,
+        "texto": "😭😭😭😭😭"
+      },
+      {
+        "autor": "@Raul_S_Oliveira",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "😭😭"
+      },
+      {
+        "autor": "@cintura767",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 11,
+        "emoji_puro": false,
+        "texto": "KKKKKKKKKKK"
+      },
+      {
+        "autor": "@matheustavares2877",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 6,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂😂😂"
+      },
+      {
+        "autor": "@wtuti",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "😭😭😭"
+      },
+      {
+        "autor": "@olhost",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 55,
+        "emoji_puro": false,
+        "texto": "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@marcusnery5006",
+        "likes": 0,
+        "h_char": 5.04,
+        "chars": 219,
+        "emoji_puro": false,
+        "texto": "DEFINITIVAMENTE ESSE FOI O PIOR VÍDEO QUE JÁ ASSISTI EM TODA MINHA VIDA! Que vídeo demoníaco! Que homem HORRÍVEL, sem carisma, sem timing, sem NADAAAAAAA! Alguém pede pra esse ser ignóbil simplesmente parar, por favor!!"
+      },
+      {
+        "autor": "@jaydesfuly2973",
+        "likes": 0,
+        "h_char": 4.98,
+        "chars": 152,
+        "emoji_puro": false,
+        "texto": "Engraçado que o maluco tá na paulista oferecendo 200 barão para quem provar um ponto político. E NINGUÉM TOPOU A PARADA! O cara tá lá sozinho véi KKKKKK"
+      },
+      {
+        "autor": "@JorgeOliveira-l7e",
+        "likes": 1,
+        "h_char": 4.89,
+        "chars": 153,
+        "emoji_puro": false,
+        "texto": "O Arthur IMITA 101% o RED BARS PODCAST da gringa. Inclusive usando a esposa como Louro  Josè.  MAS Ninguem Maia pode imitar nada.   Só  ele. Sublimemente"
+      },
+      {
+        "autor": "@yuremendes1",
+        "likes": 1,
+        "h_char": 4.78,
+        "chars": 207,
+        "emoji_puro": false,
+        "texto": "​​ @fernandortachibana5435  daí o Flávio viu, achou legal, e meteu...:\n\n\"Dinheiro privado!\"\n😂😅\n\nAí a mulher do Alexandre não é besta, e vai lançar o mesmo, já que funcionou com os Bolsonaristas e com o MBL 😁"
+      },
+      {
+        "autor": "@mateusperigrino5417",
+        "likes": 31,
+        "h_char": 4.78,
+        "chars": 114,
+        "emoji_puro": false,
+        "texto": "Você não entendeu direito? Ela foi muito clara: \"ARTHUR, ARTHUR, ARTHUR, FIZ MERDA, FIZ MERDA, FIZ MERDA\"... ✋️😔✋️"
+      },
+      {
+        "autor": "@gabrielsamir9797",
+        "likes": 0,
+        "h_char": 4.72,
+        "chars": 230,
+        "emoji_puro": false,
+        "texto": "Esse vídeo do ogro realmente ficou péssimo, COMPLETAMENTE sem timing!! 🤣🤣 Mas o Petry até hoje não ter superado a zoeira que fizeram com ele e a mulher dele, é tão bizarro quanto!! É vídeo sobre o cara quase todo o mês Kkkkkkkkkkk"
+      },
+      {
+        "autor": "@eureddreads",
+        "likes": 0,
+        "h_char": 4.72,
+        "chars": 78,
+        "emoji_puro": false,
+        "texto": "COMENTÁRIO DA ESPOSA DO PETRY: \"Mano, que triste\"  resumiu todo o video 😂😂😂😂😂😂"
+      },
+      {
+        "autor": "@DanielCavalcantii",
+        "likes": 1,
+        "h_char": 4.72,
+        "chars": 196,
+        "emoji_puro": false,
+        "texto": "Sou um senhor idoso e novato aqui no canal. Alguém dá um CONTEXTO (sem meme) do que são os banners ao final do vídeo, em 00:10:54? Alguns eu entendi, como o \"Imagina uma Padaria\", mas e os outros?"
+      },
+      {
+        "autor": "@coronelzaratustra",
+        "likes": 0,
+        "h_char": 4.7,
+        "chars": 79,
+        "emoji_puro": false,
+        "texto": "5:54 continue com a sátira da propaganda EU FIZ MERDA, FIZ MERDA. É sensacional"
+      },
+      {
+        "autor": "@gabrielgaldino6309",
+        "likes": 0,
+        "h_char": 4.65,
+        "chars": 154,
+        "emoji_puro": false,
+        "texto": "Petry leigo demais, os edits longos são pra poder bater 10 min de vídeo. pq ele foi em 2 PROTESTOS INTEIROS  e teve que se esforçar muito pra bater 10 min"
+      }
+    ]
+  }
+}

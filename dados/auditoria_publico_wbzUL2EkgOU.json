@@ -1,0 +1,470 @@
+{
+  "video_id": "wbzUL2EkgOU",
+  "gerado_em": "2026-11-09 03:34:49 BRT",
+  "total_comentarios": 7,
+  "autores_unicos": 7,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 7,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@joaomarinho7392",
+        "comentarios": 1
+      },
+      {
+        "autor": "@sandradesousa6581",
+        "comentarios": 1
+      },
+      {
+        "autor": "@poh365",
+        "comentarios": 1
+      },
+      {
+        "autor": "@Deb.Ri_08",
+        "comentarios": 1
+      },
+      {
+        "autor": "@marciabertero8049",
+        "comentarios": 1
+      },
+      {
+        "autor": "@MeDebata",
+        "comentarios": 1
+      },
+      {
+        "autor": "@dennyoliver069",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 5,
+      "escarnio": 1,
+      "tecnico": 1
+    },
+    "percentual": {
+      "neutro": 71.4,
+      "escarnio": 14.3,
+      "tecnico": 14.3
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 3,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "André Mendonça",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 0,
+    "comentarios_distintos": 0,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": []
+  },
+  "entropia": {
+    "h_char_media": 4.197,
+    "h_char_mediana": 4.18,
+    "abaixo_limiar_sintetico": 0,
+    "reacao_afetiva_sem_conteudo": 0
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgxpJS4bQeFLnTlZpAZ4AaABAg",
+        "parent": "root",
+        "text": "\"Se preparem que estão convencendo moças a inventarem denúncias contra nós\" pode ser estranho isso",
+        "like_count": 3,
+        "author_id": "UCqejil_1WBh_OERNUXckzSQ",
+        "author": "@joaomarinho7392",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mTnsTbR9mgz0alLmk_C32zD1keW9MRcpeIIHDkWYFDQLM=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@joaomarinho7392",
+        "is_favorited": false,
+        "_time_text": "4 hours ago",
+        "timestamp": 1789801200,
+        "is_pinned": false
+      },
+      {
+        "id": "UgyUPOm1Q0goaeT1j8R4AaABAg",
+        "parent": "root",
+        "text": "Eu não te entendo! Por que você é a favor do Mendonça? Se ele está encobrindo o Flávio Bolsonaro.",
+        "like_count": 2,
+        "author_id": "UC6ZE7DqPBfIOdrBkj_YNRZA",
+        "author": "@sandradesousa6581",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nhAYmYY_vVx8uf6ejQiC9_w-Qi0Z-ra1scVVcvZWJ3ng=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@sandradesousa6581",
+        "is_favorited": false,
+        "_time_text": "9 hours ago",
+        "timestamp": 1789783200,
+        "is_pinned": false
+      },
+      {
+        "id": "UgyUPOm1Q0goaeT1j8R4AaABAg.AavJsfMZRQSAavYjF5n1cU",
+        "parent": "UgyUPOm1Q0goaeT1j8R4AaABAg",
+        "text": "Não entendi por que tá encobrindo o Flávio ? Como Asim encobrindo ?",
+        "like_count": 1,
+        "author_id": "UC5sUXP9k4SAi79-qMSCnodg",
+        "author": "@poh365",
+        "author_thumbnail": "https://yt3.ggpht.com/I0gfuV0MVQDjzUEfHYNZw2EwOURJuKRhcfFzTlpPwAWsUgw4TJKFp3OghwotHZJYPz61SKovOw=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@poh365",
+        "is_favorited": false,
+        "_time_text": "7 hours ago",
+        "timestamp": 1789790400,
+        "is_pinned": false
+      },
+      {
+        "id": "UgyUPOm1Q0goaeT1j8R4AaABAg.AavJsfMZRQSAavpl35m0hR",
+        "parent": "UgyUPOm1Q0goaeT1j8R4AaABAg",
+        "text": "O Mendonça disse que abrir o sigilo do flavio rachada atrapalharia as investigações. É suspeito mas compreensível, é um grande ponto. Mas tirando isso, ele tem agido com certa justiça sobre os escândalos do banco master.\nVamos aguardar que a hora do Flávio chegará logo logo, e espero que o Mendonça não quebre o resquício de confiança que temos nele",
+        "like_count": 1,
+        "author_id": "UCZxBzNnA3Vs7-ynzuHG7hmw",
+        "author": "@Deb.Ri_08",
+        "author_thumbnail": "https://yt3.ggpht.com/HtyCnhBo1T91Xou0abdi3vlKxx7QojIUeDNabngFtvssOhMvxfbLC3hoxWC7k4qtK4IoarJhrIg=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@Deb.Ri_08",
+        "is_favorited": false,
+        "_time_text": "4 hours ago",
+        "timestamp": 1789801200,
+        "is_pinned": false
+      },
+      {
+        "id": "UgyCfSrDXq-FO-e3QPB4AaABAg",
+        "parent": "root",
+        "text": "Voce tem que visitar o Ceará. Pará. Amapa, Minas Gerais",
+        "like_count": 7,
+        "author_id": "UCi722rhmkez7qg8nTnGYfpg",
+        "author": "@marciabertero8049",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_kuzSHJjoxaaeB21X7CnSTTuCYe1fYGb4IiLG8R9buoOIc=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@marciabertero8049",
+        "is_favorited": false,
+        "_time_text": "14 hours ago",
+        "timestamp": 1789765200,
+        "is_pinned": false
+      },
+      {
+        "id": "UgyCfSrDXq-FO-e3QPB4AaABAg.AaunIeGqRFvAauwHqnRfit",
+        "parent": "UgyCfSrDXq-FO-e3QPB4AaABAg",
+        "text": "Ele já foi a todos esses estados. Agora tem que focar nos grandes colégios eleitorais. SP, RJ, MG, BA, região Sul",
+        "like_count": 2,
+        "author_id": "UCfQcMdf6Ic8U8kFRdHE0XXw",
+        "author": "@MeDebata",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nWBkhs3XZcENi1MSPCdcXzpUjnMm2sZJbVobSifX-nvmmNb8bXfpOmj_RTnLGbL03qbA=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@MeDebata",
+        "is_favorited": false,
+        "_time_text": "12 hours ago",
+        "timestamp": 1789772400,
+        "is_pinned": false
+      },
+      {
+        "id": "UgyCfSrDXq-FO-e3QPB4AaABAg.AaunIeGqRFvAaw4bH9PHtk",
+        "parent": "UgyCfSrDXq-FO-e3QPB4AaABAg",
+        "text": "mds, em que mundo você vive cara, ele já foi em todos esses aí",
+        "like_count": 0,
+        "author_id": "UCwFt0rhCmnYoAyDdf2eEhhA",
+        "author": "@dennyoliver069",
+        "author_thumbnail": "https://yt3.ggpht.com/khYl1kIrNe3JIAHsV0KY0E2f4tWqwxxxQTmxgI3vCjO2qFCO6JFHciSBlddKZq9pJ2QzSSk7=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@dennyoliver069",
+        "is_favorited": false,
+        "_time_text": "2 hours ago",
+        "timestamp": 1789808400,
+        "is_pinned": false
+      }
+    ],
+    "com_timestamp": [],
+    "sem_likes": [
+      {
+        "id": "UgxpJS4bQeFLnTlZpAZ4AaABAg",
+        "parent": "root",
+        "text": "\"Se preparem que estão convencendo moças a inventarem denúncias contra nós\" pode ser estranho isso",
+        "like_count": 3,
+        "author_id": "UCqejil_1WBh_OERNUXckzSQ",
+        "author": "@joaomarinho7392",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mTnsTbR9mgz0alLmk_C32zD1keW9MRcpeIIHDkWYFDQLM=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@joaomarinho7392",
+        "is_favorited": false,
+        "_time_text": "4 hours ago",
+        "timestamp": 1789801200,
+        "is_pinned": false
+      },
+      {
+        "id": "UgyUPOm1Q0goaeT1j8R4AaABAg",
+        "parent": "root",
+        "text": "Eu não te entendo! Por que você é a favor do Mendonça? Se ele está encobrindo o Flávio Bolsonaro.",
+        "like_count": 2,
+        "author_id": "UC6ZE7DqPBfIOdrBkj_YNRZA",
+        "author": "@sandradesousa6581",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nhAYmYY_vVx8uf6ejQiC9_w-Qi0Z-ra1scVVcvZWJ3ng=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@sandradesousa6581",
+        "is_favorited": false,
+        "_time_text": "9 hours ago",
+        "timestamp": 1789783200,
+        "is_pinned": false
+      },
+      {
+        "id": "UgyUPOm1Q0goaeT1j8R4AaABAg.AavJsfMZRQSAavYjF5n1cU",
+        "parent": "UgyUPOm1Q0goaeT1j8R4AaABAg",
+        "text": "Não entendi por que tá encobrindo o Flávio ? Como Asim encobrindo ?",
+        "like_count": 1,
+        "author_id": "UC5sUXP9k4SAi79-qMSCnodg",
+        "author": "@poh365",
+        "author_thumbnail": "https://yt3.ggpht.com/I0gfuV0MVQDjzUEfHYNZw2EwOURJuKRhcfFzTlpPwAWsUgw4TJKFp3OghwotHZJYPz61SKovOw=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@poh365",
+        "is_favorited": false,
+        "_time_text": "7 hours ago",
+        "timestamp": 1789790400,
+        "is_pinned": false
+      },
+      {
+        "id": "UgyUPOm1Q0goaeT1j8R4AaABAg.AavJsfMZRQSAavpl35m0hR",
+        "parent": "UgyUPOm1Q0goaeT1j8R4AaABAg",
+        "text": "O Mendonça disse que abrir o sigilo do flavio rachada atrapalharia as investigações. É suspeito mas compreensível, é um grande ponto. Mas tirando isso, ele tem agido com certa justiça sobre os escândalos do banco master.\nVamos aguardar que a hora do Flávio chegará logo logo, e espero que o Mendonça não quebre o resquício de confiança que temos nele",
+        "like_count": 1,
+        "author_id": "UCZxBzNnA3Vs7-ynzuHG7hmw",
+        "author": "@Deb.Ri_08",
+        "author_thumbnail": "https://yt3.ggpht.com/HtyCnhBo1T91Xou0abdi3vlKxx7QojIUeDNabngFtvssOhMvxfbLC3hoxWC7k4qtK4IoarJhrIg=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@Deb.Ri_08",
+        "is_favorited": false,
+        "_time_text": "4 hours ago",
+        "timestamp": 1789801200,
+        "is_pinned": false
+      },
+      {
+        "id": "UgyCfSrDXq-FO-e3QPB4AaABAg",
+        "parent": "root",
+        "text": "Voce tem que visitar o Ceará. Pará. Amapa, Minas Gerais",
+        "like_count": 7,
+        "author_id": "UCi722rhmkez7qg8nTnGYfpg",
+        "author": "@marciabertero8049",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_kuzSHJjoxaaeB21X7CnSTTuCYe1fYGb4IiLG8R9buoOIc=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@marciabertero8049",
+        "is_favorited": false,
+        "_time_text": "14 hours ago",
+        "timestamp": 1789765200,
+        "is_pinned": false
+      },
+      {
+        "id": "UgyCfSrDXq-FO-e3QPB4AaABAg.AaunIeGqRFvAauwHqnRfit",
+        "parent": "UgyCfSrDXq-FO-e3QPB4AaABAg",
+        "text": "Ele já foi a todos esses estados. Agora tem que focar nos grandes colégios eleitorais. SP, RJ, MG, BA, região Sul",
+        "like_count": 2,
+        "author_id": "UCfQcMdf6Ic8U8kFRdHE0XXw",
+        "author": "@MeDebata",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nWBkhs3XZcENi1MSPCdcXzpUjnMm2sZJbVobSifX-nvmmNb8bXfpOmj_RTnLGbL03qbA=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@MeDebata",
+        "is_favorited": false,
+        "_time_text": "12 hours ago",
+        "timestamp": 1789772400,
+        "is_pinned": false
+      },
+      {
+        "id": "UgyCfSrDXq-FO-e3QPB4AaABAg.AaunIeGqRFvAaw4bH9PHtk",
+        "parent": "UgyCfSrDXq-FO-e3QPB4AaABAg",
+        "text": "mds, em que mundo você vive cara, ele já foi em todos esses aí",
+        "like_count": 0,
+        "author_id": "UCwFt0rhCmnYoAyDdf2eEhhA",
+        "author": "@dennyoliver069",
+        "author_thumbnail": "https://yt3.ggpht.com/khYl1kIrNe3JIAHsV0KY0E2f4tWqwxxxQTmxgI3vCjO2qFCO6JFHciSBlddKZq9pJ2QzSSk7=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@dennyoliver069",
+        "is_favorited": false,
+        "_time_text": "2 hours ago",
+        "timestamp": 1789808400,
+        "is_pinned": false
+      }
+    ],
+    "faixa_media": [],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@joaomarinho7392",
+        "likes": 0,
+        "h_char": 3.97,
+        "chars": 98,
+        "emoji_puro": false,
+        "texto": "\"Se preparem que estão convencendo moças a inventarem denúncias contra nós\" pode ser estranho isso"
+      },
+      {
+        "autor": "@dennyoliver069",
+        "likes": 0,
+        "h_char": 4.03,
+        "chars": 62,
+        "emoji_puro": false,
+        "texto": "mds, em que mundo você vive cara, ele já foi em todos esses aí"
+      },
+      {
+        "autor": "@poh365",
+        "likes": 0,
+        "h_char": 4.08,
+        "chars": 67,
+        "emoji_puro": false,
+        "texto": "Não entendi por que tá encobrindo o Flávio ? Como Asim encobrindo ?"
+      },
+      {
+        "autor": "@marciabertero8049",
+        "likes": 0,
+        "h_char": 4.18,
+        "chars": 55,
+        "emoji_puro": false,
+        "texto": "Voce tem que visitar o Ceará. Pará. Amapa, Minas Gerais"
+      },
+      {
+        "autor": "@sandradesousa6581",
+        "likes": 0,
+        "h_char": 4.29,
+        "chars": 97,
+        "emoji_puro": false,
+        "texto": "Eu não te entendo! Por que você é a favor do Mendonça? Se ele está encobrindo o Flávio Bolsonaro."
+      },
+      {
+        "autor": "@Deb.Ri_08",
+        "likes": 0,
+        "h_char": 4.38,
+        "chars": 350,
+        "emoji_puro": false,
+        "texto": "O Mendonça disse que abrir o sigilo do flavio rachada atrapalharia as investigações. É suspeito mas compreensível, é um grande ponto. Mas tirando isso, ele tem agido com certa justiça sobre os escândalos do banco master.\nVamos aguardar que a hora do Flávio chegará logo logo, e espero que o Mendonça não quebre o resquício de confiança que temos nele"
+      },
+      {
+        "autor": "@MeDebata",
+        "likes": 0,
+        "h_char": 4.45,
+        "chars": 113,
+        "emoji_puro": false,
+        "texto": "Ele já foi a todos esses estados. Agora tem que focar nos grandes colégios eleitorais. SP, RJ, MG, BA, região Sul"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@MeDebata",
+        "likes": 0,
+        "h_char": 4.45,
+        "chars": 113,
+        "emoji_puro": false,
+        "texto": "Ele já foi a todos esses estados. Agora tem que focar nos grandes colégios eleitorais. SP, RJ, MG, BA, região Sul"
+      },
+      {
+        "autor": "@Deb.Ri_08",
+        "likes": 0,
+        "h_char": 4.38,
+        "chars": 350,
+        "emoji_puro": false,
+        "texto": "O Mendonça disse que abrir o sigilo do flavio rachada atrapalharia as investigações. É suspeito mas compreensível, é um grande ponto. Mas tirando isso, ele tem agido com certa justiça sobre os escândalos do banco master.\nVamos aguardar que a hora do Flávio chegará logo logo, e espero que o Mendonça não quebre o resquício de confiança que temos nele"
+      },
+      {
+        "autor": "@sandradesousa6581",
+        "likes": 0,
+        "h_char": 4.29,
+        "chars": 97,
+        "emoji_puro": false,
+        "texto": "Eu não te entendo! Por que você é a favor do Mendonça? Se ele está encobrindo o Flávio Bolsonaro."
+      },
+      {
+        "autor": "@marciabertero8049",
+        "likes": 0,
+        "h_char": 4.18,
+        "chars": 55,
+        "emoji_puro": false,
+        "texto": "Voce tem que visitar o Ceará. Pará. Amapa, Minas Gerais"
+      },
+      {
+        "autor": "@poh365",
+        "likes": 0,
+        "h_char": 4.08,
+        "chars": 67,
+        "emoji_puro": false,
+        "texto": "Não entendi por que tá encobrindo o Flávio ? Como Asim encobrindo ?"
+      },
+      {
+        "autor": "@dennyoliver069",
+        "likes": 0,
+        "h_char": 4.03,
+        "chars": 62,
+        "emoji_puro": false,
+        "texto": "mds, em que mundo você vive cara, ele já foi em todos esses aí"
+      },
+      {
+        "autor": "@joaomarinho7392",
+        "likes": 0,
+        "h_char": 3.97,
+        "chars": 98,
+        "emoji_puro": false,
+        "texto": "\"Se preparem que estão convencendo moças a inventarem denúncias contra nós\" pode ser estranho isso"
+      }
+    ]
+  }
+}

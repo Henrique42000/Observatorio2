@@ -1,0 +1,448 @@
+{
+  "video_id": "NycV7du3p5Y",
+  "gerado_em": "2026-12-09 01:19:33 BRT",
+  "total_comentarios": 10,
+  "autores_unicos": 5,
+  "duracao_video_seg": 5907,
+  "curtidas": {
+    "coletado": true,
+    "total_likes": 8,
+    "media": 0.8,
+    "mediana": 0,
+    "maximo": 4,
+    "gini": 0.725,
+    "pct_zero_likes": 60,
+    "concentracao_top5_pct": 100,
+    "concentracao_top10_pct": 100,
+    "concentracao_top10pct_pct": 50
+  },
+  "threads": {
+    "comentarios_raiz": 3,
+    "respostas": 7,
+    "taxa_resposta_pct": 70,
+    "raizes_com_resposta": 2,
+    "max_respostas_em_uma_raiz": 6,
+    "top_raizes": [
+      {
+        "raiz_id": "UgyZaewwoDGYT2VXhy94AaABAg",
+        "autor_raiz": "@ciceroroldao2439",
+        "respostas": 6,
+        "texto_raiz": "1:24:00 Biologicamente homem tbm é um fato, cromossomos nao mudam de XX pra XY e vice versa so pq se identifica como homem ou mulher."
+      },
+      {
+        "raiz_id": "UgyCTlc6bHsYoiiHA9d4AaABAg",
+        "autor_raiz": "@sandrovieira-fante",
+        "respostas": 1,
+        "texto_raiz": "Considero o caso uma lesão corporal grave. Atingir alguém na cabeça com um objeto rígido envolve um risco altíssimo, já que se trata de uma área extremamente sensível e complexa do corpo, sujeita a complicações sérias como sangramento interno ou fissuras crani"
+      }
+    ]
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 7,
+      "escarnio": 0,
+      "tecnico": 3,
+      "elogio": 0
+    },
+    "percentual": {
+      "neutro": 70,
+      "escarnio": 0,
+      "tecnico": 30,
+      "elogio": 0
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Polícia / Justiça / Lei",
+      "mencoes": 3,
+      "likes_acumulados": 6
+    },
+    {
+      "ator": "Malévola Alves",
+      "mencoes": 2,
+      "likes_acumulados": 3
+    },
+    {
+      "ator": "Transfobia / Pauta Trans",
+      "mencoes": 2,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "Engenheiro Léo",
+      "mencoes": 1,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "Megafone / Agressão Física",
+      "mencoes": 1,
+      "likes_acumulados": 2
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 1,
+    "comentarios_distintos": 1,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "01:24:00",
+        "segundos": 5040,
+        "autor": "@ciceroroldao2439",
+        "likes": 0,
+        "texto": "1:24:00 Biologicamente homem tbm é um fato, cromossomos nao mudam de XX pra XY e vice versa so pq se identifica como homem ou mulher."
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 4.28,
+    "h_char_mediana": 4.3,
+    "abaixo_limiar_sintetico": 0,
+    "reacao_afetiva_sem_conteudo": 0
+  },
+  "brigading": {
+    "aplicavel": true,
+    "fonte": "live_chat_replay",
+    "resolucao_mediana_seg": 1,
+    "minutos_distintos": 38,
+    "media_por_minuto": 1.42,
+    "picos_z_maior_3": []
+  },
+  "reviravoltas_ironicas": [],
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgyCTlc6bHsYoiiHA9d4AaABAg",
+        "author": "@sandrovieira-fante",
+        "author_id": "UCvfn534zCmWaxtPUQIBe8lw",
+        "text": "Considero o caso uma lesão corporal grave. Atingir alguém na cabeça com um objeto rígido envolve um risco altíssimo, já que se trata de uma área extremamente sensível e complexa do corpo, sujeita a complicações sérias como sangramento interno ou fissuras cranianas.",
+        "likes": 4,
+        "timestamp": 1795277576,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas (editado)"
+      },
+      {
+        "id": "Ugyi-mVmnEtYS1ga3OV4AaABAg",
+        "author": "@JoaoPauloB",
+        "author_id": "UC9x1hW-yqm_v2eGYiPnqymA",
+        "text": "A MEU VER, os dois extrapolararam e cometeram crimes. \n\nEngenheiro Leo cometeu sim transfobia, ao não reconhecer a identidade de gênero da Malévola, e a mesma pela lesão corporal. Um erro não justifica o outro. \nE antes que alguém venha falar que ela é homem, ou nasceu biologicamente um homem, é preciso exergar muito além da biologia. É olhar para a sociedade e a forma como o Judiciário enxerga isso. Abro aspas ao voto do Fachin sobre o tema na ADO 26: \n\n\"a homofobia não opera de forma isolada . Ao contrário, atua de forma paralela para reforçar ainda mais o processo de exclusão social que afeta outros grupos de indivíduos. Esse sistema de opressão pode ser um meio de propagação do sexismo na medida em que é também uma forma de delimitação dos lugares sociais de homens e das mulheres. Ao utilizar a homofobia como forma de controle dos limites da heterossexualidade, o sistema patriarcal enforca papeis sexuais atribuídos a homens e mulheres.\n(...)\nA omissão legislativa em tipificar a discriminação por orientação sexual ou identidade de gênero ofende um sentido mínimo de justiça ao sinalizar que o sofrimento e a violência dirigida a pessoa gay, lésbica, bissexual, transgênera ou intersexo é tolerada, como se uma pessoa não fosse digna de viver em igualdade. A Constituição não autoriza tolerar o sofrimento que a discriminação impõe.\nAnteriormente, este Tribunal já havia assentado que “o direito à igualdade sem discriminações abrange a identidade ou expressão de gênero” e que “a identidade de gênero é manifestação da própria personalidade da pessoa humana e, como tal, cabe ao Estado apenas o papel de reconhecê-la, nunca de constituí-la\"\n(...)\n... entendo que a interpretação hermenêutica que restringe sua aplicação aos casos de racismo e mantém desamparadas de proteção as ofensas racistas perpetradas contra indivíduos da comunidade LGBTQIA+, contraria não apenas o acórdão embargado, mas toda a sistemática constitucional.\"\n\nSó para encerrar, uma pergunta sincera: se uma pessoa não se enxerga no gênero ao qual nasceu, e a sociedade quer colocá-la no gênero biológico, aos olhos do direito da personalidade (que são personalíssimo, ligados a própria pessoa, não sendo exercido por outras pessoas), essa pessoa deixa de existir?",
+        "likes": 2,
+        "timestamp": 1795277576,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyZaewwoDGYT2VXhy94AaABAg.Adbv1x39mHuAdfO16d3WJx",
+        "author": "@claytinhojuniorr",
+        "author_id": "UCjb9UaTDyx_-vOygSF__nbg",
+        "text": "No caso da Malévola, ela retirou os testículos, toma hormônios que induz a hipófise produzir mais hormônios femininos, que faz com que os músculos dela, e a estrutura corporal bem parecidas com as mulheres cis. E já que é um professor de biologia convicto, sabia que existem pessoas que nascem hermafroditas? Que homens e mulheres produzem os dois hormônios femininos e masculinos, e o que garante as características físicas que diferencia os gêneros são os ovários e os testículos durante a puberdade? Roberta Close por ex, uma transexual famosa dos anos 90, nasceu homem mas era hermafrodita e seu corpo se desenvolveu como corpo feminino como um todo? Até 9 desenvolvimento das mamas? A biologia é muito mais do que sua gente acredita amor!",
+        "likes": 1,
+        "timestamp": 1795709576,
+        "parent_id": "UgyZaewwoDGYT2VXhy94AaABAg",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgyZaewwoDGYT2VXhy94AaABAg.Adbv1x39mHuAdgclsF9-Pw",
+        "author": "@claytinhojuniorr",
+        "author_id": "UCjb9UaTDyx_-vOygSF__nbg",
+        "text": "​ @foca6782  Exatamente, mesmo maioria da população sendo XX ou XY, homens e mulheres precisam de hormônios femininos e masculinos para sobreviver, a glândula hipófise faz esse papel, o que determina caracteres sexuais são os ovários e os testículos, mas mesmo isso não é uma regra. Eu sou XY, mas não tenho pomo de Adão, voz é fina porque a musculatura da garganta não desenvolveu ao ponto de voz grave, mas para esse povo da \"biologia\", o que importa é o que convém.",
+        "likes": 1,
+        "timestamp": 1795709576,
+        "parent_id": "UgyZaewwoDGYT2VXhy94AaABAg",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgyZaewwoDGYT2VXhy94AaABAg",
+        "author": "@ciceroroldao2439",
+        "author_id": "UCziLM4sh8i5OZIE6sLSx7PA",
+        "text": "1:24:00 Biologicamente homem tbm é um fato, cromossomos nao mudam de XX pra XY e vice versa so pq se identifica como homem ou mulher.",
+        "likes": 0,
+        "timestamp": 1795277576,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyCTlc6bHsYoiiHA9d4AaABAg.Adaoa4YuEdKAdeJL23tL1y",
+        "author": "@foca6782",
+        "author_id": "UC7p_hD1peQI7ZH0cfA2YHCw",
+        "text": "Só que não é bem assim. Veja o caso da mulher espancada com um taco de baseball, levou diversas pancadas no rosto, ficou desfigurada e foi classificado como lesão corporal LEVE",
+        "likes": 0,
+        "timestamp": 1795623176,
+        "parent_id": "UgyCTlc6bHsYoiiHA9d4AaABAg",
+        "tempo_relativo": "há 13 dias"
+      },
+      {
+        "id": "UgyZaewwoDGYT2VXhy94AaABAg.Adbv1x39mHuAdg8s8dCDQN",
+        "author": "@ciceroroldao2439",
+        "author_id": "UCziLM4sh8i5OZIE6sLSx7PA",
+        "text": " @claytinhojuniorr  tomar hormonios retirar testiculos pode alterar o nivel de testosterona e hormonios no corpo, nao muda os cromossomos, e cerca de 1% da populaçao mundial nasce com traços de intersexo, a exceção nao é a regra.",
+        "likes": 0,
+        "timestamp": 1795709576,
+        "parent_id": "UgyZaewwoDGYT2VXhy94AaABAg",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgyZaewwoDGYT2VXhy94AaABAg.Adbv1x39mHuAdg9OcqTgFG",
+        "author": "@ciceroroldao2439",
+        "author_id": "UCziLM4sh8i5OZIE6sLSx7PA",
+        "text": " @foca6782  tu é a representaçao pura do exemplo do video, \"tudo é transfobia\", a afirmativa foi apenas que biologicamente homem tbm é um fato, e nao uma invalidade de como a pessoa se identifica, XXY é uma condiçao que afeta de 0,05~0,1% da populaçao mundial, a exceção nao é a regra.",
+        "likes": 0,
+        "timestamp": 1795709576,
+        "parent_id": "UgyZaewwoDGYT2VXhy94AaABAg",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgyZaewwoDGYT2VXhy94AaABAg.Adbv1x39mHuAdgd1wmoVgt",
+        "author": "@foca6782",
+        "author_id": "UC7p_hD1peQI7ZH0cfA2YHCw",
+        "text": "​ @ciceroroldao2439  que obsessão  por cariotipagem, chega a ser engraçado. Vc já chegou a ver os exames dela por acaso? Você simplesmente ignorou sobre os estudos de mulheres que geram XY.... Eu gostaria de entender esse fanatismo pseudo científico por cromossomos como se isso definisse HOMEM e MULHER que só é um papel social que diverge em muitaaas culturas. A menos que vc seja biologicamente capaz de reconhecer alterações cromossômicas em qualquer pessoa esse não deveria ser seu critério pra definir homem e mulher",
+        "likes": 0,
+        "timestamp": 1795709576,
+        "parent_id": "UgyZaewwoDGYT2VXhy94AaABAg",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgyZaewwoDGYT2VXhy94AaABAg.Adbv1x39mHuAdgzdZ1P_BV",
+        "author": "@ciceroroldao2439",
+        "author_id": "UCziLM4sh8i5OZIE6sLSx7PA",
+        "text": " @foca6782  eu nao tentei invalidar nada e eu tbm to pouco me lixando pro genero de qualquer um, mas do ponto de vista da biologia é homem, tem genes masculinos, pode ser identificado como homem por testes laboratoriais, e é so isso, a fala nao esta errada por tu concordar ou nao, pra nao ser considerado \"biologicamente homem\" nenhum teste poderia identificar, se quer ser homem mulher papagaio ou o que for eu nao to nem ae e nao muda nada na minha vida, eu so falei que \"é um fato que é biologicamente homem\" pq se for submetido a analises a biologia vai detectar isso, e vcs ficam tao ofendidos assim por ter nascido homem ou mulher? eu nao dou a minima pra como se identificam",
+        "likes": 0,
+        "timestamp": 1795709576,
+        "parent_id": "UgyZaewwoDGYT2VXhy94AaABAg",
+        "tempo_relativo": "há 12 dias"
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgyZaewwoDGYT2VXhy94AaABAg",
+        "author": "@ciceroroldao2439",
+        "author_id": "UCziLM4sh8i5OZIE6sLSx7PA",
+        "text": "1:24:00 Biologicamente homem tbm é um fato, cromossomos nao mudam de XX pra XY e vice versa so pq se identifica como homem ou mulher.",
+        "likes": 0,
+        "timestamp": 1795277576,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgyZaewwoDGYT2VXhy94AaABAg",
+        "author": "@ciceroroldao2439",
+        "author_id": "UCziLM4sh8i5OZIE6sLSx7PA",
+        "text": "1:24:00 Biologicamente homem tbm é um fato, cromossomos nao mudam de XX pra XY e vice versa so pq se identifica como homem ou mulher.",
+        "likes": 0,
+        "timestamp": 1795277576,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyCTlc6bHsYoiiHA9d4AaABAg.Adaoa4YuEdKAdeJL23tL1y",
+        "author": "@foca6782",
+        "author_id": "UC7p_hD1peQI7ZH0cfA2YHCw",
+        "text": "Só que não é bem assim. Veja o caso da mulher espancada com um taco de baseball, levou diversas pancadas no rosto, ficou desfigurada e foi classificado como lesão corporal LEVE",
+        "likes": 0,
+        "timestamp": 1795623176,
+        "parent_id": "UgyCTlc6bHsYoiiHA9d4AaABAg",
+        "tempo_relativo": "há 13 dias"
+      },
+      {
+        "id": "UgyZaewwoDGYT2VXhy94AaABAg.Adbv1x39mHuAdg8s8dCDQN",
+        "author": "@ciceroroldao2439",
+        "author_id": "UCziLM4sh8i5OZIE6sLSx7PA",
+        "text": " @claytinhojuniorr  tomar hormonios retirar testiculos pode alterar o nivel de testosterona e hormonios no corpo, nao muda os cromossomos, e cerca de 1% da populaçao mundial nasce com traços de intersexo, a exceção nao é a regra.",
+        "likes": 0,
+        "timestamp": 1795709576,
+        "parent_id": "UgyZaewwoDGYT2VXhy94AaABAg",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgyZaewwoDGYT2VXhy94AaABAg.Adbv1x39mHuAdg9OcqTgFG",
+        "author": "@ciceroroldao2439",
+        "author_id": "UCziLM4sh8i5OZIE6sLSx7PA",
+        "text": " @foca6782  tu é a representaçao pura do exemplo do video, \"tudo é transfobia\", a afirmativa foi apenas que biologicamente homem tbm é um fato, e nao uma invalidade de como a pessoa se identifica, XXY é uma condiçao que afeta de 0,05~0,1% da populaçao mundial, a exceção nao é a regra.",
+        "likes": 0,
+        "timestamp": 1795709576,
+        "parent_id": "UgyZaewwoDGYT2VXhy94AaABAg",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgyZaewwoDGYT2VXhy94AaABAg.Adbv1x39mHuAdgd1wmoVgt",
+        "author": "@foca6782",
+        "author_id": "UC7p_hD1peQI7ZH0cfA2YHCw",
+        "text": "​ @ciceroroldao2439  que obsessão  por cariotipagem, chega a ser engraçado. Vc já chegou a ver os exames dela por acaso? Você simplesmente ignorou sobre os estudos de mulheres que geram XY.... Eu gostaria de entender esse fanatismo pseudo científico por cromossomos como se isso definisse HOMEM e MULHER que só é um papel social que diverge em muitaaas culturas. A menos que vc seja biologicamente capaz de reconhecer alterações cromossômicas em qualquer pessoa esse não deveria ser seu critério pra definir homem e mulher",
+        "likes": 0,
+        "timestamp": 1795709576,
+        "parent_id": "UgyZaewwoDGYT2VXhy94AaABAg",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgyZaewwoDGYT2VXhy94AaABAg.Adbv1x39mHuAdgzdZ1P_BV",
+        "author": "@ciceroroldao2439",
+        "author_id": "UCziLM4sh8i5OZIE6sLSx7PA",
+        "text": " @foca6782  eu nao tentei invalidar nada e eu tbm to pouco me lixando pro genero de qualquer um, mas do ponto de vista da biologia é homem, tem genes masculinos, pode ser identificado como homem por testes laboratoriais, e é so isso, a fala nao esta errada por tu concordar ou nao, pra nao ser considerado \"biologicamente homem\" nenhum teste poderia identificar, se quer ser homem mulher papagaio ou o que for eu nao to nem ae e nao muda nada na minha vida, eu so falei que \"é um fato que é biologicamente homem\" pq se for submetido a analises a biologia vai detectar isso, e vcs ficam tao ofendidos assim por ter nascido homem ou mulher? eu nao dou a minima pra como se identificam",
+        "likes": 0,
+        "timestamp": 1795709576,
+        "parent_id": "UgyZaewwoDGYT2VXhy94AaABAg",
+        "tempo_relativo": "há 12 dias"
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgyZaewwoDGYT2VXhy94AaABAg",
+        "author": "@ciceroroldao2439",
+        "author_id": "UCziLM4sh8i5OZIE6sLSx7PA",
+        "text": "1:24:00 Biologicamente homem tbm é um fato, cromossomos nao mudam de XX pra XY e vice versa so pq se identifica como homem ou mulher.",
+        "likes": 0,
+        "timestamp": 1795277576,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyCTlc6bHsYoiiHA9d4AaABAg.Adaoa4YuEdKAdeJL23tL1y",
+        "author": "@foca6782",
+        "author_id": "UC7p_hD1peQI7ZH0cfA2YHCw",
+        "text": "Só que não é bem assim. Veja o caso da mulher espancada com um taco de baseball, levou diversas pancadas no rosto, ficou desfigurada e foi classificado como lesão corporal LEVE",
+        "likes": 0,
+        "timestamp": 1795623176,
+        "parent_id": "UgyCTlc6bHsYoiiHA9d4AaABAg",
+        "tempo_relativo": "há 13 dias"
+      },
+      {
+        "id": "UgyZaewwoDGYT2VXhy94AaABAg.Adbv1x39mHuAdg8s8dCDQN",
+        "author": "@ciceroroldao2439",
+        "author_id": "UCziLM4sh8i5OZIE6sLSx7PA",
+        "text": " @claytinhojuniorr  tomar hormonios retirar testiculos pode alterar o nivel de testosterona e hormonios no corpo, nao muda os cromossomos, e cerca de 1% da populaçao mundial nasce com traços de intersexo, a exceção nao é a regra.",
+        "likes": 0,
+        "timestamp": 1795709576,
+        "parent_id": "UgyZaewwoDGYT2VXhy94AaABAg",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgyZaewwoDGYT2VXhy94AaABAg.Adbv1x39mHuAdg9OcqTgFG",
+        "author": "@ciceroroldao2439",
+        "author_id": "UCziLM4sh8i5OZIE6sLSx7PA",
+        "text": " @foca6782  tu é a representaçao pura do exemplo do video, \"tudo é transfobia\", a afirmativa foi apenas que biologicamente homem tbm é um fato, e nao uma invalidade de como a pessoa se identifica, XXY é uma condiçao que afeta de 0,05~0,1% da populaçao mundial, a exceção nao é a regra.",
+        "likes": 0,
+        "timestamp": 1795709576,
+        "parent_id": "UgyZaewwoDGYT2VXhy94AaABAg",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgyZaewwoDGYT2VXhy94AaABAg.Adbv1x39mHuAdgd1wmoVgt",
+        "author": "@foca6782",
+        "author_id": "UC7p_hD1peQI7ZH0cfA2YHCw",
+        "text": "​ @ciceroroldao2439  que obsessão  por cariotipagem, chega a ser engraçado. Vc já chegou a ver os exames dela por acaso? Você simplesmente ignorou sobre os estudos de mulheres que geram XY.... Eu gostaria de entender esse fanatismo pseudo científico por cromossomos como se isso definisse HOMEM e MULHER que só é um papel social que diverge em muitaaas culturas. A menos que vc seja biologicamente capaz de reconhecer alterações cromossômicas em qualquer pessoa esse não deveria ser seu critério pra definir homem e mulher",
+        "likes": 0,
+        "timestamp": 1795709576,
+        "parent_id": "UgyZaewwoDGYT2VXhy94AaABAg",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgyZaewwoDGYT2VXhy94AaABAg.Adbv1x39mHuAdgzdZ1P_BV",
+        "author": "@ciceroroldao2439",
+        "author_id": "UCziLM4sh8i5OZIE6sLSx7PA",
+        "text": " @foca6782  eu nao tentei invalidar nada e eu tbm to pouco me lixando pro genero de qualquer um, mas do ponto de vista da biologia é homem, tem genes masculinos, pode ser identificado como homem por testes laboratoriais, e é so isso, a fala nao esta errada por tu concordar ou nao, pra nao ser considerado \"biologicamente homem\" nenhum teste poderia identificar, se quer ser homem mulher papagaio ou o que for eu nao to nem ae e nao muda nada na minha vida, eu so falei que \"é um fato que é biologicamente homem\" pq se for submetido a analises a biologia vai detectar isso, e vcs ficam tao ofendidos assim por ter nascido homem ou mulher? eu nao dou a minima pra como se identificam",
+        "likes": 0,
+        "timestamp": 1795709576,
+        "parent_id": "UgyZaewwoDGYT2VXhy94AaABAg",
+        "tempo_relativo": "há 12 dias"
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "author": "@ciceroroldao2439",
+        "h_char": 4.077,
+        "text": " @claytinhojuniorr  tomar hormonios retirar testiculos pode alterar o nivel de testosterona e hormonios no corpo, nao muda os cromossomos, e cerca de 1% da populaçao mundial nasce "
+      },
+      {
+        "author": "@ciceroroldao2439",
+        "h_char": 4.089,
+        "text": " @foca6782  eu nao tentei invalidar nada e eu tbm to pouco me lixando pro genero de qualquer um, mas do ponto de vista da biologia é homem, tem genes masculinos, pode ser identific"
+      },
+      {
+        "author": "@foca6782",
+        "h_char": 4.226,
+        "text": "Só que não é bem assim. Veja o caso da mulher espancada com um taco de baseball, levou diversas pancadas no rosto, ficou desfigurada e foi classificado como lesão corporal LEVE"
+      },
+      {
+        "author": "@sandrovieira-fante",
+        "h_char": 4.254,
+        "text": "Considero o caso uma lesão corporal grave. Atingir alguém na cabeça com um objeto rígido envolve um risco altíssimo, já que se trata de uma área extremamente sensível e complexa do"
+      },
+      {
+        "author": "@ciceroroldao2439",
+        "h_char": 4.297,
+        "text": "1:24:00 Biologicamente homem tbm é um fato, cromossomos nao mudam de XX pra XY e vice versa so pq se identifica como homem ou mulher."
+      },
+      {
+        "author": "@claytinhojuniorr",
+        "h_char": 4.3,
+        "text": "No caso da Malévola, ela retirou os testículos, toma hormônios que induz a hipófise produzir mais hormônios femininos, que faz com que os músculos dela, e a estrutura corporal bem "
+      },
+      {
+        "author": "@JoaoPauloB",
+        "h_char": 4.379,
+        "text": "A MEU VER, os dois extrapolararam e cometeram crimes. \n\nEngenheiro Leo cometeu sim transfobia, ao não reconhecer a identidade de gênero da Malévola, e a mesma pela lesão corporal. "
+      },
+      {
+        "author": "@ciceroroldao2439",
+        "h_char": 4.391,
+        "text": " @foca6782  tu é a representaçao pura do exemplo do video, \"tudo é transfobia\", a afirmativa foi apenas que biologicamente homem tbm é um fato, e nao uma invalidade de como a pesso"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "author": "@foca6782",
+        "h_char": 4.41,
+        "text": "​ @ciceroroldao2439  que obsessão  por cariotipagem, chega a ser engraçado. Vc já chegou a ver os exames dela por acaso? Você simplesmente ignorou sobre os estudos de mulheres que "
+      },
+      {
+        "author": "@claytinhojuniorr",
+        "h_char": 4.391,
+        "text": "​ @foca6782  Exatamente, mesmo maioria da população sendo XX ou XY, homens e mulheres precisam de hormônios femininos e masculinos para sobreviver, a glândula hipófise faz esse pap"
+      },
+      {
+        "author": "@ciceroroldao2439",
+        "h_char": 4.391,
+        "text": " @foca6782  tu é a representaçao pura do exemplo do video, \"tudo é transfobia\", a afirmativa foi apenas que biologicamente homem tbm é um fato, e nao uma invalidade de como a pesso"
+      },
+      {
+        "author": "@JoaoPauloB",
+        "h_char": 4.379,
+        "text": "A MEU VER, os dois extrapolararam e cometeram crimes. \n\nEngenheiro Leo cometeu sim transfobia, ao não reconhecer a identidade de gênero da Malévola, e a mesma pela lesão corporal. "
+      },
+      {
+        "author": "@claytinhojuniorr",
+        "h_char": 4.3,
+        "text": "No caso da Malévola, ela retirou os testículos, toma hormônios que induz a hipófise produzir mais hormônios femininos, que faz com que os músculos dela, e a estrutura corporal bem "
+      },
+      {
+        "author": "@ciceroroldao2439",
+        "h_char": 4.297,
+        "text": "1:24:00 Biologicamente homem tbm é um fato, cromossomos nao mudam de XX pra XY e vice versa so pq se identifica como homem ou mulher."
+      },
+      {
+        "author": "@sandrovieira-fante",
+        "h_char": 4.254,
+        "text": "Considero o caso uma lesão corporal grave. Atingir alguém na cabeça com um objeto rígido envolve um risco altíssimo, já que se trata de uma área extremamente sensível e complexa do"
+      },
+      {
+        "author": "@foca6782",
+        "h_char": 4.226,
+        "text": "Só que não é bem assim. Veja o caso da mulher espancada com um taco de baseball, levou diversas pancadas no rosto, ficou desfigurada e foi classificado como lesão corporal LEVE"
+      }
+    ]
+  }
+}

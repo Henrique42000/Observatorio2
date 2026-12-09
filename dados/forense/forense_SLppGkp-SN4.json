@@ -1,0 +1,116 @@
+{
+  "total_messages": 34,
+  "video_id": "SLppGkp-SN4",
+  "telemetria": {
+    "total_com_timestamp": 34,
+    "total_sem_timestamp": 0,
+    "picos_anomalos": [],
+    "distribuicao_horaria": [],
+    "periodo": {
+      "inicio": "2026-09-25 00:00:00",
+      "fim": "2026-09-25 11:00:00",
+      "duracao_minutos": 660
+    }
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.991,
+      "media_shannon_palavra": 3.827,
+      "media_herdans_c": 0.974,
+      "sinteticos_estimados": 1,
+      "organicos_estimados": 33
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 34,
+    "textos_unicos": 34,
+    "pares_jaccard_confirmados": 0,
+    "grupos_near_dup": 0,
+    "scripts_coordenados_multi_autor": [],
+    "scripts_suspeitos": [],
+    "ruido_filtrado": [],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 29,
+    "autores_msg_unica": 25,
+    "top_spammers": [],
+    "perfis_suspeitos": [],
+    "contas_cadastradas_detectadas": [
+      {
+        "autor": "@joaorafaeloliveira1781",
+        "author_id": "UCwztQlBDfsb6xpPmmo7iS-w",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 70.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@lucasdev18",
+        "author_id": "UCjecp-IN64qW-LtyDyAmhaA",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 15.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Wesley-uk1dx",
+        "author_id": "UCCZFh1QOdji8P6uKpmMgFgg",
+        "total_msgs_aqui": 1,
+        "joined_date": "Inscreveu-se em 29 de abr. de 2024",
+        "imc_score": 35.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@lordlion2821",
+        "author_id": "UCFZfQMqKgwxl69Z3lrDwiAw",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 25.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      }
+    ]
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 3.991,
+      "media_shannon_palavra": 3.827,
+      "media_herdans_c": 0.974,
+      "sinteticos_estimados": 1,
+      "organicos_estimados": 33
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [],
+    "total_ttps_detectados": 0
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [],
+    "inconsistencias": {
+      "H1": 0,
+      "H2": 0,
+      "H3": 0
+    },
+    "hipotese_vencedora": "H1: Reação Popular Orgânica e Espontânea",
+    "confianca_pct": null
+  }
+}

@@ -1,0 +1,612 @@
+{
+  "video_id": "-XaELNqnnfU",
+  "gerado_em": "2026-11-09 03:33:48 BRT",
+  "total_comentarios": 30,
+  "autores_unicos": 20,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 1,
+    "media": 0.03,
+    "mediana": 0.0,
+    "maximo": 1,
+    "gini": 0.9667,
+    "pct_zero_likes": 96.7,
+    "concentracao_top5_pct": 100.0,
+    "concentracao_top10_pct": 100.0,
+    "concentracao_top10pct_pct": 100.0
+  },
+  "threads": {
+    "comentarios_raiz": 30,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@rosapillon",
+        "comentarios": 10
+      },
+      {
+        "autor": "@Marcio-t3h9g",
+        "comentarios": 2
+      },
+      {
+        "autor": "@weslleiandrade5443",
+        "comentarios": 1
+      },
+      {
+        "autor": "@JoséCarlosHenrique-z5u",
+        "comentarios": 1
+      },
+      {
+        "autor": "@barbaramariadeoliveiraribe7113",
+        "comentarios": 1
+      },
+      {
+        "autor": "@fabiobarile8469",
+        "comentarios": 1
+      },
+      {
+        "autor": "@telmodasilveirareis9133",
+        "comentarios": 1
+      },
+      {
+        "autor": "@ronaldoalves6501",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 15,
+      "escarnio": 4,
+      "tecnico": 4,
+      "indignacao": 4,
+      "elogio": 3
+    },
+    "percentual": {
+      "neutro": 50.0,
+      "escarnio": 13.3,
+      "tecnico": 13.3,
+      "indignacao": 13.3,
+      "elogio": 10.0
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Globo",
+      "mencoes": 5,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "STF",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Alexandre de Moraes",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Donald Trump",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Tarcísio de Freitas",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 0,
+    "comentarios_distintos": 0,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": []
+  },
+  "entropia": {
+    "h_char_media": 3.803,
+    "h_char_mediana": 3.92,
+    "abaixo_limiar_sintetico": 0,
+    "reacao_afetiva_sem_conteudo": 0
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "author": "@rosapillon",
+        "text": "MALUGASPAR , É  TENDENCIONAL, TEM PARTIDO...É  FILHOTE DO MORO. LAVAGISTA...FOFOQUEIRA",
+        "likes": 1,
+        "time": null
+      },
+      {
+        "author": "@weslleiandrade5443",
+        "text": "Como assim? Globo continuará sendo de esquerda?\n\nRespeito o Ricardo, mas... só afirma que a Globo é de esquerda quem acha que Lule/China é comunista...\n\nGlobo tem interesse próprio!",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@JoséCarlosHenrique-z5u",
+        "text": "Esse Feltrin é uma decepção",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@barbaramariadeoliveiraribe7113",
+        "text": "Globo lixões cambadas de malandros canalhas",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@fabiobarile8469",
+        "text": "Feltrin, dewculpe mas eu tambem sou do Abc. E com 50  anos de idade,  com orgulho possi dizer: NUNCA votei no PT.",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@Marcio-t3h9g",
+        "text": "O Jornalista brasileiro não aprofunda com embasamento legal. O jornalismo brasileiro é copia e cola",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@Marcio-t3h9g",
+        "text": "Concursos públicos fraudados",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@telmodasilveirareis9133",
+        "text": "Eles são cúmplices disso!.....",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@ronaldoalves6501",
+        "text": "Bom dia meus caros, olha só essa emissora simplesmente está se preparando para o final do ano de 2026 eles não são bobos",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@cristiannemariadecarvalhov8601",
+        "text": "Estratégia da esquerda para ter mais cadeiras do STF para derrubar o próximo presidente se não for da esquerda. Briga porque querem o Messias lá e não conseguiu. Mais uma vez o consórcio e a esquerda usando a direita emocionada para ter mais vaga no STF.",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@MegWall",
+        "text": "Eu tb já perdi a esperança no Brasil",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@arimendes7876",
+        "text": "A Globo sempre esteve e está domlado dela mesma.",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@afs143",
+        "text": "Esse Feltrin não me convence. Quem nomina os presos do 8 de janeiro como \"golpistas\", não vale um peido.",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@adalbertotelles9048",
+        "text": "Parabéns!",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@vascodagama2029",
+        "text": "Cadeia",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@adrianamenezes6354",
+        "text": "Brasil acabou, esperança zero,😊 infelizmente",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@padmasherab.Vajrayana",
+        "text": "Absurdo ter quem ainda passa o pano pra essa criatura no supremo......barbaridade",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@claudiosantos-px4ur",
+        "text": "Que bom ver o Consta bem.",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@LuizCarlos-ni7rf",
+        "text": "Bocado de atestado, abestalhado, burros.  Ela admitiu que não  tem provas",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@rosapillon",
+        "text": "VAI NO TRUMP",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@rosapillon",
+        "text": "VOCES SÃO  FILHOTE DA DIDATURA...KKKKK",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@rosapillon",
+        "text": "@MALUGASPAR É  FILHOTE DO MORO...VERGONHOSO",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@rosapillon",
+        "text": "VIVA A DEMOCRACIA PROGRESSISTA HUMANISTA BRASILEIRA",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@rosapillon",
+        "text": "PARABÉNS MINISTRO ALEXANDRE DE MORAES ❤❤❤❤❤❤",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@rosapillon",
+        "text": "@PORTALDOJOSE @ICLNOTICIAS",
+        "likes": 0,
+        "time": null
+      }
+    ],
+    "com_timestamp": [],
+    "sem_likes": [
+      {
+        "author": "@weslleiandrade5443",
+        "text": "Como assim? Globo continuará sendo de esquerda?\n\nRespeito o Ricardo, mas... só afirma que a Globo é de esquerda quem acha que Lule/China é comunista...\n\nGlobo tem interesse próprio!",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@JoséCarlosHenrique-z5u",
+        "text": "Esse Feltrin é uma decepção",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@barbaramariadeoliveiraribe7113",
+        "text": "Globo lixões cambadas de malandros canalhas",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@fabiobarile8469",
+        "text": "Feltrin, dewculpe mas eu tambem sou do Abc. E com 50  anos de idade,  com orgulho possi dizer: NUNCA votei no PT.",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@Marcio-t3h9g",
+        "text": "O Jornalista brasileiro não aprofunda com embasamento legal. O jornalismo brasileiro é copia e cola",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@Marcio-t3h9g",
+        "text": "Concursos públicos fraudados",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@telmodasilveirareis9133",
+        "text": "Eles são cúmplices disso!.....",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@ronaldoalves6501",
+        "text": "Bom dia meus caros, olha só essa emissora simplesmente está se preparando para o final do ano de 2026 eles não são bobos",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@cristiannemariadecarvalhov8601",
+        "text": "Estratégia da esquerda para ter mais cadeiras do STF para derrubar o próximo presidente se não for da esquerda. Briga porque querem o Messias lá e não conseguiu. Mais uma vez o consórcio e a esquerda usando a direita emocionada para ter mais vaga no STF.",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@MegWall",
+        "text": "Eu tb já perdi a esperança no Brasil",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@arimendes7876",
+        "text": "A Globo sempre esteve e está domlado dela mesma.",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@afs143",
+        "text": "Esse Feltrin não me convence. Quem nomina os presos do 8 de janeiro como \"golpistas\", não vale um peido.",
+        "likes": 0,
+        "time": null
+      }
+    ],
+    "faixa_media": [
+      {
+        "author": "@MegWall",
+        "text": "Eu tb já perdi a esperança no Brasil",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@arimendes7876",
+        "text": "A Globo sempre esteve e está domlado dela mesma.",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@afs143",
+        "text": "Esse Feltrin não me convence. Quem nomina os presos do 8 de janeiro como \"golpistas\", não vale um peido.",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@adalbertotelles9048",
+        "text": "Parabéns!",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@vascodagama2029",
+        "text": "Cadeia",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@adrianamenezes6354",
+        "text": "Brasil acabou, esperança zero,😊 infelizmente",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@padmasherab.Vajrayana",
+        "text": "Absurdo ter quem ainda passa o pano pra essa criatura no supremo......barbaridade",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@claudiosantos-px4ur",
+        "text": "Que bom ver o Consta bem.",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@LuizCarlos-ni7rf",
+        "text": "Bocado de atestado, abestalhado, burros.  Ela admitiu que não  tem provas",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@rosapillon",
+        "text": "VAI NO TRUMP",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@rosapillon",
+        "text": "VOCES SÃO  FILHOTE DA DIDATURA...KKKKK",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@rosapillon",
+        "text": "@MALUGASPAR É  FILHOTE DO MORO...VERGONHOSO",
+        "likes": 0,
+        "time": null
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@vascodagama2029",
+        "likes": 0,
+        "h_char": 2.25,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "Cadeia"
+      },
+      {
+        "autor": "@marceloribeirodeoliveira4662",
+        "likes": 0,
+        "h_char": 2.92,
+        "chars": 11,
+        "emoji_puro": false,
+        "texto": "Falou tudo!"
+      },
+      {
+        "autor": "@adalbertotelles9048",
+        "likes": 0,
+        "h_char": 2.95,
+        "chars": 9,
+        "emoji_puro": false,
+        "texto": "Parabéns!"
+      },
+      {
+        "autor": "@rosapillon",
+        "likes": 0,
+        "h_char": 3.32,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "VAI NO TRUMP"
+      },
+      {
+        "autor": "@rosapillon",
+        "likes": 0,
+        "h_char": 3.46,
+        "chars": 35,
+        "emoji_puro": false,
+        "texto": "@A FOLHA E A @GLOBO SAO LAVAGISTA.."
+      },
+      {
+        "autor": "@telmodasilveirareis9133",
+        "likes": 0,
+        "h_char": 3.52,
+        "chars": 30,
+        "emoji_puro": false,
+        "texto": "Eles são cúmplices disso!....."
+      },
+      {
+        "autor": "@arimendes7876",
+        "likes": 0,
+        "h_char": 3.6,
+        "chars": 48,
+        "emoji_puro": false,
+        "texto": "A Globo sempre esteve e está domlado dela mesma."
+      },
+      {
+        "autor": "@claudiosantos-px4ur",
+        "likes": 0,
+        "h_char": 3.65,
+        "chars": 25,
+        "emoji_puro": false,
+        "texto": "Que bom ver o Consta bem."
+      },
+      {
+        "autor": "@rosapillon",
+        "likes": 0,
+        "h_char": 3.65,
+        "chars": 26,
+        "emoji_puro": false,
+        "texto": "@PORTALDOJOSE @ICLNOTICIAS"
+      },
+      {
+        "autor": "@barbaramariadeoliveiraribe7113",
+        "likes": 0,
+        "h_char": 3.68,
+        "chars": 43,
+        "emoji_puro": false,
+        "texto": "Globo lixões cambadas de malandros canalhas"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@fabiobarile8469",
+        "likes": 0,
+        "h_char": 4.64,
+        "chars": 113,
+        "emoji_puro": false,
+        "texto": "Feltrin, dewculpe mas eu tambem sou do Abc. E com 50  anos de idade,  com orgulho possi dizer: NUNCA votei no PT."
+      },
+      {
+        "autor": "@weslleiandrade5443",
+        "likes": 0,
+        "h_char": 4.44,
+        "chars": 181,
+        "emoji_puro": false,
+        "texto": "Como assim? Globo continuará sendo de esquerda?\n\nRespeito o Ricardo, mas... só afirma que a Globo é de esquerda quem acha que Lule/China é comunista...\n\nGlobo tem interesse próprio!"
+      },
+      {
+        "autor": "@cristiannemariadecarvalhov8601",
+        "likes": 0,
+        "h_char": 4.23,
+        "chars": 254,
+        "emoji_puro": false,
+        "texto": "Estratégia da esquerda para ter mais cadeiras do STF para derrubar o próximo presidente se não for da esquerda. Briga porque querem o Messias lá e não conseguiu. Mais uma vez o consórcio e a esquerda usando a direita emocionada para ter mais vaga no STF."
+      },
+      {
+        "autor": "@vitorallan2619",
+        "likes": 0,
+        "h_char": 4.22,
+        "chars": 159,
+        "emoji_puro": false,
+        "texto": "Mudança nada. Eles não estão mais precisando do Moraes pq já conseguiram o que queriam: destruir com a vida do Bolsonaro e enfraquecer os movimentos populares."
+      },
+      {
+        "autor": "@afs143",
+        "likes": 0,
+        "h_char": 4.2,
+        "chars": 104,
+        "emoji_puro": false,
+        "texto": "Esse Feltrin não me convence. Quem nomina os presos do 8 de janeiro como \"golpistas\", não vale um peido."
+      },
+      {
+        "autor": "@rosapillon",
+        "likes": 1,
+        "h_char": 4.18,
+        "chars": 86,
+        "emoji_puro": false,
+        "texto": "MALUGASPAR , É  TENDENCIONAL, TEM PARTIDO...É  FILHOTE DO MORO. LAVAGISTA...FOFOQUEIRA"
+      },
+      {
+        "autor": "@rosapillon",
+        "likes": 0,
+        "h_char": 4.13,
+        "chars": 82,
+        "emoji_puro": false,
+        "texto": "A @GLOBO É  GOLPISTA, BOLSONARISTA. QUER A FARIA LIMA, E O TARCÍSIO. ..\nVERGONHOSO"
+      },
+      {
+        "autor": "@LuizCarlos-ni7rf",
+        "likes": 0,
+        "h_char": 4.12,
+        "chars": 73,
+        "emoji_puro": false,
+        "texto": "Bocado de atestado, abestalhado, burros.  Ela admitiu que não  tem provas"
+      },
+      {
+        "autor": "@JoséCarlosHenrique-z5u",
+        "likes": 0,
+        "h_char": 4.09,
+        "chars": 27,
+        "emoji_puro": false,
+        "texto": "Esse Feltrin é uma decepção"
+      },
+      {
+        "autor": "@rosapillon",
+        "likes": 0,
+        "h_char": 4.04,
+        "chars": 43,
+        "emoji_puro": false,
+        "texto": "@MALUGASPAR É  FILHOTE DO MORO...VERGONHOSO"
+      }
+    ]
+  }
+}

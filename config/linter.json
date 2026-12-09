@@ -1,0 +1,70 @@
+{
+  "versao": 1,
+  "pesos": {
+    "C01": 15,
+    "C02": 10,
+    "C03": 5,
+    "C04": 10,
+    "C05": 5,
+    "C06": 3,
+    "C07": 8,
+    "C08": 8,
+    "C09": 5,
+    "C10": 10,
+    "C11": 5,
+    "C12": 6,
+    "C13": 3,
+    "C14": 2,
+    "C15": 5,
+    "C16": 0,
+    "C17": 6
+  },
+  "falhas_duras": [
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C16"
+  ],
+  "secoes": {
+    "01_RELATORIO_CENTRAL.md": {
+      "1": 1500,
+      "2": 1200,
+      "3": 1200,
+      "9": 1200,
+      "10": 800
+    },
+    "02_VERIFICACAO_FALAS_E_DADOS.md": {
+      "3": 4000,
+      "4": 1200,
+      "5": 1200,
+      "6": 1200
+    },
+    "03_ANALISE_PUBLICO_E_CHAT.md": {
+      "7": 350,
+      "8": 1200
+    }
+  },
+  "tamanho_total_minimo_kb": 40,
+  "timestamps_minimos": 5,
+  "janela_citacao_seg": 15,
+  "limiar_citacao": 0.9,
+  "fracao_citacao_reprovada": 0.2,
+  "legacy": {
+    "checks": [
+      "C03",
+      "C05",
+      "C06",
+      "C11",
+      "C14"
+    ],
+    "falhas_duras": [
+      "C05",
+      "C06"
+    ]
+  }
+}

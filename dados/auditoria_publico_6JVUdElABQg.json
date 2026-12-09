@@ -1,0 +1,579 @@
+{
+  "video_id": "6JVUdElABQg",
+  "gerado_em": "2026-11-09 03:33:51 BRT",
+  "total_comentarios": 50,
+  "autores_unicos": 49,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 50,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@luishenriquewhatsapp7660",
+        "comentarios": 2
+      },
+      {
+        "autor": "@Jaccob-Brasil-Livre",
+        "comentarios": 1
+      },
+      {
+        "autor": "@davidfernandogomes7878",
+        "comentarios": 1
+      },
+      {
+        "autor": "@a.o.6126",
+        "comentarios": 1
+      },
+      {
+        "autor": "@EvandroRosa-y9n",
+        "comentarios": 1
+      },
+      {
+        "autor": "@LuizVinhas-b6k",
+        "comentarios": 1
+      },
+      {
+        "autor": "@Aleks10Cam",
+        "comentarios": 1
+      },
+      {
+        "autor": "@Jorge_Master1980",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 40,
+      "elogio": 6,
+      "escarnio": 2,
+      "indignacao": 1,
+      "tecnico": 1
+    },
+    "percentual": {
+      "neutro": 80.0,
+      "elogio": 12.0,
+      "escarnio": 4.0,
+      "indignacao": 2.0,
+      "tecnico": 2.0
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Donald Trump",
+      "mencoes": 3,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Marco Rubio",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "André Mendonça",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 2,
+    "comentarios_distintos": 2,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "01:01",
+        "segundos": 61,
+        "autor": "@psychokiller6675",
+        "likes": 0,
+        "texto": "1:01 não acredito q eles deu uma de Putin!"
+      },
+      {
+        "minuto": "06:34",
+        "segundos": 394,
+        "autor": "@franciscoszamrekribeiro5605",
+        "likes": 0,
+        "texto": "6:34 Baluquistão??\nPQP!!! \nAgora que eu soube que este lugar existe..."
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.57,
+    "h_char_mediana": 3.99,
+    "abaixo_limiar_sintetico": 6,
+    "reacao_afetiva_sem_conteudo": 5
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "author": "@Jaccob-Brasil-Livre",
+        "text": "👍🏻👍🏻🇺🇲💪🏻",
+        "like_count": 0
+      },
+      {
+        "author": "@davidfernandogomes7878",
+        "text": "E ai Hoje no Mundo Militar (Marcelo), vão fazer oque com Átila ADM do Grupo na outra plataforma depois das denúncias que o grupo dele (Nova Resistência) recebe Dinheiro do Kremlin? Ele me expulsou e várias outras pessoas porque falamos a verdade no grupo e ninguém faz nada...",
+        "like_count": 1
+      },
+      {
+        "author": "@a.o.6126",
+        "text": "Sempre a guerra....",
+        "like_count": 0
+      },
+      {
+        "author": "@EvandroRosa-y9n",
+        "text": "Não se sabe por que até agora a Rússia não destruiu o palácio do palhaço",
+        "like_count": 0
+      },
+      {
+        "author": "@LuizVinhas-b6k",
+        "text": "Toda vez que escuto o termo terrorista eu lembro do Ahmed al-Sharaa que ninguem mais chama de \" ex terrorista\" !",
+        "like_count": 0
+      },
+      {
+        "author": "@Aleks10Cam",
+        "text": "\"Explosões PRÓXIMAS à Ilha[ de] Kharg...\",\nnão \"... NA Ilha[ de] Kharg...\".\n\nNão \"derrape\" no sensacionalismo.",
+        "like_count": 0
+      },
+      {
+        "author": "@Jorge_Master1980",
+        "text": "Estamos vivendo o Prelúdio do Apocalipse Bíblico.",
+        "like_count": 1
+      },
+      {
+        "author": "@CleanSpaceWT",
+        "text": "A guerra está chegando no mundo se preparem",
+        "like_count": 0
+      },
+      {
+        "author": "@marcelinoareialeao6572",
+        "text": "Foram três petróleiros destruído. Os  Estados Unidos,  atacaram três petróleiros, deixando o lixo do Iran extremamente irado.",
+        "like_count": 1
+      },
+      {
+        "author": "@GENERAL118G",
+        "text": "Ucrania tem que melhorar muito pouca defesas",
+        "like_count": 0
+      },
+      {
+        "author": "@jjinform",
+        "text": "🏆👌🏻👍🏻",
+        "like_count": 0
+      },
+      {
+        "author": "@fabiom5462",
+        "text": "Está tudo bem, a inteligência ucraniana não precisa do coração, só do cérebro. 👍",
+        "like_count": 0
+      },
+      {
+        "author": "@adrianosouzafernandes9286",
+        "text": "ainda não existe 2 polos antagonicos igual na 2 guerra, so falta isso",
+        "like_count": 1
+      },
+      {
+        "author": "@noritam.dastre5230",
+        "text": ":face-orange-raised-eyebrow: Trump não passa de um VELHACO MENTIROSO!   Declarou inúmeras vezes que tinha obliterado o programa nuclear iraniano e agora vem com essa de que irá atacar novamente as instalações fortificadas ligadas ao programa nuclear do Irã.   Esse patife é um enganador e está recebendo uma bela \"Surra Persa\" :face-blue-smiling:",
+        "like_count": 0
+      },
+      {
+        "author": "@VagnerJuniorFerreira",
+        "text": "Será que só eu percebi essa máscara diabólica, atrás do Donald Trump?👹 🤔",
+        "like_count": 1
+      },
+      {
+        "author": "@Bidubilidaroça",
+        "text": "👍👍",
+        "like_count": 0
+      },
+      {
+        "author": "@Metaphrastes",
+        "text": "Este ataque na Ucrânia espera-se que foi o único que a Rússia conseguiu ir longe. \nNestas notícias o que eu achei interessante é que os houthis sodomia uma parte do Iêmen!\nOs ataques terroristas como este do Paquistão realmente estou amamentando é impressionando demais!!!\nQuem será que está por detrás disto lá também? O Irã como a Rússia na Alemanha (ontem)?",
+        "like_count": 0
+      },
+      {
+        "author": "@marcosjosedossantos8107",
+        "text": "cuidado a esquerda entrando nas igrejas com a Bandeira da Terapia para disseminar a ideologia de Antônio Gramych",
+        "like_count": 0
+      },
+      {
+        "author": "@antoniojmdias1",
+        "text": "Os norte-americanos vão primeiro a Moscovo e depois de receberem instruções seguem para Kiev. Ideia de paz? A rendição incondicional da Ucrânia. E no meio disto tudo o Marco Rubio onde entra/onde fica? Não deveria ser ele a dar a cara pela diplomacia norte americana?",
+        "like_count": 0
+      },
+      {
+        "author": "@luishenriquewhatsapp7660",
+        "text": "Proposta concreta dos EUA?!!! 😂😂😂😂 Faça-me rir! É o Trumpalhão!",
+        "like_count": 2
+      },
+      {
+        "author": "@JoãoPedroNido",
+        "text": "É o melhor canal para ti e para mim sim para ti",
+        "like_count": 0
+      },
+      {
+        "author": "@luishenriquewhatsapp7660",
+        "text": "Trumpalhão.",
+        "like_count": 2
+      },
+      {
+        "author": "@The3mflight",
+        "text": "ai meu combustivel",
+        "like_count": 0
+      },
+      {
+        "author": "@luizbotelho1908",
+        "text": "Infelizmente só uma operação  militar na escala daquela Iraquiana resolvera esta extremamente perigosa situação. A mesma reflexão aplica-se ao conflito Ucrânia e Rússia.  A Rússia não tem outra saída além de uma guerra de conquista da Ucrânia . É tudo ou nada para os Russos. Quanto  a anexação de Twain pela China , tomara \n que a China tenha paciência,  já que parece que somente por meios militares Twain retornará para a China continental. Esta parece ser a realidade militar global presente.\n.",
+        "like_count": 0
+      },
+      {
+        "author": "@timrabanne8372",
+        "text": "PCC + CV + MASTER/INSS + 7X0 + TARIFLÁVIO + FIM DO PIX + VORCARO + EVANGELISTÃO = PL, PP, REPUBLICANOS , NOVO, MENDONÇA e GLOBO !",
+        "like_count": 1
+      }
+    ],
+    "com_timestamp": [
+      {
+        "author": "@psychokiller6675",
+        "text": "1:01 não acredito q eles deu uma de Putin!",
+        "like_count": 1
+      },
+      {
+        "author": "@franciscoszamrekribeiro5605",
+        "text": "6:34 Baluquistão??\nPQP!!! \nAgora que eu soube que este lugar existe...",
+        "like_count": 0
+      }
+    ],
+    "sem_likes": [
+      {
+        "author": "@Jaccob-Brasil-Livre",
+        "text": "👍🏻👍🏻🇺🇲💪🏻",
+        "like_count": 0
+      },
+      {
+        "author": "@davidfernandogomes7878",
+        "text": "E ai Hoje no Mundo Militar (Marcelo), vão fazer oque com Átila ADM do Grupo na outra plataforma depois das denúncias que o grupo dele (Nova Resistência) recebe Dinheiro do Kremlin? Ele me expulsou e várias outras pessoas porque falamos a verdade no grupo e ninguém faz nada...",
+        "like_count": 1
+      },
+      {
+        "author": "@a.o.6126",
+        "text": "Sempre a guerra....",
+        "like_count": 0
+      },
+      {
+        "author": "@EvandroRosa-y9n",
+        "text": "Não se sabe por que até agora a Rússia não destruiu o palácio do palhaço",
+        "like_count": 0
+      },
+      {
+        "author": "@LuizVinhas-b6k",
+        "text": "Toda vez que escuto o termo terrorista eu lembro do Ahmed al-Sharaa que ninguem mais chama de \" ex terrorista\" !",
+        "like_count": 0
+      },
+      {
+        "author": "@Aleks10Cam",
+        "text": "\"Explosões PRÓXIMAS à Ilha[ de] Kharg...\",\nnão \"... NA Ilha[ de] Kharg...\".\n\nNão \"derrape\" no sensacionalismo.",
+        "like_count": 0
+      },
+      {
+        "author": "@Jorge_Master1980",
+        "text": "Estamos vivendo o Prelúdio do Apocalipse Bíblico.",
+        "like_count": 1
+      },
+      {
+        "author": "@CleanSpaceWT",
+        "text": "A guerra está chegando no mundo se preparem",
+        "like_count": 0
+      },
+      {
+        "author": "@marcelinoareialeao6572",
+        "text": "Foram três petróleiros destruído. Os  Estados Unidos,  atacaram três petróleiros, deixando o lixo do Iran extremamente irado.",
+        "like_count": 1
+      },
+      {
+        "author": "@GENERAL118G",
+        "text": "Ucrania tem que melhorar muito pouca defesas",
+        "like_count": 0
+      },
+      {
+        "author": "@jjinform",
+        "text": "🏆👌🏻👍🏻",
+        "like_count": 0
+      },
+      {
+        "author": "@fabiom5462",
+        "text": "Está tudo bem, a inteligência ucraniana não precisa do coração, só do cérebro. 👍",
+        "like_count": 0
+      }
+    ],
+    "faixa_media": [
+      {
+        "author": "@luishenriquewhatsapp7660",
+        "text": "Proposta concreta dos EUA?!!! 😂😂😂😂 Faça-me rir! É o Trumpalhão!",
+        "like_count": 2
+      },
+      {
+        "author": "@JoãoPedroNido",
+        "text": "É o melhor canal para ti e para mim sim para ti",
+        "like_count": 0
+      },
+      {
+        "author": "@luishenriquewhatsapp7660",
+        "text": "Trumpalhão.",
+        "like_count": 2
+      },
+      {
+        "author": "@The3mflight",
+        "text": "ai meu combustivel",
+        "like_count": 0
+      },
+      {
+        "author": "@luizbotelho1908",
+        "text": "Infelizmente só uma operação  militar na escala daquela Iraquiana resolvera esta extremamente perigosa situação. A mesma reflexão aplica-se ao conflito Ucrânia e Rússia.  A Rússia não tem outra saída além de uma guerra de conquista da Ucrânia . É tudo ou nada para os Russos. Quanto  a anexação de Twain pela China , tomara \n que a China tenha paciência,  já que parece que somente por meios militares Twain retornará para a China continental. Esta parece ser a realidade militar global presente.\n.",
+        "like_count": 0
+      },
+      {
+        "author": "@timrabanne8372",
+        "text": "PCC + CV + MASTER/INSS + 7X0 + TARIFLÁVIO + FIM DO PIX + VORCARO + EVANGELISTÃO = PL, PP, REPUBLICANOS , NOVO, MENDONÇA e GLOBO !",
+        "like_count": 1
+      },
+      {
+        "author": "@GibaLC",
+        "text": "Guerra,  de  fato,  não   é   assim.  \"Dou  um  tapa.  Levo  um  chute.  Doeu!!  Vou  te  bater  outra  vez\".  Na  UCRÂNIA   acontece  uma  guerra  clássica.  No  Irã,  FALTA  MUITO.",
+        "like_count": 1
+      },
+      {
+        "author": "@lennonnascimentto5304",
+        "text": "🧐💥💥",
+        "like_count": 0
+      },
+      {
+        "author": "@aguinaldosantos5218",
+        "text": "hoje no mundo militar mil vezes melhor que a mídia brasileira😂😂😂😂😂😂",
+        "like_count": 2
+      },
+      {
+        "author": "@alexandergrumman0014",
+        "text": "O cabeça de piroca da Rússia acha que é invencível, apenas porque governa um país com ''armas nucleares''. Mas a justiça sempre chega, cedo ou tarde.",
+        "like_count": 1
+      },
+      {
+        "author": "@clebergomessilva4148",
+        "text": "A solução para a Paz na Ucrânia na visão do Lunático Trump e simples. Rendição total para a Rússia. Inclusive a Ucrânia voltar a fazer parte do território russo.  🙄",
+        "like_count": 1
+      },
+      {
+        "author": "@JoãoDaviGomesdaCosta",
+        "text": "TACO",
+        "like_count": 2
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@Jaccob-Brasil-Livre",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 8,
+        "emoji_puro": true,
+        "texto": "👍🏻👍🏻🇺🇲💪🏻"
+      },
+      {
+        "autor": "@jjinform",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 5,
+        "emoji_puro": true,
+        "texto": "🏆👌🏻👍🏻"
+      },
+      {
+        "autor": "@Bidubilidaroça",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "👍👍"
+      },
+      {
+        "autor": "@lennonnascimentto5304",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "🧐💥💥"
+      },
+      {
+        "autor": "@joaoarturavelinoleao",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "🦁✅"
+      },
+      {
+        "autor": "@JoãoDaviGomesdaCosta",
+        "likes": 0,
+        "h_char": 2.0,
+        "chars": 4,
+        "emoji_puro": false,
+        "texto": "TACO"
+      },
+      {
+        "autor": "@AntonioSoma-e6t",
+        "likes": 0,
+        "h_char": 2.66,
+        "chars": 16,
+        "emoji_puro": false,
+        "texto": "Força ao Irão 🇮🇷"
+      },
+      {
+        "autor": "@williambarbosa5416",
+        "likes": 0,
+        "h_char": 2.75,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "Boa tarde 🇧🇷"
+      },
+      {
+        "autor": "@a.o.6126",
+        "likes": 0,
+        "h_char": 2.94,
+        "chars": 19,
+        "emoji_puro": false,
+        "texto": "Sempre a guerra...."
+      },
+      {
+        "autor": "@raizesdafala",
+        "likes": 0,
+        "h_char": 3.3,
+        "chars": 30,
+        "emoji_puro": false,
+        "texto": "Que bosta de mundo esse nosso…"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@GibaLC",
+        "likes": 0,
+        "h_char": 4.85,
+        "chars": 182,
+        "emoji_puro": false,
+        "texto": "Guerra,  de  fato,  não   é   assim.  \"Dou  um  tapa.  Levo  um  chute.  Doeu!!  Vou  te  bater  outra  vez\".  Na  UCRÂNIA   acontece  uma  guerra  clássica.  No  Irã,  FALTA  MUITO."
+      },
+      {
+        "autor": "@Aleks10Cam",
+        "likes": 0,
+        "h_char": 4.69,
+        "chars": 110,
+        "emoji_puro": false,
+        "texto": "\"Explosões PRÓXIMAS à Ilha[ de] Kharg...\",\nnão \"... NA Ilha[ de] Kharg...\".\n\nNão \"derrape\" no sensacionalismo."
+      },
+      {
+        "autor": "@viniciusfariascuri3035",
+        "likes": 0,
+        "h_char": 4.64,
+        "chars": 89,
+        "emoji_puro": false,
+        "texto": "Com relação a esse evento no Paquistão, os TERR0R1ST@S ISR@$LENSES devem estar por trás!😢"
+      },
+      {
+        "autor": "@noritam.dastre5230",
+        "likes": 0,
+        "h_char": 4.64,
+        "chars": 346,
+        "emoji_puro": false,
+        "texto": ":face-orange-raised-eyebrow: Trump não passa de um VELHACO MENTIROSO!   Declarou inúmeras vezes que tinha obliterado o programa nuclear iraniano e agora vem com essa de que irá atacar novamente as instalações fortificadas ligadas ao programa nuclear do Irã.   Esse patife é um enganador e está recebendo uma bela \"Surra Persa\" :face-blue-smiling:"
+      },
+      {
+        "autor": "@davidfernandogomes7878",
+        "likes": 0,
+        "h_char": 4.6,
+        "chars": 276,
+        "emoji_puro": false,
+        "texto": "E ai Hoje no Mundo Militar (Marcelo), vão fazer oque com Átila ADM do Grupo na outra plataforma depois das denúncias que o grupo dele (Nova Resistência) recebe Dinheiro do Kremlin? Ele me expulsou e várias outras pessoas porque falamos a verdade no grupo e ninguém faz nada..."
+      },
+      {
+        "autor": "@timrabanne8372",
+        "likes": 0,
+        "h_char": 4.54,
+        "chars": 129,
+        "emoji_puro": false,
+        "texto": "PCC + CV + MASTER/INSS + 7X0 + TARIFLÁVIO + FIM DO PIX + VORCARO + EVANGELISTÃO = PL, PP, REPUBLICANOS , NOVO, MENDONÇA e GLOBO !"
+      },
+      {
+        "autor": "@luizbotelho1908",
+        "likes": 0,
+        "h_char": 4.43,
+        "chars": 498,
+        "emoji_puro": false,
+        "texto": "Infelizmente só uma operação  militar na escala daquela Iraquiana resolvera esta extremamente perigosa situação. A mesma reflexão aplica-se ao conflito Ucrânia e Rússia.  A Rússia não tem outra saída além de uma guerra de conquista da Ucrânia . É tudo ou nada para os Russos. Quanto  a anexação de Twain pela China , tomara \n que a China tenha paciência,  já que parece que somente por meios militares Twain retornará para a China continental. Esta parece ser a realidade militar global presente.\n."
+      },
+      {
+        "autor": "@porpetabranca8628",
+        "likes": 0,
+        "h_char": 4.42,
+        "chars": 1164,
+        "emoji_puro": false,
+        "texto": "Oi. Suponho que você, ao perceber que as notícias relevantes do meio militar ficaram cada vez mais quentes ao longo dos últimos anos, se viu quase obrigado a fazer vídeos mais factuais. Isso é bem percebido pelo histórico de vídeos, e o briefing é uma oportunidade de dividir as coisas, podendo também voltar aos vídeos frios.\r\nObviamente, esse formato causa um leve estranhamento devido à forma de conteúdo geral do canal. Assim como o canal Ciência Todo Dia tentando ter o quadro de notícia quente, ou o SpaceToday tentando fazer um vídeo frio. Isso causa estranhamento em ambos os casos. Dividir semioticamente ajudaria. Pôr a exata data nas thumbs do briefing seria legal também. Além de dar um tom mais factual, nós sabemos que estamos vivendo um momento em que esses vídeos serão um vasto material de estudo histórico.\r\nQue tal trocar a trilha sonora só dos vídeos de briefing? Apenas algo mais urgente, mas ainda militar. Entendo que menos adjetivos para informar é melhor, porém a trilha pode dar melhor o tom do tipo de informação, dando a entender que é algo diferente e, assim, diminuindo o estranhamento. Eu estranharia o Fantástico com a trilha do JN."
+      },
+      {
+        "autor": "@clebergomessilva4148",
+        "likes": 0,
+        "h_char": 4.42,
+        "chars": 164,
+        "emoji_puro": false,
+        "texto": "A solução para a Paz na Ucrânia na visão do Lunático Trump e simples. Rendição total para a Rússia. Inclusive a Ucrânia voltar a fazer parte do território russo.  🙄"
+      },
+      {
+        "autor": "@luishenriquewhatsapp7660",
+        "likes": 0,
+        "h_char": 4.4,
+        "chars": 63,
+        "emoji_puro": false,
+        "texto": "Proposta concreta dos EUA?!!! 😂😂😂😂 Faça-me rir! É o Trumpalhão!"
+      }
+    ]
+  }
+}

@@ -1,0 +1,778 @@
+{
+  "video_id": "7gQpMFTc-CI",
+  "gerado_em": "2026-12-09 01:19:33 BRT",
+  "total_comentarios": 65,
+  "autores_unicos": 31,
+  "duracao_video_seg": 2106,
+  "curtidas": {
+    "coletado": true,
+    "total_likes": 71,
+    "media": 1.09,
+    "mediana": 0,
+    "maximo": 13,
+    "gini": 0.751,
+    "pct_zero_likes": 56.9,
+    "concentracao_top5_pct": 46.5,
+    "concentracao_top10_pct": 67.6,
+    "concentracao_top10pct_pct": 57.7
+  },
+  "threads": {
+    "comentarios_raiz": 25,
+    "respostas": 40,
+    "taxa_resposta_pct": 61.5,
+    "raizes_com_resposta": 11,
+    "max_respostas_em_uma_raiz": 17,
+    "top_raizes": [
+      {
+        "raiz_id": "UgyJpFcn4qe0eTjFsoV4AaABAg",
+        "autor_raiz": "@strangerwasp",
+        "respostas": 17,
+        "texto_raiz": "O engenheiro Leo se fez de vítima, mas ele começou a escalar o conflito, com o tapa na mesa. Por que dar um tapa na mesa no meio de uma discussão? Isso é intimidar a pessoa, com  intenção de agredir: a próxima é em você. Outro ponto, ele instiga ainda mais o c"
+      },
+      {
+        "raiz_id": "UgziVvOdyJBRWH3gEqJ4AaABAg",
+        "autor_raiz": "@artilheirosoueu",
+        "respostas": 5,
+        "texto_raiz": "2 pessoas com histórico de agressão então torço pela briga ,mais quem começou foi o Engenheiro Léo com o tapa na mesa"
+      },
+      {
+        "raiz_id": "UgwxbA89RiWjCi-KUyp4AaABAg",
+        "autor_raiz": "@MaryAlgaba",
+        "respostas": 4,
+        "texto_raiz": "Meu Deus o que um menor d3 idade esta fazendo em um lugar desse"
+      },
+      {
+        "raiz_id": "Ugxb68ZstL_BfTu8PqF4AaABAg",
+        "autor_raiz": "@jerry67485",
+        "respostas": 4,
+        "texto_raiz": "Um homem com band-aid na testa dizendo que isso foi tentativa de homicídio, é muito drama."
+      },
+      {
+        "raiz_id": "UgyenZWv5KfBd3arDut4AaABAg",
+        "autor_raiz": "@LindaSchwarzekatze",
+        "respostas": 3,
+        "texto_raiz": "E se tivesse sido o Engenheiro Léo a acertar a Malévola? Pegaria quinhentos anos de cadeia?"
+      },
+      {
+        "raiz_id": "UgyojdYyuh0hWiJLRmR4AaABAg",
+        "autor_raiz": "@rosileneaparecidasilva9307",
+        "respostas": 2,
+        "texto_raiz": "Esse ser maléfica, chamada malévola, deve conhecer muito bem de leis, porque ela apronta de tudo e fica sempre a beira e nunca se dá mal de verdade. Consegue sempre sair fora da punição."
+      },
+      {
+        "raiz_id": "UgwgQrPRTwDaXXBNZLx4AaABAg",
+        "autor_raiz": "@marcelotambellini7699",
+        "respostas": 1,
+        "texto_raiz": "Eu torço pela briga! 😂"
+      },
+      {
+        "raiz_id": "UgwJTkoqaYfFMFuK8FF4AaABAg",
+        "autor_raiz": "@fabiolirio5221",
+        "respostas": 1,
+        "texto_raiz": "Odeio o Engenheiro Leo devido ao fato de eu não compactuar com nada que ele fala, principalmente pelo fato de ele defender que deve assassinar autistas no ventre materno. O ódio que tenho em relação ao Engenheiro Leo não elimina absurdo que é pessoas baixas, v"
+      },
+      {
+        "raiz_id": "UgyGG2DXwPhAhcZhFC54AaABAg",
+        "autor_raiz": "@LeovandoCarvalho-x4w",
+        "respostas": 1,
+        "texto_raiz": "Pessoas violentas puro e simplesmente."
+      },
+      {
+        "raiz_id": "UgwJOQ6bUwidsUvJEcl4AaABAg",
+        "autor_raiz": "@LindaSchwarzekatze",
+        "respostas": 1,
+        "texto_raiz": "Então, se uma mulher não quiser se relacionar com outra mulher, ela será considerada misógina?"
+      }
+    ]
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 52,
+      "escarnio": 5,
+      "tecnico": 6,
+      "elogio": 2
+    },
+    "percentual": {
+      "neutro": 80,
+      "escarnio": 7.7,
+      "tecnico": 9.2,
+      "elogio": 3.1
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Megafone / Agressão Física",
+      "mencoes": 15,
+      "likes_acumulados": 15
+    },
+    {
+      "ator": "Engenheiro Léo",
+      "mencoes": 6,
+      "likes_acumulados": 15
+    },
+    {
+      "ator": "Malévola Alves",
+      "mencoes": 5,
+      "likes_acumulados": 14
+    },
+    {
+      "ator": "Polícia / Justiça / Lei",
+      "mencoes": 5,
+      "likes_acumulados": 11
+    },
+    {
+      "ator": "Transfobia / Pauta Trans",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "RedCast / Júnior Masters",
+      "mencoes": 1,
+      "likes_acumulados": 4
+    },
+    {
+      "ator": "MBL / Missão",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "Nando Moura",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Esquerda / Progressistas",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 0,
+    "comentarios_distintos": 0,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": []
+  },
+  "entropia": {
+    "h_char_media": 3.86,
+    "h_char_mediana": 4.11,
+    "abaixo_limiar_sintetico": 0,
+    "reacao_afetiva_sem_conteudo": 2
+  },
+  "brigading": {
+    "aplicavel": false,
+    "resolucao_mediana_seg": 604800,
+    "minutos_distintos": 0,
+    "media_por_minuto": 0,
+    "picos_z_maior_3": [],
+    "motivo": "resolução de 604800s impede leitura por minuto nos comentários permanentes"
+  },
+  "reviravoltas_ironicas": [],
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgwgQrPRTwDaXXBNZLx4AaABAg",
+        "author": "@marcelotambellini7699",
+        "author_id": "UCdFIpsoRrYTKnKH2W-WIPKA",
+        "text": "Eu torço pela briga! 😂",
+        "likes": 13,
+        "timestamp": 1795277596,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyJpFcn4qe0eTjFsoV4AaABAg",
+        "author": "@strangerwasp",
+        "author_id": "UCUkpdTxGxZEzFmTLKKrV4rA",
+        "text": "O engenheiro Leo se fez de vítima, mas ele começou a escalar o conflito, com o tapa na mesa. Por que dar um tapa na mesa no meio de uma discussão? Isso é intimidar a pessoa, com  intenção de agredir: a próxima é em você. Outro ponto, ele instiga ainda mais o conflito ofendendo e gritando o tempo todo. Não há por parte dele a tentativa de parar a confusão. Isso não justifica o que a tal Malévola fez, mas mostra que cada qual tem a sua parcela de culpa na escalada do conflito.",
+        "likes": 6,
+        "timestamp": 1795277596,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas (editado)"
+      },
+      {
+        "id": "UgziVvOdyJBRWH3gEqJ4AaABAg",
+        "author": "@artilheirosoueu",
+        "author_id": "UCIoOmIu-jNJw4yIi_GUFI4A",
+        "text": "2 pessoas com histórico de agressão então torço pela briga ,mais quem começou foi o Engenheiro Léo com o tapa na mesa",
+        "likes": 5,
+        "timestamp": 1795277596,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugxb68ZstL_BfTu8PqF4AaABAg",
+        "author": "@jerry67485",
+        "author_id": "UCUA69emK6-89Tgxto44cmcg",
+        "text": "Um homem com band-aid na testa dizendo que isso foi tentativa de homicídio, é muito drama.",
+        "likes": 5,
+        "timestamp": 1795277596,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwF4fH-D3ifR4l3INx4AaABAg",
+        "author": "@playinggoodgamesArk",
+        "author_id": "UCQUNMgcXlp1E3It0aMrxv5g",
+        "text": "Ela só queria uma desculpa para atacar o cara mesmo. Se a agressão fosse ao contrario ele já estaria preso!",
+        "likes": 4,
+        "timestamp": 1795277596,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyojdYyuh0hWiJLRmR4AaABAg",
+        "author": "@rosileneaparecidasilva9307",
+        "author_id": "UCJUrUDCvwF9CNiWED-YTZHw",
+        "text": "Esse ser maléfica, chamada malévola, deve conhecer muito bem de leis, porque ela apronta de tudo e fica sempre a beira e nunca se dá mal de verdade. Consegue sempre sair fora da punição.",
+        "likes": 4,
+        "timestamp": 1795277596,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyNIW3wDE5QmGpPiWJ4AaABAg",
+        "author": "@mau_luminoso",
+        "author_id": "UC_1PHvKiyymOlMZf6StxDDw",
+        "text": "Aparentemente ela já havia agredido um menor de idade que foi retirado do estúdio. Ou seja, já tava anunciado, mas é aparentemente é o que o RedCast gosta. E provavelmente não vai dar em nada",
+        "likes": 4,
+        "timestamp": 1795277596,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyJpFcn4qe0eTjFsoV4AaABAg.Ad_ClhT4js9Adbg0QWWp3z",
+        "author": "@VelhoNoel",
+        "author_id": "UCRgK3CZkRh-CFRXi5RQYbAg",
+        "text": "cavou a falta, ela veio kkkkk mas infelizmente falta é falta",
+        "likes": 3,
+        "timestamp": 1795277596,
+        "parent_id": "UgyJpFcn4qe0eTjFsoV4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwJTkoqaYfFMFuK8FF4AaABAg",
+        "author": "@fabiolirio5221",
+        "author_id": "UC0S6vlUYD_th0TegIYvihQQ",
+        "text": "Odeio o Engenheiro Leo devido ao fato de eu não compactuar com nada que ele fala, principalmente pelo fato de ele defender que deve assassinar autistas no ventre materno. O ódio que tenho em relação ao Engenheiro Leo não elimina absurdo que é pessoas baixas, vulgares, violentas e que representam lixo da humanidade como essa tal de \"Malévola' tendo fās na internet, por esse motivo toda a minha solidariedadee meu apoio vão para o mega-fone que foi envolvido em uma confusão que não tinha nada a ver com ele.",
+        "likes": 2,
+        "timestamp": 1795277596,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyGG2DXwPhAhcZhFC54AaABAg",
+        "author": "@LeovandoCarvalho-x4w",
+        "author_id": "UCsDXy9TeRtV55_RG0_FccSw",
+        "text": "Pessoas violentas puro e simplesmente.",
+        "likes": 2,
+        "timestamp": 1795277596,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzZITCNmLm1vZmcvuR4AaABAg",
+        "author": "@GerardoRodriguez-nf4vp",
+        "author_id": "UC4gx0Ijkq7XIXXnv7lswbsQ",
+        "text": "👏👏👏👏👏👏👏👏",
+        "likes": 2,
+        "timestamp": 1795277596,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwC3M3llKJrsw5u1BF4AaABAg",
+        "author": "@DiogoRuthes",
+        "author_id": "UCThpwDj7oEoKVKZIoowxhTg",
+        "text": "2 marginais",
+        "likes": 2,
+        "timestamp": 1795277596,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwxbA89RiWjCi-KUyp4AaABAg",
+        "author": "@MaryAlgaba",
+        "author_id": "UCrUgSJ72CSdoDdQoHbk3TTQ",
+        "text": "Meu Deus o que um menor d3 idade esta fazendo em um lugar desse",
+        "likes": 2,
+        "timestamp": 1795277596,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyenZWv5KfBd3arDut4AaABAg",
+        "author": "@LindaSchwarzekatze",
+        "author_id": "UCq-nl7NCAqruFv6inAg1kHg",
+        "text": "E se tivesse sido o Engenheiro Léo a acertar a Malévola? Pegaria quinhentos anos de cadeia?",
+        "likes": 2,
+        "timestamp": 1795277596,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugz3SmYMdyu_iE3U5OR4AaABAg",
+        "author": "@fernandaremor5026",
+        "author_id": "UCIpQQlTo-QzhZy9razTDTTg",
+        "text": "E ao povo, dê-lhe impostos, pão e circo. \nSeguimos vivendo 🤦🏼‍♀️",
+        "likes": 2,
+        "timestamp": 1795277596,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxqLtsS-zk7EO9land4AaABAg",
+        "author": "@wen8715",
+        "author_id": "UCB1nQ0TZjVY3_EfOuHxYSSA",
+        "text": "Gabriel gosto muito dos seus vídeo, mas o YouTube parece que não está mais entregando seu conteúdo p mim. \nApesar disso continuo achando seu trabalho aqui muito interessante e educativo.\nParabéns e sucesso 👏🏽",
+        "likes": 1,
+        "timestamp": 1795277596,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwKW5rOkHGKXfnzzgV4AaABAg",
+        "author": "@FabioSteamGermano",
+        "author_id": "UCJSeRIzLH7PEWL-Z3-HPAzw",
+        "text": "O advogado do MBL não cansa de passar vergonha",
+        "likes": 1,
+        "timestamp": 1795623196,
+        "parent_id": "root",
+        "tempo_relativo": "há 13 dias"
+      },
+      {
+        "id": "UgwJOQ6bUwidsUvJEcl4AaABAg",
+        "author": "@LindaSchwarzekatze",
+        "author_id": "UCq-nl7NCAqruFv6inAg1kHg",
+        "text": "Então, se uma mulher não quiser se relacionar com outra mulher, ela será considerada misógina?",
+        "likes": 1,
+        "timestamp": 1795277596,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxRqPv8cdBmCLrGbRh4AaABAg",
+        "author": "@cortesesperanca7",
+        "author_id": "UCsvLLs8I09ptIIEQvfrTPPA",
+        "text": "Pessoas deste tipo só querem enfiar guela abaixo a distorção que eles têm , e querem obrigar as pessoas a desconsiderar a realidade e entrar na fantasia deles .\n\nUm homem biológico NUNCA SERÁ UMA MULHER POR MAIS QUE TENTE. \n\nMas para mim todas as pessoas precisam de respeito e não podem ser maltratadas, não por serem trans mas por serem seres humanos .\nMas a realidade é fato . Homem =Homem mulher =mulher",
+        "likes": 1,
+        "timestamp": 1795277596,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxN-EPl01YT3j3Np714AaABAg",
+        "author": "@jacieltorres4012",
+        "author_id": "UCBLi4_wKMLBZCJD-0ZnJyNQ",
+        "text": "E ele está errado?",
+        "likes": 1,
+        "timestamp": 1795277596,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwgQrPRTwDaXXBNZLx4AaABAg.AdZqT90MI4DAd_3Kk6dJB3",
+        "author": "@DiogoRuthes",
+        "author_id": "UCThpwDj7oEoKVKZIoowxhTg",
+        "text": "Também",
+        "likes": 1,
+        "timestamp": 1795277596,
+        "parent_id": "UgwgQrPRTwDaXXBNZLx4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyJpFcn4qe0eTjFsoV4AaABAg.Ad_ClhT4js9Adu3CK-X6J4",
+        "author": "@Lunari_luna_123",
+        "author_id": "UCexpkpGy3Bo2OORWWGeSTeA",
+        "text": "hey alem disso dele TOCAR NELA  e ela pedir pra parar e ele dps bater na mesa.",
+        "likes": 1,
+        "timestamp": 1796141596,
+        "parent_id": "UgyJpFcn4qe0eTjFsoV4AaABAg",
+        "tempo_relativo": "há 7 dias"
+      },
+      {
+        "id": "UgwJOQ6bUwidsUvJEcl4AaABAg.AdZr9PDJ-BdAd_3Xd0gfyY",
+        "author": "@clarissegina7478",
+        "author_id": "UCXFAa5nnV11zVx_OQH86GYA",
+        "text": "😂😂😂😂😂",
+        "likes": 1,
+        "timestamp": 1795277596,
+        "parent_id": "UgwJOQ6bUwidsUvJEcl4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyenZWv5KfBd3arDut4AaABAg.AdZsbflgKLbAd_0_c_z13h",
+        "author": "@fabiana-n",
+        "author_id": "UC7lSqpFBtGUzJDF42Lpk-nw",
+        "text": "Claro que já estaria preso",
+        "likes": 1,
+        "timestamp": 1795277596,
+        "parent_id": "UgyenZWv5KfBd3arDut4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyenZWv5KfBd3arDut4AaABAg.AdZsbflgKLbAd_3bp7L5o2",
+        "author": "@clarissegina7478",
+        "author_id": "UCXFAa5nnV11zVx_OQH86GYA",
+        "text": "Pois e'",
+        "likes": 1,
+        "timestamp": 1795277596,
+        "parent_id": "UgyenZWv5KfBd3arDut4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ],
+    "com_timestamp": [],
+    "sem_likes": [
+      {
+        "id": "Ugxwwtfmsfy-mDCyBhB4AaABAg",
+        "author": "@GAMESANDSHAT",
+        "author_id": "UCNq-oLnl5sgXnj0UAq5kM7g",
+        "text": "eu, por exemplo, torço pela briga.",
+        "likes": 0,
+        "timestamp": 1795623196,
+        "parent_id": "root",
+        "tempo_relativo": "há 13 dias"
+      },
+      {
+        "id": "Ugw5ZneaQxCyDWk5sTR4AaABAg",
+        "author": "@uandersonrocha8511",
+        "author_id": "UCYdPLGSz7wQoKDujptqCj4g",
+        "text": "cara, fiquei ate louco aqui tinha quebrado ele no pau e nao é descriminaçao e sim a lacraçao",
+        "likes": 0,
+        "timestamp": 1795277596,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugyf1rBRqT1ilRnJ5_d4AaABAg",
+        "author": "@SebastiãodosreismarcelinoTomáz",
+        "author_id": "UC6MPKdZuW96h22MdiPJ0ZEA",
+        "text": "OI MEU AMIGO , NÃO É ELA, É ELE",
+        "likes": 0,
+        "timestamp": 1795882396,
+        "parent_id": "root",
+        "tempo_relativo": "há 10 dias"
+      },
+      {
+        "id": "UgydUqzL2KrgoRcP_op4AaABAg",
+        "author": "@GAMESANDSHAT",
+        "author_id": "UCNq-oLnl5sgXnj0UAq5kM7g",
+        "text": "Eng Léo é um canalha. Esse exagero que ele faz é de gente canalha. 2 canalhas, eu torço para a treta sem pena.",
+        "likes": 0,
+        "timestamp": 1795623196,
+        "parent_id": "root",
+        "tempo_relativo": "há 13 dias"
+      },
+      {
+        "id": "Ugy0FsEh4IuAQz7cQxJ4AaABAg",
+        "author": "@JohnnWiller",
+        "author_id": "UCEareNaut4diqr8tbsdtCqw",
+        "text": "''Por enquanto é megafonada na cabeça mas quando estivermos no poder é prendeu matou''. - Levola Má",
+        "likes": 0,
+        "timestamp": 1795277596,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgziVvOdyJBRWH3gEqJ4AaABAg.AdahxAkqb9BAdu36C4IDSr",
+        "author": "@Lunari_luna_123",
+        "author_id": "UCexpkpGy3Bo2OORWWGeSTeA",
+        "text": " @DiCristoGTAP  faz isso num bar pra tu ver pro lugar onde tu vai no dia seguinte.",
+        "likes": 0,
+        "timestamp": 1796141596,
+        "parent_id": "UgziVvOdyJBRWH3gEqJ4AaABAg",
+        "tempo_relativo": "há 7 dias"
+      },
+      {
+        "id": "UgziVvOdyJBRWH3gEqJ4AaABAg.AdahxAkqb9BAduxe6ivytV",
+        "author": "@DiCristoGTAP",
+        "author_id": "UCjq1ksYDoBhkZDWJZ6SuriA",
+        "text": " @Lunari_luna_123  Então, é que eu não frequento bar e dentro de um debate eu sou o cara que tira sarro, que debocha, que é sarcástico, não o que parte pra cima de alguém só pq falou algo que eu não gostei. \nO meu temperamento é classificado como frio e calculista.",
+        "likes": 0,
+        "timestamp": 1796227996,
+        "parent_id": "UgziVvOdyJBRWH3gEqJ4AaABAg",
+        "tempo_relativo": "há 6 dias"
+      },
+      {
+        "id": "UgziVvOdyJBRWH3gEqJ4AaABAg.AdahxAkqb9BAdvSrbYoBi6",
+        "author": "@Lunari_luna_123",
+        "author_id": "UCexpkpGy3Bo2OORWWGeSTeA",
+        "text": "​ @DiCristoGTAP  son........🧍‍♀️......o cara acha que e o sasuke vsf kkkkkkk",
+        "likes": 0,
+        "timestamp": 1796227996,
+        "parent_id": "UgziVvOdyJBRWH3gEqJ4AaABAg",
+        "tempo_relativo": "há 6 dias"
+      },
+      {
+        "id": "UgziVvOdyJBRWH3gEqJ4AaABAg.AdahxAkqb9BAdvsd71pbwc",
+        "author": "@DiCristoGTAP",
+        "author_id": "UCjq1ksYDoBhkZDWJZ6SuriA",
+        "text": " @Lunari_luna_123  Pq, só existe o Sasuke com esse tipo de comportamento?",
+        "likes": 0,
+        "timestamp": 1796227996,
+        "parent_id": "UgziVvOdyJBRWH3gEqJ4AaABAg",
+        "tempo_relativo": "há 6 dias (editado)"
+      },
+      {
+        "id": "UgyJpFcn4qe0eTjFsoV4AaABAg.Ad_ClhT4js9AddKcSRh8Pe",
+        "author": "@DiCristoGTAP",
+        "author_id": "UCjq1ksYDoBhkZDWJZ6SuriA",
+        "text": "Aí ela joga água na cara dele após o tapa na mesa. Em tese isso seria o suficiente para estarem quites. Mas aí foi só ela se chamada de homem biológico que começou a jogar as coisas.\nEntão assim, uma coisa é não saber lidar com um tapa na mesa e pegar pilha disso, outra é não saber lidar com a verdade e querer a todo custo enfiar suas crenças goela abaixo de quem discorda.",
+        "likes": 0,
+        "timestamp": 1795623196,
+        "parent_id": "UgyJpFcn4qe0eTjFsoV4AaABAg",
+        "tempo_relativo": "há 13 dias"
+      },
+      {
+        "id": "UgyJpFcn4qe0eTjFsoV4AaABAg.Ad_ClhT4js9AdeRfzqrpo2",
+        "author": "@strangerwasp",
+        "author_id": "UCUkpdTxGxZEzFmTLKKrV4rA",
+        "text": "​ @DiCristoGTAP  Nada a ver isso que você disse. Todo mundo sabe que chamar uma trans de homem é extremamente ofensivo. E justamente por isso foi dito, escalando ainda mais a confusão. Não foi dito por uma questão científica.",
+        "likes": 0,
+        "timestamp": 1795623196,
+        "parent_id": "UgyJpFcn4qe0eTjFsoV4AaABAg",
+        "tempo_relativo": "há 13 dias"
+      },
+      {
+        "id": "UgyJpFcn4qe0eTjFsoV4AaABAg.Ad_ClhT4js9AdhYiGUdhAp",
+        "author": "@DiCristoGTAP",
+        "author_id": "UCjq1ksYDoBhkZDWJZ6SuriA",
+        "text": " @strangerwasp  Como não saiu a edição completa desse episódio, não dá para ter certeza, mas se perceber logo após ele ter levado um copo dágua na cara por ter batido na mesa, ele fala sobre as forças deles serem equivalente por ela ser biologicamente um homem. Arrisco em dizer que a pauta que estavam debatendo era sobre a participação de mulheres trans em competições esportivas, onde o argumento da oposição diz que pelo fato do corpo da mulher trans ter evoluído segundo a sua biologia masculina, isso dá as mulheres trans vantagens, já que o corpo do homem possui uma capacidade estrutural óssea e muscular maior que o da mulher biológica, devido a maior disponibilidade do hormônio da testosterona nos homens.\nEntão temos que aguardar sair essa edição para sabermos do real contexto.\nDe qualquer forma, se vc inventa de ir em um debate contra haters do seu trabalho na internet, deve estar ciente que os convidados irão falar mau do seu trabalho, mau de vc como pessoa, mau das suas atitudes em determinadas ocasiões e com isso desenvolver uma inteligência emocional para não cair em armadilhas que colocarão a sua imagem sendo criticada na rede. Enfim!",
+        "likes": 0,
+        "timestamp": 1795795996,
+        "parent_id": "UgyJpFcn4qe0eTjFsoV4AaABAg",
+        "tempo_relativo": "há 11 dias"
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgyojdYyuh0hWiJLRmR4AaABAg.Ad_0ufiP2-AAdlKxHgYrkY",
+        "author": "@SebastiãodosreismarcelinoTomáz",
+        "author_id": "UC6MPKdZuW96h22MdiPJ0ZEA",
+        "text": "CONCORDO COM VOCÊ, ESSE HOMEM SE O BRAVO",
+        "likes": 1,
+        "timestamp": 1795882396,
+        "parent_id": "UgyojdYyuh0hWiJLRmR4AaABAg",
+        "tempo_relativo": "há 10 dias"
+      },
+      {
+        "id": "UgyojdYyuh0hWiJLRmR4AaABAg.Ad_0ufiP2-AAdlL5Oy5lCV",
+        "author": "@SebastiãodosreismarcelinoTomáz",
+        "author_id": "UC6MPKdZuW96h22MdiPJ0ZEA",
+        "text": "ELE SE SENTE O BRAVO, ESSE É O PAÍS QUE NÓS VIVEVEMOS,",
+        "likes": 1,
+        "timestamp": 1795882396,
+        "parent_id": "UgyojdYyuh0hWiJLRmR4AaABAg",
+        "tempo_relativo": "há 10 dias"
+      },
+      {
+        "id": "Ugxwwtfmsfy-mDCyBhB4AaABAg",
+        "author": "@GAMESANDSHAT",
+        "author_id": "UCNq-oLnl5sgXnj0UAq5kM7g",
+        "text": "eu, por exemplo, torço pela briga.",
+        "likes": 0,
+        "timestamp": 1795623196,
+        "parent_id": "root",
+        "tempo_relativo": "há 13 dias"
+      },
+      {
+        "id": "Ugz1o8l6qRdR3-Zu0bZ4AaABAg",
+        "author": "@GPCTecnologia",
+        "author_id": "UCNbMreObtCW8bTnjd3NPH-Q",
+        "text": "Eu torço pelo MEGAFONE.",
+        "likes": 0,
+        "timestamp": 1795277596,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugw5ZneaQxCyDWk5sTR4AaABAg",
+        "author": "@uandersonrocha8511",
+        "author_id": "UCYdPLGSz7wQoKDujptqCj4g",
+        "text": "cara, fiquei ate louco aqui tinha quebrado ele no pau e nao é descriminaçao e sim a lacraçao",
+        "likes": 0,
+        "timestamp": 1795277596,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugyf1rBRqT1ilRnJ5_d4AaABAg",
+        "author": "@SebastiãodosreismarcelinoTomáz",
+        "author_id": "UC6MPKdZuW96h22MdiPJ0ZEA",
+        "text": "OI MEU AMIGO , NÃO É ELA, É ELE",
+        "likes": 0,
+        "timestamp": 1795882396,
+        "parent_id": "root",
+        "tempo_relativo": "há 10 dias"
+      },
+      {
+        "id": "UgydUqzL2KrgoRcP_op4AaABAg",
+        "author": "@GAMESANDSHAT",
+        "author_id": "UCNq-oLnl5sgXnj0UAq5kM7g",
+        "text": "Eng Léo é um canalha. Esse exagero que ele faz é de gente canalha. 2 canalhas, eu torço para a treta sem pena.",
+        "likes": 0,
+        "timestamp": 1795623196,
+        "parent_id": "root",
+        "tempo_relativo": "há 13 dias"
+      },
+      {
+        "id": "Ugy0FsEh4IuAQz7cQxJ4AaABAg",
+        "author": "@JohnnWiller",
+        "author_id": "UCEareNaut4diqr8tbsdtCqw",
+        "text": "''Por enquanto é megafonada na cabeça mas quando estivermos no poder é prendeu matou''. - Levola Má",
+        "likes": 0,
+        "timestamp": 1795277596,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgziVvOdyJBRWH3gEqJ4AaABAg.AdahxAkqb9BAddK7N2EvF8",
+        "author": "@DiCristoGTAP",
+        "author_id": "UCjq1ksYDoBhkZDWJZ6SuriA",
+        "text": "Falou bem, NA MESA.",
+        "likes": 0,
+        "timestamp": 1795623196,
+        "parent_id": "UgziVvOdyJBRWH3gEqJ4AaABAg",
+        "tempo_relativo": "há 13 dias"
+      },
+      {
+        "id": "UgziVvOdyJBRWH3gEqJ4AaABAg.AdahxAkqb9BAdu36C4IDSr",
+        "author": "@Lunari_luna_123",
+        "author_id": "UCexpkpGy3Bo2OORWWGeSTeA",
+        "text": " @DiCristoGTAP  faz isso num bar pra tu ver pro lugar onde tu vai no dia seguinte.",
+        "likes": 0,
+        "timestamp": 1796141596,
+        "parent_id": "UgziVvOdyJBRWH3gEqJ4AaABAg",
+        "tempo_relativo": "há 7 dias"
+      },
+      {
+        "id": "UgziVvOdyJBRWH3gEqJ4AaABAg.AdahxAkqb9BAduxe6ivytV",
+        "author": "@DiCristoGTAP",
+        "author_id": "UCjq1ksYDoBhkZDWJZ6SuriA",
+        "text": " @Lunari_luna_123  Então, é que eu não frequento bar e dentro de um debate eu sou o cara que tira sarro, que debocha, que é sarcástico, não o que parte pra cima de alguém só pq falou algo que eu não gostei. \nO meu temperamento é classificado como frio e calculista.",
+        "likes": 0,
+        "timestamp": 1796227996,
+        "parent_id": "UgziVvOdyJBRWH3gEqJ4AaABAg",
+        "tempo_relativo": "há 6 dias"
+      },
+      {
+        "id": "UgziVvOdyJBRWH3gEqJ4AaABAg.AdahxAkqb9BAdvSrbYoBi6",
+        "author": "@Lunari_luna_123",
+        "author_id": "UCexpkpGy3Bo2OORWWGeSTeA",
+        "text": "​ @DiCristoGTAP  son........🧍‍♀️......o cara acha que e o sasuke vsf kkkkkkk",
+        "likes": 0,
+        "timestamp": 1796227996,
+        "parent_id": "UgziVvOdyJBRWH3gEqJ4AaABAg",
+        "tempo_relativo": "há 6 dias"
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgwKW5rOkHGKXfnzzgV4AaABAg",
+        "author": "@FabioSteamGermano",
+        "author_id": "UCJSeRIzLH7PEWL-Z3-HPAzw",
+        "text": "O advogado do MBL não cansa de passar vergonha",
+        "likes": 1,
+        "timestamp": 1795623196,
+        "parent_id": "root",
+        "tempo_relativo": "há 13 dias"
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "author": "@DiogoRuthes",
+        "h_char": 3.096,
+        "text": "2 marginais"
+      },
+      {
+        "author": "@PríonsFromOutside",
+        "h_char": 3.273,
+        "text": "Ele era Hater \"dela\"."
+      },
+      {
+        "author": "@jacieltorres4012",
+        "h_char": 3.35,
+        "text": "E ele está errado?"
+      },
+      {
+        "author": "@SebastiãodosreismarcelinoTomáz",
+        "h_char": 3.381,
+        "text": "OI MEU AMIGO , NÃO É ELA, É ELE"
+      },
+      {
+        "author": "@SebastiãodosreismarcelinoTomáz",
+        "h_char": 3.493,
+        "text": "CONCORDO COM VOCÊ, ESSE HOMEM SE O BRAVO"
+      },
+      {
+        "author": "@SebastiãodosreismarcelinoTomáz",
+        "h_char": 3.664,
+        "text": "ELE SE SENTE O BRAVO, ESSE É O PAÍS QUE NÓS VIVEVEMOS,"
+      },
+      {
+        "author": "@fabiana-n",
+        "h_char": 3.69,
+        "text": "Claro que já estaria preso"
+      },
+      {
+        "author": "@null9059",
+        "h_char": 3.705,
+        "text": "O megafone deveria processar os dois"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "author": "@Lunari_luna_123",
+        "h_char": 4.652,
+        "text": "​ @DiCristoGTAP 🧍‍♀️lek tu ta realmente achando ok TOCAR SEM CONSENTIMENTO....................faz isso na vida real dog pra tu ver o que acontece contigo"
+      },
+      {
+        "author": "@DiCristoGTAP",
+        "h_char": 4.478,
+        "text": " @strangerwasp  Sim, o gesto de bater na mesa é um recurso retórico e emocional recorrente em debates acalorados, tanto na televisão aberta quanto em podcasts e programas da intern"
+      },
+      {
+        "author": "@DiCristoGTAP",
+        "h_char": 4.417,
+        "text": " @Lunari_luna_123  Pq, só existe o Sasuke com esse tipo de comportamento?"
+      },
+      {
+        "author": "@cortesesperanca7",
+        "h_char": 4.392,
+        "text": "Pessoas deste tipo só querem enfiar guela abaixo a distorção que eles têm , e querem obrigar as pessoas a desconsiderar a realidade e entrar na fantasia deles .\n\nUm homem biológico"
+      },
+      {
+        "author": "@Lunari_luna_123",
+        "h_char": 4.379,
+        "text": " @DiCristoGTAP   \"strangerwasp  Tapa na mesa é algo normal em um debate acalorado, pois trata-se de uma comunicação não verbal ou gesto enfático, que \" mano vc vive num universo pa"
+      },
+      {
+        "author": "@strangerwasp",
+        "h_char": 4.368,
+        "text": "​ @DiCristoGTAP  Você está forçando a barra, esticando o conceito de retórica pra passar pano, pois já tomou um lado. O tapa não é um recurso retórico, pois é, no contexto, um pont"
+      },
+      {
+        "author": "@DiCristoGTAP",
+        "h_char": 4.365,
+        "text": " @CORTAK  Kayque Mendes tem 17 anos amigo."
+      },
+      {
+        "author": "@strangerwasp",
+        "h_char": 4.358,
+        "text": "​ @DiCristoGTAP  Nada a ver isso que você disse. Todo mundo sabe que chamar uma trans de homem é extremamente ofensivo. E justamente por isso foi dito, escalando ainda mais a confu"
+      }
+    ]
+  }
+}

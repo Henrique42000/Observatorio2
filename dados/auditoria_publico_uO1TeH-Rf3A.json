@@ -1,0 +1,85 @@
+{
+  "video_id": "uO1TeH-Rf3A",
+  "gerado_em": "2026-12-09 01:19:34 BRT",
+  "total_comentarios": 0,
+  "autores_unicos": 0,
+  "duracao_video_seg": 886,
+  "curtidas": {
+    "coletado": true,
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0,
+    "maximo": 0,
+    "gini": 0,
+    "pct_zero_likes": 0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 0,
+    "respostas": 0,
+    "taxa_resposta_pct": 0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": []
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 0,
+      "escarnio": 0,
+      "tecnico": 0,
+      "elogio": 0
+    },
+    "percentual": {
+      "neutro": 0,
+      "escarnio": 0,
+      "tecnico": 0,
+      "elogio": 0
+    }
+  },
+  "atores_citados": [],
+  "timestamps": {
+    "total_citacoes": 0,
+    "comentarios_distintos": 0,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": []
+  },
+  "entropia": {
+    "h_char_media": 0,
+    "h_char_mediana": 0,
+    "abaixo_limiar_sintetico": 0,
+    "reacao_afetiva_sem_conteudo": 0
+  },
+  "brigading": {
+    "aplicavel": false,
+    "resolucao_mediana_seg": 86400,
+    "minutos_distintos": 0,
+    "media_por_minuto": 0,
+    "picos_z_maior_3": [],
+    "motivo": "resolução de 86400s impede leitura por minuto nos comentários permanentes"
+  },
+  "reviravoltas_ironicas": [],
+  "catalogo": {
+    "top_likes": [],
+    "com_timestamp": [],
+    "sem_likes": [],
+    "faixa_media": [],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [],
+    "maior_entropia": []
+  }
+}

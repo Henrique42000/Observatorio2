@@ -1,0 +1,622 @@
+{
+  "video_id": "YbAfT7-pc4w",
+  "gerado_em": "2026-11-09 03:34:24 BRT",
+  "total_comentarios": 18,
+  "autores_unicos": 16,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 18,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@luizfernandosouzamoura",
+        "comentarios": 2
+      },
+      {
+        "autor": "@BDalmolin17",
+        "comentarios": 2
+      },
+      {
+        "autor": "@tonyzin_s",
+        "comentarios": 1
+      },
+      {
+        "autor": "@manuelaraujo8761",
+        "comentarios": 1
+      },
+      {
+        "autor": "@SuperBluesTV",
+        "comentarios": 1
+      },
+      {
+        "autor": "@gabriel91213",
+        "comentarios": 1
+      },
+      {
+        "autor": "@seylonbarbosa7312",
+        "comentarios": 1
+      },
+      {
+        "autor": "@gavrisharabi5919",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 13,
+      "elogio": 3,
+      "tecnico": 1,
+      "escarnio": 1
+    },
+    "percentual": {
+      "neutro": 72.2,
+      "elogio": 16.7,
+      "tecnico": 5.6,
+      "escarnio": 5.6
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Donald Trump",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 0,
+    "comentarios_distintos": 0,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": []
+  },
+  "entropia": {
+    "h_char_media": 3.863,
+    "h_char_mediana": 3.93,
+    "abaixo_limiar_sintetico": 1,
+    "reacao_afetiva_sem_conteudo": 0
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgxPCZlRY4UDdjaTvoR4AaABAg.Aaar0sy7Ij5Aaaz-NwXOz9",
+        "author": "@tonyzin_s",
+        "author_id": "UCcz-89ciYRN-hOZABtO9oDg",
+        "text": "Bebê mais detergente irmão, lhe faz bem msm",
+        "like_count": 4,
+        "timestamp": 1789099200
+      },
+      {
+        "id": "UgxPCZlRY4UDdjaTvoR4AaABAg",
+        "author": "@luizfernandosouzamoura",
+        "author_id": "UCbVxpE2gJw9BzWkbzXRVxng",
+        "text": "Esses dois são completamente obcecados pelo EUA depois que TRUMP ganhou pela 2ª vez é claro. Quando era Obama e Biden ambos democratas que praticamente afundaram os EUA ninguem falava nada.",
+        "like_count": 3,
+        "timestamp": 1789095600
+      },
+      {
+        "id": "UgzE0KzjBL_RPwqQz9R4AaABAg",
+        "author": "@manuelaraujo8761",
+        "author_id": "UC9ReFk0-K1EW-fJqOvW5AQw",
+        "text": "Brasil quem te USA, não te ama!!!",
+        "like_count": 2,
+        "timestamp": 1789099200
+      },
+      {
+        "id": "Ugweir4fMTET8vUUVSl4AaABAg",
+        "author": "@SuperBluesTV",
+        "author_id": "UCuYn13qSrzt1R8tn2Av2ZnQ",
+        "text": "Inacreditável, cada frase desse Rubão termina em \"Merrrrda\" \nParece que tem fixação.",
+        "like_count": 1,
+        "timestamp": 1789102800
+      },
+      {
+        "id": "UgzERBt9VPRbBKR9uxV4AaABAg",
+        "author": "@gabriel91213",
+        "author_id": "UCxjUoM6emvKY9tBAhezGqmg",
+        "text": "Perfeito!",
+        "like_count": 1,
+        "timestamp": 1789099200
+      },
+      {
+        "id": "UgxPCZlRY4UDdjaTvoR4AaABAg.Aaar0sy7Ij5Aab2Q0j6l6n",
+        "author": "@seylonbarbosa7312",
+        "author_id": "UC-CXpVTZtpC6wrD3Xb_IWCQ",
+        "text": "Negativo...eles estão falando da decadência dos EUA desde o governo Biden.",
+        "like_count": 1,
+        "timestamp": 1789102800
+      },
+      {
+        "id": "UgwjAhg4pwnAzN1HI5F4AaABAg",
+        "author": "@gavrisharabi5919",
+        "author_id": "UC-2DCcPJ5DwehaPm9_AiuRw",
+        "text": "Certo. Porem falta algumas informacoes.",
+        "like_count": 1,
+        "timestamp": 1789095600
+      },
+      {
+        "id": "Ugy74CXYU4vuT1q6ZgV4AaABAg",
+        "author": "@etradvieira",
+        "author_id": "UCYdpIf3faI81OKPD50u6jIw",
+        "text": "Não sabes absolutamente nada de geopolítica. É só barafunda e clickbait. Se for eleito pra 'deturpado' serás só mais um na casa da parolagem.",
+        "like_count": 1,
+        "timestamp": 1789095600
+      },
+      {
+        "id": "Ugy74CXYU4vuT1q6ZgV4AaABAg.Aaan2nHqhtbAab8D6NhdbL",
+        "author": "@marccellovieira",
+        "author_id": "UCF23pGt_534kbzm7SyMI61A",
+        "text": "E você sabe alguma coisa de geopolítica?",
+        "like_count": 1,
+        "timestamp": 1789106400
+      },
+      {
+        "id": "UgyrJNeTmQpmjCJvNXF4AaABAg",
+        "author": "@RenatoCoração",
+        "author_id": "UCfPLmMWBPFNlkQ2-3_42zmA",
+        "text": "goat",
+        "like_count": 1,
+        "timestamp": 1789088400
+      },
+      {
+        "id": "UgzjK9U97ga9n2BCWiZ4AaABAg",
+        "author": "@BrunoMatsumoto10",
+        "author_id": "UCkbDSqARgPqEZLgsFgmuYtg",
+        "text": "Kkkkkkkkkk fica dando bola pra russete pra você ver 😂",
+        "like_count": 0,
+        "timestamp": 1789110000
+      },
+      {
+        "id": "UgwHRfgrTWDYMUqnjp94AaABAg",
+        "author": "@BDalmolin17",
+        "author_id": "UCNDM3GmOxV0CxOX2JIO3x-A",
+        "text": "Aqui  no Brasil precisamos de mais leis para proteger a propriedade  privada e a a vida de quem nela reside",
+        "like_count": 0,
+        "timestamp": 1789106400
+      },
+      {
+        "id": "UgzCqXLiFwujV-Uq95h4AaABAg",
+        "author": "@BDalmolin17",
+        "author_id": "UCNDM3GmOxV0CxOX2JIO3x-A",
+        "text": "Na minha cidade tem esses agiotas colombianos, so pegam empresarios do comercio da cidade.",
+        "like_count": 0,
+        "timestamp": 1789106400
+      },
+      {
+        "id": "Ugx2NH7_Otsiz6vVUKt4AaABAg",
+        "author": "@osvaldinhonettao",
+        "author_id": "UCJaCHrk8x7lNbRQqbYyu9aw",
+        "text": "Brasil não produz nada e tamo aí vivo",
+        "like_count": 0,
+        "timestamp": 1789106400
+      },
+      {
+        "id": "UgxlF_ovuf2uwreMmDd4AaABAg",
+        "author": "@gamer22-j8p",
+        "author_id": "UCbz4lDwyd_nSb5U9phGxxIQ",
+        "text": "Foi a Nova York em 2010. Linda , limpa. Voltei 1 ano atrás. Muito suja, muito drogado, muito mendigo. Uma bosta",
+        "like_count": 0,
+        "timestamp": 1789099200
+      },
+      {
+        "id": "Ugy39qR1iF853JYSf114AaABAg",
+        "author": "@VariantHome",
+        "author_id": "UCry5iD4YEFh_vVRk6Z4lB_Q",
+        "text": "É engraçado ver esses dois velhos obsoletos e retrógrados torcendo contra os EUA.",
+        "like_count": 0,
+        "timestamp": 1789095600
+      },
+      {
+        "id": "UgxPCZlRY4UDdjaTvoR4AaABAg.Aaar0sy7Ij5AabCpEEqK_y",
+        "author": "@luizfernandosouzamoura",
+        "author_id": "UCbVxpE2gJw9BzWkbzXRVxng",
+        "text": " @seylonbarbosa7312  me prove",
+        "like_count": 0,
+        "timestamp": 1789110000
+      },
+      {
+        "id": "UgyN8F5hFVoC83Z-1VV4AaABAg",
+        "author": "@portantiolo",
+        "author_id": "UCfEzIDym8d5XvchuTIr7b_Q",
+        "text": "Os americanos estão obesos mórbidos e viciados em fentanil.",
+        "like_count": 0,
+        "timestamp": 1789092000
+      }
+    ],
+    "com_timestamp": [],
+    "sem_likes": [
+      {
+        "id": "UgxPCZlRY4UDdjaTvoR4AaABAg.Aaar0sy7Ij5Aaaz-NwXOz9",
+        "author": "@tonyzin_s",
+        "author_id": "UCcz-89ciYRN-hOZABtO9oDg",
+        "text": "Bebê mais detergente irmão, lhe faz bem msm",
+        "like_count": 4,
+        "timestamp": 1789099200
+      },
+      {
+        "id": "UgxPCZlRY4UDdjaTvoR4AaABAg",
+        "author": "@luizfernandosouzamoura",
+        "author_id": "UCbVxpE2gJw9BzWkbzXRVxng",
+        "text": "Esses dois são completamente obcecados pelo EUA depois que TRUMP ganhou pela 2ª vez é claro. Quando era Obama e Biden ambos democratas que praticamente afundaram os EUA ninguem falava nada.",
+        "like_count": 3,
+        "timestamp": 1789095600
+      },
+      {
+        "id": "UgzE0KzjBL_RPwqQz9R4AaABAg",
+        "author": "@manuelaraujo8761",
+        "author_id": "UC9ReFk0-K1EW-fJqOvW5AQw",
+        "text": "Brasil quem te USA, não te ama!!!",
+        "like_count": 2,
+        "timestamp": 1789099200
+      },
+      {
+        "id": "Ugweir4fMTET8vUUVSl4AaABAg",
+        "author": "@SuperBluesTV",
+        "author_id": "UCuYn13qSrzt1R8tn2Av2ZnQ",
+        "text": "Inacreditável, cada frase desse Rubão termina em \"Merrrrda\" \nParece que tem fixação.",
+        "like_count": 1,
+        "timestamp": 1789102800
+      },
+      {
+        "id": "UgzERBt9VPRbBKR9uxV4AaABAg",
+        "author": "@gabriel91213",
+        "author_id": "UCxjUoM6emvKY9tBAhezGqmg",
+        "text": "Perfeito!",
+        "like_count": 1,
+        "timestamp": 1789099200
+      },
+      {
+        "id": "UgxPCZlRY4UDdjaTvoR4AaABAg.Aaar0sy7Ij5Aab2Q0j6l6n",
+        "author": "@seylonbarbosa7312",
+        "author_id": "UC-CXpVTZtpC6wrD3Xb_IWCQ",
+        "text": "Negativo...eles estão falando da decadência dos EUA desde o governo Biden.",
+        "like_count": 1,
+        "timestamp": 1789102800
+      },
+      {
+        "id": "UgwjAhg4pwnAzN1HI5F4AaABAg",
+        "author": "@gavrisharabi5919",
+        "author_id": "UC-2DCcPJ5DwehaPm9_AiuRw",
+        "text": "Certo. Porem falta algumas informacoes.",
+        "like_count": 1,
+        "timestamp": 1789095600
+      },
+      {
+        "id": "Ugy74CXYU4vuT1q6ZgV4AaABAg",
+        "author": "@etradvieira",
+        "author_id": "UCYdpIf3faI81OKPD50u6jIw",
+        "text": "Não sabes absolutamente nada de geopolítica. É só barafunda e clickbait. Se for eleito pra 'deturpado' serás só mais um na casa da parolagem.",
+        "like_count": 1,
+        "timestamp": 1789095600
+      },
+      {
+        "id": "Ugy74CXYU4vuT1q6ZgV4AaABAg.Aaan2nHqhtbAab8D6NhdbL",
+        "author": "@marccellovieira",
+        "author_id": "UCF23pGt_534kbzm7SyMI61A",
+        "text": "E você sabe alguma coisa de geopolítica?",
+        "like_count": 1,
+        "timestamp": 1789106400
+      },
+      {
+        "id": "UgyrJNeTmQpmjCJvNXF4AaABAg",
+        "author": "@RenatoCoração",
+        "author_id": "UCfPLmMWBPFNlkQ2-3_42zmA",
+        "text": "goat",
+        "like_count": 1,
+        "timestamp": 1789088400
+      },
+      {
+        "id": "UgzjK9U97ga9n2BCWiZ4AaABAg",
+        "author": "@BrunoMatsumoto10",
+        "author_id": "UCkbDSqARgPqEZLgsFgmuYtg",
+        "text": "Kkkkkkkkkk fica dando bola pra russete pra você ver 😂",
+        "like_count": 0,
+        "timestamp": 1789110000
+      },
+      {
+        "id": "UgwHRfgrTWDYMUqnjp94AaABAg",
+        "author": "@BDalmolin17",
+        "author_id": "UCNDM3GmOxV0CxOX2JIO3x-A",
+        "text": "Aqui  no Brasil precisamos de mais leis para proteger a propriedade  privada e a a vida de quem nela reside",
+        "like_count": 0,
+        "timestamp": 1789106400
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "Ugweir4fMTET8vUUVSl4AaABAg",
+        "author": "@SuperBluesTV",
+        "author_id": "UCuYn13qSrzt1R8tn2Av2ZnQ",
+        "text": "Inacreditável, cada frase desse Rubão termina em \"Merrrrda\" \nParece que tem fixação.",
+        "like_count": 1,
+        "timestamp": 1789102800
+      },
+      {
+        "id": "UgzERBt9VPRbBKR9uxV4AaABAg",
+        "author": "@gabriel91213",
+        "author_id": "UCxjUoM6emvKY9tBAhezGqmg",
+        "text": "Perfeito!",
+        "like_count": 1,
+        "timestamp": 1789099200
+      },
+      {
+        "id": "UgxPCZlRY4UDdjaTvoR4AaABAg.Aaar0sy7Ij5Aab2Q0j6l6n",
+        "author": "@seylonbarbosa7312",
+        "author_id": "UC-CXpVTZtpC6wrD3Xb_IWCQ",
+        "text": "Negativo...eles estão falando da decadência dos EUA desde o governo Biden.",
+        "like_count": 1,
+        "timestamp": 1789102800
+      },
+      {
+        "id": "UgwjAhg4pwnAzN1HI5F4AaABAg",
+        "author": "@gavrisharabi5919",
+        "author_id": "UC-2DCcPJ5DwehaPm9_AiuRw",
+        "text": "Certo. Porem falta algumas informacoes.",
+        "like_count": 1,
+        "timestamp": 1789095600
+      },
+      {
+        "id": "Ugy74CXYU4vuT1q6ZgV4AaABAg",
+        "author": "@etradvieira",
+        "author_id": "UCYdpIf3faI81OKPD50u6jIw",
+        "text": "Não sabes absolutamente nada de geopolítica. É só barafunda e clickbait. Se for eleito pra 'deturpado' serás só mais um na casa da parolagem.",
+        "like_count": 1,
+        "timestamp": 1789095600
+      },
+      {
+        "id": "Ugy74CXYU4vuT1q6ZgV4AaABAg.Aaan2nHqhtbAab8D6NhdbL",
+        "author": "@marccellovieira",
+        "author_id": "UCF23pGt_534kbzm7SyMI61A",
+        "text": "E você sabe alguma coisa de geopolítica?",
+        "like_count": 1,
+        "timestamp": 1789106400
+      },
+      {
+        "id": "UgyrJNeTmQpmjCJvNXF4AaABAg",
+        "author": "@RenatoCoração",
+        "author_id": "UCfPLmMWBPFNlkQ2-3_42zmA",
+        "text": "goat",
+        "like_count": 1,
+        "timestamp": 1789088400
+      },
+      {
+        "id": "UgzjK9U97ga9n2BCWiZ4AaABAg",
+        "author": "@BrunoMatsumoto10",
+        "author_id": "UCkbDSqARgPqEZLgsFgmuYtg",
+        "text": "Kkkkkkkkkk fica dando bola pra russete pra você ver 😂",
+        "like_count": 0,
+        "timestamp": 1789110000
+      },
+      {
+        "id": "UgwHRfgrTWDYMUqnjp94AaABAg",
+        "author": "@BDalmolin17",
+        "author_id": "UCNDM3GmOxV0CxOX2JIO3x-A",
+        "text": "Aqui  no Brasil precisamos de mais leis para proteger a propriedade  privada e a a vida de quem nela reside",
+        "like_count": 0,
+        "timestamp": 1789106400
+      },
+      {
+        "id": "UgzCqXLiFwujV-Uq95h4AaABAg",
+        "author": "@BDalmolin17",
+        "author_id": "UCNDM3GmOxV0CxOX2JIO3x-A",
+        "text": "Na minha cidade tem esses agiotas colombianos, so pegam empresarios do comercio da cidade.",
+        "like_count": 0,
+        "timestamp": 1789106400
+      },
+      {
+        "id": "Ugx2NH7_Otsiz6vVUKt4AaABAg",
+        "author": "@osvaldinhonettao",
+        "author_id": "UCJaCHrk8x7lNbRQqbYyu9aw",
+        "text": "Brasil não produz nada e tamo aí vivo",
+        "like_count": 0,
+        "timestamp": 1789106400
+      },
+      {
+        "id": "UgxlF_ovuf2uwreMmDd4AaABAg",
+        "author": "@gamer22-j8p",
+        "author_id": "UCbz4lDwyd_nSb5U9phGxxIQ",
+        "text": "Foi a Nova York em 2010. Linda , limpa. Voltei 1 ano atrás. Muito suja, muito drogado, muito mendigo. Uma bosta",
+        "like_count": 0,
+        "timestamp": 1789099200
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@RenatoCoração",
+        "likes": 0,
+        "h_char": 2.0,
+        "chars": 4,
+        "emoji_puro": false,
+        "texto": "goat"
+      },
+      {
+        "autor": "@gabriel91213",
+        "likes": 0,
+        "h_char": 2.95,
+        "chars": 9,
+        "emoji_puro": false,
+        "texto": "Perfeito!"
+      },
+      {
+        "autor": "@BDalmolin17",
+        "likes": 0,
+        "h_char": 3.76,
+        "chars": 107,
+        "emoji_puro": false,
+        "texto": "Aqui  no Brasil precisamos de mais leis para proteger a propriedade  privada e a a vida de quem nela reside"
+      },
+      {
+        "autor": "@BDalmolin17",
+        "likes": 0,
+        "h_char": 3.81,
+        "chars": 90,
+        "emoji_puro": false,
+        "texto": "Na minha cidade tem esses agiotas colombianos, so pegam empresarios do comercio da cidade."
+      },
+      {
+        "autor": "@BrunoMatsumoto10",
+        "likes": 0,
+        "h_char": 3.85,
+        "chars": 53,
+        "emoji_puro": false,
+        "texto": "Kkkkkkkkkk fica dando bola pra russete pra você ver 😂"
+      },
+      {
+        "autor": "@gavrisharabi5919",
+        "likes": 0,
+        "h_char": 3.88,
+        "chars": 39,
+        "emoji_puro": false,
+        "texto": "Certo. Porem falta algumas informacoes."
+      },
+      {
+        "autor": "@VariantHome",
+        "likes": 0,
+        "h_char": 3.91,
+        "chars": 81,
+        "emoji_puro": false,
+        "texto": "É engraçado ver esses dois velhos obsoletos e retrógrados torcendo contra os EUA."
+      },
+      {
+        "autor": "@portantiolo",
+        "likes": 0,
+        "h_char": 3.91,
+        "chars": 59,
+        "emoji_puro": false,
+        "texto": "Os americanos estão obesos mórbidos e viciados em fentanil."
+      },
+      {
+        "autor": "@osvaldinhonettao",
+        "likes": 0,
+        "h_char": 3.92,
+        "chars": 37,
+        "emoji_puro": false,
+        "texto": "Brasil não produz nada e tamo aí vivo"
+      },
+      {
+        "autor": "@luizfernandosouzamoura",
+        "likes": 0,
+        "h_char": 3.94,
+        "chars": 29,
+        "emoji_puro": false,
+        "texto": " @seylonbarbosa7312  me prove"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@luizfernandosouzamoura",
+        "likes": 0,
+        "h_char": 4.51,
+        "chars": 189,
+        "emoji_puro": false,
+        "texto": "Esses dois são completamente obcecados pelo EUA depois que TRUMP ganhou pela 2ª vez é claro. Quando era Obama e Biden ambos democratas que praticamente afundaram os EUA ninguem falava nada."
+      },
+      {
+        "autor": "@gamer22-j8p",
+        "likes": 0,
+        "h_char": 4.45,
+        "chars": 111,
+        "emoji_puro": false,
+        "texto": "Foi a Nova York em 2010. Linda , limpa. Voltei 1 ano atrás. Muito suja, muito drogado, muito mendigo. Uma bosta"
+      },
+      {
+        "autor": "@SuperBluesTV",
+        "likes": 0,
+        "h_char": 4.3,
+        "chars": 84,
+        "emoji_puro": false,
+        "texto": "Inacreditável, cada frase desse Rubão termina em \"Merrrrda\" \nParece que tem fixação."
+      },
+      {
+        "autor": "@etradvieira",
+        "likes": 0,
+        "h_char": 4.28,
+        "chars": 141,
+        "emoji_puro": false,
+        "texto": "Não sabes absolutamente nada de geopolítica. É só barafunda e clickbait. Se for eleito pra 'deturpado' serás só mais um na casa da parolagem."
+      },
+      {
+        "autor": "@manuelaraujo8761",
+        "likes": 0,
+        "h_char": 4.08,
+        "chars": 33,
+        "emoji_puro": false,
+        "texto": "Brasil quem te USA, não te ama!!!"
+      },
+      {
+        "autor": "@seylonbarbosa7312",
+        "likes": 0,
+        "h_char": 4.02,
+        "chars": 74,
+        "emoji_puro": false,
+        "texto": "Negativo...eles estão falando da decadência dos EUA desde o governo Biden."
+      },
+      {
+        "autor": "@marccellovieira",
+        "likes": 0,
+        "h_char": 4.0,
+        "chars": 40,
+        "emoji_puro": false,
+        "texto": "E você sabe alguma coisa de geopolítica?"
+      },
+      {
+        "autor": "@tonyzin_s",
+        "likes": 0,
+        "h_char": 3.97,
+        "chars": 43,
+        "emoji_puro": false,
+        "texto": "Bebê mais detergente irmão, lhe faz bem msm"
+      },
+      {
+        "autor": "@luizfernandosouzamoura",
+        "likes": 0,
+        "h_char": 3.94,
+        "chars": 29,
+        "emoji_puro": false,
+        "texto": " @seylonbarbosa7312  me prove"
+      },
+      {
+        "autor": "@osvaldinhonettao",
+        "likes": 0,
+        "h_char": 3.92,
+        "chars": 37,
+        "emoji_puro": false,
+        "texto": "Brasil não produz nada e tamo aí vivo"
+      }
+    ]
+  }
+}

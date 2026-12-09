@@ -1,0 +1,793 @@
+{
+  "video_id": "ojqjLqd9E80",
+  "gerado_em": "2026-11-09 03:34:40 BRT",
+  "total_comentarios": 110,
+  "autores_unicos": 80,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 110,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@o_raul_sena",
+        "comentarios": 6
+      },
+      {
+        "autor": "@lucasmoreira1288",
+        "comentarios": 5
+      },
+      {
+        "autor": "@Focus.astron",
+        "comentarios": 5
+      },
+      {
+        "autor": "@JulianoKM10",
+        "comentarios": 3
+      },
+      {
+        "autor": "@JotaT__",
+        "comentarios": 3
+      },
+      {
+        "autor": "@Gustavo_Gostoso",
+        "comentarios": 2
+      },
+      {
+        "autor": "@joaorafaeloliveira1781",
+        "comentarios": 2
+      },
+      {
+        "autor": "@osvaldocaruso2510",
+        "comentarios": 2
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 70,
+      "escarnio": 25,
+      "indignacao": 6,
+      "tecnico": 6,
+      "elogio": 3
+    },
+    "percentual": {
+      "neutro": 63.6,
+      "escarnio": 22.7,
+      "indignacao": 5.5,
+      "tecnico": 5.5,
+      "elogio": 2.7
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 19,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 3,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "André Mendonça",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "STF",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 2,
+    "comentarios_distintos": 2,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "06:20",
+        "segundos": 380,
+        "autor": "@LUBRAX15W40",
+        "likes": 0,
+        "texto": "6:20 Petry é o Tamir 2.0 do Arthur."
+      },
+      {
+        "minuto": "08:12",
+        "segundos": 492,
+        "autor": "@Jonas_C._Schneider",
+        "likes": 0,
+        "texto": "8:12 mas o proprio Renato falou q em todos os podcasts q ele fosse iria ir lá bater nele, tá em alguma live ou video aí. Não falou que ia matar mas q iria cobrir de porrada. Tipico dos sem argumentos, e tudo o q foi fala"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.962,
+    "h_char_mediana": 4.05,
+    "abaixo_limiar_sintetico": 1,
+    "reacao_afetiva_sem_conteudo": 0
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgwBsIoi0ooAfwr8rDF4AaABAg",
+        "author": "@paulodavid1241",
+        "author_id": "UC2GBSOie2Cn_m-8vTQvWD2A",
+        "text": "É incrível como um homem único cara consegue desestabilizar um partido e um grupo político inteiro 😂😂",
+        "timestamp": 1790172900,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyhLAwbpAEJZk6OJwJ4AaABAg",
+        "author": "@alanxalves",
+        "author_id": "UCPUUIXzi2LfB6LhQC5-BTRw",
+        "text": "zero credibilidade nao importa o que ele fale, pelo certo ou errado, Arthur e nada sao a mesma coisa.",
+        "timestamp": 1790172480,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyfM80ocuWloZ7DmTd4AaABAg",
+        "author": "@bananaefeijoada",
+        "author_id": "UCT948jIIbeWTbCcCICRkEoA",
+        "text": "É essa direita que acha que vai ganhar da esquerda? os caras parecem barata tonta se batendo uma na outra. Olha as picuinhas que eles tem entre eles proprios...Conseguem ser piores até que a familia Bolsonaro.\n\nA direita de hoje é a mesma esquerda de 2018 que os caras não conseguiam se entender.\n\nEssas briguinhas só atingem o publico de lunáticos que ficam o dia todo vendo conteudos duvidosos de politica...voces realmente acham que o povão tá vendo ou ligando pra isso ?",
+        "timestamp": 1790172120,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxycWqU0J6rddeaNi94AaABAg",
+        "author": "@rarecandy9581",
+        "author_id": "UC8elPiZCGiQwzm7gqFmkbrQ",
+        "text": "Eu acredito no Nando Moura",
+        "timestamp": 1790170320,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwGcFzkwcZX17fAVkF4AaABAg",
+        "author": "@giovannidamatta5989",
+        "author_id": "UCYvnNrytK-Htop3-k0_DeSQ",
+        "text": "Falaram, falaram e não falaram porra nenhuma!",
+        "timestamp": 1790169840,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwGcFzkwcZX17fAVkF4AaABAg.Ab5v24Bp2UuAb5x5tRPAnx",
+        "author": "@olorinyazaki9443",
+        "author_id": "UCkhsj_PBrgbIiqXKbNL7JgA",
+        "text": "\"fazendo coisas envolvendo menor de idade\" e nao falou nada? Repense o que significa \"nada\" para você",
+        "timestamp": 1790170920,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxjRoVAPmv35i7P8m94AaABAg",
+        "author": "@lucasmoreira1288",
+        "author_id": "UC9neOd7kultyyTp1WVVXbEA",
+        "text": "Peguei nojo nesse Nando Moura. O massa é que ninguém liga pra ele.",
+        "timestamp": 1790169780,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzZ_olD_kFuotIiNex4AaABAg",
+        "author": "@Gustavo_Gostoso",
+        "author_id": "UCs9EWaOn6z-oLv3xLnWXz4Q",
+        "text": "Esse cú de areia não ganha nem pra síndico de de barracão.",
+        "timestamp": 1790169660,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwgooJV1CZAr7FNagB4AaABAg",
+        "author": "@joaorafaeloliveira1781",
+        "author_id": "UCwztQlBDfsb6xpPmmo7iS-w",
+        "text": "Caramba, um cabeludo destruiu um partido político",
+        "timestamp": 1790168400,
+        "like_count": 7,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyFxwAACPAHD50MHtJ4AaABAg",
+        "author": "@joaorafaeloliveira1781",
+        "author_id": "UCwztQlBDfsb6xpPmmo7iS-w",
+        "text": "Que loucura, Nando Moura acusa (com provas) o MBL de vinculos com neonazistas, mostra falas neonazistas de diversos membros, aparente mal uso do dinheiro, assédio juridico etc etc etc \n\nJa o Arthur vem falar de conta fake no twitter pra falar mal de partido político? Esses caras acham que o Brasileiro é burro pra fazer essa equivalência",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzdFUg9Go-fv9Dn3Ol4AaABAg",
+        "author": "@JulianoKM10",
+        "author_id": "UCYaYAhsznuF4CQzBAlfAYuA",
+        "text": "Incrível como nos comentários do Flow só tem gente do MBL e aqui no Vilela só tem gado de batalha.",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzxhCmvf2evmoQJJId4AaABAg",
+        "author": "@alexrobledodacosta1120",
+        "author_id": "UC7C1WO_-bqF3CED5Lv2ZysQ",
+        "text": "O Nando se queimou com geral que ele dizia gostar",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwfWkG0g0dRaDVWjDZ4AaABAg",
+        "author": "@Thetrader-r4e",
+        "author_id": "UCjy4mNB1BNY4vVz-AkDYixw",
+        "text": "será que o arthur entenderia alguem se descontrolar e bater nele na rua por toda hipocrisia e mentiras que ele conta no canal dele ? por ter traído todo um povo que confiou no MBL, que hoje pega fundão, se associa a funkeiros, vota com o PT em projetos absurdos como batizar gasolina... será que ele apanharia de boa e pensando \" poxa eu entendo \" ?",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwfWkG0g0dRaDVWjDZ4AaABAg.Ab5qgA1XU4TAb5rQ275qdV",
+        "author": "@o_raul_sena",
+        "author_id": "UCmbrGwEkhvb7C9qmh-w-ssQ",
+        "text": "semi-letrado",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzWmFparFydgkRxRL94AaABAg",
+        "author": "@Gustavo_Gostoso",
+        "author_id": "UCs9EWaOn6z-oLv3xLnWXz4Q",
+        "text": "Botar mão no fogo 🔥 😂😂😂 esses cara são comédia 🎭",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwfn_eUVKWgl-n61Zp4AaABAg",
+        "author": "@immany5562",
+        "author_id": "UCbApVE3f-0TBuc3aA5kgnLw",
+        "text": "NAO ASSISTIREI MAIS INTELIGENCIA....  NAO TEM COMO  IGNORAR , NORMALIZAR OQUE SAIU DA BOCA DESSES CARAS DO MBL",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwfn_eUVKWgl-n61Zp4AaABAg.Ab5q6-17NxtAb5rW2UL9eG",
+        "author": "@o_raul_sena",
+        "author_id": "UCmbrGwEkhvb7C9qmh-w-ssQ",
+        "text": "nossa, a cadelinha do nandinho ta ofendida",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgygtF7djiiu4MIJhxd4AaABAg",
+        "author": "@rr9229",
+        "author_id": "UCAMGGl3JiGTn89_24V2q9yA",
+        "text": "Arthur, Nando tem tara em vc! Kkkkkk...\nFicou tristinho pq vc falou que não era amigo dele... \nDa uma chupetinha pra Nando que ele se acalma. Kkkk...",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwrhw9KaA7gG54Bl0B4AaABAg",
+        "author": "@paulomel9294",
+        "author_id": "UC70Th6rocZkld5UkTr9Kw9A",
+        "text": "Mamãe chapei o nando nao fez nada demais e nada a mais que vcs ja fizeram",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxWoxj7fMg4eiN5jxp4AaABAg",
+        "author": "@JotaT__",
+        "author_id": "UCbetaYQZumDu6TFfiB6obhA",
+        "text": "Tem um vídeo do Nicolelis acho que no próprio inteligência, que ele cita esse cara ai que o MBL trouxe pra fazer uma palestra!\n\nQuem tiver a coragem procura!!!",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxWoxj7fMg4eiN5jxp4AaABAg.Ab5pRDVadJwAb5qmVpnvCP",
+        "author": "@o_raul_sena",
+        "author_id": "UCmbrGwEkhvb7C9qmh-w-ssQ",
+        "text": "semi-letrado",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxmRIysaPKtuQhnENZ4AaABAg",
+        "author": "@JotaT__",
+        "author_id": "UCbetaYQZumDu6TFfiB6obhA",
+        "text": "O que o Nando fez não importa!\n\nNão sou fã do Nando Moura!\nEle só mostrou o que vocês falaram, e não tem como vcs defender o que vcs mesmo falaram, isso que vcs nunca vão conseguir desfazer!!!",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzdeNIc1K5DmCgda0N4AaABAg",
+        "author": "@AndreNascimento07",
+        "author_id": "UC6TgCmUFrJDkus3p0DYjs6g",
+        "text": "Mas esse Arthur é irritante para caraleo, independente de Nando. O cara nunca está errado, que cara bosta demais … ojeriza desse verme🤦🏽‍♂️🤦🏽‍♂️",
+        "timestamp": 1790168400,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwbotsy-24hnPcpPxN4AaABAg",
+        "author": "@Jeffpcouto",
+        "author_id": "UCmtmLJ0_CvrhvfJZSd18k_g",
+        "text": "Kkk ameaçou sim",
+        "timestamp": 1790168400,
+        "like_count": 3,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugw5kQ6ykkCu-ozq6bd4AaABAg",
+        "author": "@osvaldocaruso2510",
+        "author_id": "UCy2AK6Lrt9Ws5kRnYb770gQ",
+        "text": "\"Vamos questionar tudo!!!\".............mas pera, até certo ponto, tá?",
+        "timestamp": 1790168400,
+        "like_count": 24,
+        "reply_count": 0
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "Ugz2-iOmFCZZnvHLr_14AaABAg",
+        "author": "@Jonas_C._Schneider",
+        "author_id": "UCwdgnYkv-rtUUGqyz3qceVg",
+        "text": "8:12 mas o proprio Renato falou q em todos os podcasts q ele fosse iria ir lá bater nele, tá em alguma live ou video aí. Não falou que ia matar mas q iria cobrir de porrada. Tipico dos sem argumentos, e tudo o q foi falado até agora q vi no podcast e nos cortes não tem nada de provas, só um diz que me disse e um amigo, eu tenho prints q te mostrarei tudinho no final quando desligar as câmeras, ué?  Pq não mostra pro público?",
+        "timestamp": 1790164800,
+        "like_count": 3,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxUovVtVuNjIvPh5wF4AaABAg",
+        "author": "@LUBRAX15W40",
+        "author_id": "UC94K2vJ9qZzXwY7n9BcGngA",
+        "text": "6:20 Petry é o Tamir 2.0 do Arthur.",
+        "timestamp": 1790143200,
+        "like_count": 5,
+        "reply_count": 0
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgwBsIoi0ooAfwr8rDF4AaABAg",
+        "author": "@paulodavid1241",
+        "author_id": "UC2GBSOie2Cn_m-8vTQvWD2A",
+        "text": "É incrível como um homem único cara consegue desestabilizar um partido e um grupo político inteiro 😂😂",
+        "timestamp": 1790172900,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyhLAwbpAEJZk6OJwJ4AaABAg",
+        "author": "@alanxalves",
+        "author_id": "UCPUUIXzi2LfB6LhQC5-BTRw",
+        "text": "zero credibilidade nao importa o que ele fale, pelo certo ou errado, Arthur e nada sao a mesma coisa.",
+        "timestamp": 1790172480,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyfM80ocuWloZ7DmTd4AaABAg",
+        "author": "@bananaefeijoada",
+        "author_id": "UCT948jIIbeWTbCcCICRkEoA",
+        "text": "É essa direita que acha que vai ganhar da esquerda? os caras parecem barata tonta se batendo uma na outra. Olha as picuinhas que eles tem entre eles proprios...Conseguem ser piores até que a familia Bolsonaro.\n\nA direita de hoje é a mesma esquerda de 2018 que os caras não conseguiam se entender.\n\nEssas briguinhas só atingem o publico de lunáticos que ficam o dia todo vendo conteudos duvidosos de politica...voces realmente acham que o povão tá vendo ou ligando pra isso ?",
+        "timestamp": 1790172120,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxycWqU0J6rddeaNi94AaABAg",
+        "author": "@rarecandy9581",
+        "author_id": "UC8elPiZCGiQwzm7gqFmkbrQ",
+        "text": "Eu acredito no Nando Moura",
+        "timestamp": 1790170320,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwGcFzkwcZX17fAVkF4AaABAg",
+        "author": "@giovannidamatta5989",
+        "author_id": "UCYvnNrytK-Htop3-k0_DeSQ",
+        "text": "Falaram, falaram e não falaram porra nenhuma!",
+        "timestamp": 1790169840,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwGcFzkwcZX17fAVkF4AaABAg.Ab5v24Bp2UuAb5x5tRPAnx",
+        "author": "@olorinyazaki9443",
+        "author_id": "UCkhsj_PBrgbIiqXKbNL7JgA",
+        "text": "\"fazendo coisas envolvendo menor de idade\" e nao falou nada? Repense o que significa \"nada\" para você",
+        "timestamp": 1790170920,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxjRoVAPmv35i7P8m94AaABAg",
+        "author": "@lucasmoreira1288",
+        "author_id": "UC9neOd7kultyyTp1WVVXbEA",
+        "text": "Peguei nojo nesse Nando Moura. O massa é que ninguém liga pra ele.",
+        "timestamp": 1790169780,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzZ_olD_kFuotIiNex4AaABAg",
+        "author": "@Gustavo_Gostoso",
+        "author_id": "UCs9EWaOn6z-oLv3xLnWXz4Q",
+        "text": "Esse cú de areia não ganha nem pra síndico de de barracão.",
+        "timestamp": 1790169660,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwgooJV1CZAr7FNagB4AaABAg",
+        "author": "@joaorafaeloliveira1781",
+        "author_id": "UCwztQlBDfsb6xpPmmo7iS-w",
+        "text": "Caramba, um cabeludo destruiu um partido político",
+        "timestamp": 1790168400,
+        "like_count": 7,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyFxwAACPAHD50MHtJ4AaABAg",
+        "author": "@joaorafaeloliveira1781",
+        "author_id": "UCwztQlBDfsb6xpPmmo7iS-w",
+        "text": "Que loucura, Nando Moura acusa (com provas) o MBL de vinculos com neonazistas, mostra falas neonazistas de diversos membros, aparente mal uso do dinheiro, assédio juridico etc etc etc \n\nJa o Arthur vem falar de conta fake no twitter pra falar mal de partido político? Esses caras acham que o Brasileiro é burro pra fazer essa equivalência",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzdFUg9Go-fv9Dn3Ol4AaABAg",
+        "author": "@JulianoKM10",
+        "author_id": "UCYaYAhsznuF4CQzBAlfAYuA",
+        "text": "Incrível como nos comentários do Flow só tem gente do MBL e aqui no Vilela só tem gado de batalha.",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzxhCmvf2evmoQJJId4AaABAg",
+        "author": "@alexrobledodacosta1120",
+        "author_id": "UC7C1WO_-bqF3CED5Lv2ZysQ",
+        "text": "O Nando se queimou com geral que ele dizia gostar",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "reply_count": 0
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "Ugz9miE0xavh4XcaNMZ4AaABAg",
+        "author": "@SergioGabrielApolinariodeMatto",
+        "author_id": "UC47cQ7CZW7E7Yq1n8lqTuHg",
+        "text": "Esse gnomo da lingueta acha que tem que opinar sobre os outros, deveria ter vergonha na cara e sumir da vida pública depois do que falou das Ucranianas.",
+        "timestamp": 1790164800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugzakl3PTQwwbFmhL5F4AaABAg",
+        "author": "@tonyneto6228",
+        "author_id": "UCdTwv35N2bOVBmtz65rCBNA",
+        "text": "perai... o nando é irrelevante e vcs tao desesperado ligando pra podcast pra sabert do nando? ashuashushau ligando pro danilo gentili pra pedir ajuda saasuhsahuhu",
+        "timestamp": 1790164800,
+        "like_count": 3,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx5KlB5QepnqDEV4O14AaABAg",
+        "author": "@guilhermeguilherme9305",
+        "author_id": "UC5wOs7LMBNg4lD4_kB64DUg",
+        "text": "O futuro será GULOSO",
+        "timestamp": 1790164800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugzt8g8EQS-zQAabbdh4AaABAg",
+        "author": "@CORTESAVENTUREIROS",
+        "author_id": "UCCkEdM9QtDqz7ji8MFe_wow",
+        "text": "Acompanho o nando desde o início do canal NANDO MOURA.\nme intristece muito notar que hoje ele prega exatamente o que tanto combateu.\nSempre falou tanto em máquina de moer reputação.\nHoje quem se tornou essa máquina?\nO tempo é cruel, traz a tona o verdadeiro caráter das pessoas.",
+        "timestamp": 1790164800,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugzt8g8EQS-zQAabbdh4AaABAg.Ab5hw9-N0ryAb5nTJRGDRn",
+        "author": "@LucreziaCacciatore",
+        "author_id": "UCLAMOz7pq9nBdfQgNA61CrQ",
+        "text": "Cobrar político = moer reputação\nAchei que a lei Danilo Gentili ia liberar xingar político. Mas se for do Missão não pode criticar né?",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwR3bPm941LFQJiPw94AaABAg",
+        "author": "@DuTeodoro78",
+        "author_id": "UCkCLQKrdSst9Oq_lpVybaEg",
+        "text": "Nando moura se tornou tudo aquilo que ele mais odiava ele tornou o proprio coringa",
+        "timestamp": 1790164800,
+        "like_count": 3,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugw5ngf3NqUrrT68Bal4AaABAg",
+        "author": "@FranciscoJuniorLourenço",
+        "author_id": "UC3iha4l2qcr4B5CyarJ59xw",
+        "text": "Esses caras do mbl são uns picaretas.",
+        "timestamp": 1790161200,
+        "like_count": 15,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwEx-aZ7TSXa029edR4AaABAg",
+        "author": "@feernandodearaujo",
+        "author_id": "UCUZkhgAR5U6I2xF66Ss_fVw",
+        "text": "Supreende demais ver o artur falar o que esta falando, ele que começou lá atras questionando a galera de esquerda, o pessoal tudo querendo bater nele, ele sequer diz que o leo esta errado, vi ele justificando o tapa, nada alem disso. Ainda continuo achando que o kim é bom, o MBL que o estraga. 👍🏾",
+        "timestamp": 1790161200,
+        "like_count": 7,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwEx-aZ7TSXa029edR4AaABAg.Ab5g030Ki_DAb5kJvGvEWH",
+        "author": "@GTzz",
+        "author_id": "UCVR_6o-gca5lNqyQQdKI1lA",
+        "text": "Uma coisa é voce ir em uma manifestação e apanhar devido a fazer perguntas, outra coisa é voce passar 2 anos ouvindo um cara mentir para o mundo todo sobre voce todo dia, as 2 coisas não são iguais e se voce não consegue ver a diferença entre as 2 hoje, quem sabe algum dia consiga.",
+        "timestamp": 1790164800,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwEx-aZ7TSXa029edR4AaABAg.Ab5g030Ki_DAb5nA--eJOo",
+        "author": "@LucreziaCacciatore",
+        "author_id": "UCLAMOz7pq9nBdfQgNA61CrQ",
+        "text": "@GTzz “hoje é tapa na cara, quando a gente tiver o poder então é prendeu e matou” espero que um dia você entenda o significado disso",
+        "timestamp": 1790164800,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwEx-aZ7TSXa029edR4AaABAg.Ab5g030Ki_DAb5uyBRx3as",
+        "author": "@GTzz",
+        "author_id": "UCVR_6o-gca5lNqyQQdKI1lA",
+        "text": " @LucreziaCacciatore  Eu entendo e essa fala foi errada e o engenheiro leo deveria ter perdido a sua permissao de candidatura simples assim, agora essa frase justifica 2 anos de ataque não também.",
+        "timestamp": 1790169780,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyOwN6IEkCaBXa16n14AaABAg",
+        "author": "@lucianoviana9226",
+        "author_id": "UCPAxbdnLtKjCS9d11kq2p4Q",
+        "text": "Tudo farinha do mesmo saco!!!!!",
+        "timestamp": 1790161200,
+        "like_count": 2,
+        "reply_count": 0
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@o_raul_sena",
+        "likes": 0,
+        "h_char": 1.87,
+        "chars": 16,
+        "emoji_puro": false,
+        "texto": "kkkkkkkkk doente"
+      },
+      {
+        "autor": "@pcnandes",
+        "likes": 0,
+        "h_char": 3.07,
+        "chars": 24,
+        "emoji_puro": false,
+        "texto": "só das merdas dos outros"
+      },
+      {
+        "autor": "@venancioandre2",
+        "likes": 0,
+        "h_char": 3.08,
+        "chars": 14,
+        "emoji_puro": false,
+        "texto": "acabou pro mbl"
+      },
+      {
+        "autor": "@yutro213",
+        "likes": 0,
+        "h_char": 3.12,
+        "chars": 11,
+        "emoji_puro": false,
+        "texto": "Perdoa Ele."
+      },
+      {
+        "autor": "@Focus.astron",
+        "likes": 0,
+        "h_char": 3.18,
+        "chars": 26,
+        "emoji_puro": false,
+        "texto": "😂😂😂 acertou em cheio kkkkk"
+      },
+      {
+        "autor": "@o_raul_sena",
+        "likes": 0,
+        "h_char": 3.18,
+        "chars": 19,
+        "emoji_puro": false,
+        "texto": "tudo mentira idiota"
+      },
+      {
+        "autor": "@Jeffpcouto",
+        "likes": 0,
+        "h_char": 3.24,
+        "chars": 15,
+        "emoji_puro": false,
+        "texto": "Kkk ameaçou sim"
+      },
+      {
+        "autor": "@guilhermeafonso33",
+        "likes": 0,
+        "h_char": 3.28,
+        "chars": 18,
+        "emoji_puro": false,
+        "texto": "Vc não é fácil 😂😂😂"
+      },
+      {
+        "autor": "@o_raul_sena",
+        "likes": 0,
+        "h_char": 3.35,
+        "chars": 42,
+        "emoji_puro": false,
+        "texto": "nossa, a cadelinha do nandinho ta ofendida"
+      },
+      {
+        "autor": "@JulianoKM10",
+        "likes": 0,
+        "h_char": 3.38,
+        "chars": 34,
+        "emoji_puro": false,
+        "texto": "Kkkkkkkkkkkk justificando o cagão."
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@williamazeredo8799",
+        "likes": 0,
+        "h_char": 4.7,
+        "chars": 50,
+        "emoji_puro": false,
+        "texto": "​ @felipeferreira3706  você é um GADO DE BATALHA?😂"
+      },
+      {
+        "autor": "@LordModel",
+        "likes": 0,
+        "h_char": 4.52,
+        "chars": 183,
+        "emoji_puro": false,
+        "texto": "Tô nem aí pro MBL, mas acompanhando o Nando há anos (porque curto música e ele tinha mensagens cristãs legais), é bizarro no que ele se transformou. O cara virou um obsessivo e baixo."
+      },
+      {
+        "autor": "@rr9229",
+        "likes": 0,
+        "h_char": 4.44,
+        "chars": 149,
+        "emoji_puro": false,
+        "texto": "Arthur, Nando tem tara em vc! Kkkkkk...\nFicou tristinho pq vc falou que não era amigo dele... \nDa uma chupetinha pra Nando que ele se acalma. Kkkk..."
+      },
+      {
+        "autor": "@CORTESAVENTUREIROS",
+        "likes": 0,
+        "h_char": 4.43,
+        "chars": 278,
+        "emoji_puro": false,
+        "texto": "Acompanho o nando desde o início do canal NANDO MOURA.\nme intristece muito notar que hoje ele prega exatamente o que tanto combateu.\nSempre falou tanto em máquina de moer reputação.\nHoje quem se tornou essa máquina?\nO tempo é cruel, traz a tona o verdadeiro caráter das pessoas."
+      },
+      {
+        "autor": "@Jonas_C._Schneider",
+        "likes": 0,
+        "h_char": 4.42,
+        "chars": 428,
+        "emoji_puro": false,
+        "texto": "8:12 mas o proprio Renato falou q em todos os podcasts q ele fosse iria ir lá bater nele, tá em alguma live ou video aí. Não falou que ia matar mas q iria cobrir de porrada. Tipico dos sem argumentos, e tudo o q foi falado até agora q vi no podcast e nos cortes não tem nada de provas, só um diz que me disse e um amigo, eu tenho prints q te mostrarei tudinho no final quando desligar as câmeras, ué?  Pq não mostra pro público?"
+      },
+      {
+        "autor": "@felipeferreira3706",
+        "likes": 0,
+        "h_char": 4.39,
+        "chars": 37,
+        "emoji_puro": false,
+        "texto": "​ @logn8194 você é um bot de batalha?"
+      },
+      {
+        "autor": "@alvaromelquiades268",
+        "likes": 0,
+        "h_char": 4.39,
+        "chars": 128,
+        "emoji_puro": false,
+        "texto": "Se eu te chamasse de corno manso 24hrs por dia e você me visse na rua? \"Ah político aguenta de boa\" que? Tainha não dói mano 😂😂😂"
+      },
+      {
+        "autor": "@LucreziaCacciatore",
+        "likes": 0,
+        "h_char": 4.38,
+        "chars": 134,
+        "emoji_puro": false,
+        "texto": "Cobrar político = moer reputação\nAchei que a lei Danilo Gentili ia liberar xingar político. Mas se for do Missão não pode criticar né?"
+      },
+      {
+        "autor": "@JulianoKM10",
+        "likes": 0,
+        "h_char": 4.38,
+        "chars": 98,
+        "emoji_puro": false,
+        "texto": "Incrível como nos comentários do Flow só tem gente do MBL e aqui no Vilela só tem gado de batalha."
+      },
+      {
+        "autor": "@joaorafaeloliveira1781",
+        "likes": 0,
+        "h_char": 4.38,
+        "chars": 338,
+        "emoji_puro": false,
+        "texto": "Que loucura, Nando Moura acusa (com provas) o MBL de vinculos com neonazistas, mostra falas neonazistas de diversos membros, aparente mal uso do dinheiro, assédio juridico etc etc etc \n\nJa o Arthur vem falar de conta fake no twitter pra falar mal de partido político? Esses caras acham que o Brasileiro é burro pra fazer essa equivalência"
+      }
+    ]
+  }
+}

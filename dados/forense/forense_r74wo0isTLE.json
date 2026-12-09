@@ -1,0 +1,800 @@
+{
+  "total_messages": 4101,
+  "video_id": "r74wo0isTLE",
+  "telemetria": {
+    "total_com_timestamp": 4101,
+    "total_sem_timestamp": 0,
+    "picos_anomalos": [
+      {
+        "minuto": "21:00",
+        "mensagens": 3104,
+        "zscore": 4.58
+      }
+    ],
+    "distribuicao_horaria": [],
+    "periodo": {
+      "inicio": "2026-08-29 21:00:00",
+      "fim": "2026-09-01 10:49:00",
+      "duracao_minutos": 3709
+    }
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.808,
+      "media_shannon_palavra": 3.103,
+      "media_herdans_c": 0.968,
+      "sinteticos_estimados": 90,
+      "organicos_estimados": 3546
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 3919,
+    "textos_unicos": 3848,
+    "pares_jaccard_confirmados": 478,
+    "grupos_near_dup": 70,
+    "scripts_coordenados_multi_autor": [
+      {
+        "texto_amostra": "Flávio Bolsonaro 2026🙌🙌🙌🙌🙌🙌🙌",
+        "ocorrencias": 34,
+        "autores_distintos": 20,
+        "razao_autores": 0.588,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 19
+      },
+      {
+        "texto_amostra": "Flávio Bolsonaro presidente 22",
+        "ocorrencias": 16,
+        "autores_distintos": 16,
+        "razao_autores": 1.0,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 12
+      },
+      {
+        "texto_amostra": "22 FLÁVIO BOLSONARO PRESIDENTE DO BRASIL - 2026",
+        "ocorrencias": 4,
+        "autores_distintos": 4,
+        "razao_autores": 1.0,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 4
+      },
+      {
+        "texto_amostra": "Lula presidente",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "tá de parabéns Flávio bolsonaro",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Flávio Bolsonaro 2026 Presidente 🙌🙌🙌🙌🙌🙌🙌🙌",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Lula no primeiro turno",
+        "ocorrencias": 3,
+        "autores_distintos": 2,
+        "razao_autores": 0.667,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 1
+      },
+      {
+        "texto_amostra": "LULA 13 ❤️🇧🇷",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "RENAN SANTOS 14",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 1
+      },
+      {
+        "texto_amostra": "Esse é meu presidente.  Flávio Bolsonaro.   2026",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Só fala do lula kkk",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "E o lula sabe 😂",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Flavio bolsonaro 22",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "RENAN SANTOS 1️⃣4️⃣",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Fechado com Flávio Bolsonaro 22 💪🙏🇧🇷🇧🇷💪🙏🙏🙏🙏💪🇧🇷💪🇧🇷",
+        "ocorrencias": 2,
+        "autores_distintos": 1,
+        "razao_autores": 0.5,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Segue abaixo um pouquinho do que Lula fez só no seu último mandato:\nAumento real do salário mínimo.\n",
+        "ocorrencias": 3,
+        "autores_distintos": 1,
+        "razao_autores": 0.333,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "@ThLenon o governo que mais cortou impostos e que teve a maior arrecadação, o teu lula está desgraça",
+        "ocorrencias": 2,
+        "autores_distintos": 1,
+        "razao_autores": 0.5,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "​ @henrisoares9420 O presidente Lula teve uma reunião com o dono do Banco Master, Daniel Vorcaro, no",
+        "ocorrencias": 5,
+        "autores_distintos": 1,
+        "razao_autores": 0.2,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 5
+      },
+      {
+        "texto_amostra": "TamoJunto Com Flávio Bolsonaro 🇧🇷 🇧🇷 🇧🇷 🇧🇷",
+        "ocorrencias": 2,
+        "autores_distintos": 1,
+        "razao_autores": 0.5,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Cara não tem como, unica opção é Renan Santos 14 mesmo, CUrry: cavalo de troia do Lula, Flavio racha",
+        "ocorrencias": 5,
+        "autores_distintos": 1,
+        "razao_autores": 0.2,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 1
+      }
+    ],
+    "scripts_suspeitos": [
+      {
+        "texto_amostra": "Flávio 22 🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷",
+        "ocorrencias": 13,
+        "autores_distintos": 13,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 6
+      },
+      {
+        "texto_amostra": "🇧🇷2️⃣2️⃣💚",
+        "ocorrencias": 11,
+        "autores_distintos": 11,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 10
+      },
+      {
+        "texto_amostra": "Meu presidente",
+        "ocorrencias": 11,
+        "autores_distintos": 11,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 5
+      },
+      {
+        "texto_amostra": "👺👺👺👺👺👺🤡🤡🤡",
+        "ocorrencias": 10,
+        "autores_distintos": 10,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 9
+      },
+      {
+        "texto_amostra": "22🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷",
+        "ocorrencias": 11,
+        "autores_distintos": 10,
+        "razao_autores": 0.909,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 11
+      },
+      {
+        "texto_amostra": "Flávio presidente",
+        "ocorrencias": 9,
+        "autores_distintos": 9,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 6
+      },
+      {
+        "texto_amostra": "Mente que nem sente",
+        "ocorrencias": 8,
+        "autores_distintos": 8,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 4
+      },
+      {
+        "texto_amostra": "Parabéns Flávio!",
+        "ocorrencias": 7,
+        "autores_distintos": 7,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 6
+      },
+      {
+        "texto_amostra": "Mentiroso 😂😂😂😂",
+        "ocorrencias": 6,
+        "autores_distintos": 6,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "Ele não respondeu 😂😂😂😂",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "Fala fala e não diz nada! 😅😅😂😂😂😂",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "👏👏👏👏Flávio 🇧🇷🇧🇷🇧🇷🇧🇷",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "Flávio presidente 22",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Preparado",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "Não respondeu!",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 3
+      }
+    ],
+    "ruido_filtrado": [
+      {
+        "texto_amostra": "Kkkkkkkkkk",
+        "ocorrencias": 10,
+        "autores_distintos": 10,
+        "razao_autores": 1.0,
+        "categoria": "RUIDO_RISADA",
+        "variacoes_distintas": 9
+      }
+    ],
+    "exact_scripts": [
+      {
+        "texto": "Flávio Bolsonaro presidente 22",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "Lula no primeiro turno",
+        "ocorrencias": 3,
+        "autores_distintos": 2,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "Flávio bolsonaro presidente",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "categoria": "SCRIPT_POLITICO"
+      }
+    ]
+  },
+  "profiling_autores": {
+    "total_autores": 2873,
+    "autores_msg_unica": 2238,
+    "top_spammers": [
+      {
+        "autor": "@MarcoAlrelio123",
+        "total_msgs": 21,
+        "entropia_char_media": 4.392,
+        "entropia_palavra_media": 5.117,
+        "ttr_global": 0.237,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@gabrielpeñabranca",
+        "total_msgs": 20,
+        "entropia_char_media": 4.155,
+        "entropia_palavra_media": 3.453,
+        "ttr_global": 0.613,
+        "single_topic_ratio": 0.1,
+        "suspeito": false
+      },
+      {
+        "autor": "@joserobertofreitas2165",
+        "total_msgs": 17,
+        "entropia_char_media": 4.17,
+        "entropia_palavra_media": 3.695,
+        "ttr_global": 0.536,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@ismaelbrito752",
+        "total_msgs": 16,
+        "entropia_char_media": 4.553,
+        "entropia_palavra_media": 6.013,
+        "ttr_global": 0.144,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@alexcobain93",
+        "total_msgs": 15,
+        "entropia_char_media": 4.085,
+        "entropia_palavra_media": 1.585,
+        "ttr_global": 0.067,
+        "single_topic_ratio": 1.0,
+        "suspeito": true
+      },
+      {
+        "autor": "@VN-mf8uj",
+        "total_msgs": 11,
+        "entropia_char_media": 4.501,
+        "entropia_palavra_media": 4.594,
+        "ttr_global": 0.552,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@luluです",
+        "total_msgs": 10,
+        "entropia_char_media": 3.561,
+        "entropia_palavra_media": 3.12,
+        "ttr_global": 0.612,
+        "single_topic_ratio": 0.1,
+        "suspeito": false
+      },
+      {
+        "autor": "@elenicecosta6657",
+        "total_msgs": 10,
+        "entropia_char_media": 4.156,
+        "entropia_palavra_media": 4.006,
+        "ttr_global": 0.605,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@1reviravoltanotempo611",
+        "total_msgs": 9,
+        "entropia_char_media": 4.023,
+        "entropia_palavra_media": 3.869,
+        "ttr_global": 0.678,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@gabrielferraz5144",
+        "total_msgs": 9,
+        "entropia_char_media": 3.995,
+        "entropia_palavra_media": 3.008,
+        "ttr_global": 0.686,
+        "single_topic_ratio": 0.111,
+        "suspeito": false
+      },
+      {
+        "autor": "@Walteralqadeem",
+        "total_msgs": 8,
+        "entropia_char_media": 4.264,
+        "entropia_palavra_media": 4.052,
+        "ttr_global": 0.624,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@MariaTosta",
+        "total_msgs": 8,
+        "entropia_char_media": 3.649,
+        "entropia_palavra_media": 2.69,
+        "ttr_global": 0.657,
+        "single_topic_ratio": 0.25,
+        "suspeito": false
+      },
+      {
+        "autor": "@AuritaniaRufino",
+        "total_msgs": 8,
+        "entropia_char_media": 4.232,
+        "entropia_palavra_media": 4.514,
+        "ttr_global": 0.521,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@ronaldo3199",
+        "total_msgs": 8,
+        "entropia_char_media": 3.026,
+        "entropia_palavra_media": 1.491,
+        "ttr_global": 0.854,
+        "single_topic_ratio": 0.625,
+        "suspeito": false
+      },
+      {
+        "autor": "@edilsonmoura2425",
+        "total_msgs": 8,
+        "entropia_char_media": 3.253,
+        "entropia_palavra_media": 2.116,
+        "ttr_global": 0.796,
+        "single_topic_ratio": 0.375,
+        "suspeito": false
+      },
+      {
+        "autor": "@luizcadu",
+        "total_msgs": 8,
+        "entropia_char_media": 4.233,
+        "entropia_palavra_media": 3.92,
+        "ttr_global": 0.639,
+        "single_topic_ratio": 0.125,
+        "suspeito": false
+      },
+      {
+        "autor": "@mariajose9800",
+        "total_msgs": 7,
+        "entropia_char_media": 3.468,
+        "entropia_palavra_media": 2.769,
+        "ttr_global": 0.729,
+        "single_topic_ratio": 0.143,
+        "suspeito": false
+      },
+      {
+        "autor": "@kirkcamargo7541",
+        "total_msgs": 7,
+        "entropia_char_media": 4.335,
+        "entropia_palavra_media": 3.173,
+        "ttr_global": 0.687,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@netomoraes1286",
+        "total_msgs": 7,
+        "entropia_char_media": 4.333,
+        "entropia_palavra_media": 5.307,
+        "ttr_global": 0.384,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@mcsw2226",
+        "total_msgs": 7,
+        "entropia_char_media": 4.233,
+        "entropia_palavra_media": 3.433,
+        "ttr_global": 0.539,
+        "single_topic_ratio": 0.143,
+        "suspeito": false
+      }
+    ],
+    "perfis_suspeitos": [
+      {
+        "autor": "@alexcobain93",
+        "total_msgs": 15,
+        "entropia_char_media": 4.085,
+        "entropia_palavra_media": 1.585,
+        "ttr_global": 0.067,
+        "single_topic_ratio": 1.0,
+        "suspeito": true
+      },
+      {
+        "autor": "@francooliveira8306",
+        "total_msgs": 7,
+        "entropia_char_media": 3.034,
+        "entropia_palavra_media": 1.987,
+        "ttr_global": 0.758,
+        "single_topic_ratio": 0.714,
+        "suspeito": true
+      },
+      {
+        "autor": "@davimvf1",
+        "total_msgs": 6,
+        "entropia_char_media": 3.459,
+        "entropia_palavra_media": 1.89,
+        "ttr_global": 0.696,
+        "single_topic_ratio": 0.833,
+        "suspeito": true
+      },
+      {
+        "autor": "@Brunasantanah",
+        "total_msgs": 5,
+        "entropia_char_media": 2.474,
+        "entropia_palavra_media": 1.395,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 0.8,
+        "suspeito": true
+      },
+      {
+        "autor": "@OraldinaRodriguesdeMoura",
+        "total_msgs": 5,
+        "entropia_char_media": 3.139,
+        "entropia_palavra_media": 1.551,
+        "ttr_global": 0.824,
+        "single_topic_ratio": 0.8,
+        "suspeito": true
+      },
+      {
+        "autor": "@suelimartins1696",
+        "total_msgs": 5,
+        "entropia_char_media": 3.46,
+        "entropia_palavra_media": 1.417,
+        "ttr_global": 0.933,
+        "single_topic_ratio": 1.0,
+        "suspeito": true
+      },
+      {
+        "autor": "@Daniel-ju7ie",
+        "total_msgs": 5,
+        "entropia_char_media": 3.058,
+        "entropia_palavra_media": 1.317,
+        "ttr_global": 0.857,
+        "single_topic_ratio": 1.0,
+        "suspeito": true
+      },
+      {
+        "autor": "@MariaMoura-x2u",
+        "total_msgs": 5,
+        "entropia_char_media": 2.246,
+        "entropia_palavra_media": 1.54,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 0.8,
+        "suspeito": true
+      },
+      {
+        "autor": "@celiomoon1620",
+        "total_msgs": 4,
+        "entropia_char_media": 1.454,
+        "entropia_palavra_media": 0.25,
+        "ttr_global": 0.6,
+        "single_topic_ratio": 1.0,
+        "suspeito": true
+      },
+      {
+        "autor": "@paulateles7062",
+        "total_msgs": 4,
+        "entropia_char_media": 0.81,
+        "entropia_palavra_media": 0.396,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 1.0,
+        "suspeito": true
+      },
+      {
+        "autor": "@lindasantos.designs",
+        "total_msgs": 4,
+        "entropia_char_media": 1.628,
+        "entropia_palavra_media": 0.75,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 1.0,
+        "suspeito": true
+      },
+      {
+        "autor": "@nildacardozo2776",
+        "total_msgs": 4,
+        "entropia_char_media": 1.642,
+        "entropia_palavra_media": 0.0,
+        "ttr_global": 0.25,
+        "single_topic_ratio": 1.0,
+        "suspeito": true
+      },
+      {
+        "autor": "@sintiaalves6397",
+        "total_msgs": 3,
+        "entropia_char_media": 1.877,
+        "entropia_palavra_media": 0.936,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 0.667,
+        "suspeito": true
+      },
+      {
+        "autor": "@elizabethlimahipolito9994",
+        "total_msgs": 3,
+        "entropia_char_media": 1.584,
+        "entropia_palavra_media": 0.0,
+        "ttr_global": 0.667,
+        "single_topic_ratio": 1.0,
+        "suspeito": true
+      },
+      {
+        "autor": "@Conceição-s8c1g",
+        "total_msgs": 3,
+        "entropia_char_media": 1.965,
+        "entropia_palavra_media": 1.057,
+        "ttr_global": 0.429,
+        "single_topic_ratio": 1.0,
+        "suspeito": true
+      },
+      {
+        "autor": "@morganacoelho686",
+        "total_msgs": 2,
+        "entropia_char_media": 1.755,
+        "entropia_palavra_media": 1.292,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 0.5,
+        "suspeito": true
+      },
+      {
+        "autor": "@mariairenemaria533",
+        "total_msgs": 2,
+        "entropia_char_media": 1.773,
+        "entropia_palavra_media": 0.5,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 1.0,
+        "suspeito": true
+      },
+      {
+        "autor": "@danielsouza.1",
+        "total_msgs": 2,
+        "entropia_char_media": 1.982,
+        "entropia_palavra_media": 1.5,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 0.5,
+        "suspeito": true
+      },
+      {
+        "autor": "@silvapinheiro-wt6ke",
+        "total_msgs": 2,
+        "entropia_char_media": 1.933,
+        "entropia_palavra_media": 0.5,
+        "ttr_global": 0.667,
+        "single_topic_ratio": 1.0,
+        "suspeito": true
+      },
+      {
+        "autor": "@EdivaldoRodrigues-mw9ku",
+        "total_msgs": 2,
+        "entropia_char_media": 0.865,
+        "entropia_palavra_media": 0.0,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 1.0,
+        "suspeito": true
+      }
+    ]
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 3.808,
+      "media_shannon_palavra": 3.103,
+      "media_herdans_c": 0.968,
+      "sinteticos_estimados": 90,
+      "organicos_estimados": 3546
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [
+      {
+        "ttp_id": "T0015",
+        "nome": "Astroturfing (Consenso Artificial)",
+        "evidencia": "20 frases quase-idênticas (J≥0.75) disparadas por ≥3 perfis distintos; 3 scripts de cópia exata multi-autor",
+        "grau_certeza": "99%",
+        "classificacao": "CRÍTICO"
+      },
+      {
+        "ttp_id": "T0019",
+        "nome": "Influence Bots / Controlled Accounts",
+        "evidencia": "20 perfis com alto volume + baixa diversidade léxica (single-topic ratio > 70%) — padrão consistente com bots ou conta controlada",
+        "grau_certeza": "99%",
+        "classificacao": "CRÍTICO"
+      }
+    ],
+    "total_ttps_detectados": 2
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [
+      {
+        "id": "E1",
+        "descricao": "20 frases quase-idênticas (J≥0.75) compartilhadas por até 20 autores distintos",
+        "H1": "I",
+        "H2": "I",
+        "H3": "C"
+      },
+      {
+        "id": "E2",
+        "descricao": "3 scripts de cópia exata por múltiplos autores diferentes",
+        "H1": "I",
+        "H2": "I",
+        "H3": "C"
+      },
+      {
+        "id": "E3",
+        "descricao": "20 perfis com comportamento suspeito (volume alto + single-topic > 70%)",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      },
+      {
+        "id": "E4",
+        "descricao": "1 picos anômalos (Z-score máx = 4.6) em janelas de 1 minuto",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      }
+    ],
+    "inconsistencias": {
+      "H1": 4,
+      "H2": 2,
+      "H3": 0
+    },
+    "hipotese_vencedora": "H3: Operação de Influência Coordenada (CIB / Astroturfing)",
+    "confianca_pct": 99
+  }
+}

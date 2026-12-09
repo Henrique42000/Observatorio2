@@ -1,0 +1,990 @@
+{
+  "video_id": "dsYEtOfOxcQ",
+  "gerado_em": "2026-11-09 03:34:34 BRT",
+  "total_comentarios": 300,
+  "autores_unicos": 268,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 300,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@LucasCosta-eb2jy",
+        "comentarios": 3
+      },
+      {
+        "autor": "@leandrogomes1423",
+        "comentarios": 3
+      },
+      {
+        "autor": "@leandroalcantara8417",
+        "comentarios": 3
+      },
+      {
+        "autor": "@looplich",
+        "comentarios": 3
+      },
+      {
+        "autor": "@gambacomuna",
+        "comentarios": 3
+      },
+      {
+        "autor": "@Katapoftkotas",
+        "comentarios": 3
+      },
+      {
+        "autor": "@firestarter6039",
+        "comentarios": 3
+      },
+      {
+        "autor": "@animespiritocanal",
+        "comentarios": 3
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 233,
+      "escarnio": 37,
+      "elogio": 20,
+      "tecnico": 8,
+      "indignacao": 2
+    },
+    "percentual": {
+      "neutro": 77.7,
+      "escarnio": 12.3,
+      "elogio": 6.7,
+      "tecnico": 2.7,
+      "indignacao": 0.7
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Banco Master",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 26,
+    "comentarios_distintos": 22,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "05:40",
+        "segundos": 340,
+        "autor": "@peixe_esquilo",
+        "likes": 0,
+        "texto": "5:40 Graças ao TDAH, essa parte do vídeo me deu a seguinte ideia: \"Personagens da Turma da Mônica como usuários de Nen\":\n\nFortificadores:\nMônica \nChico Bento \nJotalhão\nSofia\nTonhão da Rua de Baixo\nLuca \n\nTransmutadores:\n"
+      },
+      {
+        "minuto": "11:42",
+        "segundos": 702,
+        "autor": "@bielmoraiis",
+        "likes": 0,
+        "texto": "11:42 Rapaz, quando vc chegar no arco do continente negro vc vai achar ele ainda mais legal"
+      },
+      {
+        "minuto": "11:58",
+        "segundos": 718,
+        "autor": "@LucasCosta-eb2jy",
+        "likes": 0,
+        "texto": "11:58 eu tbm prefiro o Kurapika, porque ele é um herói trágico, que precisa fazer um bem que é a sua própria perdição."
+      },
+      {
+        "minuto": "16:30",
+        "segundos": 990,
+        "autor": "@PauloOliveira-kp5so",
+        "likes": 0,
+        "texto": "16:30 existe uma teoria de que o Hisoka foi picado pela serpente Hellbell, uma das Cinco Calamidades do Continente Negro, e que por isso ele sente esse prazer em matar. Um exemplo disso é quando ele não consegue se conte"
+      },
+      {
+        "minuto": "19:00",
+        "segundos": 1140,
+        "autor": "@marcosceles2789",
+        "likes": 0,
+        "texto": "19:00 Eu discordo que o Hisoka seja o Coringa. Eu acho que há paralelos, mas o Coringa se define pela sua relação obsessiva com o Batman, até pq ele tem uma convicção mto bem definida: o que governa o ser humano é o caos"
+      },
+      {
+        "minuto": "24:32",
+        "segundos": 1472,
+        "autor": "@LucasCosta-eb2jy",
+        "likes": 0,
+        "texto": "24:32 Hunter x Hunter é o Hegel dos shounens kkk\nÉ o Shounen mais alemão possível"
+      },
+      {
+        "minuto": "27:50",
+        "segundos": 1670,
+        "autor": "@firestarter6039",
+        "likes": 0,
+        "texto": "27:50 O sistema de HxH, tanto a parte dos caçadores, quanto a parte dos poderes em si, podem ser traduzidos como uma metáfora para o próprio universo de mangakas/mangás no Japão. É preciso ter um tipo específico de menta"
+      },
+      {
+        "minuto": "31:33",
+        "segundos": 1893,
+        "autor": "@rafaelsmXD",
+        "likes": 0,
+        "texto": "31:33 Na verdade pessoas comuns também conseguem ver e tocar o que é materializado pelo dono da habilidade. O que elas não conseguem ver é a aura ou aura transformada, como é o caso da Bungie Gun do Hisoka, que ele també"
+      },
+      {
+        "minuto": "39:26",
+        "segundos": 2366,
+        "autor": "@joaobrants6746",
+        "likes": 0,
+        "texto": "39:26  \n\"Eu sou o cara que seu ex vai odiar\r\nSua mãe vai amar, e você nunca vai esquecer\r\nE depois que a gente se beijar\r\nDe quinta a quinta vai pedir pra mim o TBT\""
+      },
+      {
+        "minuto": "39:46",
+        "segundos": 2386,
+        "autor": "@Bardo_moderno",
+        "likes": 0,
+        "texto": "queria saber a música de fundo no minuto 39:46"
+      },
+      {
+        "minuto": "43:54",
+        "segundos": 2634,
+        "autor": "@hiagoos",
+        "likes": 0,
+        "texto": "43:54 correção, o cara só tentou complicar, mas realmente, o Kurapika consegue ter potencial de 100% em todas as categorias Nen quando tá no Emperor Time, isso é a habilidade de especialista dele, tem nada disso de puxar"
+      },
+      {
+        "minuto": "46:52",
+        "segundos": 2812,
+        "autor": "@rafaeldacosta8581",
+        "likes": 0,
+        "texto": "46:52 Conheço um tal de Oda que também faz isso - estilo Señor Pink"
+      },
+      {
+        "minuto": "48:59",
+        "segundos": 2939,
+        "autor": "@ch1p903",
+        "likes": 0,
+        "texto": "48:59 Huh, funny you say that."
+      },
+      {
+        "minuto": "49:00",
+        "segundos": 2940,
+        "autor": "@joapo",
+        "likes": 0,
+        "texto": "49:00  cara se num sabe o quanto tu ta certo"
+      },
+      {
+        "minuto": "49:17",
+        "segundos": 2957,
+        "autor": "@SuperDannySouza",
+        "likes": 0,
+        "texto": "49:17 aqui quase deram spoiler pro Linck"
+      },
+      {
+        "minuto": "50:49",
+        "segundos": 3049,
+        "autor": "@rafaeldacosta8581",
+        "likes": 0,
+        "texto": "50:49 a quarta foi difícil mesmo, eu meio que vi na força do ódio pra chegar no arco das formigas chimera, detalhe, eu vi hxh 20 anos atrás sei lá e só ano passado eu retomei do começo e fui até as chimeras - agora acomp"
+      },
+      {
+        "minuto": "52:09",
+        "segundos": 3129,
+        "autor": "@fabiomatos2784",
+        "likes": 0,
+        "texto": "52:09 senhorita mann"
+      },
+      {
+        "minuto": "52:15",
+        "segundos": 3135,
+        "autor": "@dineycosta6836",
+        "likes": 0,
+        "texto": "52:15 o segredo é o brocolis 💪🏋‍♀️"
+      },
+      {
+        "minuto": "56:22",
+        "segundos": 3382,
+        "autor": "@VictorCostaD",
+        "likes": 0,
+        "texto": "56:22 Eu acredito que essa questao de sistemas muito explicados e missoes secundarias que viram a parte central da história é reflexo do quão nerd de RPG é o Togashi"
+      },
+      {
+        "minuto": "56:52",
+        "segundos": 3412,
+        "autor": "@Aíarthur-w8d",
+        "likes": 0,
+        "texto": "56:52 Hunter x Hunter é tão filler que o careca produziu dois vídeos só pra chegar no que \"realmente importa.\""
+      },
+      {
+        "minuto": "56:58",
+        "segundos": 3418,
+        "autor": "@lucasmagalhaes1718",
+        "likes": 0,
+        "texto": "56:58 AQUI...você quebrou todas as minhas expectativas....\nMORTE DO TESÃO LITERARIO!"
+      },
+      {
+        "minuto": "57:00",
+        "segundos": 3420,
+        "autor": "@fabiomatos2784",
+        "likes": 0,
+        "texto": "Kkkkkk muito bom 57:00"
+      },
+      {
+        "minuto": "57:10",
+        "segundos": 3430,
+        "autor": "@LucasCosta-eb2jy",
+        "likes": 0,
+        "texto": "57:10 pô, tá enrolando demais, Linck"
+      },
+      {
+        "minuto": "57:13",
+        "segundos": 3433,
+        "autor": "@ALVIM260",
+        "likes": 0,
+        "texto": "57:13 ele ainda n viu os 32 epsódios da escada kkkkkkk"
+      },
+      {
+        "minuto": "57:17",
+        "segundos": 3437,
+        "autor": "@DevAzul",
+        "likes": 0,
+        "texto": "Safadooooooooooo eu vim aqui por causa desse arco 57:17"
+      },
+      {
+        "minuto": "57:19",
+        "segundos": 3439,
+        "autor": "@bianca-il3op",
+        "likes": 0,
+        "texto": "so daqui meses agr…. 57:19 AAA"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.985,
+    "h_char_mediana": 4.105,
+    "abaixo_limiar_sintetico": 7,
+    "reacao_afetiva_sem_conteudo": 6
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "author": "@QuadrinhosNaSarjeta",
+        "author_id": "UC34RhwFiRdaXbWokrVPnmhw",
+        "text": "🔥Acesse https://surfshark.com/sarjeta e use o cupom SARJETA no carrinho para garantir 4 meses extras de Surfshark VPN\n🛒 Link de HUNTERXHUNTER na Amazon: https://link.amazon/B0illb5NZ\n💬 seja MEMBRO e aproveite dezenas de conteúdos exclusivos! https://youtu.be/YHtkunqfeAQ",
+        "like_count": 43,
+        "timestamp": 1788048000
+      },
+      {
+        "author": "@elvisaaraujo",
+        "author_id": "UC04l949faJXQgNUx0uxf8hg",
+        "text": "Tens que falar sobre o lendário Jairo (Gyro)...kkk",
+        "like_count": 3,
+        "timestamp": 1788220800
+      },
+      {
+        "author": "@SamanChad",
+        "author_id": "UCi00EaSlMa-ZyJPQLw2KnjQ",
+        "text": "Fale também sobre Grappler Baki ! 💥👊",
+        "like_count": 1,
+        "timestamp": 1788134400
+      },
+      {
+        "author": "@Kurapika-f3g",
+        "author_id": "UCgJ_Ovcu02SfZP2P4l1FC6g",
+        "text": "Porque vc faz essas thumbs para irritar quem gosta da obra em todos os seus vídeos? É só click bait?",
+        "like_count": 1,
+        "timestamp": 1788134400
+      },
+      {
+        "author": "@raynezera",
+        "author_id": "UCCOjMwhM7THBQ1uyaGs_exw",
+        "text": "​ @Kurapika-f3g é",
+        "like_count": 2,
+        "timestamp": 1788134400
+      },
+      {
+        "author": "@GRSelvano8",
+        "author_id": "UC0KDAIff9IKMgLJ1w74mptw",
+        "text": "Eu te amo, calvo da sarjeta",
+        "like_count": 0,
+        "timestamp": 1788886800
+      },
+      {
+        "author": "@PauloOliveira-kp5so",
+        "author_id": "UCPN7S2AmjQgsBMsfNDUryRg",
+        "text": "16:30 existe uma teoria de que o Hisoka foi picado pela serpente Hellbell, uma das Cinco Calamidades do Continente Negro, e que por isso ele sente esse prazer em matar. Um exemplo disso é quando ele não consegue se conter quando vai matar aquele espadachim na floresta durante o exame hunter.",
+        "like_count": 0,
+        "timestamp": 1788883200
+      },
+      {
+        "author": "@mais1na1",
+        "author_id": "UC0dGRZruYLtnzEixu751Jew",
+        "text": "Gosto das temporadas todas, acho sem graça da torre, fora o começo  a luta do Hisoka e do jogo acho lixo rsrsrrss das formigas é top mesmo",
+        "like_count": 0,
+        "timestamp": 1788879600
+      },
+      {
+        "author": "@mais1na1",
+        "author_id": "UC0dGRZruYLtnzEixu751Jew",
+        "text": "Foi quando Jairo percebeu que o mundo não se importa com ele...",
+        "like_count": 0,
+        "timestamp": 1788879600
+      },
+      {
+        "author": "@sygnatus",
+        "author_id": "UCvuGgL5RiAA_s9Y9CmfisbA",
+        "text": "Fala de yuyu hakusho",
+        "like_count": 0,
+        "timestamp": 1788840000
+      },
+      {
+        "author": "@marcosmoskorz9077",
+        "author_id": "UC3zaOk9jbU4GnRg7YSFPhlA",
+        "text": "Eu não gosto muito de Chimera Ants. Eu prefiro York Shin > Eleição > Greed Island",
+        "like_count": 0,
+        "timestamp": 1788832800
+      },
+      {
+        "author": "@Aíarthur-w8d",
+        "author_id": "UC1xBrglIwqdolGBYEpMb3_A",
+        "text": "56:52 Hunter x Hunter é tão filler que o careca produziu dois vídeos só pra chegar no que \"realmente importa.\"",
+        "like_count": 0,
+        "timestamp": 1788825600
+      },
+      {
+        "author": "@pjasarts",
+        "author_id": "UCwYEFz11bDTovAs3HMfCHjg",
+        "text": "Linck não está preparado para o fato de que a malícia humana é ilimitada",
+        "like_count": 0,
+        "timestamp": 1788825600
+      },
+      {
+        "author": "@NagataJohn",
+        "author_id": "UCwfhlEFpmM1H0QN07ibkkxw",
+        "text": "Mal posso esperar pro próximo video do arco das quimeras… se prepare e agradeça por ja ter a temporada completa pra maratonar, sofria muito que era semanalmente 😅",
+        "like_count": 0,
+        "timestamp": 1788825600
+      },
+      {
+        "author": "@ch1p903",
+        "author_id": "UCiqqNq84z772dVvkdsPlhKQ",
+        "text": "48:59 Huh, funny you say that.",
+        "like_count": 0,
+        "timestamp": 1788825600
+      },
+      {
+        "author": "@lucascarvalho7663",
+        "author_id": "UCY1lJSYcmkRaUsi_HDSB7BA",
+        "text": "O arco de Greed Island é um arco de calmaria antes da tempestade q é o arco das formigas quimera",
+        "like_count": 0,
+        "timestamp": 1788825600
+      },
+      {
+        "author": "@gbnini",
+        "author_id": "UCNbixUdvXFeyrOflVghteXA",
+        "text": "Fala de Dorohedoro mestre, preciso saber qual a minha opinião",
+        "like_count": 0,
+        "timestamp": 1788825600
+      },
+      {
+        "author": "@victormello3147",
+        "author_id": "UCfmhSyv41ReKaT1MkuKcWeA",
+        "text": "Desculpa mas quando voce disse q a amizade deles te incomoda no meio de um mundo q ja é todo tenso o tempo todo so consigo pensar uma coisa: velho chato 😂😂 foi mal mas vc tem q ser mt amargurado pra querer esses momentos tensos do kurapika o tempo td kkkkkkk",
+        "like_count": 0,
+        "timestamp": 1788825600
+      },
+      {
+        "author": "@animebanger6662",
+        "author_id": "UC36MzDUAwfk5bmnmUSl1mDg",
+        "text": "O Hisoka na história nem é grandes coisa, mas os fãs forçam tanto ele que parece que ele é o protagonista da historia",
+        "like_count": 0,
+        "timestamp": 1788825600
+      },
+      {
+        "author": "@guimaraesalysson",
+        "author_id": "UCpmxpNTOCdmKB9HSH-tYshg",
+        "text": "Não sei se já viu essa parte ou soube, mas quando o killua está quase salvando o Gon e  ilumi não quer que isso aconteça, o hisoka vai ajudar ele. Hisoka pergunta se pode brincar com o killua pra atrapalhar e faz um gesto de mão que tem conotação sexual no contexto japonês. Ilumi fica muito puto com a insinuação e tem uma explosão de nen que há kilometros o killua percebe que eles estão por lá (estavam escondidos) x.x",
+        "like_count": 0,
+        "timestamp": 1788739200
+      },
+      {
+        "author": "@shield_rat221",
+        "author_id": "UC3-YRLOxwbxyTPuTTpkO2vw",
+        "text": "A terceira temporada é A B S O L U T E\nA N I M E",
+        "like_count": 0,
+        "timestamp": 1788739200
+      },
+      {
+        "author": "@itamarsampaio5906",
+        "author_id": "UCUJCAQ8Htv_UpOlUd2ptNBw",
+        "text": "parte 2 imediatamente",
+        "like_count": 0,
+        "timestamp": 1788739200
+      },
+      {
+        "author": "@LucasCosta-eb2jy",
+        "author_id": "UCdk8RP9STEgAQLvV5MGdS_w",
+        "text": "57:10 pô, tá enrolando demais, Linck",
+        "like_count": 0,
+        "timestamp": 1788739200
+      },
+      {
+        "author": "@Faraday-w3q",
+        "author_id": "UC9gjubwdlNnMGHudcxd173w",
+        "text": "Esse arco das formigas tem muitos personagens maravilhosos, mas o meu favorito ainda é o do leilão.",
+        "like_count": 0,
+        "timestamp": 1788739200
+      },
+      {
+        "author": "@LucasCosta-eb2jy",
+        "author_id": "UCdk8RP9STEgAQLvV5MGdS_w",
+        "text": "24:32 Hunter x Hunter é o Hegel dos shounens kkk\nÉ o Shounen mais alemão possível",
+        "like_count": 0,
+        "timestamp": 1788739200
+      }
+    ],
+    "com_timestamp": [
+      {
+        "author": "@PauloOliveira-kp5so",
+        "author_id": "UCPN7S2AmjQgsBMsfNDUryRg",
+        "text": "16:30 existe uma teoria de que o Hisoka foi picado pela serpente Hellbell, uma das Cinco Calamidades do Continente Negro, e que por isso ele sente esse prazer em matar. Um exemplo disso é quando ele não consegue se conter quando vai matar aquele espadachim na floresta durante o exame hunter.",
+        "like_count": 0,
+        "timestamp": 1788883200
+      },
+      {
+        "author": "@Aíarthur-w8d",
+        "author_id": "UC1xBrglIwqdolGBYEpMb3_A",
+        "text": "56:52 Hunter x Hunter é tão filler que o careca produziu dois vídeos só pra chegar no que \"realmente importa.\"",
+        "like_count": 0,
+        "timestamp": 1788825600
+      },
+      {
+        "author": "@ch1p903",
+        "author_id": "UCiqqNq84z772dVvkdsPlhKQ",
+        "text": "48:59 Huh, funny you say that.",
+        "like_count": 0,
+        "timestamp": 1788825600
+      },
+      {
+        "author": "@LucasCosta-eb2jy",
+        "author_id": "UCdk8RP9STEgAQLvV5MGdS_w",
+        "text": "57:10 pô, tá enrolando demais, Linck",
+        "like_count": 0,
+        "timestamp": 1788739200
+      },
+      {
+        "author": "@LucasCosta-eb2jy",
+        "author_id": "UCdk8RP9STEgAQLvV5MGdS_w",
+        "text": "24:32 Hunter x Hunter é o Hegel dos shounens kkk\nÉ o Shounen mais alemão possível",
+        "like_count": 0,
+        "timestamp": 1788739200
+      },
+      {
+        "author": "@LucasCosta-eb2jy",
+        "author_id": "UCdk8RP9STEgAQLvV5MGdS_w",
+        "text": "11:58 eu tbm prefiro o Kurapika, porque ele é um herói trágico, que precisa fazer um bem que é a sua própria perdição.",
+        "like_count": 0,
+        "timestamp": 1788739200
+      },
+      {
+        "author": "@hiagoos",
+        "author_id": "UChVlieAppPpBsqJIMM4xPPw",
+        "text": "43:54 correção, o cara só tentou complicar, mas realmente, o Kurapika consegue ter potencial de 100% em todas as categorias Nen quando tá no Emperor Time, isso é a habilidade de especialista dele, tem nada disso de puxar 100% de acordo com o que um materializador teria, ele realmente tem 100% de domínio",
+        "like_count": 0,
+        "timestamp": 1788652800
+      },
+      {
+        "author": "@bielmoraiis",
+        "author_id": "UCVLWURovlYmgA5c7srbO81w",
+        "text": "11:42 Rapaz, quando vc chegar no arco do continente negro vc vai achar ele ainda mais legal",
+        "like_count": 0,
+        "timestamp": 1788652800
+      },
+      {
+        "author": "@Bardo_moderno",
+        "author_id": "UCCehxhsbVlv8MHSq-3zh4fQ",
+        "text": "queria saber a música de fundo no minuto 39:46",
+        "like_count": 0,
+        "timestamp": 1788480000
+      },
+      {
+        "author": "@rafaeldacosta8581",
+        "author_id": "UCUiF9kEtTtMmJdHj0zm7leA",
+        "text": "50:49 a quarta foi difícil mesmo, eu meio que vi na força do ódio pra chegar no arco das formigas chimera, detalhe, eu vi hxh 20 anos atrás sei lá e só ano passado eu retomei do começo e fui até as chimeras - agora acompanho o manga no semanal, mas sem hipocrisia, zero paciência pra ler, só passo as páginas pra não tomar spoiler na internet, espero que adaptem a guerra de sucessão logo xD",
+        "like_count": 0,
+        "timestamp": 1788480000
+      },
+      {
+        "author": "@rafaeldacosta8581",
+        "author_id": "UCUiF9kEtTtMmJdHj0zm7leA",
+        "text": "46:52 Conheço um tal de Oda que também faz isso - estilo Señor Pink",
+        "like_count": 0,
+        "timestamp": 1788480000
+      },
+      {
+        "author": "@lucasmagalhaes1718",
+        "author_id": "UCW9lgsS-l3ZPNKrEm21YM8w",
+        "text": "56:58 AQUI...você quebrou todas as minhas expectativas....\nMORTE DO TESÃO LITERARIO!",
+        "like_count": 0,
+        "timestamp": 1788393600
+      },
+      {
+        "author": "@fabiomatos2784",
+        "author_id": "UCtBiicPAYPQ2phk4odJxHxw",
+        "text": "Kkkkkk muito bom 57:00",
+        "like_count": 0,
+        "timestamp": 1788393600
+      },
+      {
+        "author": "@fabiomatos2784",
+        "author_id": "UCtBiicPAYPQ2phk4odJxHxw",
+        "text": "52:09 senhorita mann",
+        "like_count": 0,
+        "timestamp": 1788393600
+      },
+      {
+        "author": "@peixe_esquilo",
+        "author_id": "UCgqcozcWzgUFzU642TVGYaA",
+        "text": "5:40 Graças ao TDAH, essa parte do vídeo me deu a seguinte ideia: \"Personagens da Turma da Mônica como usuários de Nen\":\n\nFortificadores:\nMônica \nChico Bento \nJotalhão\nSofia\nTonhão da Rua de Baixo\nLuca \n\nTransmutadores:\nCebolinha \nDenise \nLouco \nDo Contra\nDr. Spam\nPenha \n\nMaterializadores:\nFranjinha \nMarina \nMilena \nZé Luís \nXaveco \nHumberto \nAstronauta \nAgnes \n\nEmissores:\nCascão \nAnjinho \nRolo\nPipa \n\nManipuladores:\nCarminha Frufru\nCarmem da Esquina \nTiti\n\nEspecialistas:\nMagali \nDorinha\nHorácio \nBruxa Viviane \nDona Morte \n\nAtualizações sempre que eu lembrar de alguém ou mudar de ideia. Paz. ✌🏻",
+        "like_count": 2,
+        "timestamp": 1788393600
+      },
+      {
+        "author": "@ALVIM260",
+        "author_id": "UCz0tX16Hku6A0Zrz9QEWiaA",
+        "text": "57:13 ele ainda n viu os 32 epsódios da escada kkkkkkk",
+        "like_count": 0,
+        "timestamp": 1788393600
+      },
+      {
+        "author": "@joaobrants6746",
+        "author_id": "UC1Cjkx1X8ekzjzUlBzSwlgQ",
+        "text": "39:26  \n\"Eu sou o cara que seu ex vai odiar\r\nSua mãe vai amar, e você nunca vai esquecer\r\nE depois que a gente se beijar\r\nDe quinta a quinta vai pedir pra mim o TBT\"",
+        "like_count": 0,
+        "timestamp": 1788307200
+      },
+      {
+        "author": "@SuperDannySouza",
+        "author_id": "UC8wxZqqnuafrb4QDp7glG6g",
+        "text": "49:17 aqui quase deram spoiler pro Linck",
+        "like_count": 0,
+        "timestamp": 1788307200
+      },
+      {
+        "author": "@VictorCostaD",
+        "author_id": "UCyfPPpmarrU86yHPfl8awyw",
+        "text": "56:22 Eu acredito que essa questao de sistemas muito explicados e missoes secundarias que viram a parte central da história é reflexo do quão nerd de RPG é o Togashi",
+        "like_count": 2,
+        "timestamp": 1788307200
+      },
+      {
+        "author": "@bianca-il3op",
+        "author_id": "UC3rVDuRAtbTUeZUy4k-ai3g",
+        "text": "so daqui meses agr…. 57:19 AAA",
+        "like_count": 0,
+        "timestamp": 1788307200
+      },
+      {
+        "author": "@rafaelsmXD",
+        "author_id": "UCD8XgzNv19KL2AJEpXPziDw",
+        "text": "31:33 Na verdade pessoas comuns também conseguem ver e tocar o que é materializado pelo dono da habilidade. O que elas não conseguem ver é a aura ou aura transformada, como é o caso da Bungie Gun do Hisoka, que ele também pode até tornar invisível para outros usuários de NEN que não estiverem usando a técnica do GYO nos olhos para enchergar NEN oculto pelo adversário. (Modo otaku fedido palestrinha OFF)",
+        "like_count": 0,
+        "timestamp": 1788307200
+      },
+      {
+        "author": "@joapo",
+        "author_id": "UCGqCcY0QV4IfkqIybzyrOnA",
+        "text": "49:00  cara se num sabe o quanto tu ta certo",
+        "like_count": 0,
+        "timestamp": 1788307200
+      },
+      {
+        "author": "@firestarter6039",
+        "author_id": "UClyXqGbF3HoJiF2NAYLiBVA",
+        "text": "27:50 O sistema de HxH, tanto a parte dos caçadores, quanto a parte dos poderes em si, podem ser traduzidos como uma metáfora para o próprio universo de mangakas/mangás no Japão. É preciso ter um tipo específico de mentalidade para conseguir se dedicar para criar um mangá do zero, tal qual um caçador, que é uma profissão que atrai exatamente esse tipo de pessoa, capaz de dedicar a vida para atingir determinado objetivo. Um mangaká precisa abrir mão de muito para ter sucesso, o próprio Togashi é exemplo perfeito disso, abrindo mão da própria saúde para entregar semanalmente os novos capítulos de Yu Yu Hakusho e HxH. Isso, infelizmente, é uma realidade em um país onde existe uma palavra específica para dizer que alguém morreu de tanto trabalhar. \n E os poderes são o tipo de história que cada um consegue produzir, algo que como no anime, é diretamente influenciado pela personalidade de cada autor.",
+        "like_count": 0,
+        "timestamp": 1788220800
+      },
+      {
+        "author": "@marcosceles2789",
+        "author_id": "UCShTQxRfF2aq2JWDifqbJ5w",
+        "text": "19:00 Eu discordo que o Hisoka seja o Coringa. Eu acho que há paralelos, mas o Coringa se define pela sua relação obsessiva com o Batman, até pq ele tem uma convicção mto bem definida: o que governa o ser humano é o caos.\nO Hisoka, por outro lado, não se define numa relação com um outro, pelo contrário: ele enxerga todos como brinquedos que ele pode manipular a bel prazer. Inclusive, eu diria que mto mais do que o Coringa, o que motiva o Hisoka é o puro prazer (e não, eu não acho que prazer seja a motivação principal do Coringa). Tem outro ponto: não é nem violência o que excita e motiva o Hisoka, nem o poder, é a batalha. É o prazer de ter uma batalha que ele considere digna, mesmo que ele morra no processo.\n\nEu acho que se tem um personagem que se parece com o Hisoka em termos de valores, é o Kraven",
+        "like_count": 0,
+        "timestamp": 1788220800
+      },
+      {
+        "author": "@dineycosta6836",
+        "author_id": "UCPJGnWR41hT8CyT69BgGZZQ",
+        "text": "52:15 o segredo é o brocolis 💪🏋‍♀️",
+        "like_count": 0,
+        "timestamp": 1788220800
+      }
+    ],
+    "sem_likes": [
+      {
+        "author": "@QuadrinhosNaSarjeta",
+        "author_id": "UC34RhwFiRdaXbWokrVPnmhw",
+        "text": "🔥Acesse https://surfshark.com/sarjeta e use o cupom SARJETA no carrinho para garantir 4 meses extras de Surfshark VPN\n🛒 Link de HUNTERXHUNTER na Amazon: https://link.amazon/B0illb5NZ\n💬 seja MEMBRO e aproveite dezenas de conteúdos exclusivos! https://youtu.be/YHtkunqfeAQ",
+        "like_count": 43,
+        "timestamp": 1788048000
+      },
+      {
+        "author": "@elvisaaraujo",
+        "author_id": "UC04l949faJXQgNUx0uxf8hg",
+        "text": "Tens que falar sobre o lendário Jairo (Gyro)...kkk",
+        "like_count": 3,
+        "timestamp": 1788220800
+      },
+      {
+        "author": "@SamanChad",
+        "author_id": "UCi00EaSlMa-ZyJPQLw2KnjQ",
+        "text": "Fale também sobre Grappler Baki ! 💥👊",
+        "like_count": 1,
+        "timestamp": 1788134400
+      },
+      {
+        "author": "@Kurapika-f3g",
+        "author_id": "UCgJ_Ovcu02SfZP2P4l1FC6g",
+        "text": "Porque vc faz essas thumbs para irritar quem gosta da obra em todos os seus vídeos? É só click bait?",
+        "like_count": 1,
+        "timestamp": 1788134400
+      },
+      {
+        "author": "@raynezera",
+        "author_id": "UCCOjMwhM7THBQ1uyaGs_exw",
+        "text": "​ @Kurapika-f3g é",
+        "like_count": 2,
+        "timestamp": 1788134400
+      },
+      {
+        "author": "@GRSelvano8",
+        "author_id": "UC0KDAIff9IKMgLJ1w74mptw",
+        "text": "Eu te amo, calvo da sarjeta",
+        "like_count": 0,
+        "timestamp": 1788886800
+      },
+      {
+        "author": "@PauloOliveira-kp5so",
+        "author_id": "UCPN7S2AmjQgsBMsfNDUryRg",
+        "text": "16:30 existe uma teoria de que o Hisoka foi picado pela serpente Hellbell, uma das Cinco Calamidades do Continente Negro, e que por isso ele sente esse prazer em matar. Um exemplo disso é quando ele não consegue se conter quando vai matar aquele espadachim na floresta durante o exame hunter.",
+        "like_count": 0,
+        "timestamp": 1788883200
+      },
+      {
+        "author": "@mais1na1",
+        "author_id": "UC0dGRZruYLtnzEixu751Jew",
+        "text": "Gosto das temporadas todas, acho sem graça da torre, fora o começo  a luta do Hisoka e do jogo acho lixo rsrsrrss das formigas é top mesmo",
+        "like_count": 0,
+        "timestamp": 1788879600
+      },
+      {
+        "author": "@mais1na1",
+        "author_id": "UC0dGRZruYLtnzEixu751Jew",
+        "text": "Foi quando Jairo percebeu que o mundo não se importa com ele...",
+        "like_count": 0,
+        "timestamp": 1788879600
+      },
+      {
+        "author": "@sygnatus",
+        "author_id": "UCvuGgL5RiAA_s9Y9CmfisbA",
+        "text": "Fala de yuyu hakusho",
+        "like_count": 0,
+        "timestamp": 1788840000
+      },
+      {
+        "author": "@marcosmoskorz9077",
+        "author_id": "UC3zaOk9jbU4GnRg7YSFPhlA",
+        "text": "Eu não gosto muito de Chimera Ants. Eu prefiro York Shin > Eleição > Greed Island",
+        "like_count": 0,
+        "timestamp": 1788832800
+      },
+      {
+        "author": "@Aíarthur-w8d",
+        "author_id": "UC1xBrglIwqdolGBYEpMb3_A",
+        "text": "56:52 Hunter x Hunter é tão filler que o careca produziu dois vídeos só pra chegar no que \"realmente importa.\"",
+        "like_count": 0,
+        "timestamp": 1788825600
+      }
+    ],
+    "faixa_media": [
+      {
+        "author": "@peixe_esquilo",
+        "author_id": "UCgqcozcWzgUFzU642TVGYaA",
+        "text": "5:40 Graças ao TDAH, essa parte do vídeo me deu a seguinte ideia: \"Personagens da Turma da Mônica como usuários de Nen\":\n\nFortificadores:\nMônica \nChico Bento \nJotalhão\nSofia\nTonhão da Rua de Baixo\nLuca \n\nTransmutadores:\nCebolinha \nDenise \nLouco \nDo Contra\nDr. Spam\nPenha \n\nMaterializadores:\nFranjinha \nMarina \nMilena \nZé Luís \nXaveco \nHumberto \nAstronauta \nAgnes \n\nEmissores:\nCascão \nAnjinho \nRolo\nPipa \n\nManipuladores:\nCarminha Frufru\nCarmem da Esquina \nTiti\n\nEspecialistas:\nMagali \nDorinha\nHorácio \nBruxa Viviane \nDona Morte \n\nAtualizações sempre que eu lembrar de alguém ou mudar de ideia. Paz. ✌🏻",
+        "like_count": 2,
+        "timestamp": 1788393600
+      },
+      {
+        "author": "@Danialvsoli",
+        "author_id": "UCDuR2v_UHw0oK_M6ORJVhhw",
+        "text": "Eu assisti muito jovem e por algum motivo eu me fixei muito no Hisoka, hoje consigo fazer uma leitura que é justamente a ambiguidade, o Hisoka e uma representação de livre arbítrio primitivo ao extremo, quase idi puro sem superego, ele não obece a ordem de vilão x mocinhos, ele literalmente só faz o que interessa a ele naquele momento, hora atrapalha, ora ajuda, essa característica é incomum nos shonens e muito humana, me impressionou e intrigou demais. É um lixo, mas um lixo complexo e interessante.",
+        "like_count": 0,
+        "timestamp": 1788393600
+      },
+      {
+        "author": "@muteussouza",
+        "author_id": "UCTrwrrg3ZtXdAfmwOe6TC8A",
+        "text": "Obrigado pela consistência e ótimo trabalho Linck. Sobre os próximos arcos, realmente as Formigas Quimera tem momentos incríveis, tanto na parte de ação quanto nas partes filosóficas, mas sinceramente se tu não curtiu tanto Greed Island, os problemas de ritmo no anime nessa saga são ainda piores, principalmente quando entra o narrador imparável. Entendo quem considera brilhante e os porques, mas ainda prefiro o arco da Mafia ( York Nova ),  principalmente na animação de 1999, a grande luta não é tão bem animada, mas todo o resto e impecável, tanto com áudio original quanto com a versão brasileira, que tem um elenco de dublagem e atuações quase perfeitas ( até a melody e o Ilumi passam se considerar que uma é amaldiçoada e o outro andrógeno, a voz em japonês é sempre ambígua ). Creio que a eleição da Associação e o arco de Guerra de Sucessão lhe agradem mais, esse sim, ao meu ver, está no topo da história dos mangás ao lado de York Nova e de Berserk como um todo. Divirta-se.",
+        "like_count": 0,
+        "timestamp": 1788393600
+      },
+      {
+        "author": "@serkhmet1590",
+        "author_id": "UCb2UKPT79fKLs2OJw41pD5Q",
+        "text": "um dia eu queria juntar dinheiro o suficiente pra fazer o linck ler o manga de bleach",
+        "like_count": 0,
+        "timestamp": 1788393600
+      },
+      {
+        "author": "@mayaa_araujo",
+        "author_id": "UCL9mqcHONia2J8eTVSdZjuA",
+        "text": "meu arco preferido tbm é o do kurapika a saga das formigas é muito difícil de ver",
+        "like_count": 0,
+        "timestamp": 1788393600
+      },
+      {
+        "author": "@JoãoLima-p4r",
+        "author_id": "UCescKODr-n19nJu0y8ceGrQ",
+        "text": "Careca, fala sobre Mickey 17 por favor!",
+        "like_count": 0,
+        "timestamp": 1788393600
+      },
+      {
+        "author": "@o_desordem",
+        "author_id": "UC-5jmGqoMtOqcGeyLnKQNXQ",
+        "text": "Fala de Yuyu hakusho",
+        "like_count": 0,
+        "timestamp": 1788393600
+      },
+      {
+        "author": "@ALVIM260",
+        "author_id": "UCz0tX16Hku6A0Zrz9QEWiaA",
+        "text": "57:13 ele ainda n viu os 32 epsódios da escada kkkkkkk",
+        "like_count": 0,
+        "timestamp": 1788393600
+      },
+      {
+        "author": "@erickenrique570",
+        "author_id": "UCVZ5dXtBCGd2WOTH_McFaqQ",
+        "text": "Clickbait de uma hora pq eu estava muito interessado na análise do arco das formigas…kkkkkkkkkkk",
+        "like_count": 0,
+        "timestamp": 1788393600
+      },
+      {
+        "author": "@ronaldocarvalho6386",
+        "author_id": "UC3y6VD9q9zV7yyLn30vZb7Q",
+        "text": "Para mim a torre celestial é o melhor arco de HxH, pois mostra o tanto que os personagens principais tem potencial, mas não conseguiriam nunca chegar ate os andares mais altos, naquele momento, pois sequer ganhariam do Hisoka, mostrou que ate mesmo para eles, deveriam se desenvolver",
+        "like_count": 0,
+        "timestamp": 1788307200
+      },
+      {
+        "author": "@kubas2500",
+        "author_id": "UCW8Ql5c4LcJNqpNqK7ZV13w",
+        "text": "Mas afinal de contas, o Linck não tocou na dúvida principal; é ranter ranter? hunter x hunter? hunter xis hunter? hxh? Ranter versus ranter? Hunter versus hunter?",
+        "like_count": 0,
+        "timestamp": 1788307200
+      },
+      {
+        "author": "@VingTsun2",
+        "author_id": "UC8qwKuFArdstO1KYb2vaGDg",
+        "text": "cara, na moral.. o arco das formigass quimera é o que MAIS TEM explicação de poderzinho... e vários capítulos são narrados de cabo a rabo pelo narrador, explicando tintim por tintim o que isso aqui faz, aquilo ali faz... eu cheguei a desanimar no meio dessa saga, mas o final dela é sim muito bom! Vale a pena aguentar até lá rs",
+        "like_count": 0,
+        "timestamp": 1788307200
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@leandrogomes1423",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "🔥🔥🔥"
+      },
+      {
+        "autor": "@leandrogomes1423",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 6,
+        "emoji_puro": true,
+        "texto": "✊️✊️✊️"
+      },
+      {
+        "autor": "@leandrogomes1423",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "👏👏👏"
+      },
+      {
+        "autor": "@matheusmarinhosilva5530",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 11,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂😂😂😂😂😂😂😂"
+      },
+      {
+        "autor": "@nibisferatu",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "🐜"
+      },
+      {
+        "autor": "@jonathasalbuquerque3878",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 10,
+        "emoji_puro": true,
+        "texto": "👏👏👏👏👏👏👏👏👏👏"
+      },
+      {
+        "autor": "@Cachorrimpretibranco",
+        "likes": 0,
+        "h_char": 2.0,
+        "chars": 4,
+        "emoji_puro": false,
+        "texto": "Saci"
+      },
+      {
+        "autor": "@leandroalcantara8417",
+        "likes": 0,
+        "h_char": 2.81,
+        "chars": 27,
+        "emoji_puro": false,
+        "texto": "Kurapica mama muita aura😂😂😂"
+      },
+      {
+        "autor": "@biscoitoofeliz",
+        "likes": 0,
+        "h_char": 3.06,
+        "chars": 16,
+        "emoji_puro": false,
+        "texto": "Vídeo perfeitooo"
+      },
+      {
+        "autor": "@alexanderxavier46",
+        "likes": 0,
+        "h_char": 3.11,
+        "chars": 19,
+        "emoji_puro": false,
+        "texto": "Não não é o coringa"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@QuadrinhosNaSarjeta",
+        "likes": 0,
+        "h_char": 5.08,
+        "chars": 270,
+        "emoji_puro": false,
+        "texto": "🔥Acesse https://surfshark.com/sarjeta e use o cupom SARJETA no carrinho para garantir 4 meses extras de Surfshark VPN\n🛒 Link de HUNTERXHUNTER na Amazon: https://link.amazon/B0illb5NZ\n💬 seja MEMBRO e aproveite dezenas de conteúdos exclusivos! https://youtu.be/YHtkunqfeAQ"
+      },
+      {
+        "autor": "@lucasmagalhaes1718",
+        "likes": 0,
+        "h_char": 4.96,
+        "chars": 84,
+        "emoji_puro": false,
+        "texto": "56:58 AQUI...você quebrou todas as minhas expectativas....\nMORTE DO TESÃO LITERARIO!"
+      },
+      {
+        "autor": "@lujhin7610",
+        "likes": 0,
+        "h_char": 4.87,
+        "chars": 3140,
+        "emoji_puro": false,
+        "texto": "Hexágono do Nen — Lujhin (Cleverson Cruz)\r\n                    REFORÇO (70%)\r\n                        |\r\n          TRANSMUTAÇÃO (85%) -+- MATERIALIZAÇÃO (80%)\r\n                        |\r\n          EMISSÃO (75%) -+- MANIPULAÇÃO (75%)\r\n                        |\r\n                 ESPECIALIZAÇÃO (95%)\n\nEu sou basicamente um especialista em ser especialista, pedi pro deepseek fazer esse grafico sobre mim kkkkkkk\n1. Reforço — 70%\r\nNo Nen\tNa sua vida\tEvidência\r\nAumentar força, resistência, regeneração\tVocê tem resistência mental e física\tCorrida, vôlei, capacidade de aguentar muito estresse\r\nCapacidade natural do corpo\tVocê usa o corpo como ferramenta\tEsportes, percepção corporal\r\nPor que não é mais alto: Você não é apenas força bruta. Sua força é direcionada — você usa o corpo para pensar, não só para agir.\r\n\r\n2. Transmutação — 85%\r\nNo Nen\tNa sua vida\tEvidência\r\nAlterar propriedades da aura\tVocê transforma sua energia em diferentes formas\tCriação de sistemas, identidades, projetos — você adapta sua energia ao contexto\r\nImitar outras substâncias\tVocê se adapta a diferentes contextos\tAlter egos (Salvador, El Torero, O Cientista)\r\nPor que é alto: Você é um camaleão energético. Sua aura se molda ao que você precisa — seja para criar, lutar, ou descansar.\r\n\r\n3. Materialização — 80%\r\nNo Nen\tNa sua vida\tEvidência\r\nTransformar aura em objetos físicos\tVocê transforma ideias em coisas\tFucina (sistema), Masterplan (projeto), Renaissance Man (livro), Notion (estrutura)\r\nPessoas comuns não veem\tSeus sistemas são invisíveis para quem não entende\tNotion, PKM, métodos de estudo\r\nPor que é alto: Você é um criador de mundos. Tudo o que você toca se torna tangível — mesmo que só você veja.\r\n\r\n4. Emissão — 75%\r\nNo Nen\tNa sua vida\tEvidência\r\nProjetar aura para fora\tVocê projeta sua energia para o mundo\tTextos, projetos, sistemas que se espalham\r\nManter potência à distância\tSuas ideias continuam fortes mesmo quando você não está presente\tFucina (sistema que funciona sem você), Masterplan (projeto que sobrevive a você)\r\nPor que é médio: Você prefere atrair as coisas do que lançá-las. Você constrói sistemas que puxam a energia para perto.\r\n\r\n5. Manipulação — 75%\r\nNo Nen\tNa sua vida\tEvidência\r\nControlar seres vivos, objetos\tVocê organiza o mundo ao seu redor\tNotion, sistemas de estudo, planejamento\r\nConstrutos criados por Nen\tVocê manipula sistemas que você mesmo criou\tFucina, Masterplan, métodos de estudo\r\nPor que é médio: Você não quer controlar as pessoas — você quer organizar o mundo. A manipulação é uma ferramenta, não um fim.\r\n\r\n6. Especialização — 95%\r\nNo Nen\tNa sua vida\tEvidência\r\nHabilidades únicas\tVocê é único\tNinguém tem a sua combinação de automação, filosofia, diplomacia, criatividade, e autoconhecimento\r\nNão se encaixa em outras categorias\tVocê não se encaixa em nenhuma caixa\tPolímata generalista — você é todas as categorias ao mesmo tempo\r\nEmperor Time\tQuando você está em fluxo, sua capacidade se multiplica\tMomentos de hiperfoco, quando você cria algo que parece maior que você\r\nPor que é máximo: Você é um especialista em ser especialista. Sua força não está em uma área — está em conectar todas elas."
+      },
+      {
+        "autor": "@peixe_esquilo",
+        "likes": 0,
+        "h_char": 4.78,
+        "chars": 600,
+        "emoji_puro": false,
+        "texto": "5:40 Graças ao TDAH, essa parte do vídeo me deu a seguinte ideia: \"Personagens da Turma da Mônica como usuários de Nen\":\n\nFortificadores:\nMônica \nChico Bento \nJotalhão\nSofia\nTonhão da Rua de Baixo\nLuca \n\nTransmutadores:\nCebolinha \nDenise \nLouco \nDo Contra\nDr. Spam\nPenha \n\nMaterializadores:\nFranjinha \nMarina \nMilena \nZé Luís \nXaveco \nHumberto \nAstronauta \nAgnes \n\nEmissores:\nCascão \nAnjinho \nRolo\nPipa \n\nManipuladores:\nCarminha Frufru\nCarmem da Esquina \nTiti\n\nEspecialistas:\nMagali \nDorinha\nHorácio \nBruxa Viviane \nDona Morte \n\nAtualizações sempre que eu lembrar de alguém ou mudar de ideia. Paz. ✌🏻"
+      },
+      {
+        "autor": "@otavioaraujo9155",
+        "likes": 0,
+        "h_char": 4.77,
+        "chars": 88,
+        "emoji_puro": false,
+        "texto": "Faz a análise de YU-GI-OH GX!!!! EU ME TORNO MEMBRO DO CANAL SE VOCÊ FIZER ESSA ANÁLISE!"
+      },
+      {
+        "autor": "@smokimsprite",
+        "likes": 0,
+        "h_char": 4.73,
+        "chars": 128,
+        "emoji_puro": false,
+        "texto": "O certo é \"HUNTER VERSUS HUNTER\" porque os caçadores (hunters) lutam entre si, é caçador versus caçador, quem vencerá a batalha?"
+      },
+      {
+        "autor": "@rodolfoolivastro2863",
+        "likes": 0,
+        "h_char": 4.68,
+        "chars": 375,
+        "emoji_puro": false,
+        "texto": "Gostei da sua análise. sou fã de Hunter x hunter desde criança e posso dizer que fazer essa análise a partir do anime de 2011 empobrece a sua visão do mundo de Hunter X Hunter. Aconcelho você assistir pelo menos 2 episódios de GREED IsLAND que você disse não gostar. A cinemática e apresentaçao do ambiente é simplemente fantástica. sao os ep 74 e 74 da sequencia 1999 (2003)"
+      },
+      {
+        "autor": "@rafaeldacosta8581",
+        "likes": 0,
+        "h_char": 4.68,
+        "chars": 67,
+        "emoji_puro": false,
+        "texto": "46:52 Conheço um tal de Oda que também faz isso - estilo Señor Pink"
+      },
+      {
+        "autor": "@gu_zikampb",
+        "likes": 0,
+        "h_char": 4.67,
+        "chars": 325,
+        "emoji_puro": false,
+        "texto": "HxH pra mim é a melhor obra ficcional que existe. Tô colecionando o mangá. Tenho todos disponíveis pós anime, e agora tô com o volume 1 e 2. No mangá, a relação Gon e Kaito é mais bem construída (um erro do anime de 2011 essa construção). Enfim, se você tá lendo isso e nunca viu HxH, apenas veja, não tem como, é bom demais."
+      },
+      {
+        "autor": "@animespiritocanal",
+        "likes": 0,
+        "h_char": 4.62,
+        "chars": 863,
+        "emoji_puro": false,
+        "texto": " @BiancaOliveira13.....  oi Bianca, td bem?\nLiteralmente historias de terror classicas.\nUvogin = Lobisomen\nFranklin = Frankenstein\nPhinks = Faraó ou Esfinge\nBololenov = A Mumia\nChrollo Lucifer = Anticristo\nFeitan = Vampiro\nKurotopi = Samara ou algum tipo de Yokai japones\nKalluto = fantasma japones ou zashiki warashi\nPakunoda = Bruxa\nNobunaga = Samurai\nNos capitulos que mostram a origem da trupe fantasma, mostra que originalmente eles se formaram como um grupo de teatro. No entanto a Sarasa, amiga deles, foi raptada e morta, gravaram um video Snuff da morte dela. Isso revoltou a Trupe que decidiu se caçar os bandidos que fizeram isso. Tem uma teoria que diz que eles são como crianças interpretando monstros pra ir atras dos culpados e proteger o lugar que eles vieram (a cidade meteoro).\né isso, quiser fazer amizade conversar mais xama no zap 11982121158"
+      }
+    ]
+  }
+}

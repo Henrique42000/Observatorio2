@@ -1,0 +1,145 @@
+{
+  "total_messages": 35,
+  "video_id": "e4L2JZ2IiJ8",
+  "telemetria": {
+    "total_com_timestamp": 35,
+    "total_sem_timestamp": 0,
+    "picos_anomalos": [],
+    "distribuicao_horaria": [],
+    "periodo": {
+      "inicio": "2026-09-29 17:34:00",
+      "fim": "2026-09-29 18:15:00",
+      "duracao_minutos": 41
+    }
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 4.095,
+      "media_shannon_palavra": 3.768,
+      "media_herdans_c": 0.973,
+      "sinteticos_estimados": 0,
+      "organicos_estimados": 35
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 35,
+    "textos_unicos": 35,
+    "pares_jaccard_confirmados": 0,
+    "grupos_near_dup": 0,
+    "scripts_coordenados_multi_autor": [],
+    "scripts_suspeitos": [],
+    "ruido_filtrado": [],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 30,
+    "autores_msg_unica": 27,
+    "top_spammers": [],
+    "perfis_suspeitos": [
+      {
+        "autor": "@Freidenker2",
+        "total_msgs": 4,
+        "entropia_char_media": 4.102,
+        "entropia_palavra_media": 3.882,
+        "ttr_global": 0.863,
+        "single_topic_ratio": 0.0,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@Diegoodyyma",
+        "total_msgs": 2,
+        "entropia_char_media": 4.404,
+        "entropia_palavra_media": 4.844,
+        "ttr_global": 0.642,
+        "single_topic_ratio": 0.0,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      }
+    ],
+    "contas_cadastradas_detectadas": [
+      {
+        "autor": "@Freidenker2",
+        "author_id": "UCOOlm1Q2kzIevYsyExFBJxg",
+        "total_msgs_aqui": 4,
+        "joined_date": "Inscreveu-se em 16 de jan. de 2024",
+        "imc_score": 75.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Alex-d1f5e",
+        "author_id": "UCg-8LQQaSUADLNlXE47YLFQ",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 100.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Stranger-j5h",
+        "author_id": "UCBUC81qJ6ttGWpgqAsFkFcQ",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 15.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Diegoodyyma",
+        "author_id": "UCxwbX0R_CGx4YUleuFt7ILQ",
+        "total_msgs_aqui": 2,
+        "joined_date": "Indisponível",
+        "imc_score": 23.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      }
+    ]
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 4.095,
+      "media_shannon_palavra": 3.768,
+      "media_herdans_c": 0.973,
+      "sinteticos_estimados": 0,
+      "organicos_estimados": 35
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [],
+    "total_ttps_detectados": 0
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [
+      {
+        "id": "E3",
+        "descricao": "2 perfis com comportamento suspeito (volume alto + single-topic > 70%)",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      }
+    ],
+    "inconsistencias": {
+      "H1": 1,
+      "H2": 0,
+      "H3": 0
+    },
+    "hipotese_vencedora": "H2: Militância Emocional Sem Coordenação Central",
+    "confianca_pct": null
+  }
+}

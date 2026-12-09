@@ -1,0 +1,1211 @@
+{
+  "video_id": "6kndYHBjSuI",
+  "gerado_em": "2026-11-09 03:33:51 BRT",
+  "total_comentarios": 348,
+  "autores_unicos": 247,
+  "duracao_video_seg": 1309,
+  "curtidas": {
+    "total_likes": 1830,
+    "media": 5.26,
+    "mediana": 1.0,
+    "maximo": 234,
+    "gini": 0.875,
+    "pct_zero_likes": 49.4,
+    "concentracao_top5_pct": 43.3,
+    "concentracao_top10_pct": 59.5,
+    "concentracao_top10pct_pct": 79.9
+  },
+  "threads": {
+    "comentarios_raiz": 194,
+    "respostas": 154,
+    "taxa_resposta_pct": 44.3,
+    "raizes_com_resposta": 77,
+    "max_respostas_em_uma_raiz": 7,
+    "top_raizes": [
+      {
+        "raiz_id": "UgwwHPA7hujt4nO-Vs54AaABAg",
+        "autor_raiz": "@sturt38",
+        "respostas": 7,
+        "texto_raiz": "alguém realmente acha que o Renan Santos vai pro Segundo turno? tipo  n da pra acreditar"
+      },
+      {
+        "raiz_id": "UgyyWP8FRD497IaBbJR4AaABAg.Ab6xyleNe35Ab7-IwK3P6Q",
+        "autor_raiz": "@Buga714",
+        "respostas": 7,
+        "texto_raiz": "​​ @williamazeredo8799 quem é rede de esquema q está respondendo criminalmente para comparar os outros a nazis???"
+      },
+      {
+        "raiz_id": "UgzpPkAUmuWtkNLER-N4AaABAg.Ab6zuBWbUMiAb7BUI79o8T",
+        "autor_raiz": "@neonz6019",
+        "respostas": 6,
+        "texto_raiz": "então é mentira que o guto zacarias defendia a vida e era contra o aborto na frente das cameras, mas no privado mandava abortar a propria filha???????"
+      },
+      {
+        "raiz_id": "UgyyWP8FRD497IaBbJR4AaABAg",
+        "autor_raiz": "@Buga714",
+        "respostas": 6,
+        "texto_raiz": "Esse cara perdeu toda moral pra mim, desde o dia q ele olhou pra câmera sorrindo com cara de psicopata falando q se o piter do ei nerd falasse alguma coisa, ele"
+      },
+      {
+        "raiz_id": "UgycCHepAhbCYlhcm2V4AaABAg",
+        "autor_raiz": "@valadaresjv5573",
+        "respostas": 5,
+        "texto_raiz": "mbl o movimento político mais escroto da política brasileira,é cada bizarrice ,é aborto ,testar injeções em presos , matar bebês com Autismo ou Síndrome de Down"
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@oalfa01",
+        "respostas": 6
+      },
+      {
+        "autor": "@INVOID_362",
+        "respostas": 6
+      },
+      {
+        "autor": "@neonz6019",
+        "respostas": 6
+      },
+      {
+        "autor": "@andrecurvelo4323",
+        "respostas": 5
+      },
+      {
+        "autor": "@GustavoASM",
+        "respostas": 4
+      },
+      {
+        "autor": "@nommad8498",
+        "respostas": 4
+      },
+      {
+        "autor": "@Buga714",
+        "respostas": 4
+      },
+      {
+        "autor": "@victorsromano",
+        "respostas": 3
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@andrecurvelo4323",
+        "comentarios": 3
+      },
+      {
+        "autor": "@robertopereiralacerda1695",
+        "comentarios": 2
+      },
+      {
+        "autor": "@am9x",
+        "comentarios": 2
+      },
+      {
+        "autor": "@diegoDev30",
+        "comentarios": 2
+      },
+      {
+        "autor": "@vnascimento3207",
+        "comentarios": 2
+      },
+      {
+        "autor": "@jj90679",
+        "comentarios": 2
+      },
+      {
+        "autor": "@MundodasGuitarras",
+        "comentarios": 2
+      },
+      {
+        "autor": "@and-spike",
+        "comentarios": 2
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 213,
+      "escarnio": 98,
+      "tecnico": 14,
+      "indignacao": 14,
+      "elogio": 9
+    },
+    "percentual": {
+      "neutro": 61.2,
+      "escarnio": 28.2,
+      "tecnico": 4.0,
+      "indignacao": 4.0,
+      "elogio": 2.6
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 67,
+      "likes_acumulados": 118
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 25,
+      "likes_acumulados": 47
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 11,
+      "likes_acumulados": 50
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 7,
+      "likes_acumulados": 10
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 2,
+      "likes_acumulados": 3
+    },
+    {
+      "ator": "New York Times",
+      "mencoes": 2,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "Urna eletrônica",
+      "mencoes": 2,
+      "likes_acumulados": 5
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Carlos Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Cauê Moura",
+      "mencoes": 1,
+      "likes_acumulados": 7
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 18,
+    "comentarios_distintos": 17,
+    "faixas_decimais": [
+      4,
+      2,
+      3,
+      1,
+      1,
+      2,
+      5,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "00:01",
+        "segundos": 1,
+        "autor": "@JCTrollagem_Denton6",
+        "likes": 1,
+        "texto": "Nando Moura be like\n23:59 MBL é a luz no fim do túnel\n00:01 Xinga o mbl de tudo que se possa imaginar\nO Nando foi conivente então? por que o MAIOR canal conservaDOR do mundo (segundo ele mesmo) ficaria do lado dessa gent"
+      },
+      {
+        "minuto": "00:58",
+        "segundos": 58,
+        "autor": "@darlanbrabosa773",
+        "likes": 0,
+        "texto": "0:58 oi, eu N gostei"
+      },
+      {
+        "minuto": "01:00",
+        "segundos": 60,
+        "autor": "@_GabrielGoncalves",
+        "likes": 0,
+        "texto": "01:00 eu asmei"
+      },
+      {
+        "minuto": "01:33",
+        "segundos": 93,
+        "autor": "@Lary_Alfinete",
+        "likes": 0,
+        "texto": "1:33 imagino a felicidade ficou até de 4 pro cara"
+      },
+      {
+        "minuto": "02:45",
+        "segundos": 165,
+        "autor": "@reinaldosilva8980",
+        "likes": 0,
+        "texto": "2:45\nKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK\nO CARA MENTE NA CARA DURA🤣"
+      },
+      {
+        "minuto": "03:00",
+        "segundos": 180,
+        "autor": "@PelizaroTattoo",
+        "likes": 2,
+        "texto": "3:00 Eleitor que faz grupo de fabricação de denúncias falsas 😂😂😂😂😂😂😂\nAgora é professor de música, achei que era o lobo, o mago, o guerreiro solitário \nVaria muito do coitado para o Rambo\nPatético!"
+      },
+      {
+        "minuto": "06:05",
+        "segundos": 365,
+        "autor": "@mn3438",
+        "likes": 0,
+        "texto": "06:05 \"É... DESSA VEZ n deu certo\" esse Minicraque é intankável mané 😂🤦🏻‍♂️"
+      },
+      {
+        "minuto": "06:16",
+        "segundos": 376,
+        "autor": "@01Pablo.",
+        "likes": 1,
+        "texto": "6:16 dnd"
+      },
+      {
+        "minuto": "06:28",
+        "segundos": 388,
+        "autor": "@magraodiastd",
+        "likes": 2,
+        "texto": "6:28 tenho vontade de rir toda vez que esse saco de bosta fala em \"espancamento\" com essa cara de choro 🤣"
+      },
+      {
+        "minuto": "07:03",
+        "segundos": 423,
+        "autor": "@dgpisadao",
+        "likes": 2,
+        "texto": "7:03 o Renato nunca falou de m4tar o Anão"
+      },
+      {
+        "minuto": "09:23",
+        "segundos": 563,
+        "autor": "@magraodiastd",
+        "likes": 1,
+        "texto": "9:23 exatamente, estou aqui jantando e assistindo essa treta maravilhosa 🤣\nUma guerra dentro de uma pequena bolha na isentosfera, travada entre Anão tr.avequeiro contra mbl.ixo. Motivo: Mamaefalei não correspondeu aos se"
+      },
+      {
+        "minuto": "11:09",
+        "segundos": 669,
+        "autor": "@walterneto5930",
+        "likes": 0,
+        "texto": "11:09 KKKKKKKKKKKK"
+      },
+      {
+        "minuto": "11:26",
+        "segundos": 686,
+        "autor": "@wellingtoncesar9430",
+        "likes": 3,
+        "texto": "11:26 O cinismo no ponto 👌"
+      },
+      {
+        "minuto": "13:19",
+        "segundos": 799,
+        "autor": "@am9x",
+        "likes": 0,
+        "texto": "13:19 O CARA FICOU DE 4 NA MESA PO, TEM Q DAR VALOR"
+      },
+      {
+        "minuto": "13:55",
+        "segundos": 835,
+        "autor": "@theGabrielMartinelli",
+        "likes": 2,
+        "texto": "13:55 aí apareceu o motivo de tanto estardalhaço, só quer audiência pra vender curso para os otários kkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "14:16",
+        "segundos": 856,
+        "autor": "@MundodasGuitarras",
+        "likes": 1,
+        "texto": "14:16 e o PLANEJAMENTO de assassinato do Renan pela aliada dele, isso aí foda-se né, Santo Moura?"
+      },
+      {
+        "minuto": "14:21",
+        "segundos": 861,
+        "autor": "@and-spike",
+        "likes": 4,
+        "texto": "14:21 ameaças ameaças mesmo kkkk quem diria seu próprio meme te serve bem"
+      },
+      {
+        "minuto": "14:44",
+        "segundos": 884,
+        "autor": "@blark6582",
+        "likes": 7,
+        "texto": "14:44 lembremos que o Nando processou o cartunista que apenas colocou a foto dele com uma foto de Hitler ao lado…"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.984,
+    "h_char_mediana": 4.09,
+    "abaixo_limiar_sintetico": 6,
+    "reacao_afetiva_sem_conteudo": 2
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgzpPkAUmuWtkNLER-N4AaABAg",
+        "author": "@nosferatu9561",
+        "author_id": "UC6N7Vm9L5z0zOVYqs9d2BVQ",
+        "text": "Quem hoje ainda acredita no Nando Moura. É um gado de batalha irrecuperável.",
+        "likes": 234,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxLM6ngNJN1EuZdG0N4AaABAg",
+        "author": "@rubenliniker7515",
+        "author_id": "UCW3Ukx8j9gFLhXcCR7PKjtQ",
+        "text": "A cartolinha já apareceu.... kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk que maluco descarado véi",
+        "likes": 178,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyyWP8FRD497IaBbJR4AaABAg",
+        "author": "@Buga714",
+        "author_id": "UCFBQLnzl9WOAr7-8k0F8Hbw",
+        "text": "Esse cara perdeu toda moral pra mim, desde o dia q ele olhou pra câmera sorrindo com cara de psicopata falando q se o piter do ei nerd falasse alguma coisa, ele iria até às últimas consequências... No dia q esse cara tomar um cassete de um homem de verdade q não tem nada a perder, aí ele vai ficar ligeiro😮",
+        "likes": 151,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyJtKJvko5aZSY6RPl4AaABAg",
+        "author": "@PabloCorrea-k3g",
+        "author_id": "UCO7T9MBkQeyAowN1wsLPn7g",
+        "text": "O servo das trevas sempre precisa de um inimigo pra alimentar o impulsionamento dos seus cursos.",
+        "likes": 135,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyMmNGJOUrFbpSxJQt4AaABAg",
+        "author": "@Dr.Salsicha.66",
+        "author_id": "UCqaX4m5E6eAacUHPAFxe4TQ",
+        "text": "Ninguém fora da bolha dele liga. E ela tá ficando cada dia menor…",
+        "likes": 94,
+        "timestamp": 1790211600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyR98uBAn9PCQa8NJN4AaABAg",
+        "author": "@jonathaoliveira6577",
+        "author_id": "UCh4Wu40pwYK1j5ywmgUiUbg",
+        "text": "O doido ainda não procurou um psiquiatra ?",
+        "likes": 81,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwN9lVJO2_lNUg08ed4AaABAg",
+        "author": "@Lary_Alfinete",
+        "author_id": "UCk4GztUIWJMHH7Cg1MC4reg",
+        "text": "Mano nunca vi ninguém ser tão ameaçado de morte e n ir atrás da polícia, o nando ficou patendo foto na porta de delegacia pq o Danilo e o André tiraram uma com a cara dele, mas n vai na delegacia por ser \"ameaçado de morte\" aaa vai caga mano quer enganar quem",
+        "likes": 58,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzb2QuGnq_OJLyKx7R4AaABAg",
+        "author": "@seu_cuca",
+        "author_id": "UC1TTj9IOqx9hwn0j1mD0k7w",
+        "text": "Quando foi pra invadir o podcast do Vilela pra humilhar o Paulo Kogos, o Anão Moura foi um leão. Ele deveria ter feito o mesmo ontem que o Arthur e o Renato tavam lá no Vilela.",
+        "likes": 55,
+        "timestamp": 1790211600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxJImkZ8zOmDT2bYxJ4AaABAg",
+        "author": "@caroll1247",
+        "author_id": "UCRblVF6jiCqVtNTR70c9mPw",
+        "text": "O nando vai de podcast em podcast repetindo as mesmas coisas e passando mico",
+        "likes": 54,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwxwF_lhqwlzeJl1B14AaABAg",
+        "author": "@MarrionMunhoz",
+        "author_id": "UCDhaISv20jf0jQQ5ORbj12A",
+        "text": "caralho, eu não aguento mais ver esse verme mentindo e se fazendo de vítima",
+        "likes": 49,
+        "timestamp": 1790211600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz0rRtrAjTvJzqTaWV4AaABAg",
+        "author": "@OséiasLima",
+        "author_id": "UCdgaE1yooI5_WEtD54jSWKw",
+        "text": "A maneira mais fácil de destruir um cara como o Nando Moura é deixar ele falando sozinho. Isso é pior do que partir para o confronto, porque o Nando Moura precisa de polêmica. Afinal, a vida inteira dele na internet gira em torno disso. É só pesquisar: ele já arrumou briga com um monte de gente. Podem observar que, quando o Felipe Neto parou de dar importância ao Nando Moura, ele começou a procurar outra pessoa para brigar.",
+        "likes": 38,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwsvCTgllKSYPhKy1d4AaABAg",
+        "author": "@edmundosantos2573",
+        "author_id": "UCbjprexSOWYxG_g7p2rFVzA",
+        "text": "Fico pensando na mulher desse cara, pq a impressão que eu tenho é duas: que ela é louca que nem ele ( que eu espero que não seja) ou que ela tem muito medo dele, pra dar um toque pra ele parar com as maluquices.",
+        "likes": 33,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzrto1lbTUaqax7eEt4AaABAg",
+        "author": "@eitamulesta01",
+        "author_id": "UCfqhFfkGCgDIDzeivEApICQ",
+        "text": "O bafu tá cada vez mais desesperado kkkk foi engraçado ontem.",
+        "likes": 32,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwPH5-PbDLAsKnhmmt4AaABAg",
+        "author": "@Festraitis",
+        "author_id": "UCmlSBnguNm0owiEYiCZjtOQ",
+        "text": "Para de dar moral pra esse cara mano, Nando Moura acabou",
+        "likes": 30,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz3wJ8KmdX3Bzj8Hf14AaABAg",
+        "author": "@MundodosNerds23",
+        "author_id": "UCwMoA-_QDPLFEMV5eQdZDoA",
+        "text": "Nando Moura não provou nada, só ficou gritando e fazendo um monte de coisas sem sentido, não argumentou bosta nenhuma... Como tem gente que segue esse louco, a voz desse cara tá igual a voz do lula está insuportável de ouvir",
+        "likes": 23,
+        "timestamp": 1790211600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyyWP8FRD497IaBbJR4AaABAg.Ab6xyleNe35Ab7-IwK3P6Q",
+        "author": "@Buga714",
+        "author_id": "UCFBQLnzl9WOAr7-8k0F8Hbw",
+        "text": "​​ @williamazeredo8799 quem é rede de esquema q está respondendo criminalmente para comparar os outros a nazis???",
+        "likes": 23,
+        "timestamp": 1790208000,
+        "parent_id": "UgyyWP8FRD497IaBbJR4AaABAg.Ab6xyleNe35Ab6znb_KBzy",
+        "is_reply": true
+      },
+      {
+        "id": "UgyyWP8FRD497IaBbJR4AaABAg.Ab6xyleNe35Ab6zm5d1XC0",
+        "author": "@RafaelCross777",
+        "author_id": "UCoiECAS5vMhRd2bzTSjwqyw",
+        "text": "O ego dele é tão grande que ele disse: \"ele tem medo de que eu vire meu canhão pro lado dele\" no caso a audiência dos gados de batalha do canal que são feitos de trouxas pagando caro nos cursos fuleiros que ele vende kkkk",
+        "likes": 20,
+        "timestamp": 1790208000,
+        "parent_id": "UgyyWP8FRD497IaBbJR4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy-R-7boq_1MTN6feR4AaABAg",
+        "author": "@joegpapst",
+        "author_id": "UCzFzZKmfseVXKQeOnq8LtVg",
+        "text": "Como o Danilo falou, ninguem liga para o Nando, ninguem fora da bolha nem sabe quem é ele kkkkkkkk\nso é legal pela treta mesmo rs",
+        "likes": 17,
+        "timestamp": 1790211600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgztJH23dDLOGIN7vnZ4AaABAg",
+        "author": "@samuelsantos7876",
+        "author_id": "UCHTjp-gD8CEof3taRRw0hLw",
+        "text": "Nando merece cadei4",
+        "likes": 13,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzpPkAUmuWtkNLER-N4AaABAg.Ab6zuBWbUMiAb72d6G6J0h",
+        "author": "@renansantos8141",
+        "author_id": "UCYuLqKhb9xl_whnApnFGVvg",
+        "text": "Verdade, mano! Se hj uma pessoa ainda acredita no Nando Moura, essa pessoa não tem salvação",
+        "likes": 12,
+        "timestamp": 1790211600,
+        "parent_id": "UgzpPkAUmuWtkNLER-N4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxLM6ngNJN1EuZdG0N4AaABAg.Ab6yXnKc4I-Ab73ZX3ucEx",
+        "author": "@williammelek8318",
+        "author_id": "UCklf1880z7s-v-3qh8vgyuA",
+        "text": "Cartolinha?! ele ta adorando! Ta vindo um curso ai. \r\n--Mano, nem acredito que ele é puro um Pablo Marçal. Durante anos fui e voltei como espectador dele.",
+        "likes": 12,
+        "timestamp": 1790211600,
+        "parent_id": "UgxLM6ngNJN1EuZdG0N4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyFfdpUNMm9IgmfQgt4AaABAg",
+        "author": "@AlphaNERD-c8o",
+        "author_id": "UCSjnsf6sg4j_AUwqTvbFmzg",
+        "text": "A coisa mais vergonhosa q já vi , foi esse podcast do Nando mds, nem o Igor tava aguentando esse doente gritar",
+        "likes": 11,
+        "timestamp": 1790211600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwR0K5lXFONAiJ5W6V4AaABAg",
+        "author": "@shicandido",
+        "author_id": "UC0147B0XrQY7Y3PfHrI_uiQ",
+        "text": "Prova com o print a ameaca de morte ...",
+        "likes": 11,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwN9lVJO2_lNUg08ed4AaABAg.Ab6zrsrPNKXAb76O-y9tNB",
+        "author": "@GauchoGaucho-ed5mr",
+        "author_id": "UC0Nd3r2pOOO_5kb7gmfI2wA",
+        "text": "Processa o Feipe Neto por ter-lo chamado de ''anão de Embu'' mas ameaça de morte ele não faz nada kkkkkk",
+        "likes": 10,
+        "timestamp": 1790211600,
+        "parent_id": "UgwN9lVJO2_lNUg08ed4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxBNbb8GXzv1R1TF2V4AaABAg",
+        "author": "@KeillaBispo",
+        "author_id": "UCWzxPzjOs8swyTG32dm9zzQ",
+        "text": "Está lutando contra a própria loucura 😕\nCoitado gente!",
+        "likes": 10,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "Ugx0CJ9yFvA0L3pc-wh4AaABAg",
+        "author": "@blark6582",
+        "author_id": "UC62u43lWHmTmyaB5xzSplnQ",
+        "text": "14:44 lembremos que o Nando processou o cartunista que apenas colocou a foto dele com uma foto de Hitler ao lado…",
+        "likes": 7,
+        "timestamp": 1790218800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwcO2a1r38rvE6dzbh4AaABAg",
+        "author": "@and-spike",
+        "author_id": "UCIs4gcrXM6GjmCYtP8fbJEQ",
+        "text": "14:21 ameaças ameaças mesmo kkkk quem diria seu próprio meme te serve bem",
+        "likes": 4,
+        "timestamp": 1790215200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwu9ke7DxqtINMxctR4AaABAg",
+        "author": "@wellingtoncesar9430",
+        "author_id": "UCy0MflUOXei59UDFhjCdL4g",
+        "text": "11:26 O cinismo no ponto 👌",
+        "likes": 3,
+        "timestamp": 1790211600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy3B5_lHvEjKdYAcfd4AaABAg",
+        "author": "@theGabrielMartinelli",
+        "author_id": "UCEyqMmaneR79DMv-uDn3Etg",
+        "text": "13:55 aí apareceu o motivo de tanto estardalhaço, só quer audiência pra vender curso para os otários kkkkkkkkkkkkkk",
+        "likes": 2,
+        "timestamp": 1790218800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugws_QsuuKPdHLWZPG94AaABAg",
+        "author": "@dgpisadao",
+        "author_id": "UCl-IvcuIX-MfhgE2iOscEZA",
+        "text": "7:03 o Renato nunca falou de m4tar o Anão",
+        "likes": 2,
+        "timestamp": 1790215200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwt9gg7GMaswWennkZ4AaABAg",
+        "author": "@PelizaroTattoo",
+        "author_id": "UCIQ3U5AvhY1t4ckpRMmjQ2g",
+        "text": "3:00 Eleitor que faz grupo de fabricação de denúncias falsas 😂😂😂😂😂😂😂\nAgora é professor de música, achei que era o lobo, o mago, o guerreiro solitário \nVaria muito do coitado para o Rambo\nPatético!",
+        "likes": 2,
+        "timestamp": 1790215200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxjeIR6V95kawLIK9l4AaABAg",
+        "author": "@magraodiastd",
+        "author_id": "UCdGxq3xl3yA9hHcTD0zRszA",
+        "text": "6:28 tenho vontade de rir toda vez que esse saco de bosta fala em \"espancamento\" com essa cara de choro 🤣",
+        "likes": 2,
+        "timestamp": 1790211600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyrQz3Pb8DKOoLk1tl4AaABAg",
+        "author": "@MundodasGuitarras",
+        "author_id": "UC5wG0t83bJxeBlZIHFn-INw",
+        "text": "14:16 e o PLANEJAMENTO de assassinato do Renan pela aliada dele, isso aí foda-se né, Santo Moura?",
+        "likes": 1,
+        "timestamp": 1790215200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz2fgfRB621miZkC-14AaABAg",
+        "author": "@01Pablo.",
+        "author_id": "UC2G_cQ41eE5uYf588w-dvFA",
+        "text": "6:16 dnd",
+        "likes": 1,
+        "timestamp": 1790211600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy1SpvAtal01FRp68l4AaABAg",
+        "author": "@magraodiastd",
+        "author_id": "UCdGxq3xl3yA9hHcTD0zRszA",
+        "text": "9:23 exatamente, estou aqui jantando e assistindo essa treta maravilhosa 🤣\nUma guerra dentro de uma pequena bolha na isentosfera, travada entre Anão tr.avequeiro contra mbl.ixo. Motivo: Mamaefalei não correspondeu aos sentimentos do anão...\nComo eu não assisto nem anão e nem partido mijão, só fico sabendo das tretas pelo Chief e pelo NYT.",
+        "likes": 1,
+        "timestamp": 1790211600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxLM6ngNJN1EuZdG0N4AaABAg.Ab6yXnKc4I-Ab7m94NTGHz",
+        "author": "@JCTrollagem_Denton6",
+        "author_id": "UCYiBBs1q3QSg_VWK_VbWqXQ",
+        "text": "Nando Moura be like\n23:59 MBL é a luz no fim do túnel\n00:01 Xinga o mbl de tudo que se possa imaginar\nO Nando foi conivente então? por que o MAIOR canal conservaDOR do mundo (segundo ele mesmo) ficaria do lado dessa gente se eles são os monstros que o Nando tá falando? 🤔",
+        "likes": 1,
+        "timestamp": 1790236800,
+        "parent_id": "UgxLM6ngNJN1EuZdG0N4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzhPai9URE7SI_PhY54AaABAg",
+        "author": "@darlanbrabosa773",
+        "author_id": "UCtz2YSDpd-I-v2dh994P21w",
+        "text": "0:58 oi, eu N gostei",
+        "likes": 0,
+        "timestamp": 1790269200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx0IXSlLkKnm9pv8094AaABAg",
+        "author": "@_GabrielGoncalves",
+        "author_id": "UC1XEvhdpesUr97JfJDC-__g",
+        "text": "01:00 eu asmei",
+        "likes": 0,
+        "timestamp": 1790254800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyquI8efdDrcS5USX14AaABAg",
+        "author": "@reinaldosilva8980",
+        "author_id": "UCGWfAg3Ilmjjk-956wso7HQ",
+        "text": "2:45\nKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK\nO CARA MENTE NA CARA DURA🤣",
+        "likes": 0,
+        "timestamp": 1790247600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugymzl5jPQndvDXr6ax4AaABAg",
+        "author": "@am9x",
+        "author_id": "UCBibFC5FdkbAcB0GYJp4Eeg",
+        "text": "13:19 O CARA FICOU DE 4 NA MESA PO, TEM Q DAR VALOR",
+        "likes": 0,
+        "timestamp": 1790233200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxOynIB5wgdNimN3zd4AaABAg",
+        "author": "@mn3438",
+        "author_id": "UC8j_PrqAbjkrVu36M4ZLAhw",
+        "text": "06:05 \"É... DESSA VEZ n deu certo\" esse Minicraque é intankável mané 😂🤦🏻‍♂️",
+        "likes": 0,
+        "timestamp": 1790226000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwsuKYC88rMFAK3jXN4AaABAg",
+        "author": "@walterneto5930",
+        "author_id": "UCwcqro3MEMlVboiS5an5uZw",
+        "text": "11:09 KKKKKKKKKKKK",
+        "likes": 0,
+        "timestamp": 1790218800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwNo7C7bkunsxi2_5R4AaABAg",
+        "author": "@Lary_Alfinete",
+        "author_id": "UCk4GztUIWJMHH7Cg1MC4reg",
+        "text": "1:33 imagino a felicidade ficou até de 4 pro cara",
+        "likes": 0,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgynznG__2WetjfBLuJ4AaABAg",
+        "author": "@denysoliveira2498",
+        "author_id": "UCutTEmq6PmEmS-WCI9-4pjw",
+        "text": "E o partido missão com pessoas nazista lá nos estado unidos . E pelo discurso do Renan santos e pior do que do bolsonaro. E porque o renan santos não vai ganhar voto de ninguém e porque ficar criticando os eleitores de bolsonaro e lula .  E principalmente negócio do mbl com os nazista ae.",
+        "likes": 0,
+        "timestamp": 1790272800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx6flKY0CjGVBx9n0B4AaABAg",
+        "author": "@GameCineShow",
+        "author_id": "UCG0XbN5u2wD7T7N2530Ax_Q",
+        "text": "kkkkkkkkkkkkkk.............Só agente do MBL podemos ir aos podcats.......mas no Nando não;;;;;;kkkkkkkkkk, E sim o MBL tem muitas coisas semelhantes ao nazismo",
+        "likes": 0,
+        "timestamp": 1790272800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyiP7wA5I0WUDtjCTp4AaABAg",
+        "author": "@mirageggx",
+        "author_id": "UCR8fGKoqoJNXUqMOYWY524w",
+        "text": "Eu tenho uma duvida... se o MBL é tudo isso mesmo, pq essas denuncias ainda não levaram ninguem, seja do movimento ou do partido pra cadeia ? o,o",
+        "likes": 0,
+        "timestamp": 1790272800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxzvqfCqqE1dE9hkLV4AaABAg",
+        "author": "@LeonardoTopp",
+        "author_id": "UCX5W2z3wI77TdJixxWocIQw",
+        "text": "eu ainda acredito no nando moura..ninguem sai de casa pra fzr algo assim, ou é mt estupido ou tem algo ai... algo n me desce",
+        "likes": 0,
+        "timestamp": 1790272800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxgJWC9bnUwE8SUkfR4AaABAg",
+        "author": "@GustavoASM",
+        "author_id": "UCttTzPp4CdTt9DfK7foTqmA",
+        "text": "quem é emanoel? quem é the phallic man?",
+        "likes": 0,
+        "timestamp": 1790269200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxIqpYpq97_ylzvt-N4AaABAg",
+        "author": "@pvictort",
+        "author_id": "UCxDjotPVWopXOjiVMasr5kA",
+        "text": "Apenas um cidadão professor de musica 😅😅",
+        "likes": 0,
+        "timestamp": 1790269200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzhPai9URE7SI_PhY54AaABAg",
+        "author": "@darlanbrabosa773",
+        "author_id": "UCtz2YSDpd-I-v2dh994P21w",
+        "text": "0:58 oi, eu N gostei",
+        "likes": 0,
+        "timestamp": 1790269200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyOTYpoT-TNcduoFhd4AaABAg",
+        "author": "@jorgepaonessadocouto7845",
+        "author_id": "UCgzfPSw26MfaANJK6XerVvw",
+        "text": "Sabe o que eu fico pensando ?\nCr o nando moura não tem uma esposa,uma mãe ,um irmão pra chegar e dizer pra ele; cr, para! Vc está doente precisa de tratamento... e cuidar dessa alma doente,acho que ele nem mais sabe o que é verdade e o que é mentira.",
+        "likes": 0,
+        "timestamp": 1790269200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyb5nBu84DlyScBynN4AaABAg",
+        "author": "@santosnewz",
+        "author_id": "UC3L8tQCgALZCVnai7KfA1hA",
+        "text": "Acho q nunca senti tanta vergonha alheia",
+        "likes": 0,
+        "timestamp": 1790269200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwz5QbSyN7tc4QhbsR4AaABAg",
+        "author": "@filipefih88",
+        "author_id": "UCeVq8p803n7Cob7WdvaEpdg",
+        "text": "Se eu gostei? \nResposta: kkkkkkkkkkkkkk\nEu acho zuado ficar mandando msg para os podcasts pra não receber o débil mental, tem q deixar ele ir e falar. Estou do lado do Nando, sempre pela verdade. \n\nMenos um dia 😡",
+        "likes": 0,
+        "timestamp": 1790269200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyXN2dcQeEIL6vmj5F4AaABAg",
+        "author": "@23ozzzy",
+        "author_id": "UChDeaYVMpIwa36C4rgKBnrg",
+        "text": "e pensar que fiquei anos assistindo os videos desse lunático vendedor de sonhos kkkkkkk",
+        "likes": 0,
+        "timestamp": 1790269200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz31ghdVdvqkVy2vBp4AaABAg",
+        "author": "@LucasRocha-re9ws",
+        "author_id": "UC1yVDQHqShc9yNSj1pQGEaQ",
+        "text": "“Cumeraum o mamatu “\n- Nando Moura",
+        "likes": 0,
+        "timestamp": 1790265600,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "Ugz_xauLUl0GVyp9QF14AaABAg.Ab6xp3HeZORAb8_cZWju7v",
+        "author": "@MBLéLULA",
+        "author_id": "UCRVRq5X3Xho-e4UQu6whkIA",
+        "text": "​chola 2 % 😢😢😢",
+        "likes": 0,
+        "timestamp": 1790262000,
+        "parent_id": "Ugz_xauLUl0GVyp9QF14AaABAg.Ab6xp3HeZORAb7ICNXMrXL",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz_xauLUl0GVyp9QF14AaABAg.Ab6xp3HeZORAb76YWf8VIl",
+        "author": "@MBLéLULA",
+        "author_id": "UCRVRq5X3Xho-e4UQu6whkIA",
+        "text": "​ @arnaldgalant7910 chola 😢",
+        "likes": 0,
+        "timestamp": 1790215200,
+        "parent_id": "Ugz_xauLUl0GVyp9QF14AaABAg.Ab6xp3HeZORAb76GDHZb9z",
+        "is_reply": true
+      },
+      {
+        "id": "UgyR98uBAn9PCQa8NJN4AaABAg.Ab6xlCCwpFmAb7b6I1sxHB",
+        "author": "@50tonsderose23",
+        "author_id": "UCASvAKHhmZN4dS4tMc3HEJQ",
+        "text": " @ribamarbarbosa8789  Santo de casa não faz milagres!",
+        "likes": 0,
+        "timestamp": 1790229600,
+        "parent_id": "UgyR98uBAn9PCQa8NJN4AaABAg.Ab6xlCCwpFmAb75z1PqRTS",
+        "is_reply": true
+      },
+      {
+        "id": "UgyR98uBAn9PCQa8NJN4AaABAg.Ab6xlCCwpFmAb729pshUum",
+        "author": "@fabiana-n",
+        "author_id": "UC7lSqpFBtGUzJDF42Lpk-nw",
+        "text": "Não estou falando o anão é narcisista, mas o brigadeiro falou que é. Se realmente ele for , narcisista nunca procuram tratamento",
+        "likes": 0,
+        "timestamp": 1790211600,
+        "parent_id": "UgyR98uBAn9PCQa8NJN4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzdMY5l8V9Yo8xg1eZ4AaABAg",
+        "author": "@Vital182",
+        "author_id": "UC2DRDWs-l_hyYgaR3a_n9lg",
+        "text": "a melhor live que assisti na minha vida foi aqui com o Daniel cobrindo o MBL exposed a espectro cinza kkkk top demais bixo kkkk",
+        "likes": 1,
+        "timestamp": 1790258400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwZ7BtxGMWFh6742Fl4AaABAg",
+        "author": "@santanalingerie1786",
+        "author_id": "UCQOmv8UgiwcvFLAHU5e9Bgg",
+        "text": "O especialista Gustavo Lázaro. Sempre acreditando na manipulação do Nando Moura.",
+        "likes": 1,
+        "timestamp": 1790254800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy9q_gyLooA1M0-xAp4AaABAg",
+        "author": "@gabriel_magão",
+        "author_id": "UC0WSYXBzBfrDQcdEBGrelqA",
+        "text": "Boa parte dos inscritos dele já pularam do barco porque perceberam que ele é maluco, agora só sobrou o chorume do chorume pra defender ele até a morte",
+        "likes": 1,
+        "timestamp": 1790247600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxSnoEQkLE1uY40L5N4AaABAg",
+        "author": "@IAGO_CORREA",
+        "author_id": "UC5z6SfnnKIdKkG_dOGOXq_A",
+        "text": "Daniel para de relevar coisas ditas polos integrantes do grupo político porque tem raiva do Nando. É só imaginar outras pessoas de outros partidos falando tudo isso. Claramente o mbl quer para eles o financiamento internacional de pessoas que tem ideias mais pesadas que o nazismo.",
+        "likes": 1,
+        "timestamp": 1790247600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzFz7F-t2BmwSajjTd4AaABAg",
+        "author": "@cesarendrigo5538",
+        "author_id": "UCifkY7C9N8nDKRBuN_bF8WQ",
+        "text": "Vivi para ver o NM se apoiar na opinião do Gustavo Lázaro. O Qi 82",
+        "likes": 1,
+        "timestamp": 1790247600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxzFbUcrfLkmT28TcZ4AaABAg",
+        "author": "@gaussgau2696",
+        "author_id": "UCWXSWQj4lYICOaCnrZ7d-0w",
+        "text": "Parece um papagaio , eu até levaria o Nando a sério se a perseguição fosse pra TODOS os Políticos e não pra um grupinho que nem comanda nada , outra o Nando só reclama e n dá solução , então em quem votar ?",
+        "likes": 1,
+        "timestamp": 1790233200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyfKvTskLGnXFBkfMN4AaABAg",
+        "author": "@diegoDev30",
+        "author_id": "UCp5YU9DmDHzEQjPtkn0aEIw",
+        "text": "depois de 5 anos voltei a me inscrever no canal do Nando moura. kkk o cara conseguiu humilhar o movimento do bumbum livre!",
+        "likes": 1,
+        "timestamp": 1790229600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx4oeVIhLF4VqyfJjp4AaABAg",
+        "author": "@deni140492deni",
+        "author_id": "UC3gVucrx0mqXBQmaqUC3JxQ",
+        "text": "EU NAO CREIO, FOI TUDO PRA VENDER CURSO! meu que cara desgraçado kkkkkkkkkkkkkkkkkkk",
+        "likes": 1,
+        "timestamp": 1790226000,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgxOtltnvIa7w_VCrGh4AaABAg",
+        "author": "@Sirethy",
+        "author_id": "UCY4gyyt3YTof5w1X1M6JddQ",
+        "text": "Beleza, vamos fazer um exercício mental. Dos candidatos a presidência, qual é o mais qualificado? Alguém ainda quer Lula e Bolsonaro além da militância deles? Os que sobram são Zema, Caiado, Cury e Renan. Dos 4, qual é o melhor qualificado  tendo como critério as propostas e desempenho em debates recentes? Dos 4, pra mim o Renan é o mais qualificado e o único que não teve nenhuma fala mentirosa na entrevista da globo, todos os outros tiveram uma porcentagem de mentira. O Renan é honesto? Não sei, pode até ser uma decepção no futuro mas, QUEM é a melhor opção HOJE? Um cara que diz que vai usar drones pra evitar feminicidio? Essa ladainha de Nando moura tá certo ou errado e a ladainha do mesmo contra o MBL não vai resolver nada, só vai gerar dinheiro pelas visualizações pra cada lado e vocês vão ficar tomando partido enquanto eles enchem os bolsos.. o gado é muito burro",
+        "likes": 3,
+        "timestamp": 1790222400,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@eitamulesta01",
+        "likes": 2,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "😅😅😅"
+      },
+      {
+        "autor": "@d1តាងរស់",
+        "likes": 1,
+        "h_char": 1.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "Né"
+      },
+      {
+        "autor": "@walterneto5930",
+        "likes": 0,
+        "h_char": 1.44,
+        "chars": 18,
+        "emoji_puro": false,
+        "texto": "11:09 KKKKKKKKKKKK"
+      },
+      {
+        "autor": "@MatheusSilva-qh7sr",
+        "likes": 1,
+        "h_char": 1.58,
+        "chars": 14,
+        "emoji_puro": false,
+        "texto": "???????? QI 83"
+      },
+      {
+        "autor": "@reinaldosilva8980",
+        "likes": 0,
+        "h_char": 1.7,
+        "chars": 103,
+        "emoji_puro": false,
+        "texto": "2:45\nKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK\nO CARA MENTE NA CARA DURA🤣"
+      },
+      {
+        "autor": "@andrecurvelo4323",
+        "likes": 0,
+        "h_char": 2.12,
+        "chars": 25,
+        "emoji_puro": false,
+        "texto": "​ @oalfa01 kkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@01Pablo.",
+        "likes": 1,
+        "h_char": 2.24,
+        "chars": 8,
+        "emoji_puro": false,
+        "texto": "6:16 dnd"
+      },
+      {
+        "autor": "@Lirio.dossantos",
+        "likes": 0,
+        "h_char": 2.25,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "Oxente"
+      },
+      {
+        "autor": "@neonz6019",
+        "likes": 1,
+        "h_char": 2.37,
+        "chars": 29,
+        "emoji_puro": false,
+        "texto": " @INVOID_362  kkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@robertopereiralacerda1695",
+        "likes": 0,
+        "h_char": 2.58,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "Gostei"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@victorrfraga8794",
+        "likes": 0,
+        "h_char": 5.01,
+        "chars": 419,
+        "emoji_puro": false,
+        "texto": "​ @INVOID_362 Meu irmão, que notícias? 😂😂😂\n\nO Nando tá repetindo essa ladainha há um ano. A ÚNICA \"novidade\" que o Nando trouxe é esse B.O que o Nando acha que assume algo, mas não assume. E FOI O PRÓPRIO MBL QUE LEVOU A JUSTIÇA. Ou seja, o MP já tinha tudo isso em mãos.\n\nTanto não dará em nada que a justiça proibiu o Nando de dizer que eles são nazi.\n\nNão se permita ser enganado por qualquer cara complexado, irmão."
+      },
+      {
+        "autor": "@pedrohenriquesantoslopes5390",
+        "likes": 0,
+        "h_char": 4.83,
+        "chars": 48,
+        "emoji_puro": false,
+        "texto": "https://youtu.be/81Uqje5WCdE?si=41en3llnnQ8e7PEh"
+      },
+      {
+        "autor": "@williamazeredo8799",
+        "likes": 2,
+        "h_char": 4.79,
+        "chars": 131,
+        "emoji_puro": false,
+        "texto": "​​ @Buga714   Criatura, eu perguntei primeiro.\n\nNão responda uma pergunta com outra pergunta.\n\nNOVAMENTE, quem é \"EMMANUEL\" do MBL?"
+      },
+      {
+        "autor": "@neonz6019",
+        "likes": 0,
+        "h_char": 4.77,
+        "chars": 248,
+        "emoji_puro": false,
+        "texto": " @TheSilfer11  KKKKKKKKK voce são muito gados idiotas cara, que nojo.\nme dá ansia ver vcs comentando, é uma ginastica mental imensa pra fazer o MBL ser humano.. mas nao adianta, a rejeição desse grupo de merda é IMENSA, IMENSURAVEL..\ngraças a deus."
+      },
+      {
+        "autor": "@mn3438",
+        "likes": 0,
+        "h_char": 4.76,
+        "chars": 75,
+        "emoji_puro": false,
+        "texto": "06:05 \"É... DESSA VEZ n deu certo\" esse Minicraque é intankável mané 😂🤦🏻‍♂️"
+      },
+      {
+        "autor": "@Buga714",
+        "likes": 5,
+        "h_char": 4.75,
+        "chars": 170,
+        "emoji_puro": false,
+        "texto": "​ @williamazeredo8799 um maluko q o Arthur já explicou e explicou denovo... Agora cadê as explicações do Nando sobre os primeiros 15 minutos do vídeo??? Nada até agora né"
+      },
+      {
+        "autor": "@allves4589",
+        "likes": 3,
+        "h_char": 4.75,
+        "chars": 971,
+        "emoji_puro": false,
+        "texto": " @INVOID_362  Pedir desculpas pra mulher do Pudim? kkkkkkkkk A mulher vendia curso pra fazer pudim, e ainda garantia uma renda de 300 reais por semana. Isso ñ existe! Renan só debochou mesmo. Se vc garante dinheiro fácil desse jeito, nem precisaria gastar tempo dependendo da venda de curso do pudim.\nSobre esse Emmanuel, no vídeo do Arthur reagindo ao Nando, ele deixou na parte final um trecho de 11 minutos dessa explicação que foi feita pelo Renato lá no inteligência ltda.\nSobre o Guto, eles ñ vão expulsar por ser amigo de longa data. Isso é bem óbvio. Apesar de ser um erro manter ele como candidato. Ele deveria fazer igual o Arthur, que é renunciar o cargo. (Por mais que o áudio do Arthur ñ foi nada perto do que o guto fez)\nQual vai ser a própria coisa da sua lista? Falar do Ben Pontes? Ah ñ... o Ben Pontes deixou de ser nazista assim que saiu da missão, né?!  Agora tá junto de toda essa galera que quer MOEEEEER o MBL. Inclusive, junto do Nando. hahahahaha"
+      },
+      {
+        "autor": "@neonz6019",
+        "likes": 0,
+        "h_char": 4.75,
+        "chars": 329,
+        "emoji_puro": false,
+        "texto": " @donniedarko4281  e se eu comprar cara? qual o problema? ele ta usando dinheiro público pra alguma coisa? tá prometendo construir algo com dinheiro público?\nsó o fato de vcs só terem isso pra falar mal dele já prova o quão patetico vcs são...\na pior critica é que ele vende curso \nKKKKKKKKKKKKK\nsendo que o MBL INTEIRO VENDE TBM"
+      },
+      {
+        "autor": "@anderonmatheusalmeidaWho",
+        "likes": 5,
+        "h_char": 4.73,
+        "chars": 297,
+        "emoji_puro": false,
+        "texto": "A MAIOR LISTA DE INIMIGOS DO NANDO MOURA:\n\nFelipe Neto, bolsonaro, PT, MBL, Andre Guedes, Danilo Gentili e Nikolas ferreira todo mundo é uma lista imensa \n\nkkkkkkkkkkkkkkkkkkkkkk e tem gente que é fãs do cara meu Deus do céu o país está um inferno total esses caras te mato o tempo todo 🤦🏽‍♂️🤦🏽‍♂️"
+      },
+      {
+        "autor": "@mayconandre6191",
+        "likes": 1,
+        "h_char": 4.72,
+        "chars": 142,
+        "emoji_puro": false,
+        "texto": "Nando Moura e MBL são tudo farinha do mesmo saco!\nE esse cabeçudo/testudo deveria fazer propaganda da MANUAL!\nPATROCINA o caixa d'água MANUAL!"
+      }
+    ]
+  }
+}

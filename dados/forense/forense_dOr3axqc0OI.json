@@ -1,0 +1,159 @@
+{
+  "total_messages": 20,
+  "video_id": "dOr3axqc0OI",
+  "telemetria": {
+    "total_com_timestamp": 20,
+    "total_sem_timestamp": 0,
+    "granularidade": {
+      "mensagens_com_timestamp": 20,
+      "resolucao_mediana_seg": 3600,
+      "pct_alinhado_a_hora": 0.0,
+      "pct_alinhado_a_dia": 0.0,
+      "buckets_distintos": 11,
+      "bucket_seg": 3600,
+      "cadencia_valida": false,
+      "motivo": "resolução temporal de 3600s → janelas de 1 h; cadência por minuto é inexistente"
+    },
+    "cadencia_valida": false,
+    "bucket_seg": 3600,
+    "picos_anomalos": [],
+    "distribuicao_horaria": [
+      {
+        "janela": "2026-10-06 16:00",
+        "unidade": "h",
+        "mensagens": 4,
+        "pct": 20.0
+      },
+      {
+        "janela": "2026-10-06 21:00",
+        "unidade": "h",
+        "mensagens": 3,
+        "pct": 15.0
+      },
+      {
+        "janela": "2026-10-06 23:00",
+        "unidade": "h",
+        "mensagens": 2,
+        "pct": 10.0
+      },
+      {
+        "janela": "2026-10-06 22:00",
+        "unidade": "h",
+        "mensagens": 2,
+        "pct": 10.0
+      },
+      {
+        "janela": "2026-10-06 14:00",
+        "unidade": "h",
+        "mensagens": 2,
+        "pct": 10.0
+      },
+      {
+        "janela": "2026-10-06 12:00",
+        "unidade": "h",
+        "mensagens": 2,
+        "pct": 10.0
+      },
+      {
+        "janela": "2026-10-06 20:00",
+        "unidade": "h",
+        "mensagens": 1,
+        "pct": 5.0
+      },
+      {
+        "janela": "2026-10-06 18:00",
+        "unidade": "h",
+        "mensagens": 1,
+        "pct": 5.0
+      },
+      {
+        "janela": "2026-10-06 15:00",
+        "unidade": "h",
+        "mensagens": 1,
+        "pct": 5.0
+      },
+      {
+        "janela": "2026-10-06 17:00",
+        "unidade": "h",
+        "mensagens": 1,
+        "pct": 5.0
+      },
+      {
+        "janela": "2026-10-06 13:00",
+        "unidade": "h",
+        "mensagens": 1,
+        "pct": 5.0
+      }
+    ],
+    "periodo": {
+      "inicio": "2026-10-06 12:53:36",
+      "fim": "2026-10-06 23:47:06",
+      "duracao_minutos": 653
+    },
+    "aviso": "resolução temporal de 3600s → janelas de 1 h; cadência por minuto é inexistente"
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.963,
+      "media_shannon_palavra": 3.264,
+      "media_herdans_c": 0.975,
+      "sinteticos_estimados": 0,
+      "organicos_estimados": 18
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 18,
+    "textos_unicos": 18,
+    "pares_jaccard_confirmados": 0,
+    "grupos_near_dup": 0,
+    "scripts_coordenados_multi_autor": [],
+    "scripts_suspeitos": [],
+    "ruido_filtrado": [],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 19,
+    "autores_msg_unica": 18,
+    "top_spammers": [],
+    "perfis_suspeitos": [],
+    "contas_cadastradas_detectadas": []
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 3.963,
+      "media_shannon_palavra": 3.264,
+      "media_herdans_c": 0.975,
+      "sinteticos_estimados": 0,
+      "organicos_estimados": 18
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [],
+    "total_ttps_detectados": 0
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [],
+    "inconsistencias": {
+      "H1": 0,
+      "H2": 0,
+      "H3": 0
+    },
+    "hipotese_vencedora": "H1: Reação Popular Orgânica e Espontânea",
+    "confianca_pct": null
+  }
+}

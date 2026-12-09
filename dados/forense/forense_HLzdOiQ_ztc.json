@@ -1,0 +1,262 @@
+{
+  "total_messages": 210,
+  "video_id": "HLzdOiQ_ztc",
+  "telemetria": {
+    "total_mensagens": 210,
+    "fonte_picos": "live_chat_replay",
+    "mensagens_live_chat": 62,
+    "resolucao_mediana_seg": 604800,
+    "intervalo_inicio": "2026-11-25 00:00:00",
+    "intervalo_fim": "2026-12-07 00:00:00",
+    "distribuicao_temporal": [
+      {
+        "janela": "2026-11-25",
+        "unidade": "d",
+        "mensagens": 116,
+        "pct": 55.24
+      },
+      {
+        "janela": "2026-11-26",
+        "unidade": "d",
+        "mensagens": 55,
+        "pct": 26.19
+      },
+      {
+        "janela": "2026-11-27",
+        "unidade": "d",
+        "mensagens": 22,
+        "pct": 10.48
+      },
+      {
+        "janela": "2026-12-02",
+        "unidade": "d",
+        "mensagens": 5,
+        "pct": 2.38
+      },
+      {
+        "janela": "2026-11-28",
+        "unidade": "d",
+        "mensagens": 4,
+        "pct": 1.9
+      },
+      {
+        "janela": "2026-11-29",
+        "unidade": "d",
+        "mensagens": 2,
+        "pct": 0.95
+      },
+      {
+        "janela": "2026-11-30",
+        "unidade": "d",
+        "mensagens": 2,
+        "pct": 0.95
+      },
+      {
+        "janela": "2026-12-06",
+        "unidade": "d",
+        "mensagens": 2,
+        "pct": 0.95
+      },
+      {
+        "janela": "2026-12-03",
+        "unidade": "d",
+        "mensagens": 1,
+        "pct": 0.48
+      },
+      {
+        "janela": "2026-12-07",
+        "unidade": "d",
+        "mensagens": 1,
+        "pct": 0.48
+      }
+    ],
+    "picos_anomalos": [
+      {
+        "janela": "00:00",
+        "mensagens": 18,
+        "z_score": 4.94,
+        "minuto": "00:00",
+        "zscore": 4.94
+      }
+    ],
+    "total_picos": 1,
+    "max_zscore": 4.94,
+    "total_com_timestamp": 210,
+    "total_sem_timestamp": 0,
+    "periodo": {
+      "inicio": "2026-11-25 00:00:00",
+      "fim": "2026-12-07 00:00:00",
+      "duracao_minutos": null
+    }
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.778,
+      "media_shannon_palavra": 3.135,
+      "media_herdans_c": 0.981,
+      "sinteticos_estimados": 2,
+      "reacao_afetiva": 2,
+      "organicos_estimados": 194
+    },
+    "distribuicao_percentual": {
+      "sinteticos_pct": 0.95,
+      "afetivos_pct": 0.95,
+      "organicos_pct": 92.38
+    }
+  },
+  "near_duplicates": {
+    "metodo": "MinHash(128) + LSH(16x8) + Jaccard>=0.75",
+    "elegiveis": 190,
+    "pares_confirmados": 0,
+    "scripts_coordenados_multi_autor": [],
+    "scripts_suspeitos": [],
+    "exact_scripts": [],
+    "ruido_filtrado": 0,
+    "total_textos_analisados": 210,
+    "textos_unicos": 190,
+    "pares_jaccard_confirmados": 0
+  },
+  "profiling_autores": {
+    "autores_unicos": 177,
+    "media_msgs_por_autor": 1.19,
+    "perfis_suspeitos_total": 1,
+    "top_spammers": [
+      {
+        "autor": "@Nathanielson",
+        "author_id": "UCM_eoNcKxgiZTGCFOjBxz4w",
+        "total_mensagens": 10,
+        "total_likes": 58,
+        "h_char_medio": 4.084,
+        "ttr": 0.735,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.265,
+        "suspeito": true,
+        "total_msgs": 10,
+        "entropia_char_media": 4.084,
+        "ttr_global": 0.735
+      },
+      {
+        "autor": "@Bifinhooo",
+        "author_id": "UC1n8kGTgdlH0reCobj_0ZAA",
+        "total_mensagens": 4,
+        "total_likes": 3,
+        "h_char_medio": 4.158,
+        "ttr": 0.836,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.164,
+        "suspeito": false,
+        "total_msgs": 4,
+        "entropia_char_media": 4.158,
+        "ttr_global": 0.836
+      },
+      {
+        "autor": "@isamiaau",
+        "author_id": "UCVj0manTAlRpL7n68kltJAA",
+        "total_mensagens": 4,
+        "total_likes": 0,
+        "h_char_medio": 3.494,
+        "ttr": 0.889,
+        "duplicatas_internas": 0,
+        "single_topic_ratio": 0.111,
+        "suspeito": false,
+        "total_msgs": 4,
+        "entropia_char_media": 3.494,
+        "ttr_global": 0.889
+      }
+    ],
+    "watchlist_icd203_hits": [],
+    "total_autores": 177,
+    "total_perfis_suspeitos": 1,
+    "autores_msg_unica": 174
+  },
+  "rede_coordenacao": {
+    "nos_autores": 0,
+    "nos_scripts": 0,
+    "arestas": 0,
+    "densidade": 0,
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0
+  },
+  "clusters": {
+    "total": 0
+  },
+  "disarm_ttps": {
+    "total": 2,
+    "ttps": [
+      {
+        "id": "T0016",
+        "nome": "Flooding / Narrative Drowning",
+        "evidencia": "1 pico(s) Z>3,0; 1 perfil(is) suspeito(s)",
+        "ttp_id": "T0016",
+        "grau_certeza": "65%"
+      },
+      {
+        "id": "T0038",
+        "nome": "Segunda Tela / Marcação Temporal",
+        "evidencia": "21 comentários com timestamp (21 citações)",
+        "ttp_id": "T0038",
+        "grau_certeza": "70%"
+      }
+    ]
+  },
+  "ach_heuer": {
+    "hipotese_vencedora": "H1_ORGANICA_ESPONTANEA",
+    "codigo": "H1",
+    "confianca": 0.62,
+    "inconsistencias": {
+      "H1": 0,
+      "H2": 0,
+      "H3": 6
+    },
+    "evidencias": [
+      {
+        "criterio": "Sem scripts multi-autor",
+        "valor": 0,
+        "H1": "C",
+        "H2": "C",
+        "H3": "I",
+        "id": "E1",
+        "descricao": "Sem scripts multi-autor (valor: 0)"
+      },
+      {
+        "criterio": "Entropia orgânica (H_char >= 3.2)",
+        "valor": 3.778,
+        "H1": "C",
+        "H2": "C",
+        "H3": "I",
+        "id": "E2",
+        "descricao": "Entropia orgânica (H_char >= 3.2) (valor: 3.778)"
+      },
+      {
+        "criterio": "Mensagens sintéticas <10%",
+        "valor": "1%",
+        "H1": "C",
+        "H2": "C",
+        "H3": "I",
+        "id": "E3",
+        "descricao": "Mensagens sintéticas <10% (valor: 1%)"
+      },
+      {
+        "criterio": "Watchlist ICD-203 (0)",
+        "valor": 0,
+        "H1": "C",
+        "H2": "C",
+        "H3": "I",
+        "id": "E4",
+        "descricao": "Watchlist ICD-203 (0) (valor: 0)"
+      },
+      {
+        "criterio": "Poucos spammers (<3)",
+        "valor": 1,
+        "H1": "C",
+        "H2": "C",
+        "H3": "I",
+        "id": "E5",
+        "descricao": "Poucos spammers (<3) (valor: 1)"
+      }
+    ],
+    "confianca_pct": 62
+  }
+}

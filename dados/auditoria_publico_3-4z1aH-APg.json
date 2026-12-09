@@ -1,0 +1,987 @@
+{
+  "video_id": "3-4z1aH-APg",
+  "gerado_em": "2026-11-09 03:33:50 BRT",
+  "total_comentarios": 346,
+  "autores_unicos": 162,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 346,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@ChristosVogel",
+        "comentarios": 15
+      },
+      {
+        "autor": "@rubinhofalkon8158",
+        "comentarios": 13
+      },
+      {
+        "autor": "@aísabeondeacobramora",
+        "comentarios": 12
+      },
+      {
+        "autor": "@GabrielRodrigues-o6n",
+        "comentarios": 9
+      },
+      {
+        "autor": "@zeno1172",
+        "comentarios": 9
+      },
+      {
+        "autor": "@mthzzslv",
+        "comentarios": 8
+      },
+      {
+        "autor": "@Luís_Santos-x8d",
+        "comentarios": 8
+      },
+      {
+        "autor": "@pedrobellato",
+        "comentarios": 8
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 205,
+      "escarnio": 102,
+      "tecnico": 23,
+      "indignacao": 9,
+      "elogio": 7
+    },
+    "percentual": {
+      "neutro": 59.2,
+      "escarnio": 29.5,
+      "tecnico": 6.6,
+      "indignacao": 2.6,
+      "elogio": 2.0
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 88,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 23,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 9,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 4,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 13,
+    "comentarios_distintos": 8,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "05:13",
+        "segundos": 313,
+        "autor": "@Luís_Santos-x8d",
+        "likes": 0,
+        "texto": "Meu deus, idiota, ignorante. Olha o minuto 5:13"
+      },
+      {
+        "minuto": "05:13",
+        "segundos": 313,
+        "autor": "@Luís_Santos-x8d",
+        "likes": 0,
+        "texto": "MEU DEUS IMBECIL ( minuto 5:13)"
+      },
+      {
+        "minuto": "05:13",
+        "segundos": 313,
+        "autor": "@Luís_Santos-x8d",
+        "likes": 0,
+        "texto": "Mano???????????????\n\nMinuto : 5:13"
+      },
+      {
+        "minuto": "05:20",
+        "segundos": 320,
+        "autor": "@hugomartins5722",
+        "likes": 0,
+        "texto": "5:20 rsrs acabou de sair o video do arthur. Espero que o super assista mesmo que seja longo"
+      },
+      {
+        "minuto": "07:23",
+        "segundos": 443,
+        "autor": "@flaviohavanno4240",
+        "likes": 0,
+        "texto": "7:23 na verdade o documento assinado está escrito que o Emanuel está com o MBL\nArtur mentiu na cara dura"
+      },
+      {
+        "minuto": "07:50",
+        "segundos": 470,
+        "autor": "@Mula007",
+        "likes": 0,
+        "texto": "7:50 Mas isso não se chama bissexual? Gosta dos dois"
+      },
+      {
+        "minuto": "09:30",
+        "segundos": 570,
+        "autor": "@Morsa1212",
+        "likes": 0,
+        "texto": "9:30-10:02 Super Xandão constata que Arthur do Pal disse que o advogado do MBL deu Ctrl C Ctrl V por engano, e em seguida o Super diz que não faz sentido um advogado de tal porte cometer esse erro, e diz que, POR ISSO, a"
+      },
+      {
+        "minuto": "09:30",
+        "segundos": 570,
+        "autor": "@Morsa1212",
+        "likes": 0,
+        "texto": "9:30-10:02 Super Xandão constata que Arthur do Pal disse que o advogado do MBL deu Ctrl C Ctrl V por engano, e em seguida o Super diz que não faz sentido um advogado de tal porte cometer esse erro, e diz que, POR ISSO, a"
+      },
+      {
+        "minuto": "10:00",
+        "segundos": 600,
+        "autor": "@satorohiago2899",
+        "likes": 0,
+        "texto": "10:00 o proprio xandão ratifica que a opinião do Guerreiro de Kiev nao faz o menor sentido, que advogado que daria um CRTL C CTRL V em uma causa séria dessas ? de repercussão nacional quase... nem o meu advogado trabalhi"
+      },
+      {
+        "minuto": "10:02",
+        "segundos": 602,
+        "autor": "@Morsa1212",
+        "likes": 0,
+        "texto": "9:30-10:02 Super Xandão constata que Arthur do Pal disse que o advogado do MBL deu Ctrl C Ctrl V por engano, e em seguida o Super diz que não faz sentido um advogado de tal porte cometer esse erro, e diz que, POR ISSO, a"
+      },
+      {
+        "minuto": "10:02",
+        "segundos": 602,
+        "autor": "@Morsa1212",
+        "likes": 0,
+        "texto": "9:30-10:02 Super Xandão constata que Arthur do Pal disse que o advogado do MBL deu Ctrl C Ctrl V por engano, e em seguida o Super diz que não faz sentido um advogado de tal porte cometer esse erro, e diz que, POR ISSO, a"
+      },
+      {
+        "minuto": "12:18",
+        "segundos": 738,
+        "autor": "@sóexisteeu153",
+        "likes": 0,
+        "texto": "12:18 MAS TEM Q SE PREOCUPAR, É UMA ACUSACAO GRAVISSIMA DE UM PARTIDO QUE ESTA FAZENDO SUCESSO COM OS JOVENS ATUAIS E NAO DUVIDO Q SE CONTINUAREM NESSA PEGADA ELES VAO GANHAR UMA ELEIÇAO PRA PRESIDENTE"
+      },
+      {
+        "minuto": "13:00",
+        "segundos": 780,
+        "autor": "@conju9893",
+        "likes": 0,
+        "texto": "Bom 13:00 e nada da bomba sair, mas duvido que a tal \"bomba\" vai mudar a posição de cada um, dito isso é blue"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 4.097,
+    "h_char_mediana": 4.23,
+    "abaixo_limiar_sintetico": 6,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgxFcmSgWsxZdEsEuhV4AaABAg",
+        "author": "@kyeds9019",
+        "author_id": "UC3S5KE5AfP1pk1y-J469OTA",
+        "text": "Só uma coisa, se o Nando estivesse certo ele teria ganho algum processo ao menos contra o MBL. mas não, ele perdeu todos. vcs ainda acham que algo que esse cara diz está certo ? botando vídeos fora de contexto sobre coisas que ja foram explicadas, tentando assassinar a reputação dos caras imputando que eles são nazi, sendo que não há processo referente a isso. inclusive o Nando está proibido de associar eles a Nazi pq se ele falar ele vai ser multado.",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyMbu_emHz65trEWRJ4AaABAg",
+        "author": "@donnie_909",
+        "author_id": "UC0njU7WsNjP6DEciASN7i3A",
+        "text": "SUPER PANÃO JA VAI TOMANDO ESSA 💪🏻",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxX1BeMQGdMA3R_48l4AaABAg",
+        "author": "@mthzzslv",
+        "author_id": "UCGGxL-DXmcpGevnfDyNnBGA",
+        "text": "Galera, pelo amor de Deus... a frase \"The Phalic Man é Emmanuel e está com o MBL\" foi mais uma citação de terceiros que o advogado anexou no processo junto de outras citações para a polícia investigar. Claro que o advogado vai copiar e colar sem precisar ficar analisando, faz parte da materialidade do processo, ele precisa fazer isso. O Arthur n esta falando q o advogado errou nisso, mas que o Nando Mourão foi muito manipulador ao so apresentar isso pra vcs como se fosse o próprio advogado do MBL falando isso. KKKKKKKKKKKK .",
+        "timestamp": 1790146800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyCIjW_WttkiyWZPz14AaABAg",
+        "author": "@1AleatorioQualquerAI",
+        "author_id": "UCc9Wv3niH4ZYguhWK7m_njA",
+        "text": "Nando é hipocrita, ele mesmo falou que era ateu e agora quer pegar frases de outras pessoas contra Cristo... Vou repetir novamente, praticamente metade da população já teve uma época que foi contra Deus",
+        "timestamp": 1790139600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwGxVuY5lo5V-dhuyt4AaABAg",
+        "author": "@JoaoMendes-2003",
+        "author_id": "UCohO-k45IKSjCk8Qdt492ZA",
+        "text": "Da nojo da cara do Xandão",
+        "timestamp": 1790139600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyLJid8XJq8jRvnZJV4AaABAg",
+        "author": "@JoaoMendes-2003",
+        "author_id": "UCohO-k45IKSjCk8Qdt492ZA",
+        "text": "Sim o Xandão passa pano SIM! Xandão é burro e hipócrita",
+        "timestamp": 1790139600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwTkfpWiAlKOjYWIoF4AaABAg",
+        "author": "@Bruno_Buff",
+        "author_id": "UCsQ6QKrlu4I0e0RjhhKlZOw",
+        "text": "Desisti do Xandão slk",
+        "timestamp": 1790128800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyWv_R7FlinPsuwMU14AaABAg",
+        "author": "@miguelfrinhanidesouzapalmi4601",
+        "author_id": "UCyEFdCTmAV0mSSjGQ67wzIw",
+        "text": "Caralh0, não sou de comentar, mas prr, a galera realmente não aceita um fato, o processo tá literalmente escrito \" the phallic man está com o MBL\", qualquer argumento contra, seja se foi ctrl c e ctrl v, foi um erro, foi editado,  deve ser provado, pq falar todo mundo fala.",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwJyeJpw6dlZXcP4GB4AaABAg",
+        "author": "@蘇銘-p5m",
+        "author_id": "UCA8tesLmdUJeZkDMOHEWLQA",
+        "text": "Xandão: Eu não apoio nenhum lado da treta\nPessoal nos comentários: Ah! O Xandão está passando pano! Como ousa?! 😡😡😡😡\n\nEu não consigo levar isso a sério KKKKKKKKKKKKKKKKKKKK",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgywoMM9qBAR1BlUB514AaABAg",
+        "author": "@cristhianogermanobenitez3480",
+        "author_id": "UC4A91I_9ZkSPAiHefpcFsnw",
+        "text": "So os idiotas acreditam nesses idiotas MBL.\nE você pensa que não e nada.",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxNb0kfUmEpvFufjYh4AaABAg",
+        "author": "@HenriqueMietto1",
+        "author_id": "UCetfhWYzGGn_Wf16Hl_j_yg",
+        "text": "O incrível caso do grupo político que tem: Preto, pardo, branco, gay, lésbica, judeu, mulçumano, mas é taxado de nazista kkkkkkkkkk",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgytsJAJA53pk3Vsz094AaABAg",
+        "author": "@ryamlucas4471",
+        "author_id": "UCTja5FKIVaNAf89u5x5k9wA",
+        "text": "O último passador de pano da terra",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugz_BILkvTOIfAhaGVR4AaABAg",
+        "author": "@Gorilaofmount",
+        "author_id": "UC4ji7_JYBCxZH9RpRUgBNIA",
+        "text": "Ao invés dele passar pano ele já devia falar que é normal ter neonazi no partido e fazer associação com esses caras!",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyEZJB5IsEIF8J8N8N4AaABAg",
+        "author": "@hugocardoso2550",
+        "author_id": "UCd6AGkMFfBCMRMOBuMBy1tw",
+        "text": "react do react do resct??????",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgygXpxbU2L-5W9f1bN4AaABAg",
+        "author": "@gabriel500.",
+        "author_id": "UCb0KUpl3UF1IpXaQWycQ4vg",
+        "text": "alguem tem o discord do super xandao pra me passar?",
+        "timestamp": 1790114400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyuX7TyOVPN3syYJsJ4AaABAg",
+        "author": "@diegoschupchek4872",
+        "author_id": "UCGm0R75TVgvqa2oabEsmlBA",
+        "text": "Xandão,perdendo meu respeito aí e foda",
+        "timestamp": 1790114400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugz2d6xtX7L1muoKXKt4AaABAg",
+        "author": "@GOOM-m2j",
+        "author_id": "UCCvota_J4fwjbSVy6z0ZyKQ",
+        "text": "Olha o tanto de desocupado que apareceu nos comentários. Nunca vi essa gente foi so falar do MBL que invoca os clones do kaito.",
+        "timestamp": 1790114400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx5gLxHMyD-oXU-zut4AaABAg",
+        "author": "@alexmusicia",
+        "author_id": "UCcio2VLlH8Il1DW5fBRmylQ",
+        "text": "Como sempre, um pequeno erro privado do advogado do MBL.",
+        "timestamp": 1790114400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwOg1Q1SwFcxFYIyNB4AaABAg",
+        "author": "@blaze161",
+        "author_id": "UCI9gkdqvyoLRIrPFJORcYaQ",
+        "text": "Saiu um video novo explicando tudo com provas... O Nando moura simplesmente mentiu sobre tudo!",
+        "timestamp": 1790110800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzMkFyB8EaFHo9HNpx4AaABAg",
+        "author": "@kevyngustin",
+        "author_id": "UCp2wz49xicFka8sPhpPfJlA",
+        "text": "CARA NANDO ENDOIDOU PQPQ",
+        "timestamp": 1790110800,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxfCEMkOkxnQ9JqUgV4AaABAg",
+        "author": "@marllonabreu7759",
+        "author_id": "UCns2UvX0bEVAEmY5oImYXxg",
+        "text": "Tem vídeo do próprio Renan falando q foi nos EUA encontrar o fallicman, mas essa parte ninguém viu no vídeo KKKK",
+        "timestamp": 1790110800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxfCEMkOkxnQ9JqUgV4AaABAg.Ab490cxh158Ab4AbhxSUSt",
+        "author": "@Andre7Kenai",
+        "author_id": "UCgZkmCh-gMrk4BUS80eFZaQ",
+        "text": "Ai vc mentiu kkkkkk Ele disse que foi pros EUA pra reunioes \"secretas\", dai o Nando insinuou e fez a ligacao entre eles",
+        "timestamp": 1790110800,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxfCEMkOkxnQ9JqUgV4AaABAg.Ab490cxh158Ab4CklCp29n",
+        "author": "@marllonabreu7759",
+        "author_id": "UCns2UvX0bEVAEmY5oImYXxg",
+        "text": "​ @Andre7Kenai vdd",
+        "timestamp": 1790114400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxfCEMkOkxnQ9JqUgV4AaABAg.Ab490cxh158Ab4M_G1-4jk",
+        "author": "@brulceloko",
+        "author_id": "UCvMAQn0Gxv_ufIAUjZK0fjQ",
+        "text": "Kkkkkkkkk vc venho de uma realidade paralela né?\nGado de batalha",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxfCEMkOkxnQ9JqUgV4AaABAg.Ab490cxh158Ab4Qrt06_V8",
+        "author": "@marllonabreu7759",
+        "author_id": "UCns2UvX0bEVAEmY5oImYXxg",
+        "text": "​ @brulceloko KKKKKK \"VC VENHO\" eu não sei, mas vc é gado é de político, ctz",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgzLeyg4IM2-io9hmP94AaABAg",
+        "author": "@flaviohavanno4240",
+        "author_id": "UCJRHTfx0s0hv1mOoGMSLB5w",
+        "text": "7:23 na verdade o documento assinado está escrito que o Emanuel está com o MBL\nArtur mentiu na cara dura",
+        "timestamp": 1790110800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgySYlSZ2zxXfsNbJF54AaABAg",
+        "author": "@hugomartins5722",
+        "author_id": "UCZOBhhEeSwVqs6D76PtsbwQ",
+        "text": "5:20 rsrs acabou de sair o video do arthur. Espero que o super assista mesmo que seja longo",
+        "timestamp": 1790100000,
+        "like_count": 3,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy-KfmX-WmRy4Vcs7d4AaABAg",
+        "author": "@satorohiago2899",
+        "author_id": "UCBPC7OoF5-p1O-cDTbyxEXg",
+        "text": "10:00 o proprio xandão ratifica que a opinião do Guerreiro de Kiev nao faz o menor sentido, que advogado que daria um CRTL C CTRL V em uma causa séria dessas ? de repercussão nacional quase... nem o meu advogado trabalhista numa causa contra uma empresa de 500 funcionarios da uma dessa pqp.",
+        "timestamp": 1790100000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx50W_huW7vcOuT1qd4AaABAg",
+        "author": "@Mula007",
+        "author_id": "UCLEkMPEHD5GBzOly5r9O13w",
+        "text": "7:50 Mas isso não se chama bissexual? Gosta dos dois",
+        "timestamp": 1790100000,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzB7t_AG4UvqUY61xx4AaABAg",
+        "author": "@sóexisteeu153",
+        "author_id": "UC4CzKlOCP06TbN4QYBC5u-w",
+        "text": "12:18 MAS TEM Q SE PREOCUPAR, É UMA ACUSACAO GRAVISSIMA DE UM PARTIDO QUE ESTA FAZENDO SUCESSO COM OS JOVENS ATUAIS E NAO DUVIDO Q SE CONTINUAREM NESSA PEGADA ELES VAO GANHAR UMA ELEIÇAO PRA PRESIDENTE",
+        "timestamp": 1790100000,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwnTc0zFBxDhbAAbRN4AaABAg.Ab3iTkGX2jQAb3nqjBBZbJ",
+        "author": "@Luís_Santos-x8d",
+        "author_id": "UCCXlZazHT43pzMiwitLHQbg",
+        "text": "Meu deus, idiota, ignorante. Olha o minuto 5:13",
+        "timestamp": 1790100000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzradtCzDgOxZ5NvdV4AaABAg.Ab3hiHhDQQ_Ab3nhTXiDJY",
+        "author": "@Luís_Santos-x8d",
+        "author_id": "UCCXlZazHT43pzMiwitLHQbg",
+        "text": "MEU DEUS IMBECIL ( minuto 5:13)",
+        "timestamp": 1790100000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyuuSBlxfrdNoFm1MR4AaABAg.Ab3dasyrvMxAb3ncuMBshT",
+        "author": "@Luís_Santos-x8d",
+        "author_id": "UCCXlZazHT43pzMiwitLHQbg",
+        "text": "Mano???????????????\n\nMinuto : 5:13",
+        "timestamp": 1790100000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxLzfXgPMZ8XKytcAJ4AaABAg",
+        "author": "@conju9893",
+        "author_id": "UCUfcPRA99la9lTARtSNub6A",
+        "text": "Bom 13:00 e nada da bomba sair, mas duvido que a tal \"bomba\" vai mudar a posição de cada um, dito isso é blue",
+        "timestamp": 1790092800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy1KZTlGGvnJPBjPb14AaABAg",
+        "author": "@Morsa1212",
+        "author_id": "UCbkAL42SHn0OjryvY09zwMg",
+        "text": "9:30-10:02 Super Xandão constata que Arthur do Pal disse que o advogado do MBL deu Ctrl C Ctrl V por engano, e em seguida o Super diz que não faz sentido um advogado de tal porte cometer esse erro, e diz que, POR ISSO, a explicação do Arthur do Pal é plausível???\n\nO Super Xandão deu um argumento contra o Arthur do Val, sem perceber, e acha que está defendendo ele!\r\n\r\nIsso não é burrice do Super, ele se faz de burro desse jeito pois tá com má vontade de responder, pois ele tem simpatia pelo MBL",
+        "timestamp": 1790092800,
+        "like_count": 22,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwOZCNpGb0O_PCIoRp4AaABAg.Ab3bREHioOvAb3cWr3vEa7",
+        "author": "@Morsa1212",
+        "author_id": "UCbkAL42SHn0OjryvY09zwMg",
+        "text": "9:30-10:02 Super Xandão constata que Arthur do Pal disse que o advogado do MBL deu Ctrl C Ctrl V por engano, e em seguida o Super diz que não faz sentido um advogado de tal porte cometer esse erro, e diz que, POR ISSO, a explicação do Arthur do Pal é plausível???\r\n\r\nO Super Xandão deu um argumento contra o Arthur do Val, sem perceber, e acha que está defendendo ele!\r\n\r\nIsso não é burrice do Super, ele se faz de burro desse jeito pois tá com má vontade de responder, pois ele tem simpatia pelo MBL",
+        "timestamp": 1790092800,
+        "like_count": 16,
+        "reply_count": 0
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgxFcmSgWsxZdEsEuhV4AaABAg",
+        "author": "@kyeds9019",
+        "author_id": "UC3S5KE5AfP1pk1y-J469OTA",
+        "text": "Só uma coisa, se o Nando estivesse certo ele teria ganho algum processo ao menos contra o MBL. mas não, ele perdeu todos. vcs ainda acham que algo que esse cara diz está certo ? botando vídeos fora de contexto sobre coisas que ja foram explicadas, tentando assassinar a reputação dos caras imputando que eles são nazi, sendo que não há processo referente a isso. inclusive o Nando está proibido de associar eles a Nazi pq se ele falar ele vai ser multado.",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyMbu_emHz65trEWRJ4AaABAg",
+        "author": "@donnie_909",
+        "author_id": "UC0njU7WsNjP6DEciASN7i3A",
+        "text": "SUPER PANÃO JA VAI TOMANDO ESSA 💪🏻",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxX1BeMQGdMA3R_48l4AaABAg",
+        "author": "@mthzzslv",
+        "author_id": "UCGGxL-DXmcpGevnfDyNnBGA",
+        "text": "Galera, pelo amor de Deus... a frase \"The Phalic Man é Emmanuel e está com o MBL\" foi mais uma citação de terceiros que o advogado anexou no processo junto de outras citações para a polícia investigar. Claro que o advogado vai copiar e colar sem precisar ficar analisando, faz parte da materialidade do processo, ele precisa fazer isso. O Arthur n esta falando q o advogado errou nisso, mas que o Nando Mourão foi muito manipulador ao so apresentar isso pra vcs como se fosse o próprio advogado do MBL falando isso. KKKKKKKKKKKK .",
+        "timestamp": 1790146800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyCIjW_WttkiyWZPz14AaABAg",
+        "author": "@1AleatorioQualquerAI",
+        "author_id": "UCc9Wv3niH4ZYguhWK7m_njA",
+        "text": "Nando é hipocrita, ele mesmo falou que era ateu e agora quer pegar frases de outras pessoas contra Cristo... Vou repetir novamente, praticamente metade da população já teve uma época que foi contra Deus",
+        "timestamp": 1790139600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwGxVuY5lo5V-dhuyt4AaABAg",
+        "author": "@JoaoMendes-2003",
+        "author_id": "UCohO-k45IKSjCk8Qdt492ZA",
+        "text": "Da nojo da cara do Xandão",
+        "timestamp": 1790139600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyLJid8XJq8jRvnZJV4AaABAg",
+        "author": "@JoaoMendes-2003",
+        "author_id": "UCohO-k45IKSjCk8Qdt492ZA",
+        "text": "Sim o Xandão passa pano SIM! Xandão é burro e hipócrita",
+        "timestamp": 1790139600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwTkfpWiAlKOjYWIoF4AaABAg",
+        "author": "@Bruno_Buff",
+        "author_id": "UCsQ6QKrlu4I0e0RjhhKlZOw",
+        "text": "Desisti do Xandão slk",
+        "timestamp": 1790128800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyWv_R7FlinPsuwMU14AaABAg",
+        "author": "@miguelfrinhanidesouzapalmi4601",
+        "author_id": "UCyEFdCTmAV0mSSjGQ67wzIw",
+        "text": "Caralh0, não sou de comentar, mas prr, a galera realmente não aceita um fato, o processo tá literalmente escrito \" the phallic man está com o MBL\", qualquer argumento contra, seja se foi ctrl c e ctrl v, foi um erro, foi editado,  deve ser provado, pq falar todo mundo fala.",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwJyeJpw6dlZXcP4GB4AaABAg",
+        "author": "@蘇銘-p5m",
+        "author_id": "UCA8tesLmdUJeZkDMOHEWLQA",
+        "text": "Xandão: Eu não apoio nenhum lado da treta\nPessoal nos comentários: Ah! O Xandão está passando pano! Como ousa?! 😡😡😡😡\n\nEu não consigo levar isso a sério KKKKKKKKKKKKKKKKKKKK",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgywoMM9qBAR1BlUB514AaABAg",
+        "author": "@cristhianogermanobenitez3480",
+        "author_id": "UC4A91I_9ZkSPAiHefpcFsnw",
+        "text": "So os idiotas acreditam nesses idiotas MBL.\nE você pensa que não e nada.",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxNb0kfUmEpvFufjYh4AaABAg",
+        "author": "@HenriqueMietto1",
+        "author_id": "UCetfhWYzGGn_Wf16Hl_j_yg",
+        "text": "O incrível caso do grupo político que tem: Preto, pardo, branco, gay, lésbica, judeu, mulçumano, mas é taxado de nazista kkkkkkkkkk",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgytsJAJA53pk3Vsz094AaABAg",
+        "author": "@ryamlucas4471",
+        "author_id": "UCTja5FKIVaNAf89u5x5k9wA",
+        "text": "O último passador de pano da terra",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "Ugzu2JGz5CYeEzIAE4N4AaABAg",
+        "author": "@lucasggp",
+        "author_id": "UC1AtLUwWbc3rhQPTpz7Sa7Q",
+        "text": "Arthur falou, falou e no fim não respondeu nada, só ficou dando voltas no mesmo assunto e criando  analogia pra quem não presta se perder no assunto debatido e diluir pro lado dele, ele não rebate e não prova nada das afirmações do Nando e muito menos contexta as contradições do Renan conhecer ou não o The Falic Man através dos vídeos, só faltou falar de padaria de novo",
+        "timestamp": 1790096400,
+        "like_count": 3,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzradtCzDgOxZ5NvdV4AaABAg",
+        "author": "@rubinhofalkon8158",
+        "author_id": "UC2wBfraddBTz7Vs1O14fDDQ",
+        "text": "Ate goatava do xandao mas depois que começou a andar com essa turminha, o cara mudou completamente..",
+        "timestamp": 1790096400,
+        "like_count": 13,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzradtCzDgOxZ5NvdV4AaABAg.Ab3hiHhDQQ_Ab3j4KhpttR",
+        "author": "@luccabattaglin2001",
+        "author_id": "UCpOAwiTiyDDICcTbBlvkcIg",
+        "text": "MUUUUUUIUUUUUU MEU NANDO MOURA 😂🐂",
+        "timestamp": 1790096400,
+        "like_count": 13,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzradtCzDgOxZ5NvdV4AaABAg.Ab3hiHhDQQ_Ab3nyY5lnau",
+        "author": "@rubinhofalkon8158",
+        "author_id": "UC2wBfraddBTz7Vs1O14fDDQ",
+        "text": "​ @luccabattaglin2001 eu nem gosto do Nando moura, mas mbl é um lixo pior,pois são políticos..",
+        "timestamp": 1790100000,
+        "like_count": 5,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzradtCzDgOxZ5NvdV4AaABAg.Ab3hiHhDQQ_Ab3oL6D3bFK",
+        "author": "@luccabattaglin2001",
+        "author_id": "UCpOAwiTiyDDICcTbBlvkcIg",
+        "text": "​ @rubinhofalkon8158  são..... (caretas) POLÍTICOS..... (mais caretas). Ah mermao cresce rapaz 😂😂",
+        "timestamp": 1790100000,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzradtCzDgOxZ5NvdV4AaABAg.Ab3hiHhDQQ_Ab3oe_DfdWl",
+        "author": "@rubinhofalkon8158",
+        "author_id": "UC2wBfraddBTz7Vs1O14fDDQ",
+        "text": "​ @luccabattaglin2001 gado do mbl",
+        "timestamp": 1790100000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzradtCzDgOxZ5NvdV4AaABAg.Ab3hiHhDQQ_Ab4EYvF49gJ",
+        "author": "@aísabeondeacobramora",
+        "author_id": "UCqsMjBJ0VS0gZ7T_1ERHxgg",
+        "text": "​ @rubinhofalkon8158 são lixos por que então?",
+        "timestamp": 1790114400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzradtCzDgOxZ5NvdV4AaABAg.Ab3hiHhDQQ_Ab4Y1vH449k",
+        "author": "@rubinhofalkon8158",
+        "author_id": "UC2wBfraddBTz7Vs1O14fDDQ",
+        "text": "​ @aísabeondeacobramora pq são fantoches.",
+        "timestamp": 1790125200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzradtCzDgOxZ5NvdV4AaABAg.Ab3hiHhDQQ_Ab4Z03i11Wp",
+        "author": "@aísabeondeacobramora",
+        "author_id": "UCqsMjBJ0VS0gZ7T_1ERHxgg",
+        "text": "​ @rubinhofalkon8158 Fantoches de quem?",
+        "timestamp": 1790125200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzradtCzDgOxZ5NvdV4AaABAg.Ab3hiHhDQQ_Ab3jqmQcrtQ",
+        "author": "@Yago1984",
+        "author_id": "UCTU1cI0oqg6VbGsdblUqUUw",
+        "text": "A verdade é que o Nando Moura não prova porra nenhuma. Ele faz uma série de ilações com materiais altamente refutáveis, fazendo com que no outro dia o Arthur reaja ao vídeo dele e desmascare a farsa que o Nando apresentou. No fim do dia, tudo que o Nando tem é corte/prints fora de contexto e narrativa... \r\nE vcs ainda ficam putos com o Super Xandão pq ele vê o que qualquer pessoa que não seja gado vê: que o Nando Moura faz uma série de ilações sem apresentar um prova relevante... KKKKKKKKKKKKKKKKKKKKKKK",
+        "timestamp": 1790096400,
+        "like_count": 3,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzradtCzDgOxZ5NvdV4AaABAg.Ab3hiHhDQQ_Ab3o230SIDE",
+        "author": "@rubinhofalkon8158",
+        "author_id": "UC2wBfraddBTz7Vs1O14fDDQ",
+        "text": "​ @Yago1984 provou sim, Renan falando que foi se encontrar com os caras lá nos EUA, tu é burro, ou n quer aceitar??",
+        "timestamp": 1790100000,
+        "like_count": 3,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzradtCzDgOxZ5NvdV4AaABAg.Ab3hiHhDQQ_Ab3pogN562N",
+        "author": "@Yago1984",
+        "author_id": "UCTU1cI0oqg6VbGsdblUqUUw",
+        "text": " @rubinhofalkon8158  O Nando fala sobre tanta gente que é até difícil saber sobre quem vc está se referindo, se é sobre o Curtis Yarvin — o Nando não sabe porra nenhuma sobre ele, basta ler o mínimo sobre os textos do Curtis Yarvin que dá pra saber q o Nando ataca um espantalho...",
+        "timestamp": 1790100000,
+        "like_count": 2,
+        "reply_count": 0
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgxX1BeMQGdMA3R_48l4AaABAg",
+        "author": "@mthzzslv",
+        "author_id": "UCGGxL-DXmcpGevnfDyNnBGA",
+        "text": "Galera, pelo amor de Deus... a frase \"The Phalic Man é Emmanuel e está com o MBL\" foi mais uma citação de terceiros que o advogado anexou no processo junto de outras citações para a polícia investigar. Claro que o advogado vai copiar e colar sem precisar ficar analisando, faz parte da materialidade do processo, ele precisa fazer isso. O Arthur n esta falando q o advogado errou nisso, mas que o Nando Mourão foi muito manipulador ao so apresentar isso pra vcs como se fosse o próprio advogado do MBL falando isso. KKKKKKKKKKKK .",
+        "timestamp": 1790146800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyWv_R7FlinPsuwMU14AaABAg",
+        "author": "@miguelfrinhanidesouzapalmi4601",
+        "author_id": "UCyEFdCTmAV0mSSjGQ67wzIw",
+        "text": "Caralh0, não sou de comentar, mas prr, a galera realmente não aceita um fato, o processo tá literalmente escrito \" the phallic man está com o MBL\", qualquer argumento contra, seja se foi ctrl c e ctrl v, foi um erro, foi editado,  deve ser provado, pq falar todo mundo fala.",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugw47Ta2mw2hXHsEb2B4AaABAg.Ab3uFZ5qth_Ab4OHvrQyFR",
+        "author": "@aranhaplaygames",
+        "author_id": "UC4sZ_RuU8B-iJX8mhN3wUDQ",
+        "text": "@Pedro.Wre @Pedro.Wrestling.2K e eu era como vc, eu não votava em ninguém. \n\nSó criticava e esperava que as coisas fossem mudar, ou pensava que bastava eu trabalhar que conseguiria as coisas, só que foi que eu percebi que os produtos caros, e tava pagando muito imposto, custo de vida alto. Aí que entra a política, o tempo que eu não estava votando e sem me interessar político, só piorou as coisas, entrou mais ladrao mais impostos e tudo só está ficando caro, aí eu não tenho pra sair do país e nem sou rico, é só o trabalho não resolve.\n\nOu seja você querendo ou não tem que se interessar por político, pq tudo na sua vida, na vida de adulto está atrelado a política, se vc for em um supermercado ou posto gasolina ou se trabalha de carteira assinada, tudo isso é política.\n\n O Brasil só está assim na verdade por pessoas como vc nao se interessam por política, ai deixam pra os outros que estão interessados em roubar assumir o cargo.\n\nNa mente limitada de vocês, vocês acham que o problema é a política e não o ser humano em si, você é aquele tipo de pessoa que culpa a arma e não que está portando.\n\nResumindo você é burro é imaturo.",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy5MTvfKE4s9FYy4yh4AaABAg.Ab3eoI17nRJAb5EmDdZC8j",
+        "author": "@mthzzslv",
+        "author_id": "UCGGxL-DXmcpGevnfDyNnBGA",
+        "text": " @phoenixxx164  q erro do advogado. vc n entendeu...  a frase \"The Phalic Man é Emmanuel e está com o MBL\" foi mais uma citação de terceiros que o advogado anexou (ctrl v) no processo junto de outras citações para a polícia investigar. Claro que o advogado vai copiar e colar sem precisar ficar analisando, faz parte da construção da materialidade do processo, ele precisa colocar tudo lá. O Arthur n esta falando q o advogado errou nisso, mas que o Nando Mourão foi muito manipulador ao só apresentar isso pra vcs como se fosse uma fala do próprio advogado do MBL falando isso. KKKKKKKKKKKK .",
+        "timestamp": 1790146800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy1KZTlGGvnJPBjPb14AaABAg.Ab3bXY-8d3zAb3kbjB9Erl",
+        "author": "@Morsa1212",
+        "author_id": "UCbkAL42SHn0OjryvY09zwMg",
+        "text": " @Rhuameee  os militantes do MBL possuem um script interno de ficar hypando e dar donates para vários canais pequenos ou de isentões, como o Super Xandão, pra fazer eles de reféns\n\nperceba que o Super não consegue desligar o donate nem pras coisas mais importantes, você acha que ele não vai se render pro público do MBL do canal dele, que o enche de dinheiro e de visualização?\n\nele fala que é \"básédi\", mas pro dinheiro ele se rende, e os militontos do MBL que fazem o script funcionar, sabem disso\n\no Super Xandão já tem simpatia pelos caras do MBL, agora imagina com a militância enchendo ele de dinheiro e de visualizações...",
+        "timestamp": 1790100000,
+        "like_count": 3,
+        "reply_count": 0
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@joaovitorrossi2000",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 8,
+        "emoji_puro": false,
+        "texto": "kkkkkkkk"
+      },
+      {
+        "autor": "@harveydb8675",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "??"
+      },
+      {
+        "autor": "@rubinhofalkon8158",
+        "likes": 0,
+        "h_char": 0.92,
+        "chars": 3,
+        "emoji_puro": false,
+        "texto": "Vdd"
+      },
+      {
+        "autor": "@蘇銘-p5m",
+        "likes": 0,
+        "h_char": 1.24,
+        "chars": 15,
+        "emoji_puro": false,
+        "texto": "Nooooooooooossa"
+      },
+      {
+        "autor": "@hogetaras",
+        "likes": 0,
+        "h_char": 1.58,
+        "chars": 3,
+        "emoji_puro": false,
+        "texto": "smt"
+      },
+      {
+        "autor": "@Ppaskovitch.777",
+        "likes": 0,
+        "h_char": 2.0,
+        "chars": 8,
+        "emoji_puro": false,
+        "texto": "Pprt 😂😂😂"
+      },
+      {
+        "autor": "@luccabattaglin2001",
+        "likes": 0,
+        "h_char": 2.38,
+        "chars": 33,
+        "emoji_puro": false,
+        "texto": "MUUUUUUIUUUUUU MEU NANDO MOURA 😂🐂"
+      },
+      {
+        "autor": "@brunoschiffer432",
+        "likes": 0,
+        "h_char": 2.49,
+        "chars": 43,
+        "emoji_puro": false,
+        "texto": "KKKKKKKKKKKKKKKKKKKKK. Copiou e colou. PQP."
+      },
+      {
+        "autor": "@Luís_Santos-x8d",
+        "likes": 0,
+        "h_char": 2.69,
+        "chars": 34,
+        "emoji_puro": false,
+        "texto": "Mano???????????????\n\nMinuto : 5:13"
+      },
+      {
+        "autor": "@eliseulorenzo7203",
+        "likes": 0,
+        "h_char": 2.77,
+        "chars": 20,
+        "emoji_puro": false,
+        "texto": "xaxan passa pano sim"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@polinhodameumod",
+        "likes": 0,
+        "h_char": 5.27,
+        "chars": 64,
+        "emoji_puro": false,
+        "texto": "​ @DrSalva2001  https://youtu.be/lmqQ_MvErmE?is=aGA-SOO3Bg6eJUDQ"
+      },
+      {
+        "autor": "@BillyWest-dp2sl",
+        "likes": 0,
+        "h_char": 5.2,
+        "chars": 318,
+        "emoji_puro": false,
+        "texto": "​ @rianmoraes2330 \n\nAs acusações do MBL são falsas, pois eles perderam um processo no Ministério Público com essas acusações. Ou seja, esse exposed da Glenda não prova nada criminoso contra o Nando Moura. \n\nLink...\n\nhttp://youtube.com/post/UgkxLoibn-t_Cu--xfIkty4-RW6DARAlGP0A?si=n0zMZ-wdo7u-6HHm​@guilherme.duarte-y1q"
+      },
+      {
+        "autor": "@BillyWest-dp2sl",
+        "likes": 0,
+        "h_char": 5.2,
+        "chars": 314,
+        "emoji_puro": false,
+        "texto": "​ @danielm8046 \n\nAs acusações do MBL são falsas, pois eles perderam um processo no Ministério Público com essas acusações. Ou seja, esse exposed da Glenda não prova nada criminoso contra o Nando Moura. \n\nLink...\n\nhttp://youtube.com/post/UgkxLoibn-t_Cu--xfIkty4-RW6DARAlGP0A?si=n0zMZ-wdo7u-6HHm@guilherme.duarte-y1q"
+      },
+      {
+        "autor": "@polinhodameumod",
+        "likes": 0,
+        "h_char": 5.1,
+        "chars": 48,
+        "emoji_puro": false,
+        "texto": "https://youtu.be/lmqQ_MvErmE?is=aGA-SOO3Bg6eJUDQ"
+      },
+      {
+        "autor": "@sóexisteeu153",
+        "likes": 0,
+        "h_char": 4.91,
+        "chars": 246,
+        "emoji_puro": false,
+        "texto": "Pq q o antigo Comissio que o Renan santos fez tava parecendo o comissio q hitler fez na alemanha?? Mano a estrutura tava muito parecida \n\nNAO ESTOU ACUSANDO DE NAZISMO POIS ISSO AQUI NAO PROVA NADA E SÓ QUEM PODERA DIZER SE SAO OU NAO É A POLICIA"
+      },
+      {
+        "autor": "@amorosodasilvabr",
+        "likes": 0,
+        "h_char": 4.86,
+        "chars": 651,
+        "emoji_puro": false,
+        "texto": " @rianmoraes2330  Tá, no que isso serve para descredibilizar as acusações do Nando? Foi comprovado que o Ben Pontes curtiu publicação neonz, foi comprovado que o MBL acobertou esse caso, o CURTIS YARVIN (nz americano) veio aqui pro BRASIL e foi ABRAÇADO e APLAUDIDO pelo MBL. Tudo isso são FATOS, “ain mas o nandu tinha grupinho pra atacar o mebeeli 😭”. Ok, mas eu te garanto q, mesmo se o Nando tivesse uma Mafia de estragar reputação, ainda sim é menos pior q fazer aliança com Nz americano e trazer pro Brasil. Consegui ser claro? Vc tbm consegue enxergar o óbvio e entender q atacar o Nando e a Glenda não limpou a imagem de naz q o mbl tem???????"
+      },
+      {
+        "autor": "@ChristosVogel",
+        "likes": 0,
+        "h_char": 4.78,
+        "chars": 527,
+        "emoji_puro": false,
+        "texto": " @GabrielRodrigues-o6n  Caramba cara kkkkkk Eu n acredito nisso velho KKKKKKKKKK \n\nVOU DESENHAR PARA VC ANIMAL:\n\nSe eu digo: Vou inventar uma narrativa para colocar Gabriel como estupr4d0r.\n\nEu posto o vídeo e todo mundo ve. Dai aparece uma x que diz: gabriel tem de provar q n fez isso.\n\nLogo em seguida o proprio gabriel vaza o audio que provam que tudo n passou de uma narrativa do outro lado\n\nAí a pessoa x diz: Mas isso n prova nada! Ele tem de provar que não estupr0u ninguem\n\nEu não sou gado tah?😭 Eu não sou gado tah? 😭"
+      },
+      {
+        "autor": "@Yago1984",
+        "likes": 0,
+        "h_char": 4.76,
+        "chars": 306,
+        "emoji_puro": false,
+        "texto": " @flur9430  Quem tem que provar alguma coisa é a pessoa que acusa (Nando), fora isso tudo o que o Nando mostra foi refutado pelo Arthur, pq TUDO que o Nando tem é corte/print fora de contexto! KKKKKKKKKKKKKKKKKKKKKK\nAliás, gado de batalha, vc viu o vídeo do Arthur hoje? Vai lá tentar refutar... kkkkkkkkkk"
+      },
+      {
+        "autor": "@pedrobellato",
+        "likes": 0,
+        "h_char": 4.76,
+        "chars": 462,
+        "emoji_puro": false,
+        "texto": " @zeno1172 político certo? Sua motivação de vida é defender político certo? Político é servidor público, se ele faz algo certo NÃO FAZ MAS QUE A OBRIGAÇÃO, não deve ser aplaudido por isso, ele é pago pra isso. Todo político deve ser cobrado. No caso do seu grupinho que aparentemente vc defende, de duas uma, ou vc é completamente ingênuo, cego e burro, ou completamente canalha. No seu caso eu acho q é a primeira, mas não julgo, um dia eu tbm fui idiota assim."
+      },
+      {
+        "autor": "@marllonabreu7759",
+        "likes": 0,
+        "h_char": 4.75,
+        "chars": 76,
+        "emoji_puro": false,
+        "texto": "​ @brulceloko KKKKKK \"VC VENHO\" eu não sei, mas vc é gado é de político, ctz"
+      }
+    ]
+  }
+}

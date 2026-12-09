@@ -1,0 +1,933 @@
+{
+  "video_id": "P8lshTiMVx4",
+  "gerado_em": "2026-11-09 03:34:18 BRT",
+  "total_comentarios": 444,
+  "autores_unicos": 197,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 444,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@ChristosVogel",
+        "comentarios": 23
+      },
+      {
+        "autor": "@zeno1172",
+        "comentarios": 19
+      },
+      {
+        "autor": "@elizianenogueira179",
+        "comentarios": 15
+      },
+      {
+        "autor": "@aranhaplaygames",
+        "comentarios": 12
+      },
+      {
+        "autor": "@marioluteroo",
+        "comentarios": 11
+      },
+      {
+        "autor": "@Questts",
+        "comentarios": 10
+      },
+      {
+        "autor": "@CreepingDeath7",
+        "comentarios": 10
+      },
+      {
+        "autor": "@GabrielRodrigues-o6n",
+        "comentarios": 9
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 291,
+      "escarnio": 93,
+      "tecnico": 37,
+      "indignacao": 13,
+      "elogio": 10
+    },
+    "percentual": {
+      "neutro": 65.5,
+      "escarnio": 20.9,
+      "tecnico": 8.3,
+      "indignacao": 2.9,
+      "elogio": 2.3
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 93,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 52,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 13,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "STF",
+      "mencoes": 7,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 6,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 4,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 7,
+    "comentarios_distintos": 6,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "02:21",
+        "segundos": 141,
+        "autor": "@Felipe-e4w4x",
+        "likes": 0,
+        "texto": "2:21 Parece trapalhões."
+      },
+      {
+        "minuto": "04:16",
+        "segundos": 256,
+        "autor": "@Tvclipz26",
+        "likes": 0,
+        "texto": "4:16 não foi tirado de contexto não, ele só colocou um argumento que apela para o senso de justiça, “os trabalhadores pagam muitos impostos e não tem nada…” logo os culpados são os mendigos, pois parte desse dinheiro arr"
+      },
+      {
+        "minuto": "09:02",
+        "segundos": 542,
+        "autor": "@fabiotv8346",
+        "likes": 0,
+        "texto": "9:02 q bixo imbeciu, o grupo concordou a citação, Renan só tentou se desassociar no debate"
+      },
+      {
+        "minuto": "11:12",
+        "segundos": 672,
+        "autor": "@sóexisteeu153",
+        "likes": 0,
+        "texto": "11:12 FIC DE APOIADOR DO MBL"
+      },
+      {
+        "minuto": "15:23",
+        "segundos": 923,
+        "autor": "@Felipe-e4w4x",
+        "likes": 0,
+        "texto": "15:23 Advogado não pode ser corrupto chan?"
+      },
+      {
+        "minuto": "22:02",
+        "segundos": 1322,
+        "autor": "@PEACEMAKER_567",
+        "likes": 0,
+        "texto": "22:02 fale baixo"
+      },
+      {
+        "minuto": "34:00",
+        "segundos": 2040,
+        "autor": "@alz_BASED",
+        "likes": 0,
+        "texto": "34:00 Zé coco BASED"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 4.04,
+    "h_char_mediana": 4.18,
+    "abaixo_limiar_sintetico": 6,
+    "reacao_afetiva_sem_conteudo": 3
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "Ugwq6pB2_39iTuk_5tp4AaABAg",
+        "author": "@Juiz-_-Dredd-BR",
+        "author_id": "UC_Fwyay_JaG1dYnHATGmYsw",
+        "text": "Vídeo lixo com chat ligado",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwNZog1PVP_WKUsLLl4AaABAg",
+        "author": "@CatorzeVFX",
+        "author_id": "UCZcocFgRJjlGoLHDVcGPLUg",
+        "text": "Não adianta, idolatria política virou doença nesse país de merda! Podem esfregar na cara que eles se recusam a enxergar a verdade, pode ser Bolsonaro, Lula, MBL são todos lixos!",
+        "timestamp": 1790132400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwU7S5GvxrkCyxpef94AaABAg",
+        "author": "@filipedias7284",
+        "author_id": "UCMCnUJKFk0-sr23fJkY6_3g",
+        "text": "Assistiu o Nando almoçando ✅️",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwqmvt_GObB3zkUVl54AaABAg",
+        "author": "@Felipe-e4w4x",
+        "author_id": "UC6_8_V-gGL0cPk3WoWmh_qg",
+        "text": "15:23 Advogado não pode ser corrupto chan?",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx_sxvG6Z8W6hatJmF4AaABAg",
+        "author": "@Felipe-e4w4x",
+        "author_id": "UC6_8_V-gGL0cPk3WoWmh_qg",
+        "text": "2:21 Parece trapalhões.",
+        "timestamp": 1790114400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyIFJwo2NwqZBwMj_F4AaABAg",
+        "author": "@opiumtacante",
+        "author_id": "UCVGqpSZtJ6JcBDGrThP7gRA",
+        "text": "super panão",
+        "timestamp": 1790103600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxlcLoolJQO0y2zymF4AaABAg",
+        "author": "@Martter",
+        "author_id": "UCwwKUeV6694jHPq-EsEMZCA",
+        "text": "\"N tem como comprar lula com renan santos\" No final, pro mbl a lógica do menos pior existe, pro flávio n, tá certo kk",
+        "timestamp": 1790089200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy1Q1r4B7urXQEp17d4AaABAg",
+        "author": "@HenriqueDidos",
+        "author_id": "UCUL22-GoEAB-cKP_Y3KUu9A",
+        "text": "Ah irmao vtmnc é isso? Vim ver o exposed pensando que e coisa seria",
+        "timestamp": 1790089200,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy1Q1r4B7urXQEp17d4AaABAg.Ab3SRECpFwJAb3qHMSeP-H",
+        "author": "@bebop_ln",
+        "author_id": "UCe_rL8gFI0cadiPoJnSZTjg",
+        "text": "ent c acha de boa um dos cabeças do mbl ser um nazista?",
+        "timestamp": 1790100000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugxp9MxNc8pmTS7ElYh4AaABAg",
+        "author": "@fabiotv8346",
+        "author_id": "UC0GBTQL6pgAEmJ7PgLzUT1Q",
+        "text": "9:02 q bixo imbeciu, o grupo concordou a citação, Renan só tentou se desassociar no debate",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzxnZ1hhha0H8elRJh4AaABAg",
+        "author": "@alexanderamericoschiavao",
+        "author_id": "UCBLIF5_YKdx4YRYymqSH67g",
+        "text": "Passando pana xan xan",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyWzsKs97kswyXZhoV4AaABAg",
+        "author": "@eduardoramos3297",
+        "author_id": "UCJ2sc-yTqDI_IQxuc8o76VA",
+        "text": "Ai esse xandao e da hora kkkkkkkkkkkk bicho verdadeiro mas ai xandao se ta ligado no 220v ou deu uns raio kkkkkkkkkkkkkkkkkkkkk",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx3AAjS9dOcVq3I_CR4AaABAg",
+        "author": "@gu192-z6z",
+        "author_id": "UCOhWhgN4BbL7lhTy_dOIwrw",
+        "text": "Ta ficando feio pro gado de batalha, nando moura falou e n provou nada",
+        "timestamp": 1790121600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx3AAjS9dOcVq3I_CR4AaABAg.Ab31knd2j2pAb3FlXH2NFk",
+        "author": "@geraldo209",
+        "author_id": "UCXWHK3iU1UJrrtnjNfrac7A",
+        "text": "UAHaUhaUHAUHAUHaUAHUAHa discipulo do gnomo",
+        "timestamp": 1790121600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx3AAjS9dOcVq3I_CR4AaABAg.Ab31knd2j2pAb3p7a7Sbc7",
+        "author": "@bebop_ln",
+        "author_id": "UCe_rL8gFI0cadiPoJnSZTjg",
+        "text": "As provas tão literalmente no video KKKKKK",
+        "timestamp": 1790100000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy0olhJwZXax87GIfB4AaABAg",
+        "author": "@wallacebraga5708",
+        "author_id": "UCo6753q5QVa1WQ8-yggl8CA",
+        "text": "Xandao ,para de tentar buscar contexto, no que está no contexto,  Nando esqueceu coisas aí, muitas coisas. Como da vez que Arthur disse que negros tem.uma tendência natural de cometer crimes.",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzM5B5wJ9guEy0dEWJ4AaABAg",
+        "author": "@SILVJ-n9n",
+        "author_id": "UCmGANa0zM_qFteGLsesPUqA",
+        "text": "Vsfd, o Xandão vê um absurdo, fala q não concorda e em seguida já tá passando a pana pros cara",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzFvDLaEWAxW-Zrwzt4AaABAg",
+        "author": "@juggernog1157",
+        "author_id": "UCrC_UNsQiFZZWi7FPi8K-PQ",
+        "text": "eu so paro de apoiar o MBL nessas eleições se eles decidirem apoiar PT ou PL",
+        "timestamp": 1790121600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzFvDLaEWAxW-Zrwzt4AaABAg.Ab2NnIxa0cOAb41ULLzSu7",
+        "author": "@nicolaspraiano6411",
+        "author_id": "UCRlyv6_JeSscRY0G6a019cA",
+        "text": "Gado é assim mesmo",
+        "timestamp": 1790107200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy72ZiV1xfos3-p8MR4AaABAg",
+        "author": "@paiva5864",
+        "author_id": "UCk_BZgiPXZjpA3OGcO1YNGw",
+        "text": "IMPOSSIVEL ASSISTIR 10 MIN DESSE VIDEO... O CARA COMENDO Q NEM UM PORCO MASTIGANDO E UMA CARALHADA DE MSG ESSE CARA REALEMENTE ACABOU",
+        "timestamp": 1790121600,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwGVmele1GcxO_zx7h4AaABAg",
+        "author": "@elizianenogueira179",
+        "author_id": "UCH42UPulHsKx0ozrQC8v4Ag",
+        "text": "Amanhã a verdade vai prevalecer com o vídeo do Arthur",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwGVmele1GcxO_zx7h4AaABAg.Ab2LDhUbtnrAb41RWNfLZM",
+        "author": "@nicolaspraiano6411",
+        "author_id": "UCRlyv6_JeSscRY0G6a019cA",
+        "text": "ERROUUUUUUUUUUUUUUUUUUU",
+        "timestamp": 1790107200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxAA3GYueKnlA0FeUV4AaABAg",
+        "author": "@TROLLprofissional",
+        "author_id": "UCQKsRHe2MuH7KfgAPpcm9NQ",
+        "text": "POLÍTICA É UMA DESGRAÇA EU ESTAVA APOIANDO ESSE CARA , PAGÃO ATÉ VAI MAIS NAZISMO PASSANDO PANO PRA NAZISTA É FODA , FODA-SE A POLÍTICA",
+        "timestamp": 1790121600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxAA3GYueKnlA0FeUV4AaABAg.Ab2IzeGadRHAb2K6M3Nhvg",
+        "author": "@elizianenogueira179",
+        "author_id": "UCH42UPulHsKx0ozrQC8v4Ag",
+        "text": "Kkkkkkkkkkk incrível como o nando consegue te enganar...ou melhor, tu se deixa enganar facilmente",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxAA3GYueKnlA0FeUV4AaABAg.Ab2IzeGadRHAb2LUzzM_A2",
+        "author": "@TROLLprofissional",
+        "author_id": "UCQKsRHe2MuH7KfgAPpcm9NQ",
+        "text": "​​ @elizianenogueira179 - continua passando pano pra nazista, Nando apontou fatos eo Arthur não soube explicar estou na espera do vídeo do Arthur amanhã mais é bem claro que tem merda nessa fralda",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "Ugwqmvt_GObB3zkUVl54AaABAg",
+        "author": "@Felipe-e4w4x",
+        "author_id": "UC6_8_V-gGL0cPk3WoWmh_qg",
+        "text": "15:23 Advogado não pode ser corrupto chan?",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx_sxvG6Z8W6hatJmF4AaABAg",
+        "author": "@Felipe-e4w4x",
+        "author_id": "UC6_8_V-gGL0cPk3WoWmh_qg",
+        "text": "2:21 Parece trapalhões.",
+        "timestamp": 1790114400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugxp9MxNc8pmTS7ElYh4AaABAg",
+        "author": "@fabiotv8346",
+        "author_id": "UC0GBTQL6pgAEmJ7PgLzUT1Q",
+        "text": "9:02 q bixo imbeciu, o grupo concordou a citação, Renan só tentou se desassociar no debate",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzjKgLyct2ZiUUUAjV4AaABAg",
+        "author": "@PEACEMAKER_567",
+        "author_id": "UCHf0nf5-XVw5o0kPl4n8nqg",
+        "text": "22:02 fale baixo",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwAe04UhoP5WZlJHBV4AaABAg",
+        "author": "@alz_BASED",
+        "author_id": "UCuRuWFI7Rwws8lwFQs8yQ3Q",
+        "text": "34:00 Zé coco BASED",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxJpO6t8RVoI9CXred4AaABAg",
+        "author": "@Tvclipz26",
+        "author_id": "UC8TTVUes1z4rZ0pG9SjF74w",
+        "text": "4:16 não foi tirado de contexto não, ele só colocou um argumento que apela para o senso de justiça, “os trabalhadores pagam muitos impostos e não tem nada…” logo os culpados são os mendigos, pois parte desse dinheiro arrecadado é direcionado a ajuda das pessoas que estão em situação de rua…\nMas ele já começa dizendo que por ele os mendigos que morram de fome! \nE ainda distorce a palavra para fortalecer uma fezes dessas",
+        "timestamp": 1790121600,
+        "like_count": 11,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzV8cATMgJKbzDnz_R4AaABAg",
+        "author": "@sóexisteeu153",
+        "author_id": "UC4CzKlOCP06TbN4QYBC5u-w",
+        "text": "11:12 FIC DE APOIADOR DO MBL",
+        "timestamp": 1790121600,
+        "like_count": 5,
+        "reply_count": 0
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "Ugwq6pB2_39iTuk_5tp4AaABAg",
+        "author": "@Juiz-_-Dredd-BR",
+        "author_id": "UC_Fwyay_JaG1dYnHATGmYsw",
+        "text": "Vídeo lixo com chat ligado",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwNZog1PVP_WKUsLLl4AaABAg",
+        "author": "@CatorzeVFX",
+        "author_id": "UCZcocFgRJjlGoLHDVcGPLUg",
+        "text": "Não adianta, idolatria política virou doença nesse país de merda! Podem esfregar na cara que eles se recusam a enxergar a verdade, pode ser Bolsonaro, Lula, MBL são todos lixos!",
+        "timestamp": 1790132400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwU7S5GvxrkCyxpef94AaABAg",
+        "author": "@filipedias7284",
+        "author_id": "UCMCnUJKFk0-sr23fJkY6_3g",
+        "text": "Assistiu o Nando almoçando ✅️",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwqmvt_GObB3zkUVl54AaABAg",
+        "author": "@Felipe-e4w4x",
+        "author_id": "UC6_8_V-gGL0cPk3WoWmh_qg",
+        "text": "15:23 Advogado não pode ser corrupto chan?",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx_sxvG6Z8W6hatJmF4AaABAg",
+        "author": "@Felipe-e4w4x",
+        "author_id": "UC6_8_V-gGL0cPk3WoWmh_qg",
+        "text": "2:21 Parece trapalhões.",
+        "timestamp": 1790114400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyIFJwo2NwqZBwMj_F4AaABAg",
+        "author": "@opiumtacante",
+        "author_id": "UCVGqpSZtJ6JcBDGrThP7gRA",
+        "text": "super panão",
+        "timestamp": 1790103600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxlcLoolJQO0y2zymF4AaABAg",
+        "author": "@Martter",
+        "author_id": "UCwwKUeV6694jHPq-EsEMZCA",
+        "text": "\"N tem como comprar lula com renan santos\" No final, pro mbl a lógica do menos pior existe, pro flávio n, tá certo kk",
+        "timestamp": 1790089200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy1Q1r4B7urXQEp17d4AaABAg",
+        "author": "@HenriqueDidos",
+        "author_id": "UCUL22-GoEAB-cKP_Y3KUu9A",
+        "text": "Ah irmao vtmnc é isso? Vim ver o exposed pensando que e coisa seria",
+        "timestamp": 1790089200,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy1Q1r4B7urXQEp17d4AaABAg.Ab3SRECpFwJAb3qHMSeP-H",
+        "author": "@bebop_ln",
+        "author_id": "UCe_rL8gFI0cadiPoJnSZTjg",
+        "text": "ent c acha de boa um dos cabeças do mbl ser um nazista?",
+        "timestamp": 1790100000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugxp9MxNc8pmTS7ElYh4AaABAg",
+        "author": "@fabiotv8346",
+        "author_id": "UC0GBTQL6pgAEmJ7PgLzUT1Q",
+        "text": "9:02 q bixo imbeciu, o grupo concordou a citação, Renan só tentou se desassociar no debate",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzxnZ1hhha0H8elRJh4AaABAg",
+        "author": "@alexanderamericoschiavao",
+        "author_id": "UCBLIF5_YKdx4YRYymqSH67g",
+        "text": "Passando pana xan xan",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyWzsKs97kswyXZhoV4AaABAg",
+        "author": "@eduardoramos3297",
+        "author_id": "UCJ2sc-yTqDI_IQxuc8o76VA",
+        "text": "Ai esse xandao e da hora kkkkkkkkkkkk bicho verdadeiro mas ai xandao se ta ligado no 220v ou deu uns raio kkkkkkkkkkkkkkkkkkkkk",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgxFADf-ylduv3LW5ct4AaABAg.Ab1RzG5lGwuAb1sPcao0CO",
+        "author": "@Questts",
+        "author_id": "UCabOX00zwFHxcte8sWLBDbg",
+        "text": "​ @zeno1172  Sim claro, e o Emanuell? Já foi expulso do partido, ou vão protege-lo que nem o Ben pontes?",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxFADf-ylduv3LW5ct4AaABAg.Ab1RzG5lGwuAb1v71OIKSH",
+        "author": "@zeno1172",
+        "author_id": "UCbbxbZrDmANbv8c9dlhB8CQ",
+        "text": "​@Questts Ué gado, não respondeu nada do que eu disse ? Kkkkkkk seu lorde vazou o vídeo antes, se vc assistisse a oposição invés de ser alienado saberia disso",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxFADf-ylduv3LW5ct4AaABAg.Ab1RzG5lGwuAb1vpwliRtn",
+        "author": "@Questts",
+        "author_id": "UCabOX00zwFHxcte8sWLBDbg",
+        "text": "​ @zeno1172  vazou sim, claro, mas eae o Emanuel falaram o que sobre ele? E as contradições do Renan, Tudo já foi devidam respondido? Kkkkkkk, o Nando vazar ou não fds, quero saber a resposta do MBL que até agora não achei, aonde eles responderam? Não tô achando qual é a live, não privaram não né?",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxFADf-ylduv3LW5ct4AaABAg.Ab1RzG5lGwuAb1vwmjvLVN",
+        "author": "@Questts",
+        "author_id": "UCabOX00zwFHxcte8sWLBDbg",
+        "text": "​ @zeno1172  Pelo que parece, só você viu essa resposta do MBL",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxFADf-ylduv3LW5ct4AaABAg.Ab1RzG5lGwuAb3Ep3MgtZy",
+        "author": "@dlr3903",
+        "author_id": "UCQgexeXYqyeBIkJS-jz6SgQ",
+        "text": "🙈🙉🙊🐂🐂🐂",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxFADf-ylduv3LW5ct4AaABAg.Ab1RzG5lGwuAb1h3vBZtTf",
+        "author": "@jairxplayer4956",
+        "author_id": "UCoc6O9--XAyUy0JoIqAph1Q",
+        "text": "​@Questtsrapaz eu não dava nada pra aquela notícia um dia desse daquela gordinha com duas facas na mão achando que é uma samurai e fazendo pose, até descobrir que ela já tinha esfaqueado duas pessoas na praça e uma delas acabou vindo a óbito, ai eu te pergunto, só vai levar a sério quando aquela doida botar em prática?",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxFADf-ylduv3LW5ct4AaABAg.Ab1RzG5lGwuAb1WggFuJTa",
+        "author": "@OliverStudartStudart",
+        "author_id": "UC5K4SP4jNWYZKXMikgetZDg",
+        "text": "huahuahuahua ter o QI zerado é FODA! \nÉS feliNAZI? formada no \"engenheiro de narrativas\"????",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugxk8d-GLc4b2MSKkeB4AaABAg",
+        "author": "@RubsonMoura",
+        "author_id": "UCiD3Y42h4ASzZgq5tZvYkhw",
+        "text": "Não consigo ver nenhum video com esse bob esponja falando, pqp. No primeiro eu já lembro pq não assisto seus videos.",
+        "timestamp": 1790121600,
+        "like_count": 73,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugxk8d-GLc4b2MSKkeB4AaABAg.Ab1RtItcQSxAb1gdptD9L8",
+        "author": "@JoaoVitorSR1",
+        "author_id": "UCtivXi-PnnokvKAJkBFlfew",
+        "text": "Hoje está impossível acompanhar o Xandão. Nenhuma pessoa normal consegue acompanhar as lives mais",
+        "timestamp": 1790121600,
+        "like_count": 7,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugxk8d-GLc4b2MSKkeB4AaABAg.Ab1RtItcQSxAb1pq-UqnJQ",
+        "author": "@historiasdabibliagod",
+        "author_id": "UCsowM6IUF2qxcG49HgmpN1A",
+        "text": "Kkkkkkkkkkkkkkkkk real",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugxk8d-GLc4b2MSKkeB4AaABAg.Ab1RtItcQSxAb5YShFcmFy",
+        "author": "@JanZeman692",
+        "author_id": "UCHMxnEpHwz58R4Yh3GFdE7A",
+        "text": "namoral, desanima assistir",
+        "timestamp": 1790157600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy1cbJU3KacedK9q7t4AaABAg",
+        "author": "@Macro_085",
+        "author_id": "UCDGgIQvazVrOqP56xSu6TGg",
+        "text": "Impossível assistir um vídeo com esses áudios.",
+        "timestamp": 1790121600,
+        "like_count": 119,
+        "reply_count": 0
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgxFO9Y7z_0rvdsmlYF4AaABAg.Ab1vz_z5RI0Ab3dEhuNlPn",
+        "author": "@fsociety9999",
+        "author_id": "UCs4EvzoKh7ZxHzb6JpRSDVw",
+        "text": "​ @gu192-z6z  tá cara, já sei que vc não gosta do Nando Moura, e eu honestamente também não gosto. Na verdade já não gostava quando vcs aplaudiam ele nos congressos do MBL.\n\nDito isso, como você explica o documento do próprio advogado do MBL assumindo o Phalic não é um \"fake criado pelo Nando\" e sim membro do MBL? \n\nÉ só isso cara, não é difícil responder essa pergunta se vc tem certeza do que tá falando. Não tenho problema nenhum em reconhecer que errei, só parem de dar voltas, fazer malabarismo verbal e falarem de Nando Moura pra não responder essa pergunta. O documento é público e qualquer advogado pode acessar. Pq quando ameaçaram expor essa situação, o Renan foi correndo abrir um b.o de chantagem e extorsão, se ele não tinha nada a esconder? Pq o Renan mentiu sobre esse cara até hoje? Pq não simplesmente abriu o jogo e falou \"galera, realmente o cara tava com a gente e descobrimos que ele é doido, mas como repudiamos esse tipo de doido então estamos expulsando ele\" (se é que expulsaram né). Pq tu quer que eu acredite no cara que é candidato e já tá provado que mentiu pra mim, se nem você é capaz de explicar isso? Eu já vi aquela desculpa do mamãe falei de que \"o advogado disse que estavam nos acusando disso\", mas desculpa, o documento completo já tá na internet e já desmentiu ele. \n\nEu ia votar no Renan, mas se tem uma coisa que eu não tolero é gente querendo me fazer de otário, gente com falta de honestidade e sinceridade, que mente mente e mente e minha função é acreditar na próxima mentira. Se você é assim, beleza, eu respeito, e respeitaria mais ainda se você só fosse direto e falasse \"sei que ele se associa com neon4z1sta mas defendo ele mesmo assim\", do que ficasse com esse rodeio todo pra esquecer o mérito da questão. \n\nE deixando claro de novo, tô totalmente aberto a reconhecer se estiver errado e voltar a votar no Renan, basta alguém explicar com honestidade essa situação sem tentar me fazer de otário como se eu fosse gado pra acreditar em qualquer papinho. Pra quem se propõe a ser o partido que sabe o melhor pro Brasil, isso não é uma missão difícil.",
+        "timestamp": 1790092800,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwjJWtAG-Cv1PcxJld4AaABAg.Ab1kmtkZbGWAb1m35OP2Ru",
+        "author": "@aranhaplaygames",
+        "author_id": "UC4sZ_RuU8B-iJX8mhN3wUDQ",
+        "text": "O Nando também mentiu em relação a não ter contato com a Glenda, a Glenda disse que faria de tudo e mentiria pra prejudicar o Renan e taxar de neonazista, Nando estava aliado com Glenda.  Você que realmente que eu acredite no Nando sério? Eu vou esperar sair a matéria, com a notícia crime pela impressa. Como o MBL não tem poder algum a média vai adorar expor tudo isso que o Nando diz. Não sei pq ainda não fizeram estão demorando",
+        "timestamp": 1790121600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwn5F5DxKFZD9VHKm94AaABAg",
+        "author": "@Olivercord",
+        "author_id": "UCtRQ1eLsT50HA5tiEoHYfyw",
+        "text": "Maior cherrypicking esse video do Nando, como quase tudo que ele faz, cortadinho do jeitinho que favoreça uma narrativa.... e outra, fora que ele ta sendo acusado de ter participado dos planinhos da mina doida que queria matar o Renan, agora ele está se defendendo né, como dizem a melhor defesa é o ataque.\nEntão acreditar em qualquer um deles agora é burrice, o tempo é sempre o inimigo da falsa narrativa, então paciência jovens.",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwNYdSUYh9kvT0YEEl4AaABAg",
+        "author": "@cabalafilipe",
+        "author_id": "UCArrWnENuJ5EqpxDXguhLrQ",
+        "text": "ENTÃO É COMO FALEI, NO VIDIO DA ESPECTRO  SÃO AUDIOS CORTADOS DE UM PROFESSOR DELA QUE ESTAVA VENDENDO ESSES CORTES E TENTOU VENDER PRO NANDO . QUE SÓ SAIU AGORA NAS ELEIÇÕES PRA CHAMAR A TENÇÃO DO PUBLICO GADO !!! FORA O FUX QUE PODERIA TRAVAR A CANDIDATURA DO RENAN NO COMEÇO , E SÓ O FEZ DEPOIS DO 1 DEBATE O QUAL MOSTROU QUE O CARA ERA A QUINTA E SEXTA VIA . E AGORA VAI APARECER COMO TERCEIRA VIA KKK SÓ NOVELA .....",
+        "timestamp": 1790121600,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx2-aBlPDjt_ciJjIZ4AaABAg.Ab1RPcsyExvAb1czaWdpTP",
+        "author": "@Olivercord",
+        "author_id": "UCtRQ1eLsT50HA5tiEoHYfyw",
+        "text": "Maior cherrypicking esse video do Nando, como quase tudo que ele faz, cortadinho do jeitinho que favoreça uma narrativa.... e outra, fora que ele ta sendo acusado de ter participado dos planinhos da mina doida que queria matar o Renan, agora ele está se defendendo né, como dizem a melhor defesa é o ataque.\r\nEntão acreditar em qualquer um deles agora é burrice, o tempo é sempre o inimigo da falsa narrativa, então paciência jovens, e outra pelos videos que acompanhamos nos ultimos dias do Renan pelas cidades, sem duvida nenhuma ele não tem 3%, tem muito mais que isso... pesquisas são falsas, eles tentam condicionar o eleitor a votar sempre nos mesmos caras que fazem parte do sistema e querem manter o povo sob o controle delas, as decisões são delas quando voce se orienta pela midia.",
+        "timestamp": 1790121600,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzOwPvoUxER8qYsdY94AaABAg.Ab1Kk05LOCwAb1q8VvMV0s",
+        "author": "@marioluteroo",
+        "author_id": "UCXeJE32zFaSO63Z6qmTGNug",
+        "text": "Vocês não sabe nada de políticos gados só Jesus salva",
+        "timestamp": 1790121600,
+        "like_count": 1,
+        "reply_count": 0
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@dlr3903",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 6,
+        "emoji_puro": true,
+        "texto": "🙈🙉🙊🐂🐂🐂"
+      },
+      {
+        "autor": "@Sr_Oliveira.7",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "🤣🤣🤣"
+      },
+      {
+        "autor": "@Julius_oppenheimerJr7",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "🎉"
+      },
+      {
+        "autor": "@nicolaspraiano6411",
+        "likes": 0,
+        "h_char": 0.93,
+        "chars": 23,
+        "emoji_puro": false,
+        "texto": "ERROUUUUUUUUUUUUUUUUUUU"
+      },
+      {
+        "autor": "@historiasdabibliagod",
+        "likes": 0,
+        "h_char": 1.34,
+        "chars": 22,
+        "emoji_puro": false,
+        "texto": "Kkkkkkkkkkkkkkkkk real"
+      },
+      {
+        "autor": "@Ayon-p1l",
+        "likes": 0,
+        "h_char": 1.92,
+        "chars": 7,
+        "emoji_puro": false,
+        "texto": "Se amam"
+      },
+      {
+        "autor": "@ChristosVogel",
+        "likes": 0,
+        "h_char": 2.31,
+        "chars": 361,
+        "emoji_puro": false,
+        "texto": " @CreepingDeath7  KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK\n\nvc é uma piada, agora tá na fase da vitimização? Agora o xandão patentiou o caps lock, ninguem usava antes dele KKKKKKKKKK"
+      },
+      {
+        "autor": "@Kratosnordestino",
+        "likes": 0,
+        "h_char": 2.32,
+        "chars": 14,
+        "emoji_puro": false,
+        "texto": "Ah cara para 🙄"
+      },
+      {
+        "autor": "@haranxiuiu",
+        "likes": 0,
+        "h_char": 2.32,
+        "chars": 5,
+        "emoji_puro": false,
+        "texto": "BASED"
+      },
+      {
+        "autor": "@alexanderamericoschiavao",
+        "likes": 0,
+        "h_char": 2.64,
+        "chars": 21,
+        "emoji_puro": false,
+        "texto": "Passando pana xan xan"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@felipesales-ex9ld",
+        "likes": 0,
+        "h_char": 5.07,
+        "chars": 170,
+        "emoji_puro": false,
+        "texto": "Nando uma pergunta, cê o MBL e tão Nazista assim por que você Expois logo agora? Depois dos Vazamentos da Glenda? (NÃO E QUESTÃO DE DEFENDER O MBL E SÓ QUESTÃO DE LOGICA)"
+      },
+      {
+        "autor": "@leonardoteixeiracorrea7241",
+        "likes": 0,
+        "h_char": 5.05,
+        "chars": 58,
+        "emoji_puro": false,
+        "texto": "https://youtube.com/shorts/Uw3jZ3EgCj8?is=k9TEXDCIWUxvYFmD"
+      },
+      {
+        "autor": "@bebop_ln",
+        "likes": 0,
+        "h_char": 5.01,
+        "chars": 125,
+        "emoji_puro": false,
+        "texto": "Você tá se passando né irmão? O phalic man FAZ PARTE DO MBL. ELE É UM MEMBRO DO MBL. E não só isso, um membro da alta cúpula."
+      },
+      {
+        "autor": "@charlesnabatera1180",
+        "likes": 0,
+        "h_char": 4.85,
+        "chars": 101,
+        "emoji_puro": false,
+        "texto": "Na moral desliga esse chat quando tu for fazer corte, É IMPOSSÍVEL ASSISTIR UM VÍDEO SEU , IMPOSSÍVEL"
+      },
+      {
+        "autor": "@robertfonseca08",
+        "likes": 0,
+        "h_char": 4.78,
+        "chars": 276,
+        "emoji_puro": false,
+        "texto": "​ @PEIXERAN saiu uma notícia há 2 anos atrás sobre o PCC ter financiando ao menos 1 bilhão $$ nas eleições municipais, e o grande guardião da democracia nada fez, pq será??? Será se o Renan ficando quieto em relação ao STF, o STF tbm ficará quieto em relação as merdas do MBL?"
+      },
+      {
+        "autor": "@Questts",
+        "likes": 0,
+        "h_char": 4.78,
+        "chars": 240,
+        "emoji_puro": false,
+        "texto": "​ @1AleatorioQualquerAI  Mas e os post nazista que tem a assassinatura do advogado do MBL provando que esse Emanuel faz parte do MBL? Cara não seja gado de político, fds se venho da Glenda SE ISSO SE PROVAR VERDADE O MBL tem que ser extinto"
+      },
+      {
+        "autor": "@ChristosVogel",
+        "likes": 0,
+        "h_char": 4.74,
+        "chars": 993,
+        "emoji_puro": false,
+        "texto": " @CreepingDeath7   KKKKKK parece piada, o cara faz um xadrez 4d falando q eu me projeto nele, sendo que ele fez isso o tempo todo kkkkkkkkkkk Cérebro totalmente queijo suiço. E qual o figurado de não entrosa, existe? HAHAHAHAHA\n\nO que o Chief defende no pessoal dele nem foi invocado aqui na discussão. Logo, o MBL tbm né? KKKKKKKKK \n\nTô fechado com político nenhum amigão, não cola. Só com youtuber de estimação irmão, como eu disse no primeiro comentario, trocou idolatria por outra.\n\n\nForçou um ad hominem ali no começo e ainda meteu Deus no meio, brutal. Tu tem coragem de falar que eu meto ad hominen? KKKKKKKKKK E vc, fez oq? KKKKKKKKKKKK  desde o comentario 1 dizendo que somos gados. PIADA PIADA PIADA KKKKKKKKK Como eu disse Xadrez 4d irmão, mentiroso compulsivo hahahaha.\n\n\nOlha que loucura, debocha de mim pq eu fiz um textão, oq ele faz logo em seguida?\nChega irmão, gado merece desprezo e deboche, te ofereci mais oq merecia. TMJ, força e honra, e desejo tudo de ruim na sua vida."
+      },
+      {
+        "autor": "@aranhaplaygames",
+        "likes": 0,
+        "h_char": 4.7,
+        "chars": 514,
+        "emoji_puro": false,
+        "texto": " @jogadorn13301 eu fiz uma pesquisa aqui usando a Google gemini e obtive a seguinte resposta:\n\nNão há registro público de quebra de sigilo (seja judicial, fiscal, bancário ou telefônico) que comprove ou afirme que o influenciador conhecido como \"The Phallic Man\" (ou \"The Felic Man\") faça parte formalmente dos quadros do MBL.O que existe na realidade é uma notícia-crime apresentada ao Ministério Público Federal (MPF). A fundamentação desse caso baseia-se em fatores públicos e de inteligência em fontes abertas."
+      },
+      {
+        "autor": "@VictorHenrique_Apologética",
+        "likes": 0,
+        "h_char": 4.69,
+        "chars": 190,
+        "emoji_puro": false,
+        "texto": "Cortes, documentos, prints, áudios, vídeos VERIFICÁVEIS onde a contextualização pode ser buscada (não para preguiçosos como tu, claro kkkk) mas com certeza são só cortes..... Deus nos ajude!"
+      },
+      {
+        "autor": "@PEIXERAN",
+        "likes": 0,
+        "h_char": 4.68,
+        "chars": 617,
+        "emoji_puro": false,
+        "texto": "@robertfonseca08 Deixa eu ver se eu entendi, vc está querendo dar a entender uma relação corrupta de uma mão lavar a outra do MBL com o STF. O STF faz coisa errada e MBL se cala, logo o STF não fez nada contra o MBL com essas acusações de n4z1sm0 pq o MBL ajudou lá atrás?\nPoxa, que furo de reportagem esse genio acabou de conseguir, deve ter muitas provas. Ligue para imprenssa agora mesmo, vai ganhar muitos creditos, afinal trata-se de um candidato a republica federativa do Brasil.\n\nEDIT: Como se o MBL sem partido 2 anos atrás tivesse algum poder para fazer justiça contra supostas corrupções do STF KKKKKKKKKKKJ"
+      }
+    ]
+  }
+}

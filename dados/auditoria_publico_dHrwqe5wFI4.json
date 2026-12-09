@@ -1,0 +1,993 @@
+{
+  "video_id": "dHrwqe5wFI4",
+  "gerado_em": "2026-11-09 03:34:32 BRT",
+  "total_comentarios": 223,
+  "autores_unicos": 112,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 696,
+    "media": 3.12,
+    "mediana": 0,
+    "maximo": 130,
+    "gini": 0.8415,
+    "pct_zero_likes": 53.4,
+    "concentracao_top5_pct": 42.2,
+    "concentracao_top10_pct": 58.0,
+    "concentracao_top10pct_pct": 72.6
+  },
+  "threads": {
+    "comentarios_raiz": 77,
+    "respostas": 146,
+    "taxa_resposta_pct": 65.5,
+    "raizes_com_resposta": 61,
+    "max_respostas_em_uma_raiz": 19,
+    "top_raizes": [
+      {
+        "raiz_id": "Ugw_C_70s4ZHq8MB0Lx4AaABAg.ATDF0fOicCiATF2hqTud8s",
+        "autor_raiz": "@ytalobruno14",
+        "respostas": 19,
+        "texto_raiz": "​ @Freidenker2 PT e PL tem em suas vidas pregressas vários escândalos de corrupção, o MBL não. Essa diferença importa. E outra, esse imbecil falou que o MBL def"
+      },
+      {
+        "raiz_id": "UgyeX9u9efWQ_-kr4HZ4AaABAg.ATD2ZrNddqpATFa0XJe70q",
+        "autor_raiz": "@MR.CL0WN777",
+        "respostas": 8,
+        "texto_raiz": " @Rubian-d7l  e para o KIM KATAGUIRI votar junto com o PT e o PSOL para aumentar o álcool na GASOLINA não é petista né? oque vale pro gado é só o teatro na fren"
+      },
+      {
+        "raiz_id": "Ugwm0V95P-tdkNyscwZ4AaABAg",
+        "autor_raiz": "@fabricioduarte6052",
+        "respostas": 7,
+        "texto_raiz": "Deixa eu ver se eu entendi... O Zangado tira informações da cabeça sobre o movimento, chama os cara de centro esquerda, oportunistas e mentem sobre o partido. L"
+      },
+      {
+        "raiz_id": "UgxmLnVHjmc5KJ99Yq54AaABAg.ATCxE9XZ-mlATD13-CbUJp",
+        "autor_raiz": "@andreasstefan3164",
+        "respostas": 7,
+        "texto_raiz": "Arthur refutou todas as burrices que ele falou. Esse Zangado é muito demente"
+      },
+      {
+        "raiz_id": "UgwaF4tPNbt9Cm_MB7l4AaABAg",
+        "autor_raiz": "@Igorbarcellos1988",
+        "respostas": 6,
+        "texto_raiz": "Se o cara não tem conhecimento, não emita opinião. \nO MBL só rebateu as burrices que foram ditas"
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@ytalobruno14",
+        "respostas": 15
+      },
+      {
+        "autor": "@Freidenker2",
+        "respostas": 12
+      },
+      {
+        "autor": "@PedroGabrielSilvadeSouza-k9l",
+        "respostas": 10
+      },
+      {
+        "autor": "@INVOID_362",
+        "respostas": 5
+      },
+      {
+        "autor": "@sprybump4574",
+        "respostas": 5
+      },
+      {
+        "autor": "@Igorbarcellos1988",
+        "respostas": 5
+      },
+      {
+        "autor": "@fabricioduarte6052",
+        "respostas": 5
+      },
+      {
+        "autor": "@Goat_pelé2.0",
+        "respostas": 4
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@TheMagazinePlay",
+        "comentarios": 3
+      },
+      {
+        "autor": "@daguerrapolitica2565",
+        "comentarios": 2
+      },
+      {
+        "autor": "@Joyce.Mulder",
+        "comentarios": 2
+      },
+      {
+        "autor": "@fabricioluiz7072",
+        "comentarios": 2
+      },
+      {
+        "autor": "@italocesar6770",
+        "comentarios": 2
+      },
+      {
+        "autor": "@gamercordeiro",
+        "comentarios": 2
+      },
+      {
+        "autor": "@MR.CL0WN777",
+        "comentarios": 2
+      },
+      {
+        "autor": "@rodrigolima2307",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 124,
+      "escarnio": 65,
+      "elogio": 17,
+      "tecnico": 10,
+      "indignacao": 7
+    },
+    "percentual": {
+      "neutro": 55.6,
+      "escarnio": 29.1,
+      "elogio": 7.6,
+      "tecnico": 4.5,
+      "indignacao": 3.1
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 66,
+      "likes_acumulados": 185
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 12,
+      "likes_acumulados": 16
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 11,
+      "likes_acumulados": 18
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 7,
+      "likes_acumulados": 5
+    },
+    {
+      "ator": "Valdemar Costa Neto",
+      "mencoes": 4,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 3,
+      "likes_acumulados": 7
+    },
+    {
+      "ator": "STF",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Kássio Nunes Marques",
+      "mencoes": 2,
+      "likes_acumulados": 6
+    },
+    {
+      "ator": "Eduardo Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 4,
+    "comentarios_distintos": 3,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "01:30",
+        "segundos": 90,
+        "autor": "@danilloribeiro1804",
+        "likes": 2,
+        "texto": "Falar que os caras falaram 1:30h numa live sobre o zangado e pura desonestidade. Vc assistiu a live? Se tiver uns 20 minutos nesse tema é muito. Nao curto muitas ideias do mbl, mas realmente oque o zangado disse foi burr"
+      },
+      {
+        "minuto": "07:30",
+        "segundos": 450,
+        "autor": "@MR.CL0WN777",
+        "likes": 26,
+        "texto": "7:30 e o pior é criar uma THUMB chamando o cara de BURRO... não é possível que os gados do mbl não consigam ver que só estão servindo como massa de manobra... poucos questionamentos e vc ja é tratado como analfabeto etc."
+      },
+      {
+        "minuto": "10:44",
+        "segundos": 644,
+        "autor": "@LuAntonio",
+        "likes": 4,
+        "texto": "10:44 kkkkk o sonho dos caras é ser um Pablo Marçal"
+      },
+      {
+        "minuto": "11:15",
+        "segundos": 675,
+        "autor": "@MR.CL0WN777",
+        "likes": 8,
+        "texto": "11:15 VAI CAÇAR SAPO VAI CAÇAR MATO KKKKKKKKKKKKKKKKKKKK\ncade o vamos questionar TUDO? 🤣🤣🤣🤣"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 4.121,
+    "h_char_mediana": 4.27,
+    "abaixo_limiar_sintetico": 2,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgyLvqdM5rHmnCGQtyZ4AaABAg",
+        "author": "@TheMagazinePlay",
+        "author_id": "UCsMqIYvqKj5zYW7zHg7-s3A",
+        "text": "Antes não tinha total conhecimento sobre o partido \nHj  tenho total desinteresse \n-Zangado,2026",
+        "likes": 130,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy22aNaMW91B4Y4Qut4AaABAg",
+        "author": "@TheMagazinePlay",
+        "author_id": "UCsMqIYvqKj5zYW7zHg7-s3A",
+        "text": "Meu respeito pelo Zangado só aumentou.\nO canal do cara é focado em games e aí vem um bando de militante de uma seita vim encher o saco do cara",
+        "likes": 52,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgynixWXnhHVkYggltp4AaABAg",
+        "author": "@viniciuswallace47",
+        "author_id": "UC_X9Xz8kF7yjNjmIU61s4tg",
+        "text": "É exatamente aquela velha frase de sempre \"VAMOS QUESTIONAR TUDO... menos o MBL claro.\"",
+        "likes": 40,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxmLnVHjmc5KJ99Yq54AaABAg",
+        "author": "@TheMagazinePlay",
+        "author_id": "UCsMqIYvqKj5zYW7zHg7-s3A",
+        "text": "Zangado lavou a alma de muita gente",
+        "likes": 38,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwpB6-eVh4OmqRKk_B4AaABAg",
+        "author": "@Seliph25",
+        "author_id": "UC4J84xLH-M0Xjqxi0ENhi2g",
+        "text": "Tenho a impressão que o Zangado virou mártir pelo simples fato dele ser um cidadão comum que expressou sua opinião, bem interessante.",
+        "likes": 34,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxFha136LqqaPbHX9J4AaABAg",
+        "author": "@WEG",
+        "author_id": "UCGJGD7eW5OD0bqlb0DuMGrg",
+        "text": "DEIXEM O LIKE, SE INSCREVAM E HYPEM. \n\nSim, o Arthur tá parecendo o Janones na Thumb, mas não é só na Thumb que são iguais não.",
+        "likes": 28,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw7imOcSJO-06k1uDN4AaABAg",
+        "author": "@ArthurCCSS",
+        "author_id": "UC3s-ewRfoVuN45ZQKwIhGeA",
+        "text": "MBL quer governar o país e a principal batalha dos caras é...\ntreta de internet; ou ainda pior, assassinar reputação, chutar cachorro morto e inventar narrativas.\nÉ o que eu sempre pensei: é uma chapa de grêmio estudantil metida a projeto de poder 😂😂😂",
+        "likes": 26,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyeX9u9efWQ_-kr4HZ4AaABAg",
+        "author": "@MR.CL0WN777",
+        "author_id": "UCIUA2NgI3GcFM3cf6thnv5g",
+        "text": "7:30 e o pior é criar uma THUMB chamando o cara de BURRO... não é possível que os gados do mbl não consigam ver que só estão servindo como massa de manobra... poucos questionamentos e vc ja é tratado como analfabeto etc...\nos caras tinham tudo para serem diferentes... mas só demonstram ser mais do mesmo e até pior do que eles mesmo criticavam...",
+        "likes": 26,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz0VSG6GRmjTqfAuSx4AaABAg",
+        "author": "@felipesoares5261",
+        "author_id": "UCl5Mm8PHDen8YKCezLc2ZEA",
+        "text": "Artur é o nosso camisa 10. Brigadeiro é o camisa 9 mas com fome de brilhar.",
+        "likes": 17,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxt5vZbErz2mVLLLDp4AaABAg",
+        "author": "@thdixonn",
+        "author_id": "UC1UrCYHoaKMe3bhpacTSO-g",
+        "text": "Seita de blogueirinhos. Os caras vem te cobrar por discordar deles kkkkkkkkkk",
+        "likes": 13,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy22aNaMW91B4Y4Qut4AaABAg.ATCwAW5vfc3ATCxoBMjsjJ",
+        "author": "@guilhermesiqueira4552",
+        "author_id": "UCVZEV44NgqBz12xgAiYTg_w",
+        "text": "Exato, ele só comentou e o caras agindo como um bando de maluco",
+        "likes": 12,
+        "timestamp": 1772150400,
+        "parent_id": "Ugy22aNaMW91B4Y4Qut4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxmLnVHjmc5KJ99Yq54AaABAg.ATCxE9XZ-mlATD2gAz2Q21",
+        "author": "@ricardoverone5905",
+        "author_id": "UCDZPfZ2o6i1K5LPOdpmjVRA",
+        "text": "​ @andreasstefan3164 as intenções de voto do renan estão nas alturas né, Arthur chamou o zangado de burro mas o único burro foi ele próprio, que ao invés de tratar o cara com educação, fez questão de humilhar o máximo possível, continuem assim quanto mais o corte do Arthur viralizar mais as pessoas vão saber o quão imunda é essa seita de vocês",
+        "likes": 11,
+        "timestamp": 1772150400,
+        "parent_id": "UgxmLnVHjmc5KJ99Yq54AaABAg.ATCxE9XZ-mlATD13-CbUJp",
+        "is_reply": true
+      },
+      {
+        "id": "UgyqC22lfXWVo43FGYB4AaABAg",
+        "author": "@F7e5r3",
+        "author_id": "UCMCqieNxn9ha8Ef7Z-mDmTA",
+        "text": "Os caras vendem um curso que literalmente diz que o Ódio gera hype exatamente o que eles querem, quem segue eles são os novos idiotas úteis",
+        "likes": 9,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwaF4tPNbt9Cm_MB7l4AaABAg.ATD5iW9H4UEATDB_qAxdqM",
+        "author": "@INVOID_362",
+        "author_id": "UCkgzLPD6URPjEiK7OtBUf8w",
+        "text": "Mesmo que o conhecimento dele sobre o MBL seja limitado, agora ele sabe que são mal educados.\nBem feito, menos um apoiador.",
+        "likes": 9,
+        "timestamp": 1772150400,
+        "parent_id": "UgwaF4tPNbt9Cm_MB7l4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyUhntDgam0fVmlIvR4AaABAg",
+        "author": "@gamercordeiro",
+        "author_id": "UCELjqjVkjp3vCCPx__89xaQ",
+        "text": "MBL tá uma merda vei ninguém pode Discordar",
+        "likes": 8,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw7imOcSJO-06k1uDN4AaABAg.ATD4rkFAnU9ATDNbzPNMPW",
+        "author": "@sprybump4574",
+        "author_id": "UC0g9ERSlgpvuyz25iF9GpeA",
+        "text": "Tá de sacanagem? Os caras tem 2% de intenção de voto, você acha mesmo que tem a mínima chance de bater de frente com Lula?",
+        "likes": 8,
+        "timestamp": 1772150400,
+        "parent_id": "Ugw7imOcSJO-06k1uDN4AaABAg.ATD4rkFAnU9ATDEIei_kgJ",
+        "is_reply": true
+      },
+      {
+        "id": "UgydgzUnrh3xwHU8OR54AaABAg",
+        "author": "@MR.CL0WN777",
+        "author_id": "UCIUA2NgI3GcFM3cf6thnv5g",
+        "text": "11:15 VAI CAÇAR SAPO VAI CAÇAR MATO KKKKKKKKKKKKKKKKKKKK\ncade o vamos questionar TUDO? 🤣🤣🤣🤣",
+        "likes": 8,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxmLnVHjmc5KJ99Yq54AaABAg.ATCxE9XZ-mlATD13-CbUJp",
+        "author": "@andreasstefan3164",
+        "author_id": "UCEIM-n6NzM6td2ubwiwiNqA",
+        "text": "Arthur refutou todas as burrices que ele falou. Esse Zangado é muito demente",
+        "likes": 8,
+        "timestamp": 1772150400,
+        "parent_id": "UgxmLnVHjmc5KJ99Yq54AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyLvqdM5rHmnCGQtyZ4AaABAg.ATCx4E7gldoATD874aPUYI",
+        "author": "@JVvsRicci",
+        "author_id": "UCNzMtRKdyy-c-suYwJwrt5w",
+        "text": "Irmão... Q tapa na cara....",
+        "likes": 8,
+        "timestamp": 1772150400,
+        "parent_id": "UgyLvqdM5rHmnCGQtyZ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw7imOcSJO-06k1uDN4AaABAg.ATD4rkFAnU9ATDhxgDtnzR",
+        "author": "@Bibila_Carolus",
+        "author_id": "UC5NbS3IQOhR2fh7RhWKgH5g",
+        "text": "​ @ytalobruno14  o maior inimigo do MBL é o Nando Moura, qualquer mera semelhança na crítica ja vem com \"você é nandete\" kkkkkkkkkkk\nDepois vem o arthur e fala que o nando não é niguem e o maior inimigo do MBL é o bolsonarismo, perguntaram ao flavio oque ele achava do renan santos e ele disse que nem conhecia kkkkkkkkkkk",
+        "likes": 7,
+        "timestamp": 1772150400,
+        "parent_id": "Ugw7imOcSJO-06k1uDN4AaABAg.ATD4rkFAnU9ATDEIei_kgJ",
+        "is_reply": true
+      },
+      {
+        "id": "UgyLvqdM5rHmnCGQtyZ4AaABAg.ATCx4E7gldoATCzD_8HjhB",
+        "author": "@fabricioduarte6052",
+        "author_id": "UCe2WjVdgU_6IJ7P6R_tM5Sg",
+        "text": "Depois de refutado sobra debochar kkkkkkkkkk",
+        "likes": 7,
+        "timestamp": 1772150400,
+        "parent_id": "UgyLvqdM5rHmnCGQtyZ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyC_uFA8ytMwJEHSiJ4AaABAg",
+        "author": "@alichala4424",
+        "author_id": "UCVKp7qD9tfb2g1yLuArto2w",
+        "text": "Os cara basicamente tão gastando toda imagem deles pra conseguir fidelidade de Channel fudido da cabeça.",
+        "likes": 6,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxy4NVQ8zQ7ObWknad4AaABAg.ATDQzhH3uO3ATDYuxUFO_G",
+        "author": "@viniciuswallace47",
+        "author_id": "UC_X9Xz8kF7yjNjmIU61s4tg",
+        "text": "Não pregam? A camisa \"prendeu, matou\" quer dizer o que?\n\nE antes que você fale \"é só pra bandido membro de facção\" outro dia falaram que mesmo deveria valer para esquerdistas(independente se tivessem feito crimes ou não) e políticos. Mas quer apostar quanto que se um dia qualquer político do MBL for preso por corrupção, etc, o discurso do \"prendeu, matou\" não vai se sustentar mais?\n\nE gostando ou não, Zangado deixou claro que é leigo, então precisa fazer um vídeo atacando o cara incentivando militância a fazer o mesmo? Então quer dizer que até o cidadão mais comum que saber só 1% do MBL, se falar alguma besteira automaticamente tem que ter vídeo xingando o cara? Um PARTIDO POLÍTICO XINGANDO POTENCIAIS ELEITORES?\n\nDepois o mesmo partido vem na maior cara de pau pedir voto dos mesmos eleitores que xingaram, que chamam de burros e a militância foi em peso atacar e ameaçar?\nMBL provou que o Zangado ao estava errado só com o vídeo deles.\n\nObs: MBL fala que Nando Moura adora criar treta pra ganhar views, existe pelo menos 5 vídeos deles fazendo o mesmo com o Zangado agora. Iai, cínicos sim ou claro?",
+        "likes": 6,
+        "timestamp": 1772150400,
+        "parent_id": "Ugxy4NVQ8zQ7ObWknad4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx8MDaPX86j82Yz9bd4AaABAg",
+        "author": "@IanVasconcelos1994",
+        "author_id": "UCA9gz1yMdVaIIl4VbtfpFMg",
+        "text": "“Eu acho que vocês não estão na vibe” kkkkkkkkk fez meu dia ver isso 😂",
+        "likes": 6,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwm0V95P-tdkNyscwZ4AaABAg.ATD-0vo_yTdATD-R2IGX81",
+        "author": "@SouOUsuário39",
+        "author_id": "UCyAZPuajbi21EtCcboUFTEA",
+        "text": "você interpretou assim? então tá bom",
+        "likes": 6,
+        "timestamp": 1772150400,
+        "parent_id": "Ugwm0V95P-tdkNyscwZ4AaABAg",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgyeX9u9efWQ_-kr4HZ4AaABAg",
+        "author": "@MR.CL0WN777",
+        "author_id": "UCIUA2NgI3GcFM3cf6thnv5g",
+        "text": "7:30 e o pior é criar uma THUMB chamando o cara de BURRO... não é possível que os gados do mbl não consigam ver que só estão servindo como massa de manobra... poucos questionamentos e vc ja é tratado como analfabeto etc...\nos caras tinham tudo para serem diferentes... mas só demonstram ser mais do mesmo e até pior do que eles mesmo criticavam...",
+        "likes": 26,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgydgzUnrh3xwHU8OR54AaABAg",
+        "author": "@MR.CL0WN777",
+        "author_id": "UCIUA2NgI3GcFM3cf6thnv5g",
+        "text": "11:15 VAI CAÇAR SAPO VAI CAÇAR MATO KKKKKKKKKKKKKKKKKKKK\ncade o vamos questionar TUDO? 🤣🤣🤣🤣",
+        "likes": 8,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz9bM1qCeO5SoMTRmd4AaABAg",
+        "author": "@LuAntonio",
+        "author_id": "UCQX2vMJ_yoZfLUYozBLh0AA",
+        "text": "10:44 kkkkk o sonho dos caras é ser um Pablo Marçal",
+        "likes": 4,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw3CK9PakwU__qcojF4AaABAg",
+        "author": "@danilloribeiro1804",
+        "author_id": "UCLTge7K-G-4XmwGi4psKs0w",
+        "text": "Falar que os caras falaram 1:30h numa live sobre o zangado e pura desonestidade. Vc assistiu a live? Se tiver uns 20 minutos nesse tema é muito. Nao curto muitas ideias do mbl, mas realmente oque o zangado disse foi burro, se contradizendo a cada frase. Da pra bater nos caras de forma melhor e nesse vídeo vc falhou.",
+        "likes": 2,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "Ugw1lp3k69wxegRTYIB4AaABAg",
+        "author": "@rodrigolima2307",
+        "author_id": "UCdUGFd6W9-nQh4XwMSjaGCQ",
+        "text": "O tio zangado foi lidar com uma seita cunhada na pura hipocrisia e saiu de la como geralmente sai de todas as situações que envolvem seu nome, como um herói ;A;/",
+        "likes": 0,
+        "timestamp": 1789257600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz5fy6zOjmfvpaW5v14AaABAg",
+        "author": "@davibarbosa6057",
+        "author_id": "UCvJlb0uMFB79xbbIsrecGag",
+        "text": "MBL é perda de tempo",
+        "likes": 0,
+        "timestamp": 1787788800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyW6nrZRjPuoQBnEJB4AaABAg",
+        "author": "@Rafael-AM87",
+        "author_id": "UCVgGKDaPgwCLEo2mdxE3mzA",
+        "text": "Minha opinião sobre a situação.\nAquela direita que o Bolsonaro dizia ser, o Nando aparentava ser, eu seguia. acompanhava o trabalho de perto. Mas infelizmente só o MBL continua a mesma coisa, o que era pregado em 2018. \n\né uma pena o Nando ser egoísta e querer td pra si (maior exemplo o que fez com o Wilke pra tirar o hype do cara). Bolsonaro decepção total, pois era a oportunidade q tínhamos pra acabar com a esquerda. Ele ficou mais preocupado com o 01.\nF0d4 q MBL tem duas pessoas q são complicadas de lidar q são o Arthur e o Renan. Eles ficam extrapolando o limites sem necessidade.\n\nPor outro lado, convenhamos, oq o Zangado falou é constrangedor. Foi uma pena ver aquilo ali, pois acompanho o trabalho dele. Mostrou q, ou ele tá fingindo pra nao desagradar alguém, ou ele não tem noção nenhuma de política. Essa é a real. \n\nEnfim, vou fazer meu papel de cidadão. Apoiar qm fizer o que eu acredito e jamais deixar meus posicionamentos por X ou Y. isso seria o ideal q todos fizessem",
+        "likes": 0,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw26OCqEYPFs2Cw5O94AaABAg",
+        "author": "@vanildampareira4812",
+        "author_id": "UCm4Pv3-lUdLsM-0n-aA-4eg",
+        "text": "Zangando hétero top chad. Mamãe gozei mocinha woke sem um pingo de testo. O cara respondeu da maneira certa, vai deixar pra lá e viver suave. Agora quem tem 1 gota de raciocínio lógico vai perder o interesse no grupinho mblixo.",
+        "likes": 0,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy03iaKNhtsx87mNgB4AaABAg",
+        "author": "@walisson46-v5y",
+        "author_id": "UCFN8NYXHcS_jfTC_ITu99jQ",
+        "text": "Eu não consigo entender políticos que precisam persuadir pessoas a votarem neles, atacando as mesmas.\nPQP essas Felines hein! 🤣🤦",
+        "likes": 0,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwarBvUUCSQOGc2Jex4AaABAg",
+        "author": "@Smallwill666",
+        "author_id": "UCfixA1x17oN-EYw3pd3lDDA",
+        "text": "MBL fazem negociações com supremacistas, mas os chapéu de alumínio acha que são de \"Centro-Esquerda \". Se você é mais de direita que eles então já sei o que esperar...",
+        "likes": 0,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzQ4jaxtfcIIlA74C94AaABAg",
+        "author": "@daguerrapolitica2565",
+        "author_id": "UCLAPZnEWBiH8kGLG3XcEAJA",
+        "text": "Esse é o partido que está querendo crescer e ganhar tamanho no Brasil.",
+        "likes": 0,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxR9OgZkBNdz_meW694AaABAg",
+        "author": "@marcosanimate",
+        "author_id": "UCXSRUJaAPCKmJb5pb1kPNXQ",
+        "text": "Os imbecis isso pra tentar em cima dos outros. Tem que ignorar esses merdas.",
+        "likes": 0,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzYpt-Q4Pg3vUniBNN4AaABAg",
+        "author": "@christianveiga",
+        "author_id": "UC1dd5QRcvuN9Iz_DMeNSGRQ",
+        "text": "Tu é mais burro ainda. Só assistir o video do Arthur.",
+        "likes": 0,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgygHdRckLNzSMe2IXB4AaABAg",
+        "author": "@ezinhou1333",
+        "author_id": "UClv2JuSKeE_tbZCT60gR4yA",
+        "text": "Movimento bumbum livre",
+        "likes": 0,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyNcq2dqYPUcgFb-2h4AaABAg",
+        "author": "@leogamesplay2313",
+        "author_id": "UCSR92SkSy0ADYQd3pw_S_Bw",
+        "text": "Pra você ver, como é as coisas se eles tivessem só ignorado já tinha acabado 😂😂😂 parabéns MBL 😂😂",
+        "likes": 0,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyj5itCg3VI7JAVLmB4AaABAg",
+        "author": "@sauceboy1999",
+        "author_id": "UCzeQwEXIiFk0Lrs_ROVIDfQ",
+        "text": "Se ta errado, tem que criticar! Mas se você não entende o pq está criticando, fique quieto po kkkkk. Arthur fez um vídeo respondendo todas as cagadas que o Zangado estava falando e foi só isso. E é isso o que tem que ser feito, Política não é futebol cara, se alguém te critica, O CERTO é você responder essa pessoa e provar que o seu lado não é o que ela acha que é. Pq só quando a gente conhece algo a gente pode opinar sobre isso.",
+        "likes": 0,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "Ugz0VSG6GRmjTqfAuSx4AaABAg.ATCydyYVjohATGdyZWE5ag",
+        "author": "@spyn9732",
+        "author_id": "UCQbqTLJ6JekMngm0D8Y682Q",
+        "text": "Inimigos do gol KKKKKKKKK",
+        "likes": 0,
+        "timestamp": 1772150400,
+        "parent_id": "Ugz0VSG6GRmjTqfAuSx4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxmLnVHjmc5KJ99Yq54AaABAg.ATCxE9XZ-mlATDBYo190sr",
+        "author": "@andreasstefan3164",
+        "author_id": "UCEIM-n6NzM6td2ubwiwiNqA",
+        "text": " @ricardoverone5905  uma coisa é o zangado criticar, outra falar que ele apoia morte de opositores etc. Aí já é difamação",
+        "likes": 0,
+        "timestamp": 1772150400,
+        "parent_id": "UgxmLnVHjmc5KJ99Yq54AaABAg.ATCxE9XZ-mlATD2gAz2Q21",
+        "is_reply": true
+      },
+      {
+        "id": "UgxmLnVHjmc5KJ99Yq54AaABAg.ATCxE9XZ-mlATGgaUCBzpM",
+        "author": "@DingoSurvival",
+        "author_id": "UCG4jEAbUNMjg3bzSjPAMLSA",
+        "text": "​​ @andreasstefan3164  meu Deus mano kkkk, o cara é um eleitor, vcs nao tem cérebro na moral... na sua cabeça de bosta o Artur é um exterminador do futuro q acabou de salvar o Jhon Connor da Cyber net",
+        "likes": 0,
+        "timestamp": 1772150400,
+        "parent_id": "UgxmLnVHjmc5KJ99Yq54AaABAg.ATCxE9XZ-mlATD13-CbUJp",
+        "is_reply": true
+      },
+      {
+        "id": "UgyLvqdM5rHmnCGQtyZ4AaABAg.ATCx4E7gldoATIJqyaV8g9",
+        "author": "@Wagaonline",
+        "author_id": "UC0jioiz21nqoNAofeYAGGgw",
+        "text": "Eu acompanhei o MBL até meio da semana. Sempre gostei do Arthur, principalmente. Mas depois dessa, larguei de mão.\nZangado tem uma impressão errada sobre as idéias do MBL. Mas a impressão dele sobre eles, pessoalmente, diz muito mais sobre do que se trata o partido. Agora percebi isso junto dele.\nAtacar caras como Zangado é a maior prova do quão cretinos e arrogantes os caras são, acima de qualquer proposta/promessa política. Isso pra mim já basta. Se a pessoa tem caráter duvidoso, não serve pra ser político.\nVou é votar nulo de novo...",
+        "likes": 0,
+        "timestamp": 1772150400,
+        "parent_id": "UgyLvqdM5rHmnCGQtyZ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyLvqdM5rHmnCGQtyZ4AaABAg.ATCx4E7gldoATDB-wTtHt1",
+        "author": "@ryeannn",
+        "author_id": "UCXkL3kz-88zq5KH9mhptQ-g",
+        "text": " @fabricioduarte6052  bait fraco",
+        "likes": 0,
+        "timestamp": 1772150400,
+        "parent_id": "UgyLvqdM5rHmnCGQtyZ4AaABAg.ATCx4E7gldoATCzD_8HjhB",
+        "is_reply": true
+      },
+      {
+        "id": "UgyLvqdM5rHmnCGQtyZ4AaABAg.ATCx4E7gldoATEGZFS0kTV",
+        "author": "@andreymnsc",
+        "author_id": "UC_XI3z0n7Ti2n4ORr1s021A",
+        "text": "​​ @fabricioduarte6052 Refutado? Burrito fez um corte de meia hora  onde ele ficou repetindo \"burro\", \"a gente tem livro\" e \"não sei nem o que responder pra isso\". Isso é refutar?",
+        "likes": 0,
+        "timestamp": 1772150400,
+        "parent_id": "UgyLvqdM5rHmnCGQtyZ4AaABAg.ATCx4E7gldoATCzD_8HjhB",
+        "is_reply": true
+      },
+      {
+        "id": "UgyLvqdM5rHmnCGQtyZ4AaABAg.ATCx4E7gldoATI--wAkZ0E",
+        "author": "@fabricioduarte6052",
+        "author_id": "UCe2WjVdgU_6IJ7P6R_tM5Sg",
+        "text": " @andreymnsc  Assiste de novo, man.",
+        "likes": 0,
+        "timestamp": 1772150400,
+        "parent_id": "UgyLvqdM5rHmnCGQtyZ4AaABAg.ATCx4E7gldoATEGZFS0kTV",
+        "is_reply": true
+      },
+      {
+        "id": "UgyLvqdM5rHmnCGQtyZ4AaABAg.ATCx4E7gldoATI-Mtd3ssq",
+        "author": "@andreymnsc",
+        "author_id": "UC_XI3z0n7Ti2n4ORr1s021A",
+        "text": "​ @fabricioduarte6052 Assiste você, so que sem os olhos de gado alienado",
+        "likes": 0,
+        "timestamp": 1772150400,
+        "parent_id": "UgyLvqdM5rHmnCGQtyZ4AaABAg.ATCx4E7gldoATEGZFS0kTV",
+        "is_reply": true
+      },
+      {
+        "id": "UgyLvqdM5rHmnCGQtyZ4AaABAg.ATCx4E7gldoATG425_aGl3",
+        "author": "@douglasdeaths",
+        "author_id": "UCZCiy4dg1ghVKH_mClEsoKg",
+        "text": "​ @guidafazer1506 e ele mentiu?",
+        "likes": 0,
+        "timestamp": 1772150400,
+        "parent_id": "UgyLvqdM5rHmnCGQtyZ4AaABAg.ATCx4E7gldoATE8x4rqCzM",
+        "is_reply": true
+      },
+      {
+        "id": "UgyLvqdM5rHmnCGQtyZ4AaABAg.ATCx4E7gldoATHARtHtCzy",
+        "author": "@guidafazer1506",
+        "author_id": "UCSbgswoYgoa4SLXLUQUiQWw",
+        "text": "​ @douglasdeaths onde zangado disse q vai votar no Bozo para de ser demente cara",
+        "likes": 0,
+        "timestamp": 1772150400,
+        "parent_id": "UgyLvqdM5rHmnCGQtyZ4AaABAg.ATCx4E7gldoATE8x4rqCzM",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy22aNaMW91B4Y4Qut4AaABAg.ATCwAW5vfc3ATG6K7T4U_P",
+        "author": "@SRpirataFOXy",
+        "author_id": "UCjci8G0npYinr-ngnxBQVlQ",
+        "text": " @lucasassis7407  ​ @wesleyguedes4751 Mas o Zangado já esta sofrendo as consequências por falar do movimento bumbum livre, estão tentando cancelar o cara por uma opinião dele falada sem compromisso. Aparentemente pra falar do seu grupinho politico de estimação tem que ter alguma formação especial ou somente concordar com sua cartilha, caso contrario você é burro e merece hatekkkkkkkkkkkkkkkkkk",
+        "likes": 0,
+        "timestamp": 1772150400,
+        "parent_id": "Ugy22aNaMW91B4Y4Qut4AaABAg.ATCwAW5vfc3ATDgLa9kAcW",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy22aNaMW91B4Y4Qut4AaABAg.ATCwAW5vfc3ATD29014Vef",
+        "author": "@wesleyguedes4751",
+        "author_id": "UCwvnH-DGG5AwTubeYHg53Vg",
+        "text": "Não tem diferença entre colocar a mão no fogo e na política, ou você sabe o que faz ou se queima.",
+        "likes": 0,
+        "timestamp": 1772150400,
+        "parent_id": "Ugy22aNaMW91B4Y4Qut4AaABAg",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "Ugy22aNaMW91B4Y4Qut4AaABAg",
+        "author": "@TheMagazinePlay",
+        "author_id": "UCsMqIYvqKj5zYW7zHg7-s3A",
+        "text": "Meu respeito pelo Zangado só aumentou.\nO canal do cara é focado em games e aí vem um bando de militante de uma seita vim encher o saco do cara",
+        "likes": 52,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwaF4tPNbt9Cm_MB7l4AaABAg.ATD5iW9H4UEATDOD_EC-7l",
+        "author": "@sprybump4574",
+        "author_id": "UC0g9ERSlgpvuyz25iF9GpeA",
+        "text": "Mamãe Falei não refutou nada, só xingou e tentou desmoralizar o Zangado. O próprio Arthur em um podcast falou que não sabe mais se é de direita e aí fica putinho quando o Zangado chama ele de Centro-esquerda. Arthur passou o vídeo inteiro xingando o Zangado e não refutou porra nenhuma.",
+        "likes": 4,
+        "timestamp": 1772150400,
+        "parent_id": "UgwaF4tPNbt9Cm_MB7l4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyeX9u9efWQ_-kr4HZ4AaABAg.ATD2ZrNddqpATH0Buyv14x",
+        "author": "@Joaquim_8_8",
+        "author_id": "UCNerWwHbQPX_o02PpWcngKg",
+        "text": "​​ @ivanjunior2741 Se eu falar que eu não sei muito sobre um determinada pessoa, mas mesmo assim dou minha opinião sobre ela, a pessoa responde falando que fui burro por ter falado coisas erradas sobre ela, eu não tenho justificativa para ficar bravo por que ela me xingou, pois de princípio falei que não sei muito sobre ela, mas ainda assim dei minha opinião correndo riscos de falar merda, então é compreensível que a pessoa pode ficar brava pela minha opinião(acredito que o Arthur errou em xingar, mas é compreensível a indignação dele)",
+        "likes": 1,
+        "timestamp": 1772150400,
+        "parent_id": "UgyeX9u9efWQ_-kr4HZ4AaABAg.ATD2ZrNddqpATFa0XJe70q",
+        "is_reply": true
+      },
+      {
+        "id": "UgzdegqPQZbeL5dxzPJ4AaABAg",
+        "author": "@Rodri-vb",
+        "author_id": "UCgN6FABrrsVRcgvRYpu8Kxg",
+        "text": "Ataques, o cara faz uma das analises mais burras que ja vi sobre política, o mbl responde e ai é ataque ? Pqp, quero que o mbl se foda, mas o negocio do zangado e games, politica ele nao sabe porra nenhuma, ele pode dar a opniao dele, mas a opniao dele é passível de resposta, vcs acham ruim das pessoas responderem as criticas direcionadas a elas.",
+        "likes": 0,
+        "timestamp": 1772150400,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@viniciusfortunato3624",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "😂😂😂"
+      },
+      {
+        "autor": "@genebraoliveira2069",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 11,
+        "emoji_puro": false,
+        "texto": "kkkkkkkkkkk"
+      },
+      {
+        "autor": "@INVOID_362",
+        "likes": 0,
+        "h_char": 2.37,
+        "chars": 38,
+        "emoji_puro": false,
+        "texto": "Eeeeeee  oooooooooo  vida de gaaaadooo"
+      },
+      {
+        "autor": "@erickmuniz9379",
+        "likes": 0,
+        "h_char": 2.41,
+        "chars": 10,
+        "emoji_puro": false,
+        "texto": "Como não ?"
+      },
+      {
+        "autor": "@greenapetranslord4870",
+        "likes": 0,
+        "h_char": 2.52,
+        "chars": 8,
+        "emoji_puro": false,
+        "texto": "Mbl lixo"
+      },
+      {
+        "autor": "@Freidenker2",
+        "likes": 1,
+        "h_char": 2.62,
+        "chars": 35,
+        "emoji_puro": false,
+        "texto": "ataques do Zangado kkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@gustavogabriel991",
+        "likes": 0,
+        "h_char": 2.7,
+        "chars": 20,
+        "emoji_puro": false,
+        "texto": "Gado de mais kkkkkkk"
+      },
+      {
+        "autor": "@spyn9732",
+        "likes": 0,
+        "h_char": 2.76,
+        "chars": 25,
+        "emoji_puro": false,
+        "texto": "Inimigos do gol KKKKKKKKK"
+      },
+      {
+        "autor": "@RaimundoNonato-j4z2k",
+        "likes": 0,
+        "h_char": 3.08,
+        "chars": 14,
+        "emoji_puro": false,
+        "texto": "Canal de loser"
+      },
+      {
+        "autor": "@JVvsRicci",
+        "likes": 8,
+        "h_char": 3.08,
+        "chars": 27,
+        "emoji_puro": false,
+        "texto": "Irmão... Q tapa na cara...."
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@WEG",
+        "likes": 28,
+        "h_char": 5.03,
+        "chars": 127,
+        "emoji_puro": false,
+        "texto": "DEIXEM O LIKE, SE INSCREVAM E HYPEM. \n\nSim, o Arthur tá parecendo o Janones na Thumb, mas não é só na Thumb que são iguais não."
+      },
+      {
+        "autor": "@Freidenker2",
+        "likes": 0,
+        "h_char": 4.89,
+        "chars": 607,
+        "emoji_puro": false,
+        "texto": "​ @ytalobruno14 . Tá falando do Valdemar Costa Neto? Ele NUNCA foi filiado ao PT e inclusive não foi condenado pelo Petrolão, pesquise aí, do que você tá falando? Nossa, que burrice em. Inclusive, integrantes do MBL participaram da festa de 70 anos da Refit, realizada em dezembro de 2024, além de que também ocorreu no carnaval de 2025 ao qual o MBL foi patrocinado pela Refit, se você der uma pesquisada é AFIRMADO pelo próprio Arthur do Val de que o Beraldo é o MAIOR FINANCIADO do MBL, então obviamente se ele for CONDENADO está claro que ele usava sua posição para cometer ilicitudes investindo no mbl."
+      },
+      {
+        "autor": "@MR.CL0WN777",
+        "likes": 2,
+        "h_char": 4.82,
+        "chars": 271,
+        "emoji_puro": false,
+        "texto": " @Rubian-d7l  e para o KIM KATAGUIRI votar junto com o PT e o PSOL para aumentar o álcool na GASOLINA não é petista né? oque vale pro gado é só o teatro na frente das câmeras... e as manifestações com os petistas? e pq o kim votou contra a cassação de Glauber Braga? 🤣🤣🤣🤣"
+      },
+      {
+        "autor": "@ytalobruno14",
+        "likes": 0,
+        "h_char": 4.82,
+        "chars": 229,
+        "emoji_puro": false,
+        "texto": "​ @Freidenker2  Refit? O que o MBL tem a ver com isso? Rapaz, Beraldo foi CITADO na investigação pq trabalhava para uma empresa que prestava consultoria para a Refit. Vc compreende que ser CITADO, não é o mesmo que ser INDICIADO?"
+      },
+      {
+        "autor": "@viniciuswallace47",
+        "likes": 40,
+        "h_char": 4.79,
+        "chars": 87,
+        "emoji_puro": false,
+        "texto": "É exatamente aquela velha frase de sempre \"VAMOS QUESTIONAR TUDO... menos o MBL claro.\""
+      },
+      {
+        "autor": "@ytalobruno14",
+        "likes": 0,
+        "h_char": 4.78,
+        "chars": 153,
+        "emoji_puro": false,
+        "texto": "​ @Freidenker2 cara, supondo que ele seja CONDENADO, onde entra o MBL nisso? O Beraldo é comentarista da Jovem Pan, vc irá inferir culpa à Jovem Pan tbm?"
+      },
+      {
+        "autor": "@Castastrofe",
+        "likes": 3,
+        "h_char": 4.76,
+        "chars": 120,
+        "emoji_puro": false,
+        "texto": "Zangado:Vocês fazem ameaça de m0rt3 pras pessoas\n\nMBL:RESPONDE FAZENDO ATAQUE DE M0RT3 PRA UMA PESSOA KKKKKKKKKKKKKKKKJK"
+      },
+      {
+        "autor": "@viniciuswallace47",
+        "likes": 6,
+        "h_char": 4.71,
+        "chars": 1110,
+        "emoji_puro": false,
+        "texto": "Não pregam? A camisa \"prendeu, matou\" quer dizer o que?\n\nE antes que você fale \"é só pra bandido membro de facção\" outro dia falaram que mesmo deveria valer para esquerdistas(independente se tivessem feito crimes ou não) e políticos. Mas quer apostar quanto que se um dia qualquer político do MBL for preso por corrupção, etc, o discurso do \"prendeu, matou\" não vai se sustentar mais?\n\nE gostando ou não, Zangado deixou claro que é leigo, então precisa fazer um vídeo atacando o cara incentivando militância a fazer o mesmo? Então quer dizer que até o cidadão mais comum que saber só 1% do MBL, se falar alguma besteira automaticamente tem que ter vídeo xingando o cara? Um PARTIDO POLÍTICO XINGANDO POTENCIAIS ELEITORES?\n\nDepois o mesmo partido vem na maior cara de pau pedir voto dos mesmos eleitores que xingaram, que chamam de burros e a militância foi em peso atacar e ameaçar?\nMBL provou que o Zangado ao estava errado só com o vídeo deles.\n\nObs: MBL fala que Nando Moura adora criar treta pra ganhar views, existe pelo menos 5 vídeos deles fazendo o mesmo com o Zangado agora. Iai, cínicos sim ou claro?"
+      },
+      {
+        "autor": "@Igorbarcellos1988",
+        "likes": 0,
+        "h_char": 4.7,
+        "chars": 92,
+        "emoji_puro": false,
+        "texto": "​ @sprybump4574 pô amigo, refutado por Chief? Eu falando sério aqui e você de brincadeira..."
+      },
+      {
+        "autor": "@ytalobruno14",
+        "likes": 0,
+        "h_char": 4.7,
+        "chars": 283,
+        "emoji_puro": false,
+        "texto": "​ @Freidenker2 eu nunca disse que ele foi do PT. Vc desde o início quis igualar o MBL ao PT e PL. Eu então exemplifiquei a distinção que há entre a corrupção do Valdemar no PL, e a suposta corrupção do Beraldo. Essa é a ligação que vc tem entre MBL e Refit? Os haters são patético..."
+      }
+    ]
+  }
+}

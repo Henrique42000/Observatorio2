@@ -1,0 +1,1380 @@
+{
+  "video_id": "caMwq9bsL0o",
+  "gerado_em": "2026-11-09 03:34:31 BRT",
+  "total_comentarios": 882,
+  "autores_unicos": 532,
+  "duracao_video_seg": 10721,
+  "curtidas": {
+    "total_likes": 4645,
+    "media": 5.27,
+    "mediana": 1.0,
+    "maximo": 591,
+    "gini": 0.8664,
+    "pct_zero_likes": 46.9,
+    "concentracao_top5_pct": 35.0,
+    "concentracao_top10_pct": 44.6,
+    "concentracao_top10pct_pct": 77.7
+  },
+  "threads": {
+    "comentarios_raiz": 432,
+    "respostas": 450,
+    "taxa_resposta_pct": 51.0,
+    "raizes_com_resposta": 221,
+    "max_respostas_em_uma_raiz": 9,
+    "top_raizes": [
+      {
+        "raiz_id": "UgyRkymJZYDM-wqkgax4AaABAg.AbAlBwjkpdGAbBGh8xgxkJ",
+        "autor_raiz": "@pedromartinez3586",
+        "respostas": 9,
+        "texto_raiz": "​ @williamscapini5758  Não, mas tem uma base que se comporta como SEITA. É outra forma de exercer o poder. Eles falaram com mais tranquilodade do Alexandre de M"
+      },
+      {
+        "raiz_id": "Ugxkb6IrlBBBasLiMxl4AaABAg.Ab9rAkFLNd2AbA-p_r6k-0",
+        "autor_raiz": "@TechIgor",
+        "respostas": 9,
+        "texto_raiz": " @otaviosilvasouza2677  Ele não mostrou provas...  ele mostrou cortes de 15 segundos e ficou fazendo espetáculo pra vc nem sequer ter interesse em ver o real co"
+      },
+      {
+        "raiz_id": "UgzhR9k2iVUhUUaXn2B4AaABAg",
+        "autor_raiz": "@ngwa1869",
+        "respostas": 9,
+        "texto_raiz": "E o NANDO MOURA é um ator político, ele chamou o Carlos Becker que era do gabinete do Álvaro Dias pra forjar denuncia,  se reuniu com Costenaro, Willian Tavares"
+      },
+      {
+        "raiz_id": "UgzhR9k2iVUhUUaXn2B4AaABAg.Ab9r3nkLdXOAb9tH7Iyuog",
+        "autor_raiz": "@tiago-brandao",
+        "respostas": 9,
+        "texto_raiz": " @androidtutorspro  Parece até que eu to lendo um comentário da Márcia tiburi falando sobre o Bolsonaro quando eu vejo vocês. O Nando realmente conseguiu criar "
+      },
+      {
+        "raiz_id": "Ugxkb6IrlBBBasLiMxl4AaABAg.Ab9rAkFLNd2AbAADf9sRzZ",
+        "autor_raiz": "@EduardoColi",
+        "respostas": 8,
+        "texto_raiz": "​ @r_y_a_n. Alegações extraordinárias exigem provas extraordinárias."
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@tiago-brandao",
+        "respostas": 22
+      },
+      {
+        "autor": "@gustavoenrique3377",
+        "respostas": 19
+      },
+      {
+        "autor": "@juliaverissimo55597",
+        "respostas": 12
+      },
+      {
+        "autor": "@erikapretel8568",
+        "respostas": 10
+      },
+      {
+        "autor": "@brekekekex",
+        "respostas": 9
+      },
+      {
+        "autor": "@otaviosilvasouza2677",
+        "respostas": 8
+      },
+      {
+        "autor": "@cecillyana5508",
+        "respostas": 7
+      },
+      {
+        "autor": "@italobr4327",
+        "respostas": 7
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@Florenco.666",
+        "comentarios": 8
+      },
+      {
+        "autor": "@danturino",
+        "comentarios": 5
+      },
+      {
+        "autor": "@augustogarcia6304",
+        "comentarios": 4
+      },
+      {
+        "autor": "@karlinhosToninho",
+        "comentarios": 4
+      },
+      {
+        "autor": "@leosquadra4054",
+        "comentarios": 3
+      },
+      {
+        "autor": "@leandroalves1592",
+        "comentarios": 3
+      },
+      {
+        "autor": "@marcusmendes7498",
+        "comentarios": 3
+      },
+      {
+        "autor": "@PauloCesar-yd1yf",
+        "comentarios": 3
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 576,
+      "escarnio": 127,
+      "tecnico": 68,
+      "indignacao": 66,
+      "elogio": 45
+    },
+    "percentual": {
+      "neutro": 65.3,
+      "escarnio": 14.4,
+      "tecnico": 7.7,
+      "indignacao": 7.5,
+      "elogio": 5.1
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 141,
+      "likes_acumulados": 597
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 77,
+      "likes_acumulados": 394
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 56,
+      "likes_acumulados": 78
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 18,
+      "likes_acumulados": 95
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 15,
+      "likes_acumulados": 178
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 9,
+      "likes_acumulados": 8
+    },
+    {
+      "ator": "STF",
+      "mencoes": 8,
+      "likes_acumulados": 48
+    },
+    {
+      "ator": "TSE",
+      "mencoes": 7,
+      "likes_acumulados": 6
+    },
+    {
+      "ator": "André Mendonça",
+      "mencoes": 3,
+      "likes_acumulados": 28
+    },
+    {
+      "ator": "Alexandre de Moraes",
+      "mencoes": 3,
+      "likes_acumulados": 4
+    },
+    {
+      "ator": "Tarcísio de Freitas",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Carlos Bolsonaro",
+      "mencoes": 2,
+      "likes_acumulados": 22
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 1,
+      "likes_acumulados": 5
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 25,
+    "comentarios_distintos": 24,
+    "faixas_decimais": [
+      8,
+      6,
+      8,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "00:00",
+        "segundos": 0,
+        "autor": "@matheuscortelettidelfino5852",
+        "likes": 1,
+        "texto": " @ErikMatos-y6u 23:59 → 3%, não ganham nem pra síndico | 00:00 → os caras ganham muito dinheiro. :body-blue-raised-arms:"
+      },
+      {
+        "minuto": "02:30",
+        "segundos": 150,
+        "autor": "@manotoshrasta803",
+        "likes": 0,
+        "texto": "2:30 min.  Imprimir Dinheiro vamos virar a Venezuela mano... NN tem como."
+      },
+      {
+        "minuto": "07:48",
+        "segundos": 468,
+        "autor": "@josemarsilva",
+        "likes": 0,
+        "texto": "7:48 Sensacional a discussão !!! O que é “estar f11d1d0” versos o que é “f0d@-se você “ versos o que é “f11d3r você “"
+      },
+      {
+        "minuto": "11:42",
+        "segundos": 702,
+        "autor": "@alexnewboy",
+        "likes": 17,
+        "texto": "11:42 começa aqui"
+      },
+      {
+        "minuto": "13:55",
+        "segundos": 835,
+        "autor": "@R_RSR",
+        "likes": 0,
+        "texto": "Começa 13:55 agora já pode cortar ✂️"
+      },
+      {
+        "minuto": "13:56",
+        "segundos": 836,
+        "autor": "@marcelomnzs",
+        "likes": 9,
+        "texto": "mentiroso, 13:56 começa"
+      },
+      {
+        "minuto": "15:58",
+        "segundos": 958,
+        "autor": "@alissonfeliperibeirodecast1012",
+        "likes": 0,
+        "texto": "15:58 realmente, eu vi um corte do Nannnnndo Mourae os boots e vim ver o oliginal"
+      },
+      {
+        "minuto": "16:30",
+        "segundos": 990,
+        "autor": "@SidartaMoraes1",
+        "likes": 4,
+        "texto": "16:30 quando começar muitas propagandas eu saio.\nA culpa é do youtube"
+      },
+      {
+        "minuto": "23:59",
+        "segundos": 1439,
+        "autor": "@matheuscortelettidelfino5852",
+        "likes": 1,
+        "texto": " @ErikMatos-y6u 23:59 → 3%, não ganham nem pra síndico | 00:00 → os caras ganham muito dinheiro. :body-blue-raised-arms:"
+      },
+      {
+        "minuto": "25:16",
+        "segundos": 1516,
+        "autor": "@danturino",
+        "likes": 2,
+        "texto": "25:16 vendi minha vida, por isso que eu sou foda... Repensemos..."
+      },
+      {
+        "minuto": "28:56",
+        "segundos": 1736,
+        "autor": "@duduprovensi",
+        "likes": 0,
+        "texto": "28:56 Robertinho mineiro deve se assustar com um carioca falando assim😂"
+      },
+      {
+        "minuto": "30:52",
+        "segundos": 1852,
+        "autor": "@diogodds",
+        "likes": 2,
+        "texto": "30:52 Na Alemanha os entregadores tbm sobem."
+      },
+      {
+        "minuto": "33:16",
+        "segundos": 1996,
+        "autor": "@brunovalente8577",
+        "likes": 0,
+        "texto": "33:16 2:17:21 2:23:40 kkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "35:34",
+        "segundos": 2134,
+        "autor": "@KazsMega",
+        "likes": 0,
+        "texto": "35:34 contexto Lula falando do tempo que ele era jovem e trabalhador metarlugico: \" Se não tem carne, a gente come ovo. Se não tem ovo, a gente come carne. Mas quando não tem os dois, a gente come como eu comia quando eu"
+      },
+      {
+        "minuto": "36:00",
+        "segundos": 2160,
+        "autor": "@brunorezende72",
+        "likes": 0,
+        "texto": "36:00 Não ironicamente o Lula disse pra galera ir treinar e parar de comer..."
+      },
+      {
+        "minuto": "43:16",
+        "segundos": 2596,
+        "autor": "@No0b_1101",
+        "likes": 11,
+        "texto": "43:16  ja vi em varios canais esses bots conversando entre si sobre o metodo do felipe ou algo assim, chega ser engraçado kkkkkkkkk"
+      },
+      {
+        "minuto": "46:34",
+        "segundos": 2794,
+        "autor": "@PauloHenrique-hg7iw",
+        "likes": 0,
+        "texto": "46:34 vorcaro de direita ????\nata confia"
+      },
+      {
+        "minuto": "47:33",
+        "segundos": 2853,
+        "autor": "@M97GARAGE",
+        "likes": 0,
+        "texto": "Igor dando um tique do dilera aos  47:33 😂😂😂😂😂😂 o tourette é contagioso de verdade 😂😂😂😂😂😂"
+      },
+      {
+        "minuto": "47:46",
+        "segundos": 2866,
+        "autor": "@FernandoPalho",
+        "likes": 0,
+        "texto": "47:46 igor pasmo"
+      },
+      {
+        "minuto": "48:00",
+        "segundos": 2880,
+        "autor": "@Dravendasilva",
+        "likes": 0,
+        "texto": "48:00 ele nao conversou com ninguem relacionado com meta, eles derrubaram a conta dela com bot, a propria ja falou"
+      },
+      {
+        "minuto": "49:00",
+        "segundos": 2940,
+        "autor": "@nathanpointblank7642",
+        "likes": 0,
+        "texto": "49:00 isso nos sabemos quem foi pra culpa o convidade sempre é assim."
+      },
+      {
+        "minuto": "49:06",
+        "segundos": 2946,
+        "autor": "@joaofagundes5116",
+        "likes": 0,
+        "texto": "49:06 olha aí os defensores da liberdade, MBL é um lixo"
+      },
+      {
+        "minuto": "55:41",
+        "segundos": 3341,
+        "autor": "@erikapretel8568",
+        "likes": 0,
+        "texto": "55:41 novidade? O Nando repete o mesmo repertório há pelo menos dois anos PQP"
+      },
+      {
+        "minuto": "57:57",
+        "segundos": 3477,
+        "autor": "@ProgramadorSemTempo",
+        "likes": 4,
+        "texto": "57:57 aqui o pessoal misturou os assuntos. Esse tipo de controle transcende direita e esquerda, basta ter muito dinheiro e má indole!"
+      },
+      {
+        "minuto": "58:45",
+        "segundos": 3525,
+        "autor": "@Nômade_kb",
+        "likes": 3,
+        "texto": "58:45 No ritmo que tá o papo, Jajá vão chamar o pessoal do MBL de terroristas e o  Nando de donzela inocente, que nunca fez nadinha de errado. E que imputar crime nos outros é só liberdade de expressão"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 4.027,
+    "h_char_mediana": 4.17,
+    "abaixo_limiar_sintetico": 12,
+    "reacao_afetiva_sem_conteudo": 5
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgxvvnDLRB6ZuMlzr714AaABAg",
+        "author": "@zecaurubu587",
+        "author_id": "UCIErfroTNj0zt5ve5wWiZXA",
+        "text": "Flow PRECISA trazer mais os 3 irmãos! \nÉ atualmente o podcast mais legal de assistir com os hosts mais massa",
+        "likes": 591,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx6zSEuTyAhRAPpawh4AaABAg",
+        "author": "@Lascombe",
+        "author_id": "UCCSWov9x5Lz54fdT2_yRBhw",
+        "text": "Um carioca, um gaúcho e dois mineiros sentaram em uma mesa de podcast...",
+        "likes": 531,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw3hf0SpRivMjtD5iB4AaABAg",
+        "author": "@micaelamarinho6049",
+        "author_id": "UCUppZDxp2DajgUJF0BxAV2Q",
+        "text": "Os caras mais legais de acompanhar, vou até passar um cafezinho.",
+        "likes": 197,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxjZoCjwwHHVqfHpVN4AaABAg",
+        "author": "@takecerto.oficial",
+        "author_id": "UCGOxVu_4ghzUIZ3PBCiuWPw",
+        "text": "um dos episódios mais legais que vi!!!",
+        "likes": 177,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxbG8mhfwQGfRGlp6t4AaABAg",
+        "author": "@Lucas_Jonas",
+        "author_id": "UCbh2HZmjCd1J06XbVmKpXOA",
+        "text": "A Rockbridge Brasil do Peter Thiel tá na campanha do Flávio",
+        "likes": 128,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzTtLpa9r3ZKnDjZFl4AaABAg",
+        "author": "@jordanslima7",
+        "author_id": "UCHvYgIJhV3Hst6D_tS9x8Kw",
+        "text": "Cara nmrl, acho que foi um dos melhores episódios do Flow que vi de um tempo pra cá.",
+        "likes": 107,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwlwgPDAGMLmDb6y4J4AaABAg",
+        "author": "@danturino",
+        "author_id": "UCPLQsr2utuphHrH8Zz_Jtvg",
+        "text": "Cara, que incrível, os 4 melhores hosts do Brasil, na mesma mesa, que foda",
+        "likes": 100,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwWTt_sGFVcW-scfYF4AaABAg",
+        "author": "@Gabriel-uh4ek",
+        "author_id": "UCfGmQNaSSLHSpf-rh2H_V1w",
+        "text": "Esquece o mérito e pensa numa padaria 🍩",
+        "likes": 89,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzra5hI1g_fVk45DPB4AaABAg",
+        "author": "@teoriafractal",
+        "author_id": "UCyIySI1nVVvDQs6HPpkLXDQ",
+        "text": "Rodrigão é foda. ❤",
+        "likes": 79,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzPS78VDSGdO530fk94AaABAg",
+        "author": "@victorlourenco8347",
+        "author_id": "UCURFPh_dga6Zac-zWqXj1aA",
+        "text": "Foi uma conversa boa pra perceber a diferença na qualidade das perguntas e das conversas de cada host de podcast.",
+        "likes": 73,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxkb6IrlBBBasLiMxl4AaABAg",
+        "author": "@ngwa1869",
+        "author_id": "UCJPyQUaSVH5Xb1epz9TA_Bw",
+        "text": "Pro Petry, o cara chamar os outros de nazistas e ouvir numa boa é ser democrático e não respeitar a liberdade de expressão",
+        "likes": 68,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz1pMLAGKDbD_4OyLZ4AaABAg",
+        "author": "@RickDSR23",
+        "author_id": "UC98TZnWjF6eZfgIZaMNEmkw",
+        "text": "Porra, uma das primeiras vezes que vi um podcast inteiro, isso que nem era um assunto que me prendesse tanto. Mandaram bem rapaziada",
+        "likes": 56,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzhR9k2iVUhUUaXn2B4AaABAg",
+        "author": "@ngwa1869",
+        "author_id": "UCJPyQUaSVH5Xb1epz9TA_Bw",
+        "text": "E o NANDO MOURA é um ator político, ele chamou o Carlos Becker que era do gabinete do Álvaro Dias pra forjar denuncia,  se reuniu com Costenaro, Willian Tavares, Glenda e esse Gistavo Aronson pra obter informações de dentro e influenciar/manipular matérias de jornais",
+        "likes": 54,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwRIfKr0nIT8lJ5Gbt4AaABAg",
+        "author": "@ngwa1869",
+        "author_id": "UCJPyQUaSVH5Xb1epz9TA_Bw",
+        "text": "Pro Petry se tu escolhe se candidatar você perde o título de SER HUMANO e você não pode se indignar ao ser comparado com o crime MAIS BÁRBARO da humanidade TODOS OS DIAS pra 3 nilhões e meio de pessoas",
+        "likes": 52,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwC_RUmdM0CIzLpzyt4AaABAg",
+        "author": "@letson",
+        "author_id": "UCpo5ytnWgAP9fxhlENxHVmg",
+        "text": "Baratheon e Mindinho de MG são gente boa demais. O cooldown vai ter que ser menor pra eles em Flow 😅",
+        "likes": 50,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxooBCdUV2cQ4NcnnB4AaABAg",
+        "author": "@nikoboco1",
+        "author_id": "UC0QQTzsRlErgZs6H8VEn1WQ",
+        "text": "Os 3 irmãos é o melhor podcast pra mim hoje, também curto pkrl o flow, mas os 3 Irmãos eu real tenho um carinho diferenciado.",
+        "likes": 44,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzU88wPTCX57yWB82J4AaABAg",
+        "author": "@murillophillipe4223",
+        "author_id": "UC-hKdri-4uE_qrYCX-P_C-Q",
+        "text": "Petry, galera dos 3 irmãos e flow, aceito a crítica de vocês como militante de MBL, prometo não ser tóxico na internet e nem ir criticar opositores. Mas é assim, entendam meu lado como advogado, eu quero ver mais Kim Kataguiri no congresso, quero ver mais livro amarelo ser pautado nas eleições e é desgastante o ataque que sofremos diariamente. Porém iremos ser diferentes para não cairmos em uma espécie de novo bolsonarismo.",
+        "likes": 43,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwbR9qoq4FepFs8nHJ4AaABAg",
+        "author": "@gustavoenrique3377",
+        "author_id": "UCbRjJb6TmzPBwwOHxHCE4_A",
+        "text": "É engraçado, eles falam da militância do MBL ser muito engajada ao ponto de comparar com o bolsonaro em 18, e na mesma frase dizem o Brasil estar vivendo o momentos mais difícil, essa gente ganha dinheiro fazendo video para internet ficam ricos e esquecem que o povo esta completamente lascado, temos que nos desgastar tentando fazer as pessoas entenderam que o Flavio é bandido, temos ministro do STF nos censurando, saimos de casa para divulgar o Renan e lutar pelo nosso pais, para os outros fazerem piada com a nossa cara. Essa galera esqueceu a frase que eles mesmo disseram, o Brasil esta passando pelo momento mais difícil, é inflação, juros, bandidos roubando celular parcelado, transporte publico, imposto, bebidas alteradas deixando as pessoas cegas, poucas oportunidades, apartamento de 30m² custando 400 k, compras no mercado custando 1k . Eles agem  como se o povo não estivesse sofrendo mais do que nunca, e o pior com um tom de superioridade, tirando uma com a nossa cara. Mano... é bizarro como nossa elite se corrompe.",
+        "likes": 42,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxaVnFbT1jgNWGTwcR4AaABAg",
+        "author": "@viniciusm1244",
+        "author_id": "UCHrM6x04xIJhxu-Z9PAZKFg",
+        "text": "Os doidinhos do bairro ja se apossaram dos comentários",
+        "likes": 42,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzWR3NMFiEzPPT_GRV4AaABAg",
+        "author": "@kyoshiro.mp4",
+        "author_id": "UCDeNT-Dv-oN4u9YTTWzI2wQ",
+        "text": "Eu gosto de ver o Igor assim véi! E não com medo de falar as paradas.",
+        "likes": 40,
+        "timestamp": 1790348400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwOHEcFi8jqByXaLT14AaABAg",
+        "author": "@MatheusColt1",
+        "author_id": "UCxpstBgar7pU9LUNG9LW5FQ",
+        "text": "Nando Moura é agente político e imputou crime de N@zi, isso é grave! É pesado; se um maluco ataca o Renan, ele teria sangue nas mãos, como ele mesmo gosta de falar.",
+        "likes": 38,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw17mqsWNnwjUJWpjR4AaABAg",
+        "author": "@Gabriel-uh4ek",
+        "author_id": "UCfGmQNaSSLHSpf-rh2H_V1w",
+        "text": "Chamem o Breno Altman para uma entrevista!",
+        "likes": 34,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyRkymJZYDM-wqkgax4AaABAg",
+        "author": "@pedromartinez3586",
+        "author_id": "UCHmapJJJDRydoELfItSIBXg",
+        "text": "Todo mundo com medo de falar do MBL. Isso já diz muito.",
+        "likes": 31,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzoD9WTzJBx-sYaYrl4AaABAg",
+        "author": "@inceptionize1",
+        "author_id": "UCPDWoIu1CQwE75kNi7Obgtg",
+        "text": "Cumêro o Mamato 😢",
+        "likes": 30,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgycojJ-IVCQhOp1zxt4AaABAg",
+        "author": "@RoliçoFelinaLanches",
+        "author_id": "UC6BkOilfeGg8CnMphGzi3VA",
+        "text": "3:05:10 Chega a ser engraçado o Rodrigão achar essa história de partido forte errada sendo que quando vai um comunista falar como é o Partido Comunista Chinês ele fica lá tecendo elogios.",
+        "likes": 29,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgyYQHeIuL501TsbHd54AaABAg",
+        "author": "@alexnewboy",
+        "author_id": "UCCEaxc8_1C0DRUrUZ4TsW6Q",
+        "text": "11:42 começa aqui",
+        "likes": 17,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyJTQwe83NwSZTmV_B4AaABAg",
+        "author": "@No0b_1101",
+        "author_id": "UCElwzwjjZVeNwplY1ULce9g",
+        "text": "43:16  ja vi em varios canais esses bots conversando entre si sobre o metodo do felipe ou algo assim, chega ser engraçado kkkkkkkkk",
+        "likes": 11,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyYQHeIuL501TsbHd54AaABAg.Ab9oyWvfL19Ab9qVr8yjFI",
+        "author": "@marcelomnzs",
+        "author_id": "UC3aW1JH2DCzQWYqgWzNoXdA",
+        "text": "mentiroso, 13:56 começa",
+        "likes": 9,
+        "timestamp": 1790380800,
+        "parent_id": "UgyYQHeIuL501TsbHd54AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzhXrPmZneCz_c8b6t4AaABAg",
+        "author": "@SidartaMoraes1",
+        "author_id": "UCAbfFPBYHHEFE2JnXfdJQ1A",
+        "text": "16:30 quando começar muitas propagandas eu saio.\nA culpa é do youtube",
+        "likes": 4,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxsQREWuEkKJk1nqi94AaABAg",
+        "author": "@ProgramadorSemTempo",
+        "author_id": "UCSlclvXMn4gpmt1-NbHux6w",
+        "text": "57:57 aqui o pessoal misturou os assuntos. Esse tipo de controle transcende direita e esquerda, basta ter muito dinheiro e má indole!",
+        "likes": 4,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxK77rgOaSq2jlXVxN4AaABAg",
+        "author": "@Nômade_kb",
+        "author_id": "UCMw7b7GeQ8fHpQEGGRmvTfA",
+        "text": "58:45 No ritmo que tá o papo, Jajá vão chamar o pessoal do MBL de terroristas e o  Nando de donzela inocente, que nunca fez nadinha de errado. E que imputar crime nos outros é só liberdade de expressão",
+        "likes": 3,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwLTDfRDm5pEqNRdSl4AaABAg",
+        "author": "@diogodds",
+        "author_id": "UCmijYe-kqBMbJ_4KRwUSoaw",
+        "text": "30:52 Na Alemanha os entregadores tbm sobem.",
+        "likes": 2,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwErGR8r6WdfVX_IrZ4AaABAg",
+        "author": "@danturino",
+        "author_id": "UCPLQsr2utuphHrH8Zz_Jtvg",
+        "text": "25:16 vendi minha vida, por isso que eu sou foda... Repensemos...",
+        "likes": 2,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzhR9k2iVUhUUaXn2B4AaABAg.Ab9r3nkLdXOAbApLPN23d8",
+        "author": "@matheuscortelettidelfino5852",
+        "author_id": "UC-_XjWnZBqcUbLEyR66MfSg",
+        "text": " @ErikMatos-y6u 23:59 → 3%, não ganham nem pra síndico | 00:00 → os caras ganham muito dinheiro. :body-blue-raised-arms:",
+        "likes": 1,
+        "timestamp": 1790380800,
+        "parent_id": "UgzhR9k2iVUhUUaXn2B4AaABAg.Ab9r3nkLdXOAbAh5KQ2gvA",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwdvf8Dhy5EpqlSVd94AaABAg",
+        "author": "@FernandoPalho",
+        "author_id": "UC9TdcKWDahFcQviPBOmMaSg",
+        "text": "47:46 igor pasmo",
+        "likes": 0,
+        "timestamp": 1790427600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzG2pt57gQnTEwW5jh4AaABAg",
+        "author": "@joaofagundes5116",
+        "author_id": "UCoMgTsaVRblHI7EYl0stH5g",
+        "text": "49:06 olha aí os defensores da liberdade, MBL é um lixo",
+        "likes": 0,
+        "timestamp": 1790402400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz2zkMgu7ZC2l3fkF94AaABAg",
+        "author": "@duduprovensi",
+        "author_id": "UC37K27mFU8yB9YhfGQZj92Q",
+        "text": "28:56 Robertinho mineiro deve se assustar com um carioca falando assim😂",
+        "likes": 0,
+        "timestamp": 1790398800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxfNFyc5TfxK0YpgGt4AaABAg",
+        "author": "@josemarsilva",
+        "author_id": "UC6itKYf90j2igCkIWsh8_jQ",
+        "text": "7:48 Sensacional a discussão !!! O que é “estar f11d1d0” versos o que é “f0d@-se você “ versos o que é “f11d3r você “",
+        "likes": 0,
+        "timestamp": 1790388000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwqMIewQPCDgGXByHl4AaABAg",
+        "author": "@Dravendasilva",
+        "author_id": "UC9C4DOL9TLOYGuKVdlV7qvA",
+        "text": "48:00 ele nao conversou com ninguem relacionado com meta, eles derrubaram a conta dela com bot, a propria ja falou",
+        "likes": 0,
+        "timestamp": 1790384400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzpj4EGbG3ULfns44l4AaABAg",
+        "author": "@alissonfeliperibeirodecast1012",
+        "author_id": "UCKlhPC17gba3ZLSl1vr0uUw",
+        "text": "15:58 realmente, eu vi um corte do Nannnnndo Mourae os boots e vim ver o oliginal",
+        "likes": 0,
+        "timestamp": 1790362800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxVt6JIp8392Ff532V4AaABAg",
+        "author": "@PauloHenrique-hg7iw",
+        "author_id": "UC62xWk07pyJB4zRSp9ifxQg",
+        "text": "46:34 vorcaro de direita ????\nata confia",
+        "likes": 0,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyMYQdmbC5oEcfkyLh4AaABAg",
+        "author": "@KazsMega",
+        "author_id": "UCqXMr4a-oACKHt_pxdSK57g",
+        "text": "35:34 contexto Lula falando do tempo que ele era jovem e trabalhador metarlugico: \" Se não tem carne, a gente come ovo. Se não tem ovo, a gente come carne. Mas quando não tem os dois, a gente come como eu comia quando eu levava marmita, feijão e arroz puro porque não tinha mistura\".  Porém espera coerência do Ygor, é difícil 😂",
+        "likes": 0,
+        "timestamp": 1790355600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgykiYko1JVNkiyS2wt4AaABAg",
+        "author": "@R_RSR",
+        "author_id": "UCT7e4aF3LFMPjJO1ndkSOKQ",
+        "text": "Começa 13:55 agora já pode cortar ✂️",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxerIBTGtf_xIiCJXR4AaABAg",
+        "author": "@brunovalente8577",
+        "author_id": "UCg13j7vjG8lHU7zN41SoezA",
+        "text": "33:16 2:17:21 2:23:40 kkkkkkkkkkkkkkkkkkkkk",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgytYR4u0Q1GmfMhojt4AaABAg",
+        "author": "@brunorezende72",
+        "author_id": "UCxJczj9AZ72BcNpBF-4YUxg",
+        "text": "36:00 Não ironicamente o Lula disse pra galera ir treinar e parar de comer...",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzRT0tgDbgbl0qTAe54AaABAg",
+        "author": "@nathanpointblank7642",
+        "author_id": "UCXI-So2yiYLwcSOfemB-S2A",
+        "text": "49:00 isso nos sabemos quem foi pra culpa o convidade sempre é assim.",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxKpQ_iD-f_jzZbYSV4AaABAg",
+        "author": "@manotoshrasta803",
+        "author_id": "UCQABBoVzTL9I6au6WOrqMFw",
+        "text": "2:30 min.  Imprimir Dinheiro vamos virar a Venezuela mano... NN tem como.",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyZslNyRXsVS36rYRR4AaABAg",
+        "author": "@erikapretel8568",
+        "author_id": "UChZ_8mQNyc8baykhe7w4Mgw",
+        "text": "55:41 novidade? O Nando repete o mesmo repertório há pelo menos dois anos PQP",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxzFXjFFmeqXbvLxKl4AaABAg",
+        "author": "@M97GARAGE",
+        "author_id": "UC7eESHAWuvjwLEFviior5GQ",
+        "text": "Igor dando um tique do dilera aos  47:33 😂😂😂😂😂😂 o tourette é contagioso de verdade 😂😂😂😂😂😂",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgzIUPfSzHepb1PEEnV4AaABAg",
+        "author": "@brenomota7788",
+        "author_id": "UCSAB-c2AqJV7DPBYaH6l0Kw",
+        "text": "Nando Moura comeu a mente do Igor... kkkkk. Se visse o do Vilela...",
+        "likes": 0,
+        "timestamp": 1790429880,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyE4Ulp8XtPNwvsB4h4AaABAg",
+        "author": "@aprendendoplastimodelismo",
+        "author_id": "UCXKxTCOVlYxrvXkH6uorwxw",
+        "text": "Agora falta trazer o Brigadeiro! Pra dar chance de resposta, nada mais justo e imparcial que isso",
+        "likes": 0,
+        "timestamp": 1790429400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugza1cqAXIGpymT466V4AaABAg",
+        "author": "@dash5412",
+        "author_id": "UCBcgNvJO0dcPv_8hXM6ARAw",
+        "text": "não é o consumo que manda no Youtube, é o contrário, quando você entra no Youtube pelo celular, ele já abre na aba de Shorts",
+        "likes": 0,
+        "timestamp": 1790429100,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyp8XO368qne__iteZ4AaABAg",
+        "author": "@AianRomano",
+        "author_id": "UC2lPoI8iXmABgliXVN9RRcQ",
+        "text": "Coitado do gordão ta achando q sempre foi o sistema atual. Ta certo que pode começar daqui do que construíram lá mas o inicio da China q tem hj foi banho de sangue, MAO NAO È LEGAL! Aqui não querem revisar a previdência imagina passar 20 anos recebendo 50cents por hora de trabalho, dessa parte ninguém fala, quando o chinês era zuado por ser escravo, estamos querendo 5x2 mas lá é 7xnada.",
+        "likes": 0,
+        "timestamp": 1790429040,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwdvf8Dhy5EpqlSVd94AaABAg",
+        "author": "@FernandoPalho",
+        "author_id": "UC9TdcKWDahFcQviPBOmMaSg",
+        "text": "47:46 igor pasmo",
+        "likes": 0,
+        "timestamp": 1790427600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxjPju8aZhWcwGEqX14AaABAg",
+        "author": "@ricardo27t",
+        "author_id": "UCiBoVLwtkhSGnBAwE3bDT9g",
+        "text": "carai eu olhei rapido e achei que era o simbolo do medo de oredem paranormal na mango do casaco do borracha kkkkkkk",
+        "likes": 0,
+        "timestamp": 1790427600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwtCbryTa_XHexWJ-F4AaABAg",
+        "author": "@roselee7",
+        "author_id": "UC242nsizBiyG_fJfepvqcCA",
+        "text": "Robertinho é o melhor ❤ o resto Esquerdistas 🤮",
+        "likes": 0,
+        "timestamp": 1790427600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzfhvpGNEPHOeP2B5l4AaABAg",
+        "author": "@matsunoplays",
+        "author_id": "UCYm0uuxv-ybEQiQXhf8KThQ",
+        "text": "Isso devia ser um quadro fixo",
+        "likes": 0,
+        "timestamp": 1790424000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzp5yHCmLPaOBdonFh4AaABAg",
+        "author": "@augustogarcia6304",
+        "author_id": "UCY9qos6nSJsEMKPXiBVDYCQ",
+        "text": "Mao Tsé Tung nunca foi um estadista, e sim um ditador.\nCujo qual liderou uma revolução chinesa que matou 70 milhões de chineses com revolução chinesa e o grande salto econômico.\nO resultado chineses é tão democrático que existe apenas um partido ou seja, só existe uma visão de mundo, tem suas vertentes SIM, mas não existe outra visão de mundo. Existe APENAS o Partido Comunista Chinês.",
+        "likes": 0,
+        "timestamp": 1790424000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyblNjCY96Ito7IjTV4AaABAg",
+        "author": "@augustogarcia6304",
+        "author_id": "UCY9qos6nSJsEMKPXiBVDYCQ",
+        "text": "O poder não te corrompe, te revela!\nPara mim, se você faz bem ao próximo com pouco, quando tiver muito continuará fazendo o bem mas muito mais vezes.\nDa mesma forma o contrário, se você faz muito mal ao próximo com pouco, com muito fará muito mais o mal ao próximo.",
+        "likes": 0,
+        "timestamp": 1790424000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwHHgFKisEFBeds0rZ4AaABAg",
+        "author": "@augustogarcia6304",
+        "author_id": "UCY9qos6nSJsEMKPXiBVDYCQ",
+        "text": "Votar no partido ao invés do político é pior, na minha opinião, onpatido escolheria o políticos, logo iriam colocar uma monte de cante azul 🤡😂😂😂😂\nE nunca terá um partido que nós represente, e também não existe uma pessoa que te represente por completo a não ser você mesmo.",
+        "likes": 0,
+        "timestamp": 1790424000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxhACEsY2m7Vh9tcHl4AaABAg",
+        "author": "@NutricaoCarol",
+        "author_id": "UCebi9Oa0v2lk_qwtPtydlTw",
+        "text": "Nunca tinha visto esses caras",
+        "likes": 0,
+        "timestamp": 1790424000,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "Ugx1DS-_3f0AC1Gl7KB4AaABAg",
+        "author": "@rtoporkiewicz",
+        "author_id": "UC7qk3vR-w38XXz2UMSUPD0g",
+        "text": "Nossa, esse Petry é muito desinformado!",
+        "likes": 1,
+        "timestamp": 1790362800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwLCOtbuKO2VJYees54AaABAg",
+        "author": "@Luizgregorio12",
+        "author_id": "UCghxavmLhGLS-73SwEyoinQ",
+        "text": "Que papo fluído.",
+        "likes": 1,
+        "timestamp": 1790362800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxX8qu6hf1bJt0Wgix4AaABAg",
+        "author": "@jeffersonbruno9802",
+        "author_id": "UCqe3bF5-CcRWwB4gX500ppA",
+        "text": "Outro vídeo que vai envelhecer de um jeito muito ruim kkkkkkkkkkkkkkkk, que o jogo continue.",
+        "likes": 1,
+        "timestamp": 1790362800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxX8qu6hf1bJt0Wgix4AaABAg.AbB_IRKsBuSAbBvCOuWvnU",
+        "author": "@zaousxd",
+        "author_id": "UCoHVvbEpEivTzAk0rwyrJUg",
+        "text": "Por que?",
+        "likes": 1,
+        "timestamp": 1790373600,
+        "parent_id": "UgxX8qu6hf1bJt0Wgix4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyp10362LxBrk7hdxJ4AaABAg",
+        "author": "@Lauriiii123",
+        "author_id": "UCQQ7BKmm8_k5GphQMRtoNRw",
+        "text": "GOSTEI MUITO MESMO,PARABENS BOM PROGAMA",
+        "likes": 1,
+        "timestamp": 1790362800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzaoX75kNrS46_YE9x4AaABAg",
+        "author": "@OgeidAshura-die-go",
+        "author_id": "UCzY_eOrdtW3cmEEJYPLjpiw",
+        "text": "Muito bom, parabéns.",
+        "likes": 1,
+        "timestamp": 1790362800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyB05oo68A7etGhCB94AaABAg",
+        "author": "@elmerbezerra6977",
+        "author_id": "UCtrQTApO7BgWHbfWsRBMr0A",
+        "text": "Se Lula tivesse esse poder todod não teria sido preso.",
+        "likes": 1,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwMQd_4w5HPpS6gnKJ4AaABAg",
+        "author": "@HectorHype",
+        "author_id": "UC_ExB9VjZsohmYRBUsLvT2Q",
+        "text": "2:16:05 \"eles vive bastante lá né?!",
+        "likes": 1,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyD3IGif-SMY4rQAet4AaABAg",
+        "author": "@izistekinha",
+        "author_id": "UC3JxjcyWzxe5nv24qODeN5w",
+        "text": "Fazia tempo que não assistia um flow inteiro. Maneiro demais",
+        "likes": 1,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwU-Z_OKq4XlJNhqq54AaABAg",
+        "author": "@andrechagasdedi",
+        "author_id": "UC3zr97GOqf7W6RUQvsMqyRg",
+        "text": "A fala mais importante do podcast foi dita em 2:32:25, pelo PETRY.\nEm tom de brincadeira, ele sintetizou o que e como é possível acontecer a REVOLUÇÃO Brasileira.\nDeve-se trabalhar a pauta UNIVERSAL...ela VAI agradar toda a população...empresários, comerciantes, trabalhadores, políticos, religiosos...TODO MUNDO vai poder brigar junto, por uma única bandeira...So  não se trabalha com o desenvolvimentismo no Brasil pq isso traz OBVIAMENTE, concorrência contra as grandes empresas burguesas e imperialistas...SO NAO SE TEM TRENS NO BRASIL PQ nao temos aqui, indústrias de veículos, pq nao temos aqui indústrias de pneus, etc, etc...vcs acham que a CONTINENTAL gostaria de deixar de vender milhões de pneus por ano para caminhões e carros, por causa dos trens?? Mas, se todo mundo tiver focado e planejado para a pauta de construir um projeto de malha ferroviária no país, sem arcabouço fiscal, ESSA REVOLUÇÃO SERÁ INEVITÁVEL 😊",
+        "likes": 1,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzXKhfUC9cK2emR76F4AaABAg",
+        "author": "@gron5749",
+        "author_id": "UC5Xrt4Ds0Kw5dLSp-oSDzKg",
+        "text": "1:39:39 perdi 😂😂😂",
+        "likes": 1,
+        "timestamp": 1790355600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy5kiUjR8mdZMWIkRh4AaABAg",
+        "author": "@canalprodutosdeantigamente2343",
+        "author_id": "UCzqRK8UrjddowLnlWSX0mVw",
+        "text": "Eu sigo o Nando Moura, seguia o pessoal do MBL, gostava de assistir os debates do Arthur etc...\nOque me fez odiar o MBL hoje não foi nem os áudios do Arthur e a guerra do Nando contra eles.\nOque me fez odiar o grupo MBL foi a falta de respeito do imbecil do Renan com mãe que ensina a fazer pudim para o povo ganhar dinheiro.\nNinguém meche com uma mãe que esta na luta pra sustentar sua família.\nEsse grupinho do MBL são o chorume do lixo. 🤮🤮🤮",
+        "likes": 1,
+        "timestamp": 1790355600,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "Ugxkb6IrlBBBasLiMxl4AaABAg.Ab9rAkFLNd2AbA0s_ao3SV",
+        "author": "@otaviosilvasouza2677",
+        "author_id": "UCotZeRfAojrPfW0ocPjlW6w",
+        "text": "@Tec @TechIgor i que você se engana, pq eu era eleitor do kim, acompanho o Artur, kim e o MBL desde antes dos áudios do Artur na Ucrânia, não conheci eles ontem, eu posso bater no peito e falar que já votei em alguém do MBL. Então eu tenho lugar de fala, a live que o Renan zuou a mulher do pudim, eu estava assistindo, as curtidas do ben pontes eu pesquisei e vi antes dele descurtir e privar, enfim, muitas coisas que o Nando falou, são informações públicas, basta pesquisar. Um ponto, não precisam acreditar no que ele diz, apenas vão lá e chequem por si mesmo, assim como eu fiz. E se vc não sabe, já houve muitas denúncias no MP, tanto que as redes sociais do vick vanilla foram derrubadas por conta de denúncia do Nando que um desembargador da Paraíba acatou. Então…",
+        "likes": 10,
+        "timestamp": 1790380800,
+        "parent_id": "Ugxkb6IrlBBBasLiMxl4AaABAg.Ab9rAkFLNd2AbA-p_r6k-0",
+        "is_reply": true
+      },
+      {
+        "id": "UgxWLCg48W7wTFtNCU14AaABAg.Ab9ud6Ck9JFAb9v4ETAztT",
+        "author": "@victorartuzi",
+        "author_id": "UCYzEz3lFvxOnxbKJipqAVPQ",
+        "text": "Só falou groselha, não vou nem rebater tudo, só o final. O que impossibilita o retorno do Chief pro YouTube é uma diretriz da propria plataforma. Uma vez banido vc não pode ter o canal nunca mais, o próprio Chief falava isso, mas com o decorrer do tempo começou a jogar a culpa no MBL sendo que não tem nada a ver! Ele já jogou a culpa no MBL, no castanhari e no próprio YouTube. Isso é simplesmente regra interna. Monark tbm não pode, contente tbm não pode. N sai acreditando em tudo que vc vê na internet não",
+        "likes": 4,
+        "timestamp": 1790380800,
+        "parent_id": "UgxWLCg48W7wTFtNCU14AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwU-Z_OKq4XlJNhqq54AaABAg",
+        "author": "@andrechagasdedi",
+        "author_id": "UC3zr97GOqf7W6RUQvsMqyRg",
+        "text": "A fala mais importante do podcast foi dita em 2:32:25, pelo PETRY.\nEm tom de brincadeira, ele sintetizou o que e como é possível acontecer a REVOLUÇÃO Brasileira.\nDeve-se trabalhar a pauta UNIVERSAL...ela VAI agradar toda a população...empresários, comerciantes, trabalhadores, políticos, religiosos...TODO MUNDO vai poder brigar junto, por uma única bandeira...So  não se trabalha com o desenvolvimentismo no Brasil pq isso traz OBVIAMENTE, concorrência contra as grandes empresas burguesas e imperialistas...SO NAO SE TEM TRENS NO BRASIL PQ nao temos aqui, indústrias de veículos, pq nao temos aqui indústrias de pneus, etc, etc...vcs acham que a CONTINENTAL gostaria de deixar de vender milhões de pneus por ano para caminhões e carros, por causa dos trens?? Mas, se todo mundo tiver focado e planejado para a pauta de construir um projeto de malha ferroviária no país, sem arcabouço fiscal, ESSA REVOLUÇÃO SERÁ INEVITÁVEL 😊",
+        "likes": 1,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzxQWTv2Dx3ug-i82N4AaABAg",
+        "author": "@jscolb",
+        "author_id": "UCLkC948-XTyU6v3bxLau-IA",
+        "text": "Que me desculpem Igor, Petry e outros convidados, mas a questão do Nando com o Renan e o partido Missão é pessoal. Não é um cidadão lutando contra um partido. Isso vêm de antes do partido existir. Dá pra achar falas do próprio Nando no canal dele ou em vídeo resposta, dizendo que faria o possível para o partido não sair, e que só sairia por cima do cadáver dele. Posteriormente quando viu que perdeu, ele mudou o discurso, dizendo que a derrota viria nas urnas, o que é uma promessa muito mais fácil dele sustentar caso o Renan não vença.",
+        "likes": 0,
+        "timestamp": 1790348400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyYK4CYfSHnVIwvH0V4AaABAg",
+        "author": "@Kamumzada",
+        "author_id": "UC8u8y-KW62cr-EGB8VYGtNg",
+        "text": "As pessoas tem que parar de discutir politica de modo a pensar no micro e ignorarem o macro, as criticas devem ser feitas do macro para o micro, um pais ser sancionado e o maior ato de terrorismo que pode ser feito no capitalismo, ser sancionado e pior do que ser atacado por uma bomba nuclear, uma revolucao nunca ira acontecer no Brasil enquanto ele nao for humilhado drasticamente por uma nacao estrangeira, e so ver a historia de qualquer revolucao para aprender isso. Nao adianta dizer que pessoas sao mau carater por isso a politica da errado, se tem dinheiro vindo de outras nacoes dizendo se voce fizer isso nos vamos te apoiar naquilo, o Brasil so tera qualquer mudanca quando ele for totalmente sugado e humilhado por forcas externas quando o capital sugar tudo ai as pessoas irao fazer algo nao porque elas acreditam mas sim porque e a unica opcao.",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxuyI_PPOObaqelUjh4AaABAg.Ab9rIAGxuoiAb9wGB3F3OU",
+        "author": "@frajol444",
+        "author_id": "UC4Rz7yItTq0OVOltBw8FNVQ",
+        "text": " @MatheusColt1  ueh? responda seu semiletrado! o cara que juntou uma reserva de 300bilhoes de dolares para o brasil, que tem informacao privilegiada, que tinha acesso a grandes empresas, que tinha acesso a lideres politicos do mundo todo, e roubou um sitio? eh isso? que pessimo ladrao o lula eh. agora, a prova que voces tem eh pq o PEDALINHO tem o nome dos netos? KAKAKKAKAKAKAKAKA VCS SAO PATETICOS DEMAIS",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "UgxuyI_PPOObaqelUjh4AaABAg.Ab9rIAGxuoiAb9uYqb9rzI",
+        "is_reply": true
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@CÉSAR_MININOTTI",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "👍"
+      },
+      {
+        "autor": "@Joseph-r3m9l",
+        "likes": 3,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "😂"
+      },
+      {
+        "autor": "@Neew_ng",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "KKKKKKKKKKKK"
+      },
+      {
+        "autor": "@diogodds",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "?"
+      },
+      {
+        "autor": "@Entertainment-ci2hu",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "😮🙀😢"
+      },
+      {
+        "autor": "@IzzyT.N",
+        "likes": 1,
+        "h_char": 0.54,
+        "chars": 8,
+        "emoji_puro": false,
+        "texto": "Kkkkkkkk"
+      },
+      {
+        "autor": "@MatGs-d5l",
+        "likes": 1,
+        "h_char": 1.0,
+        "chars": 4,
+        "emoji_puro": true,
+        "texto": "Ok 👍"
+      },
+      {
+        "autor": "@edilaniobarbosa3488",
+        "likes": 0,
+        "h_char": 1.58,
+        "chars": 3,
+        "emoji_puro": false,
+        "texto": "Opa"
+      },
+      {
+        "autor": "@felisglobuluspiscatorius",
+        "likes": 3,
+        "h_char": 1.58,
+        "chars": 3,
+        "emoji_puro": false,
+        "texto": "Sim"
+      },
+      {
+        "autor": "@J0aoNeto",
+        "likes": 0,
+        "h_char": 1.75,
+        "chars": 8,
+        "emoji_puro": false,
+        "texto": "01:40:00"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@adolphofellipe6911",
+        "likes": 0,
+        "h_char": 5.03,
+        "chars": 151,
+        "emoji_puro": false,
+        "texto": " @AmigoAnarquista não existe disputa no MBL, existe expulsão por problemas ou crimes, TODOS OS EXPULSOS DO MBL FIZERAM CAGADA OU COMETERAM ALGUM CRIME."
+      },
+      {
+        "autor": "@kaleltig9536",
+        "likes": 0,
+        "h_char": 4.97,
+        "chars": 551,
+        "emoji_puro": false,
+        "texto": "Ahhh tá, por que aplaudir neonazista que veio dar palestra, admitir ter membros que eram nazistas, ter um cara ASSUMIDAMENTE NEONAZISTA que fala que é o porta voz do mbl nos estados unidos, o próprio vick vanilla também admitindo ter amizades dentro do mlk não é motivo para suspeitar que realmente são... O nando nunca falou que eles eram, ELE COMPROVOU QUE ELES TEM MEMBROS QUE SÃO SIMPATIZANTES E ELES SABEM DISSO E NÃO FAZEM NADA...  \n\nFaz o mínimo e usa a sua CABEÇA para pensar e não postar essa merda tentando relativizar o escárnio que é o MBL"
+      },
+      {
+        "autor": "@wortis683",
+        "likes": 0,
+        "h_char": 4.97,
+        "chars": 232,
+        "emoji_puro": false,
+        "texto": " @TechIgor  qual o contexto de um cara falar que quer matar a filha na barriga da mãe? qual o contexto do outro que fala que foi BASED estu crianças coreanas? QUAL O CONTEXTO DE SER A FAVOR DE TUDO AQUILO QUE O PHALLIC MAN FALA?????"
+      },
+      {
+        "autor": "@haroldpalmeira4600",
+        "likes": 0,
+        "h_char": 4.96,
+        "chars": 172,
+        "emoji_puro": false,
+        "texto": "​ @tiago-brandao como não???!!! Antes de isso vir átona ele pregava que quem abortava era assassino, até AGORA ELE NAO FALOU ONDE É ESA CLINICA CLANDESTINA. vc sabe onde é?"
+      },
+      {
+        "autor": "@matheusbarros2058",
+        "likes": 2,
+        "h_char": 4.96,
+        "chars": 191,
+        "emoji_puro": false,
+        "texto": "O igor 2:32:00 eu acho que uma nova constituição, onde a população escolhe o que fazer... (??????? ISSO É REVOLUÇÃO IGÃO KKKKKKKKKKKK). Revolução não significa necessariamente pegar em armas."
+      },
+      {
+        "autor": "@italobr4327",
+        "likes": 1,
+        "h_char": 4.95,
+        "chars": 618,
+        "emoji_puro": false,
+        "texto": "​​ @gustavoenrique3377 Não FOI RESPONDIDO POHA NENHUMA! \"Ah Foi respondido em live\" uma live que ninguém viu. Queria ver um vídeo deles respondendo ponto a ponto pq Brigadeiro, Guto Zacarias, Ben Mendes, Eng Léo, Orlando lima, Renato impera, Ricardo Almeida etc. Se eles concordam com as opiniões e ações deles? E pq continuam no Partido?\nMas não vão fazer esse vídeo, vão atacar o mensageiro.\nE até agora não fizeram um vídeo respondendo o vídeo do Anão Moura sobre quem é Emanuel? Quem é Phallic man? Eles são um Partido POLÍTICO e devem explicações. O Arthur dizia \"Vamos questionar tudo??\" É o que estamos fazendo."
+      },
+      {
+        "autor": "@tiagosaldanha1153",
+        "likes": 0,
+        "h_char": 4.93,
+        "chars": 657,
+        "emoji_puro": false,
+        "texto": "Fico muito triste que as pessoas nâo sabem ler dados. E a noticia vai falar \"Recorde de votos\" ai ja desmonta um argumento porque nao tem ninguem que sabe ler dados ai eles sabem enganar falando numero absoluto.\nSim menos pessoas votam, so que poucas pessoas no Brasil entendem matemática.\nHistórico de Abstenção em Eleições Presidenciais1998\n1º Turno: 21,49% (Não houve segundo turno para presidente neste ano)\n2002\n1º Turno: 17,74%\n2º Turno: 20,47%\n2006\n1º Turno: 16,75%\n2º Turno: 18,99%\n2010\n1º Turno: 18,12%\n2º Turno: 21,50%\n2014\n1º Turno: 19,39%\n2º Turno: 21,10%\n2018\n1º Turno: 20,32%\n2º Turno: 21,29%\n2022\n1º Turno: 20,95%\n2º Turno: 20,58% (ou 20,59%)"
+      },
+      {
+        "autor": "@andrechagasdedi",
+        "likes": 1,
+        "h_char": 4.92,
+        "chars": 927,
+        "emoji_puro": false,
+        "texto": "A fala mais importante do podcast foi dita em 2:32:25, pelo PETRY.\nEm tom de brincadeira, ele sintetizou o que e como é possível acontecer a REVOLUÇÃO Brasileira.\nDeve-se trabalhar a pauta UNIVERSAL...ela VAI agradar toda a população...empresários, comerciantes, trabalhadores, políticos, religiosos...TODO MUNDO vai poder brigar junto, por uma única bandeira...So  não se trabalha com o desenvolvimentismo no Brasil pq isso traz OBVIAMENTE, concorrência contra as grandes empresas burguesas e imperialistas...SO NAO SE TEM TRENS NO BRASIL PQ nao temos aqui, indústrias de veículos, pq nao temos aqui indústrias de pneus, etc, etc...vcs acham que a CONTINENTAL gostaria de deixar de vender milhões de pneus por ano para caminhões e carros, por causa dos trens?? Mas, se todo mundo tiver focado e planejado para a pauta de construir um projeto de malha ferroviária no país, sem arcabouço fiscal, ESSA REVOLUÇÃO SERÁ INEVITÁVEL 😊"
+      },
+      {
+        "autor": "@luciopanda1",
+        "likes": 0,
+        "h_char": 4.91,
+        "chars": 139,
+        "emoji_puro": false,
+        "texto": "NENHUM Convidado, Até Agora, Sapatearam, Gritaram ou \"C@g@r@o Sobre A Mesa Q Simbolizam Esses Podcast. Pq Nando Foi o  Único??? $$$$$...!!!"
+      },
+      {
+        "autor": "@HenriqueVergili",
+        "likes": 1,
+        "h_char": 4.86,
+        "chars": 437,
+        "emoji_puro": false,
+        "texto": "De verdade, não tem condições\n\nO cara confia na massa popular, a mesma massa QUE VOTA NO CANETA AZUL, no TIRIRICA. Não tem como, de verdade\n\nE sim, tu tem que desconfiar mais do cara que ta na política a 8 anos e declara um celta 2009 do que um cara que ta a 4 anos e saiu de 10 mil pra 10 milhões. É óbvio, o cara que tem 10 milhões tem MUITA mais chance de ter conseguido isso \"legalmente\" do que um cara que não declara PORRA NENHUMA."
+      }
+    ]
+  }
+}

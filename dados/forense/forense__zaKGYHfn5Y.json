@@ -1,0 +1,89 @@
+{
+  "total_messages": 49,
+  "video_id": "_zaKGYHfn5Y",
+  "telemetria": {
+    "total_com_timestamp": 49,
+    "total_sem_timestamp": 0,
+    "picos_anomalos": [],
+    "distribuicao_horaria": [],
+    "periodo": {
+      "inicio": "2026-09-23 14:27:00",
+      "fim": "2026-09-23 14:55:00",
+      "duracao_minutos": 28
+    }
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.95,
+      "media_shannon_palavra": 3.474,
+      "media_herdans_c": 0.983,
+      "sinteticos_estimados": 0,
+      "organicos_estimados": 46
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 49,
+    "textos_unicos": 49,
+    "pares_jaccard_confirmados": 0,
+    "grupos_near_dup": 0,
+    "scripts_coordenados_multi_autor": [],
+    "scripts_suspeitos": [],
+    "ruido_filtrado": [],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 44,
+    "autores_msg_unica": 41,
+    "top_spammers": [],
+    "perfis_suspeitos": [],
+    "contas_cadastradas_detectadas": [
+      {
+        "autor": "@matheusroberto2076",
+        "author_id": "UCH7Jf0F2wvN0Rljrhg9ARNA",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 23.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      }
+    ]
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 3.95,
+      "media_shannon_palavra": 3.474,
+      "media_herdans_c": 0.983,
+      "sinteticos_estimados": 0,
+      "organicos_estimados": 46
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [],
+    "total_ttps_detectados": 0
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [],
+    "inconsistencias": {
+      "H1": 0,
+      "H2": 0,
+      "H3": 0
+    },
+    "hipotese_vencedora": "H1: Reação Popular Orgânica e Espontânea",
+    "confianca_pct": null
+  }
+}

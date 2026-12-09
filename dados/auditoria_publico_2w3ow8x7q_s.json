@@ -1,0 +1,900 @@
+{
+  "video_id": "2w3ow8x7q_s",
+  "gerado_em": "2026-11-09 03:33:50 BRT",
+  "total_comentarios": 3666,
+  "autores_unicos": 462,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 3666,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@Keyous",
+        "comentarios": 360
+      },
+      {
+        "autor": "@zombie6130",
+        "comentarios": 206
+      },
+      {
+        "autor": "@aanalisboaa",
+        "comentarios": 142
+      },
+      {
+        "autor": "@YungLil-j3g",
+        "comentarios": 142
+      },
+      {
+        "autor": "@Marcio_Alves_s",
+        "comentarios": 133
+      },
+      {
+        "autor": "@RaulSPX",
+        "comentarios": 116
+      },
+      {
+        "autor": "@freedom_Mr",
+        "comentarios": 104
+      },
+      {
+        "autor": "@barbaraborges8097",
+        "comentarios": 103
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 2663,
+      "escarnio": 847,
+      "tecnico": 85,
+      "elogio": 51,
+      "indignacao": 20
+    },
+    "percentual": {
+      "neutro": 72.6,
+      "escarnio": 23.1,
+      "tecnico": 2.3,
+      "elogio": 1.4,
+      "indignacao": 0.5
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Lula",
+      "mencoes": 58,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 35,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 33,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 6,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Urna eletrônica",
+      "mencoes": 3,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "MBL",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Donald Trump",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "STF",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 0,
+    "comentarios_distintos": 0,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": []
+  },
+  "entropia": {
+    "h_char_media": 3.04,
+    "h_char_mediana": 3.42,
+    "abaixo_limiar_sintetico": 564,
+    "reacao_afetiva_sem_conteudo": 95
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "Ugw5LvFDTP6cfoySrol4AaABAg",
+        "text": "Chico vc so nao podew usar o cartao direto no site, mas vc pode usar em outro site ou passar na maquineta e depois deposita , tenho um amigo q faz isso.",
+        "author": "@rafaelbruno2980",
+        "author_id": "UCCKesvWaS4cTFY4pTU1_VOg",
+        "like_count": 0,
+        "timestamp": 1790482620,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "Ugwh1GcGjbuBmujHf-p4AaABAg",
+        "text": "Gente q noticia incrivel, os enfluencer que divulgava bet vai ter q ir no cat procurar serviço",
+        "author": "@RafaelReis24-hn2dv",
+        "author_id": "UCmOIzS2orsvHZsXJSqArXCQ",
+        "like_count": 0,
+        "timestamp": 1790482200,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "UgzAIw05Y_al0SxnuYR4AaABAg",
+        "text": "Sociedade do pão e circo. A tal das bets só vieram pra financiar o circo, então q se foda.\nInfluencer é uma raça que não cria nada, não agrega nada, pode reparar que esses fdp se multiplicaram exponencialmente dps das bets. E ficaram milionários rapidamente por causa dessas bets.",
+        "author": "@Big.F07",
+        "author_id": "UCQ1pDKs7ggbqmjWtkTgpMzQ",
+        "like_count": 0,
+        "timestamp": 1790474400,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "UgwBshWRlGjDiWLAVml4AaABAg",
+        "text": "Vão todos esse influenciadores trabalhar no Atacadão 🤣🤣🤣🤣🤣 ou vai pro caps álcool e drogas 🤣🤣🤣🤣🤣🤣🤣 se tratar. Pessoas que fica com raiva disso é maluco, viciado e egoísta só pensa em si e não no outro, os argumentos todos errados mds bando de malucos. Lula agora vai cair de eleitor mais vai ser a  melhor coisa que ele fez. Não gosto de nenhum candidato pq apenas a Deus eu confio meu voto é pra ngm (nulo) e sempre vai ser. Mais eu achei muito bom tou rindo muito entretenimento eles com raiva e tentando justificar.",
+        "author": "@eduarda-d1k",
+        "author_id": "UCbsgaLjou1owvmB8LkmbjDA",
+        "like_count": 0,
+        "timestamp": 1790470800,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "UgwBshWRlGjDiWLAVml4AaABAg.AbEpsQ2bUzcAbFFBVKHpdi",
+        "text": "Mano varios bolsonaristas no meu face q é viciado nessa merda disse q vai votar no Lula.\nEu acho q ele foi certeiro",
+        "author": "@RafaelReis24-hn2dv",
+        "author_id": "UCmOIzS2orsvHZsXJSqArXCQ",
+        "like_count": 0,
+        "timestamp": 1790482920,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "UgzULaNRu6LMQ_S14nZ4AaABAg",
+        "text": "Já agiliza os cortes aí Chico",
+        "author": "@antonygabriel3647",
+        "author_id": "UCVP3q4AlXPK8VAE_xXaNdQQ",
+        "like_count": 0,
+        "timestamp": 1790467200,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "UgxGxM4vZAiGu_5PNuF4AaABAg",
+        "text": "Parabéns Lula! Mas não voltr atrás depois! Bets viciado a pessoa no celular, é pior do que droga. A pessoa faz dívidas em dias jogando! Eu conheço dezenas de viciados nisso!",
+        "author": "@andrelourenco9480",
+        "author_id": "UCGq6EhuXfp3FRuQHK1EBhEA",
+        "like_count": 0,
+        "timestamp": 1790463600,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "UgyJPXI1uxZvi86-DxN4AaABAg",
+        "text": "PARABENS PRESIDENTE LULA, ACABOU ESSE OBA OBA COM A DESGRAÇA ALHEIA, FIM DESSES INFLUENCIADORES CORRUPTOS QUE COMPATILHAM ESSA VERGONHA, FORA DO BRASIL ESCORIA. GRACAS A DEUS. 👏👏👏👏👏SALVE O BRASIL👏...........",
+        "author": "@totydely-br5014",
+        "author_id": "UCBk4lKr2uJnlHg6pohfV53g",
+        "like_count": 0,
+        "timestamp": 1790463600,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "UgwtPZhWj2DNCTF2SUh4AaABAg",
+        "text": "Tiveram 8 anos pra encher o cu de dinheiro, mas nunca é o suficiente né. Os caras achando que vão mudar o rumo da eleição, vivem num mundo paralelo, se dão uma importância que nem de perto tem.",
+        "author": "@ferdinandnedel6363",
+        "author_id": "UCYV0bKL5oIihsOaEsNMJq7g",
+        "like_count": 0,
+        "timestamp": 1790463600,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "UgwtPZhWj2DNCTF2SUh4AaABAg.AbEdFfT6Q83AbFDhlXq5wQ",
+        "text": "Lula ja ganhou❤",
+        "author": "@RafaelReis24-hn2dv",
+        "author_id": "UCmOIzS2orsvHZsXJSqArXCQ",
+        "like_count": 0,
+        "timestamp": 1790481600,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "UgxvIlE3taGCgGIs7Nx4AaABAg",
+        "text": "SE ELE GANHAR A ELEIÇÃO VOLTA COM OS JOGOS 🎮 DE AZAR COMO ELE BEM DISSE É MEDIDA PROVISÓRIA 😢😢😢AFFFFF ÉPOCA ELEIÇÃO SO JESUS 😂😂😂😂",
+        "author": "@marialuzia-z6z",
+        "author_id": "UCUiq8DyoJuKJU5b97a_bffw",
+        "like_count": 0,
+        "timestamp": 1790463600,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "UgxvIlE3taGCgGIs7Nx4AaABAg.AbEbetzS3B-AbEuuOmEDbp",
+        "text": "Volta não!",
+        "author": "@ericacomsono",
+        "author_id": "UCZewm-g3hrk-zMgvcz5mTCg",
+        "like_count": 0,
+        "timestamp": 1790474400,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "UgxvIlE3taGCgGIs7Nx4AaABAg.AbEbetzS3B-AbEvpV1G9in",
+        "text": "​ @ericacomsono Sera ????",
+        "author": "@marialuzia-z6z",
+        "author_id": "UCUiq8DyoJuKJU5b97a_bffw",
+        "like_count": 0,
+        "timestamp": 1790474400,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "UgxDobw1SzibEm_pFbZ4AaABAg",
+        "text": "Nao era 10hrs de live? 😂😂😂😂😂😂😂😂😂😂😂",
+        "author": "@Dante01212",
+        "author_id": "UCd4AsBbx1PVKMEX_Jim3v0w",
+        "like_count": 0,
+        "timestamp": 1790463600,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "UgxDobw1SzibEm_pFbZ4AaABAg.AbEbUlWwXyLAbEbnKegDq0",
+        "text": "a câmera descarregou",
+        "author": "@LivesdoFrancisco",
+        "author_id": "UCOOPse35OXHB_TCGMlcAO9g",
+        "like_count": 0,
+        "timestamp": 1790463600,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "UgxDobw1SzibEm_pFbZ4AaABAg.AbEbUlWwXyLAbEgK68-blm",
+        "text": "​ @LivesdoFrancisco Desculpa de político 😂😂😂😂 Brincadeira sadia tá ok! Deixei o like!",
+        "author": "@andrelourenco9480",
+        "author_id": "UCGq6EhuXfp3FRuQHK1EBhEA",
+        "like_count": 0,
+        "timestamp": 1790463600,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "ChwKGkNQdTdwTjdvakpjREZaZm01d01kak5vcXZ3",
+        "text": "PIX = MENSAGEM NA TELA: https://livepix.gg/franciscosales0",
+        "author": "@LivesdoFrancisco",
+        "author_id": "UCOOPse35OXHB_TCGMlcAO9g",
+        "like_count": 0,
+        "timestamp": "00:00:00",
+        "published_at": "-3:19",
+        "video_offset_sec": 0.0,
+        "is_superchat": false,
+        "amount": "",
+        "source": "live_chat_replay"
+      },
+      {
+        "id": "ChwKGkNNUHIxc3ZwakpjREZZa19yUVlkWFVFTzRn",
+        "text": "DO NADA AAB",
+        "author": "@s1ndeco",
+        "author_id": "UCE8qs-xd8ae5w7ODOVDuBkQ",
+        "like_count": 0,
+        "timestamp": "00:00:35",
+        "published_at": "0:35",
+        "video_offset_sec": 35.211,
+        "is_superchat": false,
+        "amount": "",
+        "source": "live_chat_replay"
+      },
+      {
+        "id": "ChwKGkNQN0Q1ODNwakpjREZVbjM1d01kRnVJQ09B",
+        "text": "faaaaala chicooo",
+        "author": "@CarlJohnson_3",
+        "author_id": "UCsYLbeCR19obLsW5Z8ML6_Q",
+        "like_count": 0,
+        "timestamp": "00:00:39",
+        "published_at": "0:39",
+        "video_offset_sec": 39.683,
+        "is_superchat": false,
+        "amount": "",
+        "source": "live_chat_replay"
+      },
+      {
+        "id": "ChwKGkNMR19fODNwakpjREZhSGg1d01kV2hzUGNB",
+        "text": "oi francisco",
+        "author": "@emmamiliaa",
+        "author_id": "UC8_Tg6P44B5Pxmu_EgDCwLg",
+        "like_count": 0,
+        "timestamp": "00:00:40",
+        "published_at": "0:40",
+        "video_offset_sec": 40.079,
+        "is_superchat": false,
+        "amount": "",
+        "source": "live_chat_replay"
+      },
+      {
+        "id": "ChwKGkNMeTkwTTdwakpjREZTVEd3Z1FkX3VvZVFB",
+        "text": "caiu da cama",
+        "author": "@ojoaozinhoplayfc",
+        "author_id": "UCkstqREWNC2OITG4tM92Zag",
+        "like_count": 0,
+        "timestamp": "00:00:41",
+        "published_at": "0:41",
+        "video_offset_sec": 41.373,
+        "is_superchat": false,
+        "amount": "",
+        "source": "live_chat_replay"
+      },
+      {
+        "id": "ChwKGkNPNmk3TV9wakpjREZVVVRkZ1lkVFlvMURR",
+        "text": "do nada",
+        "author": "@CarlJohnson_3",
+        "author_id": "UCsYLbeCR19obLsW5Z8ML6_Q",
+        "like_count": 0,
+        "timestamp": "00:00:43",
+        "published_at": "0:43",
+        "video_offset_sec": 43.941,
+        "is_superchat": false,
+        "amount": "",
+        "source": "live_chat_replay"
+      },
+      {
+        "id": "ChwKGkNNV2hndERwakpjREZaREN3Z1FkdW1Rd3hB",
+        "text": "boa tarde",
+        "author": "@Davyseila",
+        "author_id": "UC-iplFZ8wHIfLH9hSAN9R7w",
+        "like_count": 0,
+        "timestamp": "00:00:44",
+        "published_at": "0:44",
+        "video_offset_sec": 44.281,
+        "is_superchat": false,
+        "amount": "",
+        "source": "live_chat_replay"
+      },
+      {
+        "id": "ChwKGkNPS0xsTkRwakpjREZhQWlkZ1lkTm1nUFV3",
+        "text": "JÁ ALMOÇOU?",
+        "author": "@s1ndeco",
+        "author_id": "UCE8qs-xd8ae5w7ODOVDuBkQ",
+        "like_count": 0,
+        "timestamp": "00:00:44",
+        "published_at": "0:44",
+        "video_offset_sec": 44.612,
+        "is_superchat": false,
+        "amount": "",
+        "source": "live_chat_replay"
+      },
+      {
+        "id": "ChwKGkNQVzF1OUxwakpjREZYZ2hkZ1lkSzZnZDBn",
+        "text": "boa tarde, Chicola",
+        "author": "@7blackfyre",
+        "author_id": "UCeF4NmSDwDRVE7MWmuG7H_A",
+        "like_count": 0,
+        "timestamp": "00:00:49",
+        "published_at": "0:49",
+        "video_offset_sec": 49.456,
+        "is_superchat": false,
+        "amount": "",
+        "source": "live_chat_replay"
+      }
+    ],
+    "com_timestamp": [],
+    "sem_likes": [
+      {
+        "id": "Ugw5LvFDTP6cfoySrol4AaABAg",
+        "text": "Chico vc so nao podew usar o cartao direto no site, mas vc pode usar em outro site ou passar na maquineta e depois deposita , tenho um amigo q faz isso.",
+        "author": "@rafaelbruno2980",
+        "author_id": "UCCKesvWaS4cTFY4pTU1_VOg",
+        "like_count": 0,
+        "timestamp": 1790482620,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "Ugwh1GcGjbuBmujHf-p4AaABAg",
+        "text": "Gente q noticia incrivel, os enfluencer que divulgava bet vai ter q ir no cat procurar serviço",
+        "author": "@RafaelReis24-hn2dv",
+        "author_id": "UCmOIzS2orsvHZsXJSqArXCQ",
+        "like_count": 0,
+        "timestamp": 1790482200,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "UgzAIw05Y_al0SxnuYR4AaABAg",
+        "text": "Sociedade do pão e circo. A tal das bets só vieram pra financiar o circo, então q se foda.\nInfluencer é uma raça que não cria nada, não agrega nada, pode reparar que esses fdp se multiplicaram exponencialmente dps das bets. E ficaram milionários rapidamente por causa dessas bets.",
+        "author": "@Big.F07",
+        "author_id": "UCQ1pDKs7ggbqmjWtkTgpMzQ",
+        "like_count": 0,
+        "timestamp": 1790474400,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "UgwBshWRlGjDiWLAVml4AaABAg",
+        "text": "Vão todos esse influenciadores trabalhar no Atacadão 🤣🤣🤣🤣🤣 ou vai pro caps álcool e drogas 🤣🤣🤣🤣🤣🤣🤣 se tratar. Pessoas que fica com raiva disso é maluco, viciado e egoísta só pensa em si e não no outro, os argumentos todos errados mds bando de malucos. Lula agora vai cair de eleitor mais vai ser a  melhor coisa que ele fez. Não gosto de nenhum candidato pq apenas a Deus eu confio meu voto é pra ngm (nulo) e sempre vai ser. Mais eu achei muito bom tou rindo muito entretenimento eles com raiva e tentando justificar.",
+        "author": "@eduarda-d1k",
+        "author_id": "UCbsgaLjou1owvmB8LkmbjDA",
+        "like_count": 0,
+        "timestamp": 1790470800,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "UgwBshWRlGjDiWLAVml4AaABAg.AbEpsQ2bUzcAbFFBVKHpdi",
+        "text": "Mano varios bolsonaristas no meu face q é viciado nessa merda disse q vai votar no Lula.\nEu acho q ele foi certeiro",
+        "author": "@RafaelReis24-hn2dv",
+        "author_id": "UCmOIzS2orsvHZsXJSqArXCQ",
+        "like_count": 0,
+        "timestamp": 1790482920,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "UgzULaNRu6LMQ_S14nZ4AaABAg",
+        "text": "Já agiliza os cortes aí Chico",
+        "author": "@antonygabriel3647",
+        "author_id": "UCVP3q4AlXPK8VAE_xXaNdQQ",
+        "like_count": 0,
+        "timestamp": 1790467200,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "UgxGxM4vZAiGu_5PNuF4AaABAg",
+        "text": "Parabéns Lula! Mas não voltr atrás depois! Bets viciado a pessoa no celular, é pior do que droga. A pessoa faz dívidas em dias jogando! Eu conheço dezenas de viciados nisso!",
+        "author": "@andrelourenco9480",
+        "author_id": "UCGq6EhuXfp3FRuQHK1EBhEA",
+        "like_count": 0,
+        "timestamp": 1790463600,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "UgyJPXI1uxZvi86-DxN4AaABAg",
+        "text": "PARABENS PRESIDENTE LULA, ACABOU ESSE OBA OBA COM A DESGRAÇA ALHEIA, FIM DESSES INFLUENCIADORES CORRUPTOS QUE COMPATILHAM ESSA VERGONHA, FORA DO BRASIL ESCORIA. GRACAS A DEUS. 👏👏👏👏👏SALVE O BRASIL👏...........",
+        "author": "@totydely-br5014",
+        "author_id": "UCBk4lKr2uJnlHg6pohfV53g",
+        "like_count": 0,
+        "timestamp": 1790463600,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "UgwtPZhWj2DNCTF2SUh4AaABAg",
+        "text": "Tiveram 8 anos pra encher o cu de dinheiro, mas nunca é o suficiente né. Os caras achando que vão mudar o rumo da eleição, vivem num mundo paralelo, se dão uma importância que nem de perto tem.",
+        "author": "@ferdinandnedel6363",
+        "author_id": "UCYV0bKL5oIihsOaEsNMJq7g",
+        "like_count": 0,
+        "timestamp": 1790463600,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "UgwtPZhWj2DNCTF2SUh4AaABAg.AbEdFfT6Q83AbFDhlXq5wQ",
+        "text": "Lula ja ganhou❤",
+        "author": "@RafaelReis24-hn2dv",
+        "author_id": "UCmOIzS2orsvHZsXJSqArXCQ",
+        "like_count": 0,
+        "timestamp": 1790481600,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "UgxvIlE3taGCgGIs7Nx4AaABAg",
+        "text": "SE ELE GANHAR A ELEIÇÃO VOLTA COM OS JOGOS 🎮 DE AZAR COMO ELE BEM DISSE É MEDIDA PROVISÓRIA 😢😢😢AFFFFF ÉPOCA ELEIÇÃO SO JESUS 😂😂😂😂",
+        "author": "@marialuzia-z6z",
+        "author_id": "UCUiq8DyoJuKJU5b97a_bffw",
+        "like_count": 0,
+        "timestamp": 1790463600,
+        "published_at": "",
+        "source": "permanent_comment"
+      },
+      {
+        "id": "UgxvIlE3taGCgGIs7Nx4AaABAg.AbEbetzS3B-AbEuuOmEDbp",
+        "text": "Volta não!",
+        "author": "@ericacomsono",
+        "author_id": "UCZewm-g3hrk-zMgvcz5mTCg",
+        "like_count": 0,
+        "timestamp": 1790474400,
+        "published_at": "",
+        "source": "permanent_comment"
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "ChwKGkNMRC1wcnlDalpjREZXYkh3Z1FkNnZnTUVR",
+        "text": "PRESCISAAAAAAAAAA",
+        "author": "@aanalisboaa",
+        "author_id": "UC-poD9zGMhbP4q44Kq4QYhA",
+        "like_count": 0,
+        "timestamp": "01:51:22",
+        "published_at": "1:51:22",
+        "video_offset_sec": 6682.583,
+        "is_superchat": false,
+        "amount": "",
+        "source": "live_chat_replay"
+      },
+      {
+        "id": "ChwKGkNQTHA4cnlDalpjREZlTHM1d01kWmRrdnNR",
+        "text": "boa valeu mano",
+        "author": "@matheusbitencurt4905",
+        "author_id": "UCGU16kaNS-E1YSsbAltIqBg",
+        "like_count": 0,
+        "timestamp": "01:51:24",
+        "published_at": "1:51:24",
+        "video_offset_sec": 6684.408,
+        "is_superchat": false,
+        "amount": "",
+        "source": "live_chat_replay"
+      },
+      {
+        "id": "ChwKGkNKRG45YnlDalpjREZhWEw1d01kU3ZvdC1B",
+        "text": "são covardes eles fecham os comentarios",
+        "author": "@S4L4D4",
+        "author_id": "UCetX6lLFBVI8Yfr9WORTAzA",
+        "like_count": 0,
+        "timestamp": "01:51:24",
+        "published_at": "1:51:24",
+        "video_offset_sec": 6684.463,
+        "is_superchat": false,
+        "amount": "",
+        "source": "live_chat_replay"
+      },
+      {
+        "id": "ChwKGkNKdlduTUNDalpjREZVN3M1d01kU2s4emRB",
+        "text": "foi pago isso ae",
+        "author": "@RafaelnsSantos",
+        "author_id": "UCWEEv5GMHK7eIDp_sVldsCg",
+        "like_count": 0,
+        "timestamp": "01:51:31",
+        "published_at": "1:51:31",
+        "video_offset_sec": 6691.517,
+        "is_superchat": false,
+        "amount": "",
+        "source": "live_chat_replay"
+      },
+      {
+        "id": "ChwKGkNQalVwTUdDalpjREZXam41d01kaXJzczl3",
+        "text": "nao e possivel",
+        "author": "@RafaelnsSantos",
+        "author_id": "UCWEEv5GMHK7eIDp_sVldsCg",
+        "like_count": 0,
+        "timestamp": "01:51:33",
+        "published_at": "1:51:33",
+        "video_offset_sec": 6693.778,
+        "is_superchat": false,
+        "amount": "",
+        "source": "live_chat_replay"
+      },
+      {
+        "id": "ChwKGkNPdk5oOEtDalpjREZXam41d01kaXJzczl3",
+        "text": "esse cara é um genio em outro universo",
+        "author": "@shadowwing7723",
+        "author_id": "UCPIppWnjWATSM_vAqKW_zGw",
+        "like_count": 0,
+        "timestamp": "01:51:35",
+        "published_at": "1:51:35",
+        "video_offset_sec": 6695.384,
+        "is_superchat": false,
+        "amount": "",
+        "source": "live_chat_replay"
+      },
+      {
+        "id": "ChwKGkNOam5tc0tDalpjREZmYno1d01kOFZFVTBn",
+        "text": "A revolta kkkkkkk",
+        "author": "@nadianereiss",
+        "author_id": "UCc_dHivZ3aqMdQforifuFCA",
+        "like_count": 0,
+        "timestamp": "01:51:35",
+        "published_at": "1:51:35",
+        "video_offset_sec": 6695.701,
+        "is_superchat": false,
+        "amount": "",
+        "source": "live_chat_replay"
+      },
+      {
+        "id": "ChwKGkNNYXJ4TVNDalpjREZlalk1d01kYjRzZUZ3",
+        "text": "eita como é inteligente",
+        "author": "@vahloveslu",
+        "author_id": "UCc0CGrN8tMHPg-G7V1xZi2g",
+        "like_count": 0,
+        "timestamp": "01:51:40",
+        "published_at": "1:51:40",
+        "video_offset_sec": 6700.599,
+        "is_superchat": false,
+        "amount": "",
+        "source": "live_chat_replay"
+      },
+      {
+        "id": "ChwKGkNLbXF5TVNDalpjREZmUU5kZ1lkVnprVFlB",
+        "text": "ta aí pra defender teu dinheiro e só kkkkkkkkk",
+        "author": "@Keyous",
+        "author_id": "UCrtfUXsZFX2yrhFMP73UYXQ",
+        "like_count": 0,
+        "timestamp": "01:51:40",
+        "published_at": "1:51:40",
+        "video_offset_sec": 6700.701,
+        "is_superchat": false,
+        "amount": "",
+        "source": "live_chat_replay"
+      },
+      {
+        "id": "ChwKGkNNZXkxTWVDalpjREZjOHpkZ1lkSUM4b3Z3",
+        "text": "MEXEU NO BOLSO DO HOMEEEE",
+        "author": "@aanalisboaa",
+        "author_id": "UC-poD9zGMhbP4q44Kq4QYhA",
+        "like_count": 0,
+        "timestamp": "01:51:47",
+        "published_at": "1:51:47",
+        "video_offset_sec": 6707.149,
+        "is_superchat": false,
+        "amount": "",
+        "source": "live_chat_replay"
+      },
+      {
+        "id": "ChwKGkNLcWIxc2VDalpjREZiSVFkZ1lkcG8wU09B",
+        "text": "oi Francisco, vc tem um jeitinho de homossexual. Você já fez uma pepeta em algum amigo???",
+        "author": "@PablitoXPyt",
+        "author_id": "UCipxe0RAbr_1zSqOMpVx1Bw",
+        "like_count": 0,
+        "timestamp": "01:51:47",
+        "published_at": "1:51:47",
+        "video_offset_sec": 6707.179,
+        "is_superchat": false,
+        "amount": "",
+        "source": "live_chat_replay"
+      },
+      {
+        "id": "ChwKGkNPakszTWVDalpjREZlTHM1d01kWmRrdnNR",
+        "text": "receba",
+        "author": "@vahloveslu",
+        "author_id": "UCc0CGrN8tMHPg-G7V1xZi2g",
+        "like_count": 0,
+        "timestamp": "01:51:47",
+        "published_at": "1:51:47",
+        "video_offset_sec": 6707.246,
+        "is_superchat": false,
+        "amount": "",
+        "source": "live_chat_replay"
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "ChwKGkNPakswb3IyakpjREZhdkh3Z1FkNk9vN1FR",
+        "text": "Ele aprovou já premeditando cortar agora.",
+        "author": "@NickHeller",
+        "author_id": "UCESucyFl6AAaDZx2znXkuMw",
+        "like_count": 0,
+        "timestamp": "00:55:58",
+        "published_at": "55:58",
+        "video_offset_sec": 3358.087,
+        "is_superchat": false,
+        "amount": "",
+        "source": "live_chat_replay"
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@EuBruno_BX",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 5,
+        "emoji_puro": false,
+        "texto": "kkkkk"
+      },
+      {
+        "autor": "@canteleee",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 4,
+        "emoji_puro": false,
+        "texto": "kkkk"
+      },
+      {
+        "autor": "@zombie6130",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 19,
+        "emoji_puro": false,
+        "texto": "KKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@ryannadab",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 13,
+        "emoji_puro": false,
+        "texto": "KKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@freedom_Mr",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 13,
+        "emoji_puro": false,
+        "texto": "KKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@Aline-oi9xb",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 46,
+        "emoji_puro": false,
+        "texto": "KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@Keyous",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 19,
+        "emoji_puro": false,
+        "texto": "kkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@hassanataya4129",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 13,
+        "emoji_puro": false,
+        "texto": "KKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@ryannadab",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 96,
+        "emoji_puro": false,
+        "texto": "KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@PlatinumZeroSete",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 5,
+        "emoji_puro": false,
+        "texto": "kkkkk"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@AdilsonLeite1979",
+        "likes": 0,
+        "h_char": 4.86,
+        "chars": 110,
+        "emoji_puro": false,
+        "texto": "Só de ver o DAVI BRITO e o JON VLOGS tristes já valeu a proibição das BETs! Dois dos maiores FALCATRUAS do BR!"
+      },
+      {
+        "autor": "@LivesdoFrancisco",
+        "likes": 0,
+        "h_char": 4.84,
+        "chars": 58,
+        "emoji_puro": false,
+        "texto": "PIX = MENSAGEM NA TELA: https://livepix.gg/franciscosales0"
+      },
+      {
+        "autor": "@saitymoon",
+        "likes": 0,
+        "h_char": 4.73,
+        "chars": 69,
+        "emoji_puro": false,
+        "texto": "ficam expostos PORQUE QUEREM, você investe em algo ILEGAL porque quer"
+      },
+      {
+        "autor": "@barbaraborges8097",
+        "likes": 0,
+        "h_char": 4.71,
+        "chars": 102,
+        "emoji_puro": false,
+        "texto": "507 likes e 939 pessoas na live DEEM O LIKE AI PESSOAL, BORA CONTRIBUIR COM O CHICOLAS AI N CUSTA NADA"
+      },
+      {
+        "autor": "@freedom_Mr",
+        "likes": 0,
+        "h_char": 4.71,
+        "chars": 54,
+        "emoji_puro": false,
+        "texto": "@AlgumaCoisa-n6j2j BK, não? E o valor da publi foi 10k"
+      },
+      {
+        "autor": "@zombie6130",
+        "likes": 0,
+        "h_char": 4.64,
+        "chars": 117,
+        "emoji_puro": false,
+        "texto": "@PlatinumZeroSete BAO DEMAIS NEH, TENHO UM CLIENTE QUE DIRETO DIVULGA A TAL DA BETANO, RAPAZ PENSA NUM CARA PUTO KKKK"
+      },
+      {
+        "autor": "@riiquin770",
+        "likes": 0,
+        "h_char": 4.63,
+        "chars": 51,
+        "emoji_puro": false,
+        "texto": "é 35milhoes pra licensa e 12% do FATURAMENTO mensal"
+      },
+      {
+        "autor": "@johnfixa",
+        "likes": 0,
+        "h_char": 4.61,
+        "chars": 81,
+        "emoji_puro": false,
+        "texto": "Eu aposto em bet, só tive lucro no geral. Mas não penso só em mim, LULA TA CERTO."
+      },
+      {
+        "autor": "@RaulSPX",
+        "likes": 0,
+        "h_char": 4.6,
+        "chars": 76,
+        "emoji_puro": false,
+        "texto": "Enfim, vou indo lá. Tenho q terminar um texto aqui. Abraço Chicolas, @Keyous"
+      },
+      {
+        "autor": "@AdilsonLeite1979",
+        "likes": 0,
+        "h_char": 4.57,
+        "chars": 152,
+        "emoji_puro": false,
+        "texto": "É lindo de ver o DR. DAVI BRITO, que não tem cognição pra entender nem de produção de ovo, querendo comentar sobre Medida de Governo! Aaaaaaaah, VTNC!!!"
+      }
+    ]
+  }
+}

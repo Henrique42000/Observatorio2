@@ -1,0 +1,152 @@
+{
+  "total_comentarios": 153,
+  "chat_count": 111,
+  "video_count": 42,
+  "metricas_entropia": {
+    "chat": {
+      "h_char": 4.593,
+      "h_word": 5.271,
+      "herdan_c": 0.702
+    },
+    "video": {
+      "h_char": 4.38,
+      "h_word": 8.324,
+      "herdan_c": 0.875
+    },
+    "delta_h_char": -0.213
+  },
+  "temporal_livechat": {
+    "total_mensagens_fluxo": 111,
+    "intervalo_medio_segundos": 42.3,
+    "intervalo_min_segundos": 16.0,
+    "intervalo_max_segundos": 777.0,
+    "desvio_padrao_imi": 74.6,
+    "taxa_rajada_menor_20s": 28.2
+  },
+  "evasao_lexical": {
+    "total_matches": 16,
+    "exemplos": [
+      [
+        "lix0",
+        "comments_GMmzc7TklTE.json",
+        "​ @angelicaaparecidaduartealves  pois é. Eu sou TEA e não tenho palavras para de"
+      ],
+      [
+        "p4rtid0",
+        "comments_leU5higAQbc.json",
+        "Assistiu o vídeo? É muito mais que isso. Já haviam indícios e denúncias sobre en"
+      ],
+      [
+        "ne0n4zis",
+        "comments_leU5higAQbc.json",
+        "Assistiu o vídeo? É muito mais que isso. Já haviam indícios e denúncias sobre en"
+      ],
+      [
+        "ne0n4z1s",
+        "comments_leU5higAQbc.json",
+        "Assistiu o vídeo? É muito mais que isso. Já haviam indícios e denúncias sobre en"
+      ],
+      [
+        "n4z1sm0",
+        "comments_leU5higAQbc.json",
+        "Assistiu o vídeo? É muito mais que isso. Já haviam indícios e denúncias sobre en"
+      ],
+      [
+        "f 0 d a",
+        "comments_leU5higAQbc.json",
+        "​ @artursouzika  f 0 d a . Temos que seguir compartilhando esse vídeo com todo m"
+      ],
+      [
+        "pikka",
+        "comments_leU5higAQbc.json",
+        "Você viu o pikka s0nsa te ame4ç4ndo no Twitter, né? Ele é um mero gad0 do Mbl, o"
+      ],
+      [
+        "s0nsa",
+        "comments_leU5higAQbc.json",
+        "Você viu o pikka s0nsa te ame4ç4ndo no Twitter, né? Ele é um mero gad0 do Mbl, o"
+      ]
+    ]
+  },
+  "grounding_contextual": {
+    "comentarios_com_minutagem": 5,
+    "exemplos_minutagem": [
+      [
+        [
+          "11:51"
+        ],
+        "comments_fCayZzsMCTo.info.json",
+        "11:51 eu apoio a live anti-Mbl 😅 mbl é tão fe,zes que está prestes a unir o Bras"
+      ],
+      [
+        [
+          "21:17"
+        ],
+        "comments_fCayZzsMCTo.info.json",
+        "​ @AdrianoK-jb3iv  pois é. Qualquer coisa é melhor que isso 21:17"
+      ],
+      [
+        [
+          "21:17"
+        ],
+        "comments_fCayZzsMCTo.info.json",
+        "A esquerda é divina em comparação com o MBL \n21:17 entre isso aqui e o PT e PSOL"
+      ],
+      [
+        [
+          "0:51"
+        ],
+        "comments_SLnkstps8gI.json",
+        "0:51 11 da tarde, troféis, metereológico e vivisectudes. 200 chib4tadas agora, s"
+      ],
+      [
+        [
+          "0:15"
+        ],
+        "comments_SLnkstps8gI.json",
+        "0:15 Nando Moura foi num evento de OTAKUS??? Será que ele encontrou o Bucholini "
+      ]
+    ]
+  },
+  "top_co_ocorrencias": [
+    [
+      "@JoãoVictorFerreira-v1i",
+      [
+        "leU5higAQbc",
+        "LIQAdN4d8cA",
+        "xeCOf3kehA8"
+      ]
+    ],
+    [
+      "@ricardopereira8917",
+      [
+        "LIQAdN4d8cA",
+        "SLnkstps8gI",
+        "xeCOf3kehA8"
+      ]
+    ],
+    [
+      "@caiohenriquesp",
+      [
+        "KG5ShYYrEus",
+        "SLnkstps8gI",
+        "xeCOf3kehA8"
+      ]
+    ],
+    [
+      "@ppnt-o1q",
+      [
+        "KG5ShYYrEus",
+        "LIQAdN4d8cA",
+        "wuLXlTFGJVo"
+      ]
+    ],
+    [
+      "@perrykkjj",
+      [
+        "1qqsh4tamss",
+        "xeCOf3kehA8"
+      ]
+    ]
+  ]
+}

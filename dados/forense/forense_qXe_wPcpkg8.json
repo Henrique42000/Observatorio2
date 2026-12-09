@@ -1,0 +1,1487 @@
+{
+  "total_messages": 2111,
+  "video_id": "qXe_wPcpkg8",
+  "telemetria": {
+    "total_com_timestamp": 2111,
+    "total_sem_timestamp": 0,
+    "picos_anomalos": [
+      {
+        "minuto": "21:00",
+        "mensagens": 1681,
+        "zscore": 4.89
+      }
+    ],
+    "distribuicao_horaria": [],
+    "periodo": {
+      "inicio": "2026-09-28 19:00:00",
+      "fim": "2026-09-29 18:01:00",
+      "duracao_minutos": 1381
+    }
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.887,
+      "media_shannon_palavra": 3.253,
+      "media_herdans_c": 0.972,
+      "sinteticos_estimados": 22,
+      "organicos_estimados": 1884
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 2045,
+    "textos_unicos": 2029,
+    "pares_jaccard_confirmados": 75,
+    "grupos_near_dup": 27,
+    "scripts_coordenados_multi_autor": [
+      {
+        "texto_amostra": "As felinas estão DESESPERADAS 😊",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      }
+    ],
+    "scripts_suspeitos": [
+      {
+        "texto_amostra": "Bebê gambá!! ❤",
+        "ocorrencias": 9,
+        "autores_distintos": 9,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 6
+      },
+      {
+        "texto_amostra": "BASED! BASED! BASED!",
+        "ocorrencias": 7,
+        "autores_distintos": 7,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 5
+      },
+      {
+        "texto_amostra": "Quem poderia imaginar.....?",
+        "ocorrencias": 6,
+        "autores_distintos": 6,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 6
+      },
+      {
+        "texto_amostra": "o bebê gambá kkkkkkkkkkk",
+        "ocorrencias": 5,
+        "autores_distintos": 5,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 5
+      },
+      {
+        "texto_amostra": "Imagine uma padaria...",
+        "ocorrencias": 4,
+        "autores_distintos": 4,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Tem que ver com os caras lá.",
+        "ocorrencias": 4,
+        "autores_distintos": 4,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "Imagine um bebê gambá",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "\"FIZ MERDA, FIZ MERDA\"",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "Quem é o Emanuel?",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Imagina uma padaria!!",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "O BEBÊ GAMBÁAA",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "BEBE GAMBÁ!",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Parabéns Nando",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 1
+      },
+      {
+        "texto_amostra": "Pequenos erros privados ??",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Te explico, te explico",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      }
+    ],
+    "ruido_filtrado": [
+      {
+        "texto_amostra": "Kkkkkkkkkkkkkkk",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "RUIDO_RISADA",
+        "variacoes_distintas": 3
+      }
+    ],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 1762,
+    "autores_msg_unica": 1543,
+    "top_spammers": [
+      {
+        "autor": "@anap-oli-s",
+        "total_msgs": 10,
+        "entropia_char_media": 3.76,
+        "entropia_palavra_media": 3.465,
+        "ttr_global": 0.625,
+        "single_topic_ratio": 0.2,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@Tesoura1",
+        "total_msgs": 10,
+        "entropia_char_media": 3.854,
+        "entropia_palavra_media": 2.626,
+        "ttr_global": 0.754,
+        "single_topic_ratio": 0.2,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@cesao.v.f",
+        "total_msgs": 10,
+        "entropia_char_media": 3.699,
+        "entropia_palavra_media": 2.886,
+        "ttr_global": 0.719,
+        "single_topic_ratio": 0.3,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@ViniciusdeAraujoFilho",
+        "total_msgs": 9,
+        "entropia_char_media": 4.006,
+        "entropia_palavra_media": 2.662,
+        "ttr_global": 0.345,
+        "single_topic_ratio": 0.111,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@NandoMouraOficial",
+        "total_msgs": 8,
+        "entropia_char_media": 3.875,
+        "entropia_palavra_media": 2.919,
+        "ttr_global": 0.767,
+        "single_topic_ratio": 0.375,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@verdadeiroWolfRAC",
+        "total_msgs": 8,
+        "entropia_char_media": 4.03,
+        "entropia_palavra_media": 3.753,
+        "ttr_global": 0.698,
+        "single_topic_ratio": 0.25,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@lucascostadacruz3215",
+        "total_msgs": 6,
+        "entropia_char_media": 3.124,
+        "entropia_palavra_media": 2.292,
+        "ttr_global": 0.837,
+        "single_topic_ratio": 0.667,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@SpeedRacerBR01",
+        "total_msgs": 6,
+        "entropia_char_media": 4.069,
+        "entropia_palavra_media": 3.721,
+        "ttr_global": 0.758,
+        "single_topic_ratio": 0.167,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@Alex-d1f5e",
+        "total_msgs": 5,
+        "entropia_char_media": 4.359,
+        "entropia_palavra_media": 4.784,
+        "ttr_global": 0.604,
+        "single_topic_ratio": 0.0,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@cecillyana5508",
+        "total_msgs": 5,
+        "entropia_char_media": 3.346,
+        "entropia_palavra_media": 1.995,
+        "ttr_global": 0.909,
+        "single_topic_ratio": 0.6,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@crítico.detudo",
+        "total_msgs": 5,
+        "entropia_char_media": 3.893,
+        "entropia_palavra_media": 3.492,
+        "ttr_global": 0.734,
+        "single_topic_ratio": 0.4,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@Meoow05",
+        "total_msgs": 5,
+        "entropia_char_media": 3.985,
+        "entropia_palavra_media": 1.912,
+        "ttr_global": 0.8,
+        "single_topic_ratio": 0.8,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@LukacsHendrck",
+        "total_msgs": 5,
+        "entropia_char_media": 4.01,
+        "entropia_palavra_media": 3.392,
+        "ttr_global": 0.921,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      }
+    ],
+    "perfis_suspeitos": [
+      {
+        "autor": "@anap-oli-s",
+        "total_msgs": 10,
+        "entropia_char_media": 3.76,
+        "entropia_palavra_media": 3.465,
+        "ttr_global": 0.625,
+        "single_topic_ratio": 0.2,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@NandoMouraOficial",
+        "total_msgs": 8,
+        "entropia_char_media": 3.875,
+        "entropia_palavra_media": 2.919,
+        "ttr_global": 0.767,
+        "single_topic_ratio": 0.375,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@Alex-d1f5e",
+        "total_msgs": 5,
+        "entropia_char_media": 4.359,
+        "entropia_palavra_media": 4.784,
+        "ttr_global": 0.604,
+        "single_topic_ratio": 0.0,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@cecillyana5508",
+        "total_msgs": 5,
+        "entropia_char_media": 3.346,
+        "entropia_palavra_media": 1.995,
+        "ttr_global": 0.909,
+        "single_topic_ratio": 0.6,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@Meoow05",
+        "total_msgs": 5,
+        "entropia_char_media": 3.985,
+        "entropia_palavra_media": 1.912,
+        "ttr_global": 0.8,
+        "single_topic_ratio": 0.8,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@carolpd20",
+        "total_msgs": 4,
+        "entropia_char_media": 3.656,
+        "entropia_palavra_media": 2.948,
+        "ttr_global": 0.867,
+        "single_topic_ratio": 0.25,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@DanielDuarte-m4n",
+        "total_msgs": 4,
+        "entropia_char_media": 3.651,
+        "entropia_palavra_media": 2.726,
+        "ttr_global": 0.912,
+        "single_topic_ratio": 0.25,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@artursouzika",
+        "total_msgs": 3,
+        "entropia_char_media": 3.631,
+        "entropia_palavra_media": 2.572,
+        "ttr_global": 0.958,
+        "single_topic_ratio": 0.333,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@Freidenker2",
+        "total_msgs": 3,
+        "entropia_char_media": 2.215,
+        "entropia_palavra_media": 0.528,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 1.0,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@ALinnaOff",
+        "total_msgs": 3,
+        "entropia_char_media": 1.695,
+        "entropia_palavra_media": 0.774,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 0.667,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@JoãoVictorFerreira-v1i",
+        "total_msgs": 3,
+        "entropia_char_media": 4.383,
+        "entropia_palavra_media": 3.237,
+        "ttr_global": 0.906,
+        "single_topic_ratio": 0.0,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@AnaLopez-rv2ey",
+        "total_msgs": 3,
+        "entropia_char_media": 1.624,
+        "entropia_palavra_media": 0.333,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 1.0,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@aninhaXibiu-h9o",
+        "total_msgs": 3,
+        "entropia_char_media": 4.067,
+        "entropia_palavra_media": 3.104,
+        "ttr_global": 0.938,
+        "single_topic_ratio": 0.333,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@iakadion",
+        "total_msgs": 2,
+        "entropia_char_media": 1.644,
+        "entropia_palavra_media": 1.0,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 1.0,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@VictorSnake718",
+        "total_msgs": 2,
+        "entropia_char_media": 3.9,
+        "entropia_palavra_media": 3.748,
+        "ttr_global": 0.9,
+        "single_topic_ratio": 0.0,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@marcos1910f",
+        "total_msgs": 2,
+        "entropia_char_media": 3.445,
+        "entropia_palavra_media": 2.185,
+        "ttr_global": 0.692,
+        "single_topic_ratio": 0.5,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@alissonfrancisco7055",
+        "total_msgs": 2,
+        "entropia_char_media": 1.654,
+        "entropia_palavra_media": 1.0,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 1.0,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@AirtonSousaBr03",
+        "total_msgs": 2,
+        "entropia_char_media": 3.348,
+        "entropia_palavra_media": 2.0,
+        "ttr_global": 0.875,
+        "single_topic_ratio": 1.0,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@Johnny_peter_lime",
+        "total_msgs": 2,
+        "entropia_char_media": 3.152,
+        "entropia_palavra_media": 1.5,
+        "ttr_global": 0.818,
+        "single_topic_ratio": 0.5,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@mateussouzamt6888",
+        "total_msgs": 2,
+        "entropia_char_media": 3.977,
+        "entropia_palavra_media": 3.21,
+        "ttr_global": 0.9,
+        "single_topic_ratio": 0.5,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      }
+    ],
+    "contas_cadastradas_detectadas": [
+      {
+        "autor": "@NandoMouraOficial",
+        "author_id": "UCOOCeqi5txwviDZ4M5W9QSg",
+        "total_msgs_aqui": 8,
+        "joined_date": "",
+        "imc_score": 50.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Alex-d1f5e",
+        "author_id": "UCg-8LQQaSUADLNlXE47YLFQ",
+        "total_msgs_aqui": 5,
+        "joined_date": "",
+        "imc_score": 100.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@cecillyana5508",
+        "author_id": "UCrLnheRzyT5Xgl4i9sixkRw",
+        "total_msgs_aqui": 5,
+        "joined_date": "",
+        "imc_score": 52.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@anap-oli-s",
+        "author_id": "UC4AkC9fUGf4ZGbCd_Nck7Jg",
+        "total_msgs_aqui": 10,
+        "joined_date": "Indisponível",
+        "imc_score": 70.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@guilhermeoliveiraneves2422",
+        "author_id": "UCqEsMwSuvmja3XEApyOT50Q",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 40.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Gorillaverde",
+        "author_id": "UCRgTWchdfRKa-BblETYu2vg",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 50.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@vsenafx",
+        "author_id": "UCmJov7KvMmhAFxg3-agMgFA",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 57.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@artursouzika",
+        "author_id": "UCoMpJfsH6KsBlaFgmbvs-ow",
+        "total_msgs_aqui": 3,
+        "joined_date": "",
+        "imc_score": 63.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@bolinha12-q5t",
+        "author_id": "UC_Fjpm-EN8gzHpGV83a6yAA",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 84.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@brunofelipebarros",
+        "author_id": "UCggC4QxciMBBBxetTnE5WCw",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 53.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@denysoliveira2498",
+        "author_id": "UCutTEmq6PmEmS-WCI9-4pjw",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 53.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@gabrielteixeira5874",
+        "author_id": "UCSOpgp8ys4Moyz8A3UC_Paw",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 54.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@alysson7231",
+        "author_id": "UCmKqtRgElNhbOQGB6tCMNSw",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 84.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@ionesouza2215",
+        "author_id": "UCycYkQonNiM2YJDEGXjKrJg",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 71.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@otaviosilvasouza2677",
+        "author_id": "UCotZeRfAojrPfW0ocPjlW6w",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 57.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@pedrolima8499",
+        "author_id": "UCfA4cDOEeg8Ikn07vEP-Ekw",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 79.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@geraldo209",
+        "author_id": "UCXWHK3iU1UJrrtnjNfrac7A",
+        "total_msgs_aqui": 1,
+        "joined_date": "Inscreveu-se em 21 de jul. de 2006",
+        "imc_score": 58.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@OliverStudartStudart",
+        "author_id": "UC5K4SP4jNWYZKXMikgetZDg",
+        "total_msgs_aqui": 1,
+        "joined_date": "Inscreveu-se em 6 de mar. de 2025",
+        "imc_score": 100.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@TheGios100",
+        "author_id": "UCTy4KrzLb114JA7YNLCBhqA",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 64.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@jaderZK",
+        "author_id": "UCpf-5SlIeMe4t91yWTKZwrw",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 33.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Meoow05",
+        "author_id": "UCpvEtX-KjAAgSD8fcIgeG3A",
+        "total_msgs_aqui": 5,
+        "joined_date": "Indisponível",
+        "imc_score": 68.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@PAUNOMOLUSCO",
+        "author_id": "UCswcjf3KRVJ91soHhoeeGhw",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 95.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@VictorSnake718",
+        "author_id": "UCxRGRv2G-_Q15r710rqMU4A",
+        "total_msgs_aqui": 2,
+        "joined_date": "",
+        "imc_score": 52.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@strongf5",
+        "author_id": "UCeP8_n5wl0x5e3EGC6_cLbg",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 72.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@RicCG87",
+        "author_id": "UC8Pa0ImAg0SS7Yxb4QMsKiw",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 25.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@ArthurOliveira-ti7jj",
+        "author_id": "UCDxSYwPLrWSJqLf4QPy8vtw",
+        "total_msgs_aqui": 1,
+        "joined_date": "Inscreveu-se em 3 de dez. de 2013",
+        "imc_score": 70.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@marcos1910f",
+        "author_id": "UCi9pt-y3mATBZp6Md-WBCzQ",
+        "total_msgs_aqui": 2,
+        "joined_date": "Inscreveu-se em 5 de jun. de 2016",
+        "imc_score": 98.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@fernandofernandes8112",
+        "author_id": "UCgf3lckX8nrJ8FaGzusaQlg",
+        "total_msgs_aqui": 1,
+        "joined_date": "Inscreveu-se em 16 de mar. de 2015",
+        "imc_score": 53.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@GabrielDaSilvaSantos-j8q",
+        "author_id": "UCahaXVJ6Q6NHRkhWWob-BEA",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 15.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@empreendedordanet7100",
+        "author_id": "UCRQ683rXaVgLxcEsSYG7y2w",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 23.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Freidenker2",
+        "author_id": "UCOOlm1Q2kzIevYsyExFBJxg",
+        "total_msgs_aqui": 3,
+        "joined_date": "Inscreveu-se em 16 de jan. de 2024",
+        "imc_score": 75.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@thiagogil3731",
+        "author_id": "",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 71.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Lloyd·Water·GooÐ",
+        "author_id": "UCTusWrDb8-UEfr1iFibprHQ",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 15.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@GabrielCurityba",
+        "author_id": "UCD3cN3MVj-lfqSStgP14Zzw",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 51.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@AirtonSousaBr03",
+        "author_id": "UCK5NLeW7Dl9rBW5y7Pj3Esg",
+        "total_msgs_aqui": 2,
+        "joined_date": "",
+        "imc_score": 80.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@militvmseparatistpavlistarvm",
+        "author_id": "UCrEBwhtuMk0NqUExdM3LVpg",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 71.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@ceci-machado",
+        "author_id": "UC6x1LVujUzRL_A71Y00F5RA",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 63.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@lmsf7258",
+        "author_id": "UClik0BhRT4P1sqt5HmiRY2A",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 60.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Johnny_peter_lime",
+        "author_id": "UCuv1lxbiIA6N6Hlx6vPd0fg",
+        "total_msgs_aqui": 2,
+        "joined_date": "Indisponível",
+        "imc_score": 70.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@pedrocomcafe",
+        "author_id": "UCnKiwIC1ZSTe9I2pHBHXGIw",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 52.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@nowhereallow",
+        "author_id": "UCBssYG1IDJEAHpUwgdAkgyA",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 15.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@caiocardoso8490",
+        "author_id": "UCNtwmnURg2wDkbGo3xoQ9wA",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 56.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@mateussouzamt6888",
+        "author_id": "UChCIpy-cd1GzXmtHBTCQKDQ",
+        "total_msgs_aqui": 2,
+        "joined_date": "",
+        "imc_score": 69.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@hevertonaraujo3939",
+        "author_id": "UCY5ZBoj7etnXvAYHDV6LlYw",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 65.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@ravi6759",
+        "author_id": "UCBm2DtZRDSfAAFyWmbpxxHw",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 51.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@luanvictor7673",
+        "author_id": "UC2tBb1EC-TqTfM9uWEO98sA",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 63.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@aleatoriosempre01",
+        "author_id": "UCsn6BVty80prRow89CY-jDQ",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 15.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@immany5562",
+        "author_id": "UCbApVE3f-0TBuc3aA5kgnLw",
+        "total_msgs_aqui": 1,
+        "joined_date": "Inscreveu-se em 27 de mar. de 2020",
+        "imc_score": 57.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@wagnerschiavon5155",
+        "author_id": "UCZwy_LUMgdhr7_Lv5uurMqA",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 51.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@adilsonmatheus8436",
+        "author_id": "UCYfmUOoBa8MCw7V1EmonAzg",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 71.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Matheuzi_n",
+        "author_id": "UC5CRKRRTog4jeHMHnFbGZqQ",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 100.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@andersonneo9749",
+        "author_id": "UCoOwWm58rz9Bynxd139CzHA",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 54.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@2ΕΖ",
+        "author_id": "UC3oBW6puaL0WBMJEBHxKWHQ",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 56.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@adeilsondias-e9g",
+        "author_id": "UCan-5R41Irxw9baEgNust0Q",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 56.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Williamctb2",
+        "author_id": "UCX0AgifATOpJm6bLv7mdu5w",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 52.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@periclesmagro4009",
+        "author_id": "UC6YMeE7vXr2AoP8AP69U4Bw",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 50.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@historiasdabibliagod",
+        "author_id": "UCsowM6IUF2qxcG49HgmpN1A",
+        "total_msgs_aqui": 2,
+        "joined_date": "Indisponível",
+        "imc_score": 63.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@MR.CL0WN777",
+        "author_id": "UCIUA2NgI3GcFM3cf6thnv5g",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 60.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Soares.combryq",
+        "author_id": "UCYDwD9uOlOPU4Mgh2XD7BaA",
+        "total_msgs_aqui": 2,
+        "joined_date": "",
+        "imc_score": 51.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@JoãoVictorFerreira-v1i",
+        "author_id": "UCVvrpesME8SrEeM6YYak6Fg",
+        "total_msgs_aqui": 3,
+        "joined_date": "",
+        "imc_score": 80.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@giovannemendes9926",
+        "author_id": "UCNSfvS3oZ8-zxUExrUawZAA",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 25.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@carolpd20",
+        "author_id": "UCF7NGr2sqDmAE1HR8ES8-NA",
+        "total_msgs_aqui": 4,
+        "joined_date": "Indisponível",
+        "imc_score": 23.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@marcosgrillo2630",
+        "author_id": "UC-97Ih5nk4V4Sqhthy3edJw",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 65.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@DanielDuarte-m4n",
+        "author_id": "UCFrbHWe8i-tftCc4HgmT_GQ",
+        "total_msgs_aqui": 4,
+        "joined_date": "",
+        "imc_score": 64.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@erikgaspar1802",
+        "author_id": "UC-IgY1To23DKepwnyw_bqVA",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 63.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@WendelGarcia-ug6wr",
+        "author_id": "UC5iVSIE3xC6VHs8ajTRpj5w",
+        "total_msgs_aqui": 2,
+        "joined_date": "Inscreveu-se em 18 de abr. de 2023",
+        "imc_score": 43.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@pedroferreiradasilvajr239",
+        "author_id": "UCKrISe7hNHV7XTS7xUf1WFA",
+        "total_msgs_aqui": 2,
+        "joined_date": "",
+        "imc_score": 58.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@brunocruzesilva731",
+        "author_id": "UCg4cURr0VBUNuEReM3TMXdQ",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 75.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@mtbg4324",
+        "author_id": "UCdsfZM04Ud2Wss1tou-bmyg",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 60.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@aninhaXibiu-h9o",
+        "author_id": "UCpiLdJ_giopfk9zNJzpHP4A",
+        "total_msgs_aqui": 3,
+        "joined_date": "",
+        "imc_score": 70.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@neialves6409",
+        "author_id": "UChqr2bbdTB_6Zb02Z8GP40Q",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 60.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@0KenkaBanchou0",
+        "author_id": "UCNYeeqCdo-dFL-I8SMi9XOw",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 15.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Aberinkula9",
+        "author_id": "UCRMXv8Vo_M-6gKO41jrQKNQ",
+        "total_msgs_aqui": 2,
+        "joined_date": "",
+        "imc_score": 81.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@azrail2198",
+        "author_id": "UC93RnAgpIIIY9a9Vcim_8Qw",
+        "total_msgs_aqui": 2,
+        "joined_date": "",
+        "imc_score": 58.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@nathancarneiro6895",
+        "author_id": "UCg6KVdw8Wf6ySX-fSBhZWPg",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 100.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@jovemhipocrita",
+        "author_id": "UCSAX1HknAAaQ2ePPrv6K8yQ",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 58.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@fa.de.crystal.beastx",
+        "author_id": "UCqBDciagZexhXr69_Ul1RyA",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 83.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Ilvanete47",
+        "author_id": "UC2W2b7sQJLRIaj2Lfczow_g",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 87.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@valdipghistórias",
+        "author_id": "UCPR3UKqW8FuLYgk0WL9edzA",
+        "total_msgs_aqui": 2,
+        "joined_date": "",
+        "imc_score": 80.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@kleber6541",
+        "author_id": "UCfOW0-jZw_wKe-jduWDRL1g",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 82.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@hunterzerox9900",
+        "author_id": "UCj2RAjOMYyozZ9Jlc2BLmew",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 67.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@fabioibafabio",
+        "author_id": "UCAv1OqDk84xJ3gwCwRonY1A",
+        "total_msgs_aqui": 2,
+        "joined_date": "",
+        "imc_score": 59.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@gabrielbarbosa2362",
+        "author_id": "UCO3S-gaqwqahxH0NrEcUNQQ",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 40.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Costapersonal",
+        "author_id": "UCGX_UwTeNMFGovdeP_CfBjw",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 53.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@AvozDoPensar",
+        "author_id": "UC5Ovg7SF5YRZKi4FC1CJJ-g",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 100.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@DoutorBarganha",
+        "author_id": "UCx8wjZYLdAf1kJjE91yJNtQ",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 15.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@As-Caretas-do-Nando",
+        "author_id": "UC74SHP-gH9gILjSBuBhwDRQ",
+        "total_msgs_aqui": 2,
+        "joined_date": "",
+        "imc_score": 72.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@submissiongrappler.3846",
+        "author_id": "UCRJUtwQUk3ABeyeKFaiHo_Q",
+        "total_msgs_aqui": 2,
+        "joined_date": "",
+        "imc_score": 50.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@ikolaic",
+        "author_id": "UC51XoTZ8cFH_H7rE6nKz3DQ",
+        "total_msgs_aqui": 2,
+        "joined_date": "",
+        "imc_score": 81.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@fsocietyy99",
+        "author_id": "UCs4EvzoKh7ZxHzb6JpRSDVw",
+        "total_msgs_aqui": 2,
+        "joined_date": "",
+        "imc_score": 70.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@lucasggp",
+        "author_id": "UC1AtLUwWbc3rhQPTpz7Sa7Q",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 50.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Gusttavo1967",
+        "author_id": "UCDM8ahRrrGWzz2qdQa-WUaQ",
+        "total_msgs_aqui": 2,
+        "joined_date": "",
+        "imc_score": 73.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@user-pz6jh",
+        "author_id": "UCwBk__UafGcdpI0BCKs6y6w",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 66.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@John_Silence",
+        "author_id": "UCUXoW_HuMuUYwi0OAWydBVQ",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 83.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@cirynalata3612",
+        "author_id": "UCqLytzX6fHkGNjCVbmgGukA",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 85.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@FARIASGARAGEG2",
+        "author_id": "UCHEJmQGQPh02SwgBvebrXaw",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 31.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@caiohenriquesp",
+        "author_id": "UCjdIfQEAysJgYTr7YnFipXw",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 46.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@DRK_0s",
+        "author_id": "UCYgIU6hm8IXX3XIrWp00uTw",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 59.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@GabrielSantos-rg5rl",
+        "author_id": "UC3mcnPKFmPu6ZjVUbbEyVRA",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 51.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@ricardopereira8917",
+        "author_id": "UC-FryQIawe1VhlumL4xdyeg",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 54.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      }
+    ]
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 3.887,
+      "media_shannon_palavra": 3.253,
+      "media_herdans_c": 0.972,
+      "sinteticos_estimados": 22,
+      "organicos_estimados": 1884
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [
+      {
+        "ttp_id": "T0019",
+        "nome": "Influence Bots / Controlled Accounts",
+        "evidencia": "20 perfis com alto volume + baixa diversidade léxica (single-topic ratio > 70%) — padrão consistente com bots ou conta controlada",
+        "grau_certeza": "99%",
+        "classificacao": "CRÍTICO"
+      }
+    ],
+    "total_ttps_detectados": 1
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [
+      {
+        "id": "E1",
+        "descricao": "1 frases quase-idênticas (J≥0.75) compartilhadas por até 2 autores distintos",
+        "H1": "I",
+        "H2": "I",
+        "H3": "C"
+      },
+      {
+        "id": "E3",
+        "descricao": "20 perfis com comportamento suspeito (volume alto + single-topic > 70%)",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      },
+      {
+        "id": "E4",
+        "descricao": "1 picos anômalos (Z-score máx = 4.9) em janelas de 1 minuto",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      }
+    ],
+    "inconsistencias": {
+      "H1": 3,
+      "H2": 1,
+      "H3": 0
+    },
+    "hipotese_vencedora": "H3: Operação de Influência Coordenada (CIB / Astroturfing)",
+    "confianca_pct": 89
+  }
+}

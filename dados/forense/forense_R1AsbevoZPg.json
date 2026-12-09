@@ -1,0 +1,283 @@
+{
+  "total_messages": 858,
+  "video_id": "R1AsbevoZPg",
+  "telemetria": {
+    "total_com_timestamp": 858,
+    "total_sem_timestamp": 0,
+    "granularidade": {
+      "mensagens_com_timestamp": 858,
+      "resolucao_mediana_seg": 2592000,
+      "pct_alinhado_a_hora": 0.0,
+      "pct_alinhado_a_dia": 0.0,
+      "buckets_distintos": 6,
+      "bucket_seg": 86400,
+      "cadencia_valida": false,
+      "motivo": "resolução temporal de 2592000s → janelas de 24 h; cadência por minuto é inexistente"
+    },
+    "cadencia_valida": false,
+    "bucket_seg": 86400,
+    "picos_anomalos": [],
+    "distribuicao_horaria": [
+      {
+        "janela": "2026-10-24",
+        "unidade": "dia",
+        "mensagens": 848,
+        "pct": 98.83
+      },
+      {
+        "janela": "2026-11-20",
+        "unidade": "dia",
+        "mensagens": 4,
+        "pct": 0.47
+      },
+      {
+        "janela": "2026-12-07",
+        "unidade": "dia",
+        "mensagens": 3,
+        "pct": 0.35
+      },
+      {
+        "janela": "2026-12-08",
+        "unidade": "dia",
+        "mensagens": 1,
+        "pct": 0.12
+      },
+      {
+        "janela": "2026-12-06",
+        "unidade": "dia",
+        "mensagens": 1,
+        "pct": 0.12
+      },
+      {
+        "janela": "2026-12-03",
+        "unidade": "dia",
+        "mensagens": 1,
+        "pct": 0.12
+      }
+    ],
+    "periodo": {
+      "inicio": "2026-10-25 00:04:42",
+      "fim": "2026-12-08 21:34:42",
+      "duracao_minutos": 64650
+    },
+    "aviso": "resolução temporal de 2592000s → janelas de 24 h; cadência por minuto é inexistente",
+    "mensagens_fora_do_zscore": 852
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.745,
+      "media_shannon_palavra": 2.873,
+      "media_herdans_c": 0.98,
+      "sinteticos_estimados": 7,
+      "reacao_afetiva": 9,
+      "organicos_estimados": 733
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 827,
+    "textos_unicos": 819,
+    "pares_jaccard_confirmados": 61,
+    "grupos_near_dup": 20,
+    "total_scripts_confirmados": 0,
+    "total_scripts_suspeitos": 19,
+    "total_ruido_filtrado": 1,
+    "total_exact_scripts": 0,
+    "scripts_coordenados_multi_autor": [],
+    "scripts_suspeitos": [
+      {
+        "texto_amostra": "Que vergonha",
+        "ocorrencias": 13,
+        "autores_distintos": 13,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 9
+      },
+      {
+        "texto_amostra": "Vergonha alheia.",
+        "ocorrencias": 6,
+        "autores_distintos": 6,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "Bem feito",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "Vergonha 😢😢",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "Vergonhoso!",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Vergonha para o Brasil",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Faz o L...",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Que falta de respeito.",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Influenciadora DE QUEM??",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Que vergonha para nós brasileiros",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Procurou achou",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Egito ganhou mais duas pragas",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Desnecessário, vergonha alheia..😳",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Menos aqui😅",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Menos no Brasil",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      }
+    ],
+    "ruido_filtrado": [
+      {
+        "texto_amostra": "kkkkkkkkkkkkk",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "RUIDO_RISADA",
+        "variacoes_distintas": 2
+      }
+    ],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 769,
+    "autores_msg_unica": 701,
+    "total_perfis_suspeitos": 0,
+    "total_top_spammers": 1,
+    "top_autores_volume": [],
+    "total_contas_cadastradas": 0,
+    "top_spammers": [
+      {
+        "autor": "@danilocosta524",
+        "total_msgs": 5,
+        "entropia_char_media": 4.275,
+        "entropia_palavra_media": 4.2,
+        "ttr_global": 0.675,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      }
+    ],
+    "perfis_suspeitos": [],
+    "contas_cadastradas_detectadas": []
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 3.745,
+      "media_shannon_palavra": 2.873,
+      "media_herdans_c": 0.98,
+      "sinteticos_estimados": 7,
+      "reacao_afetiva": 9,
+      "organicos_estimados": 733
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [],
+    "total_ttps_detectados": 0
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [],
+    "inconsistencias": {
+      "H1": 0,
+      "H2": 0,
+      "H3": 0
+    },
+    "hipotese_vencedora": "INCONCLUSIVO — base sem evidência discriminante",
+    "hipotese_nao_conclusiva": true,
+    "confianca_pct": 0,
+    "motivo": "0 evidências: nenhum script coordenado, nenhum perfil suspeito, nenhum pico anômalo e nenhum TTP DISARM. Empate em 0 inconsistências não elege hipótese."
+  }
+}

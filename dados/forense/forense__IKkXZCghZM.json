@@ -1,0 +1,176 @@
+{
+  "total_messages": 33,
+  "video_id": "_IKkXZCghZM",
+  "telemetria": {
+    "total_com_timestamp": 33,
+    "total_sem_timestamp": 0,
+    "granularidade": {
+      "mensagens_com_timestamp": 33,
+      "resolucao_mediana_seg": 604800,
+      "pct_alinhado_a_hora": 0,
+      "pct_alinhado_a_dia": 100,
+      "buckets_distintos": 4,
+      "bucket_seg": 86400,
+      "cadencia_valida": false,
+      "motivo": "resolução temporal de 604800s → janelas de 1 dia; cadência por minuto é inexistente"
+    },
+    "cadencia_valida": false,
+    "bucket_seg": 86400,
+    "picos_anomalos": [],
+    "distribuicao_horaria": [
+      {
+        "janela": "2026-11-21",
+        "unidade": "d",
+        "mensagens": 29,
+        "pct": 87.88
+      },
+      {
+        "janela": "2026-11-25",
+        "unidade": "d",
+        "mensagens": 2,
+        "pct": 6.06
+      },
+      {
+        "janela": "2026-11-27",
+        "unidade": "d",
+        "mensagens": 1,
+        "pct": 3.03
+      },
+      {
+        "janela": "2026-11-26",
+        "unidade": "d",
+        "mensagens": 1,
+        "pct": 3.03
+      }
+    ],
+    "periodo": {
+      "inicio": "2026-11-21 13:12:00",
+      "fim": "2026-11-27 13:12:00",
+      "duracao_minutos": 8640
+    },
+    "aviso": "resolução temporal de 604800s → janelas de 1 dia; cadência por minuto é inexistente",
+    "mensagens_fora_do_zscore": 0
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.61,
+      "media_shannon_palavra": 2.72,
+      "media_herdans_c": 0.975,
+      "sinteticos_estimados": 1,
+      "reacao_afetiva": 2,
+      "organicos_estimados": 28
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 33,
+    "textos_unicos": 31,
+    "pares_jaccard_confirmados": 0,
+    "grupos_near_dup": 0,
+    "total_scripts_confirmados": 0,
+    "total_scripts_suspeitos": 0,
+    "total_ruido_filtrado": 0,
+    "total_exact_scripts": 0,
+    "scripts_coordenados_multi_autor": [],
+    "scripts_suspeitos": [],
+    "ruido_filtrado": [],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 21,
+    "autores_msg_unica": 16,
+    "total_perfis_suspeitos": 0,
+    "total_top_spammers": 2,
+    "top_autores_volume": [
+      {
+        "autor": "@mariafernandanunes6147",
+        "author_id": "UCV-B7vJXo1KT8IiuGrS83NQ",
+        "total_msgs": 8,
+        "entropia_char_media": 3.33,
+        "entropia_palavra_media": 1.976,
+        "ttr_global": 0.784,
+        "single_topic_ratio": 0.25,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@Madruga1601",
+        "author_id": "UC2AeXc8455-P0p7AeBaukkg",
+        "total_msgs": 3,
+        "entropia_char_media": 3.912,
+        "entropia_palavra_media": 3.395,
+        "ttr_global": 0.824,
+        "single_topic_ratio": 0.667,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      }
+    ],
+    "total_contas_cadastradas": 0,
+    "top_spammers": [
+      {
+        "autor": "@mariafernandanunes6147",
+        "author_id": "UCV-B7vJXo1KT8IiuGrS83NQ",
+        "total_msgs": 8,
+        "entropia_char_media": 3.33,
+        "entropia_palavra_media": 1.976,
+        "ttr_global": 0.784,
+        "single_topic_ratio": 0.25,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@Madruga1601",
+        "author_id": "UC2AeXc8455-P0p7AeBaukkg",
+        "total_msgs": 3,
+        "entropia_char_media": 3.912,
+        "entropia_palavra_media": 3.395,
+        "ttr_global": 0.824,
+        "single_topic_ratio": 0.667,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      }
+    ],
+    "perfis_suspeitos": [],
+    "contas_cadastradas_detectadas": []
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 3.61,
+      "media_shannon_palavra": 2.72,
+      "media_herdans_c": 0.975,
+      "sinteticos_estimados": 1,
+      "reacao_afetiva": 2,
+      "organicos_estimados": 28
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [],
+    "total_ttps_detectados": 0
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [],
+    "inconsistencias": {
+      "H1": 0,
+      "H2": 0,
+      "H3": 0
+    },
+    "hipotese_vencedora": "INCONCLUSIVO — base sem evidência discriminante",
+    "hipotese_nao_conclusiva": true,
+    "confianca_pct": 0,
+    "motivo": "0 evidências discriminantes: base reduzida ou sem sinais anômalos."
+  }
+}

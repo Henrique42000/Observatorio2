@@ -1,0 +1,678 @@
+{
+  "video_id": "4XmfGM6tg-E",
+  "gerado_em": "2026-11-09 03:33:51 BRT",
+  "total_comentarios": 77,
+  "autores_unicos": 66,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 77,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@MarceloSouza-j3o",
+        "comentarios": 4
+      },
+      {
+        "autor": "@TVCampoGrande",
+        "comentarios": 3
+      },
+      {
+        "autor": "@pedrodemeloferreira8008",
+        "comentarios": 2
+      },
+      {
+        "autor": "@mgprrsbr",
+        "comentarios": 2
+      },
+      {
+        "autor": "@valteralves373",
+        "comentarios": 2
+      },
+      {
+        "autor": "@ilheusbikerfreebiker",
+        "comentarios": 2
+      },
+      {
+        "autor": "@joaorodolfoneves",
+        "comentarios": 2
+      },
+      {
+        "autor": "@RogérioMartinsRodrigues-i5q",
+        "comentarios": 2
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 55,
+      "escarnio": 15,
+      "tecnico": 6,
+      "elogio": 1
+    },
+    "percentual": {
+      "neutro": 71.4,
+      "escarnio": 19.5,
+      "tecnico": 7.8,
+      "elogio": 1.3
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Lula",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 3,
+    "comentarios_distintos": 3,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "01:21",
+        "segundos": 81,
+        "autor": "@Ermindo",
+        "likes": 0,
+        "texto": "Tem uma cidade na Florida que chama Naples. 1:21"
+      },
+      {
+        "minuto": "11:15",
+        "segundos": 675,
+        "autor": "@AUniãoGalácticaComunista",
+        "likes": 0,
+        "texto": "11:15 - Varios países possuem as cores Vermelho, Branco e Azul em sua composição devido a facilidade e baixo custo de produção de corantes para tecidos dessas mesmas cores. É por isso também que não vemos nenhum país com"
+      },
+      {
+        "minuto": "14:02",
+        "segundos": 842,
+        "autor": "@queissoyara",
+        "likes": 0,
+        "texto": "14:02 - os caracteres eram precificados na hora de mandar mensagem escrita na máquina, por isso algumas letras foram só retiradas da grafia do UK pra do USA, sim, o inglês deles é diferente por puro capitalismo 😂"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.685,
+    "h_char_mediana": 4.01,
+    "abaixo_limiar_sintetico": 5,
+    "reacao_afetiva_sem_conteudo": 4
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "author": "@TVCampoGrande",
+        "author_id": "UC0bKoKc61vSyT2MbS1F9z9g",
+        "text": "Starter pack? Como somos colonizados. Impressionante! É assustador como até os brasileiros conscientizados são mentalmente colonizados.",
+        "like_count": 0,
+        "timestamp": 1788904140
+      },
+      {
+        "author": "@TVCampoGrande",
+        "author_id": "UC0bKoKc61vSyT2MbS1F9z9g",
+        "text": "Neighbour com U. Colour com U. O estadunidense estragou o idioma e o sotaque então... nem vou comentar. Horroroso.",
+        "like_count": 0,
+        "timestamp": 1788903840
+      },
+      {
+        "author": "@TVCampoGrande",
+        "author_id": "UC0bKoKc61vSyT2MbS1F9z9g",
+        "text": "É americano sim. Se a águia é do Canadá então é americana sim. A Harpia Real brasileira também é americana. Então qual é a diferença?\nA grande diferença, que os brasileiros se recusam a aprender, é que tudo o que se refere a Estados Unidos é estadunidense e não americano. Não no sentido de nacionalidade.\nNo sentido que se refere a América, como sendo parte do continente, aí sim é americano. Mas, não é nacionalidade daquele país.\nToda pessoa que nasce no Canadá é americana. Todo mundo que nasce na Argentina é americano. E agora? Como se resolve essa confusão senão dando os nomes certos às coisas erradas?",
+        "like_count": 0,
+        "timestamp": 1788903180
+      },
+      {
+        "author": "@maiaraemp",
+        "author_id": "UCMPrB3ftndXrHH_4JkgeUdA",
+        "text": "q thumb é essa mds",
+        "like_count": 0,
+        "timestamp": 1788902640
+      },
+      {
+        "author": "@marcelinogomes4417",
+        "author_id": "UC5yHzUk6i59yL5SzEM0nTOQ",
+        "text": "🇨🇻",
+        "like_count": 0,
+        "timestamp": 1788901680
+      },
+      {
+        "author": "@Vmb3009MarinhodeBrito",
+        "author_id": "UCed8jiD19ioNc-94KCVIwYw",
+        "text": "LULA  13 presidente no primeiro turno \nHADDAD 13 Governador de SP \nTEBET 400 e MARINA 180 Senadoras de SP \nTHIAGO dos REIS 1399 Federal SP, Assis SP",
+        "like_count": 0,
+        "timestamp": 1788901200
+      },
+      {
+        "author": "@rmlazzari",
+        "author_id": "UCC6E-vpCeUpiLrbjdXyeWwQ",
+        "text": "Se os estadunidenses já sofrem por causa dessa verdadeira lavagem cerebral a que são submetidos desde que nascem, imagine o que vão sofrer daqui por diante, na medida em que o país deles for perdendo importância... Se já são um bando de dementes, im,agine o bando que zumbis que virarão. Pois é... acreditar-se \"diferenciado\" é uma doença moral (às vezes mental) que faz mesmo a pessoa se excluir e ser excluída.",
+        "like_count": 0,
+        "timestamp": 1788901200
+      },
+      {
+        "author": "@KauanDizei",
+        "author_id": "UCVEKg6FHeUpyDymUCBSTe8w",
+        "text": "É mito que os italianos do sul são miscigenados com povos fora da Europa Felipe. O que acontece é que os Europeus no geral (norte a sul, leste a oeste) são fruto da miscigenação entre três povos que compõem o componente genético dos europeus modernos. E esses povos são os agricultures neolíticos da Anatolia, indo europeus da cultura Yamnaya e caçadores coletores europeus ocidentais. As diferenças de fenótipo e aparência dos povos europeus entre norte e sul se deve so fato de uns terem mais do DNA ANF, como os italianos do sul que tem 55-65% do ANF ou os gregos que tem 60-70% de ANF. mais ao centro, norte, oeste e leste da europa eles tem mais do DNA Yamnaya e de caçadores coletores ocidentais, por isso a diversidade na aparência etc.",
+        "like_count": 0,
+        "timestamp": 1788901200
+      },
+      {
+        "author": "@mr_kamaMG",
+        "author_id": "UCdrrdyxVWIUL3eQ_7LFCFRw",
+        "text": "Quando eu mudei pros EUA em 2001, eu tive que ouvir a seguinte pergunta: Você tinha agua corrente e energia eletrica na sua casa? Sua casa era como na floresta? Você tinha roupas como as nossas (calça, camiseta, etc) ou não usava nada.\n\nSÉRIO! Eu ri pra nào chorar.",
+        "like_count": 0,
+        "timestamp": 1788901200
+      },
+      {
+        "author": "@sumer-y1w",
+        "author_id": "UCSHwzEX2tjl-P7Kp13ax43g",
+        "text": "Pior que quem inventou a palavra \"soccer\" foram os britânicos hahaha",
+        "like_count": 0,
+        "timestamp": 1788901200
+      },
+      {
+        "author": "@m473v5",
+        "author_id": "UC5ynN7hieFIvo2XLGeeMe7Q",
+        "text": "Em São Paulo, o Paulistano não é Paulistano... é sempre de outro pais. \"Voce é paulistano? Repostas: minha familia é da italia. dos eua, da espanha, da frança, da alemanha, etc etc, mas nunca de SP",
+        "like_count": 0,
+        "timestamp": 1788901200
+      },
+      {
+        "author": "@Ermindo",
+        "author_id": "UCSoZ9g9VnZ0Y__6MW3bv6DA",
+        "text": "Tem uma cidade na Florida que chama Naples. 1:21",
+        "like_count": 0,
+        "timestamp": 1788897600
+      },
+      {
+        "author": "@luizhenriquebrasileiro",
+        "author_id": "UC2vVbzu9CjLLknT8onvhmrQ",
+        "text": "Pizza de peperoni do Pizza Hut!!! Muito bom!!!! Não falem mal da Pizza de peperoni!!!! 😅😅😅",
+        "like_count": 0,
+        "timestamp": 1788897600
+      },
+      {
+        "author": "@Rosa-wz8lv",
+        "author_id": "UCJf8VvnHJpaY8zcCxig36gQ",
+        "text": "Felipe, foram os chineses que inventaram o futebol,  não os ingleses.",
+        "like_count": 1,
+        "timestamp": 1788897600
+      },
+      {
+        "author": "@william-Alves-0",
+        "author_id": "UCV9QrN16Ns0gn4y1a0IX7ww",
+        "text": "eu assisto no canal deles depois venho assistir sua reação hahaha",
+        "like_count": 1,
+        "timestamp": 1788894000
+      },
+      {
+        "author": "@luiscarlos-pm6mi",
+        "author_id": "UCYzRTDWyoJsM2iyD7xXbO2w",
+        "text": "Lembrei de um vídeo: \"Wait, these aren't whites, they're itallians\"",
+        "like_count": 0,
+        "timestamp": 1788894000
+      },
+      {
+        "author": "@andreor7297",
+        "author_id": "UCO_NuG8lurGCzun8-7xyEEA",
+        "text": "Vou começar a chamar futebol Americano de Handball",
+        "like_count": 3,
+        "timestamp": 1788894000
+      },
+      {
+        "author": "@danielleberniniperes1939",
+        "author_id": "UCzZuYRZW1eKH-e_NlX5mgcg",
+        "text": "o EUA se apropriam de tudo, até o símbolo é uma apropriação gente. Pode isso Arnado?",
+        "like_count": 1,
+        "timestamp": 1788890400
+      },
+      {
+        "author": "@AdrizokaTV",
+        "author_id": "UC7aNC5FQ8HVwBl5eV2WzgZQ",
+        "text": "Eu sei da ignorância dos americanos pois quando eu comecei entrar em una empresa multinacional em que time os americanos do Texas porque eu mexia com maquinário agrícola eles achava que o  Estado de Mato Grosso a gente precisava subir em cima da árvore para puxar internet porque na cabeça deles o centro-oeste do Brasil é como se fosse um fim de mundo quem não tem  nenhuma infraestrutura",
+        "like_count": 4,
+        "timestamp": 1788890400
+      },
+      {
+        "author": "@wellvergton",
+        "author_id": "UCd5JA37c44ktktvy8XkHwjA",
+        "text": "Cara, lembro que no começo da juventude fui levar uma namorada a uma pizzaria relativamente famosa aqui pelas bandas de Recife e tal, aí vi Pepperoni no cardápio e pensei em fazer a boa e ainda matar a curiosidade. Cara que arrependimento de não ter pedido meia calabresa meia mussarela.",
+        "like_count": 0,
+        "timestamp": 1788890400
+      },
+      {
+        "author": "@pedrodemeloferreira8008",
+        "author_id": "UCzUir_iQFyU0ZgY1hSf8Czw",
+        "text": "O esporte deles deveria ser futeg, kkkkk",
+        "like_count": 1,
+        "timestamp": 1788890400
+      },
+      {
+        "author": "@pedrodemeloferreira8008",
+        "author_id": "UCzUir_iQFyU0ZgY1hSf8Czw",
+        "text": "O que tem, pra ver nos EUA, a maior frigideira do mundo, a maior bola de elástico do mundo, os maiores racistas do mundo, 😅😅😅😅????? que merda. Kkkkkkk",
+        "like_count": 0,
+        "timestamp": 1788890400
+      },
+      {
+        "author": "@Claudio_Santos_1974",
+        "author_id": "UCNmzJxiVpDpqWMzEbCSQWJg",
+        "text": "Conheci o Dave Neal por causa do processo da Blake Lively contra o Justin Baldoni. 🥰🥰🥰",
+        "like_count": 0,
+        "timestamp": 1788890400
+      },
+      {
+        "author": "@thedecpder",
+        "author_id": "UC-smwaoOKMrU_HhgIzdSXTA",
+        "text": "Infelizmente esse casal é chato demais man",
+        "like_count": 0,
+        "timestamp": 1788890400
+      },
+      {
+        "author": "@pedro_gabriel_OLI",
+        "author_id": "UCBjwBBT0cNAo6kqNRTaXkRg",
+        "text": "Quem já encontrou um sabe, mas Ganso é um bixo muito mais sinistro que uma aguia",
+        "like_count": 10,
+        "timestamp": 1788890400
+      }
+    ],
+    "com_timestamp": [
+      {
+        "author": "@Ermindo",
+        "author_id": "UCSoZ9g9VnZ0Y__6MW3bv6DA",
+        "text": "Tem uma cidade na Florida que chama Naples. 1:21",
+        "like_count": 0,
+        "timestamp": 1788897600
+      },
+      {
+        "author": "@queissoyara",
+        "author_id": "UCy6KsPiLJNqC62l46xtRVRA",
+        "text": "14:02 - os caracteres eram precificados na hora de mandar mensagem escrita na máquina, por isso algumas letras foram só retiradas da grafia do UK pra do USA, sim, o inglês deles é diferente por puro capitalismo 😂",
+        "like_count": 0,
+        "timestamp": 1788890400
+      },
+      {
+        "author": "@AUniãoGalácticaComunista",
+        "author_id": "UCT3XDngXNw6_a2MY_0Ng_2w",
+        "text": "11:15 - Varios países possuem as cores Vermelho, Branco e Azul em sua composição devido a facilidade e baixo custo de produção de corantes para tecidos dessas mesmas cores. É por isso também que não vemos nenhum país com a cor roxa, por exemplo, que é a cor mais cara de se produzir.",
+        "like_count": 12,
+        "timestamp": 1788883200
+      }
+    ],
+    "sem_likes": [
+      {
+        "author": "@TVCampoGrande",
+        "author_id": "UC0bKoKc61vSyT2MbS1F9z9g",
+        "text": "Starter pack? Como somos colonizados. Impressionante! É assustador como até os brasileiros conscientizados são mentalmente colonizados.",
+        "like_count": 0,
+        "timestamp": 1788904140
+      },
+      {
+        "author": "@TVCampoGrande",
+        "author_id": "UC0bKoKc61vSyT2MbS1F9z9g",
+        "text": "Neighbour com U. Colour com U. O estadunidense estragou o idioma e o sotaque então... nem vou comentar. Horroroso.",
+        "like_count": 0,
+        "timestamp": 1788903840
+      },
+      {
+        "author": "@TVCampoGrande",
+        "author_id": "UC0bKoKc61vSyT2MbS1F9z9g",
+        "text": "É americano sim. Se a águia é do Canadá então é americana sim. A Harpia Real brasileira também é americana. Então qual é a diferença?\nA grande diferença, que os brasileiros se recusam a aprender, é que tudo o que se refere a Estados Unidos é estadunidense e não americano. Não no sentido de nacionalidade.\nNo sentido que se refere a América, como sendo parte do continente, aí sim é americano. Mas, não é nacionalidade daquele país.\nToda pessoa que nasce no Canadá é americana. Todo mundo que nasce na Argentina é americano. E agora? Como se resolve essa confusão senão dando os nomes certos às coisas erradas?",
+        "like_count": 0,
+        "timestamp": 1788903180
+      },
+      {
+        "author": "@maiaraemp",
+        "author_id": "UCMPrB3ftndXrHH_4JkgeUdA",
+        "text": "q thumb é essa mds",
+        "like_count": 0,
+        "timestamp": 1788902640
+      },
+      {
+        "author": "@marcelinogomes4417",
+        "author_id": "UC5yHzUk6i59yL5SzEM0nTOQ",
+        "text": "🇨🇻",
+        "like_count": 0,
+        "timestamp": 1788901680
+      },
+      {
+        "author": "@Vmb3009MarinhodeBrito",
+        "author_id": "UCed8jiD19ioNc-94KCVIwYw",
+        "text": "LULA  13 presidente no primeiro turno \nHADDAD 13 Governador de SP \nTEBET 400 e MARINA 180 Senadoras de SP \nTHIAGO dos REIS 1399 Federal SP, Assis SP",
+        "like_count": 0,
+        "timestamp": 1788901200
+      },
+      {
+        "author": "@rmlazzari",
+        "author_id": "UCC6E-vpCeUpiLrbjdXyeWwQ",
+        "text": "Se os estadunidenses já sofrem por causa dessa verdadeira lavagem cerebral a que são submetidos desde que nascem, imagine o que vão sofrer daqui por diante, na medida em que o país deles for perdendo importância... Se já são um bando de dementes, im,agine o bando que zumbis que virarão. Pois é... acreditar-se \"diferenciado\" é uma doença moral (às vezes mental) que faz mesmo a pessoa se excluir e ser excluída.",
+        "like_count": 0,
+        "timestamp": 1788901200
+      },
+      {
+        "author": "@KauanDizei",
+        "author_id": "UCVEKg6FHeUpyDymUCBSTe8w",
+        "text": "É mito que os italianos do sul são miscigenados com povos fora da Europa Felipe. O que acontece é que os Europeus no geral (norte a sul, leste a oeste) são fruto da miscigenação entre três povos que compõem o componente genético dos europeus modernos. E esses povos são os agricultures neolíticos da Anatolia, indo europeus da cultura Yamnaya e caçadores coletores europeus ocidentais. As diferenças de fenótipo e aparência dos povos europeus entre norte e sul se deve so fato de uns terem mais do DNA ANF, como os italianos do sul que tem 55-65% do ANF ou os gregos que tem 60-70% de ANF. mais ao centro, norte, oeste e leste da europa eles tem mais do DNA Yamnaya e de caçadores coletores ocidentais, por isso a diversidade na aparência etc.",
+        "like_count": 0,
+        "timestamp": 1788901200
+      },
+      {
+        "author": "@mr_kamaMG",
+        "author_id": "UCdrrdyxVWIUL3eQ_7LFCFRw",
+        "text": "Quando eu mudei pros EUA em 2001, eu tive que ouvir a seguinte pergunta: Você tinha agua corrente e energia eletrica na sua casa? Sua casa era como na floresta? Você tinha roupas como as nossas (calça, camiseta, etc) ou não usava nada.\n\nSÉRIO! Eu ri pra nào chorar.",
+        "like_count": 0,
+        "timestamp": 1788901200
+      },
+      {
+        "author": "@sumer-y1w",
+        "author_id": "UCSHwzEX2tjl-P7Kp13ax43g",
+        "text": "Pior que quem inventou a palavra \"soccer\" foram os britânicos hahaha",
+        "like_count": 0,
+        "timestamp": 1788901200
+      },
+      {
+        "author": "@m473v5",
+        "author_id": "UC5ynN7hieFIvo2XLGeeMe7Q",
+        "text": "Em São Paulo, o Paulistano não é Paulistano... é sempre de outro pais. \"Voce é paulistano? Repostas: minha familia é da italia. dos eua, da espanha, da frança, da alemanha, etc etc, mas nunca de SP",
+        "like_count": 0,
+        "timestamp": 1788901200
+      },
+      {
+        "author": "@Ermindo",
+        "author_id": "UCSoZ9g9VnZ0Y__6MW3bv6DA",
+        "text": "Tem uma cidade na Florida que chama Naples. 1:21",
+        "like_count": 0,
+        "timestamp": 1788897600
+      }
+    ],
+    "faixa_media": [
+      {
+        "author": "@queissoyara",
+        "author_id": "UCy6KsPiLJNqC62l46xtRVRA",
+        "text": "14:02 - os caracteres eram precificados na hora de mandar mensagem escrita na máquina, por isso algumas letras foram só retiradas da grafia do UK pra do USA, sim, o inglês deles é diferente por puro capitalismo 😂",
+        "like_count": 0,
+        "timestamp": 1788890400
+      },
+      {
+        "author": "@MrOokamidark",
+        "author_id": "UChCr7itlB5Vn2VAKoN7Hemw",
+        "text": "melhor thumbnail do canal ate hoje",
+        "like_count": 2,
+        "timestamp": 1788886800
+      },
+      {
+        "author": "@vivivgl87",
+        "author_id": "UCdEFrotHY0918Q7z1PZlCfw",
+        "text": "Feliiiiipe, como vai funcionar livro assinado pra quem comprou a versão em PDF? 😮",
+        "like_count": 0,
+        "timestamp": 1788886800
+      },
+      {
+        "author": "@flaviabarrosmaia580",
+        "author_id": "UCoB37Re2iEo3R4wRpBI5meA",
+        "text": "Quero comprar o livro como faz?",
+        "like_count": 0,
+        "timestamp": 1788886800
+      },
+      {
+        "author": "@marcoarl84",
+        "author_id": "UCGZdbPp2VgjT3Uem5XdHI5A",
+        "text": "Football é Football, Egghand é Egghand. 😁",
+        "like_count": 0,
+        "timestamp": 1788886800
+      },
+      {
+        "author": "@RyuFireheart",
+        "author_id": "UCwcojHaKMPED-vag13o-pag",
+        "text": "Imagina o Lula postar uma imagem da Harpia que é uma das maiores águias da terra derrotando a águia careca que é menor.",
+        "like_count": 1,
+        "timestamp": 1788886800
+      },
+      {
+        "author": "@mgprrsbr",
+        "author_id": "UCJ2zQ1xmUtPyUzpb1WU8RSw",
+        "text": "Faz um vídeo aí da china mostrando o poder de compra de uma pessoa que tem salário de um caixa de supermercado para os brasileiros terem noção da diferença de poder de compra",
+        "like_count": 0,
+        "timestamp": 1788886800
+      },
+      {
+        "author": "@PaladinodoCerradooficial",
+        "author_id": "UCwx2KhUTa58Z50xGXcDegYw",
+        "text": "Defaltismo dos EUA comecei num canal gringo. Mas não tem como, zoar estadounidense sendo um, não é tão legal.",
+        "like_count": 0,
+        "timestamp": 1788886800
+      },
+      {
+        "author": "@mgprrsbr",
+        "author_id": "UCJ2zQ1xmUtPyUzpb1WU8RSw",
+        "text": "Acho que são os brasileiros que não cansam de passar vergonha, com 10 dólares por dia de salário não dá nem pra fazer a compra do mercado pra passar o mês, é osso, e tem brasileiros preocupado com os EUA.",
+        "like_count": 0,
+        "timestamp": 1788886800
+      },
+      {
+        "author": "@Montalvão0511",
+        "author_id": "UCCfI5c909eQC9bjfdep5tBA",
+        "text": "Não gostei desse hater contra a pizza de peperoni !! 🤣🤣🤣",
+        "like_count": 1,
+        "timestamp": 1788886800
+      },
+      {
+        "author": "@Mrmajor1112",
+        "author_id": "UCAP9q-QvzggRxV69eNpO0ag",
+        "text": "Sim eles chamavam de guinea aos italianos .",
+        "like_count": 2,
+        "timestamp": 1788886800
+      },
+      {
+        "author": "@KSIN8",
+        "author_id": "UCNLIxhsGZB-2rFSMrbyh7wQ",
+        "text": "Não quero, jamais, passar pano, mas aqui não somos exatamente muito espertos, né? Afinal, já votamos mais de uma vez no Collor e no Tiririca. 🤷🏼‍♂️",
+        "like_count": 0,
+        "timestamp": 1788886800
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@marcelinogomes4417",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "🇨🇻"
+      },
+      {
+        "autor": "@paulagfsoares",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "😮"
+      },
+      {
+        "autor": "@AndreyKoguta",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "😁"
+      },
+      {
+        "autor": "@RejanePereira-l4x",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 5,
+        "emoji_puro": true,
+        "texto": "❤❤❤❤❤"
+      },
+      {
+        "autor": "@LúcioRicardoAguiarNogueira",
+        "likes": 0,
+        "h_char": 2.0,
+        "chars": 4,
+        "emoji_puro": false,
+        "texto": "Uou."
+      },
+      {
+        "autor": "@eduardomenezes9978",
+        "likes": 0,
+        "h_char": 2.32,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "Ni hao"
+      },
+      {
+        "autor": "@camilodias5158",
+        "likes": 0,
+        "h_char": 2.32,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "Ni hao"
+      },
+      {
+        "autor": "@marcelocampos7460",
+        "likes": 0,
+        "h_char": 2.32,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "Ni hao"
+      },
+      {
+        "autor": "@joanmarco23",
+        "likes": 0,
+        "h_char": 2.52,
+        "chars": 11,
+        "emoji_puro": false,
+        "texto": "Os dois. ☠️"
+      },
+      {
+        "autor": "@ichigomf",
+        "likes": 0,
+        "h_char": 2.95,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "Essa thumb 😂"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@Vmb3009MarinhodeBrito",
+        "likes": 0,
+        "h_char": 4.86,
+        "chars": 148,
+        "emoji_puro": false,
+        "texto": "LULA  13 presidente no primeiro turno \nHADDAD 13 Governador de SP \nTEBET 400 e MARINA 180 Senadoras de SP \nTHIAGO dos REIS 1399 Federal SP, Assis SP"
+      },
+      {
+        "autor": "@ilheusbikerfreebiker",
+        "likes": 0,
+        "h_char": 4.74,
+        "chars": 230,
+        "emoji_puro": false,
+        "texto": "Peperoni é uma pedra de sabão fatiada em rodela😂TREM SEM GRAÇA DO CACILDIS!Comprei uma vez pra provar(e fui burro por comprar um monte),achei um negócio de gosto estranho e uma substância parecida com sabão em barra😂.Foi pro lixo."
+      },
+      {
+        "autor": "@mr_kamaMG",
+        "likes": 0,
+        "h_char": 4.52,
+        "chars": 265,
+        "emoji_puro": false,
+        "texto": "Quando eu mudei pros EUA em 2001, eu tive que ouvir a seguinte pergunta: Você tinha agua corrente e energia eletrica na sua casa? Sua casa era como na floresta? Você tinha roupas como as nossas (calça, camiseta, etc) ou não usava nada.\n\nSÉRIO! Eu ri pra nào chorar."
+      },
+      {
+        "autor": "@jaxidossantosaleixo6543",
+        "likes": 0,
+        "h_char": 4.43,
+        "chars": 165,
+        "emoji_puro": false,
+        "texto": "A burrice não é só nos EUA, aqui também tem uma parte da população que é assim... ontem mesmo no 7 de setembro levantaram a bandeira do EUA e Israel, vergonha alheia"
+      },
+      {
+        "autor": "@eduardocarvalho6794",
+        "likes": 0,
+        "h_char": 4.41,
+        "chars": 596,
+        "emoji_puro": false,
+        "texto": "Talvez no inglês possa ter acontecido como no português, em que, no geral, a fonética brasileira do português é mais próxima do português europeu falado antes da colonização do Brasil do que o português de Portugal q é falado atualmente. Talvez no inglês possa ter ocorrido o mesmo, inclusive na gramática, mas sei lá!\n\n\n\nO negócio do futebol é q na Inglaterra, o rugby e o futebol se tornaram muito populares nos primórdios, e os dois esportes se chamavam \"fotball\", como alguns outros, e um tempo depois pra diferenciar, deram nomes compostos, mas a palavra \"fotball\" permaneceu nos 2 esportes."
+      },
+      {
+        "autor": "@rmlazzari",
+        "likes": 0,
+        "h_char": 4.39,
+        "chars": 412,
+        "emoji_puro": false,
+        "texto": "Se os estadunidenses já sofrem por causa dessa verdadeira lavagem cerebral a que são submetidos desde que nascem, imagine o que vão sofrer daqui por diante, na medida em que o país deles for perdendo importância... Se já são um bando de dementes, im,agine o bando que zumbis que virarão. Pois é... acreditar-se \"diferenciado\" é uma doença moral (às vezes mental) que faz mesmo a pessoa se excluir e ser excluída."
+      },
+      {
+        "autor": "@KauanDizei",
+        "likes": 0,
+        "h_char": 4.38,
+        "chars": 743,
+        "emoji_puro": false,
+        "texto": "É mito que os italianos do sul são miscigenados com povos fora da Europa Felipe. O que acontece é que os Europeus no geral (norte a sul, leste a oeste) são fruto da miscigenação entre três povos que compõem o componente genético dos europeus modernos. E esses povos são os agricultures neolíticos da Anatolia, indo europeus da cultura Yamnaya e caçadores coletores europeus ocidentais. As diferenças de fenótipo e aparência dos povos europeus entre norte e sul se deve so fato de uns terem mais do DNA ANF, como os italianos do sul que tem 55-65% do ANF ou os gregos que tem 60-70% de ANF. mais ao centro, norte, oeste e leste da europa eles tem mais do DNA Yamnaya e de caçadores coletores ocidentais, por isso a diversidade na aparência etc."
+      },
+      {
+        "autor": "@AUniãoGalácticaComunista",
+        "likes": 0,
+        "h_char": 4.36,
+        "chars": 283,
+        "emoji_puro": false,
+        "texto": "11:15 - Varios países possuem as cores Vermelho, Branco e Azul em sua composição devido a facilidade e baixo custo de produção de corantes para tecidos dessas mesmas cores. É por isso também que não vemos nenhum país com a cor roxa, por exemplo, que é a cor mais cara de se produzir."
+      },
+      {
+        "autor": "@pedrodemeloferreira8008",
+        "likes": 0,
+        "h_char": 4.34,
+        "chars": 150,
+        "emoji_puro": false,
+        "texto": "O que tem, pra ver nos EUA, a maior frigideira do mundo, a maior bola de elástico do mundo, os maiores racistas do mundo, 😅😅😅😅????? que merda. Kkkkkkk"
+      },
+      {
+        "autor": "@m473v5",
+        "likes": 0,
+        "h_char": 4.33,
+        "chars": 197,
+        "emoji_puro": false,
+        "texto": "Em São Paulo, o Paulistano não é Paulistano... é sempre de outro pais. \"Voce é paulistano? Repostas: minha familia é da italia. dos eua, da espanha, da frança, da alemanha, etc etc, mas nunca de SP"
+      }
+    ]
+  }
+}

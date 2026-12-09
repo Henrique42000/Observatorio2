@@ -1,0 +1,814 @@
+{
+  "video_id": "R3rsLa1MSCU",
+  "gerado_em": "2026-11-09 03:34:19 BRT",
+  "total_comentarios": 242,
+  "autores_unicos": 156,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 242,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@julee_11",
+        "comentarios": 12
+      },
+      {
+        "autor": "@Gabiruhbr",
+        "comentarios": 8
+      },
+      {
+        "autor": "@dan_alighieri",
+        "comentarios": 7
+      },
+      {
+        "autor": "@IllustriousUnknown416",
+        "comentarios": 6
+      },
+      {
+        "autor": "@Luiz-m7j3j",
+        "comentarios": 5
+      },
+      {
+        "autor": "@viniciusalves3351",
+        "comentarios": 5
+      },
+      {
+        "autor": "@Luisquerdo",
+        "comentarios": 5
+      },
+      {
+        "autor": "@andrecastro7042",
+        "comentarios": 4
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 149,
+      "escarnio": 48,
+      "indignacao": 19,
+      "tecnico": 18,
+      "elogio": 8
+    },
+    "percentual": {
+      "neutro": 61.6,
+      "escarnio": 19.8,
+      "indignacao": 7.9,
+      "tecnico": 7.4,
+      "elogio": 3.3
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 45,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 21,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 4,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "TSE",
+      "mencoes": 3,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 3,
+    "comentarios_distintos": 2,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "00:42",
+        "segundos": 42,
+        "autor": "@IllustriousUnknown416",
+        "likes": 0,
+        "texto": " @Wakai.  o que o MBL mente? É pior do que o Nando montar um gabinete do ódio e recrutar pessoas psicopatas pra fomentar narrativas sabidamente mentirosas pra cima dos caras, inclusive utilizando de forma ilegal a influê"
+      },
+      {
+        "minuto": "03:07",
+        "segundos": 187,
+        "autor": "@Luisquerdo",
+        "likes": 0,
+        "texto": "3:07 Cara, se a história do Curtis Yarvin já era complicada para o MBL, essa polêmica do perfil \"The Phallic Man\" deixa o cenário ainda mais bizarro. O padrão ali é praticamente o mesmo.Por um lado, os críticos ganharam "
+      },
+      {
+        "minuto": "06:27",
+        "segundos": 387,
+        "autor": "@Luisquerdo",
+        "likes": 0,
+        "texto": "6:27  Cara, essa treta do MBL com o Curtis Yarvin é bizarra porque os dois lados têm um ponto, dependendo de como você olha.Por um lado, o Nando Moura tá certo no argumento principal: o Yarvin (que escrevia como Mencius "
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 4.005,
+    "h_char_mediana": 4.135,
+    "abaixo_limiar_sintetico": 6,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgxW3p7DzDPr78m__kF4AaABAg",
+        "author": "@SemViés-369",
+        "author_id": "UC5uycYWy9sp4WqfDtkcV2wA",
+        "text": "porque o nando nao aceita o debate com nenhum membro do missão? acho que supostamente ter uma suposta quadrilha de ódio, ordenar ataques, e fazer \"assassinato de reputação\" é mais fácil.\nprova que ta falando a verdade nando, seja homem uma vez na vida e aceite o debate.",
+        "timestamp": 1790172540,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzRzB0TtN3IffVvtm14AaABAg",
+        "author": "@artilheirosoueu",
+        "author_id": "UCIoOmIu-jNJw4yIi_GUFI4A",
+        "text": "Engraçado são as felinas nos comentários 🤣🤣",
+        "timestamp": 1790172000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxE9xXxS-YoqoMjmKl4AaABAg",
+        "author": "@BolaPropaganda",
+        "author_id": "UCBuG45os5qKa7gcqFj_yGwg",
+        "text": "Conversa de adolecente que joga RPG! Isso tem que ser devidamente provado, se não, você Nando, vai blindar o MBL por anos, porque qualquer coisa que aparecer depois, ninguém vai acreditar!",
+        "timestamp": 1790171160,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgywOr1ml6clqSJaZ4Z4AaABAg",
+        "author": "@bntrezecodm",
+        "author_id": "UCS8AGTnlMge0WCQEUSfrtKQ",
+        "text": "Os lambe bola do MBL tudo aqui querendo colocar o cara como errado kkkkkkk vai julgar ele só pq surtou, mas quem não surta com a política do nosso país... Ele mostrou um monte de coisa e o gado do MBL querendo fechar os olhos, quem paga pau pra político é foda kkk",
+        "timestamp": 1790170620,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugzs3L4iOFuc5SLLMOd4AaABAg",
+        "author": "@cinevideoplus",
+        "author_id": "UCxDbGBDq8pep2k5gqPhruPQ",
+        "text": "Ele tem um ponto",
+        "timestamp": 1790169480,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugzeil6yaO_lvasMbOZ4AaABAg",
+        "author": "@canalcarioca7777",
+        "author_id": "UCFYWLsroOugj2Zlle2NbTeA",
+        "text": "Sãos ameaças, ameaças mesmo",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwqAe-m-t-fynowI8h4AaABAg",
+        "author": "@gustavoalmeidamkt",
+        "author_id": "UCzShOPT8d-j30QfCbPKUb2Q",
+        "text": "Ja vi essa cena! \nNando fala, geral zoa, depois geral volta falando que o Nando tinha razão.",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxI2sk1Tqj8-u_b2VZ4AaABAg",
+        "author": "@rauan5294",
+        "author_id": "UCp3v5YzuA6zgVzY9S8qXqnA",
+        "text": "Ameaçado de morte? kkkkk Mostra a ameaça pra contribuir com sua argumentação ué. Pq não mostra? Se fosse verdade vc mostraria. Nando tu é o cara mais escroto da internet.",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy-sevFTda2_R19hsN4AaABAg",
+        "author": "@serralheriapaiefilho9329",
+        "author_id": "UCv5vLKR5hwqLgdbRae1cAPw",
+        "text": "Tentei... parei no meio do caminha.\nEnrolação da peste",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyhvFCKOVPTtU3tAT94AaABAg",
+        "author": "@joegpapst",
+        "author_id": "UCzFzZKmfseVXKQeOnq8LtVg",
+        "text": "Vini, Apaga meu comentar vai kkkkkk",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwYRi7QIx_cTLXWya94AaABAg",
+        "author": "@leonelseifert3538",
+        "author_id": "UC1XwD5rNqDk6D_6qeHR6BsQ",
+        "text": "só as crianças e adolescentes pra seguir esse Nando Moura.",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx6THev067cR3PgTCB4AaABAg",
+        "author": "@lazarohenrrike",
+        "author_id": "UCDHv-I7DU1VFjpg4ufSz6Kg",
+        "text": "Que vergonha alheia desse Nando Moura",
+        "timestamp": 1790164800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwql4wq5H4noPndcU94AaABAg",
+        "author": "@dennissantos8219",
+        "author_id": "UC5zEh3i66K-BQbF_NsmeFxA",
+        "text": "Vini apagado comentário quero ver aqui kkkkkkk",
+        "timestamp": 1790161200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugxz4vdeql5CN3c7uUt4AaABAg",
+        "author": "@dennissantos8219",
+        "author_id": "UC5zEh3i66K-BQbF_NsmeFxA",
+        "text": "Nando querendo imputar crimes a todo custo isso sim e crime e ainda se alia com outros criminosos para matar pessoa",
+        "timestamp": 1790157600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugxz4vdeql5CN3c7uUt4AaABAg.Ab5_dpdKOY6Ab5kNdRLiVI",
+        "author": "@_jpcap",
+        "author_id": "UCx9l4ymI0bcfBZNpXWTIzlQ",
+        "text": "Vc é um demente que finge não ouvir as verdades da boca do Nando",
+        "timestamp": 1790164800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyCq5f2oFH2WpZr0j94AaABAg",
+        "author": "@vgms25",
+        "author_id": "UCHT7MtO4CLtzDbs8_L4Oayg",
+        "text": "Ainda estou esperando os Bots rebaterem os pontos explorados no Podcast...",
+        "timestamp": 1790157600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgykdwttDTzYRFDs3HJ4AaABAg",
+        "author": "@obodebolf.c.5181",
+        "author_id": "UCfIyezO3L5EMf28Tqr8r9ig",
+        "text": "Nando Moura fez igual o Capitão Nascimento no tropa 2.",
+        "timestamp": 1790157600,
+        "like_count": 3,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwSbJIRH3ADLb9y2x94AaABAg",
+        "author": "@celiomestre",
+        "author_id": "UCT-jqOqpkkx5L9AgwYP-yHQ",
+        "text": "Mbl acionou os lacaios destruidores de reputação para vir aqui hahahahaha",
+        "timestamp": 1790157600,
+        "like_count": 3,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwSbJIRH3ADLb9y2x94AaABAg.Ab5YQAa9AqEAb5kPresG60",
+        "author": "@_jpcap",
+        "author_id": "UCx9l4ymI0bcfBZNpXWTIzlQ",
+        "text": "Cheio dos caras aqui kkkk",
+        "timestamp": 1790164800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwSbJIRH3ADLb9y2x94AaABAg.Ab5YQAa9AqEAb5oXx3ijPH",
+        "author": "@DirectCurrentTipsDC",
+        "author_id": "UC3bmA95j_yD0xEdHWsN8XgA",
+        "text": "Certo😂😂 todos mamadores de políticos",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwSbJIRH3ADLb9y2x94AaABAg.Ab5YQAa9AqEAb5vvt1MXsR",
+        "author": "@ricardo37557",
+        "author_id": "UCgVgexNQ8LXvJSX3Gd2G7uA",
+        "text": "MBL é lixo",
+        "timestamp": 1790170320,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzvYmOi5xCAyDWKzKN4AaABAg",
+        "author": "@Mestrepicall",
+        "author_id": "UCNoG--AbhzddUQthpUKDB2A",
+        "text": "o cara no fim virou o esquerdista médio, chamando os opositores de neo bigodistas",
+        "timestamp": 1790157600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy2bV6lSjbCWZqN_LN4AaABAg",
+        "author": "@luishenriquegalhego",
+        "author_id": "UCOgAHEX68yz6gnZDT5smi6Q",
+        "text": "Azedou em MBL não vai fazer 1% agora. Mas sinceramente todos do Missão na internet estão fazendo o PSOL, PC do B e PT  parecerem conservadores e intelectuais, gente mal educada, um monte de bot na cara dura, eles denunciam as contas que humilham eles e agor os caras tem relação com nazistas caraca escalou muito rapido . Complicado em , o eleitor do MBL tem que ver isso ai, porque a maioria são jovens e podem estar indo para um caminho sem volta. Depois que pegar a pecha de nazista pra sair disso, olhem o Monark foi mais doque cancelado e ele tem estrutra imagina o zezinho que esta apenas defendendo o Renan na internet.",
+        "timestamp": 1790154000,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugzqpsn9Uy0c6klXnZJ4AaABAg",
+        "author": "@andrecastro7042",
+        "author_id": "UC032tpCSmGS6LGWYYmH9lBA",
+        "text": "O pior é a mulher dele ter deixado sair de casa neste estado. É abandono de incapaz isso.",
+        "timestamp": 1790154000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwPC0jc3iIY4RYX7Dt4AaABAg",
+        "author": "@andrecastro7042",
+        "author_id": "UC032tpCSmGS6LGWYYmH9lBA",
+        "text": "Engraçado um detalhe que pode traçar bem o perfil do Nando. O tipo de risada que ele faz quando acha que conseguiu enganar alguém é igual a da Espectro Cinza. Eles tem prazer em manipular.",
+        "timestamp": 1790154000,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgzshuRh8PM0OfSzZlp4AaABAg",
+        "author": "@Luisquerdo",
+        "author_id": "UCxrDF6xzx9aESRg5TdN1PAw",
+        "text": "3:07 Cara, se a história do Curtis Yarvin já era complicada para o MBL, essa polêmica do perfil \"The Phallic Man\" deixa o cenário ainda mais bizarro. O padrão ali é praticamente o mesmo.Por um lado, os críticos ganharam uma munição absurda. Esse perfil publicava coisas totalmente indefensáveis, papo de exaltação a Hitler e posts cruéis contra idosos e moradores de rua. Quando as pessoas lembram que o Renan Santos compartilhou um texto da newsletter desse cara elogiando o conteúdo, e que depois surgiu um documento num inquérito policial citando que o dono da conta estaria atuando \"junto com o MBL\", a crise de imagem explode. Pro público geral, fica parecendo que o movimento perdeu o filtro e abriu as portas pro esgoto da internet.",
+        "timestamp": 1790132400,
+        "like_count": 6,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxyK9nPvV8jfavJF-B4AaABAg",
+        "author": "@Luisquerdo",
+        "author_id": "UCxrDF6xzx9aESRg5TdN1PAw",
+        "text": "6:27  Cara, essa treta do MBL com o Curtis Yarvin é bizarra porque os dois lados têm um ponto, dependendo de como você olha.Por um lado, o Nando Moura tá certo no argumento principal: o Yarvin (que escrevia como Mencius Moldbug) realmente tem um histórico pesado com textos sobre racismo científico e eugenia. Para o público conservador e cristão, ver o MBL trazendo esse cara pro Brasil e dando palco pra ele pareceu um soco no estômago e o abandono de qualquer limite moral.Por outro lado, o MBL não trouxe o cara sem querer. Eles sabiam exatamente quem ele era. A estratégia ali parece ser puramente pragmática: tentar colar na ala mais influente e bilionária da direita americana (aquela turma do Vale do Silício ligada ao Peter Thiel e ao JD Vance) para tentar criar uma \"vanguarda intelectual\" aqui no Brasil e chutar o bolsonarismo pra escanteio. Eles usam aquela velha desculpa de que \"escutar e debater não significa concordar\", mas o preço que estão pagando na reputação é gigantesco.No fim das contas, o MBL que nasceu defendendo liberalismo clássico em 2014 agora tá flertando com \"autoritarismo de CEO\". Se isso é evolução ou desespero por espaço, o tempo vai dizer. Mas o fato da treta ter virado processo na Justiça mostra que o estrago na imagem já tá feito.O que vocês acham? O MBL errou feio na mão ou isso é só o jogo político de alto nível? \n\nNa moral, pra mim isso foi sim o erro grave",
+        "timestamp": 1790132400,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyFMVa6k7siQwHXJ294AaABAg.Ab4iXwbAqmBAb4tgq31fnl",
+        "author": "@IllustriousUnknown416",
+        "author_id": "UC4XI976CjkcuenGc4ofWWeg",
+        "text": " @Wakai.  o que o MBL mente? É pior do que o Nando montar um gabinete do ódio e recrutar pessoas psicopatas pra fomentar narrativas sabidamente mentirosas pra cima dos caras, inclusive utilizando de forma ilegal a influência/acesso que o irmão advogado dele possui pra descobrir informações sigilosas? É pior do que tentar implacar a narrativa de que os caras são naz1st4as? Aliás, vc acha que o MBL realmente é naz1st4a?\n\nSobre os processos, eu não sei de cabeça, já são 00:42 da madrugada e eu não vou procurar, se vc qusier pagar de bonzão pode dizer que eu menti, blz, sinta-se a vontade, mas estão citados na última meia-hora da live do Vilela.\n\nSobre as provas e prisão do Nando, o (recente) acesso aos áudios e vídeos vazados do celular da Glenda Espectro Cinza era o elo que faltava para provar que o Nando coordenava todo o grupo de assassinato de reputação (todos sabiam que ele fazia parte, mas só não tinham a materialidade pra provar) e, de acordo com o Arthur, já estão com a PC e PF e serão investigados em inquérito que já está aberto. Vai chegar... (e ele vai se vitimizar dizendo que é \"censura contra um cidadão, contra apenas um professor de música\", como sempre fez). Vale ressaltar que até hoje o MBL só se defendeu das acusações, quem atacava era o Nando. Mas hoje, com as provas em mãos, eles partiram para o ataque. Então veremos até onde o Nando sustenta essa guerrinha",
+        "timestamp": 1790136000,
+        "like_count": 1,
+        "reply_count": 0
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgxW3p7DzDPr78m__kF4AaABAg",
+        "author": "@SemViés-369",
+        "author_id": "UC5uycYWy9sp4WqfDtkcV2wA",
+        "text": "porque o nando nao aceita o debate com nenhum membro do missão? acho que supostamente ter uma suposta quadrilha de ódio, ordenar ataques, e fazer \"assassinato de reputação\" é mais fácil.\nprova que ta falando a verdade nando, seja homem uma vez na vida e aceite o debate.",
+        "timestamp": 1790172540,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzRzB0TtN3IffVvtm14AaABAg",
+        "author": "@artilheirosoueu",
+        "author_id": "UCIoOmIu-jNJw4yIi_GUFI4A",
+        "text": "Engraçado são as felinas nos comentários 🤣🤣",
+        "timestamp": 1790172000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxE9xXxS-YoqoMjmKl4AaABAg",
+        "author": "@BolaPropaganda",
+        "author_id": "UCBuG45os5qKa7gcqFj_yGwg",
+        "text": "Conversa de adolecente que joga RPG! Isso tem que ser devidamente provado, se não, você Nando, vai blindar o MBL por anos, porque qualquer coisa que aparecer depois, ninguém vai acreditar!",
+        "timestamp": 1790171160,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgywOr1ml6clqSJaZ4Z4AaABAg",
+        "author": "@bntrezecodm",
+        "author_id": "UCS8AGTnlMge0WCQEUSfrtKQ",
+        "text": "Os lambe bola do MBL tudo aqui querendo colocar o cara como errado kkkkkkk vai julgar ele só pq surtou, mas quem não surta com a política do nosso país... Ele mostrou um monte de coisa e o gado do MBL querendo fechar os olhos, quem paga pau pra político é foda kkk",
+        "timestamp": 1790170620,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugzs3L4iOFuc5SLLMOd4AaABAg",
+        "author": "@cinevideoplus",
+        "author_id": "UCxDbGBDq8pep2k5gqPhruPQ",
+        "text": "Ele tem um ponto",
+        "timestamp": 1790169480,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugzeil6yaO_lvasMbOZ4AaABAg",
+        "author": "@canalcarioca7777",
+        "author_id": "UCFYWLsroOugj2Zlle2NbTeA",
+        "text": "Sãos ameaças, ameaças mesmo",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwqAe-m-t-fynowI8h4AaABAg",
+        "author": "@gustavoalmeidamkt",
+        "author_id": "UCzShOPT8d-j30QfCbPKUb2Q",
+        "text": "Ja vi essa cena! \nNando fala, geral zoa, depois geral volta falando que o Nando tinha razão.",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxI2sk1Tqj8-u_b2VZ4AaABAg",
+        "author": "@rauan5294",
+        "author_id": "UCp3v5YzuA6zgVzY9S8qXqnA",
+        "text": "Ameaçado de morte? kkkkk Mostra a ameaça pra contribuir com sua argumentação ué. Pq não mostra? Se fosse verdade vc mostraria. Nando tu é o cara mais escroto da internet.",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy-sevFTda2_R19hsN4AaABAg",
+        "author": "@serralheriapaiefilho9329",
+        "author_id": "UCv5vLKR5hwqLgdbRae1cAPw",
+        "text": "Tentei... parei no meio do caminha.\nEnrolação da peste",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyhvFCKOVPTtU3tAT94AaABAg",
+        "author": "@joegpapst",
+        "author_id": "UCzFzZKmfseVXKQeOnq8LtVg",
+        "text": "Vini, Apaga meu comentar vai kkkkkk",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwYRi7QIx_cTLXWya94AaABAg",
+        "author": "@leonelseifert3538",
+        "author_id": "UC1XwD5rNqDk6D_6qeHR6BsQ",
+        "text": "só as crianças e adolescentes pra seguir esse Nando Moura.",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx6THev067cR3PgTCB4AaABAg",
+        "author": "@lazarohenrrike",
+        "author_id": "UCDHv-I7DU1VFjpg4ufSz6Kg",
+        "text": "Que vergonha alheia desse Nando Moura",
+        "timestamp": 1790164800,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgzshuRh8PM0OfSzZlp4AaABAg.Ab4kcGLvl-nAb4lCfdYLH1",
+        "author": "@valete.kaballah",
+        "author_id": "UCAFaUg03lyfGBH8lJooqqKw",
+        "text": "mano se percebeu que o Nando fala fala fala e nunca prova absolutamente nada?",
+        "timestamp": 1790132400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzshuRh8PM0OfSzZlp4AaABAg.Ab4kcGLvl-nAb4lm9G-wFr",
+        "author": "@dan_alighieri",
+        "author_id": "UCA1WJZcUqUXzJkHe8m6vl-A",
+        "text": " @valete.kaballah  Assistiu vendado com a aba no mudo?",
+        "timestamp": 1790132400,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzshuRh8PM0OfSzZlp4AaABAg.Ab4kcGLvl-nAb4uGHGNolI",
+        "author": "@Gabiruhbr",
+        "author_id": "UCf7LJ8pLBJZt3dvejKGtpnw",
+        "text": "​​ @dan_alighieri kra, ele até que leva evidencias, mas são evidências fracas. Tipo, ele falando da conexão do MBL com Curtis. Curtis não é nazista, apesar de ter falas infelizes para pessoas de mente fechada. Sobre o Phelic Man, foram apenas suposições sem nada evidenciado. \nEu acho que o MBL na tentativa de ganhar apoio estrangeiro, já que uma boa parte da direita americana já apoia o Bolsonarismo, eles relaxaram no filtro, mas ainda sim não tem nada que sustente o MBL ser nazista.",
+        "timestamp": 1790136000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzshuRh8PM0OfSzZlp4AaABAg.Ab4kcGLvl-nAb5kikZoJwE",
+        "author": "@dan_alighieri",
+        "author_id": "UCA1WJZcUqUXzJkHe8m6vl-A",
+        "text": " @Gabiruhbr  O renan santos aplaudindo quando falam sobre o kurtis é evidência fraca? Saquei.\n\nMBL não tem apoio nem aqui no Brasil aí foi buscar apoio de gringo? entendi.\n\nE depois os argumentos do Nando que são fracos.",
+        "timestamp": 1790164800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzshuRh8PM0OfSzZlp4AaABAg.Ab4kcGLvl-nAb5oO2hcS9o",
+        "author": "@Gabiruhbr",
+        "author_id": "UCf7LJ8pLBJZt3dvejKGtpnw",
+        "text": "​​​ @dan_alighieri Já falei que Curtis não é nazista, apesar de ter falas infelizes sim. Obs: o mesmo é de família judia\nSe eu falar assim \"Hitler foi um dos maiores líderes que o mundo já teve\" isso significa que sou nazista? Obviamente não, pois isso é um fato. As falas do Curtis são tipo essas, mas se você procurar bem saber o que ele defende, verás que é o contrário do Nazismo.\n\nSobre o Phelic Man, este é nazista assumido, mas o Nando não trouxe nenhuma evidência concreta da conexão deste kra com Renan Santos. Até onde vi, foram só suposições. Ele escreveu sim um texto elogiando o MBL, e o MBL respondeu que gostou do texto, mas será que eles sabiam quem era este kra? \n\n\"MbL foi buscar apoio lá?\" Sim, hue... faz sentido vendo que até então toda direita americana apoiava l Bolsonarismo. O Renan viajou pra lá pra conhecer a galera de Curtis, não há nenhuma evidência de que ele foi ver esse Phalic Man.",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzshuRh8PM0OfSzZlp4AaABAg.Ab4kcGLvl-nAb5t0k9-3Xq",
+        "author": "@dan_alighieri",
+        "author_id": "UCA1WJZcUqUXzJkHe8m6vl-A",
+        "text": " @Gabiruhbr  1. Um negro pode ser racista?\nAté onde eu sei, o cara ser descendente de judeu não impede ele de falar coisas que beiram o nazifacismo. (não é n4z1 é SABOOOR n4z1 kkkkkkkk)\n\n2. SE não sabiam, erraram pois pelo que foi mostrado bastava entrar no pefil do cara pra ver que coisa boa não era, e se sabiam erraram da mesma forma, mas quando você tem um grupo que atira pra todo lado buscando apoio de várias vertentes é natural que uma hora o apoio vem, e pode ser de formas hediondas.\n\nRenan pode negar que conhece o phalic, mas não vi nenhum vídeo do Renan/Athur falando \"SOMOS ESTRITAMENTE CONTRA O NEON4Z1SMO, QUALQUER UM QUE TIVER QUALQUER RELAÇÃO COM O PARTIDO E SEQUER BRINCAR SOBRE O ASSUNTO SERÁ EXPULSO E DENUNCIADO À POLÍCIA\". Até agora foi só desculpas e desculpas, sempre tirando os deles da reta, eles não falam isso pq sabem que cativaram esse tipo de público e não querem perder.",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzshuRh8PM0OfSzZlp4AaABAg.Ab4kcGLvl-nAb5v8_Srhcn",
+        "author": "@Gabiruhbr",
+        "author_id": "UCf7LJ8pLBJZt3dvejKGtpnw",
+        "text": "​​ @dan_alighieri 1- Sim! Um negro pode ser racista. Mas como falei, o que Curtis defende é diferente do nazismo, mas ele é sim um idiota. Eu super critico o MBL ter dado voz pra um kra desses.\n\n2- A crítica é válida. Não dá pra controlar de quem veio os elogios.\n\n3- Tem vídeos sim. O Kim já falou, o Guto já falou, sobre Arthur e Renan especificamente, já falaram, mas não seibte informar em qual conteúdo.\n\nKra, é forçado de mais querer taxar o MBL de nazista",
+        "timestamp": 1790169900,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy5ll0S8rGfEia3GWl4AaABAg",
+        "author": "@RyanKG1",
+        "author_id": "UCUdNBIZ8jgayorDwshV3Thw",
+        "text": "Por favor, alguém me diga que não sou apenas eu que estou totalmente ao lado do Nando no meio desse mar de comentários burros e felinos.",
+        "timestamp": 1790132400,
+        "like_count": 3,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy5ll0S8rGfEia3GWl4AaABAg.Ab4kUBXiXUrAb4mg4LMgj4",
+        "author": "@taspannn",
+        "author_id": "UCAwEgWceLgvB45d51pOPwCA",
+        "text": "Não adianta espernear amigo, eu era inscrito do Nando, até perceber que ele deturpa fatos e apaga comentários quando alguém questiona algo. Depois que você vê o outro lado, percebe o quanto ele mente. Veja o documentário completo e tire suas conclusões. Existe até promessa de cargos em gabinetes para aqueles que estão dispostos a mentir.",
+        "timestamp": 1790132400,
+        "like_count": 6,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy5ll0S8rGfEia3GWl4AaABAg.Ab4kUBXiXUrAb4kynTCeCC",
+        "author": "@Vikramottungadeva",
+        "author_id": "UChgyTeQz33AR9GY0P10qfeg",
+        "text": "A maioria dos fãs do MBL não tem nem idade pra votar",
+        "timestamp": 1790132400,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy5ll0S8rGfEia3GWl4AaABAg.Ab4kUBXiXUrAb4mQ1YM7o4",
+        "author": "@dan_alighieri",
+        "author_id": "UCA1WJZcUqUXzJkHe8m6vl-A",
+        "text": "É que eles são mais engajados, esse é o problema dos idiotas, eles fazem muito barulho...\n\nmas se você olhar direitinho, tem 50 e poucos comentários, no vídeo agora tá com 2k de views no momento que eu tô te respondendo.\n\n50/2.000 que é exatamente 3%, que é o Renan tem de intenção de votos kkkkkkkk",
+        "timestamp": 1790132400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy5ll0S8rGfEia3GWl4AaABAg.Ab4kUBXiXUrAb4pvGAQFeN",
+        "author": "@moisescosta4364",
+        "author_id": "UCzA6HInlZzOwxpoIGK6W9YA",
+        "text": "​ @dan_alighieri quando te respondo, já eram 107",
+        "timestamp": 1790136000,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgxyK9nPvV8jfavJF-B4AaABAg",
+        "author": "@Luisquerdo",
+        "author_id": "UCxrDF6xzx9aESRg5TdN1PAw",
+        "text": "6:27  Cara, essa treta do MBL com o Curtis Yarvin é bizarra porque os dois lados têm um ponto, dependendo de como você olha.Por um lado, o Nando Moura tá certo no argumento principal: o Yarvin (que escrevia como Mencius Moldbug) realmente tem um histórico pesado com textos sobre racismo científico e eugenia. Para o público conservador e cristão, ver o MBL trazendo esse cara pro Brasil e dando palco pra ele pareceu um soco no estômago e o abandono de qualquer limite moral.Por outro lado, o MBL não trouxe o cara sem querer. Eles sabiam exatamente quem ele era. A estratégia ali parece ser puramente pragmática: tentar colar na ala mais influente e bilionária da direita americana (aquela turma do Vale do Silício ligada ao Peter Thiel e ao JD Vance) para tentar criar uma \"vanguarda intelectual\" aqui no Brasil e chutar o bolsonarismo pra escanteio. Eles usam aquela velha desculpa de que \"escutar e debater não significa concordar\", mas o preço que estão pagando na reputação é gigantesco.No fim das contas, o MBL que nasceu defendendo liberalismo clássico em 2014 agora tá flertando com \"autoritarismo de CEO\". Se isso é evolução ou desespero por espaço, o tempo vai dizer. Mas o fato da treta ter virado processo na Justiça mostra que o estrago na imagem já tá feito.O que vocês acham? O MBL errou feio na mão ou isso é só o jogo político de alto nível? \n\nNa moral, pra mim isso foi sim o erro grave",
+        "timestamp": 1790132400,
+        "like_count": 1,
+        "reply_count": 0
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@vitoraquino7320",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 5,
+        "emoji_puro": true,
+        "texto": "🤣🤣🤣🤣🤣"
+      },
+      {
+        "autor": "@ryanjo530",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "KKKKKKKKKKKK"
+      },
+      {
+        "autor": "@henriquelima7852",
+        "likes": 0,
+        "h_char": 1.58,
+        "chars": 3,
+        "emoji_puro": false,
+        "texto": "Bot"
+      },
+      {
+        "autor": "@erthalgabriel",
+        "likes": 0,
+        "h_char": 1.79,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "bot..."
+      },
+      {
+        "autor": "@user_829-y9z",
+        "likes": 0,
+        "h_char": 1.85,
+        "chars": 19,
+        "emoji_puro": false,
+        "texto": "Bot kkkkkkkkkkk sfd"
+      },
+      {
+        "autor": "@elyabefernandes",
+        "likes": 0,
+        "h_char": 2.0,
+        "chars": 4,
+        "emoji_puro": false,
+        "texto": "real"
+      },
+      {
+        "autor": "@joegpapst",
+        "likes": 0,
+        "h_char": 2.28,
+        "chars": 10,
+        "emoji_puro": false,
+        "texto": "entao kkkk"
+      },
+      {
+        "autor": "@ruyneto2007",
+        "likes": 0,
+        "h_char": 2.58,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "Fonte?"
+      },
+      {
+        "autor": "@isaachenrique7881",
+        "likes": 0,
+        "h_char": 2.73,
+        "chars": 10,
+        "emoji_puro": false,
+        "texto": "Nando Neto"
+      },
+      {
+        "autor": "@lucasmaia8375",
+        "likes": 0,
+        "h_char": 2.73,
+        "chars": 14,
+        "emoji_puro": false,
+        "texto": "Monark Moura 😮"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@dan_alighieri",
+        "likes": 0,
+        "h_char": 5.07,
+        "chars": 904,
+        "emoji_puro": false,
+        "texto": " @Gabiruhbr  1. Um negro pode ser racista?\nAté onde eu sei, o cara ser descendente de judeu não impede ele de falar coisas que beiram o nazifacismo. (não é n4z1 é SABOOOR n4z1 kkkkkkkk)\n\n2. SE não sabiam, erraram pois pelo que foi mostrado bastava entrar no pefil do cara pra ver que coisa boa não era, e se sabiam erraram da mesma forma, mas quando você tem um grupo que atira pra todo lado buscando apoio de várias vertentes é natural que uma hora o apoio vem, e pode ser de formas hediondas.\n\nRenan pode negar que conhece o phalic, mas não vi nenhum vídeo do Renan/Athur falando \"SOMOS ESTRITAMENTE CONTRA O NEON4Z1SMO, QUALQUER UM QUE TIVER QUALQUER RELAÇÃO COM O PARTIDO E SEQUER BRINCAR SOBRE O ASSUNTO SERÁ EXPULSO E DENUNCIADO À POLÍCIA\". Até agora foi só desculpas e desculpas, sempre tirando os deles da reta, eles não falam isso pq sabem que cativaram esse tipo de público e não querem perder."
+      },
+      {
+        "autor": "@Gabiruhbr",
+        "likes": 0,
+        "h_char": 4.77,
+        "chars": 462,
+        "emoji_puro": false,
+        "texto": "​​ @dan_alighieri 1- Sim! Um negro pode ser racista. Mas como falei, o que Curtis defende é diferente do nazismo, mas ele é sim um idiota. Eu super critico o MBL ter dado voz pra um kra desses.\n\n2- A crítica é válida. Não dá pra controlar de quem veio os elogios.\n\n3- Tem vídeos sim. O Kim já falou, o Guto já falou, sobre Arthur e Renan especificamente, já falaram, mas não seibte informar em qual conteúdo.\n\nKra, é forçado de mais querer taxar o MBL de nazista"
+      },
+      {
+        "autor": "@IllustriousUnknown416",
+        "likes": 0,
+        "h_char": 4.68,
+        "chars": 1377,
+        "emoji_puro": false,
+        "texto": "​ @Wakai.  foi uma comparação esdrúxula justamente pra deixar muito CLARO que essa narrativa de \"apenas um cidadão\" não cola, \"um cidadão\" pode ter muito poder em mãos nos dias de hoje. Se vc não conseguiu entender isso, desculpa, aí eu não posso fazer nada...\n\nE, blz, vc pode achar o MBL/Missão \"uns lixos\", é o seu ponto de vista, baseado nas suas convicções e na sua visão de mundo. Não quero mudar isso. Mas, seja honesto. Vc viu o vídeo do Arthur hoje ao meio dia? Vc viu o podcast do Vilela? E não acha que o Nando é PELO MENOS tão \"lixo\" quanto vc julga o MBL ser (pelo menos da mesma categoria)? Sinceramente, se vc disser que não vc está sendo incoerente ao extremo e perde toda e qualquer credibilidade.\n\nSobre os processos. De novo, se vc tivesse assistido aos vídeos do Arthur (e saído um pouco da sua bolha, ou \"procurado as informações\" como alega fazer), saberia que tudo está nas mãos da polícia civil e PF. Se vc saísse um pouco da sua bolha, vc também saberia que o Nando já perdeu INÚMEROS processos pros caras. Mais de 50 vídeos removidos. E agora, como Renan é candidato à Presidência, é com a PF e com o TSE, as coisas andam de forma muito mais rápdia. É que o Nando não fala nos vídeos dele, e apaga os comentários, então vcs vivem no mundinho colorido de vcs, consumidos pela narrativa dominante que ele cria e alimenta lá. Mas o mundo real é diferente"
+      },
+      {
+        "autor": "@iagomoronitv",
+        "likes": 0,
+        "h_char": 4.67,
+        "chars": 136,
+        "emoji_puro": false,
+        "texto": "O cara não para de mentir kkkkkkk' sem credibilidade alguma!!! Doido é quem ainda da audiência para esse maluco. HIPÓCRITA E COVARDE!!!!"
+      },
+      {
+        "autor": "@Gabiruhbr",
+        "likes": 0,
+        "h_char": 4.66,
+        "chars": 915,
+        "emoji_puro": false,
+        "texto": "​​​ @dan_alighieri Já falei que Curtis não é nazista, apesar de ter falas infelizes sim. Obs: o mesmo é de família judia\nSe eu falar assim \"Hitler foi um dos maiores líderes que o mundo já teve\" isso significa que sou nazista? Obviamente não, pois isso é um fato. As falas do Curtis são tipo essas, mas se você procurar bem saber o que ele defende, verás que é o contrário do Nazismo.\n\nSobre o Phelic Man, este é nazista assumido, mas o Nando não trouxe nenhuma evidência concreta da conexão deste kra com Renan Santos. Até onde vi, foram só suposições. Ele escreveu sim um texto elogiando o MBL, e o MBL respondeu que gostou do texto, mas será que eles sabiam quem era este kra? \n\n\"MbL foi buscar apoio lá?\" Sim, hue... faz sentido vendo que até então toda direita americana apoiava l Bolsonarismo. O Renan viajou pra lá pra conhecer a galera de Curtis, não há nenhuma evidência de que ele foi ver esse Phalic Man."
+      },
+      {
+        "autor": "@Gabiruhbr",
+        "likes": 0,
+        "h_char": 4.66,
+        "chars": 220,
+        "emoji_puro": false,
+        "texto": "​ @Luiz-m7j3j Não tem fanáticos, mano. A gente não passa pano. Nossa militância é a que mais cobra os políticos. Só pra tu ter ideia, quando a hipocrisia do Guto foi exposta, todo mundo do MBL tava pedindo a cabeça dele."
+      },
+      {
+        "autor": "@Amber2077Music",
+        "likes": 0,
+        "h_char": 4.63,
+        "chars": 251,
+        "emoji_puro": false,
+        "texto": "TSE= Proíbe Nando Moura de vincular MBL com movimentos Neonazi porque já foi julgado e Nando Moura perdeu tendo dezenas de vídeos derrubados por ordem judicial.... Nando Moura no Flow = MBL tem laços com Phelic Man um Neonazi... alguém conta pro Igor?"
+      },
+      {
+        "autor": "@debyttt1",
+        "likes": 0,
+        "h_char": 4.6,
+        "chars": 109,
+        "emoji_puro": false,
+        "texto": "Um simples fazendeiro fazendo a sua COLHEITA. É só um musicionista que não gosta de se envolver com política."
+      },
+      {
+        "autor": "@julee_11",
+        "likes": 0,
+        "h_char": 4.59,
+        "chars": 79,
+        "emoji_puro": false,
+        "texto": "​​ @LolizinhaFGC pede pra alguém te ajudar a entender, não é tão difícil assim."
+      },
+      {
+        "autor": "@dan_alighieri",
+        "likes": 0,
+        "h_char": 4.59,
+        "chars": 299,
+        "emoji_puro": false,
+        "texto": "É que eles são mais engajados, esse é o problema dos idiotas, eles fazem muito barulho...\n\nmas se você olhar direitinho, tem 50 e poucos comentários, no vídeo agora tá com 2k de views no momento que eu tô te respondendo.\n\n50/2.000 que é exatamente 3%, que é o Renan tem de intenção de votos kkkkkkkk"
+      }
+    ]
+  }
+}

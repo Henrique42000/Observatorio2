@@ -1,0 +1,171 @@
+{
+  "total_messages": 45,
+  "video_id": "MSyI-XWEyTI",
+  "telemetria": {
+    "total_com_timestamp": 45,
+    "total_sem_timestamp": 0,
+    "granularidade": {
+      "mensagens_com_timestamp": 45,
+      "resolucao_mediana_seg": 86400,
+      "pct_alinhado_a_hora": 0,
+      "pct_alinhado_a_dia": 100,
+      "buckets_distintos": 2,
+      "bucket_seg": 86400,
+      "cadencia_valida": false,
+      "motivo": "resolução temporal de 86400s → janelas de 1 dia; cadência por minuto é inexistente"
+    },
+    "cadencia_valida": false,
+    "bucket_seg": 86400,
+    "picos_anomalos": [],
+    "distribuicao_horaria": [
+      {
+        "janela": "2026-12-07",
+        "unidade": "d",
+        "mensagens": 24,
+        "pct": 53.33
+      },
+      {
+        "janela": "2026-12-08",
+        "unidade": "d",
+        "mensagens": 21,
+        "pct": 46.67
+      }
+    ],
+    "periodo": {
+      "inicio": "2026-12-07 13:13:26",
+      "fim": "2026-12-08 21:43:26",
+      "duracao_minutos": 1950
+    },
+    "aviso": "resolução temporal de 86400s → janelas de 1 dia; cadência por minuto é inexistente",
+    "mensagens_fora_do_zscore": 0
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.761,
+      "media_shannon_palavra": 3.283,
+      "media_herdans_c": 0.984,
+      "sinteticos_estimados": 0,
+      "reacao_afetiva": 2,
+      "organicos_estimados": 41
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 45,
+    "textos_unicos": 42,
+    "pares_jaccard_confirmados": 3,
+    "grupos_near_dup": 1,
+    "total_scripts_confirmados": 0,
+    "total_scripts_suspeitos": 1,
+    "total_ruido_filtrado": 0,
+    "total_exact_scripts": 0,
+    "scripts_coordenados_multi_autor": [],
+    "scripts_suspeitos": [
+      {
+        "texto_amostra": "\"Ai, meu megafone!\"",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1,
+        "variacoes_distintas": 2,
+        "autores": [
+          "@mr.bruttis9335",
+          "@filipeanjo",
+          "@rafaelafth"
+        ],
+        "categoria": "SUSPEITO"
+      }
+    ],
+    "ruido_filtrado": [],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 38,
+    "autores_msg_unica": 31,
+    "total_perfis_suspeitos": 0,
+    "total_top_spammers": 0,
+    "top_autores_volume": [],
+    "total_contas_cadastradas": 3,
+    "top_spammers": [],
+    "perfis_suspeitos": [],
+    "contas_cadastradas_detectadas": [
+      {
+        "autor": "@jpbrilhante5373",
+        "author_id": "UC1iwwFvYbN3U1FxO0JCykcQ",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 72,
+        "polo": "Sem polo demonstrado (errata 2026-10-04)",
+        "status_certeza": "Watchlist ICD-203",
+        "videos_anteriores": 5
+      },
+      {
+        "autor": "@waychelb9439",
+        "author_id": "UCcxMDowQ8_NLJ8pYfeFNB9Q",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 63,
+        "polo": "Neutro / Misto",
+        "status_certeza": "Watchlist ICD-203",
+        "videos_anteriores": 3
+      },
+      {
+        "autor": "@PlumeriaObtusa",
+        "author_id": "UCXYOmUHzW0yLACXw6Tzxlww",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 15,
+        "polo": null,
+        "status_certeza": "Watchlist ICD-203",
+        "videos_anteriores": 1
+      }
+    ]
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 3.761,
+      "media_shannon_palavra": 3.283,
+      "media_herdans_c": 0.984,
+      "sinteticos_estimados": 0,
+      "reacao_afetiva": 2,
+      "organicos_estimados": 41
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [],
+    "total_ttps_detectados": 0
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [
+      {
+        "id": "E4",
+        "descricao": "3 contas previamente cadastradas na Watchlist ICD-203 ativas neste vídeo",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      }
+    ],
+    "inconsistencias": {
+      "H1": 1,
+      "H2": 0,
+      "H3": 0
+    },
+    "hipotese_vencedora": "H2: Militância Emocional Sem Coordenação Central",
+    "hipotese_nao_conclusiva": false,
+    "confianca_pct": 66,
+    "motivo": "H1 refutada; ausência de evidência direta de comando central favorece H2 por parcimônia."
+  }
+}

@@ -1,0 +1,537 @@
+{
+  "total_messages": 348,
+  "video_id": "Ro4nnNqespE",
+  "telemetria": {
+    "total_com_timestamp": 348,
+    "total_sem_timestamp": 0,
+    "granularidade": {
+      "mensagens_com_timestamp": 348,
+      "resolucao_mediana_seg": 86400,
+      "pct_alinhado_a_hora": 0,
+      "pct_alinhado_a_dia": 100,
+      "buckets_distintos": 4,
+      "bucket_seg": 86400,
+      "cadencia_valida": false,
+      "motivo": "resolução temporal de 86400s → janelas de 1 dia; cadência por minuto é inexistente"
+    },
+    "cadencia_valida": false,
+    "bucket_seg": 86400,
+    "picos_anomalos": [],
+    "distribuicao_horaria": [
+      {
+        "janela": "2026-12-06",
+        "unidade": "d",
+        "mensagens": 150,
+        "pct": 43.1
+      },
+      {
+        "janela": "2026-12-07",
+        "unidade": "d",
+        "mensagens": 138,
+        "pct": 39.66
+      },
+      {
+        "janela": "2026-12-08",
+        "unidade": "d",
+        "mensagens": 58,
+        "pct": 16.67
+      },
+      {
+        "janela": "2026-12-09",
+        "unidade": "d",
+        "mensagens": 2,
+        "pct": 0.57
+      }
+    ],
+    "periodo": {
+      "inicio": "2026-12-06 13:12:25",
+      "fim": "2026-12-09 00:26:55",
+      "duracao_minutos": 3555
+    },
+    "aviso": "resolução temporal de 86400s → janelas de 1 dia; cadência por minuto é inexistente",
+    "mensagens_fora_do_zscore": 0
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.692,
+      "media_shannon_palavra": 3.298,
+      "media_herdans_c": 0.982,
+      "sinteticos_estimados": 12,
+      "reacao_afetiva": 9,
+      "organicos_estimados": 305
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 348,
+    "textos_unicos": 339,
+    "pares_jaccard_confirmados": 1,
+    "grupos_near_dup": 1,
+    "total_scripts_confirmados": 0,
+    "total_scripts_suspeitos": 0,
+    "total_ruido_filtrado": 1,
+    "total_exact_scripts": 0,
+    "scripts_coordenados_multi_autor": [],
+    "scripts_suspeitos": [],
+    "ruido_filtrado": [
+      {
+        "texto_amostra": "O erro dela foi nao ter matado ele de uma vez",
+        "ocorrencias": 2,
+        "autores_distintos": 1,
+        "razao_autores": 0.5,
+        "variacoes_distintas": 1,
+        "autores": [
+          "@parkself.2073"
+        ],
+        "categoria": "AUTO_REPETICAO"
+      }
+    ],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 274,
+    "autores_msg_unica": 236,
+    "total_perfis_suspeitos": 0,
+    "total_top_spammers": 19,
+    "top_autores_volume": [
+      {
+        "autor": "@juliocesarferreiramarcelin4544",
+        "author_id": "UCGZQzg7mUSokQsDqJ8FzyZg",
+        "total_msgs": 10,
+        "entropia_char_media": 3.915,
+        "entropia_palavra_media": 3.099,
+        "ttr_global": 0.851,
+        "single_topic_ratio": 0.2,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@lis_adm9321",
+        "author_id": "UCbKaIVnESxB0NHN0hAm3CsA",
+        "total_msgs": 8,
+        "entropia_char_media": 4.04,
+        "entropia_palavra_media": 3.6,
+        "ttr_global": 0.72,
+        "single_topic_ratio": 0.625,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@JoãoBrito-i8c",
+        "author_id": "UCXiohjJGKa1c4l7RjfZCFOg",
+        "total_msgs": 5,
+        "entropia_char_media": 3.878,
+        "entropia_palavra_media": 3.396,
+        "ttr_global": 0.827,
+        "single_topic_ratio": 0.4,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@Thalyamedeirosc",
+        "author_id": "UCwYffjL9MuFpFlDfSm5aB-w",
+        "total_msgs": 4,
+        "entropia_char_media": 3.981,
+        "entropia_palavra_media": 3.995,
+        "ttr_global": 0.833,
+        "single_topic_ratio": 0.25,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@ClaraOverkill-s5r",
+        "author_id": "UCyCQ9Q4iZNXQbe0AsULtpUw",
+        "total_msgs": 4,
+        "entropia_char_media": 3.793,
+        "entropia_palavra_media": 3.328,
+        "ttr_global": 0.886,
+        "single_topic_ratio": 0.25,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@dandaracomenta",
+        "author_id": "UCBd9QFFYboFCR6mGQryPoYA",
+        "total_msgs": 4,
+        "entropia_char_media": 3.517,
+        "entropia_palavra_media": 1.952,
+        "ttr_global": 0.882,
+        "single_topic_ratio": 0.25,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@3wtz",
+        "author_id": "UC_O8JP4H81orWib0xVbtxXA",
+        "total_msgs": 3,
+        "entropia_char_media": 4.095,
+        "entropia_palavra_media": 4.746,
+        "ttr_global": 0.739,
+        "single_topic_ratio": 0.333,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@karengmss",
+        "author_id": "UCsb7xZb4IxsZMqr1tyIR_Ew",
+        "total_msgs": 3,
+        "entropia_char_media": 3.923,
+        "entropia_palavra_media": 3.294,
+        "ttr_global": 0.9,
+        "single_topic_ratio": 0.333,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@driizzp",
+        "author_id": "UCmjP8ET8EK-DgjswR0h2Fjg",
+        "total_msgs": 3,
+        "entropia_char_media": 4.077,
+        "entropia_palavra_media": 4.085,
+        "ttr_global": 0.831,
+        "single_topic_ratio": 0.667,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@_estanilo",
+        "author_id": "UCj7KfyV4UY35I-df1V9zdSg",
+        "total_msgs": 3,
+        "entropia_char_media": 3.39,
+        "entropia_palavra_media": 2.107,
+        "ttr_global": 0.938,
+        "single_topic_ratio": 0.333,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@YasminRodriguez-y9f4r",
+        "author_id": "UC3WplhTqGcYa0f5dqdhspxA",
+        "total_msgs": 3,
+        "entropia_char_media": 3.833,
+        "entropia_palavra_media": 2.774,
+        "ttr_global": 1,
+        "single_topic_ratio": 0.333,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@camiladesouza6674",
+        "author_id": "UCx4a2Gec13hgTQlo3pqIgFQ",
+        "total_msgs": 3,
+        "entropia_char_media": 4.139,
+        "entropia_palavra_media": 4.667,
+        "ttr_global": 0.716,
+        "single_topic_ratio": 0.667,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@scarletbae2702",
+        "author_id": "UCuaIvc5jSTHGItLrN-gHqEQ",
+        "total_msgs": 3,
+        "entropia_char_media": 4.173,
+        "entropia_palavra_media": 4.357,
+        "ttr_global": 0.663,
+        "single_topic_ratio": 0.667,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@BLENGUE",
+        "author_id": "UCP4EcLnORw8MTrtkaMMUU-A",
+        "total_msgs": 3,
+        "entropia_char_media": 3.238,
+        "entropia_palavra_media": 2.464,
+        "ttr_global": 1,
+        "single_topic_ratio": 0.333,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@elanebatistam",
+        "author_id": "UC_A582bFetnK1P_7F8XOC7A",
+        "total_msgs": 3,
+        "entropia_char_media": 3.828,
+        "entropia_palavra_media": 3.492,
+        "ttr_global": 0.784,
+        "single_topic_ratio": 0.333,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      }
+    ],
+    "total_contas_cadastradas": 1,
+    "top_spammers": [
+      {
+        "autor": "@juliocesarferreiramarcelin4544",
+        "author_id": "UCGZQzg7mUSokQsDqJ8FzyZg",
+        "total_msgs": 10,
+        "entropia_char_media": 3.915,
+        "entropia_palavra_media": 3.099,
+        "ttr_global": 0.851,
+        "single_topic_ratio": 0.2,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@lis_adm9321",
+        "author_id": "UCbKaIVnESxB0NHN0hAm3CsA",
+        "total_msgs": 8,
+        "entropia_char_media": 4.04,
+        "entropia_palavra_media": 3.6,
+        "ttr_global": 0.72,
+        "single_topic_ratio": 0.625,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@JoãoBrito-i8c",
+        "author_id": "UCXiohjJGKa1c4l7RjfZCFOg",
+        "total_msgs": 5,
+        "entropia_char_media": 3.878,
+        "entropia_palavra_media": 3.396,
+        "ttr_global": 0.827,
+        "single_topic_ratio": 0.4,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@Thalyamedeirosc",
+        "author_id": "UCwYffjL9MuFpFlDfSm5aB-w",
+        "total_msgs": 4,
+        "entropia_char_media": 3.981,
+        "entropia_palavra_media": 3.995,
+        "ttr_global": 0.833,
+        "single_topic_ratio": 0.25,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@ClaraOverkill-s5r",
+        "author_id": "UCyCQ9Q4iZNXQbe0AsULtpUw",
+        "total_msgs": 4,
+        "entropia_char_media": 3.793,
+        "entropia_palavra_media": 3.328,
+        "ttr_global": 0.886,
+        "single_topic_ratio": 0.25,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@dandaracomenta",
+        "author_id": "UCBd9QFFYboFCR6mGQryPoYA",
+        "total_msgs": 4,
+        "entropia_char_media": 3.517,
+        "entropia_palavra_media": 1.952,
+        "ttr_global": 0.882,
+        "single_topic_ratio": 0.25,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@3wtz",
+        "author_id": "UC_O8JP4H81orWib0xVbtxXA",
+        "total_msgs": 3,
+        "entropia_char_media": 4.095,
+        "entropia_palavra_media": 4.746,
+        "ttr_global": 0.739,
+        "single_topic_ratio": 0.333,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@karengmss",
+        "author_id": "UCsb7xZb4IxsZMqr1tyIR_Ew",
+        "total_msgs": 3,
+        "entropia_char_media": 3.923,
+        "entropia_palavra_media": 3.294,
+        "ttr_global": 0.9,
+        "single_topic_ratio": 0.333,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@driizzp",
+        "author_id": "UCmjP8ET8EK-DgjswR0h2Fjg",
+        "total_msgs": 3,
+        "entropia_char_media": 4.077,
+        "entropia_palavra_media": 4.085,
+        "ttr_global": 0.831,
+        "single_topic_ratio": 0.667,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@_estanilo",
+        "author_id": "UCj7KfyV4UY35I-df1V9zdSg",
+        "total_msgs": 3,
+        "entropia_char_media": 3.39,
+        "entropia_palavra_media": 2.107,
+        "ttr_global": 0.938,
+        "single_topic_ratio": 0.333,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@YasminRodriguez-y9f4r",
+        "author_id": "UC3WplhTqGcYa0f5dqdhspxA",
+        "total_msgs": 3,
+        "entropia_char_media": 3.833,
+        "entropia_palavra_media": 2.774,
+        "ttr_global": 1,
+        "single_topic_ratio": 0.333,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@camiladesouza6674",
+        "author_id": "UCx4a2Gec13hgTQlo3pqIgFQ",
+        "total_msgs": 3,
+        "entropia_char_media": 4.139,
+        "entropia_palavra_media": 4.667,
+        "ttr_global": 0.716,
+        "single_topic_ratio": 0.667,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@scarletbae2702",
+        "author_id": "UCuaIvc5jSTHGItLrN-gHqEQ",
+        "total_msgs": 3,
+        "entropia_char_media": 4.173,
+        "entropia_palavra_media": 4.357,
+        "ttr_global": 0.663,
+        "single_topic_ratio": 0.667,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@BLENGUE",
+        "author_id": "UCP4EcLnORw8MTrtkaMMUU-A",
+        "total_msgs": 3,
+        "entropia_char_media": 3.238,
+        "entropia_palavra_media": 2.464,
+        "ttr_global": 1,
+        "single_topic_ratio": 0.333,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@elanebatistam",
+        "author_id": "UC_A582bFetnK1P_7F8XOC7A",
+        "total_msgs": 3,
+        "entropia_char_media": 3.828,
+        "entropia_palavra_media": 3.492,
+        "ttr_global": 0.784,
+        "single_topic_ratio": 0.333,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@indiaracorrea1108",
+        "author_id": "UCtnyIYqArMAijTY8s7Kc04w",
+        "total_msgs": 3,
+        "entropia_char_media": 3.944,
+        "entropia_palavra_media": 3.631,
+        "ttr_global": 0.661,
+        "single_topic_ratio": 0.667,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@maiconbraga-j8l",
+        "author_id": "UCdVN7YRvwZ0ZX4Vno8G32rg",
+        "total_msgs": 3,
+        "entropia_char_media": 0.862,
+        "entropia_palavra_media": 0,
+        "ttr_global": 1,
+        "single_topic_ratio": 0.333,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@Alin.Dreams",
+        "author_id": "UCFSPiBKWg8CxbaqoAjZoKnw",
+        "total_msgs": 3,
+        "entropia_char_media": 3.828,
+        "entropia_palavra_media": 3.141,
+        "ttr_global": 0.818,
+        "single_topic_ratio": 0.333,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@mundocornio6848",
+        "author_id": "UClYuwMI9-mSLoNAqQLvg_Aw",
+        "total_msgs": 3,
+        "entropia_char_media": 3.179,
+        "entropia_palavra_media": 1.195,
+        "ttr_global": 1,
+        "single_topic_ratio": 0.333,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      }
+    ],
+    "perfis_suspeitos": [],
+    "contas_cadastradas_detectadas": [
+      {
+        "autor": "@Jonas.G.A",
+        "author_id": "UCOufYMJQEDkpp67AnPjpNUw",
+        "total_msgs_aqui": 2,
+        "joined_date": "Indisponível",
+        "imc_score": 70,
+        "polo": null,
+        "status_certeza": "Watchlist ICD-203",
+        "videos_anteriores": 2
+      }
+    ]
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 3.692,
+      "media_shannon_palavra": 3.298,
+      "media_herdans_c": 0.982,
+      "sinteticos_estimados": 12,
+      "reacao_afetiva": 9,
+      "organicos_estimados": 305
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [
+      {
+        "ttp_id": "T0038",
+        "nome": "Segunda Tela / Ancoragem de Timestamps",
+        "evidencia": "36 comentários (10.3%) citam minutagens exatas do vídeo para guiar a leitura da audiência",
+        "grau_certeza": "78%",
+        "classificacao": "INFORMATIVO"
+      }
+    ],
+    "total_ttps_detectados": 1
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [],
+    "inconsistencias": {
+      "H1": 0,
+      "H2": 0,
+      "H3": 0
+    },
+    "hipotese_vencedora": "INCONCLUSIVO — base sem evidência discriminante",
+    "hipotese_nao_conclusiva": true,
+    "confianca_pct": 0,
+    "motivo": "0 evidências discriminantes: base reduzida ou sem sinais anômalos."
+  }
+}

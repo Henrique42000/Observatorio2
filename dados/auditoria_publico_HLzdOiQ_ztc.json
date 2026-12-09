@@ -1,0 +1,907 @@
+{
+  "video_id": "HLzdOiQ_ztc",
+  "gerado_em": "2026-12-09T05:15:10.382Z",
+  "total_comentarios": 210,
+  "autores_unicos": 177,
+  "duracao_video_seg": 2103,
+  "curtidas": {
+    "coletado": true,
+    "total_likes": 2947,
+    "media": 14.03,
+    "mediana": 0,
+    "maximo": 593,
+    "gini": 0.9078,
+    "pct_zero_likes": 51.9,
+    "concentracao_top5_pct": 52.7,
+    "concentracao_top10_pct": 69.9
+  },
+  "threads": {
+    "comentarios_raiz": 178,
+    "respostas": 32,
+    "taxa_resposta_pct": 15.2,
+    "raizes_com_resposta": 23,
+    "max_respostas_em_uma_raiz": 4,
+    "top_raizes": [
+      {
+        "raiz_id": "Ugyo3HuuBubTFMLtL494AaABAg",
+        "autor_raiz": "@malumcosta",
+        "respostas": 4,
+        "texto_raiz": "hoje quero dedicar esse comentário ao advogado da malévola: que o sr Dr. viva uma vida longa e sempre proteja essa pérola, essa menina de ouro e de coração puro"
+      },
+      {
+        "raiz_id": "Ugx9Rd_tSloUyUqv0p54AaABAg",
+        "autor_raiz": "@laryssafrota3727",
+        "respostas": 2,
+        "texto_raiz": "Ahh não Malévola e Jenny presas nãoooo!! Vou pra delegacia protestar"
+      },
+      {
+        "raiz_id": "UgwsYyfRJSz80Rmc7ex4AaABAg",
+        "autor_raiz": "@Thalyamedeirosc",
+        "respostas": 2,
+        "texto_raiz": "14:04 Bem Pablo Marçal quando tomou a cadeirada kkkkkkk num chororo danado"
+      },
+      {
+        "raiz_id": "Ugxx9emB0XAikM2oq_Z4AaABAg",
+        "autor_raiz": "@franciscofranca1428",
+        "respostas": 2,
+        "texto_raiz": "Eu não aguento essa vinheta kkkkkk parece que dura uns 5min"
+      },
+      {
+        "raiz_id": "Ugx4wyFHg-VLiqoRBJx4AaABAg.AdbUK5yCTxmAdcvcl7ftvQ",
+        "autor_raiz": "@MarinaAlvesFernandesRibeiro",
+        "respostas": 2,
+        "texto_raiz": "esse cara é engenheiro ou médico, não entendi"
+      },
+      {
+        "raiz_id": "Ugx84-HQK8mPG_jgsKJ4AaABAg",
+        "autor_raiz": "@erickconceicao5640",
+        "respostas": 2,
+        "texto_raiz": "Ela fez história né"
+      },
+      {
+        "raiz_id": "UgzfgZxCgXmD9Xmg5GJ4AaABAg",
+        "autor_raiz": "@liuyanghua",
+        "respostas": 2,
+        "texto_raiz": "Acho engraçado que a alcunha de Emgenheiro do seu nome é porque ele é engenheiro de alimentos"
+      },
+      {
+        "raiz_id": "Ugyo3HuuBubTFMLtL494AaABAg.AdbQhhtr0EhAdd1tjgSGYh",
+        "autor_raiz": "@Nathanielson",
+        "respostas": 1,
+        "texto_raiz": "O advogado dela teve ter tido Burnout umas ex coitado"
+      }
+    ]
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 135,
+      "escarnio": 34,
+      "indignacao": 8,
+      "elogio": 18,
+      "tecnico": 15
+    },
+    "percentual": {
+      "neutro": 64.3,
+      "escarnio": 16.2,
+      "indignacao": 3.8,
+      "elogio": 8.6,
+      "tecnico": 7.1
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Malévola Alves",
+      "mencoes": 42,
+      "pct": 20,
+      "likes_total": 1333
+    },
+    {
+      "ator": "Polícia / Justiça / Lei",
+      "mencoes": 6,
+      "pct": 2.9,
+      "likes_total": 152
+    },
+    {
+      "ator": "Engenheiro Léo / MBL",
+      "mencoes": 4,
+      "pct": 1.9,
+      "likes_total": 44
+    },
+    {
+      "ator": "Bolsonaro / Lula / Política",
+      "mencoes": 4,
+      "pct": 1.9,
+      "likes_total": 84
+    },
+    {
+      "ator": "3vê / Convidados / Haters",
+      "mencoes": 3,
+      "pct": 1.4,
+      "likes_total": 3
+    },
+    {
+      "ator": "RedCast / Red Pill",
+      "mencoes": 1,
+      "pct": 0.5,
+      "likes_total": 4
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 21,
+    "comentarios_distintos": 21,
+    "faixas_decimais": [
+      0,
+      2,
+      3,
+      2,
+      6,
+      3,
+      3,
+      1,
+      0,
+      1
+    ],
+    "citacoes": [
+      {
+        "segundos": 844,
+        "minuto": "14:04",
+        "autor": "@Thalyamedeirosc",
+        "likes": 57,
+        "trecho": "14:04 Bem Pablo Marçal quando tomou a cadeirada kkkkkkk num chororo danado"
+      },
+      {
+        "segundos": 331,
+        "minuto": "05:31",
+        "autor": "@MeuCelular-m3t",
+        "likes": 5,
+        "trecho": "Justiça pela mesa! 5:31"
+      },
+      {
+        "segundos": 438,
+        "minuto": "07:18",
+        "autor": "@Bifinhooo",
+        "likes": 3,
+        "trecho": "7:18 “tira ela daqui ou vai ter briga” kkkkk PÁH kkkkkkk ele ameaçando e tomando"
+      },
+      {
+        "segundos": 840,
+        "minuto": "14:00",
+        "autor": "@booseoksoonbss",
+        "likes": 3,
+        "trecho": "14:00 a jenny captou a tática deles! essa dualidade é de propósito. eles tentam construir um culto à personalidade de ser um \"\"quebrador de regras\"\" machao e vi"
+      },
+      {
+        "segundos": 1270,
+        "minuto": "21:10",
+        "autor": "@Nathanielson",
+        "likes": 3,
+        "trecho": "21:10 PERCEBA A PULSEIRINHA VERDE NO BRAÇO DELE KKKKKKKK igual o pablo marçal vsf MBL e PL tudo sairam do mesmo esgoto\nAinda falando como se tivesse \"aberto o  "
+      },
+      {
+        "segundos": 482,
+        "minuto": "08:02",
+        "autor": "@grzsr",
+        "likes": 3,
+        "trecho": "8:02 EXATO!!!"
+      },
+      {
+        "segundos": 1199,
+        "minuto": "19:59",
+        "autor": "@lisbelaxy",
+        "likes": 3,
+        "trecho": "19:59 AI N TO AGUENTANDO \n\n\"Você e eu temos a mesma força pq você é um homem biológico!\"\n\nela abre a testa dele\n\n\"COMO ELA TEM TANTA FORÇA???\""
+      },
+      {
+        "segundos": 926,
+        "minuto": "15:26",
+        "autor": "@thiagoapolinario4188",
+        "likes": 2,
+        "trecho": "15:26 começou... A Jenny referenciando os corriders, eu amo kkkkk"
+      },
+      {
+        "segundos": 1047,
+        "minuto": "17:27",
+        "autor": "@fynzione",
+        "likes": 2,
+        "trecho": "Não aguentei esse absorvente na testa KKKKKKKKKKKKKKKKKKKKKKKK 17:27"
+      },
+      {
+        "segundos": 829,
+        "minuto": "13:49",
+        "autor": "@Nathanielson",
+        "likes": 1,
+        "trecho": "13:49 tal qual pablo marçal fazendo todo um show pós cadeirada, sendo levado de ambulância com FITA VERDE (não urgente) e falando que sofreu um atentado"
+      },
+      {
+        "segundos": 1516,
+        "minuto": "25:16",
+        "autor": "@thiagoapolinario4188",
+        "likes": 1,
+        "trecho": "25:16 Jenny respeita, ele precisou de uma trans...fusão de sangue."
+      },
+      {
+        "segundos": 1023,
+        "minuto": "17:03",
+        "autor": "@juniormeireles6573",
+        "likes": 1,
+        "trecho": "Pior parte: 17:03, pqp! Tentativa de quê?    Cara se passou total!"
+      },
+      {
+        "segundos": 1183,
+        "minuto": "19:43",
+        "autor": "@Bifinhooo",
+        "likes": 0,
+        "trecho": "Ele falando que ela foi racista mas transfobia se equipara a racismo.\n\n19:43"
+      },
+      {
+        "segundos": 1183,
+        "minuto": "19:43",
+        "autor": "@Bifinhooo",
+        "likes": 0,
+        "trecho": "“Em nenhum momento eu quis agredir” mas ameacou né pq falou que se n tirasse ela ia dar briga/merda e aí tomou uma na fuça 19:43"
+      },
+      {
+        "segundos": 1464,
+        "minuto": "24:24",
+        "autor": "@unic_will",
+        "likes": 0,
+        "trecho": "24:24 Agradece a Deus pela ressaca 🗣️"
+      },
+      {
+        "segundos": 2032,
+        "minuto": "33:52",
+        "autor": "@unic_will",
+        "likes": 0,
+        "trecho": "33:52 Total! Por bem ou por mal, ele apanhou. Bem feito!"
+      },
+      {
+        "segundos": 536,
+        "minuto": "08:56",
+        "autor": "@eriveltofilho8431",
+        "likes": 0,
+        "trecho": "8:56 né que funcionou kakakaka"
+      },
+      {
+        "segundos": 358,
+        "minuto": "05:58",
+        "autor": "@isamiaau",
+        "likes": 0,
+        "trecho": "5:58 agressivo? Quem tacou um trem na cabeça dele foi a malevola 😅 tanto q tinha gente segurando ela pq ela é descontrolada. Ninguém precisou agarrar o caba pq"
+      },
+      {
+        "segundos": 1287,
+        "minuto": "21:27",
+        "autor": "@Bifinhooo",
+        "likes": 0,
+        "trecho": "Imagina o quanto ele deve comer pra ter essa barriga com 1.90 21:27"
+      },
+      {
+        "segundos": 874,
+        "minuto": "14:34",
+        "autor": "@alafolieee",
+        "likes": 0,
+        "trecho": "14:34 \"e quem q é essa f... menina aqui?\" KKKKKKKKKKKKKKK LINDO DMS VER O MEDIA TRAINING DA NENE EM AÇÃO"
+      },
+      {
+        "segundos": 875,
+        "minuto": "14:35",
+        "autor": "@nekootaku1747",
+        "likes": 0,
+        "trecho": "14:35 essa rap- menina... 😊"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.778,
+    "h_char_mediana": 3.88,
+    "abaixo_limiar_sintetico": 2,
+    "reacao_afetiva_sem_conteudo": 2
+  },
+  "brigading": {
+    "aplicavel": true,
+    "fonte": "live_chat_replay",
+    "resolucao_mediana_seg": 1,
+    "picos_z_maior_3": [
+      {
+        "janela": "00:00",
+        "mensagens": 18,
+        "z_score": 4.94
+      }
+    ]
+  },
+  "reviravoltas_ironicas": [],
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "Ugyo3HuuBubTFMLtL494AaABAg",
+        "author": "@malumcosta",
+        "likes": 593,
+        "is_reply": false,
+        "text": "hoje quero dedicar esse comentário ao advogado da malévola: que o sr Dr. viva uma vida longa e sempre proteja essa pérola, essa menina de ouro e de coração puro",
+        "tempo_relativo": "2 weeks ago (edited)"
+      },
+      {
+        "id": "UgwjrsY2aWGZYC8cfgl4AaABAg",
+        "author": "@danielferreirapsi",
+        "likes": 435,
+        "is_reply": false,
+        "text": "Depois de anos de estudo, chegamos à conclusão de que a cura pra transfobia é uma megafonada na testa",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzI6yVj79-QoWKK_ap4AaABAg",
+        "author": "@cahrou",
+        "likes": 180,
+        "is_reply": false,
+        "text": "Se 2026 tivesse um rosto, seria o rosto da nossa menina Malévola Alves.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgwqPb4iwQqRuGy1CEF4AaABAg",
+        "author": "@insolvivel",
+        "likes": 177,
+        "is_reply": false,
+        "text": "dps que ele levou a camerada, até os pronomes acertou",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugz0QQgEvF8oz4i7ajx4AaABAg",
+        "author": "@kaykygomesg",
+        "likes": 167,
+        "is_reply": false,
+        "text": "A Malevola viveu uns 5 anos só esse ano, do tanto que causou kkkkkkkkkkkkk",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugx9Rd_tSloUyUqv0p54AaABAg",
+        "author": "@laryssafrota3727",
+        "likes": 141,
+        "is_reply": false,
+        "text": "Ahh não Malévola e Jenny presas nãoooo!! Vou pra delegacia protestar",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugxq-WZkA7livFP6JZx4AaABAg",
+        "author": "@AnaQuerFalar",
+        "likes": 105,
+        "is_reply": false,
+        "text": "“Agressão por divergência política” Como se o discurso transfobico dele não MATASSE!! Imbecil!!!",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugx84-HQK8mPG_jgsKJ4AaABAg",
+        "author": "@erickconceicao5640",
+        "likes": 94,
+        "is_reply": false,
+        "text": "Ela fez história né",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugyo3HuuBubTFMLtL494AaABAg.AdbQhhtr0EhAdbThetYcdH",
+        "author": "@maiconviniciospeil1900",
+        "likes": 91,
+        "is_reply": true,
+        "text": "Querido, esse advogado vai precisar se aposentar mais cedo, como trabalha",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzsRzz5Kezn1IJcl3F4AaABAg",
+        "author": "@t_t_fbo",
+        "likes": 77,
+        "is_reply": false,
+        "text": "o Auge ela TACANDO com a mão ESQUERDA o megafone kkkkkkkkkkkkkkk EU TO É MORTA #Lula13",
+        "tempo_relativo": "2 weeks ago (edited)"
+      },
+      {
+        "id": "UgxiyTArMF4GkjMiQ8x4AaABAg",
+        "author": "@elittlemi",
+        "likes": 71,
+        "is_reply": false,
+        "text": "A Mah merece uma retrospectiva babado de fim de ano!!!",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzqBTV6L8pF0BcEZid4AaABAg",
+        "author": "@matheuscosta8641",
+        "likes": 70,
+        "is_reply": false,
+        "text": "Oq estragou a Malévola,  foi anunciar bets, tirando isso eu sempre tô do lado da doida.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgwjrsY2aWGZYC8cfgl4AaABAg.AdbO_DURWn3AdbWTm_7kXB",
+        "author": "@dri_w",
+        "likes": 68,
+        "is_reply": true,
+        "text": "Cura pra qualquer preconceito é meter a pessoa de porrada 😂",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgwsYyfRJSz80Rmc7ex4AaABAg",
+        "author": "@Thalyamedeirosc",
+        "likes": 57,
+        "is_reply": false,
+        "text": "14:04 Bem Pablo Marçal quando tomou a cadeirada kkkkkkk num chororo danado",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugxx9emB0XAikM2oq_Z4AaABAg",
+        "author": "@franciscofranca1428",
+        "likes": 44,
+        "is_reply": false,
+        "text": "Eu não aguento essa vinheta kkkkkk parece que dura uns 5min",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzvakVt3sO2H6tClXl4AaABAg",
+        "author": "@natancrr",
+        "likes": 41,
+        "is_reply": false,
+        "text": "Malevola e Nenê em Tremembé III 😭❤️‍🩹",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugxn1lxzwYDwdnfVcZt4AaABAg",
+        "author": "@AlessandraStudy",
+        "likes": 38,
+        "is_reply": false,
+        "text": "Ele é um sonso... Um homem que bate na mesa e começa a levantar a voz pra qualquer mulher não quer outra coisa a não ser intimidá-la. Malévola foi um exemplo de como todas nós devemos e podemos reagir, não se intimidem diante de qualquer barrigudo que se acha melhor que vcs",
+        "tempo_relativo": "13 days ago"
+      },
+      {
+        "id": "Ugx4wyFHg-VLiqoRBJx4AaABAg",
+        "author": "@Nathanielson",
+        "likes": 35,
+        "is_reply": false,
+        "text": "O  Engenheiro Leo também foi a mesma pessoa incentivou as pessoas a abortarem bebês autistas e com sindrome de Down (eugenismo e burro)",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgxSR8EEqPujPTeIFsx4AaABAg",
+        "author": "@patriciac.a.1614",
+        "likes": 31,
+        "is_reply": false,
+        "text": "😱😱 meu deus\nmas a bateria tá bem?",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzelkTYkD_iIKkZJrt4AaABAg",
+        "author": "@MariaelizorlandiaGomesdesousa",
+        "likes": 27,
+        "is_reply": false,
+        "text": "Olha eu sou psicólogo, tenho especialização em comunicação não violenta, mas no fim das contas sejamos mais malévola.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugyo3HuuBubTFMLtL494AaABAg.AdbQhhtr0EhAdbWsMDHdcX",
+        "author": "@justmeyouknow",
+        "likes": 27,
+        "is_reply": true,
+        "text": "Ele tem o difícil trabalho de proteger a menina dos nossos olhos, não é uma profissão, é uma causa!",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugx9Rd_tSloUyUqv0p54AaABAg.AdbQyGdJOm-AdbWa6DL07C",
+        "author": "@matheusrrkortz",
+        "likes": 27,
+        "is_reply": true,
+        "text": "Tremembé 3 vai estremecer",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgxIVh5uz-05RVhAh254AaABAg",
+        "author": "@diabllan",
+        "likes": 25,
+        "is_reply": false,
+        "text": "mulheres cis criticando a malevola sendo que se elas conseguissem lidar com o machismo da mesma forma que a malevola lida com a transfobia a história seria outra",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugw28KsMGTrAe42KiHp4AaABAg",
+        "author": "@paulomuchon",
+        "likes": 20,
+        "is_reply": false,
+        "text": "a maior rockstar do brasil",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugx84-HQK8mPG_jgsKJ4AaABAg.AdbOd6SjhoZAdbSQkTkz87",
+        "author": "@aqueronte2",
+        "likes": 20,
+        "is_reply": true,
+        "text": "Ela FAZ historia, continuamente",
+        "tempo_relativo": "2 weeks ago"
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgwsYyfRJSz80Rmc7ex4AaABAg",
+        "author": "@Thalyamedeirosc",
+        "likes": 57,
+        "is_reply": false,
+        "text": "14:04 Bem Pablo Marçal quando tomou a cadeirada kkkkkkk num chororo danado",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgxCqHXW9SEFJ7aSYpR4AaABAg",
+        "author": "@MeuCelular-m3t",
+        "likes": 5,
+        "is_reply": false,
+        "text": "Justiça pela mesa! 5:31",
+        "tempo_relativo": "13 days ago"
+      },
+      {
+        "id": "UgxMSVXO-2PZwZ8EmfJ4AaABAg",
+        "author": "@Bifinhooo",
+        "likes": 3,
+        "is_reply": false,
+        "text": "7:18 “tira ela daqui ou vai ter briga” kkkkk PÁH kkkkkkk ele ameaçando e tomando",
+        "tempo_relativo": "12 days ago"
+      },
+      {
+        "id": "UgxaV4fVZEahwptNyn54AaABAg",
+        "author": "@booseoksoonbss",
+        "likes": 3,
+        "is_reply": false,
+        "text": "14:00 a jenny captou a tática deles! essa dualidade é de propósito. eles tentam construir um culto à personalidade de ser um \"\"quebrador de regras\"\" machao e viril e ao msm tempo se vitimizam o tempo todo pra base deles sentir indignação e sensação de injustiça.  isso vira engajamento nas redes, gera voto, doaçao... é uma tática conhecida",
+        "tempo_relativo": "13 days ago"
+      },
+      {
+        "id": "Ugz4rzSihnePoY0wVV94AaABAg",
+        "author": "@Nathanielson",
+        "likes": 3,
+        "is_reply": false,
+        "text": "21:10 PERCEBA A PULSEIRINHA VERDE NO BRAÇO DELE KKKKKKKK igual o pablo marçal vsf MBL e PL tudo sairam do mesmo esgoto\nAinda falando como se tivesse \"aberto o  crânio\" dele",
+        "tempo_relativo": "2 weeks ago (edited)"
+      },
+      {
+        "id": "Ugwkl-9Q6q6Jio9Gruh4AaABAg",
+        "author": "@grzsr",
+        "likes": 3,
+        "is_reply": false,
+        "text": "8:02 EXATO!!!",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugwo635_hHjnyEptA3l4AaABAg",
+        "author": "@lisbelaxy",
+        "likes": 3,
+        "is_reply": false,
+        "text": "19:59 AI N TO AGUENTANDO \n\n\"Você e eu temos a mesma força pq você é um homem biológico!\"\n\nela abre a testa dele\n\n\"COMO ELA TEM TANTA FORÇA???\"",
+        "tempo_relativo": "2 weeks ago (edited)"
+      },
+      {
+        "id": "UgzFh0Qwpnk3G_JvpLd4AaABAg",
+        "author": "@thiagoapolinario4188",
+        "likes": 2,
+        "is_reply": false,
+        "text": "15:26 começou... A Jenny referenciando os corriders, eu amo kkkkk",
+        "tempo_relativo": "13 days ago"
+      },
+      {
+        "id": "UgyV5Ni6ZvehvtMqTpV4AaABAg",
+        "author": "@fynzione",
+        "likes": 2,
+        "is_reply": false,
+        "text": "Não aguentei esse absorvente na testa KKKKKKKKKKKKKKKKKKKKKKKK 17:27",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgwsaTfxyW_-MWvFZ594AaABAg",
+        "author": "@Nathanielson",
+        "likes": 1,
+        "is_reply": false,
+        "text": "13:49 tal qual pablo marçal fazendo todo um show pós cadeirada, sendo levado de ambulância com FITA VERDE (não urgente) e falando que sofreu um atentado",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgwA2ukRbG_j-op63W94AaABAg",
+        "author": "@thiagoapolinario4188",
+        "likes": 1,
+        "is_reply": false,
+        "text": "25:16 Jenny respeita, ele precisou de uma trans...fusão de sangue.",
+        "tempo_relativo": "13 days ago"
+      },
+      {
+        "id": "Ugw5YwZvvnxK3RGIAGp4AaABAg",
+        "author": "@juniormeireles6573",
+        "likes": 1,
+        "is_reply": false,
+        "text": "Pior parte: 17:03, pqp! Tentativa de quê?    Cara se passou total!",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgyIpXTZAbxT_4WW2KB4AaABAg",
+        "author": "@Bifinhooo",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Ele falando que ela foi racista mas transfobia se equipara a racismo.\n\n19:43",
+        "tempo_relativo": "12 days ago"
+      },
+      {
+        "id": "UgwGwXj7vWAalXEbyxx4AaABAg",
+        "author": "@Bifinhooo",
+        "likes": 0,
+        "is_reply": false,
+        "text": "“Em nenhum momento eu quis agredir” mas ameacou né pq falou que se n tirasse ela ia dar briga/merda e aí tomou uma na fuça 19:43",
+        "tempo_relativo": "12 days ago"
+      },
+      {
+        "id": "Ugy-B-p3xANR-3lYBRV4AaABAg",
+        "author": "@unic_will",
+        "likes": 0,
+        "is_reply": false,
+        "text": "24:24 Agradece a Deus pela ressaca 🗣️",
+        "tempo_relativo": "3 days ago"
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "Ugy9R9rprwb38vgeSQZ4AaABAg",
+        "author": "@Felip3oliv",
+        "likes": 0,
+        "is_reply": false,
+        "text": "O que me cura é que ela não entrou pra fazenda mas entregou pra gente momentos icônicos",
+        "tempo_relativo": "13 days ago"
+      },
+      {
+        "id": "UgyD3rjUf1ZBdvx2C-V4AaABAg",
+        "author": "@svmnii",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Deve ser incrível ser chamada de \"Perigo pra Sociedade\"",
+        "tempo_relativo": "13 days ago"
+      },
+      {
+        "id": "Ugzoswx4qRSZSaeLeBd4AaABAg",
+        "author": "@ednacelmaolinda8544",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Kkkkk tadinho deleee oooh gente que barra",
+        "tempo_relativo": "13 days ago"
+      },
+      {
+        "id": "UgzbVOfeTwAk5VsjM514AaABAg",
+        "author": "@svmnii",
+        "likes": 0,
+        "is_reply": false,
+        "text": "FINALMENTE MEU AMOR!!! Notícia boa fresca",
+        "tempo_relativo": "13 days ago"
+      },
+      {
+        "id": "UgwQDrXf_QU1LBhj5Et4AaABAg",
+        "author": "@vinicpaes",
+        "likes": 0,
+        "is_reply": false,
+        "text": "ai não vou superar q eu passeia a infância vendo vídeo desse home jogando videogame e agr ele ta desse tipo",
+        "tempo_relativo": "7 days ago"
+      },
+      {
+        "id": "Ugzd5HYaujw607tmUoB4AaABAg",
+        "author": "@Terecovapovapo-f6k",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Tô gag que a Jenny usa o twitter no modo claro😂❤",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgyjA4-B4iHkzRStGHR4AaABAg",
+        "author": "@ma_higino",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Adoro quando a Malévola realiza os meus sonhos",
+        "tempo_relativo": "13 days ago"
+      },
+      {
+        "id": "UgzHKkyJofPEI5ABUfV4AaABAg",
+        "author": "@hstal2000",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Gente melhor episódio kkkkk",
+        "tempo_relativo": "7 days ago"
+      },
+      {
+        "id": "UgxjRnbc1afTg05HeH14AaABAg",
+        "author": "@MATHEUSMISTERBEAN",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Segurei pra ver esse topico aqui hahah",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgyoSrdE6BATIk2j-LN4AaABAg",
+        "author": "@PietroAndersonm",
+        "likes": 0,
+        "is_reply": false,
+        "text": "jenny fala logo como faz prá assistir o jennyflix mds 🫥",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgyxedETWfyPPGZivLV4AaABAg",
+        "author": "@Matheus-v5b",
+        "likes": 0,
+        "is_reply": false,
+        "text": "vamos aproveitar a black friday e todo mundo comprar megafone",
+        "tempo_relativo": "13 days ago"
+      },
+      {
+        "id": "Ugw2SX2P2aDJ6mU1Xa54AaABAg",
+        "author": "@neuraneural",
+        "likes": 0,
+        "is_reply": false,
+        "text": "essa foi a aprontada mais certeira da mav ela mitou fds",
+        "tempo_relativo": "13 days ago"
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgwXTZM8jp9OxPun7ih4AaABAg",
+        "author": "@Sharlinrbt",
+        "likes": 1,
+        "is_reply": false,
+        "text": "Que vídeo satisfatório",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzE3i32JZFQfv7jnP94AaABAg",
+        "author": "@Flavia75235",
+        "likes": 1,
+        "is_reply": false,
+        "text": "EU ESTOU DO LADO DA MALEVOLA 😂😂😂❤❤❤❤❤❤🎉🎉🎉🎉🎉🎉",
+        "tempo_relativo": "9 days ago"
+      },
+      {
+        "id": "UgzS7MMx_rUkXUPpFoF4AaABAg",
+        "author": "@joycesollany2214",
+        "likes": 1,
+        "is_reply": false,
+        "text": "assim que se ensina homens adultos",
+        "tempo_relativo": "11 days ago (edited)"
+      },
+      {
+        "id": "UgyAikd1tVXRCqUkpaF4AaABAg",
+        "author": "@MajuMaju-z7s",
+        "likes": 1,
+        "is_reply": false,
+        "text": "deveria ter sido na boca mds n aguento mais escutar ele falando",
+        "tempo_relativo": "13 days ago"
+      },
+      {
+        "id": "Ugw5YwZvvnxK3RGIAGp4AaABAg",
+        "author": "@juniormeireles6573",
+        "likes": 1,
+        "is_reply": false,
+        "text": "Pior parte: 17:03, pqp! Tentativa de quê?    Cara se passou total!",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgwwdgX_XII2NvUVB2Z4AaABAg",
+        "author": "@DDrydr",
+        "likes": 1,
+        "is_reply": false,
+        "text": "voce malevola pegou um megafone DESSE tamanho",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgyMNsiB-trzzSWglaR4AaABAg",
+        "author": "@ViZioNn1",
+        "likes": 1,
+        "is_reply": false,
+        "text": "ela faz história",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgyD-bUhpGpE80XCYK94AaABAg",
+        "author": "@ben11ur",
+        "likes": 1,
+        "is_reply": false,
+        "text": "amo a nossa menina MARIANA ALVES FUTURA SENADORA DO BRASIL!",
+        "tempo_relativo": "13 days ago"
+      },
+      {
+        "id": "UgwLEzScbe8S4lS506F4AaABAg",
+        "author": "@arielpinheirogomes",
+        "likes": 1,
+        "is_reply": false,
+        "text": "O sorriso que eu abro sempre que a malevola apronta, sabendo que meus próximos almoços serão cheios de conteudo pra assistir",
+        "tempo_relativo": "12 days ago"
+      },
+      {
+        "id": "Ugxn1lxzwYDwdnfVcZt4AaABAg.Adco-GvtBRfAderxabI0ME",
+        "author": "@victorvlous",
+        "likes": 1,
+        "is_reply": true,
+        "text": "Amg acho que a maioria dos transfobicos são sonsos assim msm, eles desrespeitam a gente e quando a gente revida eles se fazem de sonsos e bom samaritanos.",
+        "tempo_relativo": "12 days ago"
+      },
+      {
+        "id": "UgzrLDt8PT4gqkgrToN4AaABAg.AdbaOmFS06bAdcrYGjdvjD",
+        "author": "@arigamae",
+        "likes": 1,
+        "is_reply": true,
+        "text": "nem brinca com uma coisa dessas. Um gás tóxico desse 😂😂😂",
+        "tempo_relativo": "13 days ago"
+      },
+      {
+        "id": "UgzrLDt8PT4gqkgrToN4AaABAg.AdbaOmFS06bAdcy0uGOGqf",
+        "author": "@iamjeova",
+        "likes": 1,
+        "is_reply": true,
+        "text": "​ @arigamae  Malévola colocou a vida de todos em risco.",
+        "tempo_relativo": "13 days ago"
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menores_nao_afetivos": [
+      {
+        "author": "@alexsandromachado3859",
+        "h_char": 1.5,
+        "text": "AMOO"
+      },
+      {
+        "author": "@grzsr",
+        "h_char": 2.252,
+        "text": "MUSA!!"
+      },
+      {
+        "author": "@eul09",
+        "h_char": 2.289,
+        "text": " @Nathanielson  KKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "author": "@natalyviana6954",
+        "h_char": 2.33,
+        "text": "Né isso kkkkkkk"
+      },
+      {
+        "author": "@gabrielsaturnino4705",
+        "h_char": 2.354,
+        "text": "oi nenê!!!!!!"
+      },
+      {
+        "author": "@joaolucas3028",
+        "h_char": 2.585,
+        "text": "chique"
+      },
+      {
+        "author": "@Mostach89",
+        "h_char": 2.722,
+        "text": "nosso kirk"
+      },
+      {
+        "author": "@MateuLohan",
+        "h_char": 2.725,
+        "text": "primeiro!"
+      }
+    ],
+    "maiores": [
+      {
+        "author": "@lisbelaxy",
+        "h_char": 4.806,
+        "text": "19:59 AI N TO AGUENTANDO \n\n\"Você e eu temos a mesma força pq você é um homem biológico!\"\n\nela abre a testa dele\n\n\"COMO ELA TEM TANTA FORÇA???\""
+      },
+      {
+        "author": "@Nathanielson",
+        "h_char": 4.794,
+        "text": "21:10 PERCEBA A PULSEIRINHA VERDE NO BRAÇO DELE KKKKKKKK igual o pablo marçal vsf MBL e PL tudo sairam do mesmo esgoto\nAinda falando como se tivesse \"aberto o  "
+      },
+      {
+        "author": "@Nathanielson",
+        "h_char": 4.568,
+        "text": "13:49 tal qual pablo marçal fazendo todo um show pós cadeirada, sendo levado de ambulância com FITA VERDE (não urgente) e falando que sofreu um atentado"
+      },
+      {
+        "author": "@AnaQuerFalar",
+        "h_char": 4.55,
+        "text": "“Agressão por divergência política” Como se o discurso transfobico dele não MATASSE!! Imbecil!!!"
+      },
+      {
+        "author": "@alafolieee",
+        "h_char": 4.447,
+        "text": "14:34 \"e quem q é essa f... menina aqui?\" KKKKKKKKKKKKKKK LINDO DMS VER O MEDIA TRAINING DA NENE EM AÇÃO"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1142 @@
+{
+  "total_messages": 31133,
+  "video_id": "CkWK3xYDI4Y",
+  "telemetria": {
+    "total_com_timestamp": 2469,
+    "total_sem_timestamp": 28664,
+    "picos_anomalos": [
+      {
+        "minuto": "00:00",
+        "mensagens": 883,
+        "zscore": 5.77
+      },
+      {
+        "minuto": "01:00",
+        "mensagens": 602,
+        "zscore": 3.84
+      }
+    ],
+    "distribuicao_horaria": [],
+    "periodo": {
+      "inicio": "2026-09-23 00:00:00",
+      "fim": "2026-09-23 05:36:08",
+      "duracao_minutos": 336
+    }
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.367,
+      "media_shannon_palavra": 2.344,
+      "media_herdans_c": 0.957,
+      "sinteticos_estimados": 1791,
+      "organicos_estimados": 18234
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 25971,
+    "textos_unicos": 19707,
+    "pares_jaccard_confirmados": 4494,
+    "grupos_near_dup": 926,
+    "scripts_coordenados_multi_autor": [
+      {
+        "texto_amostra": "mentiroso",
+        "ocorrencias": 73,
+        "autores_distintos": 61,
+        "razao_autores": 0.836,
+        "categoria": "SCRIPT_COORDENADO",
+        "variacoes_distintas": 5
+      },
+      {
+        "texto_amostra": "Renan Santos 14",
+        "ocorrencias": 110,
+        "autores_distintos": 52,
+        "razao_autores": 0.473,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 9
+      },
+      {
+        "texto_amostra": "Chora felinas ",
+        "ocorrencias": 46,
+        "autores_distintos": 38,
+        "razao_autores": 0.826,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 11
+      },
+      {
+        "texto_amostra": "VOCÊ VAI QUERER SIM",
+        "ocorrencias": 64,
+        "autores_distintos": 35,
+        "razao_autores": 0.547,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 11
+      },
+      {
+        "texto_amostra": "renan jack",
+        "ocorrencias": 57,
+        "autores_distintos": 34,
+        "razao_autores": 0.596,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 6
+      },
+      {
+        "texto_amostra": ":face-blue-smiling::face-blue-smiling::face-blue-smiling::face-blue-smiling::face-blue-smiling::face",
+        "ocorrencias": 40,
+        "autores_distintos": 27,
+        "razao_autores": 0.675,
+        "categoria": "SCRIPT_COORDENADO",
+        "variacoes_distintas": 11
+      },
+      {
+        "texto_amostra": ":face-green-smiling::face-green-smiling:",
+        "ocorrencias": 51,
+        "autores_distintos": 25,
+        "razao_autores": 0.49,
+        "categoria": "SCRIPT_COORDENADO",
+        "variacoes_distintas": 9
+      },
+      {
+        "texto_amostra": "VAI QUERER SIM",
+        "ocorrencias": 54,
+        "autores_distintos": 25,
+        "razao_autores": 0.463,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 12
+      },
+      {
+        "texto_amostra": "Calma felinas 3%🤏🏻🤭",
+        "ocorrencias": 20,
+        "autores_distintos": 19,
+        "razao_autores": 0.95,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 8
+      },
+      {
+        "texto_amostra": "VOCE VAI QUERER SIM! \nSIM, SIM, SIM!",
+        "ocorrencias": 22,
+        "autores_distintos": 17,
+        "razao_autores": 0.773,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 8
+      },
+      {
+        "texto_amostra": "Criminoso",
+        "ocorrencias": 15,
+        "autores_distintos": 15,
+        "razao_autores": 1.0,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "R.I.P MBL",
+        "ocorrencias": 38,
+        "autores_distintos": 15,
+        "razao_autores": 0.395,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "Dito isso, 14 ",
+        "ocorrencias": 15,
+        "autores_distintos": 14,
+        "razao_autores": 0.933,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 4
+      },
+      {
+        "texto_amostra": "Mbl é um lixo",
+        "ocorrencias": 14,
+        "autores_distintos": 13,
+        "razao_autores": 0.929,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "rip missão",
+        "ocorrencias": 18,
+        "autores_distintos": 13,
+        "razao_autores": 0.722,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "MBL LIXO!!!!!",
+        "ocorrencias": 13,
+        "autores_distintos": 12,
+        "razao_autores": 0.923,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 8
+      },
+      {
+        "texto_amostra": "renan rena, fiz merda fiz merda",
+        "ocorrencias": 14,
+        "autores_distintos": 11,
+        "razao_autores": 0.786,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 9
+      },
+      {
+        "texto_amostra": "Chorem felinas ",
+        "ocorrencias": 11,
+        "autores_distintos": 10,
+        "razao_autores": 0.909,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "RENAN SANTOS PRESIDENTE!!",
+        "ocorrencias": 14,
+        "autores_distintos": 10,
+        "razao_autores": 0.714,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 5
+      },
+      {
+        "texto_amostra": "R.I.P Missão",
+        "ocorrencias": 20,
+        "autores_distintos": 10,
+        "razao_autores": 0.5,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 3
+      }
+    ],
+    "scripts_suspeitos": [
+      {
+        "texto_amostra": "Boa Nando!",
+        "ocorrencias": 22,
+        "autores_distintos": 20,
+        "razao_autores": 0.909,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 7
+      },
+      {
+        "texto_amostra": "O FUTURO É GULOSO",
+        "ocorrencias": 25,
+        "autores_distintos": 20,
+        "razao_autores": 0.8,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 5
+      },
+      {
+        "texto_amostra": "Futuro é glorioso!",
+        "ocorrencias": 21,
+        "autores_distintos": 17,
+        "razao_autores": 0.81,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 10
+      },
+      {
+        "texto_amostra": "TEM QUE VER COM OS CARAS LA !",
+        "ocorrencias": 17,
+        "autores_distintos": 15,
+        "razao_autores": 0.882,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 7
+      },
+      {
+        "texto_amostra": "Quem é Emanuel?",
+        "ocorrencias": 24,
+        "autores_distintos": 14,
+        "razao_autores": 0.583,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 7
+      },
+      {
+        "texto_amostra": ":face-orange-biting-nails::face-orange-biting-nails::face-orange-biting-nails::face-orange-biting-na",
+        "ocorrencias": 25,
+        "autores_distintos": 14,
+        "razao_autores": 0.56,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 9
+      },
+      {
+        "texto_amostra": "Exatamente",
+        "ocorrencias": 15,
+        "autores_distintos": 14,
+        "razao_autores": 0.933,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 5
+      },
+      {
+        "texto_amostra": "FELINAZIS",
+        "ocorrencias": 15,
+        "autores_distintos": 14,
+        "razao_autores": 0.933,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 1
+      },
+      {
+        "texto_amostra": "3% KKKKKKKKKKKKKKK",
+        "ocorrencias": 15,
+        "autores_distintos": 14,
+        "razao_autores": 0.933,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 11
+      },
+      {
+        "texto_amostra": "Movimento Bumbum Livre",
+        "ocorrencias": 16,
+        "autores_distintos": 14,
+        "razao_autores": 0.875,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 6
+      },
+      {
+        "texto_amostra": ":face-purple-crying::face-purple-crying::face-purple-crying::face-purple-crying::face-purple-crying:",
+        "ocorrencias": 18,
+        "autores_distintos": 13,
+        "razao_autores": 0.722,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 8
+      },
+      {
+        "texto_amostra": "NANDO NA CADEIA JÁ",
+        "ocorrencias": 26,
+        "autores_distintos": 13,
+        "razao_autores": 0.5,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "VAMOS QUESTIONAR TUDO, MENOS O MBLIXO!!!",
+        "ocorrencias": 15,
+        "autores_distintos": 12,
+        "razao_autores": 0.8,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 10
+      },
+      {
+        "texto_amostra": "BORA NANDO!!!!!!",
+        "ocorrencias": 13,
+        "autores_distintos": 12,
+        "razao_autores": 0.923,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 7
+      },
+      {
+        "texto_amostra": "pequenos erros privados",
+        "ocorrencias": 12,
+        "autores_distintos": 12,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 3
+      }
+    ],
+    "ruido_filtrado": [
+      {
+        "texto_amostra": "kkkkkkkkkkkkkkkkkkkkkkkkk",
+        "ocorrencias": 585,
+        "autores_distintos": 415,
+        "razao_autores": 0.709,
+        "categoria": "RUIDO_RISADA",
+        "variacoes_distintas": 23
+      },
+      {
+        "texto_amostra": "नई दिल्ली में लोग किसी और चीज़ के बारे में बात नहीं कर रहे हैं।",
+        "ocorrencias": 510,
+        "autores_distintos": 84,
+        "razao_autores": 0.165,
+        "categoria": "RUIDO_IDIOMA_EXT_SPAM",
+        "variacoes_distintas": 47
+      },
+      {
+        "texto_amostra": ":rolling_on_the_floor_laughing::rolling_on_the_floor_laughing::rolling_on_the_floor_laughing::rollin",
+        "ocorrencias": 86,
+        "autores_distintos": 61,
+        "razao_autores": 0.709,
+        "categoria": "RUIDO_EMOJI",
+        "variacoes_distintas": 22
+      },
+      {
+        "texto_amostra": ":face_with_tears_of_joy::face_with_tears_of_joy::face_with_tears_of_joy::face_with_tears_of_joy::fac",
+        "ocorrencias": 69,
+        "autores_distintos": 41,
+        "razao_autores": 0.594,
+        "categoria": "RUIDO_EMOJI",
+        "variacoes_distintas": 14
+      },
+      {
+        "texto_amostra": ":pinching_hand:",
+        "ocorrencias": 85,
+        "autores_distintos": 15,
+        "razao_autores": 0.176,
+        "categoria": "RUIDO_EMOJI",
+        "variacoes_distintas": 10
+      },
+      {
+        "texto_amostra": ":leopard:",
+        "ocorrencias": 17,
+        "autores_distintos": 14,
+        "razao_autores": 0.824,
+        "categoria": "RUIDO_EMOJI",
+        "variacoes_distintas": 1
+      },
+      {
+        "texto_amostra": "hahahahaha",
+        "ocorrencias": 14,
+        "autores_distintos": 9,
+        "razao_autores": 0.643,
+        "categoria": "RUIDO_RISADA",
+        "variacoes_distintas": 6
+      },
+      {
+        "texto_amostra": ":leopard::leopard:",
+        "ocorrencias": 8,
+        "autores_distintos": 8,
+        "razao_autores": 1.0,
+        "categoria": "RUIDO_EMOJI",
+        "variacoes_distintas": 7
+      },
+      {
+        "texto_amostra": "kakakakakaka",
+        "ocorrencias": 8,
+        "autores_distintos": 7,
+        "razao_autores": 0.875,
+        "categoria": "RUIDO_RISADA",
+        "variacoes_distintas": 4
+      },
+      {
+        "texto_amostra": ":check_mark_button:",
+        "ocorrencias": 19,
+        "autores_distintos": 7,
+        "razao_autores": 0.368,
+        "categoria": "RUIDO_EMOJI",
+        "variacoes_distintas": 2
+      }
+    ],
+    "exact_scripts": [
+      {
+        "texto": "Renan Santos 14",
+        "ocorrencias": 75,
+        "autores_distintos": 36,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "DITO ISSO É 14",
+        "ocorrencias": 70,
+        "autores_distintos": 7,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "mentiroso",
+        "ocorrencias": 67,
+        "autores_distintos": 57,
+        "categoria": "SCRIPT_COORDENADO"
+      },
+      {
+        "texto": "renan jack",
+        "ocorrencias": 49,
+        "autores_distintos": 28,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "enquanto isso no Discord das felinas \"Vamos spamar o chat com outros idiomas, todo mundo vai achar que é bot\" Nick do ca",
+        "ocorrencias": 49,
+        "autores_distintos": 2,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "VOCÊ VAI QUERER SIM",
+        "ocorrencias": 41,
+        "autores_distintos": 21,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "R.I.P MBL",
+        "ocorrencias": 28,
+        "autores_distintos": 11,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "Chora felinas ",
+        "ocorrencias": 27,
+        "autores_distintos": 21,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "R.I.P MISSÃO :coffin:",
+        "ocorrencias": 22,
+        "autores_distintos": 2,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "Chora felinazis",
+        "ocorrencias": 21,
+        "autores_distintos": 4,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "renan santos 3%",
+        "ocorrencias": 20,
+        "autores_distintos": 2,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "rip missão",
+        "ocorrencias": 17,
+        "autores_distintos": 12,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "VC VAI QUERER SIM",
+        "ocorrencias": 16,
+        "autores_distintos": 9,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "missão 14",
+        "ocorrencias": 15,
+        "autores_distintos": 8,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "DITO ISSO RENAN SANTOS 14",
+        "ocorrencias": 15,
+        "autores_distintos": 3,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "Criminoso",
+        "ocorrencias": 14,
+        "autores_distintos": 14,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "VOCE VAI QUERER SIM",
+        "ocorrencias": 12,
+        "autores_distintos": 9,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": ":police_car_light::police_car_light: ATENÇÃO :police_car_light::police_car_light: NOVA PESQUISA DA PINTOGORDO2 fez pesqu",
+        "ocorrencias": 12,
+        "autores_distintos": 2,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "RIP missao",
+        "ocorrencias": 11,
+        "autores_distintos": 7,
+        "categoria": "SCRIPT_POLITICO"
+      },
+      {
+        "texto": "R.I.P Missão",
+        "ocorrencias": 11,
+        "autores_distintos": 7,
+        "categoria": "SCRIPT_POLITICO"
+      }
+    ]
+  },
+  "profiling_autores": {
+    "total_autores": 9666,
+    "autores_msg_unica": 5294,
+    "top_spammers": [
+      {
+        "autor": "@bedavi88",
+        "total_msgs": 204,
+        "entropia_char_media": 3.23,
+        "entropia_palavra_media": 1.777,
+        "ttr_global": 0.153,
+        "single_topic_ratio": 0.701,
+        "suspeito": true
+      },
+      {
+        "autor": "@OPupiilo",
+        "total_msgs": 169,
+        "entropia_char_media": 2.5,
+        "entropia_palavra_media": 1.392,
+        "ttr_global": 0.33,
+        "single_topic_ratio": 0.663,
+        "suspeito": false
+      },
+      {
+        "autor": "@erickfreitas4044",
+        "total_msgs": 165,
+        "entropia_char_media": 4.274,
+        "entropia_palavra_media": 3.413,
+        "ttr_global": 0.072,
+        "single_topic_ratio": 0.042,
+        "suspeito": false
+      },
+      {
+        "autor": "@Alex-d1f5e",
+        "total_msgs": 111,
+        "entropia_char_media": 3.77,
+        "entropia_palavra_media": 2.438,
+        "ttr_global": 0.128,
+        "single_topic_ratio": 0.315,
+        "suspeito": false
+      },
+      {
+        "autor": "@yoshimivlr",
+        "total_msgs": 102,
+        "entropia_char_media": 3.473,
+        "entropia_palavra_media": 2.869,
+        "ttr_global": 0.016,
+        "single_topic_ratio": 0.275,
+        "suspeito": false
+      },
+      {
+        "autor": "@Lary_Alfinete",
+        "total_msgs": 101,
+        "entropia_char_media": 3.512,
+        "entropia_palavra_media": 2.946,
+        "ttr_global": 0.387,
+        "single_topic_ratio": 0.129,
+        "suspeito": false
+      },
+      {
+        "autor": "@adsonlima7450",
+        "total_msgs": 97,
+        "entropia_char_media": 3.886,
+        "entropia_palavra_media": 2.007,
+        "ttr_global": 0.193,
+        "single_topic_ratio": 0.454,
+        "suspeito": false
+      },
+      {
+        "autor": "@DomenicoRJ",
+        "total_msgs": 96,
+        "entropia_char_media": 3.678,
+        "entropia_palavra_media": 2.432,
+        "ttr_global": 0.117,
+        "single_topic_ratio": 0.281,
+        "suspeito": false
+      },
+      {
+        "autor": "@Gorillaverde",
+        "total_msgs": 86,
+        "entropia_char_media": 3.547,
+        "entropia_palavra_media": 1.941,
+        "ttr_global": 0.055,
+        "single_topic_ratio": 0.558,
+        "suspeito": false
+      },
+      {
+        "autor": "@sh4dow.mp444",
+        "total_msgs": 84,
+        "entropia_char_media": 4.423,
+        "entropia_palavra_media": 4.152,
+        "ttr_global": 0.061,
+        "single_topic_ratio": 0.012,
+        "suspeito": false
+      },
+      {
+        "autor": "@questionar-j1g",
+        "total_msgs": 81,
+        "entropia_char_media": 3.722,
+        "entropia_palavra_media": 2.901,
+        "ttr_global": 0.385,
+        "single_topic_ratio": 0.148,
+        "suspeito": false
+      },
+      {
+        "autor": "@manifesto38",
+        "total_msgs": 78,
+        "entropia_char_media": 3.656,
+        "entropia_palavra_media": 2.37,
+        "ttr_global": 0.012,
+        "single_topic_ratio": 0.436,
+        "suspeito": false
+      },
+      {
+        "autor": "@MateusUchoa-v4y",
+        "total_msgs": 77,
+        "entropia_char_media": 4.066,
+        "entropia_palavra_media": 2.567,
+        "ttr_global": 0.086,
+        "single_topic_ratio": 0.039,
+        "suspeito": false
+      },
+      {
+        "autor": "@boltzik",
+        "total_msgs": 76,
+        "entropia_char_media": 4.13,
+        "entropia_palavra_media": 4.537,
+        "ttr_global": 0.027,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@Contraste1",
+        "total_msgs": 74,
+        "entropia_char_media": 2.917,
+        "entropia_palavra_media": 1.275,
+        "ttr_global": 0.493,
+        "single_topic_ratio": 0.757,
+        "suspeito": true
+      },
+      {
+        "autor": "@FMID1313",
+        "total_msgs": 74,
+        "entropia_char_media": 3.978,
+        "entropia_palavra_media": 2.294,
+        "ttr_global": 0.099,
+        "single_topic_ratio": 0.081,
+        "suspeito": false
+      },
+      {
+        "autor": "@Underratedv1",
+        "total_msgs": 73,
+        "entropia_char_media": 4.199,
+        "entropia_palavra_media": 3.604,
+        "ttr_global": 0.027,
+        "single_topic_ratio": 0.096,
+        "suspeito": false
+      },
+      {
+        "autor": "@AntonioJose-sr4ni",
+        "total_msgs": 70,
+        "entropia_char_media": 3.411,
+        "entropia_palavra_media": 1.714,
+        "ttr_global": 0.265,
+        "single_topic_ratio": 0.786,
+        "suspeito": true
+      },
+      {
+        "autor": "@miltonscire1978",
+        "total_msgs": 70,
+        "entropia_char_media": 3.798,
+        "entropia_palavra_media": 2.611,
+        "ttr_global": 0.108,
+        "single_topic_ratio": 0.014,
+        "suspeito": false
+      },
+      {
+        "autor": "@diogomarchetti6295",
+        "total_msgs": 69,
+        "entropia_char_media": 3.218,
+        "entropia_palavra_media": 2.23,
+        "ttr_global": 0.416,
+        "single_topic_ratio": 0.464,
+        "suspeito": false
+      }
+    ],
+    "perfis_suspeitos": [
+      {
+        "autor": "@bedavi88",
+        "total_msgs": 204,
+        "entropia_char_media": 3.23,
+        "entropia_palavra_media": 1.777,
+        "ttr_global": 0.153,
+        "single_topic_ratio": 0.701,
+        "suspeito": true
+      },
+      {
+        "autor": "@Contraste1",
+        "total_msgs": 74,
+        "entropia_char_media": 2.917,
+        "entropia_palavra_media": 1.275,
+        "ttr_global": 0.493,
+        "single_topic_ratio": 0.757,
+        "suspeito": true
+      },
+      {
+        "autor": "@AntonioJose-sr4ni",
+        "total_msgs": 70,
+        "entropia_char_media": 3.411,
+        "entropia_palavra_media": 1.714,
+        "ttr_global": 0.265,
+        "single_topic_ratio": 0.786,
+        "suspeito": true
+      },
+      {
+        "autor": "@trpg546",
+        "total_msgs": 61,
+        "entropia_char_media": 1.497,
+        "entropia_palavra_media": 0.481,
+        "ttr_global": 0.464,
+        "single_topic_ratio": 1.0,
+        "suspeito": true
+      },
+      {
+        "autor": "@PAUNOMOLUSCO",
+        "total_msgs": 60,
+        "entropia_char_media": 3.374,
+        "entropia_palavra_media": 1.677,
+        "ttr_global": 0.336,
+        "single_topic_ratio": 0.783,
+        "suspeito": true
+      },
+      {
+        "autor": "@mimizento3378",
+        "total_msgs": 60,
+        "entropia_char_media": 2.91,
+        "entropia_palavra_media": 1.983,
+        "ttr_global": 0.025,
+        "single_topic_ratio": 1.0,
+        "suspeito": true
+      },
+      {
+        "autor": "@Rafael-b9y1n",
+        "total_msgs": 59,
+        "entropia_char_media": 3.214,
+        "entropia_palavra_media": 1.082,
+        "ttr_global": 0.217,
+        "single_topic_ratio": 0.915,
+        "suspeito": true
+      },
+      {
+        "autor": "@henriquemontebello953",
+        "total_msgs": 55,
+        "entropia_char_media": 2.963,
+        "entropia_palavra_media": 1.345,
+        "ttr_global": 0.519,
+        "single_topic_ratio": 0.836,
+        "suspeito": true
+      },
+      {
+        "autor": "@Rockfeeller",
+        "total_msgs": 51,
+        "entropia_char_media": 2.462,
+        "entropia_palavra_media": 0.717,
+        "ttr_global": 0.421,
+        "single_topic_ratio": 0.902,
+        "suspeito": true
+      },
+      {
+        "autor": "@elizianenogueira179",
+        "total_msgs": 46,
+        "entropia_char_media": 3.049,
+        "entropia_palavra_media": 1.948,
+        "ttr_global": 0.533,
+        "single_topic_ratio": 0.739,
+        "suspeito": true
+      },
+      {
+        "autor": "@AvozDoPensar",
+        "total_msgs": 46,
+        "entropia_char_media": 3.207,
+        "entropia_palavra_media": 1.607,
+        "ttr_global": 0.345,
+        "single_topic_ratio": 0.848,
+        "suspeito": true
+      },
+      {
+        "autor": "@terrorGamesSpoks",
+        "total_msgs": 44,
+        "entropia_char_media": 2.879,
+        "entropia_palavra_media": 1.271,
+        "ttr_global": 0.344,
+        "single_topic_ratio": 0.864,
+        "suspeito": true
+      },
+      {
+        "autor": "@sidneiroberto4897",
+        "total_msgs": 42,
+        "entropia_char_media": 2.973,
+        "entropia_palavra_media": 1.418,
+        "ttr_global": 0.604,
+        "single_topic_ratio": 0.833,
+        "suspeito": true
+      },
+      {
+        "autor": "@julianaaguiar16",
+        "total_msgs": 37,
+        "entropia_char_media": 2.784,
+        "entropia_palavra_media": 1.048,
+        "ttr_global": 0.326,
+        "single_topic_ratio": 1.0,
+        "suspeito": true
+      },
+      {
+        "autor": "@GabrielSantos-dw5xk",
+        "total_msgs": 37,
+        "entropia_char_media": 2.059,
+        "entropia_palavra_media": 0.723,
+        "ttr_global": 0.556,
+        "single_topic_ratio": 0.892,
+        "suspeito": true
+      },
+      {
+        "autor": "@GABRIELMEDEIROS7562",
+        "total_msgs": 36,
+        "entropia_char_media": 2.063,
+        "entropia_palavra_media": 0.804,
+        "ttr_global": 0.621,
+        "single_topic_ratio": 0.917,
+        "suspeito": true
+      },
+      {
+        "autor": "@matheusmariano4055",
+        "total_msgs": 36,
+        "entropia_char_media": 2.707,
+        "entropia_palavra_media": 1.508,
+        "ttr_global": 0.479,
+        "single_topic_ratio": 0.75,
+        "suspeito": true
+      },
+      {
+        "autor": "@thiagolopes6670",
+        "total_msgs": 34,
+        "entropia_char_media": 3.034,
+        "entropia_palavra_media": 1.707,
+        "ttr_global": 0.407,
+        "single_topic_ratio": 0.765,
+        "suspeito": true
+      },
+      {
+        "autor": "@tailors.maranoski513",
+        "total_msgs": 33,
+        "entropia_char_media": 2.612,
+        "entropia_palavra_media": 1.04,
+        "ttr_global": 0.57,
+        "single_topic_ratio": 0.909,
+        "suspeito": true
+      },
+      {
+        "autor": "@spbrLucas",
+        "total_msgs": 33,
+        "entropia_char_media": 3.26,
+        "entropia_palavra_media": 1.249,
+        "ttr_global": 0.504,
+        "single_topic_ratio": 0.788,
+        "suspeito": true
+      }
+    ]
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 9,
+    "autores_na_rede": 396,
+    "arestas_total": 410,
+    "atores_multi_frase": 14,
+    "top_atores_multi_frase": [
+      [
+        "@PersonaNãograta",
+        2
+      ],
+      [
+        "@felipeestefanutofraga2247",
+        2
+      ],
+      [
+        "@erickfreitas4044",
+        2
+      ],
+      [
+        "@spartacusalexios7431",
+        2
+      ],
+      [
+        "@geovanalemos5822",
+        2
+      ],
+      [
+        "@Ferreira-y7i",
+        2
+      ],
+      [
+        "@MateusUchoa-v4y",
+        2
+      ],
+      [
+        "@GuiFCouto",
+        2
+      ],
+      [
+        "@Ronald-d6u1g",
+        2
+      ],
+      [
+        "@AvozDoPensar",
+        2
+      ],
+      [
+        "@AvantIIIIIllllIl",
+        2
+      ],
+      [
+        "@barril4.051",
+        2
+      ],
+      [
+        "@Gorillaverde",
+        2
+      ],
+      [
+        "@Diego-211-Spfc",
+        2
+      ]
+    ],
+    "top_co_participantes": [
+      {
+        "par": [
+          "@Ferreira-y7i",
+          "@GuiFCouto"
+        ],
+        "scripts_compartilhados": 2
+      },
+      {
+        "par": [
+          "@Diego-211-Spfc",
+          "@Gorillaverde"
+        ],
+        "scripts_compartilhados": 2
+      },
+      {
+        "par": [
+          "@2centavos-de-política",
+          "@7jhonatta"
+        ],
+        "scripts_compartilhados": 1
+      },
+      {
+        "par": [
+          "@2centavos-de-política",
+          "@AirGarage041"
+        ],
+        "scripts_compartilhados": 1
+      },
+      {
+        "par": [
+          "@2centavos-de-política",
+          "@AirtonSousaBr03"
+        ],
+        "scripts_compartilhados": 1
+      },
+      {
+        "par": [
+          "@2centavos-de-política",
+          "@AlexSouzaVoz"
+        ],
+        "scripts_compartilhados": 1
+      },
+      {
+        "par": [
+          "@7jhonatta",
+          "@AirGarage041"
+        ],
+        "scripts_compartilhados": 1
+      },
+      {
+        "par": [
+          "@7jhonatta",
+          "@AirtonSousaBr03"
+        ],
+        "scripts_compartilhados": 1
+      },
+      {
+        "par": [
+          "@7jhonatta",
+          "@AlexSouzaVoz"
+        ],
+        "scripts_compartilhados": 1
+      },
+      {
+        "par": [
+          "@7jhonatta",
+          "@Amand4Figueīredo"
+        ],
+        "scripts_compartilhados": 1
+      }
+    ]
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 3.367,
+      "media_shannon_palavra": 2.344,
+      "media_herdans_c": 0.957,
+      "sinteticos_estimados": 1791,
+      "organicos_estimados": 18234
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [
+      {
+        "ttp_id": "T0015",
+        "nome": "Astroturfing (Consenso Artificial)",
+        "evidencia": "20 frases quase-idênticas (J≥0.75) disparadas por ≥3 perfis distintos; 20 scripts de cópia exata multi-autor",
+        "grau_certeza": "99%",
+        "classificacao": "CRÍTICO"
+      },
+      {
+        "ttp_id": "T0016",
+        "nome": "Flooding / Narrative Drowning",
+        "evidencia": "1791 mensagens com H_char < 2.2 bits (5.8% do corpus) sugerem flooding por automação ou spam coordenado",
+        "grau_certeza": "68%",
+        "classificacao": "ALTO"
+      },
+      {
+        "ttp_id": "T0019",
+        "nome": "Influence Bots / Controlled Accounts",
+        "evidencia": "20 perfis com alto volume + baixa diversidade léxica (single-topic ratio > 70%) — padrão consistente com bots ou conta controlada",
+        "grau_certeza": "99%",
+        "classificacao": "CRÍTICO"
+      },
+      {
+        "ttp_id": "T0038",
+        "nome": "Second Screen / Narrative Distraction",
+        "evidencia": "14 atores aparecem em ≥2 scripts coordenados simultaneamente, sugerindo operação de segunda tela ou dispersão de pauta",
+        "grau_certeza": "80%",
+        "classificacao": "MÉDIO"
+      },
+      {
+        "ttp_id": "T0042",
+        "nome": "Platform Abuse / Weaponized Moderation",
+        "evidencia": "2 picos anômalos de tráfego (Z > 3.0) detectados, padrão típico de flooding/reporting coordenado em burst",
+        "grau_certeza": "75%",
+        "classificacao": "MÉDIO"
+      }
+    ],
+    "total_ttps_detectados": 5
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [
+      {
+        "id": "E1",
+        "descricao": "20 frases quase-idênticas (J≥0.75) compartilhadas por até 61 autores distintos",
+        "H1": "I",
+        "H2": "I",
+        "H3": "C"
+      },
+      {
+        "id": "E2",
+        "descricao": "20 scripts de cópia exata por múltiplos autores diferentes",
+        "H1": "I",
+        "H2": "I",
+        "H3": "C"
+      },
+      {
+        "id": "E3",
+        "descricao": "20 perfis com comportamento suspeito (volume alto + single-topic > 70%)",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      },
+      {
+        "id": "E4",
+        "descricao": "2 picos anômalos (Z-score máx = 5.8) em janelas de 1 minuto",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      },
+      {
+        "id": "E5",
+        "descricao": "1791 mensagens com entropia char < 2.2 bits (6.9% do corpus)",
+        "H1": "I",
+        "H2": "I",
+        "H3": "C"
+      },
+      {
+        "id": "E6",
+        "descricao": "14 autores participam de ≥2 scripts coordenados — grafo de coordenação detectado",
+        "H1": "I",
+        "H2": "I",
+        "H3": "C"
+      }
+    ],
+    "inconsistencias": {
+      "H1": 6,
+      "H2": 4,
+      "H3": 0
+    },
+    "hipotese_vencedora": "H3: Operação de Influência Coordenada (CIB / Astroturfing)",
+    "confianca_pct": 99
+  }
+}

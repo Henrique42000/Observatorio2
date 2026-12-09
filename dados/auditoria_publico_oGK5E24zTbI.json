@@ -1,0 +1,1006 @@
+{
+  "video_id": "oGK5E24zTbI",
+  "gerado_em": "2026-11-09 03:34:40 BRT",
+  "total_comentarios": 665,
+  "autores_unicos": 515,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 665,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@ElizeteBosque",
+        "comentarios": 11
+      },
+      {
+        "autor": "@antonioon3157",
+        "comentarios": 9
+      },
+      {
+        "autor": "@PedroRodrigues-ib1bs",
+        "comentarios": 7
+      },
+      {
+        "autor": "@Brunocamargo01",
+        "comentarios": 7
+      },
+      {
+        "autor": "@floren6084",
+        "comentarios": 7
+      },
+      {
+        "autor": "@josuecabral8375",
+        "comentarios": 6
+      },
+      {
+        "autor": "@Kauan_0I",
+        "comentarios": 6
+      },
+      {
+        "autor": "@UnderD.",
+        "comentarios": 5
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 504,
+      "tecnico": 62,
+      "escarnio": 41,
+      "elogio": 39,
+      "indignacao": 19
+    },
+    "percentual": {
+      "neutro": 75.8,
+      "tecnico": 9.3,
+      "escarnio": 6.2,
+      "elogio": 5.9,
+      "indignacao": 2.9
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Renan Santos",
+      "mencoes": 193,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 26,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 22,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "MBL",
+      "mencoes": 19,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "STF",
+      "mencoes": 7,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Urna eletrônica",
+      "mencoes": 6,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 6,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Alexandre de Moraes",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "TSE",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 22,
+    "comentarios_distintos": 22,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "18:44",
+        "segundos": 1124,
+        "autor": "@DaniloOliveira-ce3dr",
+        "likes": 0,
+        "texto": "Começa em 18:44"
+      },
+      {
+        "minuto": "18:45",
+        "segundos": 1125,
+        "autor": "@matheuspimenta779",
+        "likes": 0,
+        "texto": "começa 18:45"
+      },
+      {
+        "minuto": "18:45",
+        "segundos": 1125,
+        "autor": "@Arthurttp",
+        "likes": 0,
+        "texto": "Começa em 18:45."
+      },
+      {
+        "minuto": "18:45",
+        "segundos": 1125,
+        "autor": "@raulfelix1051",
+        "likes": 0,
+        "texto": "Início 18:45"
+      },
+      {
+        "minuto": "18:45",
+        "segundos": 1125,
+        "autor": "@pedro_marqs",
+        "likes": 0,
+        "texto": "Começa em  18:45"
+      },
+      {
+        "minuto": "18:46",
+        "segundos": 1126,
+        "autor": "@leitordesconhecido",
+        "likes": 0,
+        "texto": "Começa em 18:46\n\nDe nada."
+      },
+      {
+        "minuto": "18:46",
+        "segundos": 1126,
+        "autor": "@FabianoKirschner",
+        "likes": 0,
+        "texto": "18:46 começa"
+      },
+      {
+        "minuto": "18:46",
+        "segundos": 1126,
+        "autor": "@miguelubiali6782",
+        "likes": 0,
+        "texto": "começa em 18:46"
+      },
+      {
+        "minuto": "18:48",
+        "segundos": 1128,
+        "autor": "@Brunodoni27",
+        "likes": 0,
+        "texto": "18:48 aqui"
+      },
+      {
+        "minuto": "18:48",
+        "segundos": 1128,
+        "autor": "@Ruivo0001",
+        "likes": 0,
+        "texto": "COMEÇA EM 18:48\n\nDa um like para subir."
+      },
+      {
+        "minuto": "18:50",
+        "segundos": 1130,
+        "autor": "@viniciusmayca7590",
+        "likes": 0,
+        "texto": "Começa em 18:50"
+      },
+      {
+        "minuto": "18:50",
+        "segundos": 1130,
+        "autor": "@diegoang5337",
+        "likes": 0,
+        "texto": "Começa em 18:50."
+      },
+      {
+        "minuto": "18:50",
+        "segundos": 1130,
+        "autor": "@alornkz",
+        "likes": 0,
+        "texto": "18:50"
+      },
+      {
+        "minuto": "18:50",
+        "segundos": 1130,
+        "autor": "@detudosemedicao",
+        "likes": 0,
+        "texto": "18:50"
+      },
+      {
+        "minuto": "18:50",
+        "segundos": 1130,
+        "autor": "@VitorM2000",
+        "likes": 0,
+        "texto": "Começa em 18:50"
+      },
+      {
+        "minuto": "18:50",
+        "segundos": 1130,
+        "autor": "@gabrielviegas1906",
+        "likes": 0,
+        "texto": "começa em 18:50"
+      },
+      {
+        "minuto": "18:50",
+        "segundos": 1130,
+        "autor": "@M1_Anônimo-1",
+        "likes": 0,
+        "texto": "18:50 Começa aqui"
+      },
+      {
+        "minuto": "18:51",
+        "segundos": 1131,
+        "autor": "@carlos_mello",
+        "likes": 0,
+        "texto": "18:51 Inicia, de nd"
+      },
+      {
+        "minuto": "18:51",
+        "segundos": 1131,
+        "autor": "@rsilva05",
+        "likes": 0,
+        "texto": "O show do futuro presidente começa nos 18:51"
+      },
+      {
+        "minuto": "18:51",
+        "segundos": 1131,
+        "autor": "@Gabriel-ul5tj",
+        "likes": 0,
+        "texto": "começa em 18:51"
+      },
+      {
+        "minuto": "18:51",
+        "segundos": 1131,
+        "autor": "@joctaantony1407",
+        "likes": 0,
+        "texto": "Começa em 18:51 galera"
+      },
+      {
+        "minuto": "26:25",
+        "segundos": 1585,
+        "autor": "@gogodev2",
+        "likes": 0,
+        "texto": "26:25 Alcolumbre só querendo a suiçinha e seus barris de petróleo bilionários kkkkkk"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.508,
+    "h_char_mediana": 3.82,
+    "abaixo_limiar_sintetico": 69,
+    "reacao_afetiva_sem_conteudo": 52
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgyWWn92D6PxBMo7XiF4AaABAg",
+        "author": "@viniciusmayca7590",
+        "text": "Começa em 18:50",
+        "like_count": 0,
+        "timestamp": 1788399717
+      },
+      {
+        "id": "UgzjmdnXTiTaf4vTFkh4AaABAg",
+        "author": "@adrian_6347",
+        "text": "A melhor opção. Extrema direita e extrema esquerda serão burras sempre. Mas peço para que a direita & esquerda decentes se UNAM em prol desse candidato. \nCLARAMENTE a melhor opção.",
+        "like_count": 0,
+        "timestamp": 1788399715
+      },
+      {
+        "id": "UgzodhQbTutT1N9C79t4AaABAg",
+        "author": "@marciomonteiro1607",
+        "text": "Esse é meu presidente 🐆👏🏻🔥",
+        "like_count": 0,
+        "timestamp": 1788399694
+      },
+      {
+        "id": "Ugwj_lwuoKhOJigpDW54AaABAg",
+        "author": "@RafaelBT14",
+        "text": "Mais uma vez a família bolsonaro sendo motivo de fim de investigação sobre ministro do STF. Esses bolsonarismo canalha ainda tentam repassar a culpa para o MBL. Minha paciência com bolsopetista já foi pro caralho.",
+        "like_count": 1,
+        "timestamp": 1788399660
+      },
+      {
+        "id": "UgxpzTvwLJAMaKzQogV4AaABAg",
+        "author": "@juliozibetti",
+        "text": "Melhor candidato.",
+        "like_count": 1,
+        "timestamp": 1788399660
+      },
+      {
+        "id": "Ugw_uBT9V6df-htReOp4AaABAg",
+        "author": "@futuro_E_glorioso-14",
+        "text": "Os haters podem chorar, Renan Santos chegou para ficar.",
+        "like_count": 1,
+        "timestamp": 1788399660
+      },
+      {
+        "id": "Ugzm6j0Q1R7uqmhpIiZ4AaABAg",
+        "author": "@zaratezx6544",
+        "text": "O cara é muito bom.",
+        "like_count": 1,
+        "timestamp": 1788399660
+      },
+      {
+        "id": "Ugy431r0GwKqCjVMmX94AaABAg",
+        "author": "@isaacabathbrito7692",
+        "text": "Quem conhece, percebe que é o único com proposta e um plano.",
+        "like_count": 1,
+        "timestamp": 1788399660
+      },
+      {
+        "id": "Ugw6wJcMz7HY6ecYUA54AaABAg",
+        "author": "@ronimarsimoesdefranca1744",
+        "text": "O cara é bom.\nNão tem nem como dizer o menos pior pq ele é bom.",
+        "like_count": 1,
+        "timestamp": 1788399660
+      },
+      {
+        "id": "UgyAnm5E8wzbkmTI0cl4AaABAg",
+        "author": "@Costaftn",
+        "text": "Cara é bom realmente! Parabéns Renan. Prefiro votar no Renan do que nos dois que estão envolvidos em escândalos.",
+        "like_count": 0,
+        "timestamp": 1788399600
+      },
+      {
+        "id": "UgwzMIvKSkHSrqEdEZ14AaABAg",
+        "author": "@VitorSilva-pb3ii",
+        "text": "Renan santos vote 14",
+        "like_count": 0,
+        "timestamp": 1788399600
+      },
+      {
+        "id": "UgyNasg302jmiw4prgF4AaABAg",
+        "author": "@arthurvalleraoigansi9008",
+        "text": "Renan é o melhor!!O resto tudo falcatrua com o rabo preso.",
+        "like_count": 0,
+        "timestamp": 1788399600
+      },
+      {
+        "id": "UgySECuwRPcW8wKOznV4AaABAg",
+        "author": "@FKvideos853",
+        "text": "Renan Santos 14",
+        "like_count": 0,
+        "timestamp": 1788399600
+      },
+      {
+        "id": "UgxK3rWlgUPd0MOWHEN4AaABAg",
+        "author": "@FlippiBrasil",
+        "text": "O Presidente Augusto Cury vai ser entrevistado quando?",
+        "like_count": 0,
+        "timestamp": 1788399600
+      },
+      {
+        "id": "UgylzJqjGPSACub669B4AaABAg",
+        "author": "@AdrianC-jp1bp",
+        "text": "O futuro é glorioso",
+        "like_count": 0,
+        "timestamp": 1788399600
+      },
+      {
+        "id": "Ugw2ErjaCUyxWs9zzvt4AaABAg",
+        "author": "@rafaellincoln6382",
+        "text": "Esse cara tem aura dmais. O presidente que o Brasil não merece, pela misericórdia de Deus",
+        "like_count": 0,
+        "timestamp": 1788399600
+      },
+      {
+        "id": "UgxiwQt1toWk3vt4V5J4AaABAg",
+        "author": "@Lukiinlima",
+        "text": "83k de likes ja se loko uma maquina",
+        "like_count": 0,
+        "timestamp": 1788399600
+      },
+      {
+        "id": "Ugyh2RNzxyVITpIB2S54AaABAg",
+        "author": "@carlosmartins924",
+        "text": "Esse cara é o melhor candidato que temos, sem discussões.",
+        "like_count": 0,
+        "timestamp": 1788399600
+      },
+      {
+        "id": "Ugx9a3pU3egZLXHVP9h4AaABAg",
+        "author": "@henriquecardozo2060",
+        "text": "Dito isso, é 14 na urna",
+        "like_count": 0,
+        "timestamp": 1788399600
+      },
+      {
+        "id": "Ugwlyv10VlARAuTrSNB4AaABAg",
+        "author": "@gabriell1234meire",
+        "text": "Esse Renan Santos é brabo mesmo! Vou votar nele",
+        "like_count": 0,
+        "timestamp": 1788399600
+      },
+      {
+        "id": "UgxJOfvw6ZYJGuVav7Z4AaABAg",
+        "author": "@WilFerreira-c2b",
+        "text": "RENAN SANTOS 14 🐆",
+        "like_count": 0,
+        "timestamp": 1788399600
+      },
+      {
+        "id": "UgyXjzMe-WEAGi3SwX14AaABAg",
+        "author": "@henriquecardozo2060",
+        "text": "Avante Missão",
+        "like_count": 0,
+        "timestamp": 1788399600
+      },
+      {
+        "id": "UgztyG0j6Br_sQRBfW94AaABAg",
+        "author": "@AlissonNNeves",
+        "text": "(Comentando para engajar)",
+        "like_count": 0,
+        "timestamp": 1788399600
+      },
+      {
+        "id": "Ugyc3QNU-rh_91DO10p4AaABAg",
+        "author": "@leitordesconhecido",
+        "text": "Começa em 18:46\n\nDe nada.",
+        "like_count": 0,
+        "timestamp": 1788399600
+      },
+      {
+        "id": "UgykJrwcxchvhwPZ6uh4AaABAg",
+        "author": "@ilanamonte8621",
+        "text": "O mais preparado, quem tem propostas de verdade, não podemos perder essa oportunidade. Acorda Brasil!!!",
+        "like_count": 0,
+        "timestamp": 1788399540
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgyWWn92D6PxBMo7XiF4AaABAg",
+        "author": "@viniciusmayca7590",
+        "text": "Começa em 18:50",
+        "like_count": 0,
+        "timestamp": 1788399717
+      },
+      {
+        "id": "Ugyc3QNU-rh_91DO10p4AaABAg",
+        "author": "@leitordesconhecido",
+        "text": "Começa em 18:46\n\nDe nada.",
+        "like_count": 0,
+        "timestamp": 1788399600
+      },
+      {
+        "id": "UgyyJqTTZ9syDnMdkfd4AaABAg",
+        "author": "@matheuspimenta779",
+        "text": "começa 18:45",
+        "like_count": 3,
+        "timestamp": 1788399360
+      },
+      {
+        "id": "UgwZa5ds_odTKg1JQDF4AaABAg",
+        "author": "@diegoang5337",
+        "text": "Começa em 18:50.",
+        "like_count": 1,
+        "timestamp": 1788399300
+      },
+      {
+        "id": "Ugyy_vDwx_J-o5Ibmmh4AaABAg",
+        "author": "@Brunodoni27",
+        "text": "18:48 aqui",
+        "like_count": 0,
+        "timestamp": 1788399180
+      },
+      {
+        "id": "UgwjMbnrQqc2RflPfM14AaABAg",
+        "author": "@Ruivo0001",
+        "text": "COMEÇA EM 18:48\n\nDa um like para subir.",
+        "like_count": 2,
+        "timestamp": 1788399180
+      },
+      {
+        "id": "Ugwss16PqzeqkuOiMp54AaABAg",
+        "author": "@carlos_mello",
+        "text": "18:51 Inicia, de nd",
+        "like_count": 1,
+        "timestamp": 1788399180
+      },
+      {
+        "id": "Ugy4rHJA_GK5V8wYlSd4AaABAg",
+        "author": "@alornkz",
+        "text": "18:50",
+        "like_count": 0,
+        "timestamp": 1788399120
+      },
+      {
+        "id": "UgzpeNOlBpm9j02Qk4d4AaABAg",
+        "author": "@detudosemedicao",
+        "text": "18:50",
+        "like_count": 1,
+        "timestamp": 1788399060
+      },
+      {
+        "id": "Ugw0c43mv33YSuRD4AJ4AaABAg",
+        "author": "@Arthurttp",
+        "text": "Começa em 18:45.",
+        "like_count": 0,
+        "timestamp": 1788398940
+      },
+      {
+        "id": "Ugw0xEBq1RbLZncjkI14AaABAg",
+        "author": "@DaniloOliveira-ce3dr",
+        "text": "Começa em 18:44",
+        "like_count": 0,
+        "timestamp": 1788398940
+      },
+      {
+        "id": "Ugwuqs1d34dlr_hwc4d4AaABAg",
+        "author": "@gogodev2",
+        "text": "26:25 Alcolumbre só querendo a suiçinha e seus barris de petróleo bilionários kkkkkk",
+        "like_count": 1,
+        "timestamp": 1788398880
+      },
+      {
+        "id": "Ugx-vwLB29bW9KfR-6F4AaABAg",
+        "author": "@VitorM2000",
+        "text": "Começa em 18:50",
+        "like_count": 1,
+        "timestamp": 1788398760
+      },
+      {
+        "id": "UgxIHvuJGoXZgC3JVrB4AaABAg",
+        "author": "@rsilva05",
+        "text": "O show do futuro presidente começa nos 18:51",
+        "like_count": 0,
+        "timestamp": 1788398640
+      },
+      {
+        "id": "UgymFx95nE6K9uQ37cN4AaABAg",
+        "author": "@Gabriel-ul5tj",
+        "text": "começa em 18:51",
+        "like_count": 0,
+        "timestamp": 1788398640
+      },
+      {
+        "id": "UgzC31aDrf7vfsEmx954AaABAg",
+        "author": "@joctaantony1407",
+        "text": "Começa em 18:51 galera",
+        "like_count": 0,
+        "timestamp": 1788398460
+      },
+      {
+        "id": "UgzNpngAKR-TRLgr_wV4AaABAg",
+        "author": "@raulfelix1051",
+        "text": "Início 18:45",
+        "like_count": 2,
+        "timestamp": 1788398400
+      },
+      {
+        "id": "Ugw14l6PDfOr3Bp1cW94AaABAg",
+        "author": "@FabianoKirschner",
+        "text": "18:46 começa",
+        "like_count": 0,
+        "timestamp": 1788398340
+      },
+      {
+        "id": "Ugxlo2CnIUCd30IaRa54AaABAg",
+        "author": "@pedro_marqs",
+        "text": "Começa em  18:45",
+        "like_count": 1,
+        "timestamp": 1788398220
+      },
+      {
+        "id": "Ugz5bU-H0Uefem8gdVR4AaABAg",
+        "author": "@gabrielviegas1906",
+        "text": "começa em 18:50",
+        "like_count": 1,
+        "timestamp": 1788398160
+      },
+      {
+        "id": "UgwHr-ga0-0OTx9htSR4AaABAg",
+        "author": "@M1_Anônimo-1",
+        "text": "18:50 Começa aqui",
+        "like_count": 1,
+        "timestamp": 1788398160
+      },
+      {
+        "id": "UgwXCJjH_0m3AHPHUzR4AaABAg",
+        "author": "@miguelubiali6782",
+        "text": "começa em 18:46",
+        "like_count": 3,
+        "timestamp": 1788398100
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgyWWn92D6PxBMo7XiF4AaABAg",
+        "author": "@viniciusmayca7590",
+        "text": "Começa em 18:50",
+        "like_count": 0,
+        "timestamp": 1788399717
+      },
+      {
+        "id": "UgzjmdnXTiTaf4vTFkh4AaABAg",
+        "author": "@adrian_6347",
+        "text": "A melhor opção. Extrema direita e extrema esquerda serão burras sempre. Mas peço para que a direita & esquerda decentes se UNAM em prol desse candidato. \nCLARAMENTE a melhor opção.",
+        "like_count": 0,
+        "timestamp": 1788399715
+      },
+      {
+        "id": "UgzodhQbTutT1N9C79t4AaABAg",
+        "author": "@marciomonteiro1607",
+        "text": "Esse é meu presidente 🐆👏🏻🔥",
+        "like_count": 0,
+        "timestamp": 1788399694
+      },
+      {
+        "id": "Ugwj_lwuoKhOJigpDW54AaABAg",
+        "author": "@RafaelBT14",
+        "text": "Mais uma vez a família bolsonaro sendo motivo de fim de investigação sobre ministro do STF. Esses bolsonarismo canalha ainda tentam repassar a culpa para o MBL. Minha paciência com bolsopetista já foi pro caralho.",
+        "like_count": 1,
+        "timestamp": 1788399660
+      },
+      {
+        "id": "UgxpzTvwLJAMaKzQogV4AaABAg",
+        "author": "@juliozibetti",
+        "text": "Melhor candidato.",
+        "like_count": 1,
+        "timestamp": 1788399660
+      },
+      {
+        "id": "Ugw_uBT9V6df-htReOp4AaABAg",
+        "author": "@futuro_E_glorioso-14",
+        "text": "Os haters podem chorar, Renan Santos chegou para ficar.",
+        "like_count": 1,
+        "timestamp": 1788399660
+      },
+      {
+        "id": "Ugzm6j0Q1R7uqmhpIiZ4AaABAg",
+        "author": "@zaratezx6544",
+        "text": "O cara é muito bom.",
+        "like_count": 1,
+        "timestamp": 1788399660
+      },
+      {
+        "id": "Ugy431r0GwKqCjVMmX94AaABAg",
+        "author": "@isaacabathbrito7692",
+        "text": "Quem conhece, percebe que é o único com proposta e um plano.",
+        "like_count": 1,
+        "timestamp": 1788399660
+      },
+      {
+        "id": "Ugw6wJcMz7HY6ecYUA54AaABAg",
+        "author": "@ronimarsimoesdefranca1744",
+        "text": "O cara é bom.\nNão tem nem como dizer o menos pior pq ele é bom.",
+        "like_count": 1,
+        "timestamp": 1788399660
+      },
+      {
+        "id": "UgyAnm5E8wzbkmTI0cl4AaABAg",
+        "author": "@Costaftn",
+        "text": "Cara é bom realmente! Parabéns Renan. Prefiro votar no Renan do que nos dois que estão envolvidos em escândalos.",
+        "like_count": 0,
+        "timestamp": 1788399600
+      },
+      {
+        "id": "UgwzMIvKSkHSrqEdEZ14AaABAg",
+        "author": "@VitorSilva-pb3ii",
+        "text": "Renan santos vote 14",
+        "like_count": 0,
+        "timestamp": 1788399600
+      },
+      {
+        "id": "UgyNasg302jmiw4prgF4AaABAg",
+        "author": "@arthurvalleraoigansi9008",
+        "text": "Renan é o melhor!!O resto tudo falcatrua com o rabo preso.",
+        "like_count": 0,
+        "timestamp": 1788399600
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "Ugy3BlRYsMjIKbWbMdR4AaABAg",
+        "author": "@dicasdomatheus9969",
+        "text": "show!",
+        "like_count": 6,
+        "timestamp": 1788398340
+      },
+      {
+        "id": "UgzIGWoObuMEkT0HlGZ4AaABAg",
+        "author": "@thiagomartins2479",
+        "text": "conheceu votou",
+        "like_count": 1,
+        "timestamp": 1788398340
+      },
+      {
+        "id": "Ugw14l6PDfOr3Bp1cW94AaABAg",
+        "author": "@FabianoKirschner",
+        "text": "18:46 começa",
+        "like_count": 0,
+        "timestamp": 1788398340
+      },
+      {
+        "id": "UgwtrD25PZ7TJWR9heZ4AaABAg",
+        "author": "@Lucky-zt7vz",
+        "text": "realmente o pais esta doente, esse cara é considerado despreparado e sem propostas.",
+        "like_count": 1,
+        "timestamp": 1788398280
+      },
+      {
+        "id": "UgzS1FiUyaylqf-5gAp4AaABAg",
+        "author": "@kuboobuk2",
+        "text": "Renan é o unico que representa ameaça ao sistema e foi perseguido por isso e bateu de frente, é o que tem o projeto mais sólido de Brasil, temos o deve de eleger esse cara, votem 14 e o futuro é glorioso",
+        "like_count": 1,
+        "timestamp": 1788398280
+      },
+      {
+        "id": "UgxPThzigM8VLRA79-F4AaABAg",
+        "author": "@AdGalesso",
+        "text": "Conheceu, votou",
+        "like_count": 0,
+        "timestamp": 1788398280
+      },
+      {
+        "id": "Ugywre7QMb6F64eMnWJ4AaABAg",
+        "author": "@nuck475",
+        "text": "Renan tem razão.",
+        "like_count": 0,
+        "timestamp": 1788398280
+      },
+      {
+        "id": "UgxZT6Uh2T_7mLxYEV54AaABAg",
+        "author": "@wandersonarruda8350",
+        "text": "O problema que meu cachorro é mais inteligente que 90% dos brasileiro. Provavel que o PT ganha mais 20 anos.",
+        "like_count": 0,
+        "timestamp": 1788398280
+      },
+      {
+        "id": "UgyhRZPNmSQzJTXF7Jh4AaABAg",
+        "author": "@GabrielSantos-qd4oc",
+        "text": "Nanaaaaammmmm meu amooortrr",
+        "like_count": 0,
+        "timestamp": 1788398280
+      },
+      {
+        "id": "UgzlynWU-d45hN8U5dN4AaABAg",
+        "author": "@gabrielm2599",
+        "text": "O único candidato que vale a pena votar",
+        "like_count": 1,
+        "timestamp": 1788398280
+      },
+      {
+        "id": "UgyunUWPupzFJcWsX8B4AaABAg",
+        "author": "@felipesilva21060",
+        "text": "Sem dúvidas é o candidato mais preparado e com coragem de enfrentar todos os problemas do Brasil. O futuro é glorioso!",
+        "like_count": 0,
+        "timestamp": 1788398280
+      },
+      {
+        "id": "UgwyJr3GsOEgH7iYsf14AaABAg",
+        "author": "@PequenaRomito",
+        "text": "❤",
+        "like_count": 7,
+        "timestamp": 1788398280
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgyFubrZ7DmOw3IVqHJ4AaABAg.AaH6ZCRkiLcAaH9DY8uDWf",
+        "author": "@antonioon3157",
+        "text": "​ @UnderD. É que vc mentiu né?\nEle não derrubou ninguém. Não criou o maior movimento político. Criou um partido, impressionante, igual o UP e PSTU. \nO problema do país é gente que glorifica salvadores da pátria, como vocês",
+        "like_count": 0,
+        "timestamp": 1788399420
+      },
+      {
+        "id": "UgyFubrZ7DmOw3IVqHJ4AaABAg.AaH6ZCRkiLcAaH9Ui0mwIK",
+        "author": "@antonioon3157",
+        "text": "​ @UnderD. Qual mentira eu reproduzir? \nSabe o que eu acho? Que pessoal falou alguma verdade desconfortável sobre ele, ele deu uma justificativa ou mentiu a respeito e vocês simplesmente aceitaram a mentira.",
+        "like_count": 0,
+        "timestamp": 1788399540
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@arthurleuzzi6590",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "❤"
+      },
+      {
+        "autor": "@ThiagoRamosOficial",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "🐆🖤💛"
+      },
+      {
+        "autor": "@joaorezende2904",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 14,
+        "emoji_puro": true,
+        "texto": "22🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷"
+      },
+      {
+        "autor": "@ElizeteBosque",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "⚫⚪🟡"
+      },
+      {
+        "autor": "@benditope9818",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "👏👏👏"
+      },
+      {
+        "autor": "@Kauan_0I",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "🐂🐂"
+      },
+      {
+        "autor": "@PequenaRomito",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "❤"
+      },
+      {
+        "autor": "@ElizeteBosque",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 16,
+        "emoji_puro": true,
+        "texto": "⚫⚫⚫⚫⚫⚪⚪⚪⚪⚪🟡🟡🟡🟡🟡🟡"
+      },
+      {
+        "autor": "@Kauan_0I",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "😂😂"
+      },
+      {
+        "autor": "@ElizeteBosque",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 4,
+        "emoji_puro": true,
+        "texto": "💪⚫⚪🟡"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@joelcabralmbl",
+        "likes": 0,
+        "h_char": 5.08,
+        "chars": 217,
+        "emoji_puro": false,
+        "texto": "VIM DO FUTURO \nResultado 1° turno;\nLula: 36,37%\nRenan: 22,84%\nFlávio: 20,43%\nCury: 8,76%\nCaiado: 3,18%\noutros zé ruela: 2,29%\nbrancos/nulos: 6,13%\nResultado 2° turno;\nRenan: 52,21%\nLula: 47, 79%\nO futuro é glorioso! 🐆"
+      },
+      {
+        "autor": "@ominutomissao",
+        "likes": 0,
+        "h_char": 4.87,
+        "chars": 171,
+        "emoji_puro": false,
+        "texto": "Não podemos perder a oportunidade de eleger o Renan. Precisamos dar a vida para torna-lo conhecido e virar votos. FOQUEM NA DIVULGAÇÃO DA CAMPANHA DO RENAN, NÃO DESANIMEM!"
+      },
+      {
+        "autor": "@josuecabral8375",
+        "likes": 0,
+        "h_char": 4.85,
+        "chars": 199,
+        "emoji_puro": false,
+        "texto": "COMO ESSE CARA NÃO TÁ EM PRIMEIRO NAS PESQUISAS??? Se o Brasil fosse um país sério esse cara estaria em 1° nas pesquisas, espalhem para suas famílias e amigos, convençam a votar no melhor candidato!!"
+      },
+      {
+        "autor": "@2u4nX",
+        "likes": 0,
+        "h_char": 4.84,
+        "chars": 178,
+        "emoji_puro": false,
+        "texto": "Que aula, meus amigos! É proposta, é decisão ilegal não se cumprindo, é império romano, é canela mostrando, é teoria do terno azul centrão. É BIZARRO A ENCICLOPÉDIA RENAN SANTOS!"
+      },
+      {
+        "autor": "@robertoso1232",
+        "likes": 0,
+        "h_char": 4.76,
+        "chars": 180,
+        "emoji_puro": false,
+        "texto": "Salvador-BA ta com 14!!! O único que realmente se importa com o futuro do país e o meu, consequentemente. O único que mandou o LADRÃO DO ALEXANDRE DE MORAES se lascar e \"medir\" 🐆🔥🔥"
+      },
+      {
+        "autor": "@caduzinwiw",
+        "likes": 0,
+        "h_char": 4.71,
+        "chars": 135,
+        "emoji_puro": false,
+        "texto": " @user-lr8dx2nk1o Caramba, como vc é cético 😮, deve ser muito inteligente!! \n\nDeixa eu adivinhar, vc tambem nao acredita em POLITICOS??"
+      },
+      {
+        "autor": "@atv_mmm",
+        "likes": 0,
+        "h_char": 4.68,
+        "chars": 229,
+        "emoji_puro": false,
+        "texto": "​ @user-lr8dx2nk1o O cara é importante nos States, mas n somos fãs dele n cara kkk pelo contrário, ele é que é fã do projeto do MBL. Foi ele que se aproximou e quis conhecer o movimento. Mas enfim, tlgd q vc é Fanbaitola do Nando"
+      },
+      {
+        "autor": "@antonioon3157",
+        "likes": 0,
+        "h_char": 4.67,
+        "chars": 222,
+        "emoji_puro": false,
+        "texto": "​ @UnderD. É que vc mentiu né?\nEle não derrubou ninguém. Não criou o maior movimento político. Criou um partido, impressionante, igual o UP e PSTU. \nO problema do país é gente que glorifica salvadores da pátria, como vocês"
+      },
+      {
+        "autor": "@paulogerminari2793",
+        "likes": 0,
+        "h_char": 4.62,
+        "chars": 69,
+        "emoji_puro": false,
+        "texto": "14 Renan Santos Presidente! CHEGA DE BOLSOPETISMO!!!! O homi é bom!!!"
+      },
+      {
+        "autor": "@tiagomarquesnogueira3406",
+        "likes": 0,
+        "h_char": 4.62,
+        "chars": 140,
+        "emoji_puro": false,
+        "texto": "O Flow quer emplacar um PRESIDENTE sem mulher e sem emprego... Um playboy que fala de ucranianas e joga video game... Vergonha esse podcast!"
+      }
+    ]
+  }
+}

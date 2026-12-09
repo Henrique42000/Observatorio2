@@ -1,0 +1,194 @@
+{
+  "total_messages": 283,
+  "video_id": "EPMZfAfcQQI",
+  "telemetria": {
+    "total_com_timestamp": 283,
+    "total_sem_timestamp": 0,
+    "picos_anomalos": [
+      {
+        "minuto": "21:00",
+        "mensagens": 229,
+        "zscore": 3.27
+      }
+    ],
+    "distribuicao_horaria": [],
+    "periodo": {
+      "inicio": "2026-09-23 21:00:00",
+      "fim": "2026-09-26 04:00:00",
+      "duracao_minutos": 3300
+    }
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.846,
+      "media_shannon_palavra": 3.352,
+      "media_herdans_c": 0.986,
+      "sinteticos_estimados": 11,
+      "organicos_estimados": 253
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 277,
+    "textos_unicos": 276,
+    "pares_jaccard_confirmados": 5,
+    "grupos_near_dup": 3,
+    "scripts_coordenados_multi_autor": [],
+    "scripts_suspeitos": [
+      {
+        "texto_amostra": " @deboxy7760 kkkkkkkkkkkkkkkkkkk",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Ué, o branding do Cescon é ser tigrudo",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      }
+    ],
+    "ruido_filtrado": [
+      {
+        "texto_amostra": "kkkkkkkkkkkkkkkk",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "RUIDO_RISADA",
+        "variacoes_distintas": 3
+      }
+    ],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 228,
+    "autores_msg_unica": 185,
+    "top_spammers": [
+      {
+        "autor": "@leonardorodrigues5833",
+        "total_msgs": 5,
+        "entropia_char_media": 4.235,
+        "entropia_palavra_media": 4.602,
+        "ttr_global": 0.59,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@VinnyTheIgni",
+        "total_msgs": 5,
+        "entropia_char_media": 4.099,
+        "entropia_palavra_media": 3.968,
+        "ttr_global": 0.788,
+        "single_topic_ratio": 0.2,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      }
+    ],
+    "perfis_suspeitos": [
+      {
+        "autor": "@victorerick9645",
+        "total_msgs": 2,
+        "entropia_char_media": 1.56,
+        "entropia_palavra_media": 1.5,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 1.0,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@Lkakayt_",
+        "total_msgs": 2,
+        "entropia_char_media": 1.983,
+        "entropia_palavra_media": 1.661,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 0.5,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      }
+    ],
+    "contas_cadastradas_detectadas": [
+      {
+        "autor": "@Leandro_21",
+        "author_id": "UC1piFSAOjAZpuhurwAGgkmQ",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 30.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@IvanRibeiroize",
+        "author_id": "UCfT48aRK1ABZSjWMXX3YH9g",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 70.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      }
+    ]
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 3.846,
+      "media_shannon_palavra": 3.352,
+      "media_herdans_c": 0.986,
+      "sinteticos_estimados": 11,
+      "organicos_estimados": 253
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [],
+    "total_ttps_detectados": 0
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [
+      {
+        "id": "E3",
+        "descricao": "2 perfis com comportamento suspeito (volume alto + single-topic > 70%)",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      },
+      {
+        "id": "E4",
+        "descricao": "1 picos anômalos (Z-score máx = 3.3) em janelas de 1 minuto",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      },
+      {
+        "id": "E5",
+        "descricao": "11 mensagens com entropia char < 2.2 bits (4.0% do corpus)",
+        "H1": "I",
+        "H2": "I",
+        "H3": "C"
+      }
+    ],
+    "inconsistencias": {
+      "H1": 3,
+      "H2": 1,
+      "H3": 0
+    },
+    "hipotese_vencedora": "H3: Operação de Influência Coordenada (CIB / Astroturfing)",
+    "confianca_pct": 89
+  }
+}

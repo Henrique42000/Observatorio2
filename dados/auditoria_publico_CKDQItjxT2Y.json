@@ -1,0 +1,680 @@
+{
+  "video_id": "CKDQItjxT2Y",
+  "gerado_em": "2026-12-09 01:19:31 BRT",
+  "total_comentarios": 43,
+  "autores_unicos": 38,
+  "duracao_video_seg": 3939,
+  "curtidas": {
+    "coletado": true,
+    "total_likes": 129,
+    "media": 3,
+    "mediana": 1,
+    "maximo": 32,
+    "gini": 0.744,
+    "pct_zero_likes": 37.2,
+    "concentracao_top5_pct": 64.3,
+    "concentracao_top10_pct": 81.4,
+    "concentracao_top10pct_pct": 64.3
+  },
+  "threads": {
+    "comentarios_raiz": 35,
+    "respostas": 8,
+    "taxa_resposta_pct": 18.6,
+    "raizes_com_resposta": 4,
+    "max_respostas_em_uma_raiz": 4,
+    "top_raizes": [
+      {
+        "raiz_id": "Ugxh4b13qRyiU4bn6W14AaABAg",
+        "autor_raiz": "@jamesmonti3628",
+        "respostas": 4,
+        "texto_raiz": "Maleova 28:08 pode pular"
+      },
+      {
+        "raiz_id": "UgxhdxAe2XLFhh6hxcV4AaABAg",
+        "autor_raiz": "@luizkp9sg",
+        "respostas": 2,
+        "texto_raiz": "\"Eu me preparei muito pra essa entrevista\"  kkkkkkkk como se ela estivesse entrevistando a Madonna"
+      },
+      {
+        "raiz_id": "UgyhRzMrlQGBeigTihR4AaABAg",
+        "autor_raiz": "@dieguitoquimera",
+        "respostas": 1,
+        "texto_raiz": "Você jogou na cabeçam do rapaiche, ele saiu ensanguentaduam KKKKK eu não aguento a Cariúcha, icónica KKKKKKK"
+      },
+      {
+        "raiz_id": "UgwuE_Xf29tzaEgQ3Ap4AaABAg",
+        "autor_raiz": "@joabsantosdasilva8933",
+        "respostas": 1,
+        "texto_raiz": "Como sempre programa sem conteúdo, só gente que presta desserviço."
+      }
+    ]
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 29,
+      "escarnio": 8,
+      "tecnico": 0,
+      "elogio": 6
+    },
+    "percentual": {
+      "neutro": 67.4,
+      "escarnio": 18.6,
+      "tecnico": 0,
+      "elogio": 14
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Malévola Alves",
+      "mencoes": 13,
+      "likes_acumulados": 52
+    },
+    {
+      "ator": "SuperPop / Luciana / RedeTV",
+      "mencoes": 2,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "Megafone / Agressão Física",
+      "mencoes": 1,
+      "likes_acumulados": 3
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 1,
+    "comentarios_distintos": 1,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "28:08",
+        "segundos": 1688,
+        "autor": "@jamesmonti3628",
+        "likes": 11,
+        "texto": "Maleova 28:08 pode pular"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.37,
+    "h_char_mediana": 3.61,
+    "abaixo_limiar_sintetico": 1,
+    "reacao_afetiva_sem_conteudo": 2
+  },
+  "brigading": {
+    "aplicavel": false,
+    "resolucao_mediana_seg": 86400,
+    "minutos_distintos": 0,
+    "media_por_minuto": 0,
+    "picos_z_maior_3": [],
+    "motivo": "resolução de 86400s impede leitura por minuto nos comentários permanentes"
+  },
+  "reviravoltas_ironicas": [],
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgzAdEaaqNXSPANEFrN4AaABAg",
+        "author": "@miranda72-p1m",
+        "author_id": "UCFktgIRqNs9Q4Hf_d71kg0w",
+        "text": "Malévola, nossa ministra das relações internacionais ❤❤😂",
+        "likes": 32,
+        "timestamp": 1796314320,
+        "parent_id": "root",
+        "tempo_relativo": "há 5 dias"
+      },
+      {
+        "id": "Ugw0R_VSyUimzRMgd_V4AaABAg",
+        "author": "@666rodnei",
+        "author_id": "UCrKJ_TIXx8BvJIv0hFSElSA",
+        "text": "o encontro de lendasss ♥ amei esse novo formato de entrevistaaa 😫♥",
+        "likes": 18,
+        "timestamp": 1796314320,
+        "parent_id": "root",
+        "tempo_relativo": "há 5 dias"
+      },
+      {
+        "id": "UgxhdxAe2XLFhh6hxcV4AaABAg",
+        "author": "@luizkp9sg",
+        "author_id": "UCyjK0BaStILAogKbqxa5F0g",
+        "text": "\"Eu me preparei muito pra essa entrevista\"  kkkkkkkk como se ela estivesse entrevistando a Madonna",
+        "likes": 14,
+        "timestamp": 1796314320,
+        "parent_id": "root",
+        "tempo_relativo": "há 5 dias"
+      },
+      {
+        "id": "Ugxh4b13qRyiU4bn6W14AaABAg",
+        "author": "@jamesmonti3628",
+        "author_id": "UCt46VgJUFyYnAs1EOlfMKDg",
+        "text": "Maleova 28:08 pode pular",
+        "likes": 11,
+        "timestamp": 1796314320,
+        "parent_id": "root",
+        "tempo_relativo": "há 5 dias"
+      },
+      {
+        "id": "UgzgyEU68ZC2kYXYYOJ4AaABAg",
+        "author": "@anavitoria1594",
+        "author_id": "UCUBSNAwyF-ei-5vinW8a4JA",
+        "text": "Aí gente eu gosto da malevola kkkk♥️",
+        "likes": 8,
+        "timestamp": 1796314320,
+        "parent_id": "root",
+        "tempo_relativo": "há 5 dias"
+      },
+      {
+        "id": "UgygqJcjNR33d7kUAVx4AaABAg",
+        "author": "@Babylonnn",
+        "author_id": "UCXl2zVInWpK8UFRLejA1m6A",
+        "text": "Faz 5 anos que ela tem 22 anos",
+        "likes": 7,
+        "timestamp": 1796400720,
+        "parent_id": "root",
+        "tempo_relativo": "há 4 dias"
+      },
+      {
+        "id": "UgwoSLQL6pCf9dDEtVp4AaABAg",
+        "author": "@Nicolly-w6r",
+        "author_id": "UCpMTCpZmk0I-uTeQVn6u5IA",
+        "text": "Amoooo malevolaaa ❤ divaaa",
+        "likes": 6,
+        "timestamp": 1796314320,
+        "parent_id": "root",
+        "tempo_relativo": "há 5 dias"
+      },
+      {
+        "id": "UgyhRzMrlQGBeigTihR4AaABAg",
+        "author": "@dieguitoquimera",
+        "author_id": "UCwRZUu8G6vQiiBhA2AHuFtA",
+        "text": "Você jogou na cabeçam do rapaiche, ele saiu ensanguentaduam KKKKK eu não aguento a Cariúcha, icónica KKKKKKK",
+        "likes": 3,
+        "timestamp": 1796659920,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "UgyEqp1YCJSbZlR6k014AaABAg",
+        "author": "@Nicolly-w6r",
+        "author_id": "UCpMTCpZmk0I-uTeQVn6u5IA",
+        "text": "Adorei essa entrevista",
+        "likes": 3,
+        "timestamp": 1796314320,
+        "parent_id": "root",
+        "tempo_relativo": "há 5 dias"
+      },
+      {
+        "id": "UgxCku2CFGq-Y2iJoB54AaABAg",
+        "author": "@niedjaamantefernandes1217",
+        "author_id": "UCu6miVSDQLKTbtjh0HM1t8g",
+        "text": "ISSO AÍ MALÉVOLA 😊😊PARABÉNS!",
+        "likes": 3,
+        "timestamp": 1796400720,
+        "parent_id": "root",
+        "tempo_relativo": "há 4 dias"
+      },
+      {
+        "id": "UgxhdxAe2XLFhh6hxcV4AaABAg.AdyrUMLpocVAe-O41lW3Ia",
+        "author": "@nivy8006",
+        "author_id": "UCPGM6pu15qJNoAG8adTlmmQ",
+        "text": "a malevola é uma princesa,fiquei me perguntando quem é Luiz?",
+        "likes": 3,
+        "timestamp": 1796400720,
+        "parent_id": "UgxhdxAe2XLFhh6hxcV4AaABAg",
+        "tempo_relativo": "há 4 dias"
+      },
+      {
+        "id": "UgzKBrfo6r0vfm8y6ed4AaABAg",
+        "author": "@niedjaamantefernandes1217",
+        "author_id": "UCu6miVSDQLKTbtjh0HM1t8g",
+        "text": "AMEI !",
+        "likes": 2,
+        "timestamp": 1796400720,
+        "parent_id": "root",
+        "tempo_relativo": "há 4 dias"
+      },
+      {
+        "id": "UgwRDZfKd3BOvDTB92N4AaABAg",
+        "author": "@Mallu_Jolie",
+        "author_id": "UCfB8tUF9-VVMS2KiL-bntpQ",
+        "text": "Bregaaaaaaaaaaaaaa!!!! Heeeeeeeee minhaa senhoraaa de csa!!! 😂😂😂😂😂😂😂😂",
+        "likes": 2,
+        "timestamp": 1796314320,
+        "parent_id": "root",
+        "tempo_relativo": "há 5 dias"
+      },
+      {
+        "id": "Ugw8ZdYoXD7Jyfk-Jw94AaABAg",
+        "author": "@KarllaangelMarianadelima",
+        "author_id": "UCbEl80MXW3ptcS0ZzBnRICA",
+        "text": "Malevola ícone ❤",
+        "likes": 2,
+        "timestamp": 1796400720,
+        "parent_id": "root",
+        "tempo_relativo": "há 4 dias"
+      },
+      {
+        "id": "UgxRtm0wWPqaFDsLKgl4AaABAg",
+        "author": "@AlexandreFernandes-m1w",
+        "author_id": "UCynBs-MKKei9-q5_ABDNvEw",
+        "text": "super pop só existe com a luciana gimenez.",
+        "likes": 2,
+        "timestamp": 1796314320,
+        "parent_id": "root",
+        "tempo_relativo": "há 5 dias"
+      },
+      {
+        "id": "Ugwhl9YBHxOaEeGpYyB4AaABAg",
+        "author": "@marlenepereiradasilvaperei3753",
+        "author_id": "UCmq81M0_HbjktG1MpmSz8Bw",
+        "text": "Jesus no plano espiritual é  filho de Deus,  no plano material é  filho de Maria .",
+        "likes": 2,
+        "timestamp": 1796314320,
+        "parent_id": "root",
+        "tempo_relativo": "há 5 dias"
+      },
+      {
+        "id": "UgzcDw3jsE1TeX1nbBZ4AaABAg",
+        "author": "@JoseLuis-ij2ss",
+        "author_id": "UCmEPasDRuhzfU3rzkpnSkSQ",
+        "text": "Malevola maravilhosaaaaaaaa, obrigado Cariucha por dar visibilidade para esses dois casos, ótimo programa.",
+        "likes": 1,
+        "timestamp": 1796659920,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "Ugy3CnVY2YPr5WU0euJ4AaABAg",
+        "author": "@renasttroo",
+        "author_id": "UCMrCJWVA8cmbvqKODeRN8kw",
+        "text": "Eu amo essas duas ❤❤❤",
+        "likes": 1,
+        "timestamp": 1796659920,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "UgyKbpq_BxTwS62jt_x4AaABAg",
+        "author": "@rafarexz",
+        "author_id": "UCIGpFTchQxc5J1lwhhvAyRQ",
+        "text": "Ma é maravilhosa ❤❤❤",
+        "likes": 1,
+        "timestamp": 1796400720,
+        "parent_id": "root",
+        "tempo_relativo": "há 4 dias"
+      },
+      {
+        "id": "Ugwr_3BGOLzjzOvTnH94AaABAg",
+        "author": "@VanessaFerreira-g7v",
+        "author_id": "UCqMe09Q5vqStGriD-0742dQ",
+        "text": "Quem é pobre não vai no salão Rico",
+        "likes": 1,
+        "timestamp": 1796314320,
+        "parent_id": "root",
+        "tempo_relativo": "há 5 dias"
+      },
+      {
+        "id": "UgwG5eVDOwhpeUTzsNB4AaABAg",
+        "author": "@Jrdepadilha",
+        "author_id": "UCz2fAnrvVJOjBsSpa1gH3ww",
+        "text": "MALÉVOLA PRA PRESIDENTA DO BRASIL ❤❤❤❤❤",
+        "likes": 1,
+        "timestamp": 1796659920,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "UgylA1XhENFDQRms_OJ4AaABAg",
+        "author": "@conceicaoflay",
+        "author_id": "UCqUo6jPbJilItcRRbNQ8tkA",
+        "text": "Corote ou marmita? 😅\nEu amo a Malévola ♥️",
+        "likes": 1,
+        "timestamp": 1796314320,
+        "parent_id": "root",
+        "tempo_relativo": "há 5 dias"
+      },
+      {
+        "id": "UgzdjBvLYjVfic5mZJJ4AaABAg",
+        "author": "@rayanenascimento562",
+        "author_id": "UCGlt9uOBvvN5U3L5-JQbdDg",
+        "text": "Tá linda maaaah",
+        "likes": 1,
+        "timestamp": 1796314320,
+        "parent_id": "root",
+        "tempo_relativo": "há 5 dias"
+      },
+      {
+        "id": "UgwuE_Xf29tzaEgQ3Ap4AaABAg",
+        "author": "@joabsantosdasilva8933",
+        "author_id": "UCca6jwfhGDMi1ki2NvXgeTA",
+        "text": "Como sempre programa sem conteúdo, só gente que presta desserviço.",
+        "likes": 1,
+        "timestamp": 1796573520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 dias"
+      },
+      {
+        "id": "UgxsY2LLuNoTPa8WQRh4AaABAg",
+        "author": "@shaymarins9829",
+        "author_id": "UCDUYTy4hwdwGein0XsZxGqA",
+        "text": "Enquanto isso jojo ta cagando e andando pra ela kkkkkkkkkkkkkkkkk",
+        "likes": 1,
+        "timestamp": 1796314320,
+        "parent_id": "root",
+        "tempo_relativo": "há 5 dias"
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "Ugxh4b13qRyiU4bn6W14AaABAg",
+        "author": "@jamesmonti3628",
+        "author_id": "UCt46VgJUFyYnAs1EOlfMKDg",
+        "text": "Maleova 28:08 pode pular",
+        "likes": 11,
+        "timestamp": 1796314320,
+        "parent_id": "root",
+        "tempo_relativo": "há 5 dias"
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgzuBJ1oZE2DbXMVe4R4AaABAg",
+        "author": "@fabioribeiro9030",
+        "author_id": "UC1M8Cjs4njYaTUvXwat98vA",
+        "text": "Top ! amo esse programa e a Cariucha maravilhosa, programa moderno, gente da gente.\r\nbeijos, sucessoo 😘😘😘",
+        "likes": 0,
+        "timestamp": 1796659920,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia (editado)"
+      },
+      {
+        "id": "UgwOpmuIUiYP9Ed-2w54AaABAg",
+        "author": "@maiconbraga-j8l",
+        "author_id": "UCdVN7YRvwZ0ZX4Vno8G32rg",
+        "text": "Que linda a entrevista com a Ma💛",
+        "likes": 0,
+        "timestamp": 1796400720,
+        "parent_id": "root",
+        "tempo_relativo": "há 4 dias"
+      },
+      {
+        "id": "UgwFg22uHq7kCu7bOfp4AaABAg",
+        "author": "@niksalvino8100",
+        "author_id": "UCbLpNcyKbU2j6XaUTL1rJBg",
+        "text": "Programa com Cariucha espetacular",
+        "likes": 0,
+        "timestamp": 1796659920,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "UgwIYa988FEg-l4zlKt4AaABAg",
+        "author": "@nandojuniorproducoes",
+        "author_id": "UCTBRlwNPy0LiWi9u1mamFQQ",
+        "text": "E saiu onde esse clip que eu procuro e nao acho",
+        "likes": 0,
+        "timestamp": 1796400720,
+        "parent_id": "root",
+        "tempo_relativo": "há 4 dias"
+      },
+      {
+        "id": "UgzM1A5bt3FBifjnppR4AaABAg",
+        "author": "@franciscagoncalves4957",
+        "author_id": "UCSNcxbLQ83e_ee22gjMMYrg",
+        "text": "Ameiii malevola divah ate mc mirella chora pra ela kkkkkkkkkk😂😂😂😂😂",
+        "likes": 0,
+        "timestamp": 1796573520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 dias"
+      },
+      {
+        "id": "Ugz7wL7u67rHDPzr7CJ4AaABAg",
+        "author": "@Jack-lokie-wane",
+        "author_id": "UC3InO4WWFxsfZZsBDmP8G-Q",
+        "text": "🤦‍♀️🤦‍♀️🤦‍♀️🤦‍♀️ Adeus @redetv",
+        "likes": 0,
+        "timestamp": 1796487120,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "UgxhdxAe2XLFhh6hxcV4AaABAg.AdyrUMLpocVAe90VK8S5_q",
+        "author": "@RodrigoAugusto-s9h4v",
+        "author_id": "UCHPbLoOvBt4hoUor49xKrmw",
+        "text": " @nivy8006 adorei, colocou o anônimo no devido lugar 😂😂😂😂😂",
+        "likes": 0,
+        "timestamp": 1796715720,
+        "parent_id": "UgxhdxAe2XLFhh6hxcV4AaABAg",
+        "tempo_relativo": "há 20 horas"
+      },
+      {
+        "id": "Ugxh4b13qRyiU4bn6W14AaABAg.AdyFIPVedpZAe6eukTW0Bu",
+        "author": "@renasttroo",
+        "author_id": "UCMrCJWVA8cmbvqKODeRN8kw",
+        "text": "Eu fiz isso quando vi a história das yags, vi o relato senti raiva e pulei pra malevola",
+        "likes": 0,
+        "timestamp": 1796659920,
+        "parent_id": "Ugxh4b13qRyiU4bn6W14AaABAg",
+        "tempo_relativo": "há 1 dia"
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "Ugy3CnVY2YPr5WU0euJ4AaABAg",
+        "author": "@renasttroo",
+        "author_id": "UCMrCJWVA8cmbvqKODeRN8kw",
+        "text": "Eu amo essas duas ❤❤❤",
+        "likes": 1,
+        "timestamp": 1796659920,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "UgyKbpq_BxTwS62jt_x4AaABAg",
+        "author": "@rafarexz",
+        "author_id": "UCIGpFTchQxc5J1lwhhvAyRQ",
+        "text": "Ma é maravilhosa ❤❤❤",
+        "likes": 1,
+        "timestamp": 1796400720,
+        "parent_id": "root",
+        "tempo_relativo": "há 4 dias"
+      },
+      {
+        "id": "Ugwr_3BGOLzjzOvTnH94AaABAg",
+        "author": "@VanessaFerreira-g7v",
+        "author_id": "UCqMe09Q5vqStGriD-0742dQ",
+        "text": "Quem é pobre não vai no salão Rico",
+        "likes": 1,
+        "timestamp": 1796314320,
+        "parent_id": "root",
+        "tempo_relativo": "há 5 dias"
+      },
+      {
+        "id": "UgwG5eVDOwhpeUTzsNB4AaABAg",
+        "author": "@Jrdepadilha",
+        "author_id": "UCz2fAnrvVJOjBsSpa1gH3ww",
+        "text": "MALÉVOLA PRA PRESIDENTA DO BRASIL ❤❤❤❤❤",
+        "likes": 1,
+        "timestamp": 1796659920,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia"
+      },
+      {
+        "id": "UgylA1XhENFDQRms_OJ4AaABAg",
+        "author": "@conceicaoflay",
+        "author_id": "UCqUo6jPbJilItcRRbNQ8tkA",
+        "text": "Corote ou marmita? 😅\nEu amo a Malévola ♥️",
+        "likes": 1,
+        "timestamp": 1796314320,
+        "parent_id": "root",
+        "tempo_relativo": "há 5 dias"
+      },
+      {
+        "id": "UgzdjBvLYjVfic5mZJJ4AaABAg",
+        "author": "@rayanenascimento562",
+        "author_id": "UCGlt9uOBvvN5U3L5-JQbdDg",
+        "text": "Tá linda maaaah",
+        "likes": 1,
+        "timestamp": 1796314320,
+        "parent_id": "root",
+        "tempo_relativo": "há 5 dias"
+      },
+      {
+        "id": "UgwuE_Xf29tzaEgQ3Ap4AaABAg",
+        "author": "@joabsantosdasilva8933",
+        "author_id": "UCca6jwfhGDMi1ki2NvXgeTA",
+        "text": "Como sempre programa sem conteúdo, só gente que presta desserviço.",
+        "likes": 1,
+        "timestamp": 1796573520,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 dias"
+      },
+      {
+        "id": "UgxsY2LLuNoTPa8WQRh4AaABAg",
+        "author": "@shaymarins9829",
+        "author_id": "UCDUYTy4hwdwGein0XsZxGqA",
+        "text": "Enquanto isso jojo ta cagando e andando pra ela kkkkkkkkkkkkkkkkk",
+        "likes": 1,
+        "timestamp": 1796314320,
+        "parent_id": "root",
+        "tempo_relativo": "há 5 dias"
+      },
+      {
+        "id": "UgzI0l8nt7UgyGhP5M54AaABAg",
+        "author": "@Jack-lokie-wane",
+        "author_id": "UC3InO4WWFxsfZZsBDmP8G-Q",
+        "text": "😂😂😂que programa falso e ridículo",
+        "likes": 1,
+        "timestamp": 1796487120,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "UgyFJ-9IR0e1IG2ISt94AaABAg",
+        "author": "@Jack-lokie-wane",
+        "author_id": "UC3InO4WWFxsfZZsBDmP8G-Q",
+        "text": "Falso malévolo",
+        "likes": 1,
+        "timestamp": 1796487120,
+        "parent_id": "root",
+        "tempo_relativo": "há 3 dias"
+      },
+      {
+        "id": "UgzuBJ1oZE2DbXMVe4R4AaABAg",
+        "author": "@fabioribeiro9030",
+        "author_id": "UC1M8Cjs4njYaTUvXwat98vA",
+        "text": "Top ! amo esse programa e a Cariucha maravilhosa, programa moderno, gente da gente.\r\nbeijos, sucessoo 😘😘😘",
+        "likes": 0,
+        "timestamp": 1796659920,
+        "parent_id": "root",
+        "tempo_relativo": "há 1 dia (editado)"
+      },
+      {
+        "id": "UgwOpmuIUiYP9Ed-2w54AaABAg",
+        "author": "@maiconbraga-j8l",
+        "author_id": "UCdVN7YRvwZ0ZX4Vno8G32rg",
+        "text": "Que linda a entrevista com a Ma💛",
+        "likes": 0,
+        "timestamp": 1796400720,
+        "parent_id": "root",
+        "tempo_relativo": "há 4 dias"
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "author": "@mateussantos443",
+        "h_char": 2.948,
+        "text": "Obrigada!"
+      },
+      {
+        "author": "@teresapinto7812",
+        "h_char": 2.963,
+        "text": "Obrigada 😊"
+      },
+      {
+        "author": "@Jack-lokie-wane",
+        "h_char": 2.985,
+        "text": "Falso malévolo"
+      },
+      {
+        "author": "@rayanenascimento562",
+        "h_char": 3,
+        "text": "Tá linda maaaah"
+      },
+      {
+        "author": "@Jelsz-x6r",
+        "h_char": 3.031,
+        "text": "Amo a malevola ❤"
+      },
+      {
+        "author": "@Mallu_Jolie",
+        "h_char": 3.062,
+        "text": "Bregaaaaaaaaaaaaaa!!!! Heeeeeeeee minhaa senhoraaa de csa!!! 😂😂😂😂😂😂😂😂"
+      },
+      {
+        "author": "@renasttroo",
+        "h_char": 3.082,
+        "text": "Eu amo essas duas ❤❤❤"
+      },
+      {
+        "author": "@Nicolly-w6r",
+        "h_char": 3.084,
+        "text": "Amoooo malevolaaa ❤ divaaa"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "author": "@nivy8006",
+        "h_char": 4.175,
+        "text": "a malevola é uma princesa,fiquei me perguntando quem é Luiz?"
+      },
+      {
+        "author": "@dieguitoquimera",
+        "h_char": 4.154,
+        "text": "Você jogou na cabeçam do rapaiche, ele saiu ensanguentaduam KKKKK eu não aguento a Cariúcha, icónica KKKKKKK"
+      },
+      {
+        "author": "@fabioribeiro9030",
+        "h_char": 4.065,
+        "text": "Top ! amo esse programa e a Cariucha maravilhosa, programa moderno, gente da gente.\r\nbeijos, sucessoo 😘😘😘"
+      },
+      {
+        "author": "@joabsantosdasilva8933",
+        "h_char": 4.035,
+        "text": "Como sempre programa sem conteúdo, só gente que presta desserviço."
+      },
+      {
+        "author": "@marlenepereiradasilvaperei3753",
+        "h_char": 4.018,
+        "text": "Jesus no plano espiritual é  filho de Deus,  no plano material é  filho de Maria ."
+      },
+      {
+        "author": "@renasttroo",
+        "h_char": 3.98,
+        "text": "Eu fiz isso quando vi a história das yags, vi o relato senti raiva e pulei pra malevola"
+      },
+      {
+        "author": "@AlexandreFernandes-m1w",
+        "h_char": 3.957,
+        "text": "super pop só existe com a luciana gimenez."
+      },
+      {
+        "author": "@miranda72-p1m",
+        "h_char": 3.954,
+        "text": "Malévola, nossa ministra das relações internacionais ❤❤😂"
+      }
+    ]
+  }
+}

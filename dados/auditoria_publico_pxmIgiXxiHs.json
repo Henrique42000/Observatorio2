@@ -1,0 +1,898 @@
+{
+  "video_id": "pxmIgiXxiHs",
+  "gerado_em": "2026-11-09 03:34:41 BRT",
+  "total_comentarios": 138,
+  "autores_unicos": 109,
+  "duracao_video_seg": 1460,
+  "curtidas": {
+    "total_likes": 427,
+    "media": 3.09,
+    "mediana": 1.0,
+    "maximo": 56,
+    "gini": 0.7775,
+    "pct_zero_likes": 42.0,
+    "concentracao_top5_pct": 38.2,
+    "concentracao_top10_pct": 59.5,
+    "concentracao_top10pct_pct": 64.9
+  },
+  "threads": {
+    "comentarios_raiz": 101,
+    "respostas": 37,
+    "taxa_resposta_pct": 26.8,
+    "raizes_com_resposta": 23,
+    "max_respostas_em_uma_raiz": 4,
+    "top_raizes": [
+      {
+        "raiz_id": "Ugxi1yEwAb67-r3J1Mp4AaABAg",
+        "autor_raiz": "@pedropereira1435",
+        "respostas": 4,
+        "texto_raiz": "Ninguem da esquerda ainda entendeu como funciona a internet. A rede da extrema direita briga entre si e se mantem no hype da Internet o tempo inteiro"
+      },
+      {
+        "raiz_id": "UgykUGWX2Z4ZaO-BDjl4AaABAg",
+        "autor_raiz": "@Guilherme_Piasson",
+        "respostas": 4,
+        "texto_raiz": "A Glenda foi vítima da direita que não aceita participação política feminina."
+      },
+      {
+        "raiz_id": "UgzOwvs7emaHCJmcaxp4AaABAg",
+        "autor_raiz": "@Wk1_08",
+        "respostas": 3,
+        "texto_raiz": "Essa Glenda tem sérios problemas psiquiátricos."
+      },
+      {
+        "raiz_id": "UgyWc5Fu7c6DHJh1LY94AaABAg",
+        "autor_raiz": "@R3nnoSilva",
+        "respostas": 2,
+        "texto_raiz": "O q me espanta é o tanto de coisas q eles tem feito durante anos e nada acontece feijoada, e eles estão escalando e continua nada acontecendo. Vão esperar eles "
+      },
+      {
+        "raiz_id": "UgybE1DX2-2dbmqt5Dx4AaABAg",
+        "autor_raiz": "@balaonavegantes",
+        "respostas": 2,
+        "texto_raiz": "Mas e aí vocês matariam o Renan Santos em uma revolução?"
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@iLvmi.darkart",
+        "respostas": 3
+      },
+      {
+        "autor": "@eldercalabi3761",
+        "respostas": 2
+      },
+      {
+        "autor": "@Rafaelbrito-p9c",
+        "respostas": 2
+      },
+      {
+        "autor": "@condicionalmentedomal",
+        "respostas": 2
+      },
+      {
+        "autor": "@Gabriel_Suster",
+        "respostas": 2
+      },
+      {
+        "autor": "@Psychobellic",
+        "respostas": 2
+      },
+      {
+        "autor": "@Elyézer235",
+        "respostas": 1
+      },
+      {
+        "autor": "@AlexandreLanusse",
+        "respostas": 1
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@SissiBrbr",
+        "comentarios": 4
+      },
+      {
+        "autor": "@AntonioRAD-gx8xb",
+        "comentarios": 3
+      },
+      {
+        "autor": "@j.franco1514",
+        "comentarios": 2
+      },
+      {
+        "autor": "@sereiacelestial",
+        "comentarios": 2
+      },
+      {
+        "autor": "@Senhormancuzo",
+        "comentarios": 2
+      },
+      {
+        "autor": "@jouer-e8k",
+        "comentarios": 2
+      },
+      {
+        "autor": "@AndreCarneiro666",
+        "comentarios": 2
+      },
+      {
+        "autor": "@roselimartins1814",
+        "comentarios": 2
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 107,
+      "escarnio": 15,
+      "tecnico": 9,
+      "elogio": 4,
+      "indignacao": 3
+    },
+    "percentual": {
+      "neutro": 77.5,
+      "escarnio": 10.9,
+      "tecnico": 6.5,
+      "elogio": 2.9,
+      "indignacao": 2.2
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 23,
+      "likes_acumulados": 71
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 11,
+      "likes_acumulados": 14
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 3,
+      "likes_acumulados": 5
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 2,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 2,
+    "comentarios_distintos": 2,
+    "faixas_decimais": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "03:21",
+        "segundos": 201,
+        "autor": "@henriquevpaiva",
+        "likes": 0,
+        "texto": "3:21 se foram áudios coletados ao longo de meses, não me parece ser apenas um desabafo não mas sim algo planejado e premeditado"
+      },
+      {
+        "minuto": "09:39",
+        "segundos": 579,
+        "autor": "@iLvmi.darkart",
+        "likes": 0,
+        "texto": "9:39 gente doente. é por essas e outras q a gente se vê nas masmorras. aguardo ansiosamente"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.769,
+    "h_char_mediana": 4.02,
+    "abaixo_limiar_sintetico": 6,
+    "reacao_afetiva_sem_conteudo": 3
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgypV4KeN44l-T4ySoJ4AaABAg",
+        "author": "@Bolsonaro_em_Haia",
+        "author_id": "UCRBvX1wXvJECA9zFmEdCpSg",
+        "text": "Essa gente se merece mesmo.",
+        "likes": 56,
+        "timestamp": 1790467200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyZMVYp8IzHqOXNPfN4AaABAg",
+        "author": "@BatistaEconomista",
+        "author_id": "UC4wpDVZ_VNC_d-YwpPZoQrg",
+        "text": "ta foda essa novela \"Malhação\" do Terceiro Reich",
+        "likes": 27,
+        "timestamp": 1790550000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzdQxVVxjBnCZQqq5F4AaABAg",
+        "author": "@AntonioRAD-gx8xb",
+        "author_id": "UCQydzZ5Zhx8GNc-5Evrq9XQ",
+        "text": "Não tô com um pingo de DÓ dessa mulher.",
+        "likes": 27,
+        "timestamp": 1790539200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzOwvs7emaHCJmcaxp4AaABAg",
+        "author": "@Wk1_08",
+        "author_id": "UC0zUufrGM-jgmhFDBZITceA",
+        "text": "Essa Glenda tem sérios problemas psiquiátricos.",
+        "likes": 27,
+        "timestamp": 1790535600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyJBWLm9UzLR-rmyYF4AaABAg",
+        "author": "@felipfm",
+        "author_id": "UCUIdX0vnh2k1ZjkCJbSADSA",
+        "text": "História sem mocinhos. Integrantes do MBL, atuais/ex, não salva um.",
+        "likes": 26,
+        "timestamp": 1790546400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw0Eqn-W8jgkRSeuiJ4AaABAg",
+        "author": "@Bartok950",
+        "author_id": "UCm_JY5WbIpEbKxDFR1ZpLzQ",
+        "text": "Nessa briga eu só torço pra uma, pra briga mesmo, to torcendo pra ver esse povo sem dente morando na rua",
+        "likes": 26,
+        "timestamp": 1790542800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxi1yEwAb67-r3J1Mp4AaABAg",
+        "author": "@pedropereira1435",
+        "author_id": "UCL3ubjSXICct-8RMXpu9ciw",
+        "text": "Ninguem da esquerda ainda entendeu como funciona a internet. A rede da extrema direita briga entre si e se mantem no hype da Internet o tempo inteiro",
+        "likes": 19,
+        "timestamp": 1790539200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgykUGWX2Z4ZaO-BDjl4AaABAg",
+        "author": "@Guilherme_Piasson",
+        "author_id": "UCNOI9zyT-b_xRKT58FIp7Cg",
+        "text": "A Glenda foi vítima da direita que não aceita participação política feminina.",
+        "likes": 18,
+        "timestamp": 1790467200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzmYQpvSAzzzlCFAJl4AaABAg",
+        "author": "@LeloMigueis",
+        "author_id": "UCXQPOvqlX1ZEZ0WJ7nHUsOg",
+        "text": "Tá dando ruim pro MBL? Tomara que piore!",
+        "likes": 15,
+        "timestamp": 1790550000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx4JNxdeQVPx0PSn9l4AaABAg",
+        "author": "@dipereira0123",
+        "author_id": "UCOXtXZzj8vlgjLjDvO2pm3Q",
+        "text": "Quem imaginaria que um partido de reaças-radicais-extremistas-desequilibrados atrairiam outros reaças-radicais-extremistas-desequilibrados...",
+        "likes": 13,
+        "timestamp": 1790550000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzJI2_jtbEp_6kGfmR4AaABAg",
+        "author": "@emilia.milanese",
+        "author_id": "UC34W-pICzDMIR2JnmVEwhsg",
+        "text": "Passou pano? Se ferrou. Ninguém merece mas quem defende o Mamãe Falei? Qual caráter? Não é tudo farinha do mesmo saco?",
+        "likes": 9,
+        "timestamp": 1790539200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgytGdk0IiZhV7pfw4t4AaABAg",
+        "author": "@pgnfz",
+        "author_id": "UCQOhIFr8fuyBcz4aZzlqGJQ",
+        "text": "Só gente bizarra nesse partido, impressionate q eles falem com liberdade essas coisas publicamante",
+        "likes": 7,
+        "timestamp": 1790550000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz6nT98YlLbkdO04vl4AaABAg",
+        "author": "@psicólogofeliperippel",
+        "author_id": "UC2xTKv37FrgR2G5iLXziaTg",
+        "text": "Haja paciência pra ver um vídeo de uma hora dessa moça. Parabéns ao Meteoro pelo compromisso com a notícia",
+        "likes": 7,
+        "timestamp": 1790546400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgybE1DX2-2dbmqt5Dx4AaABAg.AbGsZhc43eDAbGwCGrl6Or",
+        "author": "@jogamasfaz8727",
+        "author_id": "UCNbagBelvSxHUFKocKEa5yw",
+        "text": "Não. Alguém tinha que ser o caixa do supermercado.",
+        "likes": 7,
+        "timestamp": 1790542800,
+        "parent_id": "UgybE1DX2-2dbmqt5Dx4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw1NyG2A581bRl6uEV4AaABAg",
+        "author": "@Senhormancuzo",
+        "author_id": "UCx2CCla0DISLfXkgGG8LGmA",
+        "text": "O quanto de mulheres foram atacadas por essa facção do MBL graças a ou com apoio dessa infeliz?",
+        "likes": 6,
+        "timestamp": 1790553600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyWc5Fu7c6DHJh1LY94AaABAg",
+        "author": "@R3nnoSilva",
+        "author_id": "UCQFW5E29Z9ot041NdvANi4g",
+        "text": "O q me espanta é o tanto de coisas q eles tem feito durante anos e nada acontece feijoada, e eles estão escalando e continua nada acontecendo. Vão esperar eles matarem gente? É isso q falta pra algo acontecer cm eles?",
+        "likes": 5,
+        "timestamp": 1790550000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx8RUiyjrec55o45314AaABAg",
+        "author": "@roselimartins1814",
+        "author_id": "UCLFKCQmQFk5u0e3S5XfDmjQ",
+        "text": "Genteee, quanto mais mexe mais fede.",
+        "likes": 5,
+        "timestamp": 1790542800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw653U6m2CPmFR2DZB4AaABAg",
+        "author": "@luizsilva2324",
+        "author_id": "UC7E-iNsd-WUCma9EGgHJrtg",
+        "text": "Que exagero essa matéria , de maior desabafo de pé na bunda para planejamento de assassinato. Isso deveria dar processo. E indenização",
+        "likes": 5,
+        "timestamp": 1790539200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxi1yEwAb67-r3J1Mp4AaABAg.AbGo-F5Wy5PAbGpt35aiVe",
+        "author": "@GianiniSilva",
+        "author_id": "UCh8SCYEqKzKrvmzYeoeYUWw",
+        "text": "Não é questão de entendimento não, é questão financeira. Com dinheiro suficiente você consegue fazer um esquema de corrupção 99% de políticos de direita ser chamado de corrupção de esquerda. Não há o que entender: pagando se consegue tudo.",
+        "likes": 5,
+        "timestamp": 1790539200,
+        "parent_id": "Ugxi1yEwAb67-r3J1Mp4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy-LoZ0fXJYsBJd16R4AaABAg",
+        "author": "@jouer-e8k",
+        "author_id": "UCMYmfVUbgltG1OfyAK_uOWQ",
+        "text": "A comunidade judaica só se incomoda quando chamam Israel de genocida.",
+        "likes": 4,
+        "timestamp": 1790553600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw7jKGlIxx5ifigVS14AaABAg",
+        "author": "@steniowoneyramosdasilva9238",
+        "author_id": "UCfTGBm-Y6OyPU4aMMnZESCg",
+        "text": "Acho que o professor era afim dela.",
+        "likes": 4,
+        "timestamp": 1790550000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzgcJ5rIgTBEw6nrol4AaABAg",
+        "author": "@cristiandrade8862",
+        "author_id": "UCI0IiXCoc_ik0q91YyWQmIw",
+        "text": "Vcs disseram tudo, antes de problematizar o desabafo dessa menina, que não está concorrendo a cargo de representante público, tem muita falas iguais e piores, do candidato a presidente pelo MBL, pra criticar",
+        "likes": 4,
+        "timestamp": 1790550000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwwzg_WSNAW0oIcFS54AaABAg",
+        "author": "@eurique7303",
+        "author_id": "UCXOP4nWAUoxMA8_DEkdSrFw",
+        "text": "Tudo que o Renan quer é ser o Bolsonaro",
+        "likes": 4,
+        "timestamp": 1790546400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxG_NZfJGiJYdWGT4h4AaABAg",
+        "author": "@Rudinogueira",
+        "author_id": "UCeP-BU98yhgbGYC2v-ATDUA",
+        "text": "Gente , ela é vitima de tanta coisa que não dá pra enumerar , porém veja bem .. com tudo que ela passou dentro do MBL vendo tudo aquilo , não mudou a mentalidade.. isso pra mim é assustador , ela acredita naquilo que é impossível de mudar .. pra humano não é pra mudar pra melhor .... Pq pra isso seria dizer que há humanidade no MBL coisa difícil de ser .",
+        "likes": 4,
+        "timestamp": 1790546400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgybE1DX2-2dbmqt5Dx4AaABAg",
+        "author": "@balaonavegantes",
+        "author_id": "UCM8EPfX5L6ciBU1Qhwwppbw",
+        "text": "Mas e aí vocês matariam o Renan Santos em uma revolução?",
+        "likes": 4,
+        "timestamp": 1790539200,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "Ugyv2w6iHvis3pIgQw94AaABAg",
+        "author": "@henriquevpaiva",
+        "author_id": "UCWjxQ5lgFAI-dV9cyBk2HnQ",
+        "text": "3:21 se foram áudios coletados ao longo de meses, não me parece ser apenas um desabafo não mas sim algo planejado e premeditado",
+        "likes": 0,
+        "timestamp": 1790550000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxdADm18z3gbZSShax4AaABAg",
+        "author": "@iLvmi.darkart",
+        "author_id": "UC6sTk6p6wNvs0gNVrvgaNZA",
+        "text": "9:39 gente doente. é por essas e outras q a gente se vê nas masmorras. aguardo ansiosamente",
+        "likes": 0,
+        "timestamp": 1790550000,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgwcP2NKAuOUrk9J3QV4AaABAg",
+        "author": "@Andressamagalha",
+        "author_id": "UC0f8Q2T5f2Sy16I7ilSOimA",
+        "text": "Eu a acompanhava antes do MBL e já imaginava q ela se daria mal, só não esperava q seria tão rápido.",
+        "likes": 0,
+        "timestamp": 1790589600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwkTv9joX87yP6WHAd4AaABAg",
+        "author": "@monsterarex",
+        "author_id": "UCnmh8VJlSws2wnfGNoNk36Q",
+        "text": "Esse professor ainda vai se candidatar",
+        "likes": 0,
+        "timestamp": 1790589600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzVbn1gsXbsTh-wy-t4AaABAg",
+        "author": "@everloncoura2328",
+        "author_id": "UCFLKXqtOnMOxV-hHJLb8RoQ",
+        "text": "Nunca ande com estranhos",
+        "likes": 0,
+        "timestamp": 1790589600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzDVF8w5uUWMmTsmFd4AaABAg",
+        "author": "@moscafantasma_play",
+        "author_id": "UCh1dLEU9TjbYPQYuKZUUchA",
+        "text": "Tadinha, quem diria isso poderia acontecer? 😂",
+        "likes": 0,
+        "timestamp": 1790589600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwn0B9scg1II1A-khJ4AaABAg",
+        "author": "@raquelpardal5343",
+        "author_id": "UCZoCvObCT42O0SXJPKVtGWQ",
+        "text": "Amigos, socialistas, progressistas, comunistas, radicais de esquerda, como queiram se chamar: acostumem-se com a ideia de votar em Flávio Bolsonaro no segundo turno de 2030. Vai doer menos se se prepararem com antecedência. É o que eu estou fazendo.",
+        "likes": 0,
+        "timestamp": 1790582400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwCdDwdHZ3RYjPRzQF4AaABAg",
+        "author": "@josue111",
+        "author_id": "UC53bWifGHhU2WjLdUQRhH6Q",
+        "text": "GLENDA VARETTA A ESPETO DE PAU",
+        "likes": 0,
+        "timestamp": 1790575200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzrNBfXead7QtXLe0p4AaABAg",
+        "author": "@j.franco1514",
+        "author_id": "UCz3UZwegk-q7k7D9ST4jqPg",
+        "text": "e galera de esquerda: parem de só defender quem é do mesmo espectro político. Eu sou de esquerda, detesto posicionamentos da glenda e inclusive achei péssimo ela defefender e comparar o caso dela com do Mamãe Falei: ela OBVIAMENTE tá falando sobre rancor que sente, o Arthur Durval estava recomendando turismo sexual para amigos. Odiar tanto alguém a ponto de desejar a morte da pessoa, não é algo que necessariamente diz sobre o carater de alguém, pode ser só reflexo de algo abusivo feito contra essa pessoa. Agora, falar pros seus amigos, que tem condições financeiras, de como dá pra fazer turismo sexual em um lugar, é sim, algo que diz sobre o carater da pessoa. \nPra mim a Glenda falar que as falas do mamãe falei são ok, é bem pior do que ela simplesmente falando o quanto ela tem ódio de um homem.",
+        "likes": 0,
+        "timestamp": 1790571600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzOk54MIzHhZlNx-654AaABAg",
+        "author": "@SissiBrbr",
+        "author_id": "UCSkpcF1oURwWyym3JN6FbYA",
+        "text": "AFF",
+        "likes": 0,
+        "timestamp": 1790571600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx6SQHKQsZxghMQA_B4AaABAg",
+        "author": "@SissiBrbr",
+        "author_id": "UCSkpcF1oURwWyym3JN6FbYA",
+        "text": "Os caras se regozijam no suco do ódio. Isso diz tudo  o que eles desejam no seu ressentimento é a última.coisa que eles vivneciarão na hora do desviver deles.",
+        "likes": 0,
+        "timestamp": 1790571600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyMMt_9wjjhdQeothN4AaABAg",
+        "author": "@SissiBrbr",
+        "author_id": "UCSkpcF1oURwWyym3JN6FbYA",
+        "text": "I have a dream",
+        "likes": 0,
+        "timestamp": 1790571600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzOl3mUYJdhwe0vq_t4AaABAg",
+        "author": "@SissiBrbr",
+        "author_id": "UCSkpcF1oURwWyym3JN6FbYA",
+        "text": "Quem nunca?",
+        "likes": 0,
+        "timestamp": 1790568000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxzp85GadSqLk01BXp4AaABAg",
+        "author": "@MarioUezu-z8z",
+        "author_id": "UCVwgO3Spii8xKwFPVdIl41Q",
+        "text": "Meteoro está notinha de vcs tá bem atrasadinho né. Já tá virando  notícia de história. RENAN SANTOS PRESIDENTE.",
+        "likes": 0,
+        "timestamp": 1790568000,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "Ugz_68ZSIX9-JiyaiaZ4AaABAg",
+        "author": "@DelitaCaburé",
+        "author_id": "UCZYWX5HWldZmInrEGl4j5lw",
+        "text": "O que é um \"método de ensino baseado em evidências\"? Olha o papo do professor maluco de inglês, vei.",
+        "likes": 1,
+        "timestamp": 1790557200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyWY848mtJ0ps3NdEJ4AaABAg",
+        "author": "@sereiacelestial",
+        "author_id": "UC0ThSHwd6AsvMuK620QvqSQ",
+        "text": "No meu ver o “prof” tinha um crush na glenda",
+        "likes": 1,
+        "timestamp": 1790557200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwyJUspKOnnmcG2m1V4AaABAg",
+        "author": "@sereiacelestial",
+        "author_id": "UC0ThSHwd6AsvMuK620QvqSQ",
+        "text": "Eu acredito na glenda",
+        "likes": 1,
+        "timestamp": 1790557200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyWc5Fu7c6DHJh1LY94AaABAg.AbH80TTP8ZaAbHKIxW2Cvc",
+        "author": "@eldercalabi3761",
+        "author_id": "UCs2m4O6eZqzpQVN3KYhwOaw",
+        "text": "São financiados pelo suposto n@zi do bilionário grupo Telles, fora o Gilmar Mendes que aparentemente teve muita boa vontade em \"fazer vista grossa\" as falcatruas das assinaturas para fundação do partido",
+        "likes": 1,
+        "timestamp": 1790553600,
+        "parent_id": "UgyWc5Fu7c6DHJh1LY94AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyMPiues8-qB4lwM4V4AaABAg",
+        "author": "@CyberRockabilly",
+        "author_id": "UCQUzY9bwBTDz_h-JWNVKs_A",
+        "text": "Isso parece campanha de marketing, o negócio é esperar pra ver se vão processar criminalmente, se não processarem ela, é pq é só um marketing pra ele, Já que Glenda é uma marketeira.",
+        "likes": 1,
+        "timestamp": 1790550000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwbu3t7I1cfyPIF5Rl4AaABAg",
+        "author": "@tamboryby",
+        "author_id": "UCCSh2Wq1bF5su4FbAcXqk2w",
+        "text": "Pastores, pastores, politicos, politicos, galera: Pastores de igrejas neopentecostais falam assim todo dia endossados por seus políticos eleitos (!!!). É péssimo. É muito nada haver. É horroroso. Todavia,  essa panela de pressão não é esquentada por pessoas comuns. No caso, as pessoas sem afetação, normais, tranquilas no seu quadrado existencial. Trata-se de um grupo radical, comparativamente com a população mundial, minúsculo,  cheio de si, atuando no mundo para lascar a paz de geral. Pés-no-saco!!!",
+        "likes": 1,
+        "timestamp": 1790546400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugydn2o1V75pMbjHfr54AaABAg",
+        "author": "@ericamoreiradasilva1315",
+        "author_id": "UC0q4RqyB7-nE35eD35V_oSA",
+        "text": "Ai na boa? Um cara escreve pra mim que tem que estudar alguém pra mim já era. Não sei o que ela pensou que iria acontecer se envolvendo com esse tipo de ser",
+        "likes": 1,
+        "timestamp": 1790546400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw5SwJjaSToB2dlE3h4AaABAg",
+        "author": "@ParasitaDeGabineteDoMBL",
+        "author_id": "UCM9QRV-hYHhKwjw01yjFY8g",
+        "text": "O pedro tá sendo ingênuo em pensar que a relação do MBL com o neonazismo é uma mera infiltração e o Renan não tem nada haver com isso, ele como líder ao ficar sabendo(e com certeza ele sempre soube) de idéias supremacistas circulando entre alguns membros, o mínimo que ele deveria fazer é expulsar essa galera, mas ao invés disso ele protege, como fez com o ben pontes na época que ele tava no MBL, talvez o próprio Renan seja conivente com essas idéias",
+        "likes": 1,
+        "timestamp": 1790546400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyJBWLm9UzLR-rmyYF4AaABAg.AbH5bHKKvLkAbIK3JtzfpH",
+        "author": "@patricialaurenti7273",
+        "author_id": "UCiAaMcZQvQJZZeWVTPwsZYQ",
+        "text": "Exatamente. Gente escrota em vários niveis.",
+        "likes": 1,
+        "timestamp": 1790589600,
+        "parent_id": "UgyJBWLm9UzLR-rmyYF4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwwzg_WSNAW0oIcFS54AaABAg.AbH3qeBOH3ZAbH46-nDr4t",
+        "author": "@LucasSoares-mh2nz",
+        "author_id": "UCDke6pWWqpZdJGCf_pwc15Q",
+        "text": "Nunca será",
+        "likes": 1,
+        "timestamp": 1790546400,
+        "parent_id": "Ugwwzg_WSNAW0oIcFS54AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxZ_YLv5EP4FG9D_Kd4AaABAg",
+        "author": "@MaluAires",
+        "author_id": "UCcF4s4VO2Sb6RwBTWu5FMng",
+        "text": "Acho que a esquerda precisa se explicar, quando olha na cara do neonazismo e não o reconhece. \"Supostamente\" tem progressista muito demente pra achar que o MBL seja mais que uma panela nazista do Discord. \n- Nofffa, pra que essa suástica tão grande?\n- É liberdade de expressão, chapeuzinho.",
+        "likes": 1,
+        "timestamp": 1790546400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy5YH-QhASWI7z0a-h4AaABAg",
+        "author": "@JaillsonBatista",
+        "author_id": "UC_EybSfe8uzXHnG5nioD08w",
+        "text": "So eu que acho ela a cara do Renan Santos?",
+        "likes": 1,
+        "timestamp": 1790546400,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@AlexandreLanusse",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 4,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂"
+      },
+      {
+        "autor": "@drykkavitorino4157",
+        "likes": 1,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "😂😂😂"
+      },
+      {
+        "autor": "@condicionalmentedomal",
+        "likes": 0,
+        "h_char": 0.31,
+        "chars": 18,
+        "emoji_puro": false,
+        "texto": "Kkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@SissiBrbr",
+        "likes": 0,
+        "h_char": 0.92,
+        "chars": 3,
+        "emoji_puro": false,
+        "texto": "AFF"
+      },
+      {
+        "autor": "@rafaelcintra1518",
+        "likes": 0,
+        "h_char": 1.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "Q?"
+      },
+      {
+        "autor": "@julha608",
+        "likes": 0,
+        "h_char": 1.95,
+        "chars": 13,
+        "emoji_puro": false,
+        "texto": "que nojoooooo"
+      },
+      {
+        "autor": "@Carlosmendes68",
+        "likes": 0,
+        "h_char": 2.5,
+        "chars": 9,
+        "emoji_puro": false,
+        "texto": "Se fudeu!"
+      },
+      {
+        "autor": "@LEFTtv-VHS",
+        "likes": 1,
+        "h_char": 2.5,
+        "chars": 8,
+        "emoji_puro": false,
+        "texto": "Verdade!"
+      },
+      {
+        "autor": "@williamrobson9028",
+        "likes": 0,
+        "h_char": 2.58,
+        "chars": 7,
+        "emoji_puro": false,
+        "texto": "E muito"
+      },
+      {
+        "autor": "@Rafaelbrito-p9c",
+        "likes": 0,
+        "h_char": 2.7,
+        "chars": 23,
+        "emoji_puro": false,
+        "texto": "😂😂😂😂😂😂 pirado do caraio"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@MarioUezu-z8z",
+        "likes": 0,
+        "h_char": 4.63,
+        "chars": 111,
+        "emoji_puro": false,
+        "texto": "Meteoro está notinha de vcs tá bem atrasadinho né. Já tá virando  notícia de história. RENAN SANTOS PRESIDENTE."
+      },
+      {
+        "autor": "@AntonioRAD-gx8xb",
+        "likes": 1,
+        "h_char": 4.48,
+        "chars": 441,
+        "emoji_puro": false,
+        "texto": "Segundo o Google\" O crime de ameaça configura-se quando alguém promete causar um mal injusto e grave a outra pessoa, por meio de palavras, escritos, gestos ou outros meios simbólicos, conforme o Artigo 147 do Código Penal. \nSim, ela ameaçou ele e tem que responder por isso, ser mulher não isenta ela de responder criminalmente e ser punida. Eles também cometeram crimes. Que a justiça seja feita da forma mais completa e IMPARCIAL possível."
+      },
+      {
+        "autor": "@ULISOFTINDIEGAMES",
+        "likes": 0,
+        "h_char": 4.48,
+        "chars": 92,
+        "emoji_puro": false,
+        "texto": "O Prof Incel de inglês expôs a menina pq ela desabafou que gostava de outro, o \"alfa\" do MBL"
+      },
+      {
+        "autor": "@aagston2",
+        "likes": 2,
+        "h_char": 4.46,
+        "chars": 367,
+        "emoji_puro": false,
+        "texto": "Bah, o Zé Barda é o MBL de esquerda! Incrível que numa pauta sobre esse quebra pau envolvendo MBL, Nando Moura e Glenda o Zé Barba me saia com \"viu, wu tava sabendo... eu falei...\" que caralha de sibdrome do protagonista que esse cara tem! Mais uma vez palmas para a Sophia que consegue colocar dar aquele tapa na orelha do moleque ranhento e dizer: o caminho é esse!"
+      },
+      {
+        "autor": "@joanabatista7417",
+        "likes": 0,
+        "h_char": 4.45,
+        "chars": 153,
+        "emoji_puro": false,
+        "texto": "Menina... Aí não né 🤷🏿‍♀️. Essa daí é uma cobra criada, tão rastejante quanto qualquer membro do MBL. Por mim eles que se explodam, são pessoas terríveis"
+      },
+      {
+        "autor": "@MaluAires",
+        "likes": 1,
+        "h_char": 4.44,
+        "chars": 290,
+        "emoji_puro": false,
+        "texto": "Acho que a esquerda precisa se explicar, quando olha na cara do neonazismo e não o reconhece. \"Supostamente\" tem progressista muito demente pra achar que o MBL seja mais que uma panela nazista do Discord. \n- Nofffa, pra que essa suástica tão grande?\n- É liberdade de expressão, chapeuzinho."
+      },
+      {
+        "autor": "@Psychobellic",
+        "likes": 1,
+        "h_char": 4.42,
+        "chars": 95,
+        "emoji_puro": false,
+        "texto": "'professor' né, quando tu ouvir o inglês do rapaz vai perceber que é no máximo um tibiano KKKKK"
+      },
+      {
+        "autor": "@j.franco1514",
+        "likes": 1,
+        "h_char": 4.42,
+        "chars": 530,
+        "emoji_puro": false,
+        "texto": "gente, só eu que já desabafei com amigos coisas parecidas sobre ex que fudeu meu psicológico? kkkkk  Já falei pra amigo meu que eu me acalmava quando me imaginava fazendo atrocidades contra um ex meu, que foi o pior namorado da minha vida, eu literalmente desenvolvi síndrome do pânico. \nO Renan falou ao vivaço, em podcast, que queria o Lula e a Janja tendo uma vida miserável e que ele não vai dormir enquanto isso não acontece e que ele quer o Flávio bolsonaro morto. \nNão gosto da Glenda, mas a liberdade masculina é incrível."
+      },
+      {
+        "autor": "@felipfm",
+        "likes": 26,
+        "h_char": 4.41,
+        "chars": 67,
+        "emoji_puro": false,
+        "texto": "História sem mocinhos. Integrantes do MBL, atuais/ex, não salva um."
+      },
+      {
+        "autor": "@matheusandrade9.7",
+        "likes": 0,
+        "h_char": 4.4,
+        "chars": 70,
+        "emoji_puro": false,
+        "texto": "​ @Gabriel_Suster O Renan ameaçou alguém, que não criminosos, a morte?"
+      }
+    ]
+  }
+}

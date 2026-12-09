@@ -1,0 +1,750 @@
+{
+  "video_id": "5npst7krWjg",
+  "gerado_em": "2026-11-09 03:33:51 BRT",
+  "total_comentarios": 44,
+  "autores_unicos": 23,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 44,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@misaemaria",
+        "comentarios": 6
+      },
+      {
+        "autor": "@marcelogoncruz",
+        "comentarios": 5
+      },
+      {
+        "autor": "@jlcb-j6r",
+        "comentarios": 4
+      },
+      {
+        "autor": "@nikodornee",
+        "comentarios": 4
+      },
+      {
+        "autor": "@FilipeAguiarCarvalho",
+        "comentarios": 4
+      },
+      {
+        "autor": "@ahwjeu38",
+        "comentarios": 2
+      },
+      {
+        "autor": "@marcos1910f",
+        "comentarios": 2
+      },
+      {
+        "autor": "@kuloambrs4608",
+        "comentarios": 2
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 28,
+      "escarnio": 10,
+      "tecnico": 4,
+      "indignacao": 2
+    },
+    "percentual": {
+      "neutro": 63.6,
+      "escarnio": 22.7,
+      "tecnico": 9.1,
+      "indignacao": 4.5
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Renan Santos",
+      "mencoes": 6,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "MBL",
+      "mencoes": 5,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 1,
+    "comentarios_distintos": 1,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "26:50",
+        "segundos": 1610,
+        "autor": "@FilipeAguiarCarvalho",
+        "likes": 0,
+        "texto": "O resumo do vídeo é: \"O Nando Moura tinha gente ajudando ele a nos atacar\"? Porque nada que eu vi até agora (26:50) prova que as acusações de relacionamento com nazista é falsa."
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.631,
+    "h_char_mediana": 4.015,
+    "abaixo_limiar_sintetico": 5,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgxclvJbLl6t0OsGrIt4AaABAg",
+        "author": "@paulo.dos.santos073",
+        "author_id": "UC6mn7-iy9XoEB3JMLa9WAAg",
+        "text": "Explicando a história do Nando Moura com o Pirulla, porque teve muito idiota na live replicando a versão maluca do Nando Moura da história \n\nO Nando foi o primeiro Youtuber grande que descobriu que sair atacando outros canais gratuitamente dava engajamento. Então um dia o Pirulla fez um vídeo chamado \"Pepsi, fetos e adoçante\" aonde ele desmentia a fake news do Olavo de que \"a Pepsi está usando fetos abortados como adoçante\". Então o Nando começou a atacar o Pirulla como \"retaliação\" pelo Pirulla ter cometido o terrível crime de falar do mestre Olavo e pelo terrível crime de ser ateu. Os ataques começaram POR ESSE MOTIVO. \n\nEm outra frente dessa treta, o Nando estava brigando com um Youtuber que era amigo do Pirulla, o Maestro Bogs, que inclusive era quem batia mais forte no Nando na época. Até que em determinado vídeo, onde o Bogs contrapunha várias coisas que o Nando falava, o Bogs soltou a frase \"enfia o cadáver putrefato do seu pai no uc\".\n(Essa frase não veio de graça. O Nando atacou familiares do Bogs e depois se fez de coitadinho com a coisa do pai dele, inclusive, inventando menções a isso onde não tinha).\nO Pirulla comentou nesse vídeo \"FLAWLESS VICTORY\", obviamente por causa do conteúdo todo do vídeo, e não só dessa frase.\nMas era o que o Nando precisava pra fazer o que faz de melhor: Pagar de vítima. Então desde esse dia, o Nando fala que \"O Pirulla atacou o pai morto dele\", e tem idiota mesmo aqui que sabe que o Nando é mentiroso que acredita nisso.\n\nPS: O Pirulla já foi até abordado na rua por fã maluco do Nando.",
+        "timestamp": 1790128800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwhCjANzfYL_OK7P9h4AaABAg",
+        "author": "@paulomonteiro2479",
+        "author_id": "UCinQfM9pgKLH12WtUyoFpPw",
+        "text": "Dale 14!!!!!",
+        "timestamp": 1790118000,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx_dK35hD6eahsTNnV4AaABAg",
+        "author": "@jose_erik",
+        "author_id": "UCXfKHFPDUESrPFk3GKezu8w",
+        "text": "Certeza que o Raluca deve está emocionado vendo esse \"expossed\"",
+        "timestamp": 1790114400,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzjRhCBLu68xD7lhbN4AaABAg",
+        "author": "@SongsAndRandom",
+        "author_id": "UCkQQER3H3ZpbHB5iJ396nHA",
+        "text": "MBL lixo",
+        "timestamp": 1790114400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwtjzsveFWjmXWNpDZ4AaABAg",
+        "author": "@jlcb-j6r",
+        "author_id": "UCs2fm4LYsySGnsf_bO12CVQ",
+        "text": "A verdade é que ninguém leva o doidinho a sério. Ficam falando: “Ah, olha o doido”, “Ninguém dá bola para esse Renan”, “Ele é um irrelevante” e por aí vai. Falam isso até... realmente acontecer alguma coisa.",
+        "timestamp": 1790110800,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwtjzsveFWjmXWNpDZ4AaABAg.Ab45IllBjQ9Ab46ATWU61w",
+        "author": "@misaemaria",
+        "author_id": "UC-eAIFfuUPnB9TGRfJMZN0Q",
+        "text": "Ele fazer 1% nas urnas",
+        "timestamp": 1790110800,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwtjzsveFWjmXWNpDZ4AaABAg.Ab45IllBjQ9Ab47S2mDFpT",
+        "author": "@jlcb-j6r",
+        "author_id": "UCs2fm4LYsySGnsf_bO12CVQ",
+        "text": "​ @misaemaria Não estou falando do desempenho eleitoral dele, eu estou falando da morte ou tentativa de assissinato dele.",
+        "timestamp": 1790110800,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwtjzsveFWjmXWNpDZ4AaABAg.Ab45IllBjQ9Ab4FzeU4lyb",
+        "author": "@nikodornee",
+        "author_id": "UCr6z9S5qw71CpojuqVUus_Q",
+        "text": "​ @misaemaria  vai fazer mais de 10%, depois eu volto aqui pra rir da sua cara.",
+        "timestamp": 1790114400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwtjzsveFWjmXWNpDZ4AaABAg.Ab45IllBjQ9Ab4HrTUZlRg",
+        "author": "@misaemaria",
+        "author_id": "UC-eAIFfuUPnB9TGRfJMZN0Q",
+        "text": "​ @nikodornee se ele fizer 10% ele se elege?",
+        "timestamp": 1790114400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwtjzsveFWjmXWNpDZ4AaABAg.Ab45IllBjQ9Ab4IuoNCQDu",
+        "author": "@nikodornee",
+        "author_id": "UCr6z9S5qw71CpojuqVUus_Q",
+        "text": " @misaemaria  é um projeto de longo prazo, um dia Renan Santos vai ser o seu presidente, pode chorar.",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwtjzsveFWjmXWNpDZ4AaABAg.Ab45IllBjQ9Ab4JDktQzz6",
+        "author": "@misaemaria",
+        "author_id": "UC-eAIFfuUPnB9TGRfJMZN0Q",
+        "text": "Kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkklllkklkkkkkkkkkkkkkkkkkkkkk",
+        "timestamp": 1790118000,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwtjzsveFWjmXWNpDZ4AaABAg.Ab45IllBjQ9Ab4JY9h-w8i",
+        "author": "@nikodornee",
+        "author_id": "UCr6z9S5qw71CpojuqVUus_Q",
+        "text": " @misaemaria  risada de deboche é argumento de que mesmo?",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwtjzsveFWjmXWNpDZ4AaABAg.Ab45IllBjQ9Ab4LzFJDv_j",
+        "author": "@korardenz",
+        "author_id": "UCTxePU_6jP6ZGSCQ9ACAKqw",
+        "text": "​ @nikodornee Realmente o Renan pode ser presidente. Enquanto isso estou comprando bitcoin, nem ele nem NENHUM de vocês vai tocar no meu dinheiro. Político bom, e político obliterado. Estado É quadrilha e IMPOSTO É ROUBO",
+        "timestamp": 1790118000,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwtjzsveFWjmXWNpDZ4AaABAg.Ab45IllBjQ9Ab4NC_0T77M",
+        "author": "@nikodornee",
+        "author_id": "UCr6z9S5qw71CpojuqVUus_Q",
+        "text": " @korardenz  nada contra você comprar bitcoin e sonegar imposto",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwtjzsveFWjmXWNpDZ4AaABAg.Ab45IllBjQ9Ab5JbGhTOMR",
+        "author": "@ahwjeu38",
+        "author_id": "UCrvKUrg5fBXFiAT854ViRZQ",
+        "text": "já perdeu e nunca ganhará",
+        "timestamp": 1790150400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwtjzsveFWjmXWNpDZ4AaABAg.Ab45IllBjQ9Ab5WZw1-khr",
+        "author": "@jlcb-j6r",
+        "author_id": "UCs2fm4LYsySGnsf_bO12CVQ",
+        "text": "​ @ahwjeu38 Eu não estou falando do desempenho eleitoral dele",
+        "timestamp": 1790157600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugz4CTgaRykjqir9bBl4AaABAg",
+        "author": "@marcelogoncruz",
+        "author_id": "UCeozHqHN53vtHDtGummf8Bw",
+        "text": "Só na fake news, nick fuentes defende israel? Joguei no google, resposta:\n\n\"Não, Nick Fuentes não defende Israel; ele é um comentarista de extrema-direita, nacionalista branco e ativista conhecido por visões fortemente antissemitas e críticas severas a Israel.\"\n\nÉ impressionante, espalha info falsa com ar de intelectualidade ainda",
+        "timestamp": 1790110800,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugz4CTgaRykjqir9bBl4AaABAg.Ab44aVeX5NpAb5JUmwZwhd",
+        "author": "@ahwjeu38",
+        "author_id": "UCrvKUrg5fBXFiAT854ViRZQ",
+        "text": "Ninguém deveria ser a favor de judeus que apoiam o genocídio em Gaza",
+        "timestamp": 1790150400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugz4CTgaRykjqir9bBl4AaABAg.Ab44aVeX5NpAb5xdEEbRRH",
+        "author": "@marcelogoncruz",
+        "author_id": "UCeozHqHN53vtHDtGummf8Bw",
+        "text": " @ahwjeu38  Banalização do termo genocídio, bonito rs. Não que Israel exagere mas chamar de genocídio é uma extrapolação absurda. Tipo chamar todo mundo da direita de nazi, o modus operandi não muda rs",
+        "timestamp": 1790171220,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugw-WKHfvxSOl_0VMwx4AaABAg",
+        "author": "@mbcangst",
+        "author_id": "UCDvmkutgPHo_yekz1RV078Q",
+        "text": "nós ateus n precisamos de deus pra entender q vida, consentimento, verdade e dignidade importam.\n\nse é absurdo um grupo político inventar acusação, tbm tem q ser absurdo alguém admitir q tá disposto a mentir pra ferrar adversário. se a gnt cobra homem por contato físico sem consentimento, o princípio n pode simplesmente sumir qnd o possível alvo é um homem. e se acusar alguém falsamente de nazi é grave, então prova tem q valer pros 2 lados. simples.\n\ne nem tô falando q vcs precisam concordar com renan, kim, arthur, mbl ou missão. acham as ideias autoritárias, ruins, iliberais, sei lá? blz. critica proposta, fala, voto, atitude, ligação comprovada etc. faz parte\n\noq pega pra mim é outra coisa, vcs vivem cobrando ceticismo, contexto, evidência, prova... mas nesse react parece q o padrão muda dependendo de quem tá levando a acusação. qnd é contra quem vcs já n gostam, a régua baixa. qnd aparece algo complicado do outro lado, vira \"treta\", \"fofoca\", \"cringe\", piada, corte fora de contexto etc.\n\ne mano, \"n tá provado\" ≠ \"é irrelevante\". são coisas bem diferentes\n\no brasil já tá lotado de torcida, político tratado como time de futebol, narrativa, mentira e gente defendendo os seus a qualquer custo, talvez justamente nós, q n acreditamos em verdade revelada, devêssemos ser os primeiros a aplicar a msm régua pra td mundo.\n\nnenhuma tribo merece fé\n\nevidência pros meus, evidência pros seus\nmesmo princípio qnd é contra quem eu gosto e qnd é contra quem eu detesto\n\nfoi essa simetria q, sinceramente, senti faltar bastante nesse react",
+        "timestamp": 1790110800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgykiNq7Aed1fHXC5od4AaABAg",
+        "author": "@gilsondefreitasdiniz8693",
+        "author_id": "UCk8AyTXdmyltTpa-MmYmvFg",
+        "text": "Seja homem pra acusar MBL de Nazismo de forma clára pra você ser processado, seja homem",
+        "timestamp": 1790107200,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgykiNq7Aed1fHXC5od4AaABAg.Ab43SR50JNtAb45G9FsTK6",
+        "author": "@misaemaria",
+        "author_id": "UC-eAIFfuUPnB9TGRfJMZN0Q",
+        "text": "Kkkkkk ue",
+        "timestamp": 1790110800,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgykiNq7Aed1fHXC5od4AaABAg.Ab43SR50JNtAb4MoTDDSbo",
+        "author": "@FernandaFerreira-fk6fs",
+        "author_id": "UCROex0RYJ4k2zd7pAa64qSg",
+        "text": "Kkk",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgykiNq7Aed1fHXC5od4AaABAg.Ab43SR50JNtAb4Y_LwgUZt",
+        "author": "@mauroterra1254",
+        "author_id": "UCx6SDIj2KPJxma-JqRZEigw",
+        "text": "NÓS!!!!!!!!!",
+        "timestamp": 1790125200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx2DONtvz2sqL6-Umx4AaABAg",
+        "author": "@Jonas.G.A",
+        "author_id": "UCOufYMJQEDkpp67AnPjpNUw",
+        "text": "Então eles se defendem atacando a Glenda, mas e o compilado e as relações que o Nando mostra de vídeos e postagens deles mesmos?",
+        "timestamp": 1790107200,
+        "like_count": 1,
+        "reply_count": 0
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgyG69hEeWrpA9a_2GR4AaABAg",
+        "author": "@FilipeAguiarCarvalho",
+        "author_id": "UCNTjLObOxYmwgN3vFFQO1LQ",
+        "text": "O resumo do vídeo é: \"O Nando Moura tinha gente ajudando ele a nos atacar\"? Porque nada que eu vi até agora (26:50) prova que as acusações de relacionamento com nazista é falsa.",
+        "timestamp": 1790107200,
+        "like_count": 10,
+        "reply_count": 0
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgxclvJbLl6t0OsGrIt4AaABAg",
+        "author": "@paulo.dos.santos073",
+        "author_id": "UC6mn7-iy9XoEB3JMLa9WAAg",
+        "text": "Explicando a história do Nando Moura com o Pirulla, porque teve muito idiota na live replicando a versão maluca do Nando Moura da história \n\nO Nando foi o primeiro Youtuber grande que descobriu que sair atacando outros canais gratuitamente dava engajamento. Então um dia o Pirulla fez um vídeo chamado \"Pepsi, fetos e adoçante\" aonde ele desmentia a fake news do Olavo de que \"a Pepsi está usando fetos abortados como adoçante\". Então o Nando começou a atacar o Pirulla como \"retaliação\" pelo Pirulla ter cometido o terrível crime de falar do mestre Olavo e pelo terrível crime de ser ateu. Os ataques começaram POR ESSE MOTIVO. \n\nEm outra frente dessa treta, o Nando estava brigando com um Youtuber que era amigo do Pirulla, o Maestro Bogs, que inclusive era quem batia mais forte no Nando na época. Até que em determinado vídeo, onde o Bogs contrapunha várias coisas que o Nando falava, o Bogs soltou a frase \"enfia o cadáver putrefato do seu pai no uc\".\n(Essa frase não veio de graça. O Nando atacou familiares do Bogs e depois se fez de coitadinho com a coisa do pai dele, inclusive, inventando menções a isso onde não tinha).\nO Pirulla comentou nesse vídeo \"FLAWLESS VICTORY\", obviamente por causa do conteúdo todo do vídeo, e não só dessa frase.\nMas era o que o Nando precisava pra fazer o que faz de melhor: Pagar de vítima. Então desde esse dia, o Nando fala que \"O Pirulla atacou o pai morto dele\", e tem idiota mesmo aqui que sabe que o Nando é mentiroso que acredita nisso.\n\nPS: O Pirulla já foi até abordado na rua por fã maluco do Nando.",
+        "timestamp": 1790128800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwhCjANzfYL_OK7P9h4AaABAg",
+        "author": "@paulomonteiro2479",
+        "author_id": "UCinQfM9pgKLH12WtUyoFpPw",
+        "text": "Dale 14!!!!!",
+        "timestamp": 1790118000,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx_dK35hD6eahsTNnV4AaABAg",
+        "author": "@jose_erik",
+        "author_id": "UCXfKHFPDUESrPFk3GKezu8w",
+        "text": "Certeza que o Raluca deve está emocionado vendo esse \"expossed\"",
+        "timestamp": 1790114400,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzjRhCBLu68xD7lhbN4AaABAg",
+        "author": "@SongsAndRandom",
+        "author_id": "UCkQQER3H3ZpbHB5iJ396nHA",
+        "text": "MBL lixo",
+        "timestamp": 1790114400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwtjzsveFWjmXWNpDZ4AaABAg",
+        "author": "@jlcb-j6r",
+        "author_id": "UCs2fm4LYsySGnsf_bO12CVQ",
+        "text": "A verdade é que ninguém leva o doidinho a sério. Ficam falando: “Ah, olha o doido”, “Ninguém dá bola para esse Renan”, “Ele é um irrelevante” e por aí vai. Falam isso até... realmente acontecer alguma coisa.",
+        "timestamp": 1790110800,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwtjzsveFWjmXWNpDZ4AaABAg.Ab45IllBjQ9Ab46ATWU61w",
+        "author": "@misaemaria",
+        "author_id": "UC-eAIFfuUPnB9TGRfJMZN0Q",
+        "text": "Ele fazer 1% nas urnas",
+        "timestamp": 1790110800,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwtjzsveFWjmXWNpDZ4AaABAg.Ab45IllBjQ9Ab47S2mDFpT",
+        "author": "@jlcb-j6r",
+        "author_id": "UCs2fm4LYsySGnsf_bO12CVQ",
+        "text": "​ @misaemaria Não estou falando do desempenho eleitoral dele, eu estou falando da morte ou tentativa de assissinato dele.",
+        "timestamp": 1790110800,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwtjzsveFWjmXWNpDZ4AaABAg.Ab45IllBjQ9Ab4FzeU4lyb",
+        "author": "@nikodornee",
+        "author_id": "UCr6z9S5qw71CpojuqVUus_Q",
+        "text": "​ @misaemaria  vai fazer mais de 10%, depois eu volto aqui pra rir da sua cara.",
+        "timestamp": 1790114400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwtjzsveFWjmXWNpDZ4AaABAg.Ab45IllBjQ9Ab4HrTUZlRg",
+        "author": "@misaemaria",
+        "author_id": "UC-eAIFfuUPnB9TGRfJMZN0Q",
+        "text": "​ @nikodornee se ele fizer 10% ele se elege?",
+        "timestamp": 1790114400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwtjzsveFWjmXWNpDZ4AaABAg.Ab45IllBjQ9Ab4IuoNCQDu",
+        "author": "@nikodornee",
+        "author_id": "UCr6z9S5qw71CpojuqVUus_Q",
+        "text": " @misaemaria  é um projeto de longo prazo, um dia Renan Santos vai ser o seu presidente, pode chorar.",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwtjzsveFWjmXWNpDZ4AaABAg.Ab45IllBjQ9Ab4JDktQzz6",
+        "author": "@misaemaria",
+        "author_id": "UC-eAIFfuUPnB9TGRfJMZN0Q",
+        "text": "Kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkklllkklkkkkkkkkkkkkkkkkkkkkk",
+        "timestamp": 1790118000,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwtjzsveFWjmXWNpDZ4AaABAg.Ab45IllBjQ9Ab4JY9h-w8i",
+        "author": "@nikodornee",
+        "author_id": "UCr6z9S5qw71CpojuqVUus_Q",
+        "text": " @misaemaria  risada de deboche é argumento de que mesmo?",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgwtjzsveFWjmXWNpDZ4AaABAg.Ab45IllBjQ9Ab5WZw1-khr",
+        "author": "@jlcb-j6r",
+        "author_id": "UCs2fm4LYsySGnsf_bO12CVQ",
+        "text": "​ @ahwjeu38 Eu não estou falando do desempenho eleitoral dele",
+        "timestamp": 1790157600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugz4CTgaRykjqir9bBl4AaABAg",
+        "author": "@marcelogoncruz",
+        "author_id": "UCeozHqHN53vtHDtGummf8Bw",
+        "text": "Só na fake news, nick fuentes defende israel? Joguei no google, resposta:\n\n\"Não, Nick Fuentes não defende Israel; ele é um comentarista de extrema-direita, nacionalista branco e ativista conhecido por visões fortemente antissemitas e críticas severas a Israel.\"\n\nÉ impressionante, espalha info falsa com ar de intelectualidade ainda",
+        "timestamp": 1790110800,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugz4CTgaRykjqir9bBl4AaABAg.Ab44aVeX5NpAb5JUmwZwhd",
+        "author": "@ahwjeu38",
+        "author_id": "UCrvKUrg5fBXFiAT854ViRZQ",
+        "text": "Ninguém deveria ser a favor de judeus que apoiam o genocídio em Gaza",
+        "timestamp": 1790150400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugz4CTgaRykjqir9bBl4AaABAg.Ab44aVeX5NpAb5xdEEbRRH",
+        "author": "@marcelogoncruz",
+        "author_id": "UCeozHqHN53vtHDtGummf8Bw",
+        "text": " @ahwjeu38  Banalização do termo genocídio, bonito rs. Não que Israel exagere mas chamar de genocídio é uma extrapolação absurda. Tipo chamar todo mundo da direita de nazi, o modus operandi não muda rs",
+        "timestamp": 1790171220,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugw-WKHfvxSOl_0VMwx4AaABAg",
+        "author": "@mbcangst",
+        "author_id": "UCDvmkutgPHo_yekz1RV078Q",
+        "text": "nós ateus n precisamos de deus pra entender q vida, consentimento, verdade e dignidade importam.\n\nse é absurdo um grupo político inventar acusação, tbm tem q ser absurdo alguém admitir q tá disposto a mentir pra ferrar adversário. se a gnt cobra homem por contato físico sem consentimento, o princípio n pode simplesmente sumir qnd o possível alvo é um homem. e se acusar alguém falsamente de nazi é grave, então prova tem q valer pros 2 lados. simples.\n\ne nem tô falando q vcs precisam concordar com renan, kim, arthur, mbl ou missão. acham as ideias autoritárias, ruins, iliberais, sei lá? blz. critica proposta, fala, voto, atitude, ligação comprovada etc. faz parte\n\noq pega pra mim é outra coisa, vcs vivem cobrando ceticismo, contexto, evidência, prova... mas nesse react parece q o padrão muda dependendo de quem tá levando a acusação. qnd é contra quem vcs já n gostam, a régua baixa. qnd aparece algo complicado do outro lado, vira \"treta\", \"fofoca\", \"cringe\", piada, corte fora de contexto etc.\n\ne mano, \"n tá provado\" ≠ \"é irrelevante\". são coisas bem diferentes\n\no brasil já tá lotado de torcida, político tratado como time de futebol, narrativa, mentira e gente defendendo os seus a qualquer custo, talvez justamente nós, q n acreditamos em verdade revelada, devêssemos ser os primeiros a aplicar a msm régua pra td mundo.\n\nnenhuma tribo merece fé\n\nevidência pros meus, evidência pros seus\nmesmo princípio qnd é contra quem eu gosto e qnd é contra quem eu detesto\n\nfoi essa simetria q, sinceramente, senti faltar bastante nesse react",
+        "timestamp": 1790110800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgykiNq7Aed1fHXC5od4AaABAg",
+        "author": "@gilsondefreitasdiniz8693",
+        "author_id": "UCk8AyTXdmyltTpa-MmYmvFg",
+        "text": "Seja homem pra acusar MBL de Nazismo de forma clára pra você ser processado, seja homem",
+        "timestamp": 1790107200,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgykiNq7Aed1fHXC5od4AaABAg.Ab43SR50JNtAb45G9FsTK6",
+        "author": "@misaemaria",
+        "author_id": "UC-eAIFfuUPnB9TGRfJMZN0Q",
+        "text": "Kkkkkk ue",
+        "timestamp": 1790110800,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgykiNq7Aed1fHXC5od4AaABAg.Ab43SR50JNtAb4MoTDDSbo",
+        "author": "@FernandaFerreira-fk6fs",
+        "author_id": "UCROex0RYJ4k2zd7pAa64qSg",
+        "text": "Kkk",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgykiNq7Aed1fHXC5od4AaABAg.Ab43SR50JNtAb4Y_LwgUZt",
+        "author": "@mauroterra1254",
+        "author_id": "UCx6SDIj2KPJxma-JqRZEigw",
+        "text": "NÓS!!!!!!!!!",
+        "timestamp": 1790125200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx2DONtvz2sqL6-Umx4AaABAg",
+        "author": "@Jonas.G.A",
+        "author_id": "UCOufYMJQEDkpp67AnPjpNUw",
+        "text": "Então eles se defendem atacando a Glenda, mas e o compilado e as relações que o Nando mostra de vídeos e postagens deles mesmos?",
+        "timestamp": 1790107200,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzjsgWDrBlHrRsBePF4AaABAg",
+        "author": "@pedrofaria3025",
+        "author_id": "UC_N9eDRPMj04RvbYP9LOHpw",
+        "text": "Os caras achavam que seria presidente da república e faltando 2 semanas tão de picuinha com o nando moura e uma moça que tem nem 100 mil inscritos KKKKKKKK",
+        "timestamp": 1790107200,
+        "like_count": 11,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxZJrq2ZuzOZr0x4Hl4AaABAg",
+        "author": "@PeterQuil-m4g",
+        "author_id": "UCyVD7iNoQwqroPBAP3fuuyA",
+        "text": "Só eu que não estou conseguindo pagar o membro?",
+        "timestamp": 1790107200,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@misaemaria",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 0,
+        "emoji_puro": true,
+        "texto": ""
+      },
+      {
+        "autor": "@misaemaria",
+        "likes": 0,
+        "h_char": 0.46,
+        "chars": 62,
+        "emoji_puro": false,
+        "texto": "Kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkklllkklkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@FernandaFerreira-fk6fs",
+        "likes": 0,
+        "h_char": 0.92,
+        "chars": 3,
+        "emoji_puro": false,
+        "texto": "Kkk"
+      },
+      {
+        "autor": "@mauroterra1254",
+        "likes": 0,
+        "h_char": 1.21,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "NÓS!!!!!!!!!"
+      },
+      {
+        "autor": "@misaemaria",
+        "likes": 0,
+        "h_char": 1.55,
+        "chars": 9,
+        "emoji_puro": false,
+        "texto": "Kkkkkk ue"
+      },
+      {
+        "autor": "@paulomonteiro2479",
+        "likes": 0,
+        "h_char": 2.4,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "Dale 14!!!!!"
+      },
+      {
+        "autor": "@SongsAndRandom",
+        "likes": 0,
+        "h_char": 2.81,
+        "chars": 8,
+        "emoji_puro": false,
+        "texto": "MBL lixo"
+      },
+      {
+        "autor": "@misaemaria",
+        "likes": 0,
+        "h_char": 3.18,
+        "chars": 16,
+        "emoji_puro": false,
+        "texto": "Mas q merda isso"
+      },
+      {
+        "autor": "@FilipeAguiarCarvalho",
+        "likes": 0,
+        "h_char": 3.38,
+        "chars": 16,
+        "emoji_puro": false,
+        "texto": "MBL se retratou?"
+      },
+      {
+        "autor": "@ahwjeu38",
+        "likes": 0,
+        "h_char": 3.43,
+        "chars": 25,
+        "emoji_puro": false,
+        "texto": "já perdeu e nunca ganhará"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@korardenz",
+        "likes": 0,
+        "h_char": 4.61,
+        "chars": 220,
+        "emoji_puro": false,
+        "texto": "​ @nikodornee Realmente o Renan pode ser presidente. Enquanto isso estou comprando bitcoin, nem ele nem NENHUM de vocês vai tocar no meu dinheiro. Político bom, e político obliterado. Estado É quadrilha e IMPOSTO É ROUBO"
+      },
+      {
+        "autor": "@paulo.dos.santos073",
+        "likes": 0,
+        "h_char": 4.56,
+        "chars": 1550,
+        "emoji_puro": false,
+        "texto": "Explicando a história do Nando Moura com o Pirulla, porque teve muito idiota na live replicando a versão maluca do Nando Moura da história \n\nO Nando foi o primeiro Youtuber grande que descobriu que sair atacando outros canais gratuitamente dava engajamento. Então um dia o Pirulla fez um vídeo chamado \"Pepsi, fetos e adoçante\" aonde ele desmentia a fake news do Olavo de que \"a Pepsi está usando fetos abortados como adoçante\". Então o Nando começou a atacar o Pirulla como \"retaliação\" pelo Pirulla ter cometido o terrível crime de falar do mestre Olavo e pelo terrível crime de ser ateu. Os ataques começaram POR ESSE MOTIVO. \n\nEm outra frente dessa treta, o Nando estava brigando com um Youtuber que era amigo do Pirulla, o Maestro Bogs, que inclusive era quem batia mais forte no Nando na época. Até que em determinado vídeo, onde o Bogs contrapunha várias coisas que o Nando falava, o Bogs soltou a frase \"enfia o cadáver putrefato do seu pai no uc\".\n(Essa frase não veio de graça. O Nando atacou familiares do Bogs e depois se fez de coitadinho com a coisa do pai dele, inclusive, inventando menções a isso onde não tinha).\nO Pirulla comentou nesse vídeo \"FLAWLESS VICTORY\", obviamente por causa do conteúdo todo do vídeo, e não só dessa frase.\nMas era o que o Nando precisava pra fazer o que faz de melhor: Pagar de vítima. Então desde esse dia, o Nando fala que \"O Pirulla atacou o pai morto dele\", e tem idiota mesmo aqui que sabe que o Nando é mentiroso que acredita nisso.\n\nPS: O Pirulla já foi até abordado na rua por fã maluco do Nando."
+      },
+      {
+        "autor": "@marcelogoncruz",
+        "likes": 0,
+        "h_char": 4.55,
+        "chars": 246,
+        "emoji_puro": false,
+        "texto": "Caralho, até hoje tá nessa da fake news da Mariele? Kkkkkkk. C sabe que o MBL só reproduziu uma notícia da Mônica Bergamo na folha de SP, bem conveniente vc ignorar esse fato e essa sua raivinha ser direcionada exclusivamente ao MBL e não pra ela"
+      },
+      {
+        "autor": "@FilipeAguiarCarvalho",
+        "likes": 0,
+        "h_char": 4.52,
+        "chars": 177,
+        "emoji_puro": false,
+        "texto": "O resumo do vídeo é: \"O Nando Moura tinha gente ajudando ele a nos atacar\"? Porque nada que eu vi até agora (26:50) prova que as acusações de relacionamento com nazista é falsa."
+      },
+      {
+        "autor": "@marcelogoncruz",
+        "likes": 0,
+        "h_char": 4.5,
+        "chars": 225,
+        "emoji_puro": false,
+        "texto": " @FilipeAguiarCarvalho  Não sei, só sei que removeram quando ficou claro que era fake. Mas se retratar pelo q exatamente? Por reproduzir uma notícia de uma jornalista renomada? Eles confiaram reputação da Mônica e Folha de SP"
+      },
+      {
+        "autor": "@jlcb-j6r",
+        "likes": 0,
+        "h_char": 4.49,
+        "chars": 207,
+        "emoji_puro": false,
+        "texto": "A verdade é que ninguém leva o doidinho a sério. Ficam falando: “Ah, olha o doido”, “Ninguém dá bola para esse Renan”, “Ele é um irrelevante” e por aí vai. Falam isso até... realmente acontecer alguma coisa."
+      },
+      {
+        "autor": "@BillyWest-dp2sl",
+        "likes": 0,
+        "h_char": 4.45,
+        "chars": 607,
+        "emoji_puro": false,
+        "texto": "Os caras passaram vários minutos do vídeo usando a Glenda como subterfúgio \"argumentativo\" para fazer uma \"correlação\" automática entre o Nando e os planos da Glenda, mas tudo o que tem são áudios dela falando brevemente sobre o Nando e além disso nada do que ela fala é \"comprometedor\" sobre o Nando. \n\nNão é preciso ser um Einstein para saber que ser citado por outra pessoa em um áudio, não torna quem foi citado como automaticamente \"culpado\". Isso não serve como \"prova\" nem na polícia, nem na justiça e nem na lei. \n\nRESUMINDO: O exposed era sobre a Glenda e não sobre o Nando. Pura cortina de fumaça."
+      },
+      {
+        "autor": "@marcelogoncruz",
+        "likes": 0,
+        "h_char": 4.45,
+        "chars": 201,
+        "emoji_puro": false,
+        "texto": " @ahwjeu38  Banalização do termo genocídio, bonito rs. Não que Israel exagere mas chamar de genocídio é uma extrapolação absurda. Tipo chamar todo mundo da direita de nazi, o modus operandi não muda rs"
+      },
+      {
+        "autor": "@mbcangst",
+        "likes": 0,
+        "h_char": 4.39,
+        "chars": 1546,
+        "emoji_puro": false,
+        "texto": "nós ateus n precisamos de deus pra entender q vida, consentimento, verdade e dignidade importam.\n\nse é absurdo um grupo político inventar acusação, tbm tem q ser absurdo alguém admitir q tá disposto a mentir pra ferrar adversário. se a gnt cobra homem por contato físico sem consentimento, o princípio n pode simplesmente sumir qnd o possível alvo é um homem. e se acusar alguém falsamente de nazi é grave, então prova tem q valer pros 2 lados. simples.\n\ne nem tô falando q vcs precisam concordar com renan, kim, arthur, mbl ou missão. acham as ideias autoritárias, ruins, iliberais, sei lá? blz. critica proposta, fala, voto, atitude, ligação comprovada etc. faz parte\n\noq pega pra mim é outra coisa, vcs vivem cobrando ceticismo, contexto, evidência, prova... mas nesse react parece q o padrão muda dependendo de quem tá levando a acusação. qnd é contra quem vcs já n gostam, a régua baixa. qnd aparece algo complicado do outro lado, vira \"treta\", \"fofoca\", \"cringe\", piada, corte fora de contexto etc.\n\ne mano, \"n tá provado\" ≠ \"é irrelevante\". são coisas bem diferentes\n\no brasil já tá lotado de torcida, político tratado como time de futebol, narrativa, mentira e gente defendendo os seus a qualquer custo, talvez justamente nós, q n acreditamos em verdade revelada, devêssemos ser os primeiros a aplicar a msm régua pra td mundo.\n\nnenhuma tribo merece fé\n\nevidência pros meus, evidência pros seus\nmesmo princípio qnd é contra quem eu gosto e qnd é contra quem eu detesto\n\nfoi essa simetria q, sinceramente, senti faltar bastante nesse react"
+      },
+      {
+        "autor": "@marcelogoncruz",
+        "likes": 0,
+        "h_char": 4.34,
+        "chars": 332,
+        "emoji_puro": false,
+        "texto": "Só na fake news, nick fuentes defende israel? Joguei no google, resposta:\n\n\"Não, Nick Fuentes não defende Israel; ele é um comentarista de extrema-direita, nacionalista branco e ativista conhecido por visões fortemente antissemitas e críticas severas a Israel.\"\n\nÉ impressionante, espalha info falsa com ar de intelectualidade ainda"
+      }
+    ]
+  }
+}

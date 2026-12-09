@@ -1,0 +1,127 @@
+{
+  "total_messages": 51,
+  "video_id": "06d1PIH8sHo",
+  "telemetria": {
+    "total_com_timestamp": 51,
+    "total_sem_timestamp": 0,
+    "picos_anomalos": [
+      {
+        "minuto": "15:00",
+        "mensagens": 24,
+        "zscore": 4.44
+      }
+    ],
+    "distribuicao_horaria": [],
+    "periodo": {
+      "inicio": "2026-09-23 14:36:00",
+      "fim": "2026-09-23 15:31:26",
+      "duracao_minutos": 55
+    }
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.779,
+      "media_shannon_palavra": 3.421,
+      "media_herdans_c": 0.981,
+      "sinteticos_estimados": 3,
+      "organicos_estimados": 43
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 49,
+    "textos_unicos": 49,
+    "pares_jaccard_confirmados": 0,
+    "grupos_near_dup": 0,
+    "scripts_coordenados_multi_autor": [],
+    "scripts_suspeitos": [],
+    "ruido_filtrado": [],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 38,
+    "autores_msg_unica": 28,
+    "top_spammers": [],
+    "perfis_suspeitos": [],
+    "contas_cadastradas_detectadas": [
+      {
+        "autor": "@dantredogborsa7048",
+        "author_id": "UC_Lshl12dC0P5uLVHqHiJSQ",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 15.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@deivysonneves1",
+        "author_id": "UC6kMBwezBrWDIrgNLeqMEug",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 33.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      }
+    ]
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 3.779,
+      "media_shannon_palavra": 3.421,
+      "media_herdans_c": 0.981,
+      "sinteticos_estimados": 3,
+      "organicos_estimados": 43
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [
+      {
+        "ttp_id": "T0016",
+        "nome": "Flooding / Narrative Drowning",
+        "evidencia": "3 mensagens com H_char < 2.2 bits (5.9% do corpus) sugerem flooding por automação ou spam coordenado",
+        "grau_certeza": "68%",
+        "classificacao": "ALTO"
+      }
+    ],
+    "total_ttps_detectados": 1
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [
+      {
+        "id": "E4",
+        "descricao": "1 picos anômalos (Z-score máx = 4.4) em janelas de 1 minuto",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      },
+      {
+        "id": "E5",
+        "descricao": "3 mensagens com entropia char < 2.2 bits (6.1% do corpus)",
+        "H1": "I",
+        "H2": "I",
+        "H3": "C"
+      }
+    ],
+    "inconsistencias": {
+      "H1": 2,
+      "H2": 1,
+      "H3": 0
+    },
+    "hipotese_vencedora": "H3: Operação de Influência Coordenada (CIB / Astroturfing)",
+    "confianca_pct": 81
+  }
+}

@@ -1,0 +1,798 @@
+{
+  "video_id": "JiM9rhFW990",
+  "gerado_em": "2026-12-09 01:19:34 BRT",
+  "total_comentarios": 114,
+  "autores_unicos": 86,
+  "duracao_video_seg": 1429,
+  "curtidas": {
+    "coletado": true,
+    "total_likes": 464,
+    "media": 4.07,
+    "mediana": 1,
+    "maximo": 54,
+    "gini": 0.731,
+    "pct_zero_likes": 38.6,
+    "concentracao_top5_pct": 36.4,
+    "concentracao_top10_pct": 53.2,
+    "concentracao_top10pct_pct": 57.3
+  },
+  "threads": {
+    "comentarios_raiz": 65,
+    "respostas": 49,
+    "taxa_resposta_pct": 43,
+    "raizes_com_resposta": 14,
+    "max_respostas_em_uma_raiz": 9,
+    "top_raizes": [
+      {
+        "raiz_id": "UgyCAEO9Tdfqi__mRlZ4AaABAg",
+        "autor_raiz": "@italosousa7468",
+        "respostas": 9,
+        "texto_raiz": "Se for acertar pra esquerda, acende o farol logo."
+      },
+      {
+        "raiz_id": "UgyqtYQQC5FZiupuKIx4AaABAg",
+        "autor_raiz": "@leonardorosa572",
+        "respostas": 8,
+        "texto_raiz": "Forçou legal ai Renan,tu nao percebe o quanto de gente nao curti ele"
+      },
+      {
+        "raiz_id": "Ugwp0nrrv5MqGs1ObEp4AaABAg",
+        "autor_raiz": "@renatinho_cabeleira",
+        "respostas": 6,
+        "texto_raiz": "Eng. Leo sendo a pessoa mais odiavel da internet \nRenan: Leo é extremamente gostável.\nO cara vive numa realidade paralela, não é possível."
+      },
+      {
+        "raiz_id": "UgzkPDbgq3lFVb_WB2x4AaABAg",
+        "autor_raiz": "@andreykalil3311",
+        "respostas": 4,
+        "texto_raiz": "Quando o MBL está junto com PT td bem né? Só não pode estar junto com o PL"
+      },
+      {
+        "raiz_id": "UgwI0zlbB52dNLRvy4J4AaABAg",
+        "autor_raiz": "@fantoni_canal",
+        "respostas": 3,
+        "texto_raiz": "Eng leo tinha que ter apanhado mais. Ele além de ofender ela ainda bateu na mesa pra intimidar. E ainda apanhou. Totalmente patético kkkkkkkkkkk"
+      },
+      {
+        "raiz_id": "UgwmhTesGta9qMy1WhV4AaABAg",
+        "autor_raiz": "@natyamorim5274",
+        "respostas": 3,
+        "texto_raiz": "Realmente o Eng Léo tem um coração maravilhoso, nem vou citar as vezes que o engenheiro Léo foi preconceituoso, xenofóbico, transfóbico, eugenista, fora que pra ele todo mundo é QI 83 e só ele é o portador de todo conhecimento do mundo! Foi bater no Nando Mour"
+      },
+      {
+        "raiz_id": "Ugz6_SiwxUJU8J-wBgB4AaABAg",
+        "autor_raiz": "@Yamayko-5",
+        "respostas": 3,
+        "texto_raiz": "Um golpe desses na cabeça poderia ser muito danoso, sorte que a cabeça dele é vazia."
+      },
+      {
+        "raiz_id": "UgxmB7kLJYLP0BLx4UF4AaABAg",
+        "autor_raiz": "@Wk1_08",
+        "respostas": 3,
+        "texto_raiz": "Renan, você tem que tirar o Engenheiro Léo e o Marcelo Brigadeiro do Partido Missão, eles não acrescentam nada de positivo no partido. Eles mais atrapalham do que ajudam."
+      },
+      {
+        "raiz_id": "UgxnP21xEQDV0j8Gfod4AaABAg",
+        "autor_raiz": "@LiArteira",
+        "respostas": 2,
+        "texto_raiz": "O Léo não é gostável. Ele é um porre na verdade."
+      },
+      {
+        "raiz_id": "UgyeKns61238b2IhRDF4AaABAg",
+        "autor_raiz": "@EstouEntendiado",
+        "respostas": 2,
+        "texto_raiz": "O Engenheiro Leo é o equivalente ao Pavanato dentro do missão, puro suco do senso comum e vitimismo"
+      }
+    ]
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 86,
+      "escarnio": 23,
+      "tecnico": 0,
+      "elogio": 5
+    },
+    "percentual": {
+      "neutro": 75.4,
+      "escarnio": 20.2,
+      "tecnico": 0,
+      "elogio": 4.4
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Engenheiro Léo",
+      "mencoes": 39,
+      "likes_acumulados": 323
+    },
+    {
+      "ator": "MBL / Missão",
+      "mencoes": 22,
+      "likes_acumulados": 162
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 19,
+      "likes_acumulados": 119
+    },
+    {
+      "ator": "Megafone / Agressão Física",
+      "mencoes": 16,
+      "likes_acumulados": 65
+    },
+    {
+      "ator": "Malévola Alves",
+      "mencoes": 7,
+      "likes_acumulados": 38
+    },
+    {
+      "ator": "Nando Moura",
+      "mencoes": 6,
+      "likes_acumulados": 32
+    },
+    {
+      "ator": "Esquerda / Progressistas",
+      "mencoes": 5,
+      "likes_acumulados": 8
+    },
+    {
+      "ator": "RedCast / Júnior Masters",
+      "mencoes": 3,
+      "likes_acumulados": 22
+    },
+    {
+      "ator": "Polícia / Justiça / Lei",
+      "mencoes": 2,
+      "likes_acumulados": 6
+    },
+    {
+      "ator": "Transfobia / Pauta Trans",
+      "mencoes": 2,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "Bolsonaro / Bolsonarismo",
+      "mencoes": 2,
+      "likes_acumulados": 5
+    },
+    {
+      "ator": "Redpill / Conservadores",
+      "mencoes": 2,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "Arthur do Val / Mamãe Falei",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 0,
+    "comentarios_distintos": 0,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": []
+  },
+  "entropia": {
+    "h_char_media": 4.01,
+    "h_char_mediana": 4.09,
+    "abaixo_limiar_sintetico": 1,
+    "reacao_afetiva_sem_conteudo": 0
+  },
+  "brigading": {
+    "aplicavel": false,
+    "resolucao_mediana_seg": 604800,
+    "minutos_distintos": 0,
+    "media_por_minuto": 0,
+    "picos_z_maior_3": [],
+    "motivo": "resolução de 604800s impede leitura por minuto nos comentários permanentes"
+  },
+  "reviravoltas_ironicas": [],
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgxnP21xEQDV0j8Gfod4AaABAg",
+        "author": "@LiArteira",
+        "author_id": "UCo6HfgQgXJvFucZb1qXojuw",
+        "text": "O Léo não é gostável. Ele é um porre na verdade.",
+        "likes": 54,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyeKns61238b2IhRDF4AaABAg",
+        "author": "@EstouEntendiado",
+        "author_id": "UCuYOr_Prmll5cqlU3xG6Tpw",
+        "text": "O Engenheiro Leo é o equivalente ao Pavanato dentro do missão, puro suco do senso comum e vitimismo",
+        "likes": 35,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyXqISEcfwGlm8VrZ54AaABAg",
+        "author": "@Weus2023",
+        "author_id": "UCC-j-J6ZA_6qi5CXWQxJslg",
+        "text": "Eng Leo o Pavanato do missão 😂😂😂😂😂",
+        "likes": 34,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugwp0nrrv5MqGs1ObEp4AaABAg",
+        "author": "@renatinho_cabeleira",
+        "author_id": "UCqhB6112IHDrI-vgewkTYhg",
+        "text": "Eng. Leo sendo a pessoa mais odiavel da internet \nRenan: Leo é extremamente gostável.\nO cara vive numa realidade paralela, não é possível.",
+        "likes": 23,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxmB7kLJYLP0BLx4UF4AaABAg",
+        "author": "@Wk1_08",
+        "author_id": "UC0zUufrGM-jgmhFDBZITceA",
+        "text": "Renan, você tem que tirar o Engenheiro Léo e o Marcelo Brigadeiro do Partido Missão, eles não acrescentam nada de positivo no partido. Eles mais atrapalham do que ajudam.",
+        "likes": 23,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwI0zlbB52dNLRvy4J4AaABAg",
+        "author": "@fantoni_canal",
+        "author_id": "UCrXId-DuY9l07dV4ootdeSw",
+        "text": "Eng leo tinha que ter apanhado mais. Ele além de ofender ela ainda bateu na mesa pra intimidar. E ainda apanhou. Totalmente patético kkkkkkkkkkk",
+        "likes": 18,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwmhTesGta9qMy1WhV4AaABAg",
+        "author": "@natyamorim5274",
+        "author_id": "UCNGfDHWXTB9hWgxlEqiC6fQ",
+        "text": "Realmente o Eng Léo tem um coração maravilhoso, nem vou citar as vezes que o engenheiro Léo foi preconceituoso, xenofóbico, transfóbico, eugenista, fora que pra ele todo mundo é QI 83 e só ele é o portador de todo conhecimento do mundo! Foi bater no Nando Moura, totalmente desnecessário pra quem se propõe a exercer um cargo publico! Achei que o MBL teria uma postura diferente, não precisava esculachar, mas ver o que aconteceu, ver que ele foi CLARAMENTE TRANSFÓBICO, chamou a Malevola de homem várias vezes antes da agressão. Achei que iam se redimir, pedir desculpas. O cara é transfóbico, mas o problema é o redcast. É só ele não ir mais lá e ta tudo bem?! kkkkk PALHAÇADA!",
+        "likes": 18,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugx0EZGOQGWGS9L-I1x4AaABAg",
+        "author": "@tiagoparente8388",
+        "author_id": "UCqYaDaHWs_9SA74E1dQliLw",
+        "text": "Sinceramente, eu não consigo entender o porquê o Renan e o Arthur enchem tanto a bola do Engenheiro Léo. O cara é totalmente detestável. Vejam os comentários. Ninguém gosta dele, apenas vocês.",
+        "likes": 17,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyqtYQQC5FZiupuKIx4AaABAg",
+        "author": "@leonardorosa572",
+        "author_id": "UCvNb2lYGFRGUfwG-lQgLiyw",
+        "text": "Forçou legal ai Renan,tu nao percebe o quanto de gente nao curti ele",
+        "likes": 15,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugx2mn1-bLQGMthEjE14AaABAg",
+        "author": "@silassan3740",
+        "author_id": "UC-8oinkofTt5hC83vJljdHA",
+        "text": "Não entendi nada do vídeo. O renan tava com as bolas do enchiqueiro na boca o tempo todo.\n\nMBL se afundando é uma tristeza. Eu tinha tanta esperança de que alguma coisa fosse diferente. Mas só se misturam com lixo.",
+        "likes": 10,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxnP21xEQDV0j8Gfod4AaABAg.AdZl__h1kjIAdZovVHnnTn",
+        "author": "@fantoni_canal",
+        "author_id": "UCrXId-DuY9l07dV4ootdeSw",
+        "text": "Só a voz dele já irrita. Sem contar o potencial que ele tem de ser b^rr0 mas agir como inteligente kkkkkk",
+        "likes": 10,
+        "timestamp": 1795277609,
+        "parent_id": "UgxnP21xEQDV0j8Gfod4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxE9IyomJG8zykH1iR4AaABAg",
+        "author": "@orafaelrosa7",
+        "author_id": "UC9gsoDavtT1ti5yy4_Bfv6Q",
+        "text": "Passando só pra fazer coro: Eng Leo é um puta mala 😅",
+        "likes": 9,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugx-BFK4uvvPqqykV4p4AaABAg",
+        "author": "@andrehrocioli",
+        "author_id": "UCkAARZAew2ddyZDW67L4few",
+        "text": "Passou da hora de mandar esse cara embora",
+        "likes": 9,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxvfqzSo67QazK2gKF4AaABAg",
+        "author": "@Gabriela-ds3ki",
+        "author_id": "UCaLJV3nEq6rLmbZqJradzsA",
+        "text": "Eng Léo e Rennato battista é dois que tem que ta longe \nmas só vao mandar o leo embora pq o battista é queridinho que perde 4 eleições, mas como é amigo proximo ta protegido",
+        "likes": 9,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugy9NVrXs5aoaLaq3P94AaABAg",
+        "author": "@luizfernandotakeda8035",
+        "author_id": "UCNozOhQNvOQEQiAr4JjS-3g",
+        "text": "Eng Léo, é insuportável !     MBL ta queimando as caras",
+        "likes": 8,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugw1rH0PwKPlL9zCXlh4AaABAg",
+        "author": "@fellipecosta8796",
+        "author_id": "UCMl4aK3l3_IHZ-MDaOzulBA",
+        "text": "A figura do Léo só faz mal e enfraquece o movimento.",
+        "likes": 8,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugwp0nrrv5MqGs1ObEp4AaABAg.AdZoWroiMLnAdZpn9M8hDl",
+        "author": "@Lucasantonelli23",
+        "author_id": "UCaXAq2lgLcu7idL3snZckxw",
+        "text": "Pois é! Fico procurando esse ser iluminado que eles falam. O cara é completamente arrogante, descontrolado, ofende todo mundo e se faz de vítima quando a pessoa revida. Inclusive chamou a malévola de homem diversas vezes antes de ela surtar, mas disse que foi respeitoso o tempo todo. Piada kkk",
+        "likes": 7,
+        "timestamp": 1795277609,
+        "parent_id": "Ugwp0nrrv5MqGs1ObEp4AaABAg",
+        "tempo_relativo": "há 2 semanas (editado)"
+      },
+      {
+        "id": "UgwmhTesGta9qMy1WhV4AaABAg.AdZkfUaq72GAdZqdxvLAG_",
+        "author": "@Lucasantonelli23",
+        "author_id": "UCaXAq2lgLcu7idL3snZckxw",
+        "text": "Sim! Bizarro alguém achar que um cara desse é exemplo de humanidade e que tem um bom coração. Arrogante, descontrolado, preconceituoso, eugenista e ainda se faz de vítima quando alguém reage aos absurdos que ele fala.",
+        "likes": 7,
+        "timestamp": 1795277609,
+        "parent_id": "UgwmhTesGta9qMy1WhV4AaABAg",
+        "tempo_relativo": "há 2 semanas (editado)"
+      },
+      {
+        "id": "UgzJSU7rB9mr8Mc_NOF4AaABAg",
+        "author": "@Branco-p8z",
+        "author_id": "UCG89zj4cdP_akMOL5FQ-ayA",
+        "text": "\"O engenheiro Léo é uma pessoa ótima.\" Uma das pessoas mais execráveis que conheci. Koé, Renan.",
+        "likes": 6,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas (editado)"
+      },
+      {
+        "id": "Ugxlj4tmPELqQv49DJJ4AaABAg",
+        "author": "@clcordeiro67",
+        "author_id": "UCYLWz8_JiJs1xu6fEmkLD_A",
+        "text": "Eng Léo e gente boníssima, é nada cara, isso e um vacilão de marca maior, vai baixar a bola dele depois dessa",
+        "likes": 6,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzJW4cwGkKlJ6oW5Xp4AaABAg",
+        "author": "@FugilArcadia",
+        "author_id": "UCVz9HQCHq8rjvG5FGZ3RnYQ",
+        "text": "Esse engenheiro Léo é completamente desequilibrado, já tinha batido no Nando Moura agora vai lá e da um tapa na mesa, que já é uma atitude agressiva, ele ia dar um tapa na mesa e depois ia fazer o que? Malévola esta muito mais errada de ter partido para a agressão, mas o Léo também não esta nem um pouco certo, muito agressivo e desequilibrado esse cara, não deveria participar de podcast nenhum, esta mais do que na cara que ele não tem emocional pra isso.",
+        "likes": 6,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyCAEO9Tdfqi__mRlZ4AaABAg",
+        "author": "@italosousa7468",
+        "author_id": "UCpku6S2xPoefA3FPOcBfgYw",
+        "text": "Se for acertar pra esquerda, acende o farol logo.",
+        "likes": 6,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyvArmZwfEZv98WMBF4AaABAg",
+        "author": "@walisson46-v5y",
+        "author_id": "UCFN8NYXHcS_jfTC_ITu99jQ",
+        "text": "Você é um péssimo líder e gestor de pessoas. Aceita qualquer um nesse movimento/partido e na maioria das vezes dá merda. 🤣🤦",
+        "likes": 6,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxmB7kLJYLP0BLx4UF4AaABAg.AdZg8RnmvI4AdZgZq6o7Ku",
+        "author": "@EcclesiaPatria",
+        "author_id": "UCKdrxmwZo8bhM6HSLQBZ4Eg",
+        "text": "O Engenheiro Léo eu concordo, mas o brigadeiro? O cara é um dos mais fodas do partido atualmente. Bate de frente com todo mundo.",
+        "likes": 6,
+        "timestamp": 1795277609,
+        "parent_id": "UgxmB7kLJYLP0BLx4UF4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzU-714tkVft7nzMVB4AaABAg",
+        "author": "@eliassant7",
+        "author_id": "UChRibQU1bpKqi8WhDOVzwZA",
+        "text": "De onde o Renan tirou que o Engenheiro Léo é Gostavel? 😂",
+        "likes": 5,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ],
+    "com_timestamp": [],
+    "sem_likes": [
+      {
+        "id": "Ugwjd79ph8qEAhT2ar54AaABAg",
+        "author": "@AnosIncriveisJapão",
+        "author_id": "UC2caWz4Zzwq9qUeo9d1zghA",
+        "text": "Missão/ MBL sendo a maior chocadeira de malas da política brasileira. O potencial de atrair lixo e inacreditável. Alguém tá afim de apostar que o Léo logo entra pro PL.",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugx7UtDmf4zU4cBU0714AaABAg",
+        "author": "@Xurumela",
+        "author_id": "UCqxHR6pQqSGpV6iHiaUiMfw",
+        "text": "Aborteiro: agora é tapa na cara com o poder é megafone 😂",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwwzkskNTzSysNnTM14AaABAg",
+        "author": "@alejandrocuevas7831",
+        "author_id": "UCR8hH4kMfI3iH5kX4kpODqg",
+        "text": "\"nós somos fortes igual\" (o cara que apanharia de pelo menos metade das mulheres cis)",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugx3vJgU1l89Skb08B54AaABAg",
+        "author": "@carolinamilani3054",
+        "author_id": "UC8qtOkNzuYOhnWiw90UrdHQ",
+        "text": "Acorda, Renan! Esse Engenheiro Leo é um cara detestável! Fofo??? Ta de brincadeira 😂😂😂😂😂😂😂",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwHWeqKzSAXktyFuzB4AaABAg",
+        "author": "@Breennuš",
+        "author_id": "UCoPi7YVkPztV39FlPdMOxpQ",
+        "text": "Sejam mais Cleitinho e menos Léo.",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugx29vWf2b1Qf5RxFW94AaABAg",
+        "author": "@AnosIncriveisJapão",
+        "author_id": "UC2caWz4Zzwq9qUeo9d1zghA",
+        "text": "GTA bombando e o Eng Leo apanhando da Malevola. Tem coisas que fica pra sempre na biografia do cara. Puta merda, vergonha do caralho. 🤣 🤣",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugxwgx49Q7W1mSMRDCp4AaABAg",
+        "author": "@sigilonews",
+        "author_id": "UCzCfwRg6dxV1nSSQxmyExZA",
+        "text": "Concordo totalmente com o Renan, Mas se vc gosta de debates, estou fazendo análise dos debates de maneira neutra.. e reproduzível com o uso de LLM.. \nta numa etapa bem experimental.. mas convido vocês a conhecerem (se esse post for mal visto por favor avisem)",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas (editado)"
+      },
+      {
+        "id": "UgxutWkGDFsRk951cuR4AaABAg",
+        "author": "@zairabmathanasio3938",
+        "author_id": "UCOd49hoXe5pB6ax6vLix6Cg",
+        "text": "Engenheiro Léo... sinceramente..\n O cara é um Pavanatto ... Deve ser um excelente amigo pra ser tão defendido...\n\nO CARA É UM PORRE.. TÁ SEMPRE GRITANDO, TOTALMENTE HISTÉRICO 😅\n SÓ O RENAN E O ARTHUR NAO VÊEM 😂😂😂",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas (editado)"
+      },
+      {
+        "id": "UgyE1fy428IX1EUMbFd4AaABAg",
+        "author": "@nathaliacfs2693",
+        "author_id": "UCy9S74w2_ezvXddMvB2qj-Q",
+        "text": "O q estranho é ver uma pessoa toralmente diferente na campanha ....e agora agindo totalmente manso, no modo \"veja bem...veja como isso é bom...\"...não sei mas isso não me cheira bem sabe....acho q é uma tentativa de mudança de crença política com um passsar de pano q não dá nem pra acreditar...a pouco tempo lembro d uma época em que o Arthur se dizia especialista em crianças trans, em pessoas q se dizem trans....defendia uma pauta totalmente diferente...julgava vídeos d pessoas trans discutindo com mulheres cis, vídeos d pessoas trans no jogo...meu Deus....essa mudança é muuuuuuito estranha...",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgynUiOMAtLQ3Q8wT294AaABAg",
+        "author": "@SEMPREDIREITA_BR",
+        "author_id": "UCXGxQKOZlJ1eC8MxEeVJ4MA",
+        "text": "Renan, voce mudou o discurso e a postura depois da eleicao... voce vai perder muita gente que te apoiou",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyyY9zCCBQNyPiqcCx4AaABAg",
+        "author": "@Shackleton5",
+        "author_id": "UCdMKqBuXRMp3USWZegirqdg",
+        "text": "GOSTEI DE TUDO O QUE OUVI.....TOP.....",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyiWyCzTuEdpgTvUlx4AaABAg",
+        "author": "@nicossssee",
+        "author_id": "UCeTXp3MN2RMBlSfaL4DhNHQ",
+        "text": "vish, o prendeu matou virou um divo",
+        "likes": 0,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "Ugzuol3MUbO1eg_Sjkh4AaABAg",
+        "author": "@evandroricardodeoliveira3826",
+        "author_id": "UCKJSJLMJ7nOEO6C8lVYDPLg",
+        "text": "Eng Leo até pode ser uma pessoa boa mas é um vacilão de entrar em uma patifaria dessa de debater com malévola 😅..",
+        "likes": 2,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugzm3r_o3oGG3dWJuj54AaABAg",
+        "author": "@gersonnaraujjo",
+        "author_id": "UCESniQB3SRpy-vbtgSw7JCQ",
+        "text": "Bateu no Nando Moura e chamou o cara de travequeiro. Em menos de seis meses o karma veio e o cara foi espancado por uma mulher trans. Pqp 😂",
+        "likes": 2,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzglMqjb9F7-xB2G_p4AaABAg",
+        "author": "@PincelGames",
+        "author_id": "UCPogx7lmN7IW9uLnWUsVvzg",
+        "text": "Po Renan o Léo é o ser humano mais burro que existe, ele é a dunning Kruger em forma física, como tu mete que ele é gostavel? Ele não soma em nada no missão além dessas polêmicas idiotas aí",
+        "likes": 2,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugz6_SiwxUJU8J-wBgB4AaABAg",
+        "author": "@Yamayko-5",
+        "author_id": "UCWN_m0-1a_XOIvKO-HYrVuw",
+        "text": "Um golpe desses na cabeça poderia ser muito danoso, sorte que a cabeça dele é vazia.",
+        "likes": 2,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxZfbeP2gt5t4Z6M9t4AaABAg",
+        "author": "@rafaelxuxa4448",
+        "author_id": "UCyqtW4AEIDn8p9myeKPLVvg",
+        "text": "Leo está correto,  pois a \"Mulher\" tentou agredir ele primeiro com tapa... e ainda pra piorar \"Ela\" jogou o produto na cabeça dele que sangrou etc..  FIM  --  Essa galera da Esquerda lacradora autoritária em bando sempre se acham o máximo... são preconceituosos e misândricos.",
+        "likes": 2,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyCAEO9Tdfqi__mRlZ4AaABAg.AdZj9J2AQciAdZpE8SsUtG",
+        "author": "@user-rv9um5xc3r",
+        "author_id": "UCBoq8QvR-fMEggzTUtguiCA",
+        "text": "Que?",
+        "likes": 2,
+        "timestamp": 1795277609,
+        "parent_id": "UgyCAEO9Tdfqi__mRlZ4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyqtYQQC5FZiupuKIx4AaABAg.AdZeJ005t9fAdZhd6sbe0T",
+        "author": "@lucasvitorino3644",
+        "author_id": "UCCaiRVF_VPuteN4lTnHhZgQ",
+        "text": "​ @EcclesiaPatria muçulmano a favor de Sharia não te incomoda?",
+        "likes": 2,
+        "timestamp": 1795277609,
+        "parent_id": "UgyqtYQQC5FZiupuKIx4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyqtYQQC5FZiupuKIx4AaABAg.AdZeJ005t9fAdZiMUcXdNp",
+        "author": "@yuribaldi5140",
+        "author_id": "UCyxhniz4HqU43HVUe-9Cm7Q",
+        "text": "​ @lucasvitorino3644  que? Sim, incomoda. Mas que que tem a ver?",
+        "likes": 2,
+        "timestamp": 1795277609,
+        "parent_id": "UgyqtYQQC5FZiupuKIx4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyvArmZwfEZv98WMBF4AaABAg.AdZjNIomU9LAdZnhw9P-n_",
+        "author": "@marcospontes6227",
+        "author_id": "UCfGujCMrPBCazRgN5WGTvnA",
+        "text": "Na verdade todo partido politico é assim , imagina o avante , cidadania , democratas ,pl , imagina tanto de merda desses partidos , diferença que mbl esta mais presente nas redes",
+        "likes": 2,
+        "timestamp": 1795277609,
+        "parent_id": "UgyvArmZwfEZv98WMBF4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyrqRPsvptHVSijHsh4AaABAg",
+        "author": "@APOLIOM-s3t",
+        "author_id": "UC_dAlewJo-ItITd6CuJqsnQ",
+        "text": "ninguém pode negar que essa briga foi PAU A PAU. 😂",
+        "likes": 1,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxhkkC-mWQDGhYGd7x4AaABAg",
+        "author": "@Griffo94",
+        "author_id": "UCLLanDae1vfHzcS4fSDfr0g",
+        "text": "Eng Léo é aquele funcionário que só da prejuízo pra empresa, atrapalha todo mundoe ninguem gosta, mas o chefe insiste em nao demitir kkkkkkk",
+        "likes": 1,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyIJDA0aaKI-BcM_Jx4AaABAg",
+        "author": "@Valentina_noreply",
+        "author_id": "UCdCUD9yzNvpbNI6jW7dQlrw",
+        "text": "Renan infelizmente tem um carisma de uma porta, essa histeria dele uma hora vai fazer ele soltar um \"Já começou! Já tamo na porra da ditadura já!\"",
+        "likes": 1,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgyqtYQQC5FZiupuKIx4AaABAg",
+        "author": "@leonardorosa572",
+        "author_id": "UCvNb2lYGFRGUfwG-lQgLiyw",
+        "text": "Forçou legal ai Renan,tu nao percebe o quanto de gente nao curti ele",
+        "likes": 15,
+        "timestamp": 1795277609,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "author": "@lucasdasilva1999x",
+        "h_char": 2.496,
+        "text": "𝙎𝙞𝙢 𝙦𝙪𝙚 𝙗𝙤𝙢 𝙦𝙪𝙚 𝙫𝙘 𝙚𝙣𝙩𝙚𝙣𝙙𝙚𝙪 🍷🗿"
+      },
+      {
+        "author": "@PhoenixA-h5b",
+        "h_char": 3.122,
+        "text": "Da missão*"
+      },
+      {
+        "author": "@yuribaldi5140",
+        "h_char": 3.19,
+        "text": "Chegou o burrão"
+      },
+      {
+        "author": "@olcastrodebora",
+        "h_char": 3.264,
+        "text": "Apanhou foi pouco"
+      },
+      {
+        "author": "@Sidoravi",
+        "h_char": 3.273,
+        "text": "Quando era o Nando .."
+      },
+      {
+        "author": "@SuporteTecnico-m6x",
+        "h_char": 3.273,
+        "text": "A cabeça é dura"
+      },
+      {
+        "author": "@Shackleton5",
+        "h_char": 3.282,
+        "text": "GOSTEI DE TUDO O QUE OUVI.....TOP....."
+      },
+      {
+        "author": "@Weus2023",
+        "h_char": 3.39,
+        "text": "Eng Leo o Pavanato do missão 😂😂😂😂😂"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "author": "@brazilmissao",
+        "h_char": 4.935,
+        "text": "Ganhe dinheiro com cortes do MBL - https://kiwify.app/esC38zG?afid=Y2jd0bh5"
+      },
+      {
+        "author": "@zairabmathanasio3938",
+        "h_char": 4.775,
+        "text": "Engenheiro Léo... sinceramente..\n O cara é um Pavanatto ... Deve ser um excelente amigo pra ser tão defendido...\n\nO CARA É UM PORRE.. TÁ SEMPRE GRITANDO, TOTALMENTE HISTÉRICO 😅\n S"
+      },
+      {
+        "author": "@natyamorim5274",
+        "h_char": 4.605,
+        "text": "Realmente o Eng Léo tem um coração maravilhoso, nem vou citar as vezes que o engenheiro Léo foi preconceituoso, xenofóbico, transfóbico, eugenista, fora que pra ele todo mundo é QI"
+      },
+      {
+        "author": "@user-rv9um5xc3r",
+        "h_char": 4.47,
+        "text": "​​ @valdo_baladeiro  Figura de linguagem para dizer o que, bicho?\nO que diabos tem a ver dar seta, virar, acenar, esquerda ou direita com LIGAR O FAROL??\n\n\"Ligar o farol\" é uma fig"
+      },
+      {
+        "author": "@valdo_baladeiro",
+        "h_char": 4.45,
+        "text": "​ @user-rv9um5xc3r ele quiz dizer \"acenar\", mas é analfabeto"
+      },
+      {
+        "author": "@natyamorim5274",
+        "h_char": 4.414,
+        "text": "​ @Lucasantonelli23  EXATAMENTE!"
+      },
+      {
+        "author": "@alancastro6634",
+        "h_char": 4.414,
+        "text": "A Missão deveria filtrar melhor as pessoas que querem se associar à eles. Eng. Leo não tem maturidade e nem inteligência emocional pra sequer debater. Troquem POR FAVOR !!!!!!!"
+      },
+      {
+        "author": "@Lucasantonelli23",
+        "h_char": 4.407,
+        "text": "​​ @moisesgabriel8807  a questão aqui não é se vc concorda ou não com a pauta trans. Mas se uma pessoa trans pede de ser tratada no feminino e você faz questão de ficar zoando, cha"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1419 @@
+{
+  "video_id": "VJAEdd40mW0",
+  "gerado_em": "2026-11-09 03:34:22 BRT",
+  "total_comentarios": 1046,
+  "autores_unicos": 754,
+  "duracao_video_seg": 1334,
+  "curtidas": {
+    "total_likes": 12248,
+    "media": 11.71,
+    "mediana": 0.0,
+    "maximo": 1200,
+    "gini": 0.9418,
+    "pct_zero_likes": 57.6,
+    "concentracao_top5_pct": 36.0,
+    "concentracao_top10_pct": 55.4,
+    "concentracao_top10pct_pct": 92.0
+  },
+  "threads": {
+    "comentarios_raiz": 653,
+    "respostas": 393,
+    "taxa_resposta_pct": 37.6,
+    "raizes_com_resposta": 138,
+    "max_respostas_em_uma_raiz": 29,
+    "top_raizes": [
+      {
+        "raiz_id": "UgyGly8OeFyq3caH8Wd4AaABAg",
+        "autor_raiz": "@msfexploitt",
+        "respostas": 29,
+        "texto_raiz": "esse Renato Batista é um adolescente de 40 anos, o cara n sabe conversar igual homem sem ficar de sorrisinho"
+      },
+      {
+        "raiz_id": "Ugw8__rDfqFcU6BOnKJ4AaABAg.AbLtQhD-EgIAbLwioo9Eyv",
+        "autor_raiz": "@tsutze5254",
+        "respostas": 23,
+        "texto_raiz": "​ @whateverwe fascimo é quando o Renan Santos quer matar bandido"
+      },
+      {
+        "raiz_id": "Ugz4DR7lKUNHAWLss8t4AaABAg.AbLuGmYhh2SAbLzzMQETo4",
+        "autor_raiz": "@frajol444",
+        "respostas": 18,
+        "texto_raiz": "​ @tsutze5254 entao explica pra nos oq seria essa liberdade de expressao que voces defendem. Pq se nao pode falar qualquer coisa sem se responsabilizar judicial"
+      },
+      {
+        "raiz_id": "UgxWxS6-LvgVDwftY2t4AaABAg",
+        "autor_raiz": "@pedroquizac",
+        "respostas": 10,
+        "texto_raiz": "“voce ta fazendo corte contra voce mesmo” onde a cabeca dos caras ja ta"
+      },
+      {
+        "raiz_id": "Ugy0Jx0MFw_pmylUHPl4AaABAg.AbLuwwwK6C-AbLzAQkmpUg",
+        "autor_raiz": "@fglagbarkd",
+        "respostas": 10,
+        "texto_raiz": "​ @patricklourenco5459  porque os donos de podcast tem medo deles\nSimples assim, viram oque tentaram fazer com o Petry? Foi quase 1 ano falando pra ele(que pelo"
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@tsutze5254",
+        "respostas": 18
+      },
+      {
+        "autor": "@pedrolucio5490",
+        "respostas": 15
+      },
+      {
+        "autor": "@Kesebel",
+        "respostas": 9
+      },
+      {
+        "autor": "@doriangrayest",
+        "respostas": 9
+      },
+      {
+        "autor": "@porfiriodev",
+        "respostas": 8
+      },
+      {
+        "autor": "@LEduardoP.deOliveira",
+        "respostas": 7
+      },
+      {
+        "autor": "@patricklourenco5459",
+        "respostas": 7
+      },
+      {
+        "autor": "@nick_9909",
+        "respostas": 7
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@estudioestudo4615",
+        "comentarios": 6
+      },
+      {
+        "autor": "@TheRed_Comrade",
+        "comentarios": 4
+      },
+      {
+        "autor": "@janka8375",
+        "comentarios": 4
+      },
+      {
+        "autor": "@pedrolourenco1677",
+        "comentarios": 3
+      },
+      {
+        "autor": "@tireoidesp",
+        "comentarios": 3
+      },
+      {
+        "autor": "@jucas8960",
+        "comentarios": 3
+      },
+      {
+        "autor": "@Guadeloop",
+        "comentarios": 3
+      },
+      {
+        "autor": "@blackskulll1639",
+        "comentarios": 3
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 666,
+      "escarnio": 191,
+      "tecnico": 80,
+      "indignacao": 71,
+      "elogio": 38
+    },
+    "percentual": {
+      "neutro": 63.7,
+      "escarnio": 18.3,
+      "tecnico": 7.6,
+      "indignacao": 6.8,
+      "elogio": 3.6
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 228,
+      "likes_acumulados": 3662
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 64,
+      "likes_acumulados": 1344
+    },
+    {
+      "ator": "TSE",
+      "mencoes": 20,
+      "likes_acumulados": 98
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 11,
+      "likes_acumulados": 15
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 7,
+      "likes_acumulados": 27
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 4,
+      "likes_acumulados": 6
+    },
+    {
+      "ator": "Kássio Nunes Marques",
+      "mencoes": 4,
+      "likes_acumulados": 16
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 4,
+      "likes_acumulados": 19
+    },
+    {
+      "ator": "STF",
+      "mencoes": 4,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Carlos Bolsonaro",
+      "mencoes": 2,
+      "likes_acumulados": 8
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 32,
+    "comentarios_distintos": 28,
+    "faixas_decimais": [
+      2,
+      4,
+      3,
+      7,
+      2,
+      3,
+      5,
+      1,
+      2,
+      3
+    ],
+    "citacoes": [
+      {
+        "minuto": "01:56",
+        "segundos": 116,
+        "autor": "@guimaranes",
+        "likes": 0,
+        "texto": "1:56 o Renato Battista escondendo o celular do mamãe falei kkkkkk os caras n confiam nem em sí e querem vender isso pra nós"
+      },
+      {
+        "minuto": "02:11",
+        "segundos": 131,
+        "autor": "@abneralves7437",
+        "likes": 0,
+        "texto": "2:11 CONFIRMADO A FRAUDE!!! 😂😂"
+      },
+      {
+        "minuto": "02:40",
+        "segundos": 160,
+        "autor": "@enemy555",
+        "likes": 0,
+        "texto": "2:40 é o partido mijao, liberdade pra eles censura pros outros"
+      },
+      {
+        "minuto": "03:35",
+        "segundos": 215,
+        "autor": "@carloshenriquebarros9912",
+        "likes": 0,
+        "texto": "3:35 fiz isso pra preservar vocês da censura que vamos praticar contra vocês"
+      },
+      {
+        "minuto": "03:36",
+        "segundos": 216,
+        "autor": "@ZeppeliFGC",
+        "likes": 0,
+        "texto": "3:36 ahhh sim, é o anjo da preservação"
+      },
+      {
+        "minuto": "04:06",
+        "segundos": 246,
+        "autor": "@Jv_Gon",
+        "likes": 0,
+        "texto": "Volte e escute de novo, vou até facilitar pra você e vou marcar a minutagem 4:06"
+      },
+      {
+        "minuto": "04:36",
+        "segundos": 276,
+        "autor": "@brwna.",
+        "likes": 0,
+        "texto": "4:36 TIVE que parar aqui e ver a parte cortada no vod da live kkkkkkkkkkk"
+      },
+      {
+        "minuto": "05:12",
+        "segundos": 312,
+        "autor": "@pedrolourenco1677",
+        "likes": 0,
+        "texto": "5:12 TAO PIQUININHO ELE, tao CUIDADOSO, ele só queria carinhar o Robert e o mindinho"
+      },
+      {
+        "minuto": "05:20",
+        "segundos": 320,
+        "autor": "@JOAHHHHHHHH",
+        "likes": 5,
+        "texto": "5:20 o que o Renato fala só confirma o que o Rodrigão disse kkkkkkkkkk"
+      },
+      {
+        "minuto": "07:25",
+        "segundos": 445,
+        "autor": "@Gabrielhov",
+        "likes": 27,
+        "texto": "7:25 apito de cachorro ao vivasso"
+      },
+      {
+        "minuto": "07:34",
+        "segundos": 454,
+        "autor": "@Hottokai",
+        "likes": 0,
+        "texto": "7:34 o mamãe apitei ataca novamente"
+      },
+      {
+        "minuto": "07:42",
+        "segundos": 462,
+        "autor": "@pedrolourenco1677",
+        "likes": 0,
+        "texto": "7:42 os especialistas de corte"
+      },
+      {
+        "minuto": "07:53",
+        "segundos": 473,
+        "autor": "@juanalorena9387",
+        "likes": 1,
+        "texto": "7:53 Incrível como a cabeça do Mamãe Falei só funciona no modo: vai gerar corte? É corte bom ou ruim?"
+      },
+      {
+        "minuto": "08:16",
+        "segundos": 496,
+        "autor": "@GlaydsonAlvesMoraes",
+        "likes": 0,
+        "texto": "8:16 se não há preocupação, porque mandaram a decisão do Kassio Satan! Se o problema era a fala do Nando, porque todos os podcasts não receberam? Se o problema era a fala do Nando, porque os caras exigiram direito de res"
+      },
+      {
+        "minuto": "08:18",
+        "segundos": 498,
+        "autor": "@welldinizjr",
+        "likes": 0,
+        "texto": "8:18 os cara nunca tao errados, NUNCA lkkkkkkkkkk"
+      },
+      {
+        "minuto": "08:21",
+        "segundos": 501,
+        "autor": "@vanessafs8383",
+        "likes": 0,
+        "texto": "8:21 eles tão numa boleia?"
+      },
+      {
+        "minuto": "10:50",
+        "segundos": 650,
+        "autor": "@ZeppeliFGC",
+        "likes": 0,
+        "texto": "10:50 mas não foi isso que aconteceu com vocês, né...na verdade, foram nos canais falar coisas que VOCÊS mesmos do Missão disseram e defenderam 👍"
+      },
+      {
+        "minuto": "11:02",
+        "segundos": 662,
+        "autor": "@Guhenf",
+        "likes": 0,
+        "texto": "Lembrando que o Missao acusou o Nando Moura disso e de outras coisas... Acusam de muita coisa e não provaram nada até o momento... 11:02"
+      },
+      {
+        "minuto": "13:03",
+        "segundos": 783,
+        "autor": "@lucasdev18",
+        "likes": 8,
+        "texto": "13:03 Pô galera do Missão, arruma um ônibus melhor. Tnc  deu desconforto só de olhar, os caras viajando em cadeira de criança"
+      },
+      {
+        "minuto": "13:16",
+        "segundos": 796,
+        "autor": "@iuri2iacona",
+        "likes": 0,
+        "texto": "13:16 -  rodrigão foi inocente. se esse é o argumento, eu rebateria apenas com: o nando moura tb n é a primeira pessoa q fala q vcs são nazistas, isso tb prejudica vcs então, ou só pros outros que vale?"
+      },
+      {
+        "minuto": "13:20",
+        "segundos": 800,
+        "autor": "@GlaydsonAlvesMoraes",
+        "likes": 0,
+        "texto": "13:20 os caras literalmente fazendo fofoca e dizendo que quem faz é o cara e nem falaram de quem se trata, mas sabemos que é o carinha que correu do Glauber. Faltou malícia pro Rodrigão perceber isto."
+      },
+      {
+        "minuto": "13:28",
+        "segundos": 808,
+        "autor": "@DanielFragavive",
+        "likes": 0,
+        "texto": "13:28 tá Caraí kkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "14:12",
+        "segundos": 852,
+        "autor": "@biga7083",
+        "likes": 0,
+        "texto": "Ou seja assediaram juridicamente o Rodrigão e ficaram brabo pq ele contou kkkkkkkkkkkkkkkkk 14:12"
+      },
+      {
+        "minuto": "14:46",
+        "segundos": 886,
+        "autor": "@kzkamiya",
+        "likes": 0,
+        "texto": "14:46 referências: Mamãe Falei, Eng Leo e Pavanato"
+      },
+      {
+        "minuto": "15:00",
+        "segundos": 900,
+        "autor": "@newtons.9650",
+        "likes": 0,
+        "texto": "15:00 APRECIEM. Esse é o jogo interessante deles, quando é CONVENIENTE, eles usam até os \"inimigos\" como argumento. E se fazem de sonsos e burros, até parece q n dá pra entender o Rodrigao. Tá mais q certo mesmo, povo fd"
+      },
+      {
+        "minuto": "15:30",
+        "segundos": 930,
+        "autor": "@renrams",
+        "likes": 2,
+        "texto": "15:30 eles claramente são os únicos colocando juízo de valor no pobre do Rodrigão e acusando ele. Esse MBL é muito sensível plmdds"
+      },
+      {
+        "minuto": "17:33",
+        "segundos": 1053,
+        "autor": "@pietrorabelo3769",
+        "likes": 0,
+        "texto": "17:33 isso é patético, o Renato acusa o Rodrigão de ser leva e traz, o Robertinho explica e o Renato fica: \"Não sei, não sei, foi o que o Léo me disse...\" Plmds"
+      },
+      {
+        "minuto": "18:03",
+        "segundos": 1083,
+        "autor": "@brennaobeats4923",
+        "likes": 0,
+        "texto": "18:03 engraçado, o Mamato vem com argumento de \"tem várias pessoas falando\" e não se liga q todas as \"acusações\" que fazem com eles é justamente um \"tem várias pessoas falando\" também kkkkk"
+      },
+      {
+        "minuto": "18:06",
+        "segundos": 1086,
+        "autor": "@Matheuspinheiro-r5m",
+        "likes": 1,
+        "texto": "18:06 “tem várias pessoas falando”\nEngenheiro leo e Pavanato 😂😂😂"
+      },
+      {
+        "minuto": "21:00",
+        "segundos": 1260,
+        "autor": "@DanielFragavive",
+        "likes": 0,
+        "texto": "21:00 maluco tem péssima interpretação"
+      },
+      {
+        "minuto": "21:26",
+        "segundos": 1286,
+        "autor": "@tomarozziluan",
+        "likes": 0,
+        "texto": "21:26 Resumiu o partido OMISSÃO e o MBL"
+      },
+      {
+        "minuto": "21:39",
+        "segundos": 1299,
+        "autor": "@alexandrecerqueira3023",
+        "likes": 0,
+        "texto": "21:39 \"Não que essas pessoas tenham toda a razão, e talvez não tenham. Talvez vocês tenham toda razão\" Que papinho de vigarista."
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.974,
+    "h_char_mediana": 4.07,
+    "abaixo_limiar_sintetico": 11,
+    "reacao_afetiva_sem_conteudo": 5
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgwZq7YTGcNprK9HK2Z4AaABAg",
+        "author": "@luckdark8361",
+        "author_id": "UCu_x3XD8IpK3_SUlHhGSYrg",
+        "text": "Esquece a roupa suja e imagina uma padaria",
+        "likes": 1200,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyGly8OeFyq3caH8Wd4AaABAg",
+        "author": "@msfexploitt",
+        "author_id": "UCMNS2wgJhHrGPTHXAi6m8YA",
+        "text": "esse Renato Batista é um adolescente de 40 anos, o cara n sabe conversar igual homem sem ficar de sorrisinho",
+        "likes": 1200,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy0Jx0MFw_pmylUHPl4AaABAg",
+        "author": "@writeln100",
+        "author_id": "UC8fddsq1VSgHYw39Y7KUwlw",
+        "text": "O Missão fez com o Rodrigão exatamente o que o Nando Moura e a Glenda alertaram: descredibilizaram ao máximo pessoa para não precisarem se explicar.",
+        "likes": 789,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxWxS6-LvgVDwftY2t4AaABAg",
+        "author": "@pedroquizac",
+        "author_id": "UCsXJvboycAI6oMdcYfsniAQ",
+        "text": "“voce ta fazendo corte contra voce mesmo” onde a cabeca dos caras ja ta",
+        "likes": 669,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxOsIGn2TQcCorThDl4AaABAg",
+        "author": "@douglaslima5199",
+        "author_id": "UCrq-AVQB9y7iOy3mh87svgw",
+        "text": "Que papinho de mafioso do caralho, \"eu tentei ser seu amigo te avisando pra não fazer o que não queria\"",
+        "likes": 556,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz4DR7lKUNHAWLss8t4AaABAg",
+        "author": "@Cardosorjc",
+        "author_id": "UCMvehbICy2Df4mI8VjCzmIA",
+        "text": "Depois o MBL vem com papo de liberdade de expressão e “voce entendeu errado”…",
+        "likes": 556,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxBHKa5qZqpibUbucd4AaABAg",
+        "author": "@rayon95",
+        "author_id": "UCx-qqLTlgZLe2EHpWAMnjaA",
+        "text": "Olha o naipe da galera que fala mal dos 3 irmãos: Eng Leo e Pavanato",
+        "likes": 535,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzn0UFwLI_4sk4Wg114AaABAg",
+        "author": "@cesardka",
+        "author_id": "UCKrKxu6QhgwinLFS4iu9Bag",
+        "text": "Cara, sem condições esse manos do MBL",
+        "likes": 523,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzIlC1LFd5mOrumHQZ4AaABAg",
+        "author": "@matheusleaoo",
+        "author_id": "UCwYoflMRqgej41OcrpXfEzA",
+        "text": "Esse Renato é muito malandrão, ele fica trazendo um monte de meias-verdades pra ofender nosso grande Rodrigão, mas se ofende e acusa o Nando Moura de fazer o mesmo.",
+        "likes": 458,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwDygjrmSRDxyN2uX54AaABAg",
+        "author": "@rujey",
+        "author_id": "UChfF3m2QVHQjvqsuxpCdInA",
+        "text": "\"Vc quer q ele participe?\"\n\"Não\" \n Mas veja bem kkkkkkk",
+        "likes": 294,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzbAP2VzZMW_1fDXGd4AaABAg",
+        "author": "@kkkkkaioleite",
+        "author_id": "UC4xhWGXSK9wAIl-EFOHx6Pw",
+        "text": "Tem q ter muita paciência pra estar num onibus com o pessoal do missão vendo eles contextualizarem tudo",
+        "likes": 281,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz7NgCu3p4cxPNhcW14AaABAg",
+        "author": "@arexxcolauto1297",
+        "author_id": "UCSYFtj6_bePO2DqNnrwWe8Q",
+        "text": ">Faz assédio jurídico \n> Denunciam o assédio \n> \"Você é um leva e trás, falou pra todo mundo do meu assédio\"",
+        "likes": 249,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw8__rDfqFcU6BOnKJ4AaABAg",
+        "author": "@caioaugustopapai",
+        "author_id": "UC1bYWNvbjPCwH_mWE8EU2Yw",
+        "text": "Os caras usam uma camiseta escrito prendeu matou como se fosse camiseta da Nike, tá maluco",
+        "likes": 247,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwY13CATHumwii2m1p4AaABAg",
+        "author": "@m82andruva",
+        "author_id": "UCfBa0BB4K1bg-Nh5ez3bMnQ",
+        "text": "O MBL Censurando Quem Coloca o Nando Moura em Seus Podcasts\nLamentável",
+        "likes": 229,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy52u4YO9fVpT8rvlJ4AaABAg",
+        "author": "@kamilabrandao9671",
+        "author_id": "UCHO-utnEnd8SPjpOPPxYO-Q",
+        "text": "Nao é a primeira vez q os caras do mbl quer colocar o Rodrigao como mentiroso e falso, e o cara ainda da voz p eles no podcast dele.",
+        "likes": 216,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxdCsby15hWh7a6iTF4AaABAg",
+        "author": "@albeceldariu",
+        "author_id": "UCC6YAY2cXP3roFHI1pEDhtQ",
+        "text": "O Nando Moura, sozinho, ficando de 4 na mesa do podcast, está ATERRORIZANDO toda a cúpula do MBL. P Q P.",
+        "likes": 210,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy3oe3HY8wtXj5bNiJ4AaABAg",
+        "author": "@Sergio-p2u7u",
+        "author_id": "UCvugE3KO_9ay334zlRw7VYw",
+        "text": "Mano pra que os caras foi nesse busão?????? Meu Deus! Pediram!",
+        "likes": 170,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxptHbJLtYlmPBqeP14AaABAg",
+        "author": "@msfexploitt",
+        "author_id": "UCMNS2wgJhHrGPTHXAi6m8YA",
+        "text": "Arthur = \"mas veja bem calma lá cara deixa eu explicar\"",
+        "likes": 127,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxOsIGn2TQcCorThDl4AaABAg.AbLukvcwc3FAbLxuT7M-wm",
+        "author": "@fglagbarkd",
+        "author_id": "UCs2tnWrReF6fBkAANk7RSJw",
+        "text": "VOU TE PROTEGER DE MIM MESMO!",
+        "likes": 108,
+        "timestamp": 1790726400,
+        "parent_id": "UgxOsIGn2TQcCorThDl4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx8IEYRWrETpec1jFh4AaABAg",
+        "author": "@luisseveriano8082",
+        "author_id": "UCwqfT4gX46LeeQeg3LPAFeQ",
+        "text": "Não entendo como o Rodrigão se presta a um papel desse. Mó enquadro. Mó vergonha alheia. Tomando apavoro dessa figura aí. Existe todo o rolê desses podcasters de não querer perder convidados e não queimar pontes, mas tudo tem limite. Se enfiar num ônibus do MBL pra ficar dando explicação não dá",
+        "likes": 107,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyQYPe1MbUOEbAYhkN4AaABAg",
+        "author": "@tiagomendes847",
+        "author_id": "UCnDI1a2PtK96WG5ikY2j5QQ",
+        "text": "MBL sentiu demais. Não sei até que ponto isso vai afetar a meia dúzia de eleitores deles, mas é óbvio que a cúpula tá preocupada.",
+        "likes": 88,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy0Jx0MFw_pmylUHPl4AaABAg.AbLuwwwK6C-AbLxrVux6IT",
+        "author": "@fglagbarkd",
+        "author_id": "UCs2tnWrReF6fBkAANk7RSJw",
+        "text": "E esses são os mesmos caras que depois vão chorar pra militância falando que é o Nando Moura que faz ad hominem e ataca o pessoal dles",
+        "likes": 78,
+        "timestamp": 1790726400,
+        "parent_id": "Ugy0Jx0MFw_pmylUHPl4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyRsoAyCCPQENtS9ah4AaABAg",
+        "author": "@pauloscborgesFDP",
+        "author_id": "UChsatXAvCjVo2fEOENLqY1A",
+        "text": "Juntar Engenheiro Leo, Pavanato, Arthur, Renato Batista...não dá um homem...lixos! |Tá doido! Mentirosos e dissimulados.",
+        "likes": 75,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxwCZPlYUT_cbpmqCJ4AaABAg",
+        "author": "@leticiacarvalhoo13",
+        "author_id": "UCYO6ZYbQXTvDl925WNOQF6g",
+        "text": "esses caras desse tal partido \"missão\" são escrotos num nível que não dá pra mensurar...que nojo deles...aaafffff",
+        "likes": 73,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyGly8OeFyq3caH8Wd4AaABAg.AbLsXRVP2cSAbLtRyM35iG",
+        "author": "@Sergio-p2u7u",
+        "author_id": "UCvugE3KO_9ay334zlRw7VYw",
+        "text": "O canal dele é só isso! Respondendo o Chat dele com ironia, e piadinha quando não é um comentario babando o MBL! Patetico demais!",
+        "likes": 72,
+        "timestamp": 1790726400,
+        "parent_id": "UgyGly8OeFyq3caH8Wd4AaABAg",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgyTWk1XqqfS4jMGlfl4AaABAg",
+        "author": "@Gabrielhov",
+        "author_id": "UCiWD8sypM7LMS5xL-lk2q6Q",
+        "text": "7:25 apito de cachorro ao vivasso",
+        "likes": 27,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxzQcI23xVvlQHtDAR4AaABAg",
+        "author": "@lucasdev18",
+        "author_id": "UCjecp-IN64qW-LtyDyAmhaA",
+        "text": "13:03 Pô galera do Missão, arruma um ônibus melhor. Tnc  deu desconforto só de olhar, os caras viajando em cadeira de criança",
+        "likes": 8,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgywsXLVUt-S-vA8Lq14AaABAg",
+        "author": "@JOAHHHHHHHH",
+        "author_id": "UCdlbGLFHkrBU86P58o9JBgA",
+        "text": "5:20 o que o Renato fala só confirma o que o Rodrigão disse kkkkkkkkkk",
+        "likes": 5,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz7NgCu3p4cxPNhcW14AaABAg.AbM75-4uRXdAbNtzGj4uXv",
+        "author": "@nandohenriques2975",
+        "author_id": "UCMLbY_7vznuAZHlioM7AP4Q",
+        "text": " @ismaelpaulo9526  Não consigo porque o Youtube bloqueia link. Mas procura o vídeo \"Fui no podcast do Mamãe Falei e defendi o Nando Moura\" e pula para o 25:40",
+        "likes": 2,
+        "timestamp": 1790812800,
+        "parent_id": "Ugz7NgCu3p4cxPNhcW14AaABAg.AbM75-4uRXdAbMdh4RwGxs",
+        "is_reply": true
+      },
+      {
+        "id": "UgxOAjrTF-XxV_mW4_d4AaABAg",
+        "author": "@renrams",
+        "author_id": "UCVClm5SJFcjHAsxiPM_REnw",
+        "text": "15:30 eles claramente são os únicos colocando juízo de valor no pobre do Rodrigão e acusando ele. Esse MBL é muito sensível plmdds",
+        "likes": 2,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxHMPO4DK2_LR8neVl4AaABAg",
+        "author": "@Matheuspinheiro-r5m",
+        "author_id": "UCJ69SUOUxLvX5ihcpKP92Vg",
+        "text": "18:06 “tem várias pessoas falando”\nEngenheiro leo e Pavanato 😂😂😂",
+        "likes": 1,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy3oe3HY8wtXj5bNiJ4AaABAg.AbLtHyZgfXoAbOZZEm_jvR",
+        "author": "@juanalorena9387",
+        "author_id": "UCDkQc7sjXPZdT38Ag3sj06Q",
+        "text": "7:53 Incrível como a cabeça do Mamãe Falei só funciona no modo: vai gerar corte? É corte bom ou ruim?",
+        "likes": 1,
+        "timestamp": 1790812800,
+        "parent_id": "Ugy3oe3HY8wtXj5bNiJ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxZzBbVSuMYLdBhSYR4AaABAg",
+        "author": "@GlaydsonAlvesMoraes",
+        "author_id": "UC6RGta8FRpkESVUs2UAy8bA",
+        "text": "13:20 os caras literalmente fazendo fofoca e dizendo que quem faz é o cara e nem falaram de quem se trata, mas sabemos que é o carinha que correu do Glauber. Faltou malícia pro Rodrigão perceber isto.",
+        "likes": 0,
+        "timestamp": 1790899200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyo68ofZcPZFjFhWeB4AaABAg",
+        "author": "@GlaydsonAlvesMoraes",
+        "author_id": "UC6RGta8FRpkESVUs2UAy8bA",
+        "text": "8:16 se não há preocupação, porque mandaram a decisão do Kassio Satan! Se o problema era a fala do Nando, porque todos os podcasts não receberam? Se o problema era a fala do Nando, porque os caras exigiram direito de resposta no máximo no dia seguinte? Lero-lero é mato!",
+        "likes": 0,
+        "timestamp": 1790899200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw7t6hUDyL27_bKCNZ4AaABAg",
+        "author": "@iuri2iacona",
+        "author_id": "UC39vj-RQR44fQ2Qyqwvj08w",
+        "text": "13:16 -  rodrigão foi inocente. se esse é o argumento, eu rebateria apenas com: o nando moura tb n é a primeira pessoa q fala q vcs são nazistas, isso tb prejudica vcs então, ou só pros outros que vale?",
+        "likes": 0,
+        "timestamp": 1790812800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw2oQzePwuX7TQEj-54AaABAg",
+        "author": "@alexandrecerqueira3023",
+        "author_id": "UCczd3JjwypJDMDKMIaxK3dg",
+        "text": "21:39 \"Não que essas pessoas tenham toda a razão, e talvez não tenham. Talvez vocês tenham toda razão\" Que papinho de vigarista.",
+        "likes": 0,
+        "timestamp": 1790812800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwt5pULkuOobhsUlbd4AaABAg",
+        "author": "@brwna.",
+        "author_id": "UCniIa40eJBOCpkaDHlF0_mw",
+        "text": "4:36 TIVE que parar aqui e ver a parte cortada no vod da live kkkkkkkkkkk",
+        "likes": 0,
+        "timestamp": 1790812800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzhhPih_ulqXRov0VV4AaABAg",
+        "author": "@enemy555",
+        "author_id": "UCjDFRAy8YIxQGoWtPIrpPnw",
+        "text": "2:40 é o partido mijao, liberdade pra eles censura pros outros",
+        "likes": 0,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz4cOUD2N0gaLcCS3Z4AaABAg",
+        "author": "@pedrolourenco1677",
+        "author_id": "UC-LjXtRK1XJtB-dZnQjbvLA",
+        "text": "7:42 os especialistas de corte",
+        "likes": 0,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzmDSt2cdyYxusf-8R4AaABAg",
+        "author": "@pedrolourenco1677",
+        "author_id": "UC-LjXtRK1XJtB-dZnQjbvLA",
+        "text": "5:12 TAO PIQUININHO ELE, tao CUIDADOSO, ele só queria carinhar o Robert e o mindinho",
+        "likes": 0,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyprYgiZYWpNe-ld-B4AaABAg",
+        "author": "@kzkamiya",
+        "author_id": "UCOw7r6uqRbmVcz1-1JzUMpw",
+        "text": "14:46 referências: Mamãe Falei, Eng Leo e Pavanato",
+        "likes": 0,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzmt53SSAY5k_wbJHB4AaABAg",
+        "author": "@brennaobeats4923",
+        "author_id": "UCOyk2qSGMmDEOOJstYXvIEA",
+        "text": "18:03 engraçado, o Mamato vem com argumento de \"tem várias pessoas falando\" e não se liga q todas as \"acusações\" que fazem com eles é justamente um \"tem várias pessoas falando\" também kkkkk",
+        "likes": 0,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwxfTr7oeodxYGzlnR4AaABAg",
+        "author": "@newtons.9650",
+        "author_id": "UCh8OhszNG1yN0LLbjENcHrA",
+        "text": "15:00 APRECIEM. Esse é o jogo interessante deles, quando é CONVENIENTE, eles usam até os \"inimigos\" como argumento. E se fazem de sonsos e burros, até parece q n dá pra entender o Rodrigao. Tá mais q certo mesmo, povo fdp",
+        "likes": 0,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxyohsoTK_Sjbfmm0V4AaABAg",
+        "author": "@guimaranes",
+        "author_id": "UCfYe_2SFpDVGRQl4LzylfOg",
+        "text": "1:56 o Renato Battista escondendo o celular do mamãe falei kkkkkk os caras n confiam nem em sí e querem vender isso pra nós",
+        "likes": 0,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxQtYLRSf0mOxw3Zel4AaABAg",
+        "author": "@DanielFragavive",
+        "author_id": "UC7zmWds32Nr_36hytPdQf0w",
+        "text": "21:00 maluco tem péssima interpretação",
+        "likes": 0,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxcgrP5bJ4w3pb9KPB4AaABAg",
+        "author": "@DanielFragavive",
+        "author_id": "UC7zmWds32Nr_36hytPdQf0w",
+        "text": "13:28 tá Caraí kkkkkkkkkkkkkkkkkkkkkkkkkkk",
+        "likes": 0,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzQ9xdkURuCiOw6rXp4AaABAg",
+        "author": "@welldinizjr",
+        "author_id": "UCAbvPs-j5Cjgx1HkZ7sYUng",
+        "text": "8:18 os cara nunca tao errados, NUNCA lkkkkkkkkkk",
+        "likes": 0,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxzydYmWfoDKTbbJy14AaABAg",
+        "author": "@Guhenf",
+        "author_id": "UCj3x8b6NU7bF7oW44i9NPRg",
+        "text": "Lembrando que o Missao acusou o Nando Moura disso e de outras coisas... Acusam de muita coisa e não provaram nada até o momento... 11:02",
+        "likes": 0,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyx2CWuV9b-sDmaVpF4AaABAg",
+        "author": "@carloshenriquebarros9912",
+        "author_id": "UCjA6scAD_NCmHjyf7N3YboA",
+        "text": "3:35 fiz isso pra preservar vocês da censura que vamos praticar contra vocês",
+        "likes": 0,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgykMtcy2n_disLS54R4AaABAg",
+        "author": "@pietrorabelo3769",
+        "author_id": "UCBVYqtJIv62jsMwDi2o_bYQ",
+        "text": "17:33 isso é patético, o Renato acusa o Rodrigão de ser leva e traz, o Robertinho explica e o Renato fica: \"Não sei, não sei, foi o que o Léo me disse...\" Plmds",
+        "likes": 0,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgwBwFacIiEimZQixtB4AaABAg",
+        "author": "@ianpls",
+        "author_id": "UC8Z3GEPWUsowUCu3g8pUH7Q",
+        "text": "Fui num rolê com a máfia e os caras são meio mafiosos mano 😮",
+        "likes": 0,
+        "timestamp": 1791079200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwpA4Va_bAxTcyssp14AaABAg",
+        "author": "@zarkareka",
+        "author_id": "UCa45iz-kstqGtLXpLiHG7pA",
+        "text": "QUAL O CNPJ DA PADARIA?",
+        "likes": 0,
+        "timestamp": 1791057600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwWxbEp5EaiARXGeJh4AaABAg",
+        "author": "@michelrodrigues1031",
+        "author_id": "UC_udLY7n9RJM46WvWs18ZpQ",
+        "text": "Ué, e a liberdae de expressão? MBL é um bando de mimados lixo. Da nem pra aceitar brincadeira sobre esses lixos.\n\n\"tem varias (3) pessoas falando\" que rodrigao age mal nos bastidores.\nTem MILHARES falando que MBL é Nazista, então...",
+        "likes": 0,
+        "timestamp": 1791050400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy2G8uV82VnD7MSkBh4AaABAg",
+        "author": "@danieldesalles",
+        "author_id": "UC8sW8n4RUeHA8ltijlOyvjg",
+        "text": "O MBL morre de medo do Nando Moura. É a criptonita dos caras.",
+        "likes": 0,
+        "timestamp": 1791050400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzuS4yddrJjhUij1EV4AaABAg",
+        "author": "@JucimarToletino",
+        "author_id": "UC7UpZdIe0oM-B9LLAZhrStA",
+        "text": "Esse MBL fica fazendo essa ginástica mental pra fingir q está preocupado com o bem dos podcasts que podem ser derrubados kkkkk ainda dizem q é culpa do TSE, q eles não tem nada com isso. Aí ficam putinhos , pq na prática os podcasts vão receber o nando moura e ninguém do TSE vai ficar assistindo  e trabalhando em tempo real pra derrubar a live. pessoal do tse tá cagando pra livezinha de youtube, eles só se preocupam com peixes grandes como lula, bolsonaro, uol, globo e folha.",
+        "likes": 0,
+        "timestamp": 1791046800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy5pMtg49O6xRHkxPh4AaABAg",
+        "author": "@New-ip4ux",
+        "author_id": "UCOh4B52ad-2LrvP33pMnAmg",
+        "text": "Mamato é muito escroto, na moral... Trás o cara pra um papelão desse",
+        "likes": 0,
+        "timestamp": 1791032400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzmTN_zAZcua31hWbt4AaABAg",
+        "author": "@milenezimermann8391",
+        "author_id": "UCtN-k6N2F-stfPTlSOpxiJw",
+        "text": "Rodrigão certíssimo. Assédio jurídico deslavado.",
+        "likes": 0,
+        "timestamp": 1790985600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgylVEJ8PMY9G-Qu3G94AaABAg",
+        "author": "@owaynee",
+        "author_id": "UCPHlkZTHXByPWDf-X5febqA",
+        "text": "Imagine uma padaria",
+        "likes": 0,
+        "timestamp": 1790985600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyTwUfw18jhkO82IGl4AaABAg",
+        "author": "@fabriciorocha5974",
+        "author_id": "UC0JdBapKB2Wh0mioN64x5EA",
+        "text": "corte massa, mas o cara reagindo é chato pra krl pqp",
+        "likes": 0,
+        "timestamp": 1790985600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyA_nZ2O-35RWnivGB4AaABAg",
+        "author": "@LuizO.-kp6sr",
+        "author_id": "UC1qnm4g89WEtjxk7vcqpifA",
+        "text": "Ó os políticos cobrando o cidadão kkkkkk tem que fazer as coisas como eles querem senão eles ficam bravinhos, plmds  esse gnomo de Kiev e esse cool de areia tão de palhaçada véi",
+        "likes": 0,
+        "timestamp": 1790985600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwJ8plPzuS53R_WVYF4AaABAg",
+        "author": "@nutriluiscastello",
+        "author_id": "UCybZbRC1g5S3MyY2ph3qpXQ",
+        "text": "rodrigao é do bem ou do mal?",
+        "likes": 0,
+        "timestamp": 1790985600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyox5p1qqNS3wtAmrB4AaABAg",
+        "author": "@Victor-ez3mc",
+        "author_id": "UCPfu5RE0o-faptQcmHTBm0w",
+        "text": "20 minutos tentando inventar outro nome pra assedio jurídico.",
+        "likes": 0,
+        "timestamp": 1790985600,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "Ugz4DR7lKUNHAWLss8t4AaABAg.AbLuGmYhh2SAbM_S8eVaGV",
+        "author": "@morelli4701",
+        "author_id": "UC7vjvkMtf8mZ1KxVMJnKlAg",
+        "text": "​ @alilocoo-g1g não afeta, mas relaxa eu tenho quase certeza que nando moura vai preso",
+        "likes": 0,
+        "timestamp": 1790726400,
+        "parent_id": "Ugz4DR7lKUNHAWLss8t4AaABAg.AbLuGmYhh2SAbM-kcdKV5I",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz4DR7lKUNHAWLss8t4AaABAg.AbLuGmYhh2SAbSe-HJzw_n",
+        "author": "@tsutze5254",
+        "author_id": "UCPDm1S4d5FdQoppkEE3nVng",
+        "text": "​ @enzoous e onde eu discordei disso?",
+        "likes": 0,
+        "timestamp": 1790899200,
+        "parent_id": "Ugz4DR7lKUNHAWLss8t4AaABAg.AbLuGmYhh2SAbM8DMQsH3H",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz4DR7lKUNHAWLss8t4AaABAg.AbLuGmYhh2SAbMotd3fFSH",
+        "author": "@tsutze5254",
+        "author_id": "UCPDm1S4d5FdQoppkEE3nVng",
+        "text": "​ @nick_9909 a liberdade não é irrestrita.",
+        "likes": 0,
+        "timestamp": 1790726400,
+        "parent_id": "Ugz4DR7lKUNHAWLss8t4AaABAg.AbLuGmYhh2SAbMLpbpaH4W",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz4DR7lKUNHAWLss8t4AaABAg.AbLuGmYhh2SAbNhaoE-bdd",
+        "author": "@tsutze5254",
+        "author_id": "UCPDm1S4d5FdQoppkEE3nVng",
+        "text": "​ @nick_9909 é que a sua bolha so deixa você ver pouca coisas, a algum tempo o MBL não defende liberdade de expressão irrestrita e inclusive é criticado pelos bolsonaristas por conta disso, veja o podcast do tamir com o mamãe falei e verá.",
+        "likes": 0,
+        "timestamp": 1790812800,
+        "parent_id": "Ugz4DR7lKUNHAWLss8t4AaABAg.AbLuGmYhh2SAbMLpbpaH4W",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz4DR7lKUNHAWLss8t4AaABAg.AbLuGmYhh2SAbNo2mKKTme",
+        "author": "@nick_9909",
+        "author_id": "UCgdLz5Bynbx_rAFbwCg6Itw",
+        "text": "​ @tsutze5254 tão tá, mas eu não falei que eles defendiam isso",
+        "likes": 0,
+        "timestamp": 1790812800,
+        "parent_id": "Ugz4DR7lKUNHAWLss8t4AaABAg.AbLuGmYhh2SAbMLpbpaH4W",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz4DR7lKUNHAWLss8t4AaABAg.AbLuGmYhh2SAbNo8ntBcBD",
+        "author": "@nick_9909",
+        "author_id": "UCgdLz5Bynbx_rAFbwCg6Itw",
+        "text": "​ @tsutze5254 brigado por comprovar que cada hora é alguma coisa diferente, aliás eu não disse nem que eles ainda usavam isso mas tudo bem",
+        "likes": 0,
+        "timestamp": 1790812800,
+        "parent_id": "Ugz4DR7lKUNHAWLss8t4AaABAg.AbLuGmYhh2SAbMLpbpaH4W",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz4DR7lKUNHAWLss8t4AaABAg.AbLuGmYhh2SAbNoEW6J-l-",
+        "author": "@nick_9909",
+        "author_id": "UCgdLz5Bynbx_rAFbwCg6Itw",
+        "text": "​ @tsutze5254 brigado por comprovar que cada hora é uma coisa diferente, aliás eu não falei nem que eles ainda usavam",
+        "likes": 0,
+        "timestamp": 1790812800,
+        "parent_id": "Ugz4DR7lKUNHAWLss8t4AaABAg.AbLuGmYhh2SAbMLpbpaH4W",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz4DR7lKUNHAWLss8t4AaABAg.AbLuGmYhh2SAbLySiu2s43",
+        "author": "@patricklourenco5459",
+        "author_id": "UCBOFgCn7yQvXATwzm5yQu3Q",
+        "text": "​ @tsutze5254 só pra deixar claro, cuidado ao fazer a \"\"\"brincadeira\"\"\" de \"democraticamente Renan Santos estupro\", tem muito local do RJ e SP que tu vai sumir ao fazer tal \"\"\"brincadeira\"\"\" de estuprar a filha de alguém. \n\nIsso que é \"\"\"brincadeira\"\"\", imagine o eugenista Léo, imagine bater 1 minuto de palmas para Curtis Yarwin e depois ir todos e qualquer artigos que falem sobre o mesmo internacionalmente (lá nos EUA).\n\nNão adianta neonazi, a justiça entende que nazista ficou em 1940, neonazi são a mesma merda mas por motivações diferentes. Quer que eu te diga quem são os \"Judeus\" para o Missão ou você não sabe?",
+        "likes": 0,
+        "timestamp": 1790726400,
+        "parent_id": "Ugz4DR7lKUNHAWLss8t4AaABAg.AbLuGmYhh2SAbLxBstV1to",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz4DR7lKUNHAWLss8t4AaABAg.AbLuGmYhh2SAbMUI23DKQC",
+        "author": "@Sara-n5e",
+        "author_id": "UCfsYeMqBRnvvOQPXMcnP86g",
+        "text": "​ @tsutze5254 ue não tavam defendendo o leo lins? Ele tbm cometeu crimes mais no caso dele defendiam q era pra proteger a liberdade de expressão. Liberdade de expressão irrestrita e so quando tão cometendo crimes contra minoria né? Quando e pra chamar nazista doq eles são ai n pode",
+        "likes": 0,
+        "timestamp": 1790726400,
+        "parent_id": "Ugz4DR7lKUNHAWLss8t4AaABAg.AbLuGmYhh2SAbLxBstV1to",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz4DR7lKUNHAWLss8t4AaABAg.AbLuGmYhh2SAbMpA9oh4kD",
+        "author": "@tsutze5254",
+        "author_id": "UCPDm1S4d5FdQoppkEE3nVng",
+        "text": "​ @Sara-n5e primeiro que não é liberdade de expressão irrestrita, segundo, eu não consigo entender como você acha um comediante num show de comédia fazer piadas um absurdo.",
+        "likes": 0,
+        "timestamp": 1790726400,
+        "parent_id": "Ugz4DR7lKUNHAWLss8t4AaABAg.AbLuGmYhh2SAbMUI23DKQC",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz4DR7lKUNHAWLss8t4AaABAg.AbLuGmYhh2SAbP1YWnYu8R",
+        "author": "@alicecooper2473",
+        "author_id": "UCc7dWKS7C4rBoyEJpdvsUXg",
+        "text": " @tsutze5254  Se a piada é racista é racismo. O fato de ser piada não muda o fato de ser racista. Deixo aqui como exemplo a piada do motivo de não existir flor preta... É puro racismo recreativo.\nÉ tão difícil entender isso ou vocês que o defendem gostam de se fazer?",
+        "likes": 0,
+        "timestamp": 1790812800,
+        "parent_id": "Ugz4DR7lKUNHAWLss8t4AaABAg.AbLuGmYhh2SAbMUI23DKQC",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz4DR7lKUNHAWLss8t4AaABAg.AbLuGmYhh2SAbPRK7soWgu",
+        "author": "@tsutze5254",
+        "author_id": "UCPDm1S4d5FdQoppkEE3nVng",
+        "text": "​ @alicecooper2473 a piada não é algo que deve ser levado a sério, fazer uma piada racista não é a mesma coisa que eu chegar pra alguém na rua e chamar de macaco.",
+        "likes": 0,
+        "timestamp": 1790812800,
+        "parent_id": "Ugz4DR7lKUNHAWLss8t4AaABAg.AbLuGmYhh2SAbMUI23DKQC",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgxdCsby15hWh7a6iTF4AaABAg",
+        "author": "@albeceldariu",
+        "author_id": "UCC6YAY2cXP3roFHI1pEDhtQ",
+        "text": "O Nando Moura, sozinho, ficando de 4 na mesa do podcast, está ATERRORIZANDO toda a cúpula do MBL. P Q P.",
+        "likes": 210,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwx_D7h6gZSyLzeCUB4AaABAg",
+        "author": "@Eu_A.S",
+        "author_id": "UCsIoNmxL7z8IB9c74RHXM-A",
+        "text": "Ele cometeu o crime de nos associar ao nazismo, corta para as várias evidências mostradas. Coitados, só estavam preocupados com o Rodrigão. \n\nBem cara, eu só quero ver se eles não tiverem relevância na eleição qual vai ser o discurso. \n\nPq canal de youtube não sustento um bando de marmanjo desempregado.",
+        "likes": 25,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwmNbQN6X8iSoTQ3nF4AaABAg",
+        "author": "@1Fuck_4All",
+        "author_id": "UCKqV2Wx6vjWqa1Uvbh5iA-g",
+        "text": "No podcast do cara e o convidado interrompendo o maluco.",
+        "likes": 0,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzQS4W4pyM2fI1C-wh4AaABAg",
+        "author": "@KlausArcanjo1",
+        "author_id": "UC2ZWxyNXkIRQxMD-gRYra_g",
+        "text": "Rodrigao so errou acreditando na boa fé dessa galera",
+        "likes": 0,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyJ7sqDinh_0GSalT54AaABAg",
+        "author": "@Gabriel-rg6hq",
+        "author_id": "UCV7l5z3LRpfnxU9Mbp-qtHQ",
+        "text": "O cara defendendo o eugenia Léo e falando \"eu não sei, eu não sei, não tô fazendo juízo de valor 🤷\" 1 segundo depois de falar sobre uma situação que ele não sabe e fazer juízo de valor sobre ela kkkkkkkk\n\nEsses caras são pateticos. Canalhas do caralho",
+        "likes": 0,
+        "timestamp": 1790726400,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@GabrielRi-m5m",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 22,
+        "emoji_puro": true,
+        "texto": "❤️❤️❤️❤️❤️👆👆👆👆🇲🇨🇨🇺🇦🇷🇧🇷"
+      },
+      {
+        "autor": "@Daylan33",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 5,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂😂"
+      },
+      {
+        "autor": "@renatomaciel5223",
+        "likes": 1,
+        "h_char": 0.0,
+        "chars": 4,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂"
+      },
+      {
+        "autor": "@Julio-nf4nz",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 8,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂😂😂😂😂"
+      },
+      {
+        "autor": "@marcomachado2638",
+        "likes": 0,
+        "h_char": 0.37,
+        "chars": 14,
+        "emoji_puro": false,
+        "texto": "Kkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@s.thalles6",
+        "likes": 0,
+        "h_char": 1.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "up"
+      },
+      {
+        "autor": "@BrunoMLS-e9r",
+        "likes": 2,
+        "h_char": 1.79,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "Que???"
+      },
+      {
+        "autor": "@ferolifil",
+        "likes": 9,
+        "h_char": 1.79,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "cagada"
+      },
+      {
+        "autor": "@DanielFragavive",
+        "likes": 0,
+        "h_char": 1.94,
+        "chars": 42,
+        "emoji_puro": false,
+        "texto": "13:28 tá Caraí kkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@gabrielgmdcosta",
+        "likes": 1,
+        "h_char": 1.99,
+        "chars": 35,
+        "emoji_puro": false,
+        "texto": " @fglagbarkd  KKKKKKKKKKKKKKKKKKKKK"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@patricklourenco5459",
+        "likes": 65,
+        "h_char": 4.98,
+        "chars": 325,
+        "emoji_puro": false,
+        "texto": "O que mais me deixa puto é que ninguém resolve botar os caras na linha:\n\n\"Mas e esse vídeo? E isso aqui falado? Tu realmente crê que não tem nada de nazista aqui? Esse \"prendeu, matou\", vocês entendem que é inconstitucional\".\n\nNINGUÉM FAZ O MÍNIMO DE PRESSIONAR POR RESPOSTA. Não explicam 1 minuto de palma para Curtis Yarwin"
+      },
+      {
+        "autor": "@pedrolourenco1677",
+        "likes": 0,
+        "h_char": 4.93,
+        "chars": 84,
+        "emoji_puro": false,
+        "texto": "5:12 TAO PIQUININHO ELE, tao CUIDADOSO, ele só queria carinhar o Robert e o mindinho"
+      },
+      {
+        "autor": "@theratsunny",
+        "likes": 0,
+        "h_char": 4.85,
+        "chars": 262,
+        "emoji_puro": false,
+        "texto": "Nem esconderam, já inflamaram a militância ali mesmo meio que naquele tom de \"Ou tu faz o que a gente quer, ou a nossa militância QUE EU MEMBRO DO MBL/MISSÃO NÃO MANDO (pra evitar processo, tipo Arthur fazendo 50 manobras pra tirar o dele da reta), ataca viu???\""
+      },
+      {
+        "autor": "@Oliverdry",
+        "likes": 0,
+        "h_char": 4.83,
+        "chars": 214,
+        "emoji_puro": false,
+        "texto": "a gente te avisa como amigo que pode dar ruim em. O cidadão, CIDADAO. não pode expressar sua opnião. mostrando tudo que disse com videos e print dos proprios cara . NÂO È POSSIVEL QUE O POSTE MIJE TANTO NO CACHORRO"
+      },
+      {
+        "autor": "@PELOPES-x2n",
+        "likes": 0,
+        "h_char": 4.8,
+        "chars": 109,
+        "emoji_puro": false,
+        "texto": "Olha, eu não desejo que respinguem em terceiros MAS OLHA ESSA DECISÃO AQUI DO TSE EM, VAI LEVAR O CARA MESMO?"
+      },
+      {
+        "autor": "@AdrianoK-jb3iv",
+        "likes": 0,
+        "h_char": 4.78,
+        "chars": 357,
+        "emoji_puro": false,
+        "texto": "​​​ @fglagbarkd sim falar e FAZER, é fácil. E quem nasce pobre no Brasil já enfrentou coisa MUITO pior. \nNão quer sofrer pressão? Fecha o podcast, para de falar de política e abre uma barbearia. \nNão é HOMEM pra se IMPOR na frente de político? SAIA do game, ou foque o seu  podcast em fofoca e putaria de subcelebridade\nVê se o Sestaro tem medo de político."
+      },
+      {
+        "autor": "@albeceldariu",
+        "likes": 210,
+        "h_char": 4.76,
+        "chars": 104,
+        "emoji_puro": false,
+        "texto": "O Nando Moura, sozinho, ficando de 4 na mesa do podcast, está ATERRORIZANDO toda a cúpula do MBL. P Q P."
+      },
+      {
+        "autor": "@ablubla",
+        "likes": 0,
+        "h_char": 4.74,
+        "chars": 885,
+        "emoji_puro": false,
+        "texto": "Eles são MUITO desonestos, usam Lucas Pavanato e Engenheiro Leo pra chamar o cara de fofoqueiro, Engenheiro Leo que senão estivesse no Partido e fosse DE ESQUERDA teria tomado dos cara do MBL até dizer chega, aí na hora que o o Rodrigão explica minimamente o que aconteceu na situação do Pavanato o adolescente de 40 anos diz: \"Mas não to dizendo que o cara tá certo\". Aí fica a dúvida, então por que citou?\n\nDesonestos malditos que quando tomaram uma invertida do Robertinho, que com todo respeito, FOI COVARDE NESSA SITUAÇÃO AÍ, ficaram cheio de \"mas veja bem\", ainda bem que esse movimento maldito vai ficar pra sempre na insignificância porque eles são isso aí mesmo, uma cambada de influenciadorzinho que não tá nem aí pra nada além da própria imagem e que são TÃO PATÉTICOS que o líder do movimento teve que pular na bala de tentar ser presidente porque não tinha outro, bizarro."
+      },
+      {
+        "autor": "@patricklourenco5459",
+        "likes": 0,
+        "h_char": 4.73,
+        "chars": 368,
+        "emoji_puro": false,
+        "texto": " @porfiriodev  O maluco que tudo que fala apresenta vídeos, os posts, o 1 minuto de palma para \"ThePhalicMan\", realmente, o mundo é uma loucura então, e atualmente TEMOS QUE SUMIR com a tal turma. Todos que lerem isso:\n\nA turma em 1930 não botava fé que 10 anos depois, o bigode supremo faria o que fez. Esses aí falam desde já, tem que ser combatidos e mortos. TODOS."
+      },
+      {
+        "autor": "@newtons.9650",
+        "likes": 0,
+        "h_char": 4.73,
+        "chars": 221,
+        "emoji_puro": false,
+        "texto": "15:00 APRECIEM. Esse é o jogo interessante deles, quando é CONVENIENTE, eles usam até os \"inimigos\" como argumento. E se fazem de sonsos e burros, até parece q n dá pra entender o Rodrigao. Tá mais q certo mesmo, povo fdp"
+      }
+    ]
+  }
+}

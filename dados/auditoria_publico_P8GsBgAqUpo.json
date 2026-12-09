@@ -1,0 +1,698 @@
+{
+  "video_id": "P8GsBgAqUpo",
+  "gerado_em": "2026-11-09 03:34:18 BRT",
+  "total_comentarios": 50,
+  "autores_unicos": 42,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 50,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@HenriRN",
+        "comentarios": 5
+      },
+      {
+        "autor": "@brekekekex",
+        "comentarios": 2
+      },
+      {
+        "autor": "@Lucas_A_Santos30",
+        "comentarios": 2
+      },
+      {
+        "autor": "@profFERST",
+        "comentarios": 2
+      },
+      {
+        "autor": "@tonsantos15",
+        "comentarios": 2
+      },
+      {
+        "autor": "@croezinha",
+        "comentarios": 1
+      },
+      {
+        "autor": "@Jtzkk",
+        "comentarios": 1
+      },
+      {
+        "autor": "@augustosagrado2646",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 36,
+      "escarnio": 5,
+      "elogio": 5,
+      "tecnico": 4
+    },
+    "percentual": {
+      "neutro": 72.0,
+      "escarnio": 10.0,
+      "elogio": 10.0,
+      "tecnico": 8.0
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Lula",
+      "mencoes": 12,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 4,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 3,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Tarcísio de Freitas",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 3,
+    "comentarios_distintos": 3,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "12:10",
+        "segundos": 730,
+        "autor": "@CitratoGomes",
+        "likes": 0,
+        "texto": "12:10 eu até ia votar no lula no segundo turno, mas graças a essa lógica incrível estarei votando no Bolsonaro!!!!!"
+      },
+      {
+        "minuto": "12:21",
+        "segundos": 741,
+        "autor": "@profFERST",
+        "likes": 0,
+        "texto": "O que me pega nesse segundo 12:21 é a audiência gritando em favor da tiburi"
+      },
+      {
+        "minuto": "27:48",
+        "segundos": 1668,
+        "autor": "@viniciusmagalhaes2041",
+        "likes": 0,
+        "texto": "27:48 esse video é perfeito"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.744,
+    "h_char_mediana": 4.11,
+    "abaixo_limiar_sintetico": 4,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "author": "@croezinha",
+        "author_id": "UCLBscKRHC2N1p6JG1RFvIng",
+        "text": "E aí, os comunistas deveriam desistir de apoiar seus candidatos pra já apoiar o Lula em primeiro turno?",
+        "like_count": 92,
+        "timestamp": 1789246800
+      },
+      {
+        "author": "@Jtzkk",
+        "author_id": "UCEF9actkgXeKLyACNiKVgOA",
+        "text": "Sim.",
+        "like_count": 3,
+        "timestamp": 1789257600
+      },
+      {
+        "author": "@augustosagrado2646",
+        "author_id": "UC1giJFcuD03aSCUYCOI194Q",
+        "text": "nop, só se o cury passar ele nas pesquisas",
+        "like_count": 2,
+        "timestamp": 1789257600
+      },
+      {
+        "author": "@HenriRN",
+        "author_id": "UCxuA1vWGwVqSsvT957dnFVQ",
+        "text": "​ @augustosagrado2646  ??????????????????????????????????",
+        "like_count": 0,
+        "timestamp": 1789272000
+      },
+      {
+        "author": "@brekekekex",
+        "author_id": "UCak0KTr3CqqDcx9IBIOnF7Q",
+        "text": "Não vou cobrar recibo de ninguém que não quiser votar no Lula no primeiro turno, mas... eu abdico do meu voto pra votar nele essa eleição. Tem pesquisa colocando Flávio na frente e a comunicação do PT tá tirando férias em Itapipoca em vez de estar gritando aos 7 ventos o envolvimento de Flávio e cia. com o caso Master. El Niño tá chegando e não quero passar por ele com o Sr. \"Saneamento Básico\" no comando.",
+        "like_count": 21,
+        "timestamp": 1789246800
+      },
+      {
+        "author": "@LuizSouzaDeMelo",
+        "author_id": "UC1PuEtx9ImnVP9yXPde1xaA",
+        "text": "​ @brekekekex  não tenha a menor dúvida, você votar no Lula no primeiro turno vai atrapalhar Lula no segundo turno, parabéns por ser burro.",
+        "like_count": 0,
+        "timestamp": 1789257600
+      },
+      {
+        "author": "@brekekekex",
+        "author_id": "UCak0KTr3CqqDcx9IBIOnF7Q",
+        "text": "​ @LuizSouzaDeMelo  grato pelo reconhecimento",
+        "like_count": 3,
+        "timestamp": 1789261200
+      },
+      {
+        "author": "@94saaint",
+        "author_id": "UCvqVokAwHGknaG0oRvGVhZA",
+        "text": " @LuizSouzaDeMelo  ??????? mó papin de nóia, tmj",
+        "like_count": 1,
+        "timestamp": 1789264800
+      },
+      {
+        "author": "@warleyantunes9335",
+        "author_id": "UC5qDzei0cYbCiw6x92RGYPw",
+        "text": "Qual seu Twitter??????",
+        "like_count": 1,
+        "timestamp": 1789261200
+      },
+      {
+        "author": "@HenriRN",
+        "author_id": "UCxuA1vWGwVqSsvT957dnFVQ",
+        "text": "Sim, já que candidato de esquerda radical é extremamente despreparado e o voto nulo não ajuda ninguém a não ser Flavio Bolsonaro. Materialismo é algo que a esquerda idealista ja abandonou, única coisa que basta é lacrar e afagar o ego",
+        "like_count": 1,
+        "timestamp": 1789272000
+      },
+      {
+        "author": "@MssBirdie",
+        "author_id": "UC470HVzRI2DKT6lfAST-wAQ",
+        "text": "Obvio!   \r\nO Brasil é a única peça que falta no tabuleiro.\nMas depois de baterem tanto no Lulismo por 4 anos, o trabalho ja foi feito e talvez devam se acostumar a ser colônia.",
+        "like_count": 0,
+        "timestamp": 1789250400
+      },
+      {
+        "author": "@mariadasdoresribeiro782",
+        "author_id": "UCkrGbqGyclAsUPHtYWrJmyg",
+        "text": "NUNCA!!! \nO PT faz as lambança e depois querem o \"voto de cabresto\".\nÉ muito triste que os votos não estejam mais sendo disputados através das boas propostas e da esperança, mas pelo terror psicológico. Lamentável!",
+        "like_count": 10,
+        "timestamp": 1789254000
+      },
+      {
+        "author": "@DalynTiven",
+        "author_id": "UC21FRQBM_6DGYzsx01r2GRQ",
+        "text": "lógico",
+        "like_count": 5,
+        "timestamp": 1789246800
+      },
+      {
+        "author": "@antonioon3157",
+        "author_id": "UCCOfNzPGUElChQdlGR2SzMw",
+        "text": "Sinceramente, depende da situação. É do UP ou PSTU? Tem que apoiar o candidato do partido. Está em um partido aliado ao PT, como Jones e Humberto, tem que apoiar o Lula. Agora, esse apoio é só para presidente.",
+        "like_count": 4,
+        "timestamp": 1789250400
+      },
+      {
+        "author": "@marceloleite1785",
+        "author_id": "UC1LYb6AClFD5LMpM0iOdAmA",
+        "text": "Sim",
+        "like_count": 3,
+        "timestamp": 1789254000
+      },
+      {
+        "author": "@marca8368",
+        "author_id": "UC0hvxxgbkT_x01qcTdbeNBQ",
+        "text": "Com certeza!",
+        "like_count": 3,
+        "timestamp": 1789254000
+      },
+      {
+        "author": "@alejandrocuevas7831",
+        "author_id": "UCR8hH4kMfI3iH5kX4kpODqg",
+        "text": "Sim.",
+        "like_count": 3,
+        "timestamp": 1789254000
+      },
+      {
+        "author": "@andrecarlos7747",
+        "author_id": "UC46jkhXVSzR8fzh-2Zv4shg",
+        "text": "No primeiro turno, vou seguir uns princípios e votar em qualquer outro (me recomendem um nome pra votar, desconheço os outros da esquerda). Mas segundo turno tamo aí",
+        "like_count": 2,
+        "timestamp": 1789254000
+      },
+      {
+        "author": "@fpagliato",
+        "author_id": "UCAMCqb33xYhuk9EqCAxDdYw",
+        "text": " @andrecarlos7747 Samara, da UP, 80",
+        "like_count": 0,
+        "timestamp": 1789264800
+      },
+      {
+        "author": "@HenriRN",
+        "author_id": "UCxuA1vWGwVqSsvT957dnFVQ",
+        "text": "​ @andrecarlos7747  tem um candidato que pode ajudar muito, um tal de Lula. Ele não vai entregar o país pros EUA",
+        "like_count": 0,
+        "timestamp": 1789272000
+      },
+      {
+        "author": "@IanFortesGeo",
+        "author_id": "UCF_7rrgy6TV-lgegkWx-YFg",
+        "text": "É foda. Mas no executivo não vai ter jeito...\nSugiro focar em quadros radicais no legislativo e meter o Lulão logo no primeiro turno... hahaha\nSe preparem para 4 anos alucinados...",
+        "like_count": 2,
+        "timestamp": 1789254000
+      },
+      {
+        "author": "@HenriRN",
+        "author_id": "UCxuA1vWGwVqSsvT957dnFVQ",
+        "text": "​ @IanFortesGeo  pronto, é isso",
+        "like_count": 0,
+        "timestamp": 1789272000
+      },
+      {
+        "author": "@itsjudeau5275",
+        "author_id": "UCgHpwwLnkJ6S_vbd3cVVmiQ",
+        "text": "nem fudendo lol, só voto no segundo turno",
+        "like_count": 2,
+        "timestamp": 1789264800
+      },
+      {
+        "author": "@RED444-KS",
+        "author_id": "UCliriZbApefgHEpN04Xwy-w",
+        "text": "e (LULA) e 13 com fe´orgulho e Pela PAZ🤍😉",
+        "like_count": 0,
+        "timestamp": 1789278360
+      },
+      {
+        "author": "@KzyXmdn",
+        "author_id": "UCHemZ9vQFsZLOnPyWZtw-rQ",
+        "text": "Flávio Bolsonaro Presidente 22!",
+        "like_count": 0,
+        "timestamp": 1789277940
+      }
+    ],
+    "com_timestamp": [
+      {
+        "author": "@CitratoGomes",
+        "author_id": "UCbr67zPTn3vZ82BGvC0bf5A",
+        "text": "12:10 eu até ia votar no lula no segundo turno, mas graças a essa lógica incrível estarei votando no Bolsonaro!!!!!",
+        "like_count": 0,
+        "timestamp": 1789275600
+      },
+      {
+        "author": "@profFERST",
+        "author_id": "UCBPb2-PhVx2wlFKbh-wH3Nw",
+        "text": "O que me pega nesse segundo 12:21 é a audiência gritando em favor da tiburi",
+        "like_count": 0,
+        "timestamp": 1789272000
+      },
+      {
+        "author": "@viniciusmagalhaes2041",
+        "author_id": "UCLnq7QC77JCF_Se2cYwKbaQ",
+        "text": "27:48 esse video é perfeito",
+        "like_count": 2,
+        "timestamp": 1789272000
+      }
+    ],
+    "sem_likes": [
+      {
+        "author": "@croezinha",
+        "author_id": "UCLBscKRHC2N1p6JG1RFvIng",
+        "text": "E aí, os comunistas deveriam desistir de apoiar seus candidatos pra já apoiar o Lula em primeiro turno?",
+        "like_count": 92,
+        "timestamp": 1789246800
+      },
+      {
+        "author": "@Jtzkk",
+        "author_id": "UCEF9actkgXeKLyACNiKVgOA",
+        "text": "Sim.",
+        "like_count": 3,
+        "timestamp": 1789257600
+      },
+      {
+        "author": "@augustosagrado2646",
+        "author_id": "UC1giJFcuD03aSCUYCOI194Q",
+        "text": "nop, só se o cury passar ele nas pesquisas",
+        "like_count": 2,
+        "timestamp": 1789257600
+      },
+      {
+        "author": "@HenriRN",
+        "author_id": "UCxuA1vWGwVqSsvT957dnFVQ",
+        "text": "​ @augustosagrado2646  ??????????????????????????????????",
+        "like_count": 0,
+        "timestamp": 1789272000
+      },
+      {
+        "author": "@brekekekex",
+        "author_id": "UCak0KTr3CqqDcx9IBIOnF7Q",
+        "text": "Não vou cobrar recibo de ninguém que não quiser votar no Lula no primeiro turno, mas... eu abdico do meu voto pra votar nele essa eleição. Tem pesquisa colocando Flávio na frente e a comunicação do PT tá tirando férias em Itapipoca em vez de estar gritando aos 7 ventos o envolvimento de Flávio e cia. com o caso Master. El Niño tá chegando e não quero passar por ele com o Sr. \"Saneamento Básico\" no comando.",
+        "like_count": 21,
+        "timestamp": 1789246800
+      },
+      {
+        "author": "@LuizSouzaDeMelo",
+        "author_id": "UC1PuEtx9ImnVP9yXPde1xaA",
+        "text": "​ @brekekekex  não tenha a menor dúvida, você votar no Lula no primeiro turno vai atrapalhar Lula no segundo turno, parabéns por ser burro.",
+        "like_count": 0,
+        "timestamp": 1789257600
+      },
+      {
+        "author": "@brekekekex",
+        "author_id": "UCak0KTr3CqqDcx9IBIOnF7Q",
+        "text": "​ @LuizSouzaDeMelo  grato pelo reconhecimento",
+        "like_count": 3,
+        "timestamp": 1789261200
+      },
+      {
+        "author": "@94saaint",
+        "author_id": "UCvqVokAwHGknaG0oRvGVhZA",
+        "text": " @LuizSouzaDeMelo  ??????? mó papin de nóia, tmj",
+        "like_count": 1,
+        "timestamp": 1789264800
+      },
+      {
+        "author": "@warleyantunes9335",
+        "author_id": "UC5qDzei0cYbCiw6x92RGYPw",
+        "text": "Qual seu Twitter??????",
+        "like_count": 1,
+        "timestamp": 1789261200
+      },
+      {
+        "author": "@HenriRN",
+        "author_id": "UCxuA1vWGwVqSsvT957dnFVQ",
+        "text": "Sim, já que candidato de esquerda radical é extremamente despreparado e o voto nulo não ajuda ninguém a não ser Flavio Bolsonaro. Materialismo é algo que a esquerda idealista ja abandonou, única coisa que basta é lacrar e afagar o ego",
+        "like_count": 1,
+        "timestamp": 1789272000
+      },
+      {
+        "author": "@MssBirdie",
+        "author_id": "UC470HVzRI2DKT6lfAST-wAQ",
+        "text": "Obvio!   \r\nO Brasil é a única peça que falta no tabuleiro.\nMas depois de baterem tanto no Lulismo por 4 anos, o trabalho ja foi feito e talvez devam se acostumar a ser colônia.",
+        "like_count": 0,
+        "timestamp": 1789250400
+      },
+      {
+        "author": "@mariadasdoresribeiro782",
+        "author_id": "UCkrGbqGyclAsUPHtYWrJmyg",
+        "text": "NUNCA!!! \nO PT faz as lambança e depois querem o \"voto de cabresto\".\nÉ muito triste que os votos não estejam mais sendo disputados através das boas propostas e da esperança, mas pelo terror psicológico. Lamentável!",
+        "like_count": 10,
+        "timestamp": 1789254000
+      }
+    ],
+    "faixa_media": [
+      {
+        "author": "@HenriRN",
+        "author_id": "UCxuA1vWGwVqSsvT957dnFVQ",
+        "text": "​ @andrecarlos7747  tem um candidato que pode ajudar muito, um tal de Lula. Ele não vai entregar o país pros EUA",
+        "like_count": 0,
+        "timestamp": 1789272000
+      },
+      {
+        "author": "@IanFortesGeo",
+        "author_id": "UCF_7rrgy6TV-lgegkWx-YFg",
+        "text": "É foda. Mas no executivo não vai ter jeito...\nSugiro focar em quadros radicais no legislativo e meter o Lulão logo no primeiro turno... hahaha\nSe preparem para 4 anos alucinados...",
+        "like_count": 2,
+        "timestamp": 1789254000
+      },
+      {
+        "author": "@HenriRN",
+        "author_id": "UCxuA1vWGwVqSsvT957dnFVQ",
+        "text": "​ @IanFortesGeo  pronto, é isso",
+        "like_count": 0,
+        "timestamp": 1789272000
+      },
+      {
+        "author": "@itsjudeau5275",
+        "author_id": "UCgHpwwLnkJ6S_vbd3cVVmiQ",
+        "text": "nem fudendo lol, só voto no segundo turno",
+        "like_count": 2,
+        "timestamp": 1789264800
+      },
+      {
+        "author": "@RED444-KS",
+        "author_id": "UCliriZbApefgHEpN04Xwy-w",
+        "text": "e (LULA) e 13 com fe´orgulho e Pela PAZ🤍😉",
+        "like_count": 0,
+        "timestamp": 1789278360
+      },
+      {
+        "author": "@KzyXmdn",
+        "author_id": "UCHemZ9vQFsZLOnPyWZtw-rQ",
+        "text": "Flávio Bolsonaro Presidente 22!",
+        "like_count": 0,
+        "timestamp": 1789277940
+      },
+      {
+        "author": "@Lucas_A_Santos30",
+        "author_id": "UC5KE00i443ygqXCdOULe8xg",
+        "text": "O lula de 2023 é um remake sem brilho do Lula de 2003, se nem nas novelas gostamos de remake imagina na política, bora pensar nisso, Gosto muito da frase de posse dele  \"Vamos fazer o Brasil reencontrar consigo mesmo\", hj ele deveria fazer um reencontro consigo mesmo, já que está tão nostálgico com sua trajetória no passado, seria interessante resgatar um pouco de seu espírito selvagem, que o fisiologismo e a faria lima fizeram questão de amansar.",
+        "like_count": 0,
+        "timestamp": 1789275600
+      },
+      {
+        "author": "@Matheus_E_Reis",
+        "author_id": "UCRCwW50h1EFtvAGhLkg92xg",
+        "text": "Excelente roteiro! Que NÃO Fazer 😂",
+        "like_count": 0,
+        "timestamp": 1789275600
+      },
+      {
+        "author": "@Lucas_A_Santos30",
+        "author_id": "UC5KE00i443ygqXCdOULe8xg",
+        "text": "Haddad e Tarcísio são dois frouxos, tô pensando em me mudar pro Ceará, eita política chata da pega.",
+        "like_count": 0,
+        "timestamp": 1789275600
+      },
+      {
+        "author": "@gnoseu",
+        "author_id": "UC-yEI8z6TMyslsWeJOZgDvQ",
+        "text": "Hahahahaha eu amo a croezinha",
+        "like_count": 0,
+        "timestamp": 1789275600
+      },
+      {
+        "author": "@BrunoLima03",
+        "author_id": "UCWUDDgytsasYygn3XZSAD0w",
+        "text": "Nilson oriques finalmente satisfeito com críticas ao Lula! Vídeo foda, croezinha!!!",
+        "like_count": 0,
+        "timestamp": 1789275600
+      },
+      {
+        "author": "@DanielFerreira-g4x",
+        "author_id": "UCBp6XvtsnCsgLQ9qRkabHHw",
+        "text": "O engraçado nessa história das recomendações do Chavoso é que, pelo menos duas delas, a Sâmia e a Mônica Seixas, são duas lulistas de carteirinha. Elas são tão fiéis ao lulismo que apoiam entusiasticamente até a Simone Tebet em SP.",
+        "like_count": 0,
+        "timestamp": 1789275600
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@IAN_Mirante",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "🙏"
+      },
+      {
+        "autor": "@marceloleite1785",
+        "likes": 0,
+        "h_char": 1.58,
+        "chars": 3,
+        "emoji_puro": false,
+        "texto": "Sim"
+      },
+      {
+        "autor": "@Jtzkk",
+        "likes": 0,
+        "h_char": 2.0,
+        "chars": 4,
+        "emoji_puro": false,
+        "texto": "Sim."
+      },
+      {
+        "autor": "@alejandrocuevas7831",
+        "likes": 0,
+        "h_char": 2.0,
+        "chars": 4,
+        "emoji_puro": false,
+        "texto": "Sim."
+      },
+      {
+        "autor": "@HenriRN",
+        "likes": 0,
+        "h_char": 2.28,
+        "chars": 57,
+        "emoji_puro": false,
+        "texto": "​ @augustosagrado2646  ??????????????????????????????????"
+      },
+      {
+        "autor": "@DalynTiven",
+        "likes": 0,
+        "h_char": 2.58,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "lógico"
+      },
+      {
+        "autor": "@alexandreandrade2858",
+        "likes": 0,
+        "h_char": 2.58,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "Triste"
+      },
+      {
+        "autor": "@gnoseu",
+        "likes": 0,
+        "h_char": 3.06,
+        "chars": 29,
+        "emoji_puro": false,
+        "texto": "Hahahahaha eu amo a croezinha"
+      },
+      {
+        "autor": "@warleyantunes9335",
+        "likes": 0,
+        "h_char": 3.25,
+        "chars": 22,
+        "emoji_puro": false,
+        "texto": "Qual seu Twitter??????"
+      },
+      {
+        "autor": "@marca8368",
+        "likes": 0,
+        "h_char": 3.28,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "Com certeza!"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@profFERST",
+        "likes": 0,
+        "h_char": 4.55,
+        "chars": 160,
+        "emoji_puro": false,
+        "texto": "Eu sou um dos votos dos 53.519 que Leo recebeu. Outro dia cumprimentei ele na rua na saída de alguma palestra da UFMT. Ele só abaixou a cabeça envergonhado-fofo"
+      },
+      {
+        "autor": "@mariadasdoresribeiro782",
+        "likes": 0,
+        "h_char": 4.5,
+        "chars": 214,
+        "emoji_puro": false,
+        "texto": "NUNCA!!! \nO PT faz as lambança e depois querem o \"voto de cabresto\".\nÉ muito triste que os votos não estejam mais sendo disputados através das boas propostas e da esperança, mas pelo terror psicológico. Lamentável!"
+      },
+      {
+        "autor": "@HenriRN",
+        "likes": 0,
+        "h_char": 4.45,
+        "chars": 112,
+        "emoji_puro": false,
+        "texto": "​ @andrecarlos7747  tem um candidato que pode ajudar muito, um tal de Lula. Ele não vai entregar o país pros EUA"
+      },
+      {
+        "autor": "@brekekekex",
+        "likes": 0,
+        "h_char": 4.45,
+        "chars": 409,
+        "emoji_puro": false,
+        "texto": "Não vou cobrar recibo de ninguém que não quiser votar no Lula no primeiro turno, mas... eu abdico do meu voto pra votar nele essa eleição. Tem pesquisa colocando Flávio na frente e a comunicação do PT tá tirando férias em Itapipoca em vez de estar gritando aos 7 ventos o envolvimento de Flávio e cia. com o caso Master. El Niño tá chegando e não quero passar por ele com o Sr. \"Saneamento Básico\" no comando."
+      },
+      {
+        "autor": "@antonioon3157",
+        "likes": 0,
+        "h_char": 4.42,
+        "chars": 209,
+        "emoji_puro": false,
+        "texto": "Sinceramente, depende da situação. É do UP ou PSTU? Tem que apoiar o candidato do partido. Está em um partido aliado ao PT, como Jones e Humberto, tem que apoiar o Lula. Agora, esse apoio é só para presidente."
+      },
+      {
+        "autor": "@DanielFerreira-g4x",
+        "likes": 0,
+        "h_char": 4.4,
+        "chars": 231,
+        "emoji_puro": false,
+        "texto": "O engraçado nessa história das recomendações do Chavoso é que, pelo menos duas delas, a Sâmia e a Mônica Seixas, são duas lulistas de carteirinha. Elas são tão fiéis ao lulismo que apoiam entusiasticamente até a Simone Tebet em SP."
+      },
+      {
+        "autor": "@ugauga-s9d",
+        "likes": 0,
+        "h_char": 4.38,
+        "chars": 401,
+        "emoji_puro": false,
+        "texto": "Não sou de esquerda ou direita, me considero apolítico.\n Uma reflexão que trago é: no fim das contas, não tenho mais esperança nesse país. Como jovem, não me vejo tendo boa vida vivendo no Brasil. Nenhum dos candidatos tem um projeto de país digno. Estou completamente desesperançoso nesse país, infelizmente, só vejo uma ladeira funda no caminho e nem sei se dá pra dar a volta no buraco no fim dela!"
+      },
+      {
+        "autor": "@Lucas_A_Santos30",
+        "likes": 0,
+        "h_char": 4.38,
+        "chars": 451,
+        "emoji_puro": false,
+        "texto": "O lula de 2023 é um remake sem brilho do Lula de 2003, se nem nas novelas gostamos de remake imagina na política, bora pensar nisso, Gosto muito da frase de posse dele  \"Vamos fazer o Brasil reencontrar consigo mesmo\", hj ele deveria fazer um reencontro consigo mesmo, já que está tão nostálgico com sua trajetória no passado, seria interessante resgatar um pouco de seu espírito selvagem, que o fisiologismo e a faria lima fizeram questão de amansar."
+      },
+      {
+        "autor": "@MssBirdie",
+        "likes": 0,
+        "h_char": 4.38,
+        "chars": 176,
+        "emoji_puro": false,
+        "texto": "Obvio!   \r\nO Brasil é a única peça que falta no tabuleiro.\nMas depois de baterem tanto no Lulismo por 4 anos, o trabalho ja foi feito e talvez devam se acostumar a ser colônia."
+      },
+      {
+        "autor": "@HenriRN",
+        "likes": 0,
+        "h_char": 4.32,
+        "chars": 180,
+        "emoji_puro": false,
+        "texto": "Pra mim sinalizar virtude é votar nulo no primeiro turno... Qual o benefício material nisso? Andar de mão dada com bolsonarinho entreguista porque o Lula não é esquerda suficiente?"
+      }
+    ]
+  }
+}

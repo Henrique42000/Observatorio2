@@ -1,0 +1,2222 @@
+{
+  "video_id": "BIrASod49XY",
+  "gerado_em": "2026-11-09 03:33:55 BRT",
+  "total_comentarios": 1690,
+  "autores_unicos": 1345,
+  "duracao_video_seg": 958,
+  "curtidas": {
+    "total_likes": 17580,
+    "media": 10.4,
+    "mediana": 0.0,
+    "maximo": 2800,
+    "gini": 0.9602,
+    "pct_zero_likes": 62.0,
+    "concentracao_top5_pct": 43.5,
+    "concentracao_top10_pct": 60.9,
+    "concentracao_top10pct_pct": 94.5
+  },
+  "threads": {
+    "comentarios_raiz": 1197,
+    "respostas": 493,
+    "taxa_resposta_pct": 29.2,
+    "raizes_com_resposta": 206,
+    "max_respostas_em_uma_raiz": 41,
+    "top_raizes": [
+      {
+        "raiz_id": "UgynyKEL7wRbGNkw8xx4AaABAg",
+        "autor_raiz": "@Amyavk",
+        "respostas": 41,
+        "texto_raiz": "O cara ficou interessado KKKKKK"
+      },
+      {
+        "raiz_id": "UgxKVp--pa3cvFr7DFd4AaABAg",
+        "autor_raiz": "@albericomacedo5868",
+        "respostas": 17,
+        "texto_raiz": "O cara ia mesmo pra festa do pijama kkkkkkkkkkkk 😂😂😂"
+      },
+      {
+        "raiz_id": "UgwC9uzYREz_F_MCha14AaABAg.Ab1wM8nwEB6Ab2LrjXx6wz",
+        "autor_raiz": "@Dantaszica",
+        "respostas": 15,
+        "texto_raiz": "Que alimentos mais caros? \nNo governo Bolsonaro, a inflação da cesta básica foi de 57%, o dobro do geral no período. Com o Lula, a inflação da cesta básica é de"
+      },
+      {
+        "raiz_id": "UgwX1li1_eGkJsOn_Eh4AaABAg.Ab1rW9UjTpBAb20FcezxJ-",
+        "autor_raiz": "@subeto9248",
+        "respostas": 14,
+        "texto_raiz": " @alessandrosantossilva7450  MAS QUEM PARTIU PARA A IGNORÂNCIA NÃO ERA UM BOLSONARISTA?"
+      },
+      {
+        "raiz_id": "UgzH-e7qJGwJLj7yaJR4AaABAg",
+        "autor_raiz": "@dimaff2169",
+        "respostas": 13,
+        "texto_raiz": "A mulher começou gravar, certeza que já estava pensando em lacrar com o vídeo, dizendo que o Flavio estava comprando pesquisa kkkk"
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@Whiisz",
+        "respostas": 10
+      },
+      {
+        "autor": "@Gilgamesh_Kof",
+        "respostas": 8
+      },
+      {
+        "autor": "@SalAgosto77",
+        "respostas": 8
+      },
+      {
+        "autor": "@french_cm",
+        "respostas": 7
+      },
+      {
+        "autor": "@Dantaszica",
+        "respostas": 7
+      },
+      {
+        "autor": "@BrunoRodrigues-en2pb",
+        "respostas": 7
+      },
+      {
+        "autor": "@nevadacorretor",
+        "respostas": 6
+      },
+      {
+        "autor": "@joaopauloferreirarodrigues5576",
+        "respostas": 6
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@eduardofarias2603",
+        "comentarios": 6
+      },
+      {
+        "autor": "@JeováUniscientUnipresenT",
+        "comentarios": 4
+      },
+      {
+        "autor": "@rodnei-p6f",
+        "comentarios": 3
+      },
+      {
+        "autor": "@Alan-l4n5s",
+        "comentarios": 3
+      },
+      {
+        "autor": "@dani_jones",
+        "comentarios": 3
+      },
+      {
+        "autor": "@wsleepyfen",
+        "comentarios": 3
+      },
+      {
+        "autor": "@cinnosk",
+        "comentarios": 3
+      },
+      {
+        "autor": "@brunob2023",
+        "comentarios": 3
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 892,
+      "escarnio": 563,
+      "tecnico": 177,
+      "elogio": 31,
+      "indignacao": 27
+    },
+    "percentual": {
+      "neutro": 52.8,
+      "escarnio": 33.3,
+      "tecnico": 10.5,
+      "elogio": 1.8,
+      "indignacao": 1.6
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Lula",
+      "mencoes": 174,
+      "likes_acumulados": 318
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 91,
+      "likes_acumulados": 186
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 41,
+      "likes_acumulados": 302
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 21,
+      "likes_acumulados": 21
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 18,
+      "likes_acumulados": 33
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 4,
+      "likes_acumulados": 4
+    },
+    {
+      "ator": "STF",
+      "mencoes": 3,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "Urna eletrônica",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Donald Trump",
+      "mencoes": 2,
+      "likes_acumulados": 3
+    },
+    {
+      "ator": "MBL",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "André Mendonça",
+      "mencoes": 1,
+      "likes_acumulados": 3
+    },
+    {
+      "ator": "Kássio Nunes Marques",
+      "mencoes": 1,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "Carlos Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Dark Horse",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 146,
+    "comentarios_distintos": 136,
+    "faixas_decimais": [
+      15,
+      16,
+      5,
+      7,
+      9,
+      15,
+      6,
+      22,
+      28,
+      23
+    ],
+    "citacoes": [
+      {
+        "minuto": "00:04",
+        "segundos": 4,
+        "autor": "@isaackmoura2549",
+        "likes": 0,
+        "texto": "34 0:04"
+      },
+      {
+        "minuto": "00:04",
+        "segundos": 4,
+        "autor": "@Nottlkz",
+        "likes": 1,
+        "texto": "0:04 Acho que essa é a pegadinha mais perigosa desse canal"
+      },
+      {
+        "minuto": "00:46",
+        "segundos": 46,
+        "autor": "@wesleybxrges5802",
+        "likes": 0,
+        "texto": "0:46 quando a carne cai no prato do canibal KKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "00:48",
+        "segundos": 48,
+        "autor": "@leonardoleo6367",
+        "likes": 0,
+        "texto": "0:48 a carne caindo no prato do tiranossauro"
+      },
+      {
+        "minuto": "00:53",
+        "segundos": 53,
+        "autor": "@AxelRoseSilva",
+        "likes": 0,
+        "texto": "0:53 hmm interessantchi!!!"
+      },
+      {
+        "minuto": "00:54",
+        "segundos": 54,
+        "autor": "@gustavohenriqueaz",
+        "likes": 1,
+        "texto": "00:54 \"Interessantchyy\""
+      },
+      {
+        "minuto": "00:58",
+        "segundos": 58,
+        "autor": "@CanalTechtutory",
+        "likes": 0,
+        "texto": "0:58 a melhor parte do vídeo kkkkkkkkk"
+      },
+      {
+        "minuto": "01:03",
+        "segundos": 63,
+        "autor": "@aEscrituraCantada",
+        "likes": 0,
+        "texto": "01:03 lá ele"
+      },
+      {
+        "minuto": "01:08",
+        "segundos": 68,
+        "autor": "@jssilva4443",
+        "likes": 65,
+        "texto": "1:08 a carne caiu no prato do canibal 😂😂😂😂"
+      },
+      {
+        "minuto": "01:09",
+        "segundos": 69,
+        "autor": "@leofelipesn",
+        "likes": 0,
+        "texto": "1:09 bichao ficou atiçado. isso não se faz não.\n\nse eu fosse ele processava depois dessa desconsideração"
+      },
+      {
+        "minuto": "01:10",
+        "segundos": 70,
+        "autor": "@ocuriosobrasil",
+        "likes": 0,
+        "texto": "01:10 a cara do interesse 😂😂😂😂"
+      },
+      {
+        "minuto": "01:20",
+        "segundos": 80,
+        "autor": "@Oliverzadaaa",
+        "likes": 11,
+        "texto": "1:20 o cara incorporou o Luís Crazy Near kkk"
+      },
+      {
+        "minuto": "01:26",
+        "segundos": 86,
+        "autor": "@mblpodcuts",
+        "likes": 0,
+        "texto": "As ideia velho...  1:26 \"Onde que é, me passa o endereço\"\nKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "01:26",
+        "segundos": 86,
+        "autor": "@VitorSouza-f1z",
+        "likes": 0,
+        "texto": "1:26 foi logo chamar um canibal kkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "01:26",
+        "segundos": 86,
+        "autor": "@GuilhermeAv21",
+        "likes": 30,
+        "texto": "1:26 se percebe que ele ficou interessado depois que o Alírio falou que mais tarde \"ninguém era de ninguém\" kkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "01:36",
+        "segundos": 96,
+        "autor": "@LeodapiDapi-rb2bx",
+        "likes": 0,
+        "texto": "1:36. Cigarrinhuuuuuuuu"
+      },
+      {
+        "minuto": "01:40",
+        "segundos": 100,
+        "autor": "@iagosantos8424",
+        "likes": 0,
+        "texto": "1:40 cara pegou o número do alyrio, se fosse verdade Alyrio teria todo assado."
+      },
+      {
+        "minuto": "01:40",
+        "segundos": 100,
+        "autor": "@SenhorEstranho404",
+        "likes": 18,
+        "texto": "1:40 se fosse eu na pegadinha nem voltava mais pra evitar constrangimento meu e do cara kkkk"
+      },
+      {
+        "minuto": "01:49",
+        "segundos": 109,
+        "autor": "@leonardodasilva1728",
+        "likes": 0,
+        "texto": "1:49 Polo repintado com todos os tipos de prata! 😂"
+      },
+      {
+        "minuto": "01:53",
+        "segundos": 113,
+        "autor": "@niamello",
+        "likes": 2,
+        "texto": "1:53 “aí quando bate ninguém é de ninguém” \n“Ai que é o meu medo”"
+      },
+      {
+        "minuto": "01:54",
+        "segundos": 114,
+        "autor": "@PeaceAlgorithm0",
+        "likes": 0,
+        "texto": "1:54 \"Esse que é meu medo\" KKKKKKKKKKKKKKKKKKK que cara gente boa, velho."
+      },
+      {
+        "minuto": "01:59",
+        "segundos": 119,
+        "autor": "@ericmatheus3662",
+        "likes": 0,
+        "texto": "01:59\n-Vai perde viu\n-Não tem problema \n-A galera me chama de bumbum guloso\n-Meu Jesus, que medo \n😂😂😂😂😂"
+      },
+      {
+        "minuto": "02:00",
+        "segundos": 120,
+        "autor": "@JoaoPedro-cs3cn",
+        "likes": 0,
+        "texto": "\"meu Jesus que medo 😮\" da pra virar meme kkkkkkkkk 2:00"
+      },
+      {
+        "minuto": "02:00",
+        "segundos": 120,
+        "autor": "@wsleepyfen",
+        "likes": 1,
+        "texto": "2:00 kkkksksks"
+      },
+      {
+        "minuto": "02:02",
+        "segundos": 122,
+        "autor": "@sr_cobra",
+        "likes": 0,
+        "texto": "2:02  Me Jesus! Que medo!"
+      },
+      {
+        "minuto": "02:02",
+        "segundos": 122,
+        "autor": "@wesley9868",
+        "likes": 0,
+        "texto": "2:02 kkkkkkkkkkkkkkkkkkk\nAlirio - \"A galera me chama de bumbum guloso\".\nCara de camiseta vermelha - \"Meu Jesus que medo\" 🤣"
+      },
+      {
+        "minuto": "02:12",
+        "segundos": 132,
+        "autor": "@Abbade_on_top",
+        "likes": 0,
+        "texto": "2:12 essa pose não enganou ninguém em."
+      },
+      {
+        "minuto": "02:31",
+        "segundos": 151,
+        "autor": "@metal4everBR",
+        "likes": 35,
+        "texto": "02:31 \"o riso que esconde a frustração por não ser de verdade\" 😂😂😂"
+      },
+      {
+        "minuto": "02:43",
+        "segundos": 163,
+        "autor": "@K0mAR",
+        "likes": 1,
+        "texto": "2:43 achou estranho mas tava contando as horas pra ir 😂"
+      },
+      {
+        "minuto": "03:05",
+        "segundos": 185,
+        "autor": "@JoãoBrusque88",
+        "likes": 17,
+        "texto": "3:05 nesse momento o rapaz o confundiu achou que fosse o famoso Italo engole tora um ator de filmes adultos gays"
+      },
+      {
+        "minuto": "03:10",
+        "segundos": 190,
+        "autor": "@hericles",
+        "likes": 0,
+        "texto": "3:10 o cara ia perguntar se tu era o Hytalo Santos kkkkkkkkk"
+      },
+      {
+        "minuto": "03:53",
+        "segundos": 233,
+        "autor": "@willliamFé",
+        "likes": 0,
+        "texto": "3:53 oxe a foto ta borrada no celular mas na vida real não se ele não deixou divulgar a imagem dela não deveria borar Em ambos os lugares😅"
+      },
+      {
+        "minuto": "03:58",
+        "segundos": 238,
+        "autor": "@BrunoVanZuky",
+        "likes": 0,
+        "texto": "3:58 borrando no celular mas mostrando no vídeo kkk"
+      },
+      {
+        "minuto": "03:58",
+        "segundos": 238,
+        "autor": "@renanmastelinidesouza2154",
+        "likes": 8,
+        "texto": "3:58 , ABSURDO A FOTO CENSURADA E O VÍDEO MOSTRANDO O ROSTO KKK, CHOREI DE RIR KKKKKKKKKKKK"
+      },
+      {
+        "minuto": "04:21",
+        "segundos": 261,
+        "autor": "@MrLostmouse",
+        "likes": 0,
+        "texto": "4:21 essa nem se reconhece mais."
+      },
+      {
+        "minuto": "04:22",
+        "segundos": 262,
+        "autor": "@xDnkai",
+        "likes": 1,
+        "texto": "4:22 nessa pegadinha vc podia pedir uma IA para mudar só a roupa e talvez a cor do olho...fzr uma mudança mínima, daí a pessoa ia ficar confusa 😂 ae vc fala que é sua prima ou primo foragido kkkk"
+      },
+      {
+        "minuto": "04:49",
+        "segundos": 289,
+        "autor": "@GabrielAntunes-xr6fj",
+        "likes": 1,
+        "texto": "O italo tira a foto do cara logo de boca aberta KAKAKAKAKKA 4:49"
+      },
+      {
+        "minuto": "04:57",
+        "segundos": 297,
+        "autor": "@Gallax_",
+        "likes": 1,
+        "texto": "4:57  \"gays da augusta\" entrou na mente do cara kkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "05:15",
+        "segundos": 315,
+        "autor": "@furby630",
+        "likes": 0,
+        "texto": "Caralho Mito, assisto todos seus vídeos e nesse fui surpreendida nos 05:15 🤣🤣🤣🤣🤣 do nada meu amigo na pegadinha cara mijei de rir!!!"
+      },
+      {
+        "minuto": "05:22",
+        "segundos": 322,
+        "autor": "@luisegabrielledemelo",
+        "likes": 1,
+        "texto": "5:22 e agora?"
+      },
+      {
+        "minuto": "05:39",
+        "segundos": 339,
+        "autor": "@LeeroyJeenk",
+        "likes": 13,
+        "texto": "5:39 se o cara tivesse sem camisa a gente ia saber que ele torce pro são Paulo do mesmo jeito."
+      },
+      {
+        "minuto": "05:43",
+        "segundos": 343,
+        "autor": "@madaramegoat",
+        "likes": 0,
+        "texto": "5:43 pela camisa da pra saber muita coisa 😂😂"
+      },
+      {
+        "minuto": "06:16",
+        "segundos": 376,
+        "autor": "@dominicoutinho",
+        "likes": 17,
+        "texto": "6:16 tem que começar a tirar foto do pessoal e colocar pra IA gerar uma foto de um ângulo diferente kkkkkkk ruim que às vezes ela distorce, tem que ser uma foto bem tirada do rosto"
+      },
+      {
+        "minuto": "06:25",
+        "segundos": 385,
+        "autor": "@MarcosAurelio.27",
+        "likes": 0,
+        "texto": "6:25 Ela é gata"
+      },
+      {
+        "minuto": "06:34",
+        "segundos": 394,
+        "autor": "@betoramos7782",
+        "likes": 0,
+        "texto": "6:34 carai olha a beleza dessa moça de cabelo cacheado vei"
+      },
+      {
+        "minuto": "06:37",
+        "segundos": 397,
+        "autor": "@jeankarlo1875",
+        "likes": 0,
+        "texto": "6:37 ela lembrou de alguma coisa  oh a carinha dela kkkkk"
+      },
+      {
+        "minuto": "06:40",
+        "segundos": 400,
+        "autor": "@eliandrojr4745",
+        "likes": 0,
+        "texto": "Que gata😮😮😮😮❤ 6:40"
+      },
+      {
+        "minuto": "07:12",
+        "segundos": 432,
+        "autor": "@nocomments7003",
+        "likes": 0,
+        "texto": "7:12  Nossa o Italo fico monusculo perto dessas mulheres kkkk"
+      },
+      {
+        "minuto": "07:31",
+        "segundos": 451,
+        "autor": "@96Lucas",
+        "likes": 0,
+        "texto": "7:31 Poha véi faz uns cartãozinho com os nomes e entrega a pessoa kkkkkkkkkkkkkkkk depois eles esquecem, não acham depois"
+      },
+      {
+        "minuto": "07:33",
+        "segundos": 453,
+        "autor": "@ghn-Vinicius",
+        "likes": 1,
+        "texto": "7:33 quando é mulher bonita ele passa o nome do canal e das redes sociais letra por letra KKKKKK abre o olho, Alíce"
+      },
+      {
+        "minuto": "07:43",
+        "segundos": 463,
+        "autor": "@raphaelvieira4026",
+        "likes": 0,
+        "texto": "07:43 à 11:30 representando psicólogos credenciados Detran e seus exames psicotécnicos 😂😂😂"
+      },
+      {
+        "minuto": "07:45",
+        "segundos": 465,
+        "autor": "@neveraskan",
+        "likes": 0,
+        "texto": "7:45 quem veio pelo título, a parte da pesquisa começa aqui. De nada!"
+      },
+      {
+        "minuto": "08:30",
+        "segundos": 510,
+        "autor": "@Lusk_zin",
+        "likes": 0,
+        "texto": "8:30 kkkkkkkkkkkkkkkkkkkkkk o  cérebro do cara deu um bug"
+      },
+      {
+        "minuto": "08:33",
+        "segundos": 513,
+        "autor": "@SharkrecifePernambuco-le7ob",
+        "likes": 28,
+        "texto": "08:33 tubo de pasta de dente pra ser uma arvore diferente kkkkkk"
+      },
+      {
+        "minuto": "08:41",
+        "segundos": 521,
+        "autor": "@wckoficial",
+        "likes": 2,
+        "texto": "8:41 KKKKKKKKKKKKK, olha a risada do senhor véi kkkkk"
+      },
+      {
+        "minuto": "08:42",
+        "segundos": 522,
+        "autor": "@Juniorcilmar",
+        "likes": 1,
+        "texto": "8:42 😆"
+      },
+      {
+        "minuto": "08:42",
+        "segundos": 522,
+        "autor": "@W3LL777",
+        "likes": 0,
+        "texto": "8:42 lá ele kkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "08:43",
+        "segundos": 523,
+        "autor": "@MrRicardoddq",
+        "likes": 0,
+        "texto": "8:43 Bolas eu já tenho hehehehehe"
+      },
+      {
+        "minuto": "08:45",
+        "segundos": 525,
+        "autor": "@Júlio_Ka",
+        "likes": 1,
+        "texto": "8:45 mano é o victor sarro idoso !!!!😂😂😂😂😂😂"
+      },
+      {
+        "minuto": "08:47",
+        "segundos": 527,
+        "autor": "@JRS2-026",
+        "likes": 1,
+        "texto": "8:47 O cara é o Jackie Welles de Cyberpunk 2077."
+      },
+      {
+        "minuto": "08:48",
+        "segundos": 528,
+        "autor": "@sonhealto3400",
+        "likes": 0,
+        "texto": "8:48 \n😂😂😂"
+      },
+      {
+        "minuto": "08:50",
+        "segundos": 530,
+        "autor": "@CyberZeroIA",
+        "likes": 0,
+        "texto": "8:50 michael do gta v"
+      },
+      {
+        "minuto": "09:08",
+        "segundos": 548,
+        "autor": "@Whiisz",
+        "likes": 11,
+        "texto": "9:08 Domingo? 😂"
+      },
+      {
+        "minuto": "09:25",
+        "segundos": 565,
+        "autor": "@CaioOliveira1989",
+        "likes": 0,
+        "texto": "9:25 😂😂😂 mês domingo 😂"
+      },
+      {
+        "minuto": "09:27",
+        "segundos": 567,
+        "autor": "@lucashernandes08",
+        "likes": 0,
+        "texto": "9:27 provavelmente eles nunca jogaram no bicho. Por isso não fez sentido a pergunta."
+      },
+      {
+        "minuto": "09:30",
+        "segundos": 570,
+        "autor": "@djbokasuja",
+        "likes": 0,
+        "texto": "9:30 quantos anos você tem? vermelho"
+      },
+      {
+        "minuto": "09:32",
+        "segundos": 572,
+        "autor": "@diegol1385",
+        "likes": 0,
+        "texto": "9:32 sobrevivente 😂"
+      },
+      {
+        "minuto": "09:36",
+        "segundos": 576,
+        "autor": "@diegol1385",
+        "likes": 1,
+        "texto": "9:36 Djavan"
+      },
+      {
+        "minuto": "09:50",
+        "segundos": 590,
+        "autor": "@ClausAntoni",
+        "likes": 0,
+        "texto": "9:50 kkkkkkKKKKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "10:13",
+        "segundos": 613,
+        "autor": "@lucassilvas7081",
+        "likes": 2,
+        "texto": "Descola o @ da menina de oculos por favor 10:13 me apaixonei"
+      },
+      {
+        "minuto": "10:35",
+        "segundos": 635,
+        "autor": "@Vitor.222",
+        "likes": 0,
+        "texto": "10:35 Rubinho Barrichello do nordeste"
+      },
+      {
+        "minuto": "10:36",
+        "segundos": 636,
+        "autor": "@tamoaipreparado",
+        "likes": 0,
+        "texto": "10:36 à pessoa do lado Dela reconheceu Ele..?"
+      },
+      {
+        "minuto": "11:08",
+        "segundos": 668,
+        "autor": "@FatosqueFascinam1",
+        "likes": 14,
+        "texto": "11:08 que fim triste pro Rubens Barrichelo"
+      },
+      {
+        "minuto": "11:13",
+        "segundos": 673,
+        "autor": "@any3512",
+        "likes": 0,
+        "texto": "11:13 kkkkk que diálogo..."
+      },
+      {
+        "minuto": "11:17",
+        "segundos": 677,
+        "autor": "@AMAURIJÚNIOR",
+        "likes": 0,
+        "texto": "😅 11:17  kkkkkk"
+      },
+      {
+        "minuto": "11:30",
+        "segundos": 690,
+        "autor": "@raphaelvieira4026",
+        "likes": 0,
+        "texto": "07:43 à 11:30 representando psicólogos credenciados Detran e seus exames psicotécnicos 😂😂😂"
+      },
+      {
+        "minuto": "11:34",
+        "segundos": 694,
+        "autor": "@juanmax9891",
+        "likes": 0,
+        "texto": "11:34 Aí tem coragem mexer com esse povo doente fanático por político 😂😂😂😂🤦🏼‍♂️🤦🏼‍♂️🤦🏼‍♂️🤦🏼‍♂️🤦🏼‍♂️"
+      },
+      {
+        "minuto": "11:37",
+        "segundos": 697,
+        "autor": "@nandhotellesPDP",
+        "likes": 0,
+        "texto": "11:37"
+      },
+      {
+        "minuto": "11:38",
+        "segundos": 698,
+        "autor": "@TvBox-l7e",
+        "likes": 0,
+        "texto": "11:38 pesquisa"
+      },
+      {
+        "minuto": "11:38",
+        "segundos": 698,
+        "autor": "@thiagoteles451",
+        "likes": 1,
+        "texto": "11:38. o gado vei ficou brabo kkk"
+      },
+      {
+        "minuto": "12:09",
+        "segundos": 729,
+        "autor": "@IsaacQueiroz-d5s",
+        "likes": 1,
+        "texto": "12:09 Michael Jackson 😂"
+      },
+      {
+        "minuto": "12:11",
+        "segundos": 731,
+        "autor": "@wsleepyfen",
+        "likes": 1,
+        "texto": "12:11 eu jkkkkkk"
+      },
+      {
+        "minuto": "12:15",
+        "segundos": 735,
+        "autor": "@mecanica_simas_turbo1",
+        "likes": 1,
+        "texto": "12:15 imagina o quanto essa tia n deve ser uma querida..."
+      },
+      {
+        "minuto": "12:30",
+        "segundos": 750,
+        "autor": "@alassonsouza1798",
+        "likes": 0,
+        "texto": "12:30 Já vou processar você\" kkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "12:30",
+        "segundos": 750,
+        "autor": "@saggiorj",
+        "likes": 0,
+        "texto": "12:30 ih, leigo! Aguarde o processo!"
+      },
+      {
+        "minuto": "12:30",
+        "segundos": 750,
+        "autor": "@Undefold",
+        "likes": 4,
+        "texto": "12:30 a Skin de malucos"
+      },
+      {
+        "minuto": "12:30",
+        "segundos": 750,
+        "autor": "@joaoaugustoaquino7798",
+        "likes": 1,
+        "texto": "12:30 aguarde o processo"
+      },
+      {
+        "minuto": "12:31",
+        "segundos": 751,
+        "autor": "@wsleepyfen",
+        "likes": 1,
+        "texto": "12:31 eu de novo vey"
+      },
+      {
+        "minuto": "12:35",
+        "segundos": 755,
+        "autor": "@MILO_JOTA_cantante",
+        "likes": 0,
+        "texto": "12:35 pensei que o tiozinho ia começar falar mal de bandas @registadeu"
+      },
+      {
+        "minuto": "12:38",
+        "segundos": 758,
+        "autor": "@xStrokerZ",
+        "likes": 6,
+        "texto": "12:38 é o Regis Tadeu? 😂😂😂"
+      },
+      {
+        "minuto": "12:39",
+        "segundos": 759,
+        "autor": "@lucasriggs8102",
+        "likes": 0,
+        "texto": "12:39 do nada o Régis Tadeu kkkk"
+      },
+      {
+        "minuto": "12:42",
+        "segundos": 762,
+        "autor": "@lukaa_oo7",
+        "likes": 0,
+        "texto": "12:42 regis tadeu kkkkkk"
+      },
+      {
+        "minuto": "12:43",
+        "segundos": 763,
+        "autor": "@Undefold",
+        "likes": 2,
+        "texto": "12:43 KKKKKKKKK LULA KKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "12:43",
+        "segundos": 763,
+        "autor": "@teoriafractal",
+        "likes": 2,
+        "texto": "12:43 Perigoso dessa pegadinha são os bolsonaristas acreditarem que é real 😂😂😂"
+      },
+      {
+        "minuto": "12:45",
+        "segundos": 765,
+        "autor": "@JonathaRodrigues-fd8em",
+        "likes": 2,
+        "texto": "12:45 até Régis Tadeu kkkk"
+      },
+      {
+        "minuto": "12:50",
+        "segundos": 770,
+        "autor": "@saulobende",
+        "likes": 0,
+        "texto": "12:50 Tadeu Regis ficou pistola 😂"
+      },
+      {
+        "minuto": "12:51",
+        "segundos": 771,
+        "autor": "@filipegr9406",
+        "likes": 1,
+        "texto": "12:51 num fode"
+      },
+      {
+        "minuto": "12:52",
+        "segundos": 772,
+        "autor": "@valdeirsouza-baudekaraoke1956",
+        "likes": 0,
+        "texto": "12:52 Régis tadeu ficou pistola kkkk"
+      },
+      {
+        "minuto": "12:58",
+        "segundos": 778,
+        "autor": "@thagrinda18221",
+        "likes": 1,
+        "texto": "12:58 \"então não precisa fazer a pesquisa, vc coloca qualquer coisa\" 😂😂😂😂"
+      },
+      {
+        "minuto": "13:00",
+        "segundos": 780,
+        "autor": "@Rafah1574-d6v",
+        "likes": 14,
+        "texto": "13:00 O cara é igual o Regis Tadeu KKKKKKKKKK"
+      },
+      {
+        "minuto": "13:14",
+        "segundos": 794,
+        "autor": "@ancapistaovemai616",
+        "likes": 2,
+        "texto": "13:14 👌"
+      },
+      {
+        "minuto": "13:15",
+        "segundos": 795,
+        "autor": "@chadyataya",
+        "likes": 2,
+        "texto": "13:15 Gilmar Mendes ali"
+      },
+      {
+        "minuto": "13:20",
+        "segundos": 800,
+        "autor": "@Calvin-c9h9u",
+        "likes": 2,
+        "texto": "13:20 Aqui representou!"
+      },
+      {
+        "minuto": "13:23",
+        "segundos": 803,
+        "autor": "@PedroLiveraro",
+        "likes": 103,
+        "texto": "13:23 a mulher sacando o celular e já imaginando o quanto ia ser feliz lacrando com isso na internet depois hahahaha"
+      },
+      {
+        "minuto": "13:29",
+        "segundos": 809,
+        "autor": "@viraistudo",
+        "likes": 14,
+        "texto": "13:29 a mulher filmando ele kk"
+      },
+      {
+        "minuto": "13:30",
+        "segundos": 810,
+        "autor": "@xpxp99g",
+        "likes": 0,
+        "texto": "13:30 a mulher disfarça muito bem pra gravar escondido 😂"
+      },
+      {
+        "minuto": "13:30",
+        "segundos": 810,
+        "autor": "@adenildodias6975",
+        "likes": 0,
+        "texto": "13:30 essa mulher é o tipo de pessoa que deve infernizar um trabalhador. Qualquer coisa pega o celular pra gravar."
+      },
+      {
+        "minuto": "13:39",
+        "segundos": 819,
+        "autor": "@GeisonGauchoRs",
+        "likes": 0,
+        "texto": "13:39 \nA mulher pegou o Celular para filmer e processar. \nMDS°\nTa muito polarizado. \nOpess"
+      },
+      {
+        "minuto": "13:40",
+        "segundos": 820,
+        "autor": "@Maxxmossoro",
+        "likes": 1,
+        "texto": "13:40 a mulher filmando bem discreta 😂😂😂😂😂"
+      },
+      {
+        "minuto": "13:40",
+        "segundos": 820,
+        "autor": "@caduoliveira8751",
+        "likes": 20,
+        "texto": "13:40 ninguem viu que ela tava filmando kkkkkkk"
+      },
+      {
+        "minuto": "13:43",
+        "segundos": 823,
+        "autor": "@VitorSousaEF",
+        "likes": 0,
+        "texto": "13:43 ela bem discreta, ninguém esta percebendo que ela está gravando kkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "13:48",
+        "segundos": 828,
+        "autor": "@kassiokassio7236",
+        "likes": 0,
+        "texto": "13:48 😂😂😂😂😂 AIN KKKKK"
+      },
+      {
+        "minuto": "13:49",
+        "segundos": 829,
+        "autor": "@Luan_Reigns",
+        "likes": 0,
+        "texto": "13:49 esse crachá foi genial kkkkkkkkk"
+      },
+      {
+        "minuto": "13:50",
+        "segundos": 830,
+        "autor": "@gatocaramelo9336",
+        "likes": 0,
+        "texto": "13:50 NEM FODENDO kkkk o cara já tava preparado tlgd"
+      },
+      {
+        "minuto": "13:50",
+        "segundos": 830,
+        "autor": "@robertojunior1229",
+        "likes": 0,
+        "texto": "13:50 Agência AIN 😂😂😂"
+      },
+      {
+        "minuto": "13:50",
+        "segundos": 830,
+        "autor": "@joaoaugustoaquino7798",
+        "likes": 0,
+        "texto": "13:50 a mulher filmando crente que iria gerar uma repercussão publicizando isso rs"
+      },
+      {
+        "minuto": "14:10",
+        "segundos": 850,
+        "autor": "@dieguinho97",
+        "likes": 0,
+        "texto": "14:10 Assim são as pesquisas Pro Lula KKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "14:14",
+        "segundos": 854,
+        "autor": "@Calvin-c9h9u",
+        "likes": 2,
+        "texto": "14:14 Faltou dizer que Flávio é miliciano."
+      },
+      {
+        "minuto": "14:17",
+        "segundos": 857,
+        "autor": "@CaioOliveira1989",
+        "likes": 0,
+        "texto": "14:17 eleitores do Bolsonaro sempre Azedos e mau humorados"
+      },
+      {
+        "minuto": "14:18",
+        "segundos": 858,
+        "autor": "@kowalskirelatorios",
+        "likes": 0,
+        "texto": "14:18 O unico que ameaçou fisicamente vota em quem? 🫢"
+      },
+      {
+        "minuto": "14:21",
+        "segundos": 861,
+        "autor": "@xDnkai",
+        "likes": 1,
+        "texto": "14:21 Nem o Lula quer votar no Lula kkkkk"
+      },
+      {
+        "minuto": "14:21",
+        "segundos": 861,
+        "autor": "@RamonD_Almeida",
+        "likes": 0,
+        "texto": "14:21 isso mostra o quanto esse grupo de pessoas são violentos!"
+      },
+      {
+        "minuto": "14:22",
+        "segundos": 862,
+        "autor": "@marioba1744",
+        "likes": 19,
+        "texto": "14:22 Jacques Wagner ficou puto kkkk não vota em Lula"
+      },
+      {
+        "minuto": "14:25",
+        "segundos": 865,
+        "autor": "@luizinho3894",
+        "likes": 1,
+        "texto": "14:25 olha os bolsonarista como resolve tudo batendo ou atirando em alguém 😂"
+      },
+      {
+        "minuto": "14:28",
+        "segundos": 868,
+        "autor": "@viddiigal",
+        "likes": 0,
+        "texto": "14:28 Olha o nível de quem vota no Bolsonaro. Já quer partir pra porrada"
+      },
+      {
+        "minuto": "14:29",
+        "segundos": 869,
+        "autor": "@OapostadorYT",
+        "likes": 6,
+        "texto": "14:29  \"tu tem cara de pt\"   kkkkkkkkkkkkk\nse tu fala que ele parece jaques wagner aqui da bahia é um politico do pt esse velho ia pirar kkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "14:30",
+        "segundos": 870,
+        "autor": "@alansales773",
+        "likes": 0,
+        "texto": "14:30 tum tem cara de PT kkkkk"
+      },
+      {
+        "minuto": "14:30",
+        "segundos": 870,
+        "autor": "@landircordeiro6257",
+        "likes": 1,
+        "texto": "14:30 Tú tem cara de pt 😂"
+      },
+      {
+        "minuto": "14:30",
+        "segundos": 870,
+        "autor": "@bruhreis",
+        "likes": 0,
+        "texto": "14:30 o coroa é a cara do Jaques Wagner mesmo kkkkkk"
+      },
+      {
+        "minuto": "14:30",
+        "segundos": 870,
+        "autor": "@2405Hugocorrea",
+        "likes": 0,
+        "texto": "14:30 se tivesse dito q ele se parece com o Jaques Wagner hein kkkkk"
+      },
+      {
+        "minuto": "14:32",
+        "segundos": 872,
+        "autor": "@adilsonjunioramorimdossantos",
+        "likes": 0,
+        "texto": "14:32 O GADU quase ia arrastando os chifres no chão 😂😂😂😂."
+      },
+      {
+        "minuto": "14:45",
+        "segundos": 885,
+        "autor": "@pedrobitencourt1730",
+        "likes": 0,
+        "texto": "14:45  O brilho do cara sumindo KKKKKKKK"
+      },
+      {
+        "minuto": "14:53",
+        "segundos": 893,
+        "autor": "@dani_jones",
+        "likes": 0,
+        "texto": "14:53 Seria engraçado se não fosse triste, o eleitor do Lula realmente pensa que ele foi inocentado por falta de provas..."
+      },
+      {
+        "minuto": "14:55",
+        "segundos": 895,
+        "autor": "@sjn200",
+        "likes": 0,
+        "texto": "14:55 achou um imbecil, alienado ou demente, pode ser os 3 em 1 tbm."
+      },
+      {
+        "minuto": "14:57",
+        "segundos": 897,
+        "autor": "@Canal_do_Ani",
+        "likes": 0,
+        "texto": "14:57 Petista no dia mais normal defendendo bandido KKKKKKKK"
+      },
+      {
+        "minuto": "14:57",
+        "segundos": 897,
+        "autor": "@RodrigoLiCosta",
+        "likes": 4,
+        "texto": "Avisa para o tio dos 14:57 que já teve até dinheiro devolvido, recuperado pela polícia federal (infelizmente, só uns R$ 6 bi), réus confessos e processo julgado em três instâncias do Nove Dedos 😂😂😂 Fica chateado não, pet"
+      },
+      {
+        "minuto": "14:57",
+        "segundos": 897,
+        "autor": "@clarim3059",
+        "likes": 6,
+        "texto": "14:57 \"vc tem prova!?\" 🤪🤣🤣🤣🤣 PQP, inacreditável, esquerdism0 só pode ser doença que corrói os neurônios... Uma condenação em 3 instancias n foi o suficiente."
+      },
+      {
+        "minuto": "15:00",
+        "segundos": 900,
+        "autor": "@Liuuuuhh",
+        "likes": 1,
+        "texto": "15:00 o mano dizendo que não existem provas, krl o bostil ta fudido, tantos igual a esse, a corrupção de todos os modos na frente dele e simplesmente escolhe fechar o olho pra tudo"
+      },
+      {
+        "minuto": "15:01",
+        "segundos": 901,
+        "autor": "@salomaovilasboasfranca1679",
+        "likes": 0,
+        "texto": "15:01 “se tiver prova manda pro Moro”. 👏"
+      },
+      {
+        "minuto": "15:02",
+        "segundos": 902,
+        "autor": "@carlos220590",
+        "likes": 2,
+        "texto": "15:02 \"O lula não roubou não,  vc tem provas?\" Brasil merece essas antas"
+      },
+      {
+        "minuto": "15:10",
+        "segundos": 910,
+        "autor": "@mariojunioredouglas",
+        "likes": 0,
+        "texto": "15:10 essa foi a piada mais engraçada do vídeo kkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "15:18",
+        "segundos": 918,
+        "autor": "@johncezanne",
+        "likes": 2,
+        "texto": "15:18 tinha que ser bolsonarista"
+      },
+      {
+        "minuto": "15:20",
+        "segundos": 920,
+        "autor": "@sogames911",
+        "likes": 0,
+        "texto": "15:20 O cara já tava fumando para desestressar aí chega com uma pedrada dessa😂kkkk."
+      },
+      {
+        "minuto": "15:21",
+        "segundos": 921,
+        "autor": "@heitorbrentan2962",
+        "likes": 0,
+        "texto": "15:21 bolsominion nervosinho kkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "15:21",
+        "segundos": 921,
+        "autor": "@paulohssantos2",
+        "likes": 1,
+        "texto": "15:21 - Caralho, que cara babaca."
+      },
+      {
+        "minuto": "15:23",
+        "segundos": 923,
+        "autor": "@Undefold",
+        "likes": 3,
+        "texto": "15:23 KKKKKKKKKKKKKKKKKK"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.54,
+    "h_char_mediana": 3.835,
+    "abaixo_limiar_sintetico": 143,
+    "reacao_afetiva_sem_conteudo": 47
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgynyKEL7wRbGNkw8xx4AaABAg",
+        "author": "@Amyavk",
+        "author_id": "UCIVC734qhLRGNSAV4nM3cuA",
+        "text": "O cara ficou interessado KKKKKK",
+        "likes": 2800,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxKVp--pa3cvFr7DFd4AaABAg",
+        "author": "@albericomacedo5868",
+        "author_id": "UCbdN3vd8Gg-XrjmjnT5vshQ",
+        "text": "O cara ia mesmo pra festa do pijama kkkkkkkkkkkk 😂😂😂",
+        "likes": 1800,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgybbVr9NQVIsjgFvzJ4AaABAg",
+        "author": "@renanclemente3491",
+        "author_id": "UCQ01SoaZq7lUcyJwNTiu_hw",
+        "text": "A carne caiu no prato do canibal 🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣",
+        "likes": 1100,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzSIelYFAY5OLUASRF4AaABAg",
+        "author": "@maiconminatto7521",
+        "author_id": "UCO3Pu9oAFN8wD4EbICVFE7Q",
+        "text": "Essa de manipulando pesquisa é boa demais kkkkkkkkkkkkkkk",
+        "likes": 1000,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxrmGYj2NmuXW64izJ4AaABAg",
+        "author": "@wolly05",
+        "author_id": "UCQhcOV_VzERFltfT4YV_AvA",
+        "text": "Instituto AIN !!!!😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂",
+        "likes": 945,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxWyspNAglcq6lnRtN4AaABAg",
+        "author": "@lucasmelo7445",
+        "author_id": "UC9KUk5B4VvZapcZz6D_YJYA",
+        "text": "A da festa do pijama foi sensacional, e o cara de azul queria era jantar o Alírio kkkkkk",
+        "likes": 911,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwwbbKcnUDjm-CF0LN4AaABAg",
+        "author": "@jvnfernandes",
+        "author_id": "UCZSlZuj8KfQF2uh80nF_BPQ",
+        "text": "INTERESSÃNTCHI 😂😂😂",
+        "likes": 894,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwgDyiumyBJKRtIDIp4AaABAg",
+        "author": "@erickmallz1108",
+        "author_id": "UCPsIRaeKKJ116M6Jhpkv4BQ",
+        "text": "Cara! de todas as pegadinhas a que tira a galera do serio é essa da pesquisa eleitoral! os caras perde a linha facil... kkkkkkkkkkkkkkkkkkkkkkkkk muito boa.",
+        "likes": 507,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyX8nCUeWgJXNlXSoF4AaABAg",
+        "author": "@eduardosilva9493",
+        "author_id": "UC69PWxv8mn-hTk-pxooyCMA",
+        "text": "Agência de inspeções e notas ( Ain) kkkkk",
+        "likes": 389,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzR_VGnBCRLYxGPCFV4AaABAg",
+        "author": "@rodrigopinheiro8539",
+        "author_id": "UC2DIOU6Hmk0CVdhOPvDBPMw",
+        "text": "Faz do fundo de tela, mas pede pra IA fazer uma montagem do cara em uma boate gay",
+        "likes": 360,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgynyKEL7wRbGNkw8xx4AaABAg.Ab1q2VpibXFAb2A-ZwvnYZ",
+        "author": "@Paulokirk",
+        "author_id": "UCqbCyzUez7B9ysilHlCv2rw",
+        "text": "A carne caiu no prato do canibal ali 😂",
+        "likes": 308,
+        "timestamp": 1790035200,
+        "parent_id": "UgynyKEL7wRbGNkw8xx4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwgOfGflXLixBWJEtF4AaABAg",
+        "author": "@Gabriel8119",
+        "author_id": "UCSzdslOaAkwSyL-f7bxEfEw",
+        "text": "“Tu não gosta de pijama não é?” KKKKKKKKKKKKKKKKKKKK",
+        "likes": 285,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyWw46lQpSKJsCTurN4AaABAg",
+        "author": "@andrefranzoi8266",
+        "author_id": "UCxEnnJamixn580tQBirS_Dw",
+        "text": "O cara queria jantar o Alyrio 😂",
+        "likes": 281,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw2EyEbgNNz3z0BePJ4AaABAg",
+        "author": "@ayrtonreis8530",
+        "author_id": "UCtdBM_8Rh392E-gy2iKoWkw",
+        "text": "\"Só nao vou partir pra violência pq sou de esquerda\" 😂😂😂😂😂😂",
+        "likes": 258,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzH-e7qJGwJLj7yaJR4AaABAg",
+        "author": "@dimaff2169",
+        "author_id": "UCv6NbwOiBnEIu8AkfhoifZg",
+        "text": "A mulher começou gravar, certeza que já estava pensando em lacrar com o vídeo, dizendo que o Flavio estava comprando pesquisa kkkk",
+        "likes": 253,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwexc1JqJT0b3ZwZUB4AaABAg",
+        "author": "@asrielvoador868",
+        "author_id": "UC64dY01pxTKqhw6ZKhsVC1Q",
+        "text": "Não me aguentei na parte do \"letra A: B, letra B: C...\" KKKKKKKK",
+        "likes": 231,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgynyKEL7wRbGNkw8xx4AaABAg.Ab1q2VpibXFAb1wkxz4JGm",
+        "author": "@yagoalmeida1804",
+        "author_id": "UCmnwwKjlGzsCMHv5yRfvhpw",
+        "text": "Interesantchy 💅🏽😏",
+        "likes": 206,
+        "timestamp": 1790035200,
+        "parent_id": "UgynyKEL7wRbGNkw8xx4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx3hKI9Fwd1zTKRMvd4AaABAg",
+        "author": "@MultiLucasRodrigues",
+        "author_id": "UCmK0JviPWKzhQkDzo5q3kaQ",
+        "text": "Ítalo, faz a pegadinha em que você interage com uma mulher e, quando o Emerson chega, vc diz que ela é sua amante. Mas depois dessa interação, a Alice chega, pergunta quem é a moça, e você responde novamente que ela é sua amante. Só que, em vez dela ficar surpresa ou brava, a Alice fica super tranquila e cumprimenta a mulher, dizendo: “Ah, então é você que é a amante do meu marido? Prazer em te conhecer.”",
+        "likes": 178,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw-g6Fb3qTDwS0V48Z4AaABAg",
+        "author": "@iagobarbosa3865",
+        "author_id": "UCs0s0StBii71-sgXv7jNJUg",
+        "text": "\"bolas eu já tenho, hehehehe\" KKKKKKKKKK",
+        "likes": 165,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxBSATAF8tC730WE8d4AaABAg",
+        "author": "@fidalgoMG",
+        "author_id": "UCDPY4imwI8KsoaMaO3O_t-Q",
+        "text": "A mulher gravando \"Discretamente\" o agente da AIN kkkkkkkkkkkkk esse vídeo foi muito bom",
+        "likes": 146,
+        "timestamp": 1790121600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgynyKEL7wRbGNkw8xx4AaABAg.Ab1q2VpibXFAb1rEOnrGNr",
+        "author": "@RARO081",
+        "author_id": "UCMK6kTs-FoKzsqGzEiqTN1g",
+        "text": "o cara é coca fanta também kkkk",
+        "likes": 130,
+        "timestamp": 1790035200,
+        "parent_id": "UgynyKEL7wRbGNkw8xx4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxKVp--pa3cvFr7DFd4AaABAg.Ab1q7AqpOldAb1rdish_47",
+        "author": "@gabrielrochamed",
+        "author_id": "UCv9FLqivqYivQis50bL_b_w",
+        "text": "O cara ia pra dentro do Ítalo 😂😂😂",
+        "likes": 120,
+        "timestamp": 1790035200,
+        "parent_id": "UgxKVp--pa3cvFr7DFd4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxu3Jv2LxEi8_snJgh4AaABAg",
+        "author": "@zteemoz",
+        "author_id": "UCvbEDGEbCXe9AGNfl5vzHqg",
+        "text": "''o povo me chama de bumbum guloso\" \n\"MEU JESUS QUE MEDO\" kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+        "likes": 116,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzrhrzmpYrInD1pV2h4AaABAg",
+        "author": "@PedroLiveraro",
+        "author_id": "UClvEJh2mU6PXZ49lZbMmTdQ",
+        "text": "13:23 a mulher sacando o celular e já imaginando o quanto ia ser feliz lacrando com isso na internet depois hahahaha",
+        "likes": 103,
+        "timestamp": 1790121600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwqKuyl55ZzW4js4Al4AaABAg",
+        "author": "@rbiuri",
+        "author_id": "UCUV3eFhMaTKuOsyer-nFrIw",
+        "text": "Faz essa do plano de fundo do celular, mas muda ela na IA como se fosse um casal junto com você 😂😂",
+        "likes": 102,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgzrhrzmpYrInD1pV2h4AaABAg",
+        "author": "@PedroLiveraro",
+        "author_id": "UClvEJh2mU6PXZ49lZbMmTdQ",
+        "text": "13:23 a mulher sacando o celular e já imaginando o quanto ia ser feliz lacrando com isso na internet depois hahahaha",
+        "likes": 103,
+        "timestamp": 1790121600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw8l_Ey9Xx6X0niLhd4AaABAg",
+        "author": "@jssilva4443",
+        "author_id": "UCcJlGIkrsp1fU2MFsmTfp0w",
+        "text": "1:08 a carne caiu no prato do canibal 😂😂😂😂",
+        "likes": 65,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy0qabzzeePCHQ8WMx4AaABAg",
+        "author": "@metal4everBR",
+        "author_id": "UCHoeJ9IOEoyWsnvnbqe_pWw",
+        "text": "02:31 \"o riso que esconde a frustração por não ser de verdade\" 😂😂😂",
+        "likes": 35,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwrQOWWDqElklYDS2x4AaABAg",
+        "author": "@GuilhermeAv21",
+        "author_id": "UC6hPSIIMO8zzyOu7gIfSWOg",
+        "text": "1:26 se percebe que ele ficou interessado depois que o Alírio falou que mais tarde \"ninguém era de ninguém\" kkkkkkkkkkkkkkkkkkkkkkkkk",
+        "likes": 30,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzQt8qgdR977oylluB4AaABAg",
+        "author": "@SharkrecifePernambuco-le7ob",
+        "author_id": "UCmDLJ3NMFMw7w8bLSkrF-jA",
+        "text": "08:33 tubo de pasta de dente pra ser uma arvore diferente kkkkkk",
+        "likes": 28,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwheb9UPOx9CXLkRz14AaABAg",
+        "author": "@caduoliveira8751",
+        "author_id": "UCvEQXdDwuQKaV4oQijq9Kyw",
+        "text": "13:40 ninguem viu que ela tava filmando kkkkkkk",
+        "likes": 20,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugze8VRaTDJxeYwZsdV4AaABAg",
+        "author": "@marioba1744",
+        "author_id": "UCutKQ3_5iawvxeurrgyKvSg",
+        "text": "14:22 Jacques Wagner ficou puto kkkk não vota em Lula",
+        "likes": 19,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzT-6cYVa_CoMGyFQJ4AaABAg",
+        "author": "@SenhorEstranho404",
+        "author_id": "UC02yduGOiuw9w8ZmLy5LKCQ",
+        "text": "1:40 se fosse eu na pegadinha nem voltava mais pra evitar constrangimento meu e do cara kkkk",
+        "likes": 18,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzrU91iuOMhQHj6wLx4AaABAg",
+        "author": "@dominicoutinho",
+        "author_id": "UCmeiudZA8Seuz8ZvUqdja-w",
+        "text": "6:16 tem que começar a tirar foto do pessoal e colocar pra IA gerar uma foto de um ângulo diferente kkkkkkk ruim que às vezes ela distorce, tem que ser uma foto bem tirada do rosto",
+        "likes": 17,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw8x2zxZtIKkimzoc94AaABAg",
+        "author": "@JoãoBrusque88",
+        "author_id": "UC6nEs5Doais7R-uE1q_rJAw",
+        "text": "3:05 nesse momento o rapaz o confundiu achou que fosse o famoso Italo engole tora um ator de filmes adultos gays",
+        "likes": 17,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxKhqf1wX2DDkJzB6N4AaABAg",
+        "author": "@FatosqueFascinam1",
+        "author_id": "UCeWrxorhkEP3AqBVjC-O3dg",
+        "text": "11:08 que fim triste pro Rubens Barrichelo",
+        "likes": 14,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgztTIFllNTjvA78CxF4AaABAg",
+        "author": "@viraistudo",
+        "author_id": "UC82832GBzhSrJLhAA3eOiqw",
+        "text": "13:29 a mulher filmando ele kk",
+        "likes": 14,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzY1gnEXVGIz8GwMHx4AaABAg",
+        "author": "@Rafah1574-d6v",
+        "author_id": "UCj_s2LBBvLjC7Ck2QV-usMg",
+        "text": "13:00 O cara é igual o Regis Tadeu KKKKKKKKKK",
+        "likes": 14,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwkR5Gkjc3M908uXNd4AaABAg",
+        "author": "@LeeroyJeenk",
+        "author_id": "UCcOtRxyBq0C8VAAn-PXo2Ew",
+        "text": "5:39 se o cara tivesse sem camisa a gente ia saber que ele torce pro são Paulo do mesmo jeito.",
+        "likes": 13,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwrP44UbABxmZVTymF4AaABAg",
+        "author": "@Oliverzadaaa",
+        "author_id": "UCxy52fbx09n8doGaRa02RzA",
+        "text": "1:20 o cara incorporou o Luís Crazy Near kkk",
+        "likes": 11,
+        "timestamp": 1790121600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxftsiZ3BMwXI2itoB4AaABAg",
+        "author": "@Whiisz",
+        "author_id": "UCsVcWGLSFToOYuxxfbyV8JA",
+        "text": "9:08 Domingo? 😂",
+        "likes": 11,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyolLUiync9aNJQ2zF4AaABAg",
+        "author": "@renanmastelinidesouza2154",
+        "author_id": "UCNQVhad8B3J40fl4tk3a37w",
+        "text": "3:58 , ABSURDO A FOTO CENSURADA E O VÍDEO MOSTRANDO O ROSTO KKK, CHOREI DE RIR KKKKKKKKKKKK",
+        "likes": 8,
+        "timestamp": 1790121600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw7lLrBwJlvKAFlZ494AaABAg",
+        "author": "@clarim3059",
+        "author_id": "UCGg176f8aRkdbuCfoxQNm_w",
+        "text": "14:57 \"vc tem prova!?\" 🤪🤣🤣🤣🤣 PQP, inacreditável, esquerdism0 só pode ser doença que corrói os neurônios... Uma condenação em 3 instancias n foi o suficiente.",
+        "likes": 6,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzevq2V4HUXOD2EIbt4AaABAg",
+        "author": "@xStrokerZ",
+        "author_id": "UCmkFTeJesOtbd3w3az8eLkQ",
+        "text": "12:38 é o Regis Tadeu? 😂😂😂",
+        "likes": 6,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwqtaoMKj1ZURYOrdN4AaABAg",
+        "author": "@OapostadorYT",
+        "author_id": "UCsmC4zt6o-w0GadzYq-lLSg",
+        "text": "14:29  \"tu tem cara de pt\"   kkkkkkkkkkkkk\nse tu fala que ele parece jaques wagner aqui da bahia é um politico do pt esse velho ia pirar kkkkkkkkkkkkk",
+        "likes": 6,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyZe-Kxl7oMjrXgUYN4AaABAg",
+        "author": "@RodrigoLiCosta",
+        "author_id": "UCIB9D8wrV-1Yjche3ipGTcw",
+        "text": "Avisa para o tio dos 14:57 que já teve até dinheiro devolvido, recuperado pela polícia federal (infelizmente, só uns R$ 6 bi), réus confessos e processo julgado em três instâncias do Nove Dedos 😂😂😂 Fica chateado não, petista.",
+        "likes": 4,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgybyNVLDhc-eZW0GUl4AaABAg",
+        "author": "@Undefold",
+        "author_id": "UCPwS2vpa_qs15uCbPHgpo5g",
+        "text": "12:30 a Skin de malucos",
+        "likes": 4,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxRkbO0o_Z2ffHPP5J4AaABAg",
+        "author": "@Undefold",
+        "author_id": "UCPwS2vpa_qs15uCbPHgpo5g",
+        "text": "15:23 KKKKKKKKKKKKKKKKKK",
+        "likes": 3,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwp_sAaUGOUbJIHj-p4AaABAg",
+        "author": "@wckoficial",
+        "author_id": "UCJf6gffz23EeH4_IbgSDePQ",
+        "text": "8:41 KKKKKKKKKKKKK, olha a risada do senhor véi kkkkk",
+        "likes": 2,
+        "timestamp": 1790445600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwuv7Y-5IXWquUW8O54AaABAg",
+        "author": "@carlos220590",
+        "author_id": "UCrpT4ArOMw5T0DOygwpJgog",
+        "text": "15:02 \"O lula não roubou não,  vc tem provas?\" Brasil merece essas antas",
+        "likes": 2,
+        "timestamp": 1790121600,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgzpEyEZjTiuU0tKCvN4AaABAg",
+        "author": "@RepresentaçãoArquitetônica",
+        "author_id": "UCX9-bo42HL9UIuw6ZogVjrw",
+        "text": "Nesse video do papel de parede podia ter usado I.A pra mudar a roupa",
+        "likes": 0,
+        "timestamp": 1790506860,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyRTdLWs0SNFj5H1Ct4AaABAg",
+        "author": "@vitorreal4059",
+        "author_id": "UCx6dcxjIAyVTPqsXprlCurQ",
+        "text": "So gente maluca votando no lula 😂😅😂😅 brasileiros adoram destruir seu país porra 😂😅😂😅 200 anos a se suto destruirem kkk",
+        "likes": 0,
+        "timestamp": 1790496000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzkeTvX04_g88wsu454AaABAg",
+        "author": "@tamoaipreparado",
+        "author_id": "UC0tQ5QUGLPrfda6Gwo12kMw",
+        "text": "10:36 à pessoa do lado Dela reconheceu Ele..?",
+        "likes": 0,
+        "timestamp": 1790488800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyaiJB-Rw9BXZYLCjt4AaABAg",
+        "author": "@pedrobitencourt1730",
+        "author_id": "UCAM-i3AngwU3zO7mnxpvzcA",
+        "text": "14:45  O brilho do cara sumindo KKKKKKKK",
+        "likes": 0,
+        "timestamp": 1790485200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyGMcjyBcENCZxkiQt4AaABAg",
+        "author": "@renanmonteiro21",
+        "author_id": "UC30mUJhyAZckuso04pfF85g",
+        "text": "Reparem que o único truculento que ameaçou bater no Ítalo foi um bolsonarista. Engraçado, né?",
+        "likes": 0,
+        "timestamp": 1790485200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx6AuD5JfwwYclscWl4AaABAg",
+        "author": "@futebolartenoticias6839",
+        "author_id": "UCjxv7_bLQohlE8lPkC_t9uQ",
+        "text": "interessante kkkkkk",
+        "likes": 0,
+        "timestamp": 1790481600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyfxmz4MuxKK--EaFh4AaABAg",
+        "author": "@carlos_lopes1980",
+        "author_id": "UClH7pB8gcxRXp3tqi0UUXig",
+        "text": "se é eu o cara trocar de nome eu diria colocar quem vc quiser entao ja que  nao quer escrever o nome que estou lhe dizendo.mas os caras querem bater espernear pra que isso?querem resolver no braço.oq se resolve nas urnas",
+        "likes": 0,
+        "timestamp": 1790481600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyR7gOXntM3eF10fmV4AaABAg",
+        "author": "@hokko_br5434",
+        "author_id": "UCKcB92qbAzA2g0Czs8z97VQ",
+        "text": "Os isentoes…. Esse pais é uma merda",
+        "likes": 0,
+        "timestamp": 1790478000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw9MteKEORGhPUrzUx4AaABAg",
+        "author": "@mitonricardocruz8966",
+        "author_id": "UCrLHW9Rk2Jl86lrH0U_RaLA",
+        "text": "Esquerdistas é uma piada mesmo quanto pior melhor pra eles 😂😂😂",
+        "likes": 0,
+        "timestamp": 1790478000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxNwHtLrTtQcuTtLpp4AaABAg",
+        "author": "@sigma99717",
+        "author_id": "UCYx18V0W6XhFBjJzcFviQwQ",
+        "text": "\"gosto\" kkkkkkk",
+        "likes": 0,
+        "timestamp": 1790474400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzmasowABHwQQ5zfKx4AaABAg",
+        "author": "@TvBox-l7e",
+        "author_id": "UCVTZKoOnXjag0YQ1aQAUO3Q",
+        "text": "11:38 pesquisa",
+        "likes": 0,
+        "timestamp": 1790474400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyCcp0OEMJLVcmbLJx4AaABAg",
+        "author": "@Piero.2B",
+        "author_id": "UC9B88Xa1PSTqdSKOB_Q2sHw",
+        "text": "\"Interessaannti\"",
+        "likes": 0,
+        "timestamp": 1790474400,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "Ugx7nT-yacGKAQJX2GZ4AaABAg",
+        "author": "@JeováUniscientUnipresenT",
+        "author_id": "UCDn7iHTieZEdsutCjOl4xHw",
+        "text": "O veio e poucas ideias 😅",
+        "likes": 0,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyl_nvU37tBa5yizBV4AaABAg",
+        "author": "@JeováUniscientUnipresenT",
+        "author_id": "UCDn7iHTieZEdsutCjOl4xHw",
+        "text": "Bolsonaro num tá preso ? 😅",
+        "likes": 0,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyl_nvU37tBa5yizBV4AaABAg.Ab20yPDFwmjAb3Aoi-Cjn1",
+        "author": "@JeováUniscientUnipresenT",
+        "author_id": "UCDn7iHTieZEdsutCjOl4xHw",
+        "text": "​ @claram6348 não eram todos segurando a mão 🤪✋ de todos ?",
+        "likes": 0,
+        "timestamp": 1790121600,
+        "parent_id": "Ugyl_nvU37tBa5yizBV4AaABAg.Ab20yPDFwmjAb294bzKHJf",
+        "is_reply": true
+      },
+      {
+        "id": "UgwBpx1I7BkRkLsk7UJ4AaABAg",
+        "author": "@Zakrota116",
+        "author_id": "UCfLTjb5H3DGtqL9nZKjmawA",
+        "text": "Por o Brasil ta assim um de direita outro de esquerda não querem nem saber do Brasil mais sim dos seus candidatos de estima",
+        "likes": 0,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyh04hqA1hk0Wq8CYp4AaABAg",
+        "author": "@felipechaves7508",
+        "author_id": "UCDxxxnH1JIs8oULOtSEWhxw",
+        "text": "O bozo tem o mesmo perfil, impressionante…🤮",
+        "likes": 0,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgydQgXXLXpLb_lllvF4AaABAg",
+        "author": "@JoaoPauloVF91",
+        "author_id": "UCq6Gj887R62toT8NKcdY1_A",
+        "text": "Esse bolsonarista que rasgou o papel representa bem o bolsonarismo nojento 🤮",
+        "likes": 0,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzaXywTzhqYtIjivtV4AaABAg",
+        "author": "@TonGames-rcks",
+        "author_id": "UCuFoh2A1jwt78293fjY07Mw",
+        "text": "O CARA DOIDO PRA ESTOURA O PEIDANTE DO ALIRIO KKKKKKKKK",
+        "likes": 0,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw2EyEbgNNz3z0BePJ4AaABAg.Ab2-XduiMWmAb3WozeICrh",
+        "author": "@Gilgamesh_Kof",
+        "author_id": "UCeBqUEibYRRRZBWjSjuURmQ",
+        "text": " @artesousa  Exato, e o mais interessante é que se matam por causa do presidente X e Y, e aceitam saco de cimento pra colocar vereador e prefeito inútil em suas cidades que tem um impacto muito maior nas vidas delas do que um presidente",
+        "likes": 0,
+        "timestamp": 1790121600,
+        "parent_id": "Ugw2EyEbgNNz3z0BePJ4AaABAg.Ab2-XduiMWmAb3VLbg9kjb",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw2EyEbgNNz3z0BePJ4AaABAg.Ab2-XduiMWmAb3XQnRBOoA",
+        "author": "@artesousa",
+        "author_id": "UCMsPufmM53QNfXRoC2zpifg",
+        "text": "​ @Gilgamesh_Kof pois é",
+        "likes": 0,
+        "timestamp": 1790121600,
+        "parent_id": "Ugw2EyEbgNNz3z0BePJ4AaABAg.Ab2-XduiMWmAb3VLbg9kjb",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw2EyEbgNNz3z0BePJ4AaABAg.Ab2-XduiMWmAb9IS5YO8jn",
+        "author": "@MestreWesley",
+        "author_id": "UCaA0ytWZPtHaSm1-6-iHyGQ",
+        "text": "​ @Gilgamesh_Kof  Qndo vc fala países pacíficos CREIO q vc não está incluindo os EUA KKKK, pq lá tbm não é exemplo, td mundo viu o q aconteceu a 4 anos no Capitólio q teve até tiroteio e morte de uma militar aposentada republicana.\n.\nE IGUALMENTE os democratas tbm são e foram violentos, o mundo td tbm viu a quase guerra civil q rolou qndo os WOKES do ANTIFAS se aproveitaram do Black Lives Matter para saquear, depredar e vandalizar lojas, casas e empresas, isso fez com q várias pessoas começassem a sair de Fuzil nas ruas para conter os ANTIFAS.\n.\nDá para contar nos dedos os poucos países pacifistas q realmente existem entre os 199 países soberanos, como Japão, China, Coreia, Austrália, Suíça, Suécia, Islândia, Groenlândia, Noruega, Dinamarca, Polônia, Irlanda, Holanda, Alemanha, Itália.\n.\nAliando esses dados aos fatos q vc trouxe, na Itália e Alemanha recentemente tiveram eleições histórica, em q políticos e partidos LEGITIMAMENTE auto declarados como extrema direita, venceram eleições.\n.\nClaro q houve críticas, mas ZERO revolta e protestos nas ruas por parte da oposição, nenhum movimento de ataque organizado foi feito nem pelo povo militante e nem pelos políticos.\n.\nA oposição da Itália e Alemanha e posicionou apenas na internet e imprensa, ninguém armou boicote ou ataque a comerciantes e empresa de oposição como se incentiva aqui na América, eles lidam MUITO diferente do BR e dos EUA.",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "Ugw2EyEbgNNz3z0BePJ4AaABAg.Ab2-XduiMWmAb3VLbg9kjb",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw2EyEbgNNz3z0BePJ4AaABAg.Ab2-XduiMWmAb9KG9PT-FZ",
+        "author": "@Gilgamesh_Kof",
+        "author_id": "UCeBqUEibYRRRZBWjSjuURmQ",
+        "text": " @yearsinbox  Primeiro que não mencionei EUA, e nem estava pensando nesse pais, segundo que não estava falando da violência de descontrolados ou atos isolados dentro de algum lugar. Estou falando de uma disputa entre politicos de esquerda defendendo suas politicas sociais e coisas de sua pauta e politicos de direita defendendo postura mais conservadora e econômica, sem escândalos e corrupção. Pois o que vejo entre Lula e Flavio é decidir quem que rouba menos, ou quem rouba, mas faz.\n\nUm exemplo que posso dar é o sistema da Alemanha, onde as pessoas veem todas as propostas de todo mundo, e analisam com tudo o que elas querem pra um governo, o que mais se alinhar com o que elas precisam é o ideal a ser votado. Aqui não temos essa visão, as pessoas querem só decidir entre os 2 mais populares e ignoram completamente o histórico deles ou param pra ver a proposta de verdade de todos eles.",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "Ugw2EyEbgNNz3z0BePJ4AaABAg.Ab2-XduiMWmAb3VLbg9kjb",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw2EyEbgNNz3z0BePJ4AaABAg.Ab2-XduiMWmAb3jbpo8zyQ",
+        "author": "@Alexsand.alex1",
+        "author_id": "UCg-LR3MRD2IkI4oM-06oyaQ",
+        "text": "Têm alguma coisa errada, os de esquerda é que gosta de violência, eles gosta dá criminalidade no Brasil😂",
+        "likes": 0,
+        "timestamp": 1790121600,
+        "parent_id": "Ugw2EyEbgNNz3z0BePJ4AaABAg",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgzXqMFrlZ_DsveuD754AaABAg",
+        "author": "@Souza_0008",
+        "author_id": "UCpHSgANWqmABRx5ilkauRfg",
+        "text": "Mito, leve um manequim com peruca em uma barbearia e peça para o rapaz cortar o cabelo do manequim. Se ele estranhar você fala que está chegando o verão e você quer um corte que combine com as roupas que você irá colocar nele na sua loja.",
+        "likes": 2,
+        "timestamp": 1790035200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw2EyEbgNNz3z0BePJ4AaABAg.Ab2-XduiMWmAb3IH129LBb",
+        "author": "@Gilgamesh_Kof",
+        "author_id": "UCeBqUEibYRRRZBWjSjuURmQ",
+        "text": "@C @CasaRoxa-b7o  que? Olha o que você está falando, está tentando defender o outro por que o seu tem menos, e ainda diz que eu tenho político de estimação, sobre os crimes é inegável que o Lula é pior se você pesquisar sem viés político ou procurar as noticias em 2 tipos de jornais diferentes as mesmas noticias, por exemplo por meio do G1 (esquerda) e por meio da Oeste (direita) e por meio do Gemini sem conectar conta (neutro) vai tirar suas próprias conclusões.\n\nMas o final onde quero chegar é que não importa quem tem mais ou menos, o fato de ter envolvimento com corrupção já deveria ser suficiente para as pessoas repudiarem, mas olha só as pesquisas, os mais corruptos estão em primeiro lugar. Parabéns pra vocês que ficam xingando os outros eleitores e não enxergam o problema na frente de vocês enquanto isso o Brasil fica entre ser saqueado por Trump ou Xin Ji Ping, vale gás ou internet pra mulheres? A economia que se vire, o que é seu é nosso e o que é meu é meu, nossa a inflação está a 15%, mas não vou cortar verbas do nosso grupo vou aplicar mais imposto. Estou farto dessas brigas entre eleitores enquanto a politica continua uma desgraça generalizada.",
+        "likes": 1,
+        "timestamp": 1790121600,
+        "parent_id": "Ugw2EyEbgNNz3z0BePJ4AaABAg.Ab2-XduiMWmAb3EM3aQM7w",
+        "is_reply": true
+      },
+      {
+        "id": "UgysojdAOyh5CySC5Qp4AaABAg",
+        "author": "@MestreWesley",
+        "author_id": "UCaA0ytWZPtHaSm1-6-iHyGQ",
+        "text": "A parte da PESQUISA além de engraçado ver o povo sendo gado pq ficam bravos fáceis pelo político de estimação trocado KKKK, a pegadinha é boa tbm pq revela como SP está PERDIDA, se depender dessa gente o Brasil vai afundar mais ainda.\n.\nO povo levou ferro do Lula por 4 anos e não aprendeu NADA, pior é o outro ainda acreditar q Lula não roubou depois de preso KKKK, e tão pior qnto é os q acreditam na UTOPIA no Cury q só tem proposta absurdamente maluca e impossível KKKK.",
+        "likes": 0,
+        "timestamp": 1790208000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwX1li1_eGkJsOn_Eh4AaABAg.Ab1rW9UjTpBAb6uhIiCDnr",
+        "author": "@SalAgosto77",
+        "author_id": "UCwV_DnjHkF0icFPyWzWCUKg",
+        "text": " @subeto9248  Dnv vc provando meu ponto kkkk e eu la discordei de vc? A questão é que pessoas como você apenas acusam o “inimigo” e não conseguem enxergar as próprias merdas do lado que vc defende. Direita e esquerda no Brasil é tudo a mesma merda, a intenção é fazer essa lavagem cerebral como fez em você pra acontecer justamente isso! Vc acusa os erros do lado inimigo enquanto o inimigo acusa os erros do seu lado. E no final eles vão pro poder e continuam deixando esse país um país com qualidade de vida apenas pra eles mesmos, e o resto subdesenvolvido kkk já que vcs são cegos para cobrar quem defende",
+        "likes": 0,
+        "timestamp": 1790208000,
+        "parent_id": "UgwX1li1_eGkJsOn_Eh4AaABAg.Ab1rW9UjTpBAb20FcezxJ-",
+        "is_reply": true
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@JimmyHellFireClub",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 13,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂😂😂😂😂😂😂😂😂😂"
+      },
+      {
+        "autor": "@elétricistaemgru",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 5,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂😂"
+      },
+      {
+        "autor": "@werleson.deusdete",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "."
+      },
+      {
+        "autor": "@PoesiaDaVó",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 10,
+        "emoji_puro": false,
+        "texto": "kkkkkkkkkk"
+      },
+      {
+        "autor": "@douglasjesus4338",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "🤣🤣🤣"
+      },
+      {
+        "autor": "@itamaurofreitas3924",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 4,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂"
+      },
+      {
+        "autor": "@LucasDias26w",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "😂"
+      },
+      {
+        "autor": "@tiagol9935",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 7,
+        "emoji_puro": false,
+        "texto": "kkkkkkk"
+      },
+      {
+        "autor": "@clarim3059",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "🙏🏻"
+      },
+      {
+        "autor": "@adjailtondossantos8052",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 5,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂😂"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@Gustavo-R-P-C",
+        "likes": 1,
+        "h_char": 5.11,
+        "chars": 469,
+        "emoji_puro": false,
+        "texto": "OS PETISTAS SÃO TÃO IGNORANTES QUE ESQUECEM NO MAIOR GOLPE DE CORRUPÇÃO DO MUNDO , HISTORICAMENTE DOCUMENTADO : MENSALÃO E PETROLÃO ! \nE OS BOLSONARISTAS SÃO TÃO IGNORANTES QUE TUDO QUE O MITO FIZER ELES DIZEM : SIM , IGUAL OS IGNORANTES DOS PETISTAS ! \nEsse país é uma piada ! Os caras roubando tudo , furtando tudo , ferrando todo mundo , más o bolsonaro vai nos salvar , ou o lula vai continuar nos salvando , quase 20 anos de PT e é corrupção atrás de corrupção ..."
+      },
+      {
+        "autor": "@subeto9248",
+        "likes": 0,
+        "h_char": 5.08,
+        "chars": 230,
+        "emoji_puro": false,
+        "texto": " @SalAgosto77  Isso serve pra você que cegou com as fakes da Extrema. Quem tá envolvido até a tampa com o Master? Por que o Brasil vive a MAIOR geração de empregos, MENOR inflação, etc...? SABE INFORMAR-SE POR FONTES APARTIDÁRIAS?"
+      },
+      {
+        "autor": "@ProfJoãoPauloMarques",
+        "likes": 0,
+        "h_char": 4.97,
+        "chars": 178,
+        "emoji_puro": false,
+        "texto": "No próximo vídeo manipulando as pesquisas, coloca o nome da agência como: AGÊNCIA DE INSPEÇÕES DE INDIVÍDUOS NOTÁVEIS (Sigla AIIN, lendo com aquela forma sua de falar kkkkk 😂😂😂😂)"
+      },
+      {
+        "autor": "@subeto9248",
+        "likes": 0,
+        "h_char": 4.91,
+        "chars": 192,
+        "emoji_puro": false,
+        "texto": " @SalAgosto77  VOCÊ SENTE NENHUM CONSTRANGIMENTO EM ESPALHAR FAKES? A comida baixou, gasolina e diesel, idem. RESTAURANTES, HOTÉIS, PRAIAS, SHOPPINGS, TUDO LOTADO, E VOCÊ VEM COM ESSE PAPINHO?"
+      },
+      {
+        "autor": "@matheus_carvaalhoooo",
+        "likes": 2,
+        "h_char": 4.9,
+        "chars": 186,
+        "emoji_puro": false,
+        "texto": "Não vou falar nada, vou só deixar uns nomes aqui pra vermos a DIFERENÇA DE COMPORTAMENTO das pessoas em quem votam: Bolsonaro, Trump, Charlie Kirk, Miguel Uribe, Fernando Villavicencio.."
+      },
+      {
+        "autor": "@fernandopaiva8450",
+        "likes": 1,
+        "h_char": 4.86,
+        "chars": 285,
+        "emoji_puro": false,
+        "texto": "@Cés @CésarVilela27 gnorância? Me diga uma coisa que a família Bozo fez pra melhorar o Brasil a mais de 20 anos mamando os cofres público, agora veio a tona o envolvimento com Vorcaro de milhões e você se faz de cego! RESPEITA A HISTÓRIA DE LULA em querer comparar com essa faMILICIA !"
+      },
+      {
+        "autor": "@Blessed-2027k",
+        "likes": 0,
+        "h_char": 4.86,
+        "chars": 114,
+        "emoji_puro": false,
+        "texto": "\"QUAL DESSES ANIMAIS VC SE INDENTIFICA! ? \nLetra A 3\nLetra B 21 \nLetra C 12!\n\nPov: Mas quais são os animais 😂😂😂😂😂😂"
+      },
+      {
+        "autor": "@danielsouza.1",
+        "likes": 0,
+        "h_char": 4.85,
+        "chars": 97,
+        "emoji_puro": false,
+        "texto": "Esse do manipulando pesquisa é intankavel 😂😂😂😂 FLÁVIO BOLSONARO PRESIDENTE DO BRASIL 🇧🇷 22💚2️⃣2️⃣"
+      },
+      {
+        "autor": "@CasaRoxa-b7o",
+        "likes": 4,
+        "h_char": 4.77,
+        "chars": 202,
+        "emoji_puro": false,
+        "texto": "​ @Gilgamesh_Kof Não, Lula não é pior....Família Bolsonaro comprou 21 imóveis a vista....A mansão do Flávio da pra comprar 6 Triplex do Lula...Vc só tem corrupto de estimação....O maior problema é VOCÊ."
+      },
+      {
+        "autor": "@subeto9248",
+        "likes": 6,
+        "h_char": 4.76,
+        "chars": 87,
+        "emoji_puro": false,
+        "texto": " @alessandrosantossilva7450  MAS QUEM PARTIU PARA A IGNORÂNCIA NÃO ERA UM BOLSONARISTA?"
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+    "markdown-preview-enhanced.previewTheme": "vscode.css",
+    "markdown-preview-enhanced.codeBlockTheme": "vscode.css",
+    "markdown-preview-enhanced.mermaidTheme": "dark",
+    "markdown-preview-enhanced.useVSCodeThemeForContextMenu": true,
+    "markdown-preview-enhanced.enableExtendedTableSyntax": true,
+    "markdown-preview-enhanced.enableScriptExecution": true,
+    "markdown-preview-enhanced.enableHTML5Embed": true,
+    "workbench.editorAssociations": {
+        "*.md": "markdown-preview-enhanced",
+        "*.markdown": "markdown-preview-enhanced"
+    }
+}

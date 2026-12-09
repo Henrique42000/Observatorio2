@@ -1,0 +1,1120 @@
+{
+  "video_id": "nH9Cv10k7uU",
+  "gerado_em": "2026-11-09 03:34:39 BRT",
+  "total_comentarios": 850,
+  "autores_unicos": 625,
+  "duracao_video_seg": 1066,
+  "curtidas": {
+    "total_likes": 4389,
+    "media": 5.16,
+    "mediana": 0.0,
+    "maximo": 923,
+    "gini": 0.9383,
+    "pct_zero_likes": 61.8,
+    "concentracao_top5_pct": 50.0,
+    "concentracao_top10_pct": 62.3,
+    "concentracao_top10pct_pct": 91.0
+  },
+  "threads": {
+    "comentarios_raiz": 534,
+    "respostas": 316,
+    "taxa_resposta_pct": 37.2,
+    "raizes_com_resposta": 161,
+    "max_respostas_em_uma_raiz": 23,
+    "top_raizes": [
+      {
+        "raiz_id": "UgxOOnNO0UYgHnzG0Dp4AaABAg",
+        "autor_raiz": "@gameboy0741",
+        "respostas": 23,
+        "texto_raiz": "Se tivesse eleição todo ano, Brasil seria um paraíso"
+      },
+      {
+        "raiz_id": "UgyacbbmACGk8QE5Iv14AaABAg",
+        "autor_raiz": "@casielinacio9346",
+        "respostas": 12,
+        "texto_raiz": "Aleluia, eu não preciso mais ver aquela propaganda da Brasino."
+      },
+      {
+        "raiz_id": "UgyRWG3qztuNcmCrO4R4AaABAg",
+        "autor_raiz": "@davijuda213",
+        "respostas": 12,
+        "texto_raiz": "se é por motivo eleitoral ou não. o importante é que acabou essa porcaria de bet. o problema é que o congresso vai voltar atrás"
+      },
+      {
+        "raiz_id": "UgyRWG3qztuNcmCrO4R4AaABAg.AbEFHG9mV6AAbENMsuhLN6",
+        "autor_raiz": "@jpgarlippe",
+        "respostas": 9,
+        "texto_raiz": " @luishenrique8115  cara muda sim, se não tivesse propaganda a rodo é todo um aliciamento não teria tanta gente viciada. Não resolve todo o problema mas dizer q"
+      },
+      {
+        "raiz_id": "Ugz-di-kqU4dmcqO-6l4AaABAg",
+        "autor_raiz": "@RobsonDornelles",
+        "respostas": 9,
+        "texto_raiz": "Vale lembrar que o próprio youtube tava LOTADO de anúncio de bet..."
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@mumuhshaq117",
+        "respostas": 12
+      },
+      {
+        "autor": "@pedroandreatta1699",
+        "respostas": 11
+      },
+      {
+        "autor": "@edsoncastrooficial",
+        "respostas": 8
+      },
+      {
+        "autor": "@JhonataPactio",
+        "respostas": 8
+      },
+      {
+        "autor": "@luishenrique8115",
+        "respostas": 6
+      },
+      {
+        "autor": "@1983perito",
+        "respostas": 5
+      },
+      {
+        "autor": "@carloseduardo7236",
+        "respostas": 5
+      },
+      {
+        "autor": "@PauloOrtib",
+        "respostas": 5
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@gusstsgussts9841",
+        "comentarios": 3
+      },
+      {
+        "autor": "@mk213gja2sfc",
+        "comentarios": 3
+      },
+      {
+        "autor": "@vagner.araujo.oficial",
+        "comentarios": 3
+      },
+      {
+        "autor": "@emanuelarufo",
+        "comentarios": 3
+      },
+      {
+        "autor": "@Rorikdrink",
+        "comentarios": 3
+      },
+      {
+        "autor": "@RobsonDornelles",
+        "comentarios": 3
+      },
+      {
+        "autor": "@gustavohenrique-ee3fv",
+        "comentarios": 2
+      },
+      {
+        "autor": "@azzaltoAI",
+        "comentarios": 2
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 479,
+      "tecnico": 192,
+      "escarnio": 115,
+      "elogio": 47,
+      "indignacao": 17
+    },
+    "percentual": {
+      "neutro": 56.4,
+      "tecnico": 22.6,
+      "escarnio": 13.5,
+      "elogio": 5.5,
+      "indignacao": 2.0
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Lula",
+      "mencoes": 170,
+      "likes_acumulados": 376
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 34,
+      "likes_acumulados": 120
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 20,
+      "likes_acumulados": 31
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 17,
+      "likes_acumulados": 27
+    },
+    {
+      "ator": "STF",
+      "mencoes": 8,
+      "likes_acumulados": 4
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 7,
+      "likes_acumulados": 23
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 6,
+      "likes_acumulados": 10
+    },
+    {
+      "ator": "Urna eletrônica",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "MBL",
+      "mencoes": 2,
+      "likes_acumulados": 5
+    },
+    {
+      "ator": "Donald Trump",
+      "mencoes": 1,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "Alexandre de Moraes",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "TSE",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 13,
+    "comentarios_distintos": 13,
+    "faixas_decimais": [
+      4,
+      2,
+      3,
+      1,
+      0,
+      2,
+      1,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "00:40",
+        "segundos": 40,
+        "autor": "@ian849",
+        "likes": 1,
+        "texto": "0:40 Desculpa por falar assim, Edson quem foi  o otário próximo a você que perdeu (MUITO) dinheiro em apostas esportivas?  Eu sou contra cassino porque é muito idiota você espera a vitória em um jogo somente com um cliqu"
+      },
+      {
+        "minuto": "00:52",
+        "segundos": 52,
+        "autor": "@diegocunha8086",
+        "likes": 0,
+        "texto": "0:52 Na verdade, uma MP entra em vigor a partir da sua publicação, ou seja, atualmente, as bets estão realmente proibidas. Porém, se não houver aprovação pelo Congresso Nacional, no prazo para tal, ela caduca e perde a v"
+      },
+      {
+        "minuto": "01:28",
+        "segundos": 88,
+        "autor": "@Guimamts",
+        "likes": 1,
+        "texto": "1:28 não tem essa possibilidade de caducar caso ela não seja votada, se ela não for votada no prazo as casas co CN vão ser trancadas até eles votarem"
+      },
+      {
+        "minuto": "01:32",
+        "segundos": 92,
+        "autor": "@gustavonmira",
+        "likes": 2,
+        "texto": "Ela precisa ser votada para ser convertida em lei, não para entrar em vigor 1:32"
+      },
+      {
+        "minuto": "02:32",
+        "segundos": 152,
+        "autor": "@adonniscarreira3953",
+        "likes": 2,
+        "texto": "2:32 Fake News, lula permitiu para roubar em impostos e o mesmo para tentar ganhar votos proibiu"
+      },
+      {
+        "minuto": "02:40",
+        "segundos": 160,
+        "autor": "@cezara.martins4033",
+        "likes": 1,
+        "texto": "Como assim, no minuto 02:40 vc disse que o governo Lula foi o primeiro a se atentar a criar uma regulação, mecanismos de coibir e cobrar impostos e menos de um minuto depois diz que não fez nada durante o primeiro mandat"
+      },
+      {
+        "minuto": "03:40",
+        "segundos": 220,
+        "autor": "@caiotiburtius",
+        "likes": 1,
+        "texto": "3:40 foi feito sim Castrinho, dá uma pesquisada. Ele tentou coibir com regulamentação, em 2024 tomou medidas e falou em entrevista que  se não funcionassem para diminuir os danos iria proibir"
+      },
+      {
+        "minuto": "03:40",
+        "segundos": 220,
+        "autor": "@joaoaw",
+        "likes": 0,
+        "texto": "Quanto às 3:40, é meio claro que o Lula não teve, tem ou terá poder algum dentro do congresso para passar uma medida dessas. Restou mesmo só essa jogada de desespero que muito provavelmente vai ser picotada. \n\nAh e lembr"
+      },
+      {
+        "minuto": "04:05",
+        "segundos": 245,
+        "autor": "@jonatascrmo",
+        "likes": 1,
+        "texto": "4:05 o mercado e restaurante reclamar de menos consumo pode ser efeitos das canetinhas, la fora já está mais evidente essa correlação"
+      },
+      {
+        "minuto": "06:41",
+        "segundos": 401,
+        "autor": "@yannbrian2790",
+        "likes": 1,
+        "texto": "6:41 Vai achando que isso já não é INTENCIONAL do governo atual. Isso é tudo pra inglês ver. O Haddad não vai soltar esse osso."
+      },
+      {
+        "minuto": "09:07",
+        "segundos": 547,
+        "autor": "@guix062",
+        "likes": 0,
+        "texto": "9:07 Essa galera toda aí, fingiu que não tá vendo, resumindo em letras maiusculas, tavam enchendo o rabo de dinheiro de bet, ou roubando dinheiro público."
+      },
+      {
+        "minuto": "09:20",
+        "segundos": 560,
+        "autor": "@renecaldovino1903",
+        "likes": 0,
+        "texto": "9:20 a real é que eles tão pouco se fodendo"
+      },
+      {
+        "minuto": "10:53",
+        "segundos": 653,
+        "autor": "@BrunoBR-h4m",
+        "likes": 0,
+        "texto": "10:53 agora o Jon Vlogs vai ter que comer filé mignon em vez de picanha e camarão"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 4.06,
+    "h_char_mediana": 4.17,
+    "abaixo_limiar_sintetico": 11,
+    "reacao_afetiva_sem_conteudo": 4
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgxOOnNO0UYgHnzG0Dp4AaABAg",
+        "author": "@gameboy0741",
+        "author_id": "UCtt5bRbBf2Nbf7UziJ9ifSA",
+        "text": "Se tivesse eleição todo ano, Brasil seria um paraíso",
+        "likes": 923,
+        "timestamp": 1790449200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz-di-kqU4dmcqO-6l4AaABAg",
+        "author": "@RobsonDornelles",
+        "author_id": "UCoLFgRyRjMw3q1zJneDdxiA",
+        "text": "Vale lembrar que o próprio youtube tava LOTADO de anúncio de bet...",
+        "likes": 439,
+        "timestamp": 1790449200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxr7cfctYF4wIsWDVJ4AaABAg",
+        "author": "@henriquepseixas4239",
+        "author_id": "UCRZfMAeFlgVZc5W2ZxoeYVA",
+        "text": "O Davi Brito fechando parceria com bet um dia depois das bets serem proibidas é realmente algo",
+        "likes": 333,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyRWG3qztuNcmCrO4R4AaABAg",
+        "author": "@davijuda213",
+        "author_id": "UCGcyu_BUNzbCoCk1gyF_DRQ",
+        "text": "se é por motivo eleitoral ou não. o importante é que acabou essa porcaria de bet. o problema é que o congresso vai voltar atrás",
+        "likes": 315,
+        "timestamp": 1790449200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyacbbmACGk8QE5Iv14AaABAg",
+        "author": "@casielinacio9346",
+        "author_id": "UCLko4ApkmnctUXfqxx6o2jw",
+        "text": "Aleluia, eu não preciso mais ver aquela propaganda da Brasino.",
+        "likes": 183,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx3fiFY2QjNQTnMBcN4AaABAg",
+        "author": "@BrunoFiorenza7",
+        "author_id": "UCx1CPD8_cltR8NXVnEaJf2A",
+        "text": "Lembrando que o congresso barrou o aumento do imposto sobre  as BETS esse ano, que seria pra financiar a PF. Entao que acabe essa merda de bet.",
+        "likes": 129,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzJQNztnxOUfj8LI8F4AaABAg",
+        "author": "@Vinicius-h7s1c",
+        "author_id": "UCgKu03SAc2XKFiH-Uih3COg",
+        "text": "Mauro Beting foi banido do Brasil.",
+        "likes": 117,
+        "timestamp": 1790449200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgysNPUD2hMBK4LqoVZ4AaABAg",
+        "author": "@anderssonfs",
+        "author_id": "UCHo2j7m6bYDpGHGGx6eaqGA",
+        "text": "Eleitoreira, mas necessária. Temos 8 dias pra pensar em mudar esse congresso, pra que medidas como essa sejam aprovadas e que leis que beneficiam o população (e não meia dúzia de milionarios) sejam criadas.  Está na hora de pararmos de colocar palhaços, ex-bbbs e gente com apelidos ridiculos, como nome de caneta por exemplo, pra decidir coisa séria nesse país.",
+        "likes": 114,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwPuAKqfe9tPiUrxUt4AaABAg",
+        "author": "@Paranhos1981",
+        "author_id": "UCRngW9aI7bSnUWqhPo2_iOQ",
+        "text": "Pô Castrinho você tem o coração muito puro mesmo, esperar articulação de deputados e senadores para o fim das bets, eles mesmos estão ganhando dinheiro com isso, a própria PF tem várias investigações que isso é muito comum, aliás comum demais.",
+        "likes": 97,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxQAXPOAbbxiZsLggV4AaABAg",
+        "author": "@JorgediLima",
+        "author_id": "UC6-LrtiY77KggQf_nMmqQXQ",
+        "text": "2026 09 26 15 11 15\n\nOs aliens estão vindo?",
+        "likes": 86,
+        "timestamp": 1790449200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy0rqHJBGIRkKBNBcZ4AaABAg",
+        "author": "@cassiano.mp3",
+        "author_id": "UC9gMUofw5WyNF6tpF88xCrw",
+        "text": "Achei ótima essa reflexão que o Edson fez, porque é claramente uma medida populista do Lula. Muita gente tá criticando por conta disso, mas ainda assim apoio a medida, porque Bolsonaro ficou na presidência por quatro anos e nunca quis proibir nem sequer regulamentar as bets. O choro que estamos vendo na internet está vindo em grande parte de quem apostava ou ganhava dinheiro com apostas. Se por acaso existir algum time de futebol que dependa das bets pra existir, espero que vão todos à falência. Não é justo uma instituição existir com base na destruição de milhões de famílias.",
+        "likes": 82,
+        "timestamp": 1790449200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxAoIcTZgfPfAiqk0R4AaABAg",
+        "author": "@PauloOrtib",
+        "author_id": "UC-Xz4bd2Sqg9RZBFr0SIdJw",
+        "text": "Lobby em Brasília deveria ser crime com pena de morte.",
+        "likes": 77,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzj3KTukoNI7zB6AKl4AaABAg",
+        "author": "@jo_de_aveiro",
+        "author_id": "UCJZ6CxG6U_CEiNlgOZceEyg",
+        "text": "75% da população é contra as Bets. Deveríamos fazer nossa parte... se formos às ruas fazer a mesma pressão que foi feita quando tentaram aprovar a PEC da blindagem o Brasil enterra as Bets com caixão e vela preta. Mas o povo não fará isso, lamentavelmente!",
+        "likes": 74,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxgSdzXafL3jEADsBZ4AaABAg",
+        "author": "@JoaoPedro90000",
+        "author_id": "UCPMTh0krjoTmwPou0GepP2g",
+        "text": "Tem que fazer perto da eleição mesmo. O povo finge que esquece o que o Lula faz antes das eleições. Cadê alguém falando da isenção do imposto de renda pra quem ganha menos de 5 mil, fim da obrigação da autoescola, aumento do bolsa família, benefícios para os motoristas de aplicativo como financiar um carro novo... Povo finge que esquece quando é longe de eleição",
+        "likes": 72,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyRWG3qztuNcmCrO4R4AaABAg.AbEFHG9mV6AAbENMsuhLN6",
+        "author": "@jpgarlippe",
+        "author_id": "UCvTisCcD0fGSLE_knYQoJcg",
+        "text": " @luishenrique8115  cara muda sim, se não tivesse propaganda a rodo é todo um aliciamento não teria tanta gente viciada. Não resolve todo o problema mas dizer que não muda nada tu tá maluco",
+        "likes": 43,
+        "timestamp": 1790456400,
+        "parent_id": "UgyRWG3qztuNcmCrO4R4AaABAg.AbEFHG9mV6AAbEJe0gr8Ff",
+        "is_reply": true
+      },
+      {
+        "id": "UgyoevmbXLsq3KddXq54AaABAg",
+        "author": "@paccarj",
+        "author_id": "UC8U0Em6SrLZbVgFiuSW4h2Q",
+        "text": "Aposto que não é o fim.",
+        "likes": 42,
+        "timestamp": 1790449200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwQ0tROVMNH2wD0MHB4AaABAg",
+        "author": "@SparkCortes",
+        "author_id": "UCpKkv7j_XcIbyVOuKmH3kjQ",
+        "text": "vai voltar as bets depois de 60 dias, é só uma medida provisória pra ganhar as eleições.",
+        "likes": 37,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx4iE-eX9NaTEbx1DB4AaABAg",
+        "author": "@belezariodenovo",
+        "author_id": "UCnQwxp1tIEmLmnDMz8K6VVA",
+        "text": "Tô nem aí se foi dias antes da eleição ou no início do mandato. Antes tarde do que nunca.",
+        "likes": 35,
+        "timestamp": 1790463600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz-di-kqU4dmcqO-6l4AaABAg.AbEEEYoFVeDAbEEykMrhHx",
+        "author": "@blackblk1522",
+        "author_id": "UCrmUk05rQQnBX46p9THIjAA",
+        "text": "Exatamente, ABSOLUTAMENTE toda a indústria do entretenimento no Brasil se beneficia do dinheiro das bets.",
+        "likes": 34,
+        "timestamp": 1790449200,
+        "parent_id": "Ugz-di-kqU4dmcqO-6l4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwO_vlOhl-YYMFXgT14AaABAg",
+        "author": "@leogomes6075",
+        "author_id": "UC8JMS_jxHKGpsozgK39h2zg",
+        "text": "Agora é com o congresso, vamos ver se eles são \"a favor da família\" mesmo",
+        "likes": 30,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyyh2cWP9eMbDgJkWF4AaABAg",
+        "author": "@Danielsouza-ng8vb",
+        "author_id": "UCdCEzn6s5lU6HI8W61rS4gQ",
+        "text": "sabe oq é interessante ? eu estava nesse momento mano, em outra abbba, assistindo a um podcast do raul sena falando sobre sso com o vilela kkkkk. E ele falou exatamente sobre isso. o podcast foi gravado antes da mp de ontem sabe ? E ele falava assim : Mano, como pode os poltcos aprovarem isso e nao terem nenhuma punicao ?!! Ai agora o camarada simplesmente derruba a parada e sai cantando de galo arrotando moral. isso é uma loucura. quer dizer, o cara vu a pessoa morrendo, tinha remedio para dar a populacao e nao o deu ! Escondeu ate a porr da eleicao !",
+        "likes": 29,
+        "timestamp": 1790449200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzkD3scldz5tuP6qUR4AaABAg",
+        "author": "@erick7701",
+        "author_id": "UCuMA1Zrs5lX4Ts0FcZkvI0g",
+        "text": "O Ed fazendo o título em códigos",
+        "likes": 29,
+        "timestamp": 1790449200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyRWG3qztuNcmCrO4R4AaABAg.AbEFHG9mV6AAbEX-H0eR0A",
+        "author": "@yelsew_",
+        "author_id": "UC5tlVotxQAtTD7tK6fhuIRA",
+        "text": "Que análise complexa e bem pensada a sua",
+        "likes": 27,
+        "timestamp": 1790460000,
+        "parent_id": "UgyRWG3qztuNcmCrO4R4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugydw4YQ_oCKN5Wvt1N4AaABAg",
+        "author": "@Tii2003",
+        "author_id": "UCNfDNdfpKJsV0Z0vroJb_cg",
+        "text": "Banir as Bets digitais é algo belo e muito necessário como nação. Bets vem batendo recordes de lucro na casa dos Bilhões anual, ou seja, bilhões em dinheiro sendo usado como engrenagem de corrupção, lavagem de dinheiro, manipulações e fortalecimento do crime organizado.\n.. Banir as Bets é algo extremamente necessário e benéfico ao ponto de remanejar esses Bilhões de reais nas mãos dos pequenos e médios comércios.",
+        "likes": 23,
+        "timestamp": 1790449200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxDcqhAQKPpOn_zHjN4AaABAg",
+        "author": "@aertonfreitas",
+        "author_id": "UCCbv9TEs1S9oj4jc8PDYhbQ",
+        "text": "Uma MP dessa, fora da época eleitoral seria apenas ignorada pelos deputados e senadores. Claro que é um uso eleitoral mas gera mais peso pra questão lançando nessa época. É uma boa estratégia do governo.",
+        "likes": 22,
+        "timestamp": 1790463600,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgzTqlcSDE6ArnLatsp4AaABAg",
+        "author": "@adonniscarreira3953",
+        "author_id": "UCeDrrTgitLunlXVzdZbox2g",
+        "text": "2:32 Fake News, lula permitiu para roubar em impostos e o mesmo para tentar ganhar votos proibiu",
+        "likes": 2,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyeZpiD-vqIwYUho1h4AaABAg",
+        "author": "@gustavonmira",
+        "author_id": "UCy123UcvqCV_VXEBZ-x0abQ",
+        "text": "Ela precisa ser votada para ser convertida em lei, não para entrar em vigor 1:32",
+        "likes": 2,
+        "timestamp": 1790449200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy_REIRKUzYFn_6hZl4AaABAg",
+        "author": "@cezara.martins4033",
+        "author_id": "UCzRRChXlbPEUvhgC4I0GMFQ",
+        "text": "Como assim, no minuto 02:40 vc disse que o governo Lula foi o primeiro a se atentar a criar uma regulação, mecanismos de coibir e cobrar impostos e menos de um minuto depois diz que não fez nada durante o primeiro mandato inteiro.",
+        "likes": 1,
+        "timestamp": 1790485200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgytfQGxyw2T1DIu71p4AaABAg",
+        "author": "@yannbrian2790",
+        "author_id": "UCJcu-88d6hNVcUW2XNutjJA",
+        "text": "6:41 Vai achando que isso já não é INTENCIONAL do governo atual. Isso é tudo pra inglês ver. O Haddad não vai soltar esse osso.",
+        "likes": 1,
+        "timestamp": 1790463600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwSdRU9kVCAuvhilJ54AaABAg",
+        "author": "@caiotiburtius",
+        "author_id": "UC-GXgD2s-yJfVusvOgjh3yA",
+        "text": "3:40 foi feito sim Castrinho, dá uma pesquisada. Ele tentou coibir com regulamentação, em 2024 tomou medidas e falou em entrevista que  se não funcionassem para diminuir os danos iria proibir",
+        "likes": 1,
+        "timestamp": 1790463600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgweYOy6nnBib7Od01d4AaABAg",
+        "author": "@jonatascrmo",
+        "author_id": "UC4FXZjLa8xDu0EFk92s_0EA",
+        "text": "4:05 o mercado e restaurante reclamar de menos consumo pode ser efeitos das canetinhas, la fora já está mais evidente essa correlação",
+        "likes": 1,
+        "timestamp": 1790463600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx9mAUNjP5FAFmA7RV4AaABAg",
+        "author": "@Guimamts",
+        "author_id": "UCrkLD5lRdlzR6T4mUsRyGxQ",
+        "text": "1:28 não tem essa possibilidade de caducar caso ela não seja votada, se ela não for votada no prazo as casas co CN vão ser trancadas até eles votarem",
+        "likes": 1,
+        "timestamp": 1790463600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzhYN9ErH0GbXmpmlp4AaABAg",
+        "author": "@ian849",
+        "author_id": "UCB10602WrTVlPOr3BfXuakA",
+        "text": "0:40 Desculpa por falar assim, Edson quem foi  o otário próximo a você que perdeu (MUITO) dinheiro em apostas esportivas?  Eu sou contra cassino porque é muito idiota você espera a vitória em um jogo somente com um clique na tela. O país vai \"sangrar\" e muito  tendo bet ou não. Eu acho engraçado as pessoas que  falam do governo como se os principais líderes políticos estivesse preocupados com a população.",
+        "likes": 1,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzdW8fCk_lQkNqATz14AaABAg",
+        "author": "@renecaldovino1903",
+        "author_id": "UC_Ej2W7lYLTbiEmGcBMGpMg",
+        "text": "9:20 a real é que eles tão pouco se fodendo",
+        "likes": 0,
+        "timestamp": 1790488800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzqIulsKJjxMLLOWpx4AaABAg",
+        "author": "@diegocunha8086",
+        "author_id": "UCI09NHm6QB_8SccQOqzDZbQ",
+        "text": "0:52 Na verdade, uma MP entra em vigor a partir da sua publicação, ou seja, atualmente, as bets estão realmente proibidas. Porém, se não houver aprovação pelo Congresso Nacional, no prazo para tal, ela caduca e perde a vigência.",
+        "likes": 0,
+        "timestamp": 1790463600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy-Y9rVRbo1flY9uRx4AaABAg",
+        "author": "@joaoaw",
+        "author_id": "UCcVILGd1fQDb0P-BzIZ0KyQ",
+        "text": "Quanto às 3:40, é meio claro que o Lula não teve, tem ou terá poder algum dentro do congresso para passar uma medida dessas. Restou mesmo só essa jogada de desespero que muito provavelmente vai ser picotada. \n\nAh e lembrando que o ganho dessas Bets vem massivamente dos jogos de cassino e não das apostas esportivas.",
+        "likes": 0,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw4QuixWMDzlKBbO694AaABAg",
+        "author": "@guix062",
+        "author_id": "UCPif42B-6vupUH64JSp1Z1g",
+        "text": "9:07 Essa galera toda aí, fingiu que não tá vendo, resumindo em letras maiusculas, tavam enchendo o rabo de dinheiro de bet, ou roubando dinheiro público.",
+        "likes": 0,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzcHh3dRTwDAHMyOZJ4AaABAg",
+        "author": "@BrunoBR-h4m",
+        "author_id": "UCUwXARszIka1V3qzvbA5z7Q",
+        "text": "10:53 agora o Jon Vlogs vai ter que comer filé mignon em vez de picanha e camarão",
+        "likes": 0,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgyaHR8xAB02W0RDtPB4AaABAg",
+        "author": "@mauriciobandeira888",
+        "author_id": "UCkzRA2-HPy3AaQD8haC5QnQ",
+        "text": "Medida Provisória para combater a criminalidade de uma forma  mais dura nao tem. \nÉ engraçado que no Brasil fomos educados (em sua maioria) a odiarmos Apostas, Cassinos e Bingos. Mas as lotericas estão ai rodando a mil 😅😅😅",
+        "likes": 0,
+        "timestamp": 1790493112,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzyg3a7F8A6xI1WsSl4AaABAg",
+        "author": "@CeloAlze",
+        "author_id": "UCO6axYvGFekWJjmSdbHo-8Q",
+        "text": "Edson esqueceu que o congresso é irrelevante nessa equação, se Lula for eleito, basta uma canetada do STF mesmo a contragosto do congresso.",
+        "likes": 0,
+        "timestamp": 1790491860,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzaNBn1vBwOfnIFxbx4AaABAg",
+        "author": "@gustavohenrique-ee3fv",
+        "author_id": "UCZ74Bp4tnkryfFFLsF4kPAA",
+        "text": "Me diz qual ação de politico que não é eleitoreira sendo que tudo que eles fazem é para atrair eleitor?",
+        "likes": 0,
+        "timestamp": 1790488800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgydDnsRvdIrvAXW7Oh4AaABAg",
+        "author": "@lincolnfiori",
+        "author_id": "UCgVOb54gNKYX37m6BCpvVoA",
+        "text": "A bancada das Bets no congresso é a maior que existe. Era para ter sido feito antes? Sim. Temer, Bolsonaro e Lula deviam ter feito isso antes. Quer acabar com as Bets? Eleja melhor os seus deputados. Com esse congresso você pode ficar tranquilo. Eles não vão querer acabar com as Bets pois ganham muito \"patrocinio\" das Bets",
+        "likes": 0,
+        "timestamp": 1790488800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzHHoFrwIJFowsKD254AaABAg",
+        "author": "@GB_NZ",
+        "author_id": "UCRGEWXlnRd_gSIJFXt8Vxvg",
+        "text": "Lobby é corrupção com nome \"chique\"",
+        "likes": 0,
+        "timestamp": 1790488800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy2O8psjpRRS1rp3XF4AaABAg",
+        "author": "@pataamada",
+        "author_id": "UCKMkTArenUYRZgYawHhzYPw",
+        "text": "Meu Deus, só queríamos um mundo mais justo. 😢 🐾 💛",
+        "likes": 0,
+        "timestamp": 1790488800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzj1OOEVR3QEieoidt4AaABAg",
+        "author": "@ricardodiniz2582",
+        "author_id": "UCW-y4QXTEcUI2sXiG1Sf5OA",
+        "text": "Viciado em jogo tem que ser tratado. Pela repercussão o tiro deu certo. 🙏",
+        "likes": 0,
+        "timestamp": 1790488800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxfJ6csfzOk1UAl-QF4AaABAg",
+        "author": "@azzaltoAI",
+        "author_id": "UCni3tC_pZucJGLhDYyRPuTw",
+        "text": "Lula ser releito ja era o Brasil",
+        "likes": 0,
+        "timestamp": 1790488800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyMapok8zBDDpvkKqF4AaABAg",
+        "author": "@fronteiralivre108",
+        "author_id": "UCyzhwAidhd1pgZrwfWY5NmQ",
+        "text": "Tô nem aí se é eleitoreira. É necessário. O Bolsonaro fez pior, ele baixou a gasolina sabendo q ia aumentar tudo de novo depois das eleições. Quem lembra?",
+        "likes": 0,
+        "timestamp": 1790488800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwY6JJzHe1kComPc814AaABAg",
+        "author": "@gusstsgussts9841",
+        "author_id": "UC9jSVhuMLvmNRv3S3nFUoDA",
+        "text": "A unica coisa q vc nao sacou é q a volta das bets pode ocorrer com lula tb. É ate mais provavel.",
+        "likes": 0,
+        "timestamp": 1790488800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugynn27KftwRfdvJdSZ4AaABAg",
+        "author": "@azzaltoAI",
+        "author_id": "UCni3tC_pZucJGLhDYyRPuTw",
+        "text": "Lula roubou ate as BETS",
+        "likes": 0,
+        "timestamp": 1790488800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxGOS9Abo0Iv8RQp-B4AaABAg",
+        "author": "@gusstsgussts9841",
+        "author_id": "UC9jSVhuMLvmNRv3S3nFUoDA",
+        "text": "A verdade é q o Lula foi malandro. Aceitou o negocio por 4 anos, tacou o foda-se e depois usou isso a seu favor proibindo. E, por baixo dos panos, pode estar com tudo articulado pra essa porra nao ser votada e voltar. Discordo da proibicao, mas parabens por ver a malandragem.",
+        "likes": 0,
+        "timestamp": 1790488800,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgxI06w_1f6R3BpjbVx4AaABAg.AbEHKe2_Ig0AbEQwXRdgF5",
+        "author": "@GabrielSantos-rg5rl",
+        "author_id": "UC3mcnPKFmPu6ZjVUbbEyVRA",
+        "text": "Ele é como a maioria dos políticos costuma ser,fica 3 anos de balbúrdia e no último ano ali perto das eleições ele começa a ver a lição de casa",
+        "likes": 0,
+        "timestamp": 1790456400,
+        "parent_id": "UgxI06w_1f6R3BpjbVx4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyJ_-63YmFfA7Cqvb94AaABAg",
+        "author": "@KevinMatheusgameplays",
+        "author_id": "UCFNS7cjruUXuzveyFyUW-RA",
+        "text": "Cada vez que entro no instagram eu tenho um motivo diferente para desinstala-lo. Os comentários do pessoal sobre essa MP Frágil e oportunista é mais um motivo.",
+        "likes": 0,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyacbbmACGk8QE5Iv14AaABAg.AbEHD4w5EJxAbEMmkWSDZG",
+        "author": "@iheightm",
+        "author_id": "UC8aJSEhinL60Thes5Ji95ow",
+        "text": "Kkkkkkk",
+        "likes": 0,
+        "timestamp": 1790452800,
+        "parent_id": "UgyacbbmACGk8QE5Iv14AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyacbbmACGk8QE5Iv14AaABAg.AbEHD4w5EJxAbEWsbsmwTq",
+        "author": "@carlosrobertomeireles4351",
+        "author_id": "UCDE2Ahlv-k85WhegJAWSo0A",
+        "text": "KOE KKKKKK",
+        "likes": 0,
+        "timestamp": 1790460000,
+        "parent_id": "UgyacbbmACGk8QE5Iv14AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyacbbmACGk8QE5Iv14AaABAg.AbEHD4w5EJxAbEpjY8lrDX",
+        "author": "@gabrielmendonca9580",
+        "author_id": "UCTbrLZvvwI5ebVF1Y5WgKZg",
+        "text": "Jogo da galera",
+        "likes": 0,
+        "timestamp": 1790470800,
+        "parent_id": "UgyacbbmACGk8QE5Iv14AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyacbbmACGk8QE5Iv14AaABAg.AbEHD4w5EJxAbEvZW7w6aT",
+        "author": "@almeida06BR",
+        "author_id": "UClD0-r3mdJMI7EFaDW0-xsg",
+        "text": "Brazino, o jogo da galera",
+        "likes": 0,
+        "timestamp": 1790474400,
+        "parent_id": "UgyacbbmACGk8QE5Iv14AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyacbbmACGk8QE5Iv14AaABAg.AbEHD4w5EJxAbEw4LG2bKm",
+        "author": "@stupidmuffin3719",
+        "author_id": "UCMJgiqYGAMWRL0cTOcWIsrg",
+        "text": "Brasino aparece muito no Xisvídeo",
+        "likes": 0,
+        "timestamp": 1790474400,
+        "parent_id": "UgyacbbmACGk8QE5Iv14AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwgBT8LCHWxNdrrRGB4AaABAg",
+        "author": "@naps_png",
+        "author_id": "UCNfED44P2lKNYbE6XGlujWg",
+        "text": "Foi uma jogada de mestre, porque agora os influenciadores que ganhavam muita grana com os anuncios, vão votar no partido do Bolsonaro pra voltar com as Bets novamente, o povo que é pobre e VICIADO vai achar uma boa também essa decisão\n\nPorém o povo que quer viver e estudar, criar conteúdo, quer o fim da escala 6x1, acha um absurdo o rombo do Vorcaro e o STF todo com o rabo preso, vai olhar pra isso tudo e nem vai ter tempo de pensar em quem votar... Vai ser 13 novamente, poucos dias de eleição, ninguém quer rico ficando mais rico e a manipulação dele foi suja dms.",
+        "likes": 0,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzPxw4AmJB4Tbb41E14AaABAg",
+        "author": "@Thalles_h12",
+        "author_id": "UC_GzPHe6adlLipeYdjsuL-g",
+        "text": "Alguém realmente vota em alguém só por proibir bet?",
+        "likes": 0,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzgQMgLP257BomfNqB4AaABAg.AbEH3gz7RAxAbEMfzeiDyv",
+        "author": "@Guts-d6a",
+        "author_id": "UCH68N68ZUXnioINenNlqtrA",
+        "text": "Esse texto todo pra dizer q a mídia é contra o lula?? Kkkkkkkkkkkkkk",
+        "likes": 0,
+        "timestamp": 1790452800,
+        "parent_id": "UgzgQMgLP257BomfNqB4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzgQMgLP257BomfNqB4AaABAg.AbEH3gz7RAxAbENYSMmEMc",
+        "author": "@pedroandreatta1699",
+        "author_id": "UC15YMiwQtJIaY-qKarbX6DA",
+        "text": "É uma boa estratégia se vc acha que vai perder e quer culpar alguém...",
+        "likes": 0,
+        "timestamp": 1790456400,
+        "parent_id": "UgzgQMgLP257BomfNqB4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzgQMgLP257BomfNqB4AaABAg.AbEH3gz7RAxAbEOq-GsJkE",
+        "author": "@glebrao",
+        "author_id": "UCQqziEB9E8qUbkImRXn4uwA",
+        "text": "​​ @pedroandreatta1699 Não sei se é uma boa estratégia ou não, mas muito jornalista da globo  genuinamente gosta de diversas atitudes do Lula, mas tem toda uma dezena de editores chefe, chefe de redação, chefe de núcleo jornalístico que detesta ele. \nNo fim do dia, o que a emissora vai jogar pra sociedade, são as linhas editoriais, não pedaços pontuais de um ou outro jornalista \"lulista\"",
+        "likes": 0,
+        "timestamp": 1790456400,
+        "parent_id": "UgzgQMgLP257BomfNqB4AaABAg.AbEH3gz7RAxAbENYSMmEMc",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@VitorMauricio-c2o",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "."
+      },
+      {
+        "autor": "@nuno-18",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "22"
+      },
+      {
+        "autor": "@mumuhshaq117",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "🎯"
+      },
+      {
+        "autor": "@iheightm",
+        "likes": 0,
+        "h_char": 0.59,
+        "chars": 7,
+        "emoji_puro": false,
+        "texto": "Kkkkkkk"
+      },
+      {
+        "autor": "@Arielsantondesign",
+        "likes": 0,
+        "h_char": 0.59,
+        "chars": 7,
+        "emoji_puro": false,
+        "texto": "Kkkkkkk"
+      },
+      {
+        "autor": "@eudesapsilva1324",
+        "likes": 15,
+        "h_char": 0.72,
+        "chars": 18,
+        "emoji_puro": false,
+        "texto": "Kkkkk😂😂😂😂😂👋🏻👋🏻👋🏻👋🏻"
+      },
+      {
+        "autor": "@wagner9527",
+        "likes": 1,
+        "h_char": 0.81,
+        "chars": 4,
+        "emoji_puro": false,
+        "texto": "Kkkk"
+      },
+      {
+        "autor": "@carlosrobertomeireles4351",
+        "likes": 0,
+        "h_char": 0.99,
+        "chars": 10,
+        "emoji_puro": false,
+        "texto": "KOE KKKKKK"
+      },
+      {
+        "autor": "@tecnotrecos1680",
+        "likes": 2,
+        "h_char": 1.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "Up"
+      },
+      {
+        "autor": "@Bernardo_DN",
+        "likes": 0,
+        "h_char": 1.55,
+        "chars": 9,
+        "emoji_puro": false,
+        "texto": "éfi kkkkk"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@luisfernando2888",
+        "likes": 0,
+        "h_char": 4.99,
+        "chars": 1107,
+        "emoji_puro": false,
+        "texto": "Sabe o que é o mais legal desse negócio todo? É que isso é uma medida DESESPERADA do Lula pra conseguir votos. E todo mundo fala do fim das bets, mas ninguém fala do qu veio junto que é o Desenrola onde o governo vai torrar 150bi do contribuinte pra comprar dívida do povo.\n\nO pior de tudo é que dar o fim pra bet por si só NÃO VAI DAR VOTO pro velho. Pq quem é contra de bet e já vai votar nele, não adianta. E quem não vai votar nele, não vai votar por isso pq é uma puta duma canalhice eleitoral. E pior: a peãozada semianalfabeta que torra o salário no tigrinho na hora do almoço no meio da obra, os esquisito fã de Virginia e afins vão ficar CONTRA ELE por ter acabado com isso. E quem, por algum motivo, ia votar nele e ganha dinheiro com bet VAI VOTAR EM OUTRO CANDIDATO.\n\nE ai vc tem uma coisa que O GOVERNO LIBEROU, EMPRESAS TORRARAM MILHÕES DE REAIS, clubes de futebol, influencers e afins JÁ ESTAVAM CONTANDO COM O DINHEIRO pra operacionalizar e DO NADA o governo muda a regra de novo. \n\nFoi feito nas coxa igual a 6x1 que foi votada PELA MESMA RAZÃO.\n\nDe fato, a única saída é o aeroporto mesmo."
+      },
+      {
+        "autor": "@davihipolito7",
+        "likes": 0,
+        "h_char": 4.89,
+        "chars": 596,
+        "emoji_puro": false,
+        "texto": "O foda é que toda decisão do governo parece ser feita de qualquer jeito, pode tudo ou não pode nada, nunca tem um planejamento, tudo é de dia para o outro, é logico que ia da merda. Se houvesse um projeto de desmame para ir removendo as bets do Brasil aos poucos o publico aceitaria bem mais facil.\n(NÃO DEVERIA NEM TER LIBERADO ESSA PORRA, MAS JA QUE LIBERARAM AGORA TENHAM UM PLANEJAMENTO PARA TIRAR).\n\nO Brasil é igual uma criança que você tem que tirar os doces, voce não arranca o doce da boca da criança e joga longe kkkkkkk, você vai diminuindo aos poucos, isso funciona para tudo na vida."
+      },
+      {
+        "autor": "@tauaneandrade8017",
+        "likes": 15,
+        "h_char": 4.81,
+        "chars": 297,
+        "emoji_puro": false,
+        "texto": "Isso coloca em nós a responsabilidade de não ficar só pensando no presidente. DEVEMOS ESCOLHER UM BOM CONGRESSO E SENADO. A eleição não acabou, AINDA TEMOS TEMPO, ESCOLHAM O CONGRESSO COM TANTA RESPONSABILIDADE COMO ESCOLHEMOS O PRESIDENTE TEMOS OITO DIAS AINDA. ESSE DEBATE É MAIS QUE NECESSÁRIO."
+      },
+      {
+        "autor": "@blog8020",
+        "likes": 2,
+        "h_char": 4.79,
+        "chars": 209,
+        "emoji_puro": false,
+        "texto": " @Jeferson_Rodrigues  Lula quer ARRECADAR MAIS e GASTAR MAIS. E as bets ajudam muito o Lula a ARRECADAR MAIS e GASTAR MAIS. É a mesma coisa você dizer que o Lula quer juros menores. KKkkk. Kkkkk. Kkkkk. Kkkkk."
+      },
+      {
+        "autor": "@emanuelarufo",
+        "likes": 0,
+        "h_char": 4.78,
+        "chars": 83,
+        "emoji_puro": false,
+        "texto": "Esse proibição foi tipo um ZAP do pai Lule? OS POLITICO TÃO JOGANDO TRUCO COM NOIS?"
+      },
+      {
+        "autor": "@midiasamigas",
+        "likes": 0,
+        "h_char": 4.76,
+        "chars": 90,
+        "emoji_puro": false,
+        "texto": "Manobras, primeiro foi as bets, hoje foi anunciado oelo Lul4 CANETA EMAGRECEDORA pelo SUS."
+      },
+      {
+        "autor": "@pedroandreatta1699",
+        "likes": 0,
+        "h_char": 4.75,
+        "chars": 441,
+        "emoji_puro": false,
+        "texto": "​ @JhonataPactio segue seu próprio conselho, o Estado não emite crédito, ele faz o controle da emissão de moeda e de títulos, não pode fazer isso para pagar o crédito em um ciclo infinito pq aumenta a inflação no mercado, isso destrói a moeda.\n\nA DBGG é de 10,9 trilhões, que dá 82,5% do PIB sendo que subiu 3,9% de janeiro até julho. É a maior dívida da história e projeções mostram que no caminho que estamos podemos chegar a 100% em 2027."
+      },
+      {
+        "autor": "@gui_p_mello",
+        "likes": 0,
+        "h_char": 4.74,
+        "chars": 274,
+        "emoji_puro": false,
+        "texto": "​​ @CLTPREMIUN Olha, vc é capaz, pesquisa no Google qual governo legalizou as bets. As bets foram legalizadas em 2018. Taxa das blusinhas é outra história, tem a ver com teto de gastos e pressão de gente tipo Luciano Hang e o dono da Riachuelo perdendo vendas pros chineses."
+      },
+      {
+        "autor": "@AndreLuisPBego",
+        "likes": 0,
+        "h_char": 4.72,
+        "chars": 203,
+        "emoji_puro": false,
+        "texto": "AEEEE VINI JR, agora pode bater Pênalti !!!! O que têm de jogador e time vendido é brincadeira, impossível confiar em um time patrocinado por Bets (Vendem jogo sim !!) ... é uma grande máfia a céu aberto"
+      },
+      {
+        "autor": "@2011methos",
+        "likes": 1,
+        "h_char": 4.71,
+        "chars": 175,
+        "emoji_puro": false,
+        "texto": "o LEGAL DE TUDO ISSO É, perceber que os próprios yt quee usam as bets, não sabem gerenciar sua $$, xD, da menos de 1 ano com toda a grana que conseguiram ja abrem falência xD."
+      }
+    ]
+  }
+}

@@ -1,0 +1,292 @@
+{
+  "resumo": {
+    "total_live_messages": 28664,
+    "total_video_comments": 2469,
+    "total_corpus": 31133
+  },
+  "multi_account_scripts": [
+    {
+      "texto": "ई दिल्ली में लोग किसी और चीज़ के बारे में बात नहीं कर रहे हैं।नई दिल्ली में लोग किसी और चीज़ के बारे में बात नहीं कर रहे हैं।ई दिल्ली में लोग किसी और चीज़ के बारे में बात नहीं कर रहे हैं।नई दिल्ली में",
+      "ocorrencias": 268,
+      "autores_distintos": 22,
+      "razao_autores": 0.08208955223880597
+    },
+    {
+      "texto": "kkkkkkkkk",
+      "ocorrencias": 104,
+      "autores_distintos": 93,
+      "razao_autores": 0.8942307692307693
+    },
+    {
+      "texto": "rip mbl",
+      "ocorrencias": 87,
+      "autores_distintos": 62,
+      "razao_autores": 0.7126436781609196
+    },
+    {
+      "texto": "kkkkkkkk",
+      "ocorrencias": 85,
+      "autores_distintos": 72,
+      "razao_autores": 0.8470588235294118
+    },
+    {
+      "texto": "kkkkkkkkkk",
+      "ocorrencias": 80,
+      "autores_distintos": 59,
+      "razao_autores": 0.7375
+    },
+    {
+      "texto": "kkkkkkkkkkk",
+      "ocorrencias": 76,
+      "autores_distintos": 74,
+      "razao_autores": 0.9736842105263158
+    },
+    {
+      "texto": "renan santos 14",
+      "ocorrencias": 73,
+      "autores_distintos": 35,
+      "razao_autores": 0.4794520547945205
+    },
+    {
+      "texto": "dito isso é 14",
+      "ocorrencias": 70,
+      "autores_distintos": 7,
+      "razao_autores": 0.1
+    },
+    {
+      "texto": "kkkkkkk",
+      "ocorrencias": 69,
+      "autores_distintos": 58,
+      "razao_autores": 0.8405797101449275
+    },
+    {
+      "texto": "mentiroso",
+      "ocorrencias": 67,
+      "autores_distintos": 57,
+      "razao_autores": 0.8507462686567164
+    },
+    {
+      "texto": "kkkkkkkkkkkk",
+      "ocorrencias": 67,
+      "autores_distintos": 53,
+      "razao_autores": 0.7910447761194029
+    },
+    {
+      "texto": "kkkkkkkkkkkkk",
+      "ocorrencias": 66,
+      "autores_distintos": 56,
+      "razao_autores": 0.8484848484848485
+    },
+    {
+      "texto": "kkkkkk",
+      "ocorrencias": 57,
+      "autores_distintos": 51,
+      "razao_autores": 0.8947368421052632
+    },
+    {
+      "texto": "kkkkkkkkkkkkkkk",
+      "ocorrencias": 54,
+      "autores_distintos": 50,
+      "razao_autores": 0.9259259259259259
+    },
+    {
+      "texto": "ई दिल्ली में लोग किसी और चीज़ के बारे में बात नहीं कर रहे हैं।नई दिल्ली में लोग किसी और चीज़ के बारे में बात नहीं कर रहे हैं।ई दिल्ली में लोग किसी और चीज़ के बारे में बात नहीं कर रहे हैं।नई दिल्लीं",
+      "ocorrencias": 54,
+      "autores_distintos": 17,
+      "razao_autores": 0.3148148148148148
+    },
+    {
+      "texto": "renan jack",
+      "ocorrencias": 49,
+      "autores_distintos": 28,
+      "razao_autores": 0.5714285714285714
+    },
+    {
+      "texto": "kkkkkkkkkkkkkk",
+      "ocorrencias": 46,
+      "autores_distintos": 45,
+      "razao_autores": 0.9782608695652174
+    },
+    {
+      "texto": "renan 14",
+      "ocorrencias": 44,
+      "autores_distintos": 39,
+      "razao_autores": 0.8863636363636364
+    },
+    {
+      "texto": "kkkkk",
+      "ocorrencias": 41,
+      "autores_distintos": 34,
+      "razao_autores": 0.8292682926829268
+    },
+    {
+      "texto": "você vai querer sim",
+      "ocorrencias": 41,
+      "autores_distintos": 21,
+      "razao_autores": 0.5121951219512195
+    }
+  ],
+  "cluster_metrics": {
+    "Cluster A: Flood de Urna / Spam ('14')": {
+      "amostras": 2849,
+      "entropia_media": 1.741,
+      "ttr_medio": 0.979,
+      "diagnostico": "Sintético / Automação / Script"
+    },
+    "Cluster B: Militância / Desqualificação ('Maluco/Surtado/Chora')": {
+      "amostras": 1413,
+      "entropia_media": 3.567,
+      "ttr_medio": 0.954,
+      "diagnostico": "Orgânico / Discurso Humano"
+    },
+    "Cluster C: Pejorativos MBL ('Felinas/3%/Omissão')": {
+      "amostras": 2497,
+      "entropia_media": 3.231,
+      "ttr_medio": 0.944,
+      "diagnostico": "Orgânico / Discurso Humano"
+    },
+    "Cluster D: Denúncia Probatória ('Provas/Documento/JAccuse/Verdade')": {
+      "amostras": 754,
+      "entropia_media": 3.894,
+      "ttr_medio": 0.911,
+      "diagnostico": "Orgânico / Discurso Humano"
+    },
+    "Cluster E: Denúncia Orgânica de Bots ('Bots/Gabinete/Coordenado')": {
+      "amostras": 2685,
+      "entropia_media": 3.315,
+      "ttr_medio": 0.962,
+      "diagnostico": "Orgânico / Discurso Humano"
+    }
+  },
+  "burst_records": [
+    {
+      "segundo": "2026-09-22 22:56:58",
+      "mensagens": 19
+    },
+    {
+      "segundo": "2026-09-22 22:57:04",
+      "mensagens": 18
+    },
+    {
+      "segundo": "2026-09-22 22:57:05",
+      "mensagens": 18
+    },
+    {
+      "segundo": "2026-09-22 21:20:26",
+      "mensagens": 17
+    },
+    {
+      "segundo": "2026-09-22 22:57:00",
+      "mensagens": 17
+    },
+    {
+      "segundo": "2026-09-22 21:19:59",
+      "mensagens": 16
+    },
+    {
+      "segundo": "2026-09-22 21:20:14",
+      "mensagens": 16
+    },
+    {
+      "segundo": "2026-09-22 22:55:15",
+      "mensagens": 16
+    },
+    {
+      "segundo": "2026-09-22 22:56:59",
+      "mensagens": 16
+    },
+    {
+      "segundo": "2026-09-22 22:57:11",
+      "mensagens": 16
+    }
+  ],
+  "disarm_ttps": [
+    {
+      "ttp_id": "T0015",
+      "nome": "Astroturfing (Consenso Artificial)",
+      "evidencia_observada": "29 frases padronizadas disparadas por múltiplos usuários (>5 perfis por frase)",
+      "grau_certeza": "Alto (95%)"
+    },
+    {
+      "ttp_id": "T0016",
+      "nome": "Flooding / Narrative Drowning (Sufocamento de Pauta)",
+      "evidencia_observada": "2.824 mensagens de disparo do número '14' com baixa entropia de Shannon (1.81) para ocultar denúncias",
+      "grau_certeza": "Crítico (99%)"
+    },
+    {
+      "ttp_id": "T0020",
+      "nome": "Discrediting the Messenger / Gaslighting (Tática da Descrença)",
+      "evidencia_observada": "1.668 ataques chamando Nando Moura de 'maluco', 'surtado' e 'doente mental' sem contrapor documentos",
+      "grau_certeza": "Crítico (98%)"
+    },
+    {
+      "ttp_id": "T0038",
+      "nome": "Narrative Distraction / Second Screen Operation",
+      "evidencia_observada": "228 alertas no chat apontando abertura de contra-live simultânea de Renato Battista no Inteligência Ltda",
+      "grau_certeza": "Confirmado por Telemetria (100%)"
+    },
+    {
+      "ttp_id": "T0042",
+      "nome": "Platform Abuse / Weaponized Moderation (Derrubada)",
+      "evidencia_observada": "Superchats pagos e conclamação no chat para denunciar o Flow ao YouTube por 'desinformação'",
+      "grau_certeza": "Confirmado por Doações Auditadas (100%)"
+    }
+  ],
+  "ach_evaluation": {
+    "hypotheses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Comando Centralizado",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing de Gabinete)"
+    },
+    "matrix": [
+      {
+        "evidencia": "E1: 2.824 disparos de '14' em blocos de alta velocidade com entropia < 2.0",
+        "H1": "I (Inconsistente)",
+        "H2": "I (Inconsistente)",
+        "H3": "C (Consistente)"
+      },
+      {
+        "evidencia": "E2: Dezenas de frases idênticas distribuídas por perfis distintos",
+        "H1": "I (Inconsistente)",
+        "H2": "I (Inconsistente)",
+        "H3": "C (Consistente)"
+      },
+      {
+        "evidencia": "E3: Contra-live simultânea no podcast Inteligência Ltda (Vilela)",
+        "H1": "I (Inconsistente)",
+        "H2": "I (Inconsistente)",
+        "H3": "C (Consistente)"
+      },
+      {
+        "evidencia": "E4: Incitação e Superchats conclamando denúncia em massa por ToS",
+        "H1": "I (Inconsistente)",
+        "H2": "C (Consistente)",
+        "H3": "C (Consistente)"
+      },
+      {
+        "evidencia": "E5: Denúncia espontânea de mais de 239 espectadores identificando os bots",
+        "H1": "I (Inconsistente)",
+        "H2": "I (Inconsistente)",
+        "H3": "C (Consistente)"
+      },
+      {
+        "evidencia": "E6: Perfil de autor enviando 196 mensagens isoladas (@bedavi88)",
+        "H1": "I (Inconsistente)",
+        "H2": "C (Consistente)",
+        "H3": "C (Consistente)"
+      },
+      {
+        "evidencia": "E7: Alinhamento milimétrico com o argumento 'é louco / foi condenado'",
+        "H1": "I (Inconsistente)",
+        "H2": "C (Consistente)",
+        "H3": "C (Consistente)"
+      }
+    ],
+    "inconsistencies": {
+      "H1": 7,
+      "H2": 4,
+      "H3": 0
+    },
+    "winning_hypothesis": "H3: Operação de Influência Coordenada (CIB / Astroturfing de Gabinete)"
+  }
+}

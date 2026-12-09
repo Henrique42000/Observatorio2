@@ -1,0 +1,883 @@
+{
+  "video_id": "GD75FsA0Lvc",
+  "gerado_em": "2026-11-09 03:34:07 BRT",
+  "total_comentarios": 155,
+  "autores_unicos": 101,
+  "duracao_video_seg": 1444,
+  "curtidas": {
+    "total_likes": 525,
+    "media": 3.39,
+    "mediana": 1,
+    "maximo": 48,
+    "gini": 0.6793,
+    "pct_zero_likes": 31.0,
+    "concentracao_top5_pct": 32.0,
+    "concentracao_top10_pct": 42.1,
+    "concentracao_top10pct_pct": 49.9
+  },
+  "threads": {
+    "comentarios_raiz": 74,
+    "respostas": 81,
+    "taxa_resposta_pct": 52.3,
+    "raizes_com_resposta": 54,
+    "max_respostas_em_uma_raiz": 7,
+    "top_raizes": [
+      {
+        "raiz_id": "UgwbiIUgA5geDf_-Slp4AaABAg.AbEAslCeYzOAbESNRFFjj4",
+        "autor_raiz": "@josiperez3178",
+        "respostas": 7,
+        "texto_raiz": "​ @Gabriel-u2j3u Lula regulamentou  - nem imposto pagava! Temer aprovou as bets no fim de 2017, Bolsonsro deixou as bets correr sem regular. Mesmo reguladas pel"
+      },
+      {
+        "raiz_id": "Ugy4OYbq5Z3vxetRqnh4AaABAg.AbEMUGzvW-QAbEq3YmZ3BK",
+        "autor_raiz": "@lucasantunes27",
+        "respostas": 3,
+        "texto_raiz": "E quem vai pagar os mais de R$ 10 bilhões de arrecadação que as bets geravam em impostos??? Ou o governo vai simplesmente cortar isso do orçamento???\n\nEu não so"
+      },
+      {
+        "raiz_id": "Ugx5RYniMjrItK7DbzR4AaABAg",
+        "autor_raiz": "@LOGHAN_MORESCO",
+        "respostas": 3,
+        "texto_raiz": "Entregou a eleição pro Flávio os influenciadores tudo tão indignados que vão parar de ganhar dinheiro de casas"
+      },
+      {
+        "raiz_id": "Ugy27Gwg5BZ0NMR16OR4AaABAg",
+        "autor_raiz": "@teresaarbocese7778",
+        "respostas": 3,
+        "texto_raiz": "Kkkk  não vou ele mesmo q regulamentou?"
+      },
+      {
+        "raiz_id": "UgwbiIUgA5geDf_-Slp4AaABAg",
+        "autor_raiz": "@guilhermerosenvald4083",
+        "respostas": 3,
+        "texto_raiz": "Proibição total é o correto!!!"
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@thiagodarochajorge",
+        "respostas": 10
+      },
+      {
+        "autor": "@Casadoprime",
+        "respostas": 6
+      },
+      {
+        "autor": "@josiperez3178",
+        "respostas": 5
+      },
+      {
+        "autor": "@lucasantunes27",
+        "respostas": 4
+      },
+      {
+        "autor": "@ajsg",
+        "respostas": 3
+      },
+      {
+        "autor": "@alexgnial1",
+        "respostas": 3
+      },
+      {
+        "autor": "@adriano-51-cg",
+        "respostas": 3
+      },
+      {
+        "autor": "@erikkernfeldbentenmullerla1732",
+        "respostas": 3
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@FernandoAlex-c4u",
+        "comentarios": 4
+      },
+      {
+        "autor": "@jandirasouza6265",
+        "comentarios": 3
+      },
+      {
+        "autor": "@andersonperito",
+        "comentarios": 2
+      },
+      {
+        "autor": "@josiperez3178",
+        "comentarios": 2
+      },
+      {
+        "autor": "@guilhermerosenvald4083",
+        "comentarios": 2
+      },
+      {
+        "autor": "@Coruja_Sistemas",
+        "comentarios": 1
+      },
+      {
+        "autor": "@SuperHarumaki",
+        "comentarios": 1
+      },
+      {
+        "autor": "@apolozeus555",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 99,
+      "tecnico": 29,
+      "escarnio": 16,
+      "indignacao": 6,
+      "elogio": 5
+    },
+    "percentual": {
+      "neutro": 63.9,
+      "tecnico": 18.7,
+      "escarnio": 10.3,
+      "indignacao": 3.9,
+      "elogio": 3.2
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Lula",
+      "mencoes": 32,
+      "likes_acumulados": 85
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 6,
+      "likes_acumulados": 15
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 5,
+      "likes_acumulados": 22
+    },
+    {
+      "ator": "Marco Rubio",
+      "mencoes": 1,
+      "likes_acumulados": 3
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 1,
+      "likes_acumulados": 4
+    },
+    {
+      "ator": "STF",
+      "mencoes": 1,
+      "likes_acumulados": 6
+    },
+    {
+      "ator": "Donald Trump",
+      "mencoes": 1,
+      "likes_acumulados": 4
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 0,
+    "comentarios_distintos": 0,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": []
+  },
+  "entropia": {
+    "h_char_media": 3.981,
+    "h_char_mediana": 4.1,
+    "abaixo_limiar_sintetico": 2,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgwbiIUgA5geDf_-Slp4AaABAg",
+        "author": "@guilhermerosenvald4083",
+        "author_id": "UC8rpn-oArasrzaI8wpaXZTw",
+        "text": "Proibição total é o correto!!!",
+        "likes": 48,
+        "timestamp": 1790449200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy4OYbq5Z3vxetRqnh4AaABAg",
+        "author": "@metrocartao",
+        "author_id": "UC1WIgsw_EtE6I-biOYsjM2A",
+        "text": "Tem que acabar e pronto.",
+        "likes": 39,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgylAiXW8uu4gGdSP1J4AaABAg",
+        "author": "@cristinaiosuke1648",
+        "author_id": "UCnptcnR7Wg10PS0yUyOC1Tg",
+        "text": "O fundo do poço é ver influencers chorando falando que suas famílias vão ser prejudicadas. Não dá.",
+        "likes": 36,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwFj2yKZIsQdKEsfHx4AaABAg",
+        "author": "@Península_Oculta",
+        "author_id": "UCU7qM8PPBir-oFjKAl9fBBg",
+        "text": "Uma medida ótima, histórica, nacionalista e eleitoreira, ganhou meu voto e meu coração",
+        "likes": 32,
+        "timestamp": 1790449200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxbAb8QQBmmOqKmsaF4AaABAg",
+        "author": "@arcoira6636",
+        "author_id": "UC2QK5x_uo8BHOeiywIwvUAQ",
+        "text": "Coiotao rebobinou no começo kkk",
+        "likes": 13,
+        "timestamp": 1790449200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwgfqMZJSOIPLs35-l4AaABAg",
+        "author": "@vannylee",
+        "author_id": "UCHzDs7WTFSYO3ABLs3jVSOA",
+        "text": "Golaço do Lula!",
+        "likes": 12,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxi-_HWjDdpf0amk4R4AaABAg",
+        "author": "@dj_coruja_da_noite29",
+        "author_id": "UC8Siz88qNbrSrAQnrUo_apA",
+        "text": "Eu acho que o fim das casas de aposta seja lá esportiva né de cota fixa como for acho que não está errado eu acho que isso precisa ser feito mesmo porque esporte é uma coisa de jogos de azar e apostas são outras coisas cara o que nós tivemos de brasileiros apostando que a seleção brasileira não ia ganhar e jogador de futebol ganhar em cima disso chega a ser sinistro máfia",
+        "likes": 11,
+        "timestamp": 1790449200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwVnbcvioGDcKkyhgh4AaABAg",
+        "author": "@lucasbelucas",
+        "author_id": "UCIl_XokJV9zr0V3dB-oJBKA",
+        "text": "up para o engajamento!",
+        "likes": 11,
+        "timestamp": 1790449200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyXC2dOBxMw6W6MqRB4AaABAg",
+        "author": "@alexandretnn2978",
+        "author_id": "UC_UZQIBvK0ie7rPqNimaZYg",
+        "text": "O preço da outorga  ou qualquer licenciamento eles já lucracram, manda os donos das bets ir pra casa do chapéu.",
+        "likes": 10,
+        "timestamp": 1790449200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwUgbuyIeB5lLE_szF4AaABAg",
+        "author": "@luizcarlosaraujo8920",
+        "author_id": "UCuRZBpJJ084tsdMs9LzXAlw",
+        "text": "O lobby no Congresso será fortíssimo e não temos um Congresso do Povo. Fiquemos atentos!",
+        "likes": 9,
+        "timestamp": 1790470800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwbiIUgA5geDf_-Slp4AaABAg.AbEAslCeYzOAbELJo_CIrU",
+        "author": "@Casadoprime",
+        "author_id": "UCEI_CMOdSEMCDAkgswTZMlw",
+        "text": "Que governo bonzinho. Eles só não sabiam que as bets faziam mal ao povo em 2023. Aí, por pura coincidência, justamente antes da eleição, descobriram o mal que elas causam. Mas, em vez de criar uma lei que respeitasse o prazo dos contratos e realmente acabasse com as bets da forma correta, criaram uma MP que sabem que vai caducar depois da eleição. Assim, podem voltar a arrecadar os impostos, jogar a culpa na oposição e ainda posar de preocupados com o povo.\r\n\r\nE pode ter certeza de que vai ter gente fingindo que acreditou nessa narrativa, porque acreditar de verdade é difícil de imaginar. E é exatamente a mesma coisa agora, vocês sabem muito bem que não estão fazendo isso pelo bem do povo, mas por causa da eleição.",
+        "likes": 9,
+        "timestamp": 1790456400,
+        "parent_id": "UgwbiIUgA5geDf_-Slp4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy9sLbEuqIOBRy8Hl14AaABAg",
+        "author": "@StraussBR",
+        "author_id": "UCRoz4-pcvl4TQ2qYfOu5ltg",
+        "text": "Ta certo não trouxe nada de bom essa porcaria só influenciador pilantra enganando as pessoas",
+        "likes": 8,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwbiIUgA5geDf_-Slp4AaABAg.AbEAslCeYzOAbERV6xgPwA",
+        "author": "@Gabriel-u2j3u",
+        "author_id": "UChGnGdAC2F3zMJAKb0yLi5g",
+        "text": "E por que ele não proibiu em 2023, em vez de regulamentar, já que se preocupa tanto com o mal que isso faz ao povo? Tá na cara que ele só fez isso por causa da eleição, sem se importar com as consequências negativas causadas pela insegurança jurídica e pelo confisco ( coisa de ditadura), já que o governo confirmou que não vai devolver o dinheiro pago pelas bets para funcionar durante cinco anos.",
+        "likes": 8,
+        "timestamp": 1790460000,
+        "parent_id": "UgwbiIUgA5geDf_-Slp4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwbiIUgA5geDf_-Slp4AaABAg.AbEAslCeYzOAbETBiai3vi",
+        "author": "@Gabriel-u2j3u",
+        "author_id": "UChGnGdAC2F3zMJAKb0yLi5g",
+        "text": " @josiperez3178  Final de 2026 e ainda tem gente com a cara de pau de mandar, mas e o Bolsonaro 😂😂😂😂. E convenientemente ignorando uma certa coisinha que paralisou o mundo inteiro",
+        "likes": 8,
+        "timestamp": 1790460000,
+        "parent_id": "UgwbiIUgA5geDf_-Slp4AaABAg.AbEAslCeYzOAbESNRFFjj4",
+        "is_reply": true
+      },
+      {
+        "id": "UgwbiIUgA5geDf_-Slp4AaABAg.AbEAslCeYzOAbETuxJ8N77",
+        "author": "@Casadoprime",
+        "author_id": "UCEI_CMOdSEMCDAkgswTZMlw",
+        "text": " @josiperez3178  E por pura coincidência ele só foi descobrir o mal que as bets fazem às vésperas da eleição. E em vez de criar uma lei como na Inglaterra, que deu um prazo de 3 anos e que realmente resolveria o problema das bets, ele preferiu criar uma MP que vai gerar inúmeras ações na Justiça e que muito provavelmente vai caducar. Aí ele vai voltar a receber os impostos e ainda vai colocar a culpa na oposição, e você e outros militantes vão fingir que acreditam e vão defender com unhas e dentes. Kkkkkkk",
+        "likes": 8,
+        "timestamp": 1790460000,
+        "parent_id": "UgwbiIUgA5geDf_-Slp4AaABAg.AbEAslCeYzOAbESNRFFjj4",
+        "is_reply": true
+      },
+      {
+        "id": "UgzALLrovwZWTUpb3iN4AaABAg",
+        "author": "@TheMarrinho",
+        "author_id": "UCp-r3I1Vo8WErO47jYzJYdg",
+        "text": "O mais indignado é o Betano F.C. rsrsrs que vai deixar de ser DONO do campeonato e do VAR kķkkkkkkkkkk",
+        "likes": 7,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxNmw9_BKY35ovkmW14AaABAg",
+        "author": "@sidneidiniz3328",
+        "author_id": "UCDRbsUAJngKKM4TtpkAuSPw",
+        "text": "Quero ver quem vai votar contra.",
+        "likes": 7,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwbiIUgA5geDf_-Slp4AaABAg.AbEAslCeYzOAbESqJA1TKZ",
+        "author": "@Arnaldo0808",
+        "author_id": "UCtk0aFwMOIruNLG2R9Ke2Pw",
+        "text": " @Casadoprime  Golpe tá aí, cai quem quer 😂. E como você disse é tão na cara que fica difícil acreditar que pessoas como a julienossola realmente não saibam disso. No fim elas simplesmente aceitam tudo quando o assunto é defender o político de estimação. É triste e engraçado ao mesmo tempo kkkkkkk.",
+        "likes": 7,
+        "timestamp": 1790460000,
+        "parent_id": "UgwbiIUgA5geDf_-Slp4AaABAg.AbEAslCeYzOAbELJo_CIrU",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx8fKaIBH5l57WyFBp4AaABAg",
+        "author": "@joaohenriquedamasceno7706",
+        "author_id": "UCOfZgpOrGamPApyXTEa3yuw",
+        "text": "Enquanto a Scamparini grava dos telhados do Vaticano, Bruninho grava das masmorras. 🤣🤣🤣",
+        "likes": 6,
+        "timestamp": 1790467200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz8TUhs9d-8KDIgDcd4AaABAg",
+        "author": "@josiperez3178",
+        "author_id": "UC3jSsKqTqIKAcHG1SKK60UQ",
+        "text": "Talvez a falta da arrecadação de impostos com as bets se resolva com o aumento do consumo, principalmente em alimentação... e com a economia na Saúde devida aos problemas mentais que as bets geram no apostador e suas famílias.",
+        "likes": 6,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzMqHA6KVUfSuSLKZt4AaABAg",
+        "author": "@sardinhassa",
+        "author_id": "UC0Tr7UpNfeVsMZIJWk9fX1g",
+        "text": "Pela primeira vez na vida eu vejo o PT fazer algo correto. \nParabéns!",
+        "likes": 6,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzmc_ATLY4vJPr2Zvd4AaABAg",
+        "author": "@LuisFernando-sh2lp",
+        "author_id": "UCTGyaIDP47De8D1p9QEBW4w",
+        "text": "POV; as bets nao vao acabar e so o lula tentando mudar o foco do debate do STF pra BETS    quem nao entendeu é ingenuo",
+        "likes": 6,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwbiIUgA5geDf_-Slp4AaABAg.AbEAslCeYzOAbERo4W8zwK",
+        "author": "@FogasDoRole",
+        "author_id": "UC8dNsBZHAE7Qksz0JYM4JXw",
+        "text": " @julienossola  Toma vergonha nessa cara. Teria sido muito mais fácil, menos polêmico e não teria causado prejuízo à reputação do Brasil e financeiro a várias empresas e pessoas, se isso tivesse sido feito em 2023. Mas ele não fez porque não está nem aí para o povo. Na época, o que importava era arrecadar mais impostos para tentar diminuir o rombo do governo. Agora, com o desespero de perder a eleição, resolveu fazer isso e ainda tem gado defendendo esse absurdo.",
+        "likes": 6,
+        "timestamp": 1790460000,
+        "parent_id": "UgwbiIUgA5geDf_-Slp4AaABAg.AbEAslCeYzOAbEOWJ5rPSj",
+        "is_reply": true
+      },
+      {
+        "id": "UgwuJe7CG6EJ8AH2l3t4AaABAg",
+        "author": "@Douglas77-g1g",
+        "author_id": "UCMdn7VSXKB5gN-B68YNp3BQ",
+        "text": "Boa tarde tv coiote, sou 13, mas painho deu um tiro no pé 😂. Só era pra ele acabar com o tigrinho, mas caiu na conversa da Tábata 🤡🤡🤡",
+        "likes": 6,
+        "timestamp": 1790449200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy4OYbq5Z3vxetRqnh4AaABAg.AbEMUGzvW-QAbEq3YmZ3BK",
+        "author": "@lucasantunes27",
+        "author_id": "UCVjamcs-FPcPRh3tlLhhY9g",
+        "text": "E quem vai pagar os mais de R$ 10 bilhões de arrecadação que as bets geravam em impostos??? Ou o governo vai simplesmente cortar isso do orçamento???\n\nEu não sou a favor de bet, mas proibir na canetada não ajuda nada. Tem que educar a população sobre responsabilidade financeira.\nProblema que povo educado não vota em candidato populista.",
+        "likes": 5,
+        "timestamp": 1790474400,
+        "parent_id": "Ugy4OYbq5Z3vxetRqnh4AaABAg",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [],
+    "sem_likes": [
+      {
+        "id": "UgxJKh2FfVSIa1TV7I94AaABAg",
+        "author": "@Coruja_Sistemas",
+        "author_id": "UCso6NzKWgl4fDowOVj6naSg",
+        "text": "Lula dorme por 3 anos e mete o modo cachorro loco no ano de eleição",
+        "likes": 0,
+        "timestamp": 1790485200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwsUa_UHX6sEZDGEhV4AaABAg",
+        "author": "@SuperHarumaki",
+        "author_id": "UC9ksZhB3Zt35x9llKutqrfg",
+        "text": "Lembrando a todos que quem elegeu o Temer, foi quem votou na Dilma, o Temer não era oposição ao PT, ele era parte da aliança de governo do PT. Beijos.",
+        "likes": 0,
+        "timestamp": 1790481600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy3nItj1g_qSCokavJ4AaABAg",
+        "author": "@apolozeus555",
+        "author_id": "UC_dbYP4P9SRCSbMx_NOvPMw",
+        "text": "O período legislativo começa em 2 de fevereiro, em janeiro é recesso. Eu acho que tudo vai depender da composição do novo congresso, pode ser que tenhamos uma composição mais à esquerda ou mais à direita. Vamos aguardar!\n\nEu só sei uma coisa, isso prova que Lula não tem rabo preso com ninguém, foi macho demais proibindo tudo, agiu para proteger o povo, sobretudo os mais humildes que estão agonizando na ludopatia.",
+        "likes": 0,
+        "timestamp": 1790481600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy8HGhAVjvs3lA9cXB4AaABAg",
+        "author": "@fredericochaves7485",
+        "author_id": "UC024p7iD_CBd024LY-P2cvg",
+        "text": "Up",
+        "likes": 0,
+        "timestamp": 1790470800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugycdp8Mhn7KiMp1_aB4AaABAg",
+        "author": "@Carlos-up7yn",
+        "author_id": "UCo3xC02L13Pax3zyKCMlPpQ",
+        "text": "Proibir as bets sob o pretexto de \"salvar o povo\" é a maior cortina de fumaça da história! O governo destrói a liberdade de escolha para esconder a incompetência fiscal. O verdadeiro rombo no orçamento do trabalhador não vem do jogo, vem do aumento abusivo de IPTU, IPVA, combustíveis e alimentos! Até o Minha Casa Minha Vida virou um esquema de extorsão com a parceria do governo: as construtoras cobram valores absurdos por microapartamentos de 25 metros quadrados, enganando o povo que sonha com a casa própria. Mas o rigor da lei só vale para o trabalhador comum. Bilionários e líderes religiosos continuam blindados, enriquecendo com a persuasão da fé, protegidos pela imunidade tributária e por uma bancada fortíssima. Enquanto o escândalo do INSS humilha aposentados em filas, bilhões em emendas vão para o Centrão blindar o poder. Dois pesos e duas medidas! Acorda, Brasil! 💸🔥",
+        "likes": 0,
+        "timestamp": 1790470800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxgXvdEELZ4aqQO4wR4AaABAg",
+        "author": "@eltonbruxo",
+        "author_id": "UCRJCT3UW9iCWB-LCM5jxakQ",
+        "text": "E o Corinthians que adiantou quase tudo que ia receber da Esporte da Sorte? Vai ter que devolver o dinheiro? Lascou.",
+        "likes": 0,
+        "timestamp": 1790467200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxjxVwnKDmXqQ1XlkN4AaABAg",
+        "author": "@Cienciaquimica",
+        "author_id": "UC7wGES-pnJ6QieI0nWvmeLQ",
+        "text": "Lula espera que caia após a eleição, pois é uma fonte de arrecadação imensa para o governo. Porém, vamos torcer para não cair após os 90 dias para que o Lula perca arrecadação caso vencer a eleição.",
+        "likes": 0,
+        "timestamp": 1790463600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxq-7l_iIs6SWpcEn94AaABAg",
+        "author": "@juanlevi4246",
+        "author_id": "UC9NZptmvO0U9CMVRgwWlIxg",
+        "text": "Desespero tá grande",
+        "likes": 0,
+        "timestamp": 1790463600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyFZN_gODUlzOqRrwB4AaABAg",
+        "author": "@andersonperito",
+        "author_id": "UCPLq1XxhpK2mBBc92vgp4Pg",
+        "text": "Pra gerar mais votos, fez o que fez",
+        "likes": 0,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwZIXxfrK40Nks6n3p4AaABAg",
+        "author": "@thenihilisticapocalypse6252",
+        "author_id": "UCvYgERjSgcLQCrKfOkSN9Vw",
+        "text": "Que bagunça, hein? Estão desesperados para não perder as eleições",
+        "likes": 0,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwTwyRE-FedlihySC14AaABAg",
+        "author": "@jandirasouza6265",
+        "author_id": "UCGmexa3Bu-tFfBMonkUqpKA",
+        "text": "Idiota de quem fez negócios o Lula ladrão",
+        "likes": 0,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzf-wO4lXssZlXdSVJ4AaABAg",
+        "author": "@jandirasouza6265",
+        "author_id": "UCGmexa3Bu-tFfBMonkUqpKA",
+        "text": "Porque depois da eleição? Acorda Brasil",
+        "likes": 0,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgwbiIUgA5geDf_-Slp4AaABAg.AbEAslCeYzOAbEq9_f-KWv",
+        "author": "@lucasantunes27",
+        "author_id": "UCVjamcs-FPcPRh3tlLhhY9g",
+        "text": "Quem vai pagar os R$ 10 bilhões arrecadados em impostos das bets?",
+        "likes": 1,
+        "timestamp": 1790474400,
+        "parent_id": "UgwbiIUgA5geDf_-Slp4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwbiIUgA5geDf_-Slp4AaABAg.AbEAslCeYzOAbEjazaeyPs",
+        "author": "@thiagodarochajorge",
+        "author_id": "UC0gsLFXB94MAt6WLNZ5bcuQ",
+        "text": "​ @Casadoprime desde 2018",
+        "likes": 1,
+        "timestamp": 1790470800,
+        "parent_id": "UgwbiIUgA5geDf_-Slp4AaABAg.AbEAslCeYzOAbELJo_CIrU",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxi-_HWjDdpf0amk4R4AaABAg.AbEAkEfdpb-AbE_1ZfaS6u",
+        "author": "@CactosPerfumesECafé",
+        "author_id": "UCz6X7zEDEclH4sEwpH92M-g",
+        "text": "Tiveram a audácia de mudar o nome do estádio da Bahia, que era fonte nova, para CASA DE APOSTAS... Muita descaração.",
+        "likes": 1,
+        "timestamp": 1790463600,
+        "parent_id": "Ugxi-_HWjDdpf0amk4R4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwuJe7CG6EJ8AH2l3t4AaABAg.AbEAZvOIP8DAbEMJ5K_PWx",
+        "author": "@ajsg",
+        "author_id": "UCE6cv3hFIKsMlfilBGTr6mg",
+        "text": "sim era só ter proibido o cassino e dar um prazo de alguns meses ou semanas para a proibição da propaganda entrar em vigor. ter sido radical vai ter seu preço. as próximas semanas serão quentes",
+        "likes": 1,
+        "timestamp": 1790456400,
+        "parent_id": "UgwuJe7CG6EJ8AH2l3t4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxQSczStTXMWsO1HNp4AaABAg",
+        "author": "@FernandoAlex-c4u",
+        "author_id": "UCgPFRTfL2VeTD254O1Nyn6g",
+        "text": "As Bet tem que voltar",
+        "likes": 1,
+        "timestamp": 1790449200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwFj2yKZIsQdKEsfHx4AaABAg.AbE9FJ4YBbuAbEKYZL4AKY",
+        "author": "@RutembergJurity-v8l",
+        "author_id": "UCDG07SCqMBAPldCkzlFoIgQ",
+        "text": "Vc não iria votar nele? Iria votar e Flavio?",
+        "likes": 1,
+        "timestamp": 1790456400,
+        "parent_id": "UgwFj2yKZIsQdKEsfHx4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwFj2yKZIsQdKEsfHx4AaABAg.AbE9FJ4YBbuAbEU95gmCaJ",
+        "author": "@vladilive",
+        "author_id": "UCXH-DL_4L9o8tVEGC99x_VQ",
+        "text": "​ @RutembergJurity-v8l o Flávio já disse ser contra e proibiria só o Tigrinho e outros.",
+        "likes": 1,
+        "timestamp": 1790460000,
+        "parent_id": "UgwFj2yKZIsQdKEsfHx4AaABAg.AbE9FJ4YBbuAbEKYZL4AKY",
+        "is_reply": true
+      },
+      {
+        "id": "UgwFj2yKZIsQdKEsfHx4AaABAg.AbE9FJ4YBbuAbEmGww-lYy",
+        "author": "@Península_Oculta",
+        "author_id": "UCU7qM8PPBir-oFjKAl9fBBg",
+        "text": " @edermarcelo6441  a pronto, tem fiscal de youtube agora, SOCORRO, vai caçar o que fazer",
+        "likes": 1,
+        "timestamp": 1790470800,
+        "parent_id": "UgwFj2yKZIsQdKEsfHx4AaABAg.AbE9FJ4YBbuAbEcPaXbEj7",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz9sDKEztJhSsuaNWZ4AaABAg.AbE8m1jzIOiAbE935QH91A",
+        "author": "@yosseflins1658",
+        "author_id": "UC99azHzRSKFeWjmFH3ZJc5A",
+        "text": "É para nós treinarmos o jargão",
+        "likes": 1,
+        "timestamp": 1790449200,
+        "parent_id": "Ugz9sDKEztJhSsuaNWZ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxzGDEdScIJqgQEpId4AaABAg",
+        "author": "@MartinsLucio-k1y",
+        "author_id": "UCwtLawVfk0mjsV-RXNR5k7A",
+        "text": "Lula acertou e vai ganhar no primeiro turno a eleição .",
+        "likes": 2,
+        "timestamp": 1790470800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzyRjIzE-LvYirfYlR4AaABAg",
+        "author": "@demo_demoro",
+        "author_id": "UCjIOSBbHmcMqOSnYUFhYscw",
+        "text": "Ótimo video parabéns",
+        "likes": 2,
+        "timestamp": 1790467200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyFZN_gODUlzOqRrwB4AaABAg.AbEbEgnbRpzAbEkS8Wnxo_",
+        "author": "@thiagodarochajorge",
+        "author_id": "UC0gsLFXB94MAt6WLNZ5bcuQ",
+        "text": "E vai conseguir",
+        "likes": 2,
+        "timestamp": 1790467200,
+        "parent_id": "UgyFZN_gODUlzOqRrwB4AaABAg",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgxLW-QbHllwBGjfcXZ4AaABAg",
+        "author": "@eduardomottacaldieraro4738",
+        "author_id": "UCVIs5LjVgKLtimHEqZYMtFQ",
+        "text": "Eu acredito que o Lula vai perder votos com essa medida. Haverá muita pressão das bets e das TVs que se acostumaram com essa grana. Os apostadores, em sua maioria, ficarão incomodados com essa medida e votarão contra. E há os clubes, parecendo que acabarão, fazendo terrorismo. Veremos nas próximas pesquisas.",
+        "likes": 0,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@fredericochaves7485",
+        "likes": 0,
+        "h_char": 1.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "Up"
+      },
+      {
+        "autor": "@milton2929",
+        "likes": 3,
+        "h_char": 1.58,
+        "chars": 3,
+        "emoji_puro": false,
+        "texto": "boa"
+      },
+      {
+        "autor": "@Jamalz31",
+        "likes": 4,
+        "h_char": 2.28,
+        "chars": 15,
+        "emoji_puro": false,
+        "texto": "Primeirooooo 🟢🟢"
+      },
+      {
+        "autor": "@Junior47958",
+        "likes": 1,
+        "h_char": 2.75,
+        "chars": 9,
+        "emoji_puro": false,
+        "texto": "Muito bom"
+      },
+      {
+        "autor": "@marcelosoares1498",
+        "likes": 5,
+        "h_char": 2.75,
+        "chars": 14,
+        "emoji_puro": false,
+        "texto": "É tetra 13 🚩🇧🇷"
+      },
+      {
+        "autor": "@justajustica1063",
+        "likes": 1,
+        "h_char": 2.95,
+        "chars": 10,
+        "emoji_puro": false,
+        "texto": "Lula TETRA"
+      },
+      {
+        "autor": "@vannylee",
+        "likes": 12,
+        "h_char": 3.03,
+        "chars": 15,
+        "emoji_puro": false,
+        "texto": "Golaço do Lula!"
+      },
+      {
+        "autor": "@sincerao921",
+        "likes": 1,
+        "h_char": 3.1,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "valeu Coiote"
+      },
+      {
+        "autor": "@thiagodarochajorge",
+        "likes": 0,
+        "h_char": 3.12,
+        "chars": 11,
+        "emoji_puro": false,
+        "texto": "Zema? Curuz"
+      },
+      {
+        "autor": "@famdv",
+        "likes": 2,
+        "h_char": 3.16,
+        "chars": 20,
+        "emoji_puro": false,
+        "texto": "Coiote nas masmorras"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@cesaraugusto8633",
+        "likes": 1,
+        "h_char": 4.91,
+        "chars": 201,
+        "emoji_puro": false,
+        "texto": "Um negócio que arranca R$ 2 mil, 5 mil, 10 mil, 50 mil, 100 mil, 500 mil de uma pessoa,  ATIVIDADE ALTAMENTE LUCRATIVA, baixíssimo custo de operação, nunca deveria ter sido legalizada ou regulamentada."
+      },
+      {
+        "autor": "@myrodrigues3711",
+        "likes": 4,
+        "h_char": 4.85,
+        "chars": 727,
+        "emoji_puro": false,
+        "texto": "PRESIDENTE LULA 3 VEZES CAMPEÃO COM MAIS DE 50 ANOS NA POLITICA TRANSFORMARAM ELE NUM ARTISTA, NUM ESTADISTA: ELE É NORDESTINO; NORDESTINOS AJUDARAM A CONSTRUIR A HISTÓRIA DE SÃO PAULO.  MUITA ENERGIA, DETERMINADO, TOMANDO DECISOES, POLÍTICO INFLUENTE; AQUI E LÁ FORA. ELE É PRESIDENCIAL, LUTANDO CONTRA OS INIMIGOS DA LIBERDADE, INIMIGOS DA LIBERDADE SOCIOECONOMICA, INIMIGO DO ETARISMO OU IDADISMO E DOS INIMIGOS Q QUEREM FAZER O GRANDIOSO BRASIL.........EM LACAIOS...LAMBE BOTAS DO TRUMP/EUA (O INIMIGO DO EMPRESÁRIO E DOS EMPREENDEDORES DO BRASIL):face-red-heart-shape::face-red-heart-shape::face-red-heart-shape::face-red-heart-shape::face-red-heart-shape::face-red-heart-shape::face-red-heart-shape::face-red-heart-shape:"
+      },
+      {
+        "autor": "@josiperez3178",
+        "likes": 1,
+        "h_char": 4.73,
+        "chars": 121,
+        "emoji_puro": false,
+        "texto": "Um vídeo que recomendo sobre os efeitos das bets: \ncanal OláCiência\nO FIM DAS BETS: O grave problema que ninguém percebeu"
+      },
+      {
+        "autor": "@lucasantunes27",
+        "likes": 2,
+        "h_char": 4.7,
+        "chars": 201,
+        "emoji_puro": false,
+        "texto": " @MURILLOVIEIRA-k4j  Novamente…\n\nAinda que a proibição cure milagrosamente as pessoas do vício, esse dinheiro que antes ia para União passará a ir para Estados e Municípios.\nO rombo federal continuará."
+      },
+      {
+        "autor": "@Inck0708",
+        "likes": 1,
+        "h_char": 4.6,
+        "chars": 664,
+        "emoji_puro": false,
+        "texto": " @josiperez3178  Tenha um pinguinho de vergonha na cara. O Lula nunca tentou acabar com as bets coisa nenhuma. Muito pelo contrário, o PT votou contra a proibição do Tigrinho. Se quisesse mesmo acabar com isso, era só ter feito essa MP em 2023, recém-eleito, com o apoio da população e até dos deuses do Olimpo, que faziam todas as vontades dele. Agora, depois de tantos escândalos, ficou um pouquinho mais difícil.  E como já falaram, é muito fácil descobrir que vocês estão mentindo bastam 5 minutos de pesquisa. Vocês ainda acham que estão vivendo antes da internet, quando era só contar uma versão da história e esperar que ninguém fosse atrás para conferir? 😂"
+      },
+      {
+        "autor": "@Casadoprime",
+        "likes": 4,
+        "h_char": 4.57,
+        "chars": 743,
+        "emoji_puro": false,
+        "texto": " @thiagodarochajorge  Esse tipo de tática não funciona mais em tempos de internet. É só pesquisar. Em 2018, no governo Temer, foram legalizadas as apostas esportivas de quota fixa, mas a regulamentação ficou pendente. Em 2023, o governo Lula não apenas regulamentou o mercado, como a Lei 14.790 ampliou o modelo para incluir os jogos on-line e criou um sistema de autorização, com outorga de até R$ 30 milhões por empresa. E todo mundo já sabia do mal que as bets faziam, principalmente para um povo ignorante como o brasileiro. Mas a ânsia de arrecadar falou mais alto que a responsabilidade com o povo. Não pensaram nisso nem por um segundo. Agora, às vésperas da eleição, descobriram o quanto as bets são prejudiciais? É muita coincidência."
+      },
+      {
+        "autor": "@josiperez3178",
+        "likes": 0,
+        "h_char": 4.56,
+        "chars": 99,
+        "emoji_puro": false,
+        "texto": "​ @Gabriel-u2j3u falei do histórico das bets no Brasil... do Temer... fixação em só ler Bolsonaro?!"
+      },
+      {
+        "autor": "@josiperez3178",
+        "likes": 4,
+        "h_char": 4.55,
+        "chars": 187,
+        "emoji_puro": false,
+        "texto": "​ @Gabriel-u2j3u Lula regulamentou  - nem imposto pagava! Temer aprovou as bets no fim de 2017, Bolsonsro deixou as bets correr sem regular. Mesmo reguladas pelo Lula, não foi suficiente."
+      },
+      {
+        "autor": "@Península_Oculta",
+        "likes": 1,
+        "h_char": 4.53,
+        "chars": 88,
+        "emoji_puro": false,
+        "texto": " @edermarcelo6441  a pronto, tem fiscal de youtube agora, SOCORRO, vai caçar o que fazer"
+      },
+      {
+        "autor": "@julienossola",
+        "likes": 5,
+        "h_char": 4.53,
+        "chars": 416,
+        "emoji_puro": false,
+        "texto": " @Casadoprime  Você não está errada, contudo, quem vai sentir o prejuízo desse tipo de medida é gente que já está com o buxo cheio de dinheiro. Foi um oportunismo? Sim, mas melhor fazer sensacionalismo com bet do que panico moral com ódio, eu diria. Não é como se a proibição não fosse ser produtiva, em algum nível. Não acho que essa \"narrativa\" seja assim tão grave, dadas as circunstâncias do que já vimos por aí."
+      }
+    ]
+  }
+}

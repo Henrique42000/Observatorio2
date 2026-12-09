@@ -1,0 +1,746 @@
+{
+  "total_messages": 600,
+  "video_id": "v4BU8t1KbZI",
+  "telemetria": {
+    "total_com_timestamp": 0,
+    "total_sem_timestamp": 600,
+    "picos_anomalos": [],
+    "distribuicao_horaria": [],
+    "periodo": {}
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.401,
+      "media_shannon_palavra": 2.385,
+      "media_herdans_c": 0.969,
+      "sinteticos_estimados": 24,
+      "organicos_estimados": 389
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 559,
+    "textos_unicos": 494,
+    "pares_jaccard_confirmados": 36,
+    "grupos_near_dup": 15,
+    "scripts_coordenados_multi_autor": [
+      {
+        "texto_amostra": "MBL, como vocês respondem à crítica de que o C.Y. flerta com a hegemonia racial? Nos textos dele (co",
+        "ocorrencias": 6,
+        "autores_distintos": 1,
+        "razao_autores": 0.167,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 1
+      },
+      {
+        "texto_amostra": "MBL LIXO!!!!!!!!!!!!!!",
+        "ocorrencias": 2,
+        "autores_distintos": 1,
+        "razao_autores": 0.5,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "VCS TEM Q ESCOLHER O MBL É NAZISTA? PTISTA? BOLSONARISTA? OU COMUNISTA? TODOS NAO DA SEUS QI83, ELES",
+        "ocorrencias": 3,
+        "autores_distintos": 1,
+        "razao_autores": 0.333,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 1
+      },
+      {
+        "texto_amostra": "ROBERTINHO SAFADO MBL",
+        "ocorrencias": 2,
+        "autores_distintos": 1,
+        "razao_autores": 0.5,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "MBL: NÃO FOI ASSÉDIO. MBL: EU DERRUBARIA. KKKKKKKKK FOI ASSÉDIO.",
+        "ocorrencias": 2,
+        "autores_distintos": 1,
+        "razao_autores": 0.5,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      }
+    ],
+    "scripts_suspeitos": [
+      {
+        "texto_amostra": "imagina uma padaria",
+        "ocorrencias": 12,
+        "autores_distintos": 10,
+        "razao_autores": 0.833,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 4
+      },
+      {
+        "texto_amostra": "imagine uma padaria",
+        "ocorrencias": 7,
+        "autores_distintos": 6,
+        "razao_autores": 0.857,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 1
+      },
+      {
+        "texto_amostra": "MAMAE CENSUREI",
+        "ocorrencias": 5,
+        "autores_distintos": 5,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 1
+      },
+      {
+        "texto_amostra": "QUEM É EMANUEL?",
+        "ocorrencias": 7,
+        "autores_distintos": 4,
+        "razao_autores": 0.571,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "CENSURAAAA",
+        "ocorrencias": 4,
+        "autores_distintos": 4,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 4
+      },
+      {
+        "texto_amostra": "MAS VEJA BEM",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "CENSURA DISFARÇADA",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 1
+      },
+      {
+        "texto_amostra": "CENSURADORES",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 1
+      },
+      {
+        "texto_amostra": "e as ucranianas...",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Todos rebatidos ",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "COMEÇARAM A ATACAR O ENTREVISTADOR KKKKKKKKKKK",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "IMAGINE UMA PADARIA CHEIA DE AREIA NOS FUNDOS",
+        "ocorrencias": 3,
+        "autores_distintos": 1,
+        "razao_autores": 0.333,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "RODRIGAO BRABO DEMAIS MAN, FALA NA CARA ",
+        "ocorrencias": 4,
+        "autores_distintos": 1,
+        "razao_autores": 0.25,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 1
+      },
+      {
+        "texto_amostra": "QUEM E EMANUEL???QUEM E EMANUEL???QUEM E EMANUEL???QUEM E EMANUEL???QUEM E EMANUEL???QUEM E EMANUEL?",
+        "ocorrencias": 4,
+        "autores_distintos": 1,
+        "razao_autores": 0.25,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 1
+      },
+      {
+        "texto_amostra": "QUEM ESCUTA O NANDO É SÓ QUEM NÃO CONHECE, O BICHO É O MAIS MENTIROSO DA INTERNET",
+        "ocorrencias": 6,
+        "autores_distintos": 1,
+        "razao_autores": 0.167,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 1
+      }
+    ],
+    "ruido_filtrado": [
+      {
+        "texto_amostra": "kkkkkkkkkkkkkkkkkkkkkk",
+        "ocorrencias": 5,
+        "autores_distintos": 5,
+        "razao_autores": 1.0,
+        "categoria": "RUIDO_RISADA",
+        "variacoes_distintas": 5
+      }
+    ],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 329,
+    "autores_msg_unica": 191,
+    "top_spammers": [
+      {
+        "autor": "@LucasMaciel-bq5ge",
+        "total_msgs": 8,
+        "entropia_char_media": 3.764,
+        "entropia_palavra_media": 2.71,
+        "ttr_global": 0.431,
+        "single_topic_ratio": 0.25,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@trpg546",
+        "total_msgs": 7,
+        "entropia_char_media": 2.739,
+        "entropia_palavra_media": 1.167,
+        "ttr_global": 0.737,
+        "single_topic_ratio": 0.857,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@josillenecerina7288",
+        "total_msgs": 6,
+        "entropia_char_media": 3.283,
+        "entropia_palavra_media": 2.444,
+        "ttr_global": 0.417,
+        "single_topic_ratio": 0.333,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@Rony-k5q",
+        "total_msgs": 6,
+        "entropia_char_media": 4.652,
+        "entropia_palavra_media": 4.948,
+        "ttr_global": 0.148,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@israelsetti3433",
+        "total_msgs": 6,
+        "entropia_char_media": 2.931,
+        "entropia_palavra_media": 0.764,
+        "ttr_global": 0.583,
+        "single_topic_ratio": 1.0,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@pedromoraes-v4w",
+        "total_msgs": 6,
+        "entropia_char_media": 3.105,
+        "entropia_palavra_media": 1.805,
+        "ttr_global": 0.838,
+        "single_topic_ratio": 0.667,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@Paralelament",
+        "total_msgs": 6,
+        "entropia_char_media": 2.942,
+        "entropia_palavra_media": 1.362,
+        "ttr_global": 0.824,
+        "single_topic_ratio": 0.833,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@wesantifa",
+        "total_msgs": 6,
+        "entropia_char_media": 3.225,
+        "entropia_palavra_media": 1.802,
+        "ttr_global": 0.682,
+        "single_topic_ratio": 0.667,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@Olho_no_futuro",
+        "total_msgs": 6,
+        "entropia_char_media": 3.946,
+        "entropia_palavra_media": 3.572,
+        "ttr_global": 0.127,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@gabrielbohrer8826",
+        "total_msgs": 6,
+        "entropia_char_media": 3.339,
+        "entropia_palavra_media": 2.569,
+        "ttr_global": 0.884,
+        "single_topic_ratio": 0.333,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@Symbyose",
+        "total_msgs": 6,
+        "entropia_char_media": 3.266,
+        "entropia_palavra_media": 1.487,
+        "ttr_global": 0.647,
+        "single_topic_ratio": 1.0,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@junimsouza2369",
+        "total_msgs": 6,
+        "entropia_char_media": 3.707,
+        "entropia_palavra_media": 3.7,
+        "ttr_global": 0.167,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@Matheuzi_n",
+        "total_msgs": 5,
+        "entropia_char_media": 3.172,
+        "entropia_palavra_media": 2.046,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 0.6,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@rodrigolippi4656",
+        "total_msgs": 5,
+        "entropia_char_media": 2.943,
+        "entropia_palavra_media": 1.585,
+        "ttr_global": 0.4,
+        "single_topic_ratio": 1.0,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@Ninhull",
+        "total_msgs": 5,
+        "entropia_char_media": 3.685,
+        "entropia_palavra_media": 3.069,
+        "ttr_global": 0.679,
+        "single_topic_ratio": 0.2,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@nathancarneiro6895",
+        "total_msgs": 5,
+        "entropia_char_media": 3.379,
+        "entropia_palavra_media": 2.92,
+        "ttr_global": 0.889,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@adsonlima7450",
+        "total_msgs": 5,
+        "entropia_char_media": 3.369,
+        "entropia_palavra_media": 2.015,
+        "ttr_global": 0.778,
+        "single_topic_ratio": 0.8,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@bieujoga",
+        "total_msgs": 5,
+        "entropia_char_media": 3.926,
+        "entropia_palavra_media": 3.526,
+        "ttr_global": 0.613,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@cleverton4265",
+        "total_msgs": 5,
+        "entropia_char_media": 3.593,
+        "entropia_palavra_media": 1.734,
+        "ttr_global": 0.5,
+        "single_topic_ratio": 1.0,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      }
+    ],
+    "perfis_suspeitos": [
+      {
+        "autor": "@trpg546",
+        "total_msgs": 7,
+        "entropia_char_media": 2.739,
+        "entropia_palavra_media": 1.167,
+        "ttr_global": 0.737,
+        "single_topic_ratio": 0.857,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@israelsetti3433",
+        "total_msgs": 6,
+        "entropia_char_media": 2.931,
+        "entropia_palavra_media": 0.764,
+        "ttr_global": 0.583,
+        "single_topic_ratio": 1.0,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@Paralelament",
+        "total_msgs": 6,
+        "entropia_char_media": 2.942,
+        "entropia_palavra_media": 1.362,
+        "ttr_global": 0.824,
+        "single_topic_ratio": 0.833,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@Symbyose",
+        "total_msgs": 6,
+        "entropia_char_media": 3.266,
+        "entropia_palavra_media": 1.487,
+        "ttr_global": 0.647,
+        "single_topic_ratio": 1.0,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@rodrigolippi4656",
+        "total_msgs": 5,
+        "entropia_char_media": 2.943,
+        "entropia_palavra_media": 1.585,
+        "ttr_global": 0.4,
+        "single_topic_ratio": 1.0,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@adsonlima7450",
+        "total_msgs": 5,
+        "entropia_char_media": 3.369,
+        "entropia_palavra_media": 2.015,
+        "ttr_global": 0.778,
+        "single_topic_ratio": 0.8,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@cleverton4265",
+        "total_msgs": 5,
+        "entropia_char_media": 3.593,
+        "entropia_palavra_media": 1.734,
+        "ttr_global": 0.5,
+        "single_topic_ratio": 1.0,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@albertocaetano85",
+        "total_msgs": 4,
+        "entropia_char_media": 1.0,
+        "entropia_palavra_media": 0.0,
+        "ttr_global": 0.25,
+        "single_topic_ratio": 1.0,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@SendoContraoAlgoritmo",
+        "total_msgs": 3,
+        "entropia_char_media": 4.102,
+        "entropia_palavra_media": 3.864,
+        "ttr_global": 0.849,
+        "single_topic_ratio": 0.0,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@EfsunDoVelhoTestamento",
+        "total_msgs": 3,
+        "entropia_char_media": 2.373,
+        "entropia_palavra_media": 1.464,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 0.667,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@FernandoNeris86",
+        "total_msgs": 3,
+        "entropia_char_media": 1.746,
+        "entropia_palavra_media": 1.233,
+        "ttr_global": 0.933,
+        "single_topic_ratio": 0.667,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@kauanolival6337",
+        "total_msgs": 2,
+        "entropia_char_media": 1.761,
+        "entropia_palavra_media": 0.5,
+        "ttr_global": 0.667,
+        "single_topic_ratio": 1.0,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@Peter65000-t",
+        "total_msgs": 2,
+        "entropia_char_media": 2.987,
+        "entropia_palavra_media": 1.661,
+        "ttr_global": 0.857,
+        "single_topic_ratio": 0.5,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@vinicunha19",
+        "total_msgs": 2,
+        "entropia_char_media": 1.832,
+        "entropia_palavra_media": 1.585,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 0.5,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@Olivercord",
+        "total_msgs": 2,
+        "entropia_char_media": 3.359,
+        "entropia_palavra_media": 2.292,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 0.5,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@murillophillipe4223",
+        "total_msgs": 2,
+        "entropia_char_media": 3.847,
+        "entropia_palavra_media": 3.369,
+        "ttr_global": 0.909,
+        "single_topic_ratio": 0.0,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@ibraanco01",
+        "total_msgs": 2,
+        "entropia_char_media": 3.353,
+        "entropia_palavra_media": 2.0,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 1.0,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@Samanosuke97D",
+        "total_msgs": 2,
+        "entropia_char_media": 1.618,
+        "entropia_palavra_media": 1.0,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 1.0,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      }
+    ],
+    "contas_cadastradas_detectadas": [
+      {
+        "autor": "@SendoContraoAlgoritmo",
+        "author_id": "UChNOo89bjCPM95cTYriK5Bg",
+        "total_msgs_aqui": 3,
+        "joined_date": "Indisponível",
+        "imc_score": 15.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@EfsunDoVelhoTestamento",
+        "author_id": "UCVmyBMUMYD4d2bOdLpIQg5g",
+        "total_msgs_aqui": 3,
+        "joined_date": "Indisponível",
+        "imc_score": 15.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@TCODESERTSTORM",
+        "author_id": "UC_y5LbLWqHWeQWp5AsXzd5Q",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 15.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Peter65000-t",
+        "author_id": "UCQJKkVLp_vfNRCbV-nrMDig",
+        "total_msgs_aqui": 2,
+        "joined_date": "Indisponível",
+        "imc_score": 70.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Olivercord",
+        "author_id": "UCtRQ1eLsT50HA5tiEoHYfyw",
+        "total_msgs_aqui": 2,
+        "joined_date": "Indisponível",
+        "imc_score": 23.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@lucasdev18",
+        "author_id": "UCjecp-IN64qW-LtyDyAmhaA",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 15.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@murillophillipe4223",
+        "author_id": "UC-hKdri-4uE_qrYCX-P_C-Q",
+        "total_msgs_aqui": 2,
+        "joined_date": "Indisponível",
+        "imc_score": 15.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@ibraanco01",
+        "author_id": "UCPhpW1iLJv3r82PGIxDL4sA",
+        "total_msgs_aqui": 2,
+        "joined_date": "Indisponível",
+        "imc_score": 70.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@SergioEmanuelSilva",
+        "author_id": "UCGJA3pgflSfOyulQOachnAA",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 30.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@brunocruzesilva731",
+        "author_id": "UCg4cURr0VBUNuEReM3TMXdQ",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 15.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      }
+    ]
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 3.401,
+      "media_shannon_palavra": 2.385,
+      "media_herdans_c": 0.969,
+      "sinteticos_estimados": 24,
+      "organicos_estimados": 389
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [
+      {
+        "ttp_id": "T0015",
+        "nome": "Astroturfing (Consenso Artificial)",
+        "evidencia": "5 frases quase-idênticas (J≥0.75) disparadas por ≥3 perfis distintos; 0 scripts de cópia exata multi-autor",
+        "grau_certeza": "85%",
+        "classificacao": "ALTO"
+      },
+      {
+        "ttp_id": "T0019",
+        "nome": "Influence Bots / Controlled Accounts",
+        "evidencia": "18 perfis com alto volume + baixa diversidade léxica (single-topic ratio > 70%) — padrão consistente com bots ou conta controlada",
+        "grau_certeza": "99%",
+        "classificacao": "CRÍTICO"
+      }
+    ],
+    "total_ttps_detectados": 2
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [
+      {
+        "id": "E1",
+        "descricao": "5 frases quase-idênticas (J≥0.75) compartilhadas por até 1 autores distintos",
+        "H1": "I",
+        "H2": "I",
+        "H3": "C"
+      },
+      {
+        "id": "E3",
+        "descricao": "18 perfis com comportamento suspeito (volume alto + single-topic > 70%)",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      },
+      {
+        "id": "E5",
+        "descricao": "24 mensagens com entropia char < 2.2 bits (4.3% do corpus)",
+        "H1": "I",
+        "H2": "I",
+        "H3": "C"
+      }
+    ],
+    "inconsistencias": {
+      "H1": 3,
+      "H2": 2,
+      "H3": 0
+    },
+    "hipotese_vencedora": "H3: Operação de Influência Coordenada (CIB / Astroturfing)",
+    "confianca_pct": 94
+  }
+}

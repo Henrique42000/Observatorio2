@@ -1,0 +1,237 @@
+{
+  "video_id": "c2_tVPyb_Uw",
+  "gerado_em": "2026-11-09 03:34:31 BRT",
+  "total_comentarios": 3,
+  "autores_unicos": 3,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 3,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@GlaucoMartinsTavares",
+        "comentarios": 1
+      },
+      {
+        "autor": "@Vitin_u1",
+        "comentarios": 1
+      },
+      {
+        "autor": "@paulacoelhoe",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 3
+    },
+    "percentual": {
+      "neutro": 100.0
+    }
+  },
+  "atores_citados": [],
+  "timestamps": {
+    "total_citacoes": 0,
+    "comentarios_distintos": 0,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": []
+  },
+  "entropia": {
+    "h_char_media": 3.81,
+    "h_char_mediana": 3.91,
+    "abaixo_limiar_sintetico": 0,
+    "reacao_afetiva_sem_conteudo": 0
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgyhPPxfm6NjCwFwGVF4AaABAg",
+        "parent": "root",
+        "text": "Uma existência inútil e miserável. Desperdício de oxigênio.",
+        "like_count": 0,
+        "author_id": "UCEWjhqjZrT88p9g0CJw8etA",
+        "author": "@GlaucoMartinsTavares",
+        "author_thumbnail": "https://yt3.ggpht.com/6snJXoMiZHny2BIsHb3_0g3iSXs0Zo4Pv2849e4bn_HXDBo11mvKoSd-yrFP1Arerom1etna5g=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@GlaucoMartinsTavares",
+        "is_favorited": false,
+        "_time_text": "7 minutes ago",
+        "timestamp": 1789086540,
+        "is_pinned": false
+      },
+      {
+        "id": "Ugw04D9IXJoX0WWUd0p4AaABAg",
+        "parent": "root",
+        "text": "Q vontade de morrer, vou perder o GTA mas fdc",
+        "like_count": 0,
+        "author_id": "UCpn_3H5y3uDlsR7VhiBU8TA",
+        "author": "@Vitin_u1",
+        "author_thumbnail": "https://yt3.ggpht.com/q8UikqIF93MHmBv47o4X5q8gBlzZx0YS5o5wcc8BjJ4SULUh6IKQRFSPr7p-EoRrDnBpawtp1Ic=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@Vitin_u1",
+        "is_favorited": false,
+        "_time_text": "47 minutes ago",
+        "timestamp": 1789084140,
+        "is_pinned": false
+      },
+      {
+        "id": "UgyY3iZ-hjqykISjMuR4AaABAg",
+        "parent": "root",
+        "text": "Nem deve ter ido barrada....",
+        "like_count": 1,
+        "author_id": "UCfIETvmkMjRoZHBKp4BlLsQ",
+        "author": "@paulacoelhoe",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_n1Ma1Z5ocL8OqDXu38HO6-Gx4WI3xi8vY7wBkCmnozuA=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@paulacoelhoe",
+        "is_favorited": false,
+        "_time_text": "2 hours ago",
+        "timestamp": 1789081200,
+        "is_pinned": false
+      }
+    ],
+    "com_timestamp": [],
+    "sem_likes": [
+      {
+        "id": "UgyhPPxfm6NjCwFwGVF4AaABAg",
+        "parent": "root",
+        "text": "Uma existência inútil e miserável. Desperdício de oxigênio.",
+        "like_count": 0,
+        "author_id": "UCEWjhqjZrT88p9g0CJw8etA",
+        "author": "@GlaucoMartinsTavares",
+        "author_thumbnail": "https://yt3.ggpht.com/6snJXoMiZHny2BIsHb3_0g3iSXs0Zo4Pv2849e4bn_HXDBo11mvKoSd-yrFP1Arerom1etna5g=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@GlaucoMartinsTavares",
+        "is_favorited": false,
+        "_time_text": "7 minutes ago",
+        "timestamp": 1789086540,
+        "is_pinned": false
+      },
+      {
+        "id": "Ugw04D9IXJoX0WWUd0p4AaABAg",
+        "parent": "root",
+        "text": "Q vontade de morrer, vou perder o GTA mas fdc",
+        "like_count": 0,
+        "author_id": "UCpn_3H5y3uDlsR7VhiBU8TA",
+        "author": "@Vitin_u1",
+        "author_thumbnail": "https://yt3.ggpht.com/q8UikqIF93MHmBv47o4X5q8gBlzZx0YS5o5wcc8BjJ4SULUh6IKQRFSPr7p-EoRrDnBpawtp1Ic=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@Vitin_u1",
+        "is_favorited": false,
+        "_time_text": "47 minutes ago",
+        "timestamp": 1789084140,
+        "is_pinned": false
+      },
+      {
+        "id": "UgyY3iZ-hjqykISjMuR4AaABAg",
+        "parent": "root",
+        "text": "Nem deve ter ido barrada....",
+        "like_count": 1,
+        "author_id": "UCfIETvmkMjRoZHBKp4BlLsQ",
+        "author": "@paulacoelhoe",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_n1Ma1Z5ocL8OqDXu38HO6-Gx4WI3xi8vY7wBkCmnozuA=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@paulacoelhoe",
+        "is_favorited": false,
+        "_time_text": "2 hours ago",
+        "timestamp": 1789081200,
+        "is_pinned": false
+      }
+    ],
+    "faixa_media": [],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@paulacoelhoe",
+        "likes": 0,
+        "h_char": 3.32,
+        "chars": 28,
+        "emoji_puro": false,
+        "texto": "Nem deve ter ido barrada...."
+      },
+      {
+        "autor": "@Vitin_u1",
+        "likes": 0,
+        "h_char": 3.91,
+        "chars": 45,
+        "emoji_puro": false,
+        "texto": "Q vontade de morrer, vou perder o GTA mas fdc"
+      },
+      {
+        "autor": "@GlaucoMartinsTavares",
+        "likes": 0,
+        "h_char": 4.2,
+        "chars": 59,
+        "emoji_puro": false,
+        "texto": "Uma existência inútil e miserável. Desperdício de oxigênio."
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@GlaucoMartinsTavares",
+        "likes": 0,
+        "h_char": 4.2,
+        "chars": 59,
+        "emoji_puro": false,
+        "texto": "Uma existência inútil e miserável. Desperdício de oxigênio."
+      },
+      {
+        "autor": "@Vitin_u1",
+        "likes": 0,
+        "h_char": 3.91,
+        "chars": 45,
+        "emoji_puro": false,
+        "texto": "Q vontade de morrer, vou perder o GTA mas fdc"
+      },
+      {
+        "autor": "@paulacoelhoe",
+        "likes": 0,
+        "h_char": 3.32,
+        "chars": 28,
+        "emoji_puro": false,
+        "texto": "Nem deve ter ido barrada...."
+      }
+    ]
+  }
+}

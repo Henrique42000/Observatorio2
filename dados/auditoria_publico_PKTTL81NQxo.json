@@ -1,0 +1,607 @@
+{
+  "video_id": "PKTTL81NQxo",
+  "gerado_em": "2026-11-09 03:34:18 BRT",
+  "total_comentarios": 30,
+  "autores_unicos": 27,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 4,
+    "media": 0.13,
+    "mediana": 0.0,
+    "maximo": 2,
+    "gini": 0.9167,
+    "pct_zero_likes": 90.0,
+    "concentracao_top5_pct": 100.0,
+    "concentracao_top10_pct": 100.0,
+    "concentracao_top10pct_pct": 100.0
+  },
+  "threads": {
+    "comentarios_raiz": 30,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@DEUSEFIEL2-q3b",
+        "comentarios": 3
+      },
+      {
+        "autor": "@FernandoNeto-k2m",
+        "comentarios": 2
+      },
+      {
+        "autor": "@jonatayy",
+        "comentarios": 1
+      },
+      {
+        "autor": "@ismaeldutra826",
+        "comentarios": 1
+      },
+      {
+        "autor": "@ajesusde",
+        "comentarios": 1
+      },
+      {
+        "autor": "@MarcosElenildoFerreira",
+        "comentarios": 1
+      },
+      {
+        "autor": "@marcelorp1970",
+        "comentarios": 1
+      },
+      {
+        "autor": "@NOVOTEMPO-bn9hi",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 14,
+      "tecnico": 5,
+      "escarnio": 5,
+      "indignacao": 4,
+      "elogio": 2
+    },
+    "percentual": {
+      "neutro": 46.7,
+      "tecnico": 16.7,
+      "escarnio": 16.7,
+      "indignacao": 13.3,
+      "elogio": 6.7
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "André Mendonça",
+      "mencoes": 8,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "STF",
+      "mencoes": 6,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 5,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Alexandre de Moraes",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 0,
+    "comentarios_distintos": 0,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": []
+  },
+  "entropia": {
+    "h_char_media": 3.982,
+    "h_char_mediana": 4.075,
+    "abaixo_limiar_sintetico": 0,
+    "reacao_afetiva_sem_conteudo": 0
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "author": "@marcelorp1970",
+        "text": "Imprensa brasileira é uma vergonha  !",
+        "likes": 2,
+        "time": null
+      },
+      {
+        "author": "@sitioterradaluz8396",
+        "text": "CABEÇA DE OVO TEM QUE SER PRESO  !!!",
+        "likes": 1,
+        "time": null
+      },
+      {
+        "author": "@RobsonSantos-sy8fe",
+        "text": "​ @DEUSEFIEL2-q3b fora os cartões com limite de trezentos mil prós filhinhos 😂😂😂😂😂😂😂",
+        "likes": 1,
+        "time": null
+      },
+      {
+        "author": "@jonatayy",
+        "text": "Muito legal",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@ismaeldutra826",
+        "text": "Não existe disputa por poder nenhuma, a questão é o bem contra o mal. O certo contra o errado. A lei contra o bandido. Não precisa falar quem está de um lado e quem estatá do outro né? Que Deus proteja Mendonça!!!",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@ajesusde",
+        "text": "Queda de braço 😂😂😂\nO Mendonça destrinchou os podres do Moraes 😅\nO Lula pedindo investigação transparente 😂😂😂😂😂😂",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@MarcosElenildoFerreira",
+        "text": "CRISE NO CARTEL CORRUPTO DO STF... NINGUÉM LEGISLA PRO BEM DO POVO MAS SIM A FAVOR DAS FAMÍLIAS MILIONÁRIAS QUE COMANDAM O PAÍS... DONOS TRAÍDOS O TEMPO TODO E AINDA TEMOS QUE ARCAR COM OS SUPER SALÁRIOS E MIL MORDOMIAS DESSES CRAPULAS 😎😎😎😎😎😎😎😎😎🛍️🛍️🛍️🛍️🛍️💰💰💰💰💰💰💰💰💰🇧🇷",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@FernandoNeto-k2m",
+        "text": "Suposta Ligação? Me poupe....\n\nMudou ? Na época do Bozo era ligação né.\n\nMilitantes",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@FernandoNeto-k2m",
+        "text": "Não existe crime perfeito...",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@NOVOTEMPO-bn9hi",
+        "text": "É covardia e desonestidade intelectual, apresentar a trama , como se houvessse equivalência entre Moraes e Mendonça. \nA imprensa viu que está numa canoa furada, e quer arrastar junto o Mendonça, por questões políticas ideológicas. \nVai cair junto. \nO Brasil pode ficar pequeno para  jornalistas traidores do povo, sem lugar para esconder.",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@gedeaodesouza6316",
+        "text": "Mendonça fazendo apenas o correto como Renato do procesdo do banco master",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@cristianeribeiro8091",
+        "text": "Força  Mendonça",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@kesiamoreira5696",
+        "text": "FORA LULA, FORA MORAIS, FORA GONET, FORA ALCOLUMBRE!",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@DanielBorges-cf2tg",
+        "text": "VERGONHA MUNDIAL, AS INSTITUIÇÕES MORIBUNDAS, O STF UMA TRAGÉDIA O PGR UM OMISSO, LACAIO E SERVIÇAL DOS \"JEFES\"  DE CAPA E. A PF SE VENDENDO POR JATINHOS, FESTINHAS  E $$$\nCONTRATINHOS A \"NAMORADA\". NENHUMA VERGONHA SÓ COBIÇA E \"MUITA GRANA\". O BALCÃO DOS NEGÓZIO\" FUNCIONA A MIL, INDICADOS TRABALHAM  A SERVIÇO DOS SEUS   INTEGRANTES  E IFAMILIAS. UM LAMAÇAL QUE DENIGRE E AFUNDA A DEMOCRACIA E CREDIBILIDADE DE UMA CASA COM MAIS DE 135 ANOS. INDICAR ADV. MEIA BOCA DA NISSO E O POVO SEMPRE PAGANDO TUDO.",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@roselifeitosacalheiros2743",
+        "text": "PODER JUDICIÁRIO 🇧🇷 ESTÁ UMA CANALHICE GRAÇAS AO PT 🤡 LADRÃO NA DIREÇÃO ↗️😂😂😂😂",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@antoniowalissonferreiradas7982",
+        "text": "Paulo gurnt tem que ser afastado",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@josesilva-qw6oi",
+        "text": "Não fazendo vista grossa , para ambos do lado. Tem que fazer justiça é esse função do judiciário, mas a jústiça humana geralmente faz vista grossa para algum dos lados e não julga na reta jústiça. Tem que punir todos que estão devendo do stf descendo até vereadores mas não é possivel . Que Deus levante pessoas para fazer jústiça e não interpretações segundo o que acha",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@Lawrence-v8g1h",
+        "text": "To fora nao viu votar nonlula mais nao ! Ele se reuniu com o fachin e o fachin ja veio com a conversa de tirar a relatória do Mendonça ai nao ne presidente lula ta chamando nos de idiotas,  ai vai pedir clareza nas investigações na frente das camera, ta sendo muito descarado, deixa morais gone e esse outro ai da PF se fuder! A nao nao da pra vorar no Lula mais nao to fora !",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@hideoishiwaki4023",
+        "text": "Esse escândalo já chegou até no Pqpariquistão .",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@pauloalves2449",
+        "text": "Brasil...vergonha mundial....",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@edvanilbragabraga5408",
+        "text": "Os envolvidos querem colocar a CAPA DA IMPUNIDADE, diante dos fatos, no entanto, o ministro Alexandre de Morais, condenou CENTENAS DE INOCENTES, inclusive o ex-presidente da república Jair Bolsonaro. Perda do cargo e prisão para os envolvidos com\nO réu, o todo poderoso Vorcaro.",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@hervaldorosanocardosonunes4347",
+        "text": "Ótimo",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@dmaddalozzo",
+        "text": "A Gestapo STF PGR PF PT mídia esquerdopata está ruindo",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@odairmeloazedo9536",
+        "text": "O SR MARCO AURÉLIO NÃO DEU AULA DE DIREITO NO UOL (BOSTOU DAS REDES SOCIAIS)... MAS, SIM, AULA DE ÉTICA E MORAL... A CONDUTA DOS TOGADOS DO STF PASSOU DAS CONTAS E AGORA BEIRA A LOUCURA DA GANÂNCIA... CORRUPÇÃO AO PONTO MÁXIMO... FECHEM AS PORTAS DO STF PRA DEPOIS VER SE ABRE NOVAMENTE... COMO FEZ NAYBI BUKELE... PRESIDENTE DE EL SALVADOR... ACABOU E RENOVOU O SUPREMO TRIBUNAL DE EL SALVADOR E ASSIM, ACABOU COM OS FACCIOINADOS... COM ISSO OS BANDIDOS NÃO TIVERAM MAIS APOIO E O PAÍS PASSOU A SER O MELHOR PAÍS DA AMÉRICA EM SEGURANÇA PÚBLICA",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@adilsonagripa423",
+        "text": "Parabéns, ao ministro herói , André Mendonça.",
+        "likes": 0,
+        "time": null
+      }
+    ],
+    "com_timestamp": [],
+    "sem_likes": [
+      {
+        "author": "@jonatayy",
+        "text": "Muito legal",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@ismaeldutra826",
+        "text": "Não existe disputa por poder nenhuma, a questão é o bem contra o mal. O certo contra o errado. A lei contra o bandido. Não precisa falar quem está de um lado e quem estatá do outro né? Que Deus proteja Mendonça!!!",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@ajesusde",
+        "text": "Queda de braço 😂😂😂\nO Mendonça destrinchou os podres do Moraes 😅\nO Lula pedindo investigação transparente 😂😂😂😂😂😂",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@MarcosElenildoFerreira",
+        "text": "CRISE NO CARTEL CORRUPTO DO STF... NINGUÉM LEGISLA PRO BEM DO POVO MAS SIM A FAVOR DAS FAMÍLIAS MILIONÁRIAS QUE COMANDAM O PAÍS... DONOS TRAÍDOS O TEMPO TODO E AINDA TEMOS QUE ARCAR COM OS SUPER SALÁRIOS E MIL MORDOMIAS DESSES CRAPULAS 😎😎😎😎😎😎😎😎😎🛍️🛍️🛍️🛍️🛍️💰💰💰💰💰💰💰💰💰🇧🇷",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@FernandoNeto-k2m",
+        "text": "Suposta Ligação? Me poupe....\n\nMudou ? Na época do Bozo era ligação né.\n\nMilitantes",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@FernandoNeto-k2m",
+        "text": "Não existe crime perfeito...",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@NOVOTEMPO-bn9hi",
+        "text": "É covardia e desonestidade intelectual, apresentar a trama , como se houvessse equivalência entre Moraes e Mendonça. \nA imprensa viu que está numa canoa furada, e quer arrastar junto o Mendonça, por questões políticas ideológicas. \nVai cair junto. \nO Brasil pode ficar pequeno para  jornalistas traidores do povo, sem lugar para esconder.",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@gedeaodesouza6316",
+        "text": "Mendonça fazendo apenas o correto como Renato do procesdo do banco master",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@cristianeribeiro8091",
+        "text": "Força  Mendonça",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@kesiamoreira5696",
+        "text": "FORA LULA, FORA MORAIS, FORA GONET, FORA ALCOLUMBRE!",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@DanielBorges-cf2tg",
+        "text": "VERGONHA MUNDIAL, AS INSTITUIÇÕES MORIBUNDAS, O STF UMA TRAGÉDIA O PGR UM OMISSO, LACAIO E SERVIÇAL DOS \"JEFES\"  DE CAPA E. A PF SE VENDENDO POR JATINHOS, FESTINHAS  E $$$\nCONTRATINHOS A \"NAMORADA\". NENHUMA VERGONHA SÓ COBIÇA E \"MUITA GRANA\". O BALCÃO DOS NEGÓZIO\" FUNCIONA A MIL, INDICADOS TRABALHAM  A SERVIÇO DOS SEUS   INTEGRANTES  E IFAMILIAS. UM LAMAÇAL QUE DENIGRE E AFUNDA A DEMOCRACIA E CREDIBILIDADE DE UMA CASA COM MAIS DE 135 ANOS. INDICAR ADV. MEIA BOCA DA NISSO E O POVO SEMPRE PAGANDO TUDO.",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@roselifeitosacalheiros2743",
+        "text": "PODER JUDICIÁRIO 🇧🇷 ESTÁ UMA CANALHICE GRAÇAS AO PT 🤡 LADRÃO NA DIREÇÃO ↗️😂😂😂😂",
+        "likes": 0,
+        "time": null
+      }
+    ],
+    "faixa_media": [
+      {
+        "author": "@kesiamoreira5696",
+        "text": "FORA LULA, FORA MORAIS, FORA GONET, FORA ALCOLUMBRE!",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@DanielBorges-cf2tg",
+        "text": "VERGONHA MUNDIAL, AS INSTITUIÇÕES MORIBUNDAS, O STF UMA TRAGÉDIA O PGR UM OMISSO, LACAIO E SERVIÇAL DOS \"JEFES\"  DE CAPA E. A PF SE VENDENDO POR JATINHOS, FESTINHAS  E $$$\nCONTRATINHOS A \"NAMORADA\". NENHUMA VERGONHA SÓ COBIÇA E \"MUITA GRANA\". O BALCÃO DOS NEGÓZIO\" FUNCIONA A MIL, INDICADOS TRABALHAM  A SERVIÇO DOS SEUS   INTEGRANTES  E IFAMILIAS. UM LAMAÇAL QUE DENIGRE E AFUNDA A DEMOCRACIA E CREDIBILIDADE DE UMA CASA COM MAIS DE 135 ANOS. INDICAR ADV. MEIA BOCA DA NISSO E O POVO SEMPRE PAGANDO TUDO.",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@roselifeitosacalheiros2743",
+        "text": "PODER JUDICIÁRIO 🇧🇷 ESTÁ UMA CANALHICE GRAÇAS AO PT 🤡 LADRÃO NA DIREÇÃO ↗️😂😂😂😂",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@antoniowalissonferreiradas7982",
+        "text": "Paulo gurnt tem que ser afastado",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@josesilva-qw6oi",
+        "text": "Não fazendo vista grossa , para ambos do lado. Tem que fazer justiça é esse função do judiciário, mas a jústiça humana geralmente faz vista grossa para algum dos lados e não julga na reta jústiça. Tem que punir todos que estão devendo do stf descendo até vereadores mas não é possivel . Que Deus levante pessoas para fazer jústiça e não interpretações segundo o que acha",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@Lawrence-v8g1h",
+        "text": "To fora nao viu votar nonlula mais nao ! Ele se reuniu com o fachin e o fachin ja veio com a conversa de tirar a relatória do Mendonça ai nao ne presidente lula ta chamando nos de idiotas,  ai vai pedir clareza nas investigações na frente das camera, ta sendo muito descarado, deixa morais gone e esse outro ai da PF se fuder! A nao nao da pra vorar no Lula mais nao to fora !",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@hideoishiwaki4023",
+        "text": "Esse escândalo já chegou até no Pqpariquistão .",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@pauloalves2449",
+        "text": "Brasil...vergonha mundial....",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@edvanilbragabraga5408",
+        "text": "Os envolvidos querem colocar a CAPA DA IMPUNIDADE, diante dos fatos, no entanto, o ministro Alexandre de Morais, condenou CENTENAS DE INOCENTES, inclusive o ex-presidente da república Jair Bolsonaro. Perda do cargo e prisão para os envolvidos com\nO réu, o todo poderoso Vorcaro.",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@hervaldorosanocardosonunes4347",
+        "text": "Ótimo",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@dmaddalozzo",
+        "text": "A Gestapo STF PGR PF PT mídia esquerdopata está ruindo",
+        "likes": 0,
+        "time": null
+      },
+      {
+        "author": "@odairmeloazedo9536",
+        "text": "O SR MARCO AURÉLIO NÃO DEU AULA DE DIREITO NO UOL (BOSTOU DAS REDES SOCIAIS)... MAS, SIM, AULA DE ÉTICA E MORAL... A CONDUTA DOS TOGADOS DO STF PASSOU DAS CONTAS E AGORA BEIRA A LOUCURA DA GANÂNCIA... CORRUPÇÃO AO PONTO MÁXIMO... FECHEM AS PORTAS DO STF PRA DEPOIS VER SE ABRE NOVAMENTE... COMO FEZ NAYBI BUKELE... PRESIDENTE DE EL SALVADOR... ACABOU E RENOVOU O SUPREMO TRIBUNAL DE EL SALVADOR E ASSIM, ACABOU COM OS FACCIOINADOS... COM ISSO OS BANDIDOS NÃO TIVERAM MAIS APOIO E O PAÍS PASSOU A SER O MELHOR PAÍS DA AMÉRICA EM SEGURANÇA PÚBLICA",
+        "likes": 0,
+        "time": null
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@hervaldorosanocardosonunes4347",
+        "likes": 0,
+        "h_char": 2.32,
+        "chars": 5,
+        "emoji_puro": false,
+        "texto": "Ótimo"
+      },
+      {
+        "autor": "@cristianeribeiro8091",
+        "likes": 0,
+        "h_char": 3.09,
+        "chars": 15,
+        "emoji_puro": false,
+        "texto": "Força  Mendonça"
+      },
+      {
+        "autor": "@jonatayy",
+        "likes": 0,
+        "h_char": 3.12,
+        "chars": 11,
+        "emoji_puro": false,
+        "texto": "Muito legal"
+      },
+      {
+        "autor": "@FernandoNeto-k2m",
+        "likes": 0,
+        "h_char": 3.56,
+        "chars": 28,
+        "emoji_puro": false,
+        "texto": "Não existe crime perfeito..."
+      },
+      {
+        "autor": "@gedeaodesouza6316",
+        "likes": 0,
+        "h_char": 3.63,
+        "chars": 73,
+        "emoji_puro": false,
+        "texto": "Mendonça fazendo apenas o correto como Renato do procesdo do banco master"
+      },
+      {
+        "autor": "@pauloalves2449",
+        "likes": 0,
+        "h_char": 3.65,
+        "chars": 29,
+        "emoji_puro": false,
+        "texto": "Brasil...vergonha mundial...."
+      },
+      {
+        "autor": "@kesiamoreira5696",
+        "likes": 0,
+        "h_char": 3.68,
+        "chars": 52,
+        "emoji_puro": false,
+        "texto": "FORA LULA, FORA MORAIS, FORA GONET, FORA ALCOLUMBRE!"
+      },
+      {
+        "autor": "@sitioterradaluz8396",
+        "likes": 1,
+        "h_char": 3.7,
+        "chars": 36,
+        "emoji_puro": false,
+        "texto": "CABEÇA DE OVO TEM QUE SER PRESO  !!!"
+      },
+      {
+        "autor": "@danielcarlos6507",
+        "likes": 0,
+        "h_char": 3.7,
+        "chars": 58,
+        "emoji_puro": false,
+        "texto": "Essa suposta ligação ......😂😂😂😂😂 Vamos para com essa piada"
+      },
+      {
+        "autor": "@antoniowalissonferreiradas7982",
+        "likes": 0,
+        "h_char": 3.71,
+        "chars": 32,
+        "emoji_puro": false,
+        "texto": "Paulo gurnt tem que ser afastado"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@DEUSEFIEL2-q3b",
+        "likes": 0,
+        "h_char": 4.8,
+        "chars": 78,
+        "emoji_puro": false,
+        "texto": "​ @RobsonSantos-sy8fe EXATAMENTE ESSE BANDIDO METIDO A JUÍZ GUILHOTINA É POUCO"
+      },
+      {
+        "autor": "@RobsonSantos-sy8fe",
+        "likes": 1,
+        "h_char": 4.69,
+        "chars": 84,
+        "emoji_puro": false,
+        "texto": "​ @DEUSEFIEL2-q3b fora os cartões com limite de trezentos mil prós filhinhos 😂😂😂😂😂😂😂"
+      },
+      {
+        "autor": "@edvanilbragabraga5408",
+        "likes": 0,
+        "h_char": 4.66,
+        "chars": 278,
+        "emoji_puro": false,
+        "texto": "Os envolvidos querem colocar a CAPA DA IMPUNIDADE, diante dos fatos, no entanto, o ministro Alexandre de Morais, condenou CENTENAS DE INOCENTES, inclusive o ex-presidente da república Jair Bolsonaro. Perda do cargo e prisão para os envolvidos com\nO réu, o todo poderoso Vorcaro."
+      },
+      {
+        "autor": "@ismaeldutra826",
+        "likes": 0,
+        "h_char": 4.41,
+        "chars": 213,
+        "emoji_puro": false,
+        "texto": "Não existe disputa por poder nenhuma, a questão é o bem contra o mal. O certo contra o errado. A lei contra o bandido. Não precisa falar quem está de um lado e quem estatá do outro né? Que Deus proteja Mendonça!!!"
+      },
+      {
+        "autor": "@josesilva-qw6oi",
+        "likes": 0,
+        "h_char": 4.4,
+        "chars": 370,
+        "emoji_puro": false,
+        "texto": "Não fazendo vista grossa , para ambos do lado. Tem que fazer justiça é esse função do judiciário, mas a jústiça humana geralmente faz vista grossa para algum dos lados e não julga na reta jústiça. Tem que punir todos que estão devendo do stf descendo até vereadores mas não é possivel . Que Deus levante pessoas para fazer jústiça e não interpretações segundo o que acha"
+      },
+      {
+        "autor": "@lucianomartins1717",
+        "likes": 0,
+        "h_char": 4.38,
+        "chars": 297,
+        "emoji_puro": false,
+        "texto": "Parabéns Ministro André Mendonça o Senhor é o único que realmente luta pelo povo Brasileiro.\nAndré Mendonça mostrou toda a podridão nas instituições e principalmente no STF e mostrou quem apoia a corrupção sistêmica através de amizades.\nQuem votar contra a investigação é contra o povo Brasileiro."
+      },
+      {
+        "autor": "@hideoishiwaki4023",
+        "likes": 0,
+        "h_char": 4.38,
+        "chars": 47,
+        "emoji_puro": false,
+        "texto": "Esse escândalo já chegou até no Pqpariquistão ."
+      },
+      {
+        "autor": "@DanielBorges-cf2tg",
+        "likes": 0,
+        "h_char": 4.34,
+        "chars": 505,
+        "emoji_puro": false,
+        "texto": "VERGONHA MUNDIAL, AS INSTITUIÇÕES MORIBUNDAS, O STF UMA TRAGÉDIA O PGR UM OMISSO, LACAIO E SERVIÇAL DOS \"JEFES\"  DE CAPA E. A PF SE VENDENDO POR JATINHOS, FESTINHAS  E $$$\nCONTRATINHOS A \"NAMORADA\". NENHUMA VERGONHA SÓ COBIÇA E \"MUITA GRANA\". O BALCÃO DOS NEGÓZIO\" FUNCIONA A MIL, INDICADOS TRABALHAM  A SERVIÇO DOS SEUS   INTEGRANTES  E IFAMILIAS. UM LAMAÇAL QUE DENIGRE E AFUNDA A DEMOCRACIA E CREDIBILIDADE DE UMA CASA COM MAIS DE 135 ANOS. INDICAR ADV. MEIA BOCA DA NISSO E O POVO SEMPRE PAGANDO TUDO."
+      },
+      {
+        "autor": "@FernandoNeto-k2m",
+        "likes": 0,
+        "h_char": 4.33,
+        "chars": 83,
+        "emoji_puro": false,
+        "texto": "Suposta Ligação? Me poupe....\n\nMudou ? Na época do Bozo era ligação né.\n\nMilitantes"
+      },
+      {
+        "autor": "@dmaddalozzo",
+        "likes": 0,
+        "h_char": 4.3,
+        "chars": 54,
+        "emoji_puro": false,
+        "texto": "A Gestapo STF PGR PF PT mídia esquerdopata está ruindo"
+      }
+    ]
+  }
+}

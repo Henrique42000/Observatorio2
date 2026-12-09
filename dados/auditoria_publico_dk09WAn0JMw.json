@@ -1,0 +1,409 @@
+{
+  "video_id": "dk09WAn0JMw",
+  "gerado_em": "2026-11-09 03:34:34 BRT",
+  "total_comentarios": 9,
+  "autores_unicos": 9,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 9,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@rafadmarcelino",
+        "comentarios": 1
+      },
+      {
+        "autor": "@TaiadaGoulart-t6u",
+        "comentarios": 1
+      },
+      {
+        "autor": "@Joserijr",
+        "comentarios": 1
+      },
+      {
+        "autor": "@douglaslima4223",
+        "comentarios": 1
+      },
+      {
+        "autor": "@oLucasBalduino",
+        "comentarios": 1
+      },
+      {
+        "autor": "@Mr.--",
+        "comentarios": 1
+      },
+      {
+        "autor": "@genebildoo",
+        "comentarios": 1
+      },
+      {
+        "autor": "@RodrigoPollefrone",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 8,
+      "escarnio": 1
+    },
+    "percentual": {
+      "neutro": 88.9,
+      "escarnio": 11.1
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Load Comics",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 0,
+    "comentarios_distintos": 0,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": []
+  },
+  "entropia": {
+    "h_char_media": 3.237,
+    "h_char_mediana": 3.81,
+    "abaixo_limiar_sintetico": 2,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgwrPMDs4d6mAQ6F8lh4AaABAg",
+        "author": "@rafadmarcelino",
+        "author_id": "UCbs9g_FXmQwMqwx2D7vnMRg",
+        "text": "Man… é 70k pessoas no deserto usando drogas, 1 por edição me parece baixo",
+        "like_count": 7,
+        "timestamp": 1789077600
+      },
+      {
+        "id": "UgxE1Ygxtow2hQT_Lox4AaABAg",
+        "author": "@TaiadaGoulart-t6u",
+        "author_id": "UC5HjNu5k_F9tessM9ccQtUQ",
+        "text": "Os Simpsons já foram, a Margie ficou chapada e o Bart molhou o boneco e não pegou fogo😅",
+        "like_count": 4,
+        "timestamp": 1789074000
+      },
+      {
+        "id": "UgxQiEZFmMUfE3CMZvJ4AaABAg",
+        "author": "@Joserijr",
+        "author_id": "UCcU4c8CMreJJL3q64yIVC5Q",
+        "text": "Quanta desinformação nesse vídeo.. Inclusive, parece que foi só pra julgar os participantes de drogados (que ironia né).. Porque nitidamente nao sabiam de nada do que aconteceu..",
+        "like_count": 4,
+        "timestamp": 1789063200
+      },
+      {
+        "id": "UgxQiEZFmMUfE3CMZvJ4AaABAg.Aa_s50ZMnPHAaa9Khlr7XD",
+        "author": "@douglaslima4223",
+        "author_id": "UCq3Ovj6_A16FlkPEP0_4F6A",
+        "text": "Cê viu o vídeo?",
+        "like_count": 3,
+        "timestamp": 1789074000
+      },
+      {
+        "id": "UgzJwse7piEnAz23Bp14AaABAg",
+        "author": "@oLucasBalduino",
+        "author_id": "UCNl6zBd1GD0ZNciv-3OPyTw",
+        "text": "As drogas do LOUD rsrsrsr",
+        "like_count": 0,
+        "timestamp": 1789077600
+      },
+      {
+        "id": "UgwrPMDs4d6mAQ6F8lh4AaABAg.AaaDDtyWdnGAaarAnbaeEc",
+        "author": "@Mr.--",
+        "author_id": "UCoRsvg_pBBF0dnOb30WbaOQ",
+        "text": "Man eu já fui em bastante rave é muito baixo kkkk, já peguei um role em Araraquara em  que morreu duas pessoas e tinha 15mil pessoas na festa",
+        "like_count": 0,
+        "timestamp": 1789095600
+      },
+      {
+        "id": "Ugx_yp2ApkJtjAUibGJ4AaABAg",
+        "author": "@genebildoo",
+        "author_id": "UCcSoqUJE9UeZgAPG2EDMv9g",
+        "text": "Casamento é burning man, os homem burning e as mulher man",
+        "like_count": 0,
+        "timestamp": 1789074000
+      },
+      {
+        "id": "Ugy1Uvl9k1p9HvsQwaF4AaABAg",
+        "author": "@RodrigoPollefrone",
+        "author_id": "UCZd1uoYksuPzpJDt0iUJgmQ",
+        "text": "❤❤❤❤❤❤❤",
+        "like_count": 0,
+        "timestamp": 1789059600
+      },
+      {
+        "id": "Ugx1RLKIX8MCxrwIwr54AaABAg",
+        "author": "@Iensen9678",
+        "author_id": "UCKRZIwmBcKmIr_EdmMW1yiw",
+        "text": "Daora",
+        "like_count": 0,
+        "timestamp": 1789056000
+      }
+    ],
+    "com_timestamp": [],
+    "sem_likes": [
+      {
+        "id": "UgwrPMDs4d6mAQ6F8lh4AaABAg",
+        "author": "@rafadmarcelino",
+        "author_id": "UCbs9g_FXmQwMqwx2D7vnMRg",
+        "text": "Man… é 70k pessoas no deserto usando drogas, 1 por edição me parece baixo",
+        "like_count": 7,
+        "timestamp": 1789077600
+      },
+      {
+        "id": "UgxE1Ygxtow2hQT_Lox4AaABAg",
+        "author": "@TaiadaGoulart-t6u",
+        "author_id": "UC5HjNu5k_F9tessM9ccQtUQ",
+        "text": "Os Simpsons já foram, a Margie ficou chapada e o Bart molhou o boneco e não pegou fogo😅",
+        "like_count": 4,
+        "timestamp": 1789074000
+      },
+      {
+        "id": "UgxQiEZFmMUfE3CMZvJ4AaABAg",
+        "author": "@Joserijr",
+        "author_id": "UCcU4c8CMreJJL3q64yIVC5Q",
+        "text": "Quanta desinformação nesse vídeo.. Inclusive, parece que foi só pra julgar os participantes de drogados (que ironia né).. Porque nitidamente nao sabiam de nada do que aconteceu..",
+        "like_count": 4,
+        "timestamp": 1789063200
+      },
+      {
+        "id": "UgxQiEZFmMUfE3CMZvJ4AaABAg.Aa_s50ZMnPHAaa9Khlr7XD",
+        "author": "@douglaslima4223",
+        "author_id": "UCq3Ovj6_A16FlkPEP0_4F6A",
+        "text": "Cê viu o vídeo?",
+        "like_count": 3,
+        "timestamp": 1789074000
+      },
+      {
+        "id": "UgzJwse7piEnAz23Bp14AaABAg",
+        "author": "@oLucasBalduino",
+        "author_id": "UCNl6zBd1GD0ZNciv-3OPyTw",
+        "text": "As drogas do LOUD rsrsrsr",
+        "like_count": 0,
+        "timestamp": 1789077600
+      },
+      {
+        "id": "UgwrPMDs4d6mAQ6F8lh4AaABAg.AaaDDtyWdnGAaarAnbaeEc",
+        "author": "@Mr.--",
+        "author_id": "UCoRsvg_pBBF0dnOb30WbaOQ",
+        "text": "Man eu já fui em bastante rave é muito baixo kkkk, já peguei um role em Araraquara em  que morreu duas pessoas e tinha 15mil pessoas na festa",
+        "like_count": 0,
+        "timestamp": 1789095600
+      },
+      {
+        "id": "Ugx_yp2ApkJtjAUibGJ4AaABAg",
+        "author": "@genebildoo",
+        "author_id": "UCcSoqUJE9UeZgAPG2EDMv9g",
+        "text": "Casamento é burning man, os homem burning e as mulher man",
+        "like_count": 0,
+        "timestamp": 1789074000
+      },
+      {
+        "id": "Ugy1Uvl9k1p9HvsQwaF4AaABAg",
+        "author": "@RodrigoPollefrone",
+        "author_id": "UCZd1uoYksuPzpJDt0iUJgmQ",
+        "text": "❤❤❤❤❤❤❤",
+        "like_count": 0,
+        "timestamp": 1789059600
+      },
+      {
+        "id": "Ugx1RLKIX8MCxrwIwr54AaABAg",
+        "author": "@Iensen9678",
+        "author_id": "UCKRZIwmBcKmIr_EdmMW1yiw",
+        "text": "Daora",
+        "like_count": 0,
+        "timestamp": 1789056000
+      }
+    ],
+    "faixa_media": [],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@RodrigoPollefrone",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 7,
+        "emoji_puro": true,
+        "texto": "❤❤❤❤❤❤❤"
+      },
+      {
+        "autor": "@Iensen9678",
+        "likes": 0,
+        "h_char": 1.92,
+        "chars": 5,
+        "emoji_puro": false,
+        "texto": "Daora"
+      },
+      {
+        "autor": "@oLucasBalduino",
+        "likes": 0,
+        "h_char": 3.1,
+        "chars": 25,
+        "emoji_puro": false,
+        "texto": "As drogas do LOUD rsrsrsr"
+      },
+      {
+        "autor": "@douglaslima4223",
+        "likes": 0,
+        "h_char": 3.25,
+        "chars": 15,
+        "emoji_puro": false,
+        "texto": "Cê viu o vídeo?"
+      },
+      {
+        "autor": "@genebildoo",
+        "likes": 0,
+        "h_char": 3.81,
+        "chars": 57,
+        "emoji_puro": false,
+        "texto": "Casamento é burning man, os homem burning e as mulher man"
+      },
+      {
+        "autor": "@rafadmarcelino",
+        "likes": 0,
+        "h_char": 4.2,
+        "chars": 73,
+        "emoji_puro": false,
+        "texto": "Man… é 70k pessoas no deserto usando drogas, 1 por edição me parece baixo"
+      },
+      {
+        "autor": "@TaiadaGoulart-t6u",
+        "likes": 0,
+        "h_char": 4.24,
+        "chars": 87,
+        "emoji_puro": false,
+        "texto": "Os Simpsons já foram, a Margie ficou chapada e o Bart molhou o boneco e não pegou fogo😅"
+      },
+      {
+        "autor": "@Mr.--",
+        "likes": 0,
+        "h_char": 4.26,
+        "chars": 141,
+        "emoji_puro": false,
+        "texto": "Man eu já fui em bastante rave é muito baixo kkkk, já peguei um role em Araraquara em  que morreu duas pessoas e tinha 15mil pessoas na festa"
+      },
+      {
+        "autor": "@Joserijr",
+        "likes": 0,
+        "h_char": 4.35,
+        "chars": 178,
+        "emoji_puro": false,
+        "texto": "Quanta desinformação nesse vídeo.. Inclusive, parece que foi só pra julgar os participantes de drogados (que ironia né).. Porque nitidamente nao sabiam de nada do que aconteceu.."
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@Joserijr",
+        "likes": 0,
+        "h_char": 4.35,
+        "chars": 178,
+        "emoji_puro": false,
+        "texto": "Quanta desinformação nesse vídeo.. Inclusive, parece que foi só pra julgar os participantes de drogados (que ironia né).. Porque nitidamente nao sabiam de nada do que aconteceu.."
+      },
+      {
+        "autor": "@Mr.--",
+        "likes": 0,
+        "h_char": 4.26,
+        "chars": 141,
+        "emoji_puro": false,
+        "texto": "Man eu já fui em bastante rave é muito baixo kkkk, já peguei um role em Araraquara em  que morreu duas pessoas e tinha 15mil pessoas na festa"
+      },
+      {
+        "autor": "@TaiadaGoulart-t6u",
+        "likes": 0,
+        "h_char": 4.24,
+        "chars": 87,
+        "emoji_puro": false,
+        "texto": "Os Simpsons já foram, a Margie ficou chapada e o Bart molhou o boneco e não pegou fogo😅"
+      },
+      {
+        "autor": "@rafadmarcelino",
+        "likes": 0,
+        "h_char": 4.2,
+        "chars": 73,
+        "emoji_puro": false,
+        "texto": "Man… é 70k pessoas no deserto usando drogas, 1 por edição me parece baixo"
+      },
+      {
+        "autor": "@genebildoo",
+        "likes": 0,
+        "h_char": 3.81,
+        "chars": 57,
+        "emoji_puro": false,
+        "texto": "Casamento é burning man, os homem burning e as mulher man"
+      },
+      {
+        "autor": "@douglaslima4223",
+        "likes": 0,
+        "h_char": 3.25,
+        "chars": 15,
+        "emoji_puro": false,
+        "texto": "Cê viu o vídeo?"
+      },
+      {
+        "autor": "@oLucasBalduino",
+        "likes": 0,
+        "h_char": 3.1,
+        "chars": 25,
+        "emoji_puro": false,
+        "texto": "As drogas do LOUD rsrsrsr"
+      },
+      {
+        "autor": "@Iensen9678",
+        "likes": 0,
+        "h_char": 1.92,
+        "chars": 5,
+        "emoji_puro": false,
+        "texto": "Daora"
+      },
+      {
+        "autor": "@RodrigoPollefrone",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 7,
+        "emoji_puro": true,
+        "texto": "❤❤❤❤❤❤❤"
+      }
+    ]
+  }
+}

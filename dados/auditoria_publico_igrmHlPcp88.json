@@ -1,0 +1,556 @@
+{
+  "video_id": "igrmHlPcp88",
+  "gerado_em": "2026-11-09 03:34:36 BRT",
+  "total_comentarios": 50,
+  "autores_unicos": 50,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 50,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@diegoborba7270",
+        "comentarios": 1
+      },
+      {
+        "autor": "@Obaeon",
+        "comentarios": 1
+      },
+      {
+        "autor": "@Priscilazm",
+        "comentarios": 1
+      },
+      {
+        "autor": "@mau.riciofeitosa",
+        "comentarios": 1
+      },
+      {
+        "autor": "@jeffydeoliveira8929",
+        "comentarios": 1
+      },
+      {
+        "autor": "@TiagoOliveira-mt2tc",
+        "comentarios": 1
+      },
+      {
+        "autor": "@nowfabio",
+        "comentarios": 1
+      },
+      {
+        "autor": "@consciencialiberdade502",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 35,
+      "elogio": 8,
+      "escarnio": 6,
+      "tecnico": 1
+    },
+    "percentual": {
+      "neutro": 70.0,
+      "elogio": 16.0,
+      "escarnio": 12.0,
+      "tecnico": 2.0
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 6,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 4,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 1,
+    "comentarios_distintos": 1,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "03:51",
+        "segundos": 231,
+        "autor": "@cleversondias9920",
+        "likes": 0,
+        "texto": "3:51 Vim do futuro só para falar que \"você\" não estava errado..."
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.883,
+    "h_char_mediana": 3.945,
+    "abaixo_limiar_sintetico": 1,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "author": "@diegoborba7270",
+        "text": "E estavam todos certos. Bolsonaro foi e é uma grande 💩💩 para a sociedade.",
+        "like_count": 0
+      },
+      {
+        "author": "@Obaeon",
+        "text": "Boa tarde galera \n13/01/2025",
+        "like_count": 0
+      },
+      {
+        "author": "@Priscilazm",
+        "text": "Obrigada ❤❤❤❤❤ 🙏 😢😅😊",
+        "like_count": 0
+      },
+      {
+        "author": "@mau.riciofeitosa",
+        "text": "2022... Vídeo atualíssimo.",
+        "like_count": 1
+      },
+      {
+        "author": "@jeffydeoliveira8929",
+        "text": "é... hoje em 2022 vc estava certo...",
+        "like_count": 2
+      },
+      {
+        "author": "@TiagoOliveira-mt2tc",
+        "text": "Pessoal, vim de 2022 só pra avisar que a coisa piorou, e muito.\nDevo voltar para 2022, adeus.",
+        "like_count": 2
+      },
+      {
+        "author": "@nowfabio",
+        "text": "Esse vídeo foi quase uma previsão",
+        "like_count": 0
+      },
+      {
+        "author": "@consciencialiberdade502",
+        "text": "Chega a ser impressionante como a ignorância torna as pessoas manipuláveis. Eu achava q eles não viam quem era bozo. Mas eles veem sim!!!! E se identificam! O povo nao é MT diferente de bozo, preconceituoso, ignorante, burro, alienado, machista... o povo não é MT diferente dele. A direita sempre foi o fascista da história, o dotador, o burguês ladrão de nossos recursos.",
+        "like_count": 0
+      },
+      {
+        "author": "@wellingtonestevao7226",
+        "text": "Em 2022 tudo se concretizou e o mais incrível é que tem muita gente que ainda acredita nele. Fim.",
+        "like_count": 0
+      },
+      {
+        "author": "@gustavkz",
+        "text": "Esse vídeo envelheceu tristemente bem, tamo mergulhados na lama",
+        "like_count": 0
+      },
+      {
+        "author": "@paulogiocama",
+        "text": "to vendo esse vídeo em 2021, e vi que esse vídeo sempre esteve certo, de ponta a ponta. E estamos colhendo os frutos dessa desgraça que ocorreu em 2018.",
+        "like_count": 1
+      },
+      {
+        "author": "@NP-wb7yx",
+        "text": "E o governo foi uma desgraça mesmo",
+        "like_count": 0
+      },
+      {
+        "author": "@ricardoauguston.deoliveira1888",
+        "text": "Vim do futuro... Deu merda... não vem pra ca não!!!",
+        "like_count": 0
+      },
+      {
+        "author": "@isaobrigue-me7134",
+        "text": "E não tava errado sobre o genocida",
+        "like_count": 0
+      },
+      {
+        "author": "@raimundosouza2504",
+        "text": "Você sempre esteve certo!",
+        "like_count": 0
+      },
+      {
+        "author": "@riqueramalhete2348",
+        "text": "Infelizmente eu não estava errado",
+        "like_count": 0
+      },
+      {
+        "author": "@beronicyfarias2770",
+        "text": "Estou assistindo esse vídeo em 25/09/2019 e a profecia já se concretizou...Esse governo é uma merda! (Olha, que estou sendo benevolente). O pior é que ainda tem muita gente cega.",
+        "like_count": 0
+      },
+      {
+        "author": "@Kameliaka",
+        "text": "👏👏👏👏👏👏👏👏",
+        "like_count": 0
+      },
+      {
+        "author": "@mariacristina8894",
+        "text": "Reflexão maravilhosa perfeita",
+        "like_count": 0
+      },
+      {
+        "author": "@marcelopaulodacosta",
+        "text": "Aceite, o homem ganhou. Torça por nós.",
+        "like_count": 0
+      },
+      {
+        "author": "@bomberone616",
+        "text": "é... eles estavam  errado KKKKK",
+        "like_count": 0
+      },
+      {
+        "author": "@MsElzaMaria",
+        "text": "Pena que as pessoas não seguiram essas sugestões... agora a merda tá feita, e estamos todos sofrendo as consequências",
+        "like_count": 0
+      },
+      {
+        "author": "@bugbugwalkers1772",
+        "text": "Gosto do seu trabalho, mas discordo que seria melhor ter o PT ainda no poder. O melhor seria poder contar com pessoas como vc para atacar o POPULISMO.\nO PT e o BOLSONARO são o veneno do tal Brasil do futuro que ao invés de administrar de forna responsável, não se preocupa com MAROLAS.\n...",
+        "like_count": 0
+      },
+      {
+        "author": "@williamlima6960",
+        "text": "Tô aqui pra dizer que realmente deu merda. Na verdade eu também queria estar errado, mas com certeza vai piorar bastante, principalmente para alguns grupos mais periféricos no sistema. \nO desmatamento que era implacável, ganhou força e vai devorar a Amazônia toda, e os indígenas estão sendo caçados como tudo ali.\nFora isso a vida continua triste.",
+        "like_count": 0
+      },
+      {
+        "author": "@santosmurilo",
+        "text": "Vídeos na vertical são mt imersivos. Uma boa experiência",
+        "like_count": 0
+      }
+    ],
+    "com_timestamp": [
+      {
+        "author": "@cleversondias9920",
+        "text": "3:51 Vim do futuro só para falar que \"você\" não estava errado...",
+        "like_count": 2
+      }
+    ],
+    "sem_likes": [
+      {
+        "author": "@diegoborba7270",
+        "text": "E estavam todos certos. Bolsonaro foi e é uma grande 💩💩 para a sociedade.",
+        "like_count": 0
+      },
+      {
+        "author": "@Obaeon",
+        "text": "Boa tarde galera \n13/01/2025",
+        "like_count": 0
+      },
+      {
+        "author": "@Priscilazm",
+        "text": "Obrigada ❤❤❤❤❤ 🙏 😢😅😊",
+        "like_count": 0
+      },
+      {
+        "author": "@mau.riciofeitosa",
+        "text": "2022... Vídeo atualíssimo.",
+        "like_count": 1
+      },
+      {
+        "author": "@jeffydeoliveira8929",
+        "text": "é... hoje em 2022 vc estava certo...",
+        "like_count": 2
+      },
+      {
+        "author": "@TiagoOliveira-mt2tc",
+        "text": "Pessoal, vim de 2022 só pra avisar que a coisa piorou, e muito.\nDevo voltar para 2022, adeus.",
+        "like_count": 2
+      },
+      {
+        "author": "@nowfabio",
+        "text": "Esse vídeo foi quase uma previsão",
+        "like_count": 0
+      },
+      {
+        "author": "@consciencialiberdade502",
+        "text": "Chega a ser impressionante como a ignorância torna as pessoas manipuláveis. Eu achava q eles não viam quem era bozo. Mas eles veem sim!!!! E se identificam! O povo nao é MT diferente de bozo, preconceituoso, ignorante, burro, alienado, machista... o povo não é MT diferente dele. A direita sempre foi o fascista da história, o dotador, o burguês ladrão de nossos recursos.",
+        "like_count": 0
+      },
+      {
+        "author": "@wellingtonestevao7226",
+        "text": "Em 2022 tudo se concretizou e o mais incrível é que tem muita gente que ainda acredita nele. Fim.",
+        "like_count": 0
+      },
+      {
+        "author": "@gustavkz",
+        "text": "Esse vídeo envelheceu tristemente bem, tamo mergulhados na lama",
+        "like_count": 0
+      },
+      {
+        "author": "@paulogiocama",
+        "text": "to vendo esse vídeo em 2021, e vi que esse vídeo sempre esteve certo, de ponta a ponta. E estamos colhendo os frutos dessa desgraça que ocorreu em 2018.",
+        "like_count": 1
+      },
+      {
+        "author": "@NP-wb7yx",
+        "text": "E o governo foi uma desgraça mesmo",
+        "like_count": 0
+      }
+    ],
+    "faixa_media": [
+      {
+        "author": "@marcelopaulodacosta",
+        "text": "Aceite, o homem ganhou. Torça por nós.",
+        "like_count": 0
+      },
+      {
+        "author": "@bomberone616",
+        "text": "é... eles estavam  errado KKKKK",
+        "like_count": 0
+      },
+      {
+        "author": "@MsElzaMaria",
+        "text": "Pena que as pessoas não seguiram essas sugestões... agora a merda tá feita, e estamos todos sofrendo as consequências",
+        "like_count": 0
+      },
+      {
+        "author": "@bugbugwalkers1772",
+        "text": "Gosto do seu trabalho, mas discordo que seria melhor ter o PT ainda no poder. O melhor seria poder contar com pessoas como vc para atacar o POPULISMO.\nO PT e o BOLSONARO são o veneno do tal Brasil do futuro que ao invés de administrar de forna responsável, não se preocupa com MAROLAS.\n...",
+        "like_count": 0
+      },
+      {
+        "author": "@williamlima6960",
+        "text": "Tô aqui pra dizer que realmente deu merda. Na verdade eu também queria estar errado, mas com certeza vai piorar bastante, principalmente para alguns grupos mais periféricos no sistema. \nO desmatamento que era implacável, ganhou força e vai devorar a Amazônia toda, e os indígenas estão sendo caçados como tudo ali.\nFora isso a vida continua triste.",
+        "like_count": 0
+      },
+      {
+        "author": "@santosmurilo",
+        "text": "Vídeos na vertical são mt imersivos. Uma boa experiência",
+        "like_count": 0
+      },
+      {
+        "author": "@rafaelhenriquesilvabaptist3066",
+        "text": "Eita nois que ataque direto, espero que não seja assim, não sinto que esta sendo assim dão ruim o governo do Jair",
+        "like_count": 0
+      },
+      {
+        "author": "@cleversondias9920",
+        "text": "3:51 Vim do futuro só para falar que \"você\" não estava errado...",
+        "like_count": 2
+      },
+      {
+        "author": "@Alexandre-zd8rp",
+        "text": "Zap , face, insta , mito, coisa de brazuca,  abrevia os substantivos , adjetivos...mitomano.!",
+        "like_count": 0
+      },
+      {
+        "author": "@Danielpereiracb91",
+        "text": "Quem dera tivessem avisado na vez do lula",
+        "like_count": 0
+      },
+      {
+        "author": "@netofreitas8006",
+        "text": "Essa coisa do Belchior com o  Humberto não convergem!, Não faz sentido nenhum!.",
+        "like_count": 0
+      },
+      {
+        "author": "@julliamn",
+        "text": "Eh.. nao deu certo, venceu a cegueira",
+        "like_count": 1
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "author": "@honkler1443",
+        "text": "Governo Bolsonaro esta sendo um sucesso, felizmente você errou e errou feio.  :)\nBolsa batendo recordes, reformas aprovadas, segurança mostrando numeros incríveis, politica externa um sucesso absoluto. \nSem paixão envolvida, mas os fatos são inegáveis !\nSerá que as referencias do canal não são confiáveis ou será que você só escolheu acreditar nas pessoas que concordavam com você a respeito de bolsonaro ser ruim   ??",
+        "like_count": 0
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@Kameliaka",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 8,
+        "emoji_puro": true,
+        "texto": "👏👏👏👏👏👏👏👏"
+      },
+      {
+        "autor": "@Priscilazm",
+        "likes": 0,
+        "h_char": 2.75,
+        "chars": 20,
+        "emoji_puro": false,
+        "texto": "Obrigada ❤❤❤❤❤ 🙏 😢😅😊"
+      },
+      {
+        "autor": "@adriang.270",
+        "likes": 0,
+        "h_char": 3.25,
+        "chars": 14,
+        "emoji_puro": false,
+        "texto": "PT nunca mais!"
+      },
+      {
+        "autor": "@raimundosouza2504",
+        "likes": 0,
+        "h_char": 3.3,
+        "chars": 25,
+        "emoji_puro": false,
+        "texto": "Você sempre esteve certo!"
+      },
+      {
+        "autor": "@bomberone616",
+        "likes": 0,
+        "h_char": 3.43,
+        "chars": 31,
+        "emoji_puro": false,
+        "texto": "é... eles estavam  errado KKKKK"
+      },
+      {
+        "autor": "@carlateresinhaflorestorres8474",
+        "likes": 0,
+        "h_char": 3.53,
+        "chars": 18,
+        "emoji_puro": false,
+        "texto": "Vídeo profético..."
+      },
+      {
+        "autor": "@edgaranjo",
+        "likes": 0,
+        "h_char": 3.59,
+        "chars": 35,
+        "emoji_puro": false,
+        "texto": "Pois é a merda foi feita e só piora"
+      },
+      {
+        "autor": "@isaobrigue-me7134",
+        "likes": 0,
+        "h_char": 3.62,
+        "chars": 34,
+        "emoji_puro": false,
+        "texto": "E não tava errado sobre o genocida"
+      },
+      {
+        "autor": "@jeffydeoliveira8929",
+        "likes": 0,
+        "h_char": 3.63,
+        "chars": 36,
+        "emoji_puro": false,
+        "texto": "é... hoje em 2022 vc estava certo..."
+      },
+      {
+        "autor": "@bandahavanas1648",
+        "likes": 0,
+        "h_char": 3.63,
+        "chars": 38,
+        "emoji_puro": false,
+        "texto": "seus vídeos são sensacionais, obrigado"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@claudio3879",
+        "likes": 0,
+        "h_char": 4.6,
+        "chars": 184,
+        "emoji_puro": false,
+        "texto": "JA perceberam que votando ao PT elegeram Bolsovomito??... Entende agora o problema de ser manipulado , támbem por uma SUPOSTA \" liberdade sexual\" ,ou pelo \"minoritarismo\" ??? Não né..."
+      },
+      {
+        "autor": "@beronicyfarias2770",
+        "likes": 0,
+        "h_char": 4.6,
+        "chars": 178,
+        "emoji_puro": false,
+        "texto": "Estou assistindo esse vídeo em 25/09/2019 e a profecia já se concretizou...Esse governo é uma merda! (Olha, que estou sendo benevolente). O pior é que ainda tem muita gente cega."
+      },
+      {
+        "autor": "@bugbugwalkers1772",
+        "likes": 0,
+        "h_char": 4.55,
+        "chars": 289,
+        "emoji_puro": false,
+        "texto": "Gosto do seu trabalho, mas discordo que seria melhor ter o PT ainda no poder. O melhor seria poder contar com pessoas como vc para atacar o POPULISMO.\nO PT e o BOLSONARO são o veneno do tal Brasil do futuro que ao invés de administrar de forna responsável, não se preocupa com MAROLAS.\n..."
+      },
+      {
+        "autor": "@consciencialiberdade502",
+        "likes": 0,
+        "h_char": 4.45,
+        "chars": 372,
+        "emoji_puro": false,
+        "texto": "Chega a ser impressionante como a ignorância torna as pessoas manipuláveis. Eu achava q eles não viam quem era bozo. Mas eles veem sim!!!! E se identificam! O povo nao é MT diferente de bozo, preconceituoso, ignorante, burro, alienado, machista... o povo não é MT diferente dele. A direita sempre foi o fascista da história, o dotador, o burguês ladrão de nossos recursos."
+      },
+      {
+        "autor": "@cleversondias9920",
+        "likes": 0,
+        "h_char": 4.42,
+        "chars": 64,
+        "emoji_puro": false,
+        "texto": "3:51 Vim do futuro só para falar que \"você\" não estava errado..."
+      },
+      {
+        "autor": "@netofreitas8006",
+        "likes": 0,
+        "h_char": 4.37,
+        "chars": 79,
+        "emoji_puro": false,
+        "texto": "Essa coisa do Belchior com o  Humberto não convergem!, Não faz sentido nenhum!."
+      },
+      {
+        "autor": "@Luizera10",
+        "likes": 0,
+        "h_char": 4.32,
+        "chars": 211,
+        "emoji_puro": false,
+        "texto": "Mas também tem a questão: será que as referências que você citou que não vivem no Brasil, não conhecem nossa realidade são boas fontes de opinião? Será que eles tem toda a informação necessária para dar opinião?"
+      },
+      {
+        "autor": "@Eduardo_Olima",
+        "likes": 0,
+        "h_char": 4.32,
+        "chars": 159,
+        "emoji_puro": false,
+        "texto": "Vim do futuro pra dizer que o Bolsonaro é muito pior do que imaginávamos. Muito mais burro e despreparado. Um tremendo de um cagalhão. O chamado cão que ladra."
+      },
+      {
+        "autor": "@honkler1443",
+        "likes": 0,
+        "h_char": 4.31,
+        "chars": 419,
+        "emoji_puro": false,
+        "texto": "Governo Bolsonaro esta sendo um sucesso, felizmente você errou e errou feio.  :)\nBolsa batendo recordes, reformas aprovadas, segurança mostrando numeros incríveis, politica externa um sucesso absoluto. \nSem paixão envolvida, mas os fatos são inegáveis !\nSerá que as referencias do canal não são confiáveis ou será que você só escolheu acreditar nas pessoas que concordavam com você a respeito de bolsonaro ser ruim   ??"
+      },
+      {
+        "autor": "@williamlima6960",
+        "likes": 0,
+        "h_char": 4.29,
+        "chars": 348,
+        "emoji_puro": false,
+        "texto": "Tô aqui pra dizer que realmente deu merda. Na verdade eu também queria estar errado, mas com certeza vai piorar bastante, principalmente para alguns grupos mais periféricos no sistema. \nO desmatamento que era implacável, ganhou força e vai devorar a Amazônia toda, e os indígenas estão sendo caçados como tudo ali.\nFora isso a vida continua triste."
+      }
+    ]
+  }
+}

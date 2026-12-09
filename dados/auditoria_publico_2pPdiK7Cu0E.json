@@ -1,0 +1,627 @@
+{
+  "video_id": "2pPdiK7Cu0E",
+  "gerado_em": "2026-11-09 03:33:50 BRT",
+  "total_comentarios": 100,
+  "autores_unicos": 85,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 100,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@carlosalbertolocatelli8513",
+        "comentarios": 3
+      },
+      {
+        "autor": "@jucelybasilio5599",
+        "comentarios": 3
+      },
+      {
+        "autor": "@giseledl",
+        "comentarios": 3
+      },
+      {
+        "autor": "@fernandomoreira2598",
+        "comentarios": 3
+      },
+      {
+        "autor": "@NonatoPortela-d5l",
+        "comentarios": 2
+      },
+      {
+        "autor": "@eduardocorrea6310",
+        "comentarios": 2
+      },
+      {
+        "autor": "@elzasilva1669",
+        "comentarios": 2
+      },
+      {
+        "autor": "@lucas.davila",
+        "comentarios": 2
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 59,
+      "tecnico": 18,
+      "indignacao": 10,
+      "escarnio": 9,
+      "elogio": 4
+    },
+    "percentual": {
+      "neutro": 59.0,
+      "tecnico": 18.0,
+      "indignacao": 10.0,
+      "escarnio": 9.0,
+      "elogio": 4.0
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 16,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "André Mendonça",
+      "mencoes": 14,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 11,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 10,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 9,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 7,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "STF",
+      "mencoes": 5,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Alexandre de Moraes",
+      "mencoes": 4,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Dark Horse",
+      "mencoes": 3,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Tarcísio de Freitas",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 0,
+    "comentarios_distintos": 0,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": []
+  },
+  "entropia": {
+    "h_char_media": 3.913,
+    "h_char_mediana": 4.035,
+    "abaixo_limiar_sintetico": 1,
+    "reacao_afetiva_sem_conteudo": 0
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "author": "@guilhermerosalim13",
+        "text": "Coisa boa 🙌🏽",
+        "like_count": 0,
+        "timestamp": 1789131492
+      },
+      {
+        "author": "@GabrielAlves-i6z",
+        "text": "Já nem sei mais qual das famílias e corrupta 😂 lula ou Bolsonaro",
+        "like_count": 0,
+        "timestamp": 1789131492
+      },
+      {
+        "author": "@VilsonSFranco",
+        "text": "PORQUE O TERRIVELMENTE VIGARISTA NÃO TODO O SIGILO \nSERA QUE ELE NÃO SABE QUE DEUS EXSTE \nE TODO SEUS, SÃO MAUS AOS OLHOS DO SEHOR \nSERA QUE ELE NÃO SABE QUE SUAS VENDAS DE SETENÇA  ATRAVÉS  DO SEU INSTITUTO  NIGUEM ESTA VENDO\nSERA QUE ELE  NÃO PERCEBEU  QUE SEUS VOTOS VEGONHOSOS QUE DA PARA INOCENTAR AMIGOS INCLUSIVE  DO. ROUBO DO ISS QUE ELE MANDOU SOLTAR ESSA SEMANA\nPORQUE QUANDO OUTROS TEM CONTRATO COM WOCARIO A VISTA DE TODOS E CRIME?\nE QUANDO ELE SE ENCONTRA SERENAMENTE  COM O BANUEIRO NÃO É \nPORQUE ELE TENTOU INOCENTAR  VERGONHOSAMENTE CLAUDIO CATRO NO STE\nPORQUE ELE TENTOU LIVRAR A CARA DO GOVERNO D RORAIMA COM UMA VISTA DE PROCESSO PARA O MESMO CADUCACE \nPORQUE COMTA",
+        "like_count": 0,
+        "timestamp": 1789131490
+      },
+      {
+        "author": "@livemarcossa1",
+        "text": "Vendo o Lula perdendo a eleição, eis que o STF petista entra em ação. O Brasil é uma várzea.",
+        "like_count": 0,
+        "timestamp": 1789131482
+      },
+      {
+        "author": "@alnestinacirilodacosta9336",
+        "text": "Ixxi o papai dele vai investigar  ele 😂",
+        "like_count": 0,
+        "timestamp": 1789131462
+      },
+      {
+        "author": "@carlosalbertolocatelli8513",
+        "text": "Espero que investiguem também o dinheiro que o tarcisio recebeu do vorcaro",
+        "like_count": 0,
+        "timestamp": 1789131458
+      },
+      {
+        "author": "@taianacurtis550",
+        "text": "Isso tudo nos ja sabiamos. Mas nada acontece com Flavio . 🤷🏻‍♀️",
+        "like_count": 0,
+        "timestamp": 1789131420
+      },
+      {
+        "author": "@anapaulaaquino7488",
+        "text": "Demorou.",
+        "like_count": 0,
+        "timestamp": 1789131420
+      },
+      {
+        "author": "@NonatoPortela-d5l",
+        "text": "A investigação da polícia de SP tá andando mesmo, globo?",
+        "like_count": 0,
+        "timestamp": 1789131420
+      },
+      {
+        "author": "@carlosalbertolocatelli8513",
+        "text": "Doa a quem doer",
+        "like_count": 0,
+        "timestamp": 1789131420
+      },
+      {
+        "author": "@brunoaquino1691",
+        "text": "Meu sonho o Flávio e o Lulinha dividirem a mesma cela.\n\nAí a gente deixa o Jair e o Lula no asilo.\n\nO futuro é glorioso?",
+        "like_count": 0,
+        "timestamp": 1789131360
+      },
+      {
+        "author": "@pessoanormal8136",
+        "text": "Como a pesquisa ta incomodando a turma da globo e toda esquerda.",
+        "like_count": 0,
+        "timestamp": 1789131360
+      },
+      {
+        "author": "@Meimiller21",
+        "text": "Mil anos depois! Antes tarde do que nunca né? Vamos assistir agora o malabarismo dessa “justiça”",
+        "like_count": 0,
+        "timestamp": 1789131360
+      },
+      {
+        "author": "@guitarnub",
+        "text": "Nada vai acontecer, ele tem advogados caros no STF que  vão sentar no processo que nem foi com as raxadinhas.\nBrasil senso Brasil.\nJá cansamos dessas novelas dessa política fedorenta.",
+        "like_count": 0,
+        "timestamp": 1789131360
+      },
+      {
+        "author": "@francisbarrozo5104",
+        "text": "Ou seja, se der a louka no brasileiro de elege-lo, ou não termina o governo ou vai acabar idem seu papito: na cadeia.",
+        "like_count": 0,
+        "timestamp": 1789131360
+      },
+      {
+        "author": "@SandraMaraRamos-m1x",
+        "text": "Estão querendo tirar o Flavio da eleição. Mas ele vai ganhar no orimeiro turno.",
+        "like_count": 1,
+        "timestamp": 1789131360
+      },
+      {
+        "author": "@Dilmaria-h3v",
+        "text": "Flávio deveria se cassado. A capivara é enorme desde o início da carreira pública.Não podemos ter um candidato ligado a Rodrigo Bacelar afastado da presidência da Alerj por ligação com o Comando Vermelho.",
+        "like_count": 0,
+        "timestamp": 1789131360
+      },
+      {
+        "author": "@marialuciaalmeidasilva2713",
+        "text": "O Brasil quer saber",
+        "like_count": 0,
+        "timestamp": 1789131300
+      },
+      {
+        "author": "@lucianoribeiroalvesribeiro6114",
+        "text": "As pessoas falando q Mendonça está protegendo o Flávio q for assim magina o Bolsonaro foi julgado por Xandão, Flávio Dino, Zanin , câmera Lúcia, Fachini todos inimigos do Bolsonaro então for assim como pôde julgar um inimigo",
+        "like_count": 0,
+        "timestamp": 1789131300
+      },
+      {
+        "author": "@castronacadeia",
+        "text": "Está na cara que tem treta, mas os doentes de paixão pelo bezerro de ouro não querem enxergar.",
+        "like_count": 0,
+        "timestamp": 1789131300
+      },
+      {
+        "author": "@marcondeferreira1794",
+        "text": "Aí no final não tem nada,, aí como vai ficar vocês da globo 😅",
+        "like_count": 0,
+        "timestamp": 1789131300
+      },
+      {
+        "author": "@jonatanfaria9941",
+        "text": "BERROU MENDONÇA O PANO RASGOU! VC VEM PROTEGENDO FLÁVIO BOLSONARO DES DE Q VC ENTROU NO LUGAR DE SÉRGIO MORO.",
+        "like_count": 0,
+        "timestamp": 1789131300
+      },
+      {
+        "author": "@giovanimax470",
+        "text": "No Brasil bandido disputa a presidência ea mídia apoia",
+        "like_count": 0,
+        "timestamp": 1789131300
+      },
+      {
+        "author": "@eduardocorrea6310",
+        "text": "Sem dúvidas, o grande  protagonista das eleições deste ano é Mendonça. Ao buscar todas as atenções para ele, provocou isso daí: mirou Lulinha, acertou flavinho, e está tendo de mostrar o que andava \"dark\".",
+        "like_count": 0,
+        "timestamp": 1789131240
+      },
+      {
+        "author": "@rodecarvalho1148",
+        "text": "Agora vocês têm que dar a informação que vocês já sabiam, mas estavam quietinhos, né, G1?",
+        "like_count": 0,
+        "timestamp": 1789131240
+      }
+    ],
+    "com_timestamp": [],
+    "sem_likes": [
+      {
+        "author": "@guilhermerosalim13",
+        "text": "Coisa boa 🙌🏽",
+        "like_count": 0,
+        "timestamp": 1789131492
+      },
+      {
+        "author": "@GabrielAlves-i6z",
+        "text": "Já nem sei mais qual das famílias e corrupta 😂 lula ou Bolsonaro",
+        "like_count": 0,
+        "timestamp": 1789131492
+      },
+      {
+        "author": "@VilsonSFranco",
+        "text": "PORQUE O TERRIVELMENTE VIGARISTA NÃO TODO O SIGILO \nSERA QUE ELE NÃO SABE QUE DEUS EXSTE \nE TODO SEUS, SÃO MAUS AOS OLHOS DO SEHOR \nSERA QUE ELE NÃO SABE QUE SUAS VENDAS DE SETENÇA  ATRAVÉS  DO SEU INSTITUTO  NIGUEM ESTA VENDO\nSERA QUE ELE  NÃO PERCEBEU  QUE SEUS VOTOS VEGONHOSOS QUE DA PARA INOCENTAR AMIGOS INCLUSIVE  DO. ROUBO DO ISS QUE ELE MANDOU SOLTAR ESSA SEMANA\nPORQUE QUANDO OUTROS TEM CONTRATO COM WOCARIO A VISTA DE TODOS E CRIME?\nE QUANDO ELE SE ENCONTRA SERENAMENTE  COM O BANUEIRO NÃO É \nPORQUE ELE TENTOU INOCENTAR  VERGONHOSAMENTE CLAUDIO CATRO NO STE\nPORQUE ELE TENTOU LIVRAR A CARA DO GOVERNO D RORAIMA COM UMA VISTA DE PROCESSO PARA O MESMO CADUCACE \nPORQUE COMTA",
+        "like_count": 0,
+        "timestamp": 1789131490
+      },
+      {
+        "author": "@livemarcossa1",
+        "text": "Vendo o Lula perdendo a eleição, eis que o STF petista entra em ação. O Brasil é uma várzea.",
+        "like_count": 0,
+        "timestamp": 1789131482
+      },
+      {
+        "author": "@alnestinacirilodacosta9336",
+        "text": "Ixxi o papai dele vai investigar  ele 😂",
+        "like_count": 0,
+        "timestamp": 1789131462
+      },
+      {
+        "author": "@carlosalbertolocatelli8513",
+        "text": "Espero que investiguem também o dinheiro que o tarcisio recebeu do vorcaro",
+        "like_count": 0,
+        "timestamp": 1789131458
+      },
+      {
+        "author": "@taianacurtis550",
+        "text": "Isso tudo nos ja sabiamos. Mas nada acontece com Flavio . 🤷🏻‍♀️",
+        "like_count": 0,
+        "timestamp": 1789131420
+      },
+      {
+        "author": "@anapaulaaquino7488",
+        "text": "Demorou.",
+        "like_count": 0,
+        "timestamp": 1789131420
+      },
+      {
+        "author": "@NonatoPortela-d5l",
+        "text": "A investigação da polícia de SP tá andando mesmo, globo?",
+        "like_count": 0,
+        "timestamp": 1789131420
+      },
+      {
+        "author": "@carlosalbertolocatelli8513",
+        "text": "Doa a quem doer",
+        "like_count": 0,
+        "timestamp": 1789131420
+      },
+      {
+        "author": "@brunoaquino1691",
+        "text": "Meu sonho o Flávio e o Lulinha dividirem a mesma cela.\n\nAí a gente deixa o Jair e o Lula no asilo.\n\nO futuro é glorioso?",
+        "like_count": 0,
+        "timestamp": 1789131360
+      },
+      {
+        "author": "@pessoanormal8136",
+        "text": "Como a pesquisa ta incomodando a turma da globo e toda esquerda.",
+        "like_count": 0,
+        "timestamp": 1789131360
+      }
+    ],
+    "faixa_media": [
+      {
+        "author": "@marisdosocorromatosnunesqu9337",
+        "text": "MENDONÇA CONTINUA SENDO SELETIVO!",
+        "like_count": 1,
+        "timestamp": 1789131120
+      },
+      {
+        "author": "@tiagoimperio3796",
+        "text": "País do contra ... 😂",
+        "like_count": 0,
+        "timestamp": 1789131120
+      },
+      {
+        "author": "@SusiAnselmo-r2y",
+        "text": "Abre o sigilo e mostra para os eleitores do Flávio que ele é honesto.",
+        "like_count": 1,
+        "timestamp": 1789131060
+      },
+      {
+        "author": "@vitorlemos2789",
+        "text": "Já vazou tanta informação desse inquérito “sigiloso “ que as notícias atuais parecem velhas.",
+        "like_count": 0,
+        "timestamp": 1789131060
+      },
+      {
+        "author": "@lucas.davila",
+        "text": "Abre sigilo das diligências e provas coletadas Mendonça, ou não fizeram nada ainda e estão só enrolando para proteger Flávio Bolsonaro?",
+        "like_count": 1,
+        "timestamp": 1789131060
+      },
+      {
+        "author": "@davidrigo8444",
+        "text": "E O DINHEIRO QUE A GLOBO RECEBEU TODO MES DO GOVERNO, TEM LAVAGEM?\nE O DINHEIRO QUE O VORCARO MANDOU PRO LUCIANO HULK?",
+        "like_count": 0,
+        "timestamp": 1789131060
+      },
+      {
+        "author": "@lucas.davila",
+        "text": "Mendonça está sentado sob este processo, não pediu nenhuma busca e apreensão, não vazou nenhuma informação, assim com outros investigados!",
+        "like_count": 0,
+        "timestamp": 1789131000
+      },
+      {
+        "author": "@MichelRotam",
+        "text": "Quem foi condedando e depois de 5 anos !!? E o hj e presindente com ajuda do STF?",
+        "like_count": 0,
+        "timestamp": 1789131000
+      },
+      {
+        "author": "@andreluizsantosnunes9274",
+        "text": "Tem que investigar todos, como disse o LULA, doa a quem doer. Tem que ficar ligado, pois o Mendonça protege esses bandidos da familícia",
+        "like_count": 1,
+        "timestamp": 1789131000
+      },
+      {
+        "author": "@rkrodrigues9511",
+        "text": "Todos que tiveram envolvimento com Vorcaro e que levaram milhões, devem ser investigados e se for comprovado devem ser presos, porque roubaram o país!",
+        "like_count": 1,
+        "timestamp": 1789131000
+      },
+      {
+        "author": "@PedroLMariano4",
+        "text": "A casa tá caindo pra família de bandidos!",
+        "like_count": 0,
+        "timestamp": 1789131000
+      },
+      {
+        "author": "@Dhzalvees",
+        "text": "COLOQUEM POWERPOINT DO VORCARO E DO FLAVIO. TEM CORAGEM?",
+        "like_count": 0,
+        "timestamp": 1789131000
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@freetiliks",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 155,
+        "emoji_puro": false,
+        "texto": "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@guilhermerosalim13",
+        "likes": 0,
+        "h_char": 2.5,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "Coisa boa 🙌🏽"
+      },
+      {
+        "autor": "@simesteemeucanal8720",
+        "likes": 0,
+        "h_char": 2.58,
+        "chars": 43,
+        "emoji_puro": false,
+        "texto": "que todos sejam presos!!!!!!!!!!!!!!!!!!!!!"
+      },
+      {
+        "autor": "@anapaulaaquino7488",
+        "likes": 0,
+        "h_char": 2.75,
+        "chars": 8,
+        "emoji_puro": false,
+        "texto": "Demorou."
+      },
+      {
+        "autor": "@mecanicaeletricafazendoemcasap",
+        "likes": 0,
+        "h_char": 2.92,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "Vem coisa ai"
+      },
+      {
+        "autor": "@carlosalbertolocatelli8513",
+        "likes": 0,
+        "h_char": 3.08,
+        "chars": 15,
+        "emoji_puro": false,
+        "texto": "Doa a quem doer"
+      },
+      {
+        "autor": "@mecanicaeletricafazendoemcasap",
+        "likes": 0,
+        "h_char": 3.22,
+        "chars": 27,
+        "emoji_puro": false,
+        "texto": "Estaria tirando da reta ???"
+      },
+      {
+        "autor": "@REVO-BOTS",
+        "likes": 0,
+        "h_char": 3.25,
+        "chars": 21,
+        "emoji_puro": false,
+        "texto": "Não é novidade 😂😂😂😂😂😂"
+      },
+      {
+        "autor": "@JoséCarlosdeOliveira-q1d",
+        "likes": 0,
+        "h_char": 3.32,
+        "chars": 18,
+        "emoji_puro": false,
+        "texto": "Vai pra cima dele."
+      },
+      {
+        "autor": "@tiagoimperio3796",
+        "likes": 0,
+        "h_char": 3.32,
+        "chars": 20,
+        "emoji_puro": false,
+        "texto": "País do contra ... 😂"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@MarcilioSilva-i1o",
+        "likes": 0,
+        "h_char": 4.63,
+        "chars": 319,
+        "emoji_puro": false,
+        "texto": "É sempre bom lembrar que Daniel Vorcaro virou BANQUEIRO no governo Bolsonaro e virou PRISIONEIRO no governo Lula. Então tá aí o porquê desse duto de dinheiro em favor da família bolsonaro. Agora só falta o Ministro liberar o sigilo do Dark Horse para as provas de corrupção e lavagem de dinheiro clarificarem o esquema."
+      },
+      {
+        "autor": "@jflaviosantana",
+        "likes": 0,
+        "h_char": 4.53,
+        "chars": 160,
+        "emoji_puro": false,
+        "texto": "Em julho??? Meu calendário está errado? Porque aqui marca que já estamos em setembro. Se isso não é uma blindagem, o que é então? Com a palavra, André Mendonça."
+      },
+      {
+        "autor": "@luizmonteiro5128",
+        "likes": 0,
+        "h_char": 4.5,
+        "chars": 172,
+        "emoji_puro": false,
+        "texto": "Vão prender o Lula novamente, o filho que roubou os velhinhos e os ministros também????? Haja cadeia hein!!! G1 com medo de perder o din din do governo. Esse é  o Brasil..."
+      },
+      {
+        "autor": "@rodecarvalho1148",
+        "likes": 0,
+        "h_char": 4.49,
+        "chars": 89,
+        "emoji_puro": false,
+        "texto": "Agora vocês têm que dar a informação que vocês já sabiam, mas estavam quietinhos, né, G1?"
+      },
+      {
+        "autor": "@livemarcossa1",
+        "likes": 0,
+        "h_char": 4.42,
+        "chars": 92,
+        "emoji_puro": false,
+        "texto": "Vendo o Lula perdendo a eleição, eis que o STF petista entra em ação. O Brasil é uma várzea."
+      },
+      {
+        "autor": "@dennisrlau",
+        "likes": 0,
+        "h_char": 4.41,
+        "chars": 414,
+        "emoji_puro": false,
+        "texto": "Será que da para entender agora porque o André Mendonça, cristão....senhor dos oprimidos estava tentando tirar o chefe da PF e da Inteligencia?????? Era manobra do ministro do STF para tentar ocultar isso que saiu na reportagem. Ele é tão criminoso quanto o seu colega Alexandre de Moraes. No fim.....todos roubam......direita, esquerda, judiciario, funcionarios publicos, privados....etc......o dinheiro corrompe."
+      },
+      {
+        "autor": "@lucianoribeiroalvesribeiro6114",
+        "likes": 0,
+        "h_char": 4.4,
+        "chars": 224,
+        "emoji_puro": false,
+        "texto": "As pessoas falando q Mendonça está protegendo o Flávio q for assim magina o Bolsonaro foi julgado por Xandão, Flávio Dino, Zanin , câmera Lúcia, Fachini todos inimigos do Bolsonaro então for assim como pôde julgar um inimigo"
+      },
+      {
+        "autor": "@eduardocorrea6310",
+        "likes": 0,
+        "h_char": 4.39,
+        "chars": 205,
+        "emoji_puro": false,
+        "texto": "Sem dúvidas, o grande  protagonista das eleições deste ano é Mendonça. Ao buscar todas as atenções para ele, provocou isso daí: mirou Lulinha, acertou flavinho, e está tendo de mostrar o que andava \"dark\"."
+      },
+      {
+        "autor": "@antoniobezerrabezerra8362",
+        "likes": 0,
+        "h_char": 4.38,
+        "chars": 543,
+        "emoji_puro": false,
+        "texto": "POIS É, O FLÁVIO RACHADINHAS, É INVESTIGADO DESDE O MÊS DE JULHO, COM AUTORIZAÇÃO DO PRÓPRIO MIN. ANDRÉ MENDONÇA. SENDO ACUSADO POR TRÊS CRIMES GRAVÍSSIMOS, OU SEJA: EVASÃO DE DIVISAS, LAVAGEM DE DINHEIRO E CORRUPÇÃO/FORMAÇÃO DE QUADRILHA. ATENÇÃO: O INQUERITO FOI INSTALADO, A PEDIDO DA POLÍCIA FEDERAL, E COM O AVAL DA PROCURADORIA GERAL DA REPÚBLICA, E AUTORIZADO PELO MINISTRO ANDRÉ MENDONÇA, O TERRIVELMENTE EVANGÉLICO, INDICADO AO STF, PELO ENTÃO PRESIDENTE DA REPÚBLICA, JAIR BOLSONARO, O PAI DO BANDIDO INVESTIGADO, FLÁVIO RACHADINHAS."
+      },
+      {
+        "autor": "@giseledl",
+        "likes": 0,
+        "h_char": 4.37,
+        "chars": 77,
+        "emoji_puro": false,
+        "texto": "NOTÍCIA VELHA!!! ESSE CASO JÁ VIROU O INQUÉRITO DO DIN0, O \"DARK PANGARE\" 😂😂😂"
+      }
+    ]
+  }
+}

@@ -1,0 +1,804 @@
+{
+  "video_id": "-zR5rsgTLxc",
+  "gerado_em": "2026-11-09 03:33:48 BRT",
+  "total_comentarios": 341,
+  "autores_unicos": 286,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 341,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@JoaoReiis",
+        "comentarios": 7
+      },
+      {
+        "autor": "@roger-l6e9v",
+        "comentarios": 6
+      },
+      {
+        "autor": "@leonramosyt558",
+        "comentarios": 5
+      },
+      {
+        "autor": "@helviopoliti4601",
+        "comentarios": 4
+      },
+      {
+        "autor": "@vaniamariasouza7719",
+        "comentarios": 3
+      },
+      {
+        "autor": "@meucantogames6952",
+        "comentarios": 3
+      },
+      {
+        "autor": "@mgprrsbr",
+        "comentarios": 3
+      },
+      {
+        "autor": "@persiahippie6814",
+        "comentarios": 3
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 254,
+      "escarnio": 30,
+      "elogio": 22,
+      "indignacao": 18,
+      "tecnico": 17
+    },
+    "percentual": {
+      "neutro": 74.5,
+      "escarnio": 8.8,
+      "elogio": 6.5,
+      "indignacao": 5.3,
+      "tecnico": 5.0
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Donald Trump",
+      "mencoes": 18,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Dark Horse",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 7,
+    "comentarios_distintos": 5,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "02:14",
+        "segundos": 134,
+        "autor": "@BiancaRoughFin",
+        "likes": 0,
+        "texto": "Eu to amando ver os States e Israel levando uma surra de um país que consideravam inferior, mais ainda o desespero do Trump tentando fugir da guerra que ele mesmo ajudou a começar e Israel fudendo com ele violando os ces"
+      },
+      {
+        "minuto": "03:44",
+        "segundos": 224,
+        "autor": "@6891HENRIQUE",
+        "likes": 0,
+        "texto": "3:44 a 3:52 é vídeo antigo? Parece o vídeo do Iran destruíndo aquele radar caríssimo. Outra dúvida que eu tenho, pq o Iran n destrói logo essas bases? Praticamente toda semana a notícia é: O Iran atacou as bases em x lug"
+      },
+      {
+        "minuto": "03:52",
+        "segundos": 232,
+        "autor": "@6891HENRIQUE",
+        "likes": 0,
+        "texto": "3:44 a 3:52 é vídeo antigo? Parece o vídeo do Iran destruíndo aquele radar caríssimo. Outra dúvida que eu tenho, pq o Iran n destrói logo essas bases? Praticamente toda semana a notícia é: O Iran atacou as bases em x lug"
+      },
+      {
+        "minuto": "04:00",
+        "segundos": 240,
+        "autor": "@alpha414",
+        "likes": 0,
+        "texto": "4:00 foi na guerra com Israel e os USA a um tempinho atrás, tem imagens misturadas mas vi os da Jordánia e foi muito missil para tentar interceptar."
+      },
+      {
+        "minuto": "16:41",
+        "segundos": 1001,
+        "autor": "@Raoni_Lucas",
+        "likes": 0,
+        "texto": "16:41 É mais fácil o Irã ter desenvolvido um armamento nuclear próprio com assistência da Rússia, China, e até mesmo da Coreia do Norte, do que adquirir um arsenal desse por fora, porque a China e a Rússia dificilmente v"
+      },
+      {
+        "minuto": "18:53",
+        "segundos": 1133,
+        "autor": "@davidtavares2838",
+        "likes": 0,
+        "texto": "18:53 General quem??"
+      },
+      {
+        "minuto": "19:16",
+        "segundos": 1156,
+        "autor": "@Raoni_Lucas",
+        "likes": 0,
+        "texto": "19:16 O efeito da propagando e da distorção cognitiva que os EUA e a imprensa ocidental causam na percepção da sociedade é algo bizarro. Essa semana estive navegando pelo feed do Instagram e lá apareceu uma notícia que o"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.92,
+    "h_char_mediana": 4.08,
+    "abaixo_limiar_sintetico": 8,
+    "reacao_afetiva_sem_conteudo": 7
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "Ugw8ZBnzlIfTDd8Rbsp4AaABAg",
+        "author": "@dromusic22",
+        "author_id": "UCUa5YMUBctKauiF5_VRPYDg",
+        "text": "Força Iran",
+        "like_count": 91,
+        "timestamp": 1789038000
+      },
+      {
+        "id": "UgyqNfKtIzPn0dkfuUx4AaABAg",
+        "author": "@phcxta1728",
+        "author_id": "UCBoAXeA3UkEwLY0q-AHDaZw",
+        "text": "Estados Unidos após o sacode do Irã: \"Acabou Jéssica?\"",
+        "like_count": 83,
+        "timestamp": 1789056000
+      },
+      {
+        "id": "Ugz8O9WmOv6oD4RLPSh4AaABAg",
+        "author": "@ricardomasetti27",
+        "author_id": "UCfXL2_bsNuBu_Imwb7qO_tQ",
+        "text": "Imagina se fosse ao contrário... Um míssel iraniano matando 168 crianças dos EUA, dentro de uma escola. Mais ou menos mil filmes retratando o ataque.mais maligno da história da humanidade.",
+        "like_count": 80,
+        "timestamp": 1789059600
+      },
+      {
+        "id": "UgwBUo7uQvQ8TsoU2dl4AaABAg",
+        "author": "@fatimaarantes2557",
+        "author_id": "UCJRhnzIJZG1gFJcU2ebotzA",
+        "text": "Eu torço pelo o Hiran! Dá nojo cada vez que ouço esse nome EUA.",
+        "like_count": 70,
+        "timestamp": 1789059600
+      },
+      {
+        "id": "UgwBrcmtg46ec2ZuiMZ4AaABAg",
+        "author": "@gabreuchaves",
+        "author_id": "UCHxpH9QPVRCnfpnbNfcPdkw",
+        "text": "volta com o Ni hao!",
+        "like_count": 59,
+        "timestamp": 1789056000
+      },
+      {
+        "id": "UgxvtWlczvoOpitRVjx4AaABAg",
+        "author": "@alexsandermendonca3016",
+        "author_id": "UCFhTiXWjLaQMdqEgobILTUg",
+        "text": "E tem um candidato aqui, com muita chance de vitória, que deliberadamente quer ser colônia dos EUA.",
+        "like_count": 57,
+        "timestamp": 1789066800
+      },
+      {
+        "id": "Ugzrd214W4vpI_wxG1x4AaABAg",
+        "author": "@darkwingmax7770",
+        "author_id": "UCJVPM05aMeUsmqk2cxLz03Q",
+        "text": "O leão 🦁🇮🇷 despedaçado a aguia 🇺🇲🦅\nTrump vai sair desse mandato de maneira humilhante",
+        "like_count": 54,
+        "timestamp": 1789056000
+      },
+      {
+        "id": "Ugzw9EuXfNDn8sdzcD94AaABAg",
+        "author": "@chiconogueira9683",
+        "author_id": "UCJY3UpqxE6gQJ-hdUe4TR-g",
+        "text": "O Ocidente é o maior perigo pra humanidade",
+        "like_count": 50,
+        "timestamp": 1789059600
+      },
+      {
+        "id": "UgxRtBcwymh9iglq6K94AaABAg",
+        "author": "@rosebrasileiro1950",
+        "author_id": "UCvTaq9WGw3lcvezrxkgpS7w",
+        "text": "Parabéns Irã, vai pra cima mesmo! 👏👏👏👏👏👏👏👏👏👏",
+        "like_count": 45,
+        "timestamp": 1789056000
+      },
+      {
+        "id": "Ugx5jm5vXjVjA3naflJ4AaABAg",
+        "author": "@cadernodeerrosEFOMM",
+        "author_id": "UCNPdyEJSG5IHbYI424jR5LQ",
+        "text": "queremos o nihao de volta",
+        "like_count": 29,
+        "timestamp": 1789056000
+      },
+      {
+        "id": "Ugz8d6qDLEyu1IUQLxJ4AaABAg",
+        "author": "@rubenildososa6145",
+        "author_id": "UCSqWgFGZ9VeW39fCN57fNfA",
+        "text": "A lavagem cerebral é feita até no Brasil. Não é à toa que o deep state está financiando a extrema direita no mundo todo",
+        "like_count": 26,
+        "timestamp": 1789063200
+      },
+      {
+        "id": "Ugw4QflCI-cCZfOfJOh4AaABAg",
+        "author": "@carlosvalente.valente4385",
+        "author_id": "UCh_SBkKnDsTRiLWNdn-0GoQ",
+        "text": "Os americanos, até hoje, falam que a China copia a tecnologia deles!! Porém, dobrar celular foi a SAMSUNG que inventou o primeiro celular dobrável e, agora, é a vez da Huawei dar o seu \"show\" (e essa é a mesma empresa que fez a Internet 6G que controla à distância caminhões enormes em minas de chumbo a mais de 4000m de altitude em temperaturas de -40º em uma exploração de 200 anos e empresa que teve a filha do fundador presa no Canadá - de forma ilegal - a pedido de Trump e acusando sem provas como sempre e, até hoje, por causa desse incidente, como disse no vídeo o Felipe, há mais de 7 anos, a Huawei não é permitida a vender seus produtos nos EUA). Além disso, a Huawei, apesar das sanções, sempre mostra ao mundo todo nas Feiras de Tecnologia de Shenzhen (China) que, também, sabe fazer até melhores celulares dobráveis e, PCs (dobráveis que até viram Notebook e Tablet) que os seus rivais dos EUA (Apple), meus amigos!! Afinal de contas, quem copia quem, hein, Donald Trump?!! Enfim, toma EUA!! CHORA TRUMP!! Viva a China!! Viva o Irã!! Que Deus (Alá em árabe) abençoe o Irã até a vitória final e que não faltem mísseis ao povo Persa para expulsar essa escória americana para sempre do Oriente Médio ao qual a região pertence aos Povos Islâmicos!! Viva o Irã!! Obrigado pela atenção, pessoal!! Like e parabéns pelo vídeo, Felipe Durante!👍😎😁👏👏👏✌😊[^J^]",
+        "like_count": 25,
+        "timestamp": 1789059600
+      },
+      {
+        "id": "UgzH_IThp6y8xp1tROR4AaABAg",
+        "author": "@FelipeDurante",
+        "author_id": "UCuVuYmvwHJLtRfpXphPFm2w",
+        "text": "CHEGAMOS NA METADA DA CAMPANHA! BORA APOIAR MEU LIVRO! www.catarse.com.br/mentiram-sobre-a-china",
+        "like_count": 19,
+        "timestamp": 1789038000
+      },
+      {
+        "id": "UgwjxzZZeZQOQQ-Mqxx4AaABAg",
+        "author": "@TvRubãoDaCooperativa",
+        "author_id": "UCyjzo54uYxiyUrouYnB6ceg",
+        "text": "Meu voto é do LULA-13.\nMeu voto é todo 13.",
+        "like_count": 19,
+        "timestamp": 1789056000
+      },
+      {
+        "id": "Ugyt_qAZ6L47u3ISYSx4AaABAg",
+        "author": "@ClaudioJuniorJR",
+        "author_id": "UCcL06HcVq27c82gBx3aoAjQ",
+        "text": "Pelas 160 crianças assassinas pelos gov Norte Americano. Avante IRÃ 🎉",
+        "like_count": 14,
+        "timestamp": 1789070400
+      },
+      {
+        "id": "UgwmXRKXZZeCQiZ3MfF4AaABAg",
+        "author": "@vaniamariasouza7719",
+        "author_id": "UCBHJOjJ4vnY12DmZ_eBRTyw",
+        "text": "EUA fala tanto sobre armas NUCLEARES e até hoje o único país que usou foi EUA",
+        "like_count": 13,
+        "timestamp": 1789063200
+      },
+      {
+        "id": "Ugx_GA3bUaZq95_9-np4AaABAg",
+        "author": "@rjsamir",
+        "author_id": "UCAtfO_NPfYKxvAdpcDjMTlA",
+        "text": "Milhões de litros de petróleo jogados no mar",
+        "like_count": 13,
+        "timestamp": 1789059600
+      },
+      {
+        "id": "UgzPoli1bDQC8n9kel14AaABAg",
+        "author": "@wougranwilson2701",
+        "author_id": "UCneJ-lX1qiM9BKKJf29pVxg",
+        "text": "Uma pena o Irã não atacar de uma vez por todas Israel...",
+        "like_count": 12,
+        "timestamp": 1789056000
+      },
+      {
+        "id": "Ugwtb6XqMwrcjiKx9qR4AaABAg",
+        "author": "@playgamer_23",
+        "author_id": "UCHxftvHwy6O0cT4W8ONbGeA",
+        "text": "Parabéns, irã 🇮🇷🇮🇷🇮🇷🇮🇷🇮🇷🇮🇷",
+        "like_count": 12,
+        "timestamp": 1789056000
+      },
+      {
+        "id": "UgwuI-bsXq5LmiqqykJ4AaABAg",
+        "author": "@erandirbezerra9257",
+        "author_id": "UCfXGjU9DbNNA_LUbP8pO09Q",
+        "text": "Que notícia MARAVILHOSA 👏👏👏👏👏",
+        "like_count": 12,
+        "timestamp": 1789056000
+      },
+      {
+        "id": "UgzgcCUabDearnbwL6R4AaABAg",
+        "author": "@Iremal",
+        "author_id": "UCNVrlT6VBcIxcOP5zffd8AA",
+        "text": "Fico abismado como existem pessoas que defendem os EUA..país mais explorador e sanguessuga do universo",
+        "like_count": 11,
+        "timestamp": 1789074000
+      },
+      {
+        "id": "Ugw9CKomoaByTJ60n5J4AaABAg",
+        "author": "@alexandre22252",
+        "author_id": "UCva6EX5y36ddtJIWq1Sax7A",
+        "text": "Só o Irã não ter baixado a cabeça pelos ataques dos Estados Unidos e respondeu a altura o Irã já venceu a guerra! Pois os prejuízo que os Estados Unidos tem são gigantescos!",
+        "like_count": 10,
+        "timestamp": 1789063200
+      },
+      {
+        "id": "UgxvtWlczvoOpitRVjx4AaABAg.Aa_vvBurqdUAaaYXMdp8Pr",
+        "author": "@vitorhorter3307",
+        "author_id": "UCVHg9Qu2jXt7mEw2GXPSvCA",
+        "text": "É o miliciano golpista traidor da PÁTRIA",
+        "like_count": 9,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "Ugz8O9WmOv6oD4RLPSh4AaABAg.Aa_knngYzqwAaa89zQHmFL",
+        "author": "@Zerglynking",
+        "author_id": "UCCb6g4M0yOedhomDJDQC_NA",
+        "text": "O dia que isso acontecer o país responsável vai ser atacado com bomba nuclear, digo isso porque os cidadãos dos EUA sofrem com lavagem cerebral, eles iam achar que foram atacados injustamente...",
+        "like_count": 9,
+        "timestamp": 1789074000
+      },
+      {
+        "id": "UgyejucmmbNiox7C0DV4AaABAg",
+        "author": "@AlexandreA.Pereira",
+        "author_id": "UCjYab27__no6aZ1IdAYKPRA",
+        "text": "Amigo até aqui no Brasil tem puxa saco do USA, até nas forças armadas tem. Eu fico puto qdo as forças armadas fala: Não tem dinheiro. Ai tem dois finalistas centauro 2 e o norinco 40% mais barato, transferência de tecnologia, produção local e 70 unidades a pronta entrega, ai compram o centauro 2 que depois de 2 anos só recebeu 2 unidades.",
+        "like_count": 8,
+        "timestamp": 1789059600
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgwFq47_Fk1yuwJb1Vx4AaABAg",
+        "author": "@alpha414",
+        "author_id": "UCeq1oPYZNfk3pjW-jpBo1dg",
+        "text": "4:00 foi na guerra com Israel e os USA a um tempinho atrás, tem imagens misturadas mas vi os da Jordánia e foi muito missil para tentar interceptar.",
+        "like_count": 2,
+        "timestamp": 1789056000
+      },
+      {
+        "id": "UgyColxPIcGOE9nizR54AaABAg",
+        "author": "@BiancaRoughFin",
+        "author_id": "UC4X1AMfgmUSbwzWXp3advPQ",
+        "text": "Eu to amando ver os States e Israel levando uma surra de um país que consideravam inferior, mais ainda o desespero do Trump tentando fugir da guerra que ele mesmo ajudou a começar e Israel fudendo com ele violando os cessar fogo.\nQuero ver parte de Israel igual deixaram Gaza, nada mais que pilhas de entulho e poeira.\n\n02:14 - \"Não sei se é um Patriot\"\nSão misseis Tamir do Domo de Ferro de Israel, o Patriot é maior e normalmente é lançado de um caminhão ou embarcações pra abater aeronaves pois não possue a mesma agilidade pra interceptar outros misseis.",
+        "like_count": 0,
+        "timestamp": 1789074000
+      },
+      {
+        "id": "Ugz6mc9IvUpTn5QT83R4AaABAg",
+        "author": "@davidtavares2838",
+        "author_id": "UCfWq--L_OjSEvIFQn99GMew",
+        "text": "18:53 General quem??",
+        "like_count": 0,
+        "timestamp": 1789070400
+      },
+      {
+        "id": "UgymO15GkhO5dq2cCrh4AaABAg",
+        "author": "@Raoni_Lucas",
+        "author_id": "UCZbztMWJBPh_GIXEhKX_YTA",
+        "text": "19:16 O efeito da propagando e da distorção cognitiva que os EUA e a imprensa ocidental causam na percepção da sociedade é algo bizarro. Essa semana estive navegando pelo feed do Instagram e lá apareceu uma notícia que o primeiro-ministro de Singapura aumentou o salário em 64%, e os comentários do público era: \"Mas ele merece, Singapura é o melhor do mundo para se viver\". (Obs: O cara nunca foi para Singapura e muito provavelmente não conhece nada da realidade de Singapura). Então eu pensei, imagina se essa notícia fosse sobre um o XiJinping ou algum membro do alto escalão do Partido Comunista da China? O tanto de boçal que iria aparecer dizendo: \"comunismo e socialismo é riqueza para os lideres e miséria para os probes\". Além do fato que a forma como isso seria noticiado não seria tão espontâneo, muito provavelmente teria um \"mas a que custo\", porque a mídia ocidental ela não é só enviesada por ser enviesada, ela compartilha a informação sempre voltado ao que eles querem que você perceba, ou seja, a informação já vem dentro de um filtro para você ficar submetido a visão de mundo e ideológica das elites ocidentais. Um exemplo claro foi agora quando vimos o que a mídia ocidental estava compartilhando sobre o que estava acontecendo no desastre do Nepal: \"Como a China censura imagens da catástrofe no Tibete e Nepal\" (G1 - 01/09/2026), enquanto na verdade o assunto era o mais comentado dentro da imprensa e das redes sociais chinesas (CCTV, CGTN, XiaoHongShu, Douyin).",
+        "like_count": 0,
+        "timestamp": 1789066800
+      },
+      {
+        "id": "UgyUm35gyphS3kW7EGF4AaABAg",
+        "author": "@Raoni_Lucas",
+        "author_id": "UCZbztMWJBPh_GIXEhKX_YTA",
+        "text": "16:41 É mais fácil o Irã ter desenvolvido um armamento nuclear próprio com assistência da Rússia, China, e até mesmo da Coreia do Norte, do que adquirir um arsenal desse por fora, porque a China e a Rússia dificilmente vão colocar a risca os seus segredos nucleares com entidades estrangeiras — mesmo que seja aliado —, e também porque há um tempo atrás teve uma suspeita que o Myanmar (antiga Birmânia) estava construindo um complexo industrial militar com ajuda de engenheiros norte-coreanos, inclusive, até hoje existe uma suspeita que o Myanmar, por ser um país que tem capacidade de produção atômica e relações estreitas com a Coreia do Norte, tenha ajudado a própria(Coreia do Norte) implicitamente com acesso a recursos materiais e também que o próprio Myanmar tenha produzido um arsenal militar secreto para esse fim, porque nada impede dessa \"corrente solidária\" já está em curso a um tempo com esses objetivos, pois pelo que vimos, o Irã detém uma capacidade de produção tecnológica bem surpreendente, dado aos desafios que este país enfrenta no quadro internacional.",
+        "like_count": 0,
+        "timestamp": 1789063200
+      },
+      {
+        "id": "Ugwj-CFaJe8PJ2DO7ah4AaABAg",
+        "author": "@6891HENRIQUE",
+        "author_id": "UC6MjaFZ3vlH5Hjk0ZJys9AA",
+        "text": "3:44 a 3:52 é vídeo antigo? Parece o vídeo do Iran destruíndo aquele radar caríssimo. Outra dúvida que eu tenho, pq o Iran n destrói logo essas bases? Praticamente toda semana a notícia é: O Iran atacou as bases em x lugar..., sendo que já atacaram essas bases várias e várias vezes. O que é necessário para neutralizar completamente e partir para novos alvos?",
+        "like_count": 0,
+        "timestamp": 1789059600
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "Ugw8ZBnzlIfTDd8Rbsp4AaABAg",
+        "author": "@dromusic22",
+        "author_id": "UCUa5YMUBctKauiF5_VRPYDg",
+        "text": "Força Iran",
+        "like_count": 91,
+        "timestamp": 1789038000
+      },
+      {
+        "id": "UgyqNfKtIzPn0dkfuUx4AaABAg",
+        "author": "@phcxta1728",
+        "author_id": "UCBoAXeA3UkEwLY0q-AHDaZw",
+        "text": "Estados Unidos após o sacode do Irã: \"Acabou Jéssica?\"",
+        "like_count": 83,
+        "timestamp": 1789056000
+      },
+      {
+        "id": "Ugz8O9WmOv6oD4RLPSh4AaABAg",
+        "author": "@ricardomasetti27",
+        "author_id": "UCfXL2_bsNuBu_Imwb7qO_tQ",
+        "text": "Imagina se fosse ao contrário... Um míssel iraniano matando 168 crianças dos EUA, dentro de uma escola. Mais ou menos mil filmes retratando o ataque.mais maligno da história da humanidade.",
+        "like_count": 80,
+        "timestamp": 1789059600
+      },
+      {
+        "id": "UgwBUo7uQvQ8TsoU2dl4AaABAg",
+        "author": "@fatimaarantes2557",
+        "author_id": "UCJRhnzIJZG1gFJcU2ebotzA",
+        "text": "Eu torço pelo o Hiran! Dá nojo cada vez que ouço esse nome EUA.",
+        "like_count": 70,
+        "timestamp": 1789059600
+      },
+      {
+        "id": "UgwBrcmtg46ec2ZuiMZ4AaABAg",
+        "author": "@gabreuchaves",
+        "author_id": "UCHxpH9QPVRCnfpnbNfcPdkw",
+        "text": "volta com o Ni hao!",
+        "like_count": 59,
+        "timestamp": 1789056000
+      },
+      {
+        "id": "UgxvtWlczvoOpitRVjx4AaABAg",
+        "author": "@alexsandermendonca3016",
+        "author_id": "UCFhTiXWjLaQMdqEgobILTUg",
+        "text": "E tem um candidato aqui, com muita chance de vitória, que deliberadamente quer ser colônia dos EUA.",
+        "like_count": 57,
+        "timestamp": 1789066800
+      },
+      {
+        "id": "Ugzrd214W4vpI_wxG1x4AaABAg",
+        "author": "@darkwingmax7770",
+        "author_id": "UCJVPM05aMeUsmqk2cxLz03Q",
+        "text": "O leão 🦁🇮🇷 despedaçado a aguia 🇺🇲🦅\nTrump vai sair desse mandato de maneira humilhante",
+        "like_count": 54,
+        "timestamp": 1789056000
+      },
+      {
+        "id": "Ugzw9EuXfNDn8sdzcD94AaABAg",
+        "author": "@chiconogueira9683",
+        "author_id": "UCJY3UpqxE6gQJ-hdUe4TR-g",
+        "text": "O Ocidente é o maior perigo pra humanidade",
+        "like_count": 50,
+        "timestamp": 1789059600
+      },
+      {
+        "id": "UgxRtBcwymh9iglq6K94AaABAg",
+        "author": "@rosebrasileiro1950",
+        "author_id": "UCvTaq9WGw3lcvezrxkgpS7w",
+        "text": "Parabéns Irã, vai pra cima mesmo! 👏👏👏👏👏👏👏👏👏👏",
+        "like_count": 45,
+        "timestamp": 1789056000
+      },
+      {
+        "id": "Ugx5jm5vXjVjA3naflJ4AaABAg",
+        "author": "@cadernodeerrosEFOMM",
+        "author_id": "UCNPdyEJSG5IHbYI424jR5LQ",
+        "text": "queremos o nihao de volta",
+        "like_count": 29,
+        "timestamp": 1789056000
+      },
+      {
+        "id": "Ugz8d6qDLEyu1IUQLxJ4AaABAg",
+        "author": "@rubenildososa6145",
+        "author_id": "UCSqWgFGZ9VeW39fCN57fNfA",
+        "text": "A lavagem cerebral é feita até no Brasil. Não é à toa que o deep state está financiando a extrema direita no mundo todo",
+        "like_count": 26,
+        "timestamp": 1789063200
+      },
+      {
+        "id": "Ugw4QflCI-cCZfOfJOh4AaABAg",
+        "author": "@carlosvalente.valente4385",
+        "author_id": "UCh_SBkKnDsTRiLWNdn-0GoQ",
+        "text": "Os americanos, até hoje, falam que a China copia a tecnologia deles!! Porém, dobrar celular foi a SAMSUNG que inventou o primeiro celular dobrável e, agora, é a vez da Huawei dar o seu \"show\" (e essa é a mesma empresa que fez a Internet 6G que controla à distância caminhões enormes em minas de chumbo a mais de 4000m de altitude em temperaturas de -40º em uma exploração de 200 anos e empresa que teve a filha do fundador presa no Canadá - de forma ilegal - a pedido de Trump e acusando sem provas como sempre e, até hoje, por causa desse incidente, como disse no vídeo o Felipe, há mais de 7 anos, a Huawei não é permitida a vender seus produtos nos EUA). Além disso, a Huawei, apesar das sanções, sempre mostra ao mundo todo nas Feiras de Tecnologia de Shenzhen (China) que, também, sabe fazer até melhores celulares dobráveis e, PCs (dobráveis que até viram Notebook e Tablet) que os seus rivais dos EUA (Apple), meus amigos!! Afinal de contas, quem copia quem, hein, Donald Trump?!! Enfim, toma EUA!! CHORA TRUMP!! Viva a China!! Viva o Irã!! Que Deus (Alá em árabe) abençoe o Irã até a vitória final e que não faltem mísseis ao povo Persa para expulsar essa escória americana para sempre do Oriente Médio ao qual a região pertence aos Povos Islâmicos!! Viva o Irã!! Obrigado pela atenção, pessoal!! Like e parabéns pelo vídeo, Felipe Durante!👍😎😁👏👏👏✌😊[^J^]",
+        "like_count": 25,
+        "timestamp": 1789059600
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgxuXVwGdomvLSdpTE94AaABAg",
+        "author": "@rafaelahamorim",
+        "author_id": "UC15lICT0NToLtbMKKfeb_ow",
+        "text": "boa, boa! go, go, Iran!!!! rumo à destruição da Babilônia contemporânea, pilar por pilar!!",
+        "like_count": 0,
+        "timestamp": 1789088400
+      },
+      {
+        "id": "UgyN_Nry17IPWKqjKYp4AaABAg",
+        "author": "@ibsfabis",
+        "author_id": "UCng-gZF7qkJETFIZYscHHqg",
+        "text": "Tem que desenvolver armamento nuclear.",
+        "like_count": 0,
+        "timestamp": 1789088400
+      },
+      {
+        "id": "UgwN5k0PkYX43GPg5-h4AaABAg",
+        "author": "@ancientmonolith8126",
+        "author_id": "UCWgZrSBU1Ziscb5Q00kBElQ",
+        "text": "Quero ver ataque no próprio estados unidos, meu sonho rever um 11 de setembro",
+        "like_count": 0,
+        "timestamp": 1789088400
+      },
+      {
+        "id": "UgwqBSxgqxBmNYDYLw14AaABAg",
+        "author": "@mgprrsbr",
+        "author_id": "UCJ2zQ1xmUtPyUzpb1WU8RSw",
+        "text": "Felipão, nesse mundo manda quem pode e obedece quem tem juízo, essa é a realidade e começa até dentro de casa,  o cidadão comum que se lasca por causa de velhos doidos de todo lado",
+        "like_count": 0,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "UgxVpFQsWanANpcPFBB4AaABAg",
+        "author": "@EstaçãoChuvaDeRAP",
+        "author_id": "UC_AoD816mevFyekDi7QEWgg",
+        "text": "Ótimo vídeo Durante",
+        "like_count": 0,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "Ugx9k3usmC2QG3Lpya14AaABAg",
+        "author": "@AlmirJunior-cw7ts",
+        "author_id": "UCqF6o1Ywo160klQDJbSoyCA",
+        "text": "Eu sabia que os EUA não iria dar conta do Irã em uma possivel guerra esses paises",
+        "like_count": 0,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "UgzqCRaUuc79PmbWJn54AaABAg",
+        "author": "@OLDY_BOY_77",
+        "author_id": "UCW3sDcZpIpVnfh1hun0ZZ6w",
+        "text": "Lembra de pearharbor? Iram vai passar pela mesma represália dos Eua",
+        "like_count": 0,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "UgzpYuOPoKSm6sE00Et4AaABAg",
+        "author": "@mgprrsbr",
+        "author_id": "UCJ2zQ1xmUtPyUzpb1WU8RSw",
+        "text": "Rapaz , EUA e Rússia são acostumados a fazer guerra no quintal dos outros",
+        "like_count": 0,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "Ugw7b5E74u0tsjpMRvx4AaABAg",
+        "author": "@mgprrsbr",
+        "author_id": "UCJ2zQ1xmUtPyUzpb1WU8RSw",
+        "text": "Países serem administrados por velhos é foda, velho é ignorante e estão no fim da vida, ligam o fodas.kkkk",
+        "like_count": 0,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "UgxrBw4c-F53TqjbrkB4AaABAg",
+        "author": "@glaulima2",
+        "author_id": "UChjKWvtHTdSwVWq63u_Hvvw",
+        "text": "Na época q não tínhamos internet para escolher as reportagens,os EUA estariam mais uma vez levando a democracia para libertar os povos das ditaduras.",
+        "like_count": 0,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "Ugw_lkfd4l86utRM0H14AaABAg",
+        "author": "@luisf2890",
+        "author_id": "UCJ-x_8X6VyKaCOB3E1KuybQ",
+        "text": "Cada derrota dos EUA é uma vitória para a humanidade!",
+        "like_count": 0,
+        "timestamp": 1789084800
+      },
+      {
+        "id": "UgyV2JaMMWEr30d_kzN4AaABAg",
+        "author": "@Binho-Bonho",
+        "author_id": "UCYxdVO-pMLDgiEiOWAn3_gg",
+        "text": "Sem nihao? 🥺",
+        "like_count": 0,
+        "timestamp": 1789084800
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@roger-l6e9v",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "👏😉👏"
+      },
+      {
+        "autor": "@antoniocarlostorresdelima6974",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 30,
+        "emoji_puro": true,
+        "texto": "❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤❤"
+      },
+      {
+        "autor": "@heliobravo4388",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "🔥🔥🔥"
+      },
+      {
+        "autor": "@rubenkowalski8896",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "🤝🤝🤝"
+      },
+      {
+        "autor": "@cesaraugusto5779",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "😅😅😅"
+      },
+      {
+        "autor": "@AndreyKoguta",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "😶‍🌫"
+      },
+      {
+        "autor": "@RodrigoPollefrone",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 7,
+        "emoji_puro": true,
+        "texto": "❤❤❤❤❤❤❤"
+      },
+      {
+        "autor": "@midonascimento1289",
+        "likes": 0,
+        "h_char": 0.99,
+        "chars": 128,
+        "emoji_puro": false,
+        "texto": "---------------------------------------------------   bosta de pais e povo -----------------------------------------------------"
+      },
+      {
+        "autor": "@saidecarlos1876",
+        "likes": 0,
+        "h_char": 2.24,
+        "chars": 7,
+        "emoji_puro": false,
+        "texto": "Verdade"
+      },
+      {
+        "autor": "@leonramosyt558",
+        "likes": 0,
+        "h_char": 2.65,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "Viva a China"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@FelipeDurante",
+        "likes": 0,
+        "h_char": 4.86,
+        "chars": 96,
+        "emoji_puro": false,
+        "texto": "CHEGAMOS NA METADA DA CAMPANHA! BORA APOIAR MEU LIVRO! www.catarse.com.br/mentiram-sobre-a-china"
+      },
+      {
+        "autor": "@carlosvalente.valente4385",
+        "likes": 0,
+        "h_char": 4.84,
+        "chars": 1361,
+        "emoji_puro": false,
+        "texto": "Os americanos, até hoje, falam que a China copia a tecnologia deles!! Porém, dobrar celular foi a SAMSUNG que inventou o primeiro celular dobrável e, agora, é a vez da Huawei dar o seu \"show\" (e essa é a mesma empresa que fez a Internet 6G que controla à distância caminhões enormes em minas de chumbo a mais de 4000m de altitude em temperaturas de -40º em uma exploração de 200 anos e empresa que teve a filha do fundador presa no Canadá - de forma ilegal - a pedido de Trump e acusando sem provas como sempre e, até hoje, por causa desse incidente, como disse no vídeo o Felipe, há mais de 7 anos, a Huawei não é permitida a vender seus produtos nos EUA). Além disso, a Huawei, apesar das sanções, sempre mostra ao mundo todo nas Feiras de Tecnologia de Shenzhen (China) que, também, sabe fazer até melhores celulares dobráveis e, PCs (dobráveis que até viram Notebook e Tablet) que os seus rivais dos EUA (Apple), meus amigos!! Afinal de contas, quem copia quem, hein, Donald Trump?!! Enfim, toma EUA!! CHORA TRUMP!! Viva a China!! Viva o Irã!! Que Deus (Alá em árabe) abençoe o Irã até a vitória final e que não faltem mísseis ao povo Persa para expulsar essa escória americana para sempre do Oriente Médio ao qual a região pertence aos Povos Islâmicos!! Viva o Irã!! Obrigado pela atenção, pessoal!! Like e parabéns pelo vídeo, Felipe Durante!👍😎😁👏👏👏✌😊[^J^]"
+      },
+      {
+        "autor": "@auritaniaA.S.J",
+        "likes": 0,
+        "h_char": 4.78,
+        "chars": 342,
+        "emoji_puro": false,
+        "texto": "Imagina o Brasil se defendendo do ataque UU.EE (USA)!!! Todo os Pais destes Terroristas (USA) vai nos matar com bomba Nuclear.... Porque eu acho que eles estão chegando no Brasil pra rouba( ESTE ANO), já caiu o Pix dos golpistas no Dia 7 de Setembro, eu só acho ! Obs, não só a favor dos regime Muçulmano, nas mata criança isso não, nunca !!!"
+      },
+      {
+        "autor": "@frederico1579",
+        "likes": 0,
+        "h_char": 4.68,
+        "chars": 99,
+        "emoji_puro": false,
+        "texto": "Afinal os americanos querem o quê ,a mais de 9 mil kms de casa? “YANKEES REGRESSEM A VOSSAS CASAS”."
+      },
+      {
+        "autor": "@ivansantana9733",
+        "likes": 0,
+        "h_char": 4.65,
+        "chars": 1036,
+        "emoji_puro": false,
+        "texto": "Preocupante realmente! Me lembra o texto Bíblico que diz:  \"Quem é semelhante à besta? Quem poderá batalhar contra ela?  E foi-lhe dada uma boca para proferir grandes coisas e blasfêmias; e deu-se-lhe poder para continuar por quarenta e dois meses. E abriu a boca em blasfêmias contra Deus, para blasfemar do seu nome, e do seu tabernáculo, e dos que habitam no céu.  E foi-lhe permitido fazer guerra aos santos e vencê-los; e deu-se-lhe poder sobre toda tribo, e língua, e nação.  E adoraram-na todos os que habitam sobre a terra, esses cujos nomes não estão escritos no livro da vida do Cordeiro que foi morto desde a fundação do mundo\" ...Apocalipse 13..... Lembrando que o texto Bíblico diz que essa besta tem poder de proibir de comprar e vender(embargos e sanções econômicas), aqueles que não tiverem a sua marca(666) ou melhor, (Não estiveres inclusos nos Sistema SWIFT, dollar...)\n\nSerá, que algum evangélico lê isso e vai atrás de pastor(falso profeta) em comício da direita com bandeira de Israel(anticristo) e dos EUA(Besta)?"
+      },
+      {
+        "autor": "@davidcorreia431",
+        "likes": 0,
+        "h_char": 4.65,
+        "chars": 593,
+        "emoji_puro": false,
+        "texto": "Eu vejo essas coisas e fica uma pergunta necessária: Cadê o Homem de Ferro, o Capitão América, o Homem-Aranha, o Thor, o Hulk, o Wolverine, a Tempestade, o Ciclope, a Jean Grey, o Deadpool, o Pantera Negra, o Doutor Estranho, o Lorde das Estrelas, a Gamora, o Groot, o Rocket Raccoon, o Drax, a Capitã Marvel, a Viúva Negra, o Gavião Arqueiro, o Homem-Formiga, a Feiticeira Escarlate, o Demolidor, o Batman, o Superman, a Mulher-Maravilha, o Flash, o Aquaman, o Lanterna Verde, o Shazam, o Besouro Azul, o Hellboy, o Spawn, o Leonardo, o Raphael, o Donatello, o Michelangelo, e o Sr. Incrível?"
+      },
+      {
+        "autor": "@fabriciosantanadeoliveirat9302",
+        "likes": 0,
+        "h_char": 4.65,
+        "chars": 176,
+        "emoji_puro": false,
+        "texto": "MASTERCARD e VISA já se pronunciaram que o PIX melhorou as suas vendas no Brasil, ou seja, foram usadas para gerar factóide e mesmo assim não justifica  taxação sobre o Brasil."
+      },
+      {
+        "autor": "@igorgierlinger",
+        "likes": 0,
+        "h_char": 4.62,
+        "chars": 618,
+        "emoji_puro": false,
+        "texto": "EM PRIMEIRO LUGAR! Mesmo que a mentira dos terroristas EUA-IsraHell fosse verdade, sobre enriquecimento de irânio no Irã... O IRÃ TEM DIREITO DE TER BOMBA ATÔMICA como qualquer outro! Os EUA tem várias e só isso dá razão ao Irã. E mesmo assim, é mentira que o Irã deseje criar armas nucleares por causa de um lema espiritual deles, só que alguns deles já pensam em ignorar essa ética deles e sim, passarem a ter armas atômicas, pq a criminosa Israel quer colonizar tudo.\nE se os terroristas usarem arma nuclear contra o Irã, a Coréia do Norte vai dar uma arma nuc pro Irã usar contra os terroristas, ou mesmo a Rússia."
+      },
+      {
+        "autor": "@Raoni_Lucas",
+        "likes": 0,
+        "h_char": 4.59,
+        "chars": 1487,
+        "emoji_puro": false,
+        "texto": "19:16 O efeito da propagando e da distorção cognitiva que os EUA e a imprensa ocidental causam na percepção da sociedade é algo bizarro. Essa semana estive navegando pelo feed do Instagram e lá apareceu uma notícia que o primeiro-ministro de Singapura aumentou o salário em 64%, e os comentários do público era: \"Mas ele merece, Singapura é o melhor do mundo para se viver\". (Obs: O cara nunca foi para Singapura e muito provavelmente não conhece nada da realidade de Singapura). Então eu pensei, imagina se essa notícia fosse sobre um o XiJinping ou algum membro do alto escalão do Partido Comunista da China? O tanto de boçal que iria aparecer dizendo: \"comunismo e socialismo é riqueza para os lideres e miséria para os probes\". Além do fato que a forma como isso seria noticiado não seria tão espontâneo, muito provavelmente teria um \"mas a que custo\", porque a mídia ocidental ela não é só enviesada por ser enviesada, ela compartilha a informação sempre voltado ao que eles querem que você perceba, ou seja, a informação já vem dentro de um filtro para você ficar submetido a visão de mundo e ideológica das elites ocidentais. Um exemplo claro foi agora quando vimos o que a mídia ocidental estava compartilhando sobre o que estava acontecendo no desastre do Nepal: \"Como a China censura imagens da catástrofe no Tibete e Nepal\" (G1 - 01/09/2026), enquanto na verdade o assunto era o mais comentado dentro da imprensa e das redes sociais chinesas (CCTV, CGTN, XiaoHongShu, Douyin)."
+      },
+      {
+        "autor": "@143107111195",
+        "likes": 0,
+        "h_char": 4.59,
+        "chars": 823,
+        "emoji_puro": false,
+        "texto": "Boa tarde voce admira muito a china voce mora ai quando fala da AMÉRICA salvando o mundo fala do VIETNÃ onde apropaganda para o mundo era livrar eles do comunismo destruiram o pais por mais de 40 anos fugiram deixando eles na mão dos comunista hoje eu sigo uns videos do VIETNÃ tehho contato com alguns vietnamita eles não tem do que reclamar admiram a bandeira vermelha com estrela ea foice eo martelo (comunista) as duas são posta em varias casas .os AMERICANOS jogaram bomba de efeito laranja causando morte de civis e hoje eles tem poblemas de cancer . no pais causado por esta bomba .quem são os terrorista quem produz e usa arma quimica foi SADAN RUSSEIN como eles alegaram a destruição do IRAQUE . qual pais foi salvo por eles.admiro muito a sua postura eles são tudo isto que voce comenta.OBRIGADO PELOS COMENTÁRIOS"
+      }
+    ]
+  }
+}

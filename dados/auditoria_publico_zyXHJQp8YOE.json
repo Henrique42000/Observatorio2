@@ -1,0 +1,731 @@
+{
+  "video_id": "zyXHJQp8YOE",
+  "gerado_em": "2026-11-09 03:34:51 BRT",
+  "total_comentarios": 94,
+  "autores_unicos": 80,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 94,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@corneliahale7871",
+        "comentarios": 4
+      },
+      {
+        "autor": "@IgorNV",
+        "comentarios": 3
+      },
+      {
+        "autor": "@A-bp9hq",
+        "comentarios": 3
+      },
+      {
+        "autor": "@leavemealone802",
+        "comentarios": 3
+      },
+      {
+        "autor": "@luizvinicius1412",
+        "comentarios": 2
+      },
+      {
+        "autor": "@Naameless_707",
+        "comentarios": 2
+      },
+      {
+        "autor": "@thrindad3479",
+        "comentarios": 2
+      },
+      {
+        "autor": "@Staaar00",
+        "comentarios": 2
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 71,
+      "escarnio": 11,
+      "elogio": 6,
+      "tecnico": 4,
+      "indignacao": 2
+    },
+    "percentual": {
+      "neutro": 75.5,
+      "escarnio": 11.7,
+      "elogio": 6.4,
+      "tecnico": 4.3,
+      "indignacao": 2.1
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Globo",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 7,
+    "comentarios_distintos": 7,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "06:10",
+        "segundos": 370,
+        "autor": "@EmiVfa",
+        "likes": 0,
+        "texto": "6:10 Naïf se pronuncia naífe"
+      },
+      {
+        "minuto": "08:11",
+        "segundos": 491,
+        "autor": "@saarzera",
+        "likes": 0,
+        "texto": "8:11 então eu acho que desde os 16 anos eu faço arte naïf, cheguei a fazer um curso de desenho, mas um dos meus colegas de lá (hoje um amigo que trabalha com ilustração) disse que a metodologia do curso que a gente fez n"
+      },
+      {
+        "minuto": "10:11",
+        "segundos": 611,
+        "autor": "@vivianferraro",
+        "likes": 0,
+        "texto": "10:11 Nessa definição de arte ingenua, de quem faz \"arte\" sem intenção de faze-lo, a arte de IA entra nisso?"
+      },
+      {
+        "minuto": "10:39",
+        "segundos": 639,
+        "autor": "@rafaumtgavioli",
+        "likes": 0,
+        "texto": "10:39 Ahh o jogo de celular “Escondido Meu Jogo Pela Mãe” então essa é origem dele"
+      },
+      {
+        "minuto": "11:20",
+        "segundos": 680,
+        "autor": "@A-bp9hq",
+        "likes": 0,
+        "texto": "11:20 as do Inoue são do caralho. eu AMO esse estilo de anime que... TEM NARIZ. Odeio os nariz de ponto. Ninguém liga, mas queria falar mesmo assim rs ter nariz sai um pouco do same face syndrome."
+      },
+      {
+        "minuto": "15:15",
+        "segundos": 915,
+        "autor": "@kavall5919",
+        "likes": 0,
+        "texto": "15:15 eu sou literalmente assim! Quando percebo que a fala e as imagens parecem de IA, eu já perco o interesse no vídeo kkkkkkkk"
+      },
+      {
+        "minuto": "21:00",
+        "segundos": 1260,
+        "autor": "@thrindad3479",
+        "likes": 0,
+        "texto": "21:00 - cresci com 8 canais de tv (Globo, MTV, Santa Cecília, Record, SBT, Band, Cultura e Manchete) e realmente havia uma proximidade muito grande em especial com a MTV que fazia conteúdo jovem. Muitos são saudosos dela"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.76,
+    "h_char_mediana": 4.085,
+    "abaixo_limiar_sintetico": 7,
+    "reacao_afetiva_sem_conteudo": 5
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "author": "@CortesDaSarjeta",
+        "author_id": "UCwlVKcK99gELXWBIUiacRzw",
+        "text": "🔥🔥 Sua calvície tem tratamento! Aproveite 40% de desconto e frete grátis no seu primeiro pedido: https://www.manual.com.br/queda-de-cabelo?coupon=SARJETA&utm_source=youtube&utm_medium=promo&utm_campaign=01092026\r\n\r\nCupom: QUADRINHOS\r\n\r\nPromoção válida somente na primeira compra. Consulte as condições no site.",
+        "like_count": 8,
+        "timestamp": 1788883200
+      },
+      {
+        "author": "@luizvinicius1412",
+        "author_id": "UCels8_wlhxkXRnS1XhPuOzw",
+        "text": "A galera babando ovo do filme só porque é da China",
+        "like_count": 0,
+        "timestamp": 1788903060
+      },
+      {
+        "author": "@noguera588",
+        "author_id": "UCVq5vWmnv3flTq-4B40NIVw",
+        "text": "Melhor uma propaganda de remédio pra calvície feita por um careca do que feita por ia",
+        "like_count": 0,
+        "timestamp": 1788902580
+      },
+      {
+        "author": "@talianakamura1516",
+        "author_id": "UCIu_i3zgB3vB-UxwA9y6imQ",
+        "text": "Linck vc ja fez alguma live extensa de história da arte? Eu embrasaria.",
+        "like_count": 0,
+        "timestamp": 1788901680
+      },
+      {
+        "author": "@varuker1234",
+        "author_id": "UCuqZ5dxcRDIUam8ZquQ22-A",
+        "text": "Esses vídeos de YouTube por IA muitos são bem produzidos até. Mas pra cumprir a duração que a plataforma deve exigir, começa a repetir tudo que foi dito depois da metade do vídeo. É bem tosquinho.",
+        "like_count": 0,
+        "timestamp": 1788901560
+      },
+      {
+        "author": "@rian2614",
+        "author_id": "UCnCmF0GRl0W42nhpB9J1-kw",
+        "text": "orochinho mencionado",
+        "like_count": 0,
+        "timestamp": 1788900960
+      },
+      {
+        "author": "@hitchcoca",
+        "author_id": "UCBGf3kL3-Xns_5_iy-QJH6w",
+        "text": "Papinho de arte ingênua. Os dois só fizeram um filminho igual o povo fazia no flash nos anos 2000. Só que pior ainda! Não vão fazer outro nunca mais. Segue o baile",
+        "like_count": 0,
+        "timestamp": 1788900900
+      },
+      {
+        "author": "@Naameless_707",
+        "author_id": "UCi6kSfCrF-Gp-Xj-Dw_Pg2Q",
+        "text": "Uma das minhas webcomics e animações favoritas foram feitas com baixo orçamento mas totalmente a mão e pra mim por isso é perfeito",
+        "like_count": 1,
+        "timestamp": 1788900660
+      },
+      {
+        "author": "@0Seraii",
+        "author_id": "UCzztw2RTDYWc5cgEgKT4v-Q",
+        "text": "Arte Naif é a definição do guilty pleasure (prazer culposo *quando não há a intenção de mamar kkkkk*)",
+        "like_count": 0,
+        "timestamp": 1788900060
+      },
+      {
+        "author": "@mundoencantado-h1d",
+        "author_id": "UCIsNiM9C57fQUBVzG8ncNOw",
+        "text": "as novelinhas do tiktok são uma porcaria, não dá pra assistir até o final",
+        "like_count": 0,
+        "timestamp": 1788900000
+      },
+      {
+        "author": "@rafaumtgavioli",
+        "author_id": "UCKzJI0dWtumOvhNRj5vHZEw",
+        "text": "10:39 Ahh o jogo de celular “Escondido Meu Jogo Pela Mãe” então essa é origem dele",
+        "like_count": 0,
+        "timestamp": 1788899640
+      },
+      {
+        "author": "@davilucasvianamiranda3138",
+        "author_id": "UC8CGQwuwGumtUUgatpdWsuQ",
+        "text": "É só impressão minha ou isso é uma repostagem de um outro corte com um pouco mais de conteúdo? Porque eu tenho certeza absoluta de que já vi ele falando de arte Naif enquanto avaliava o caso de Nui Lai",
+        "like_count": 0,
+        "timestamp": 1788901200
+      },
+      {
+        "author": "@heyiamlailaa",
+        "author_id": "UCiO58pffT21oyF8FW44wu9g",
+        "text": "Prefiro assistir qualquer lixo desde que não seja feito por IA.",
+        "like_count": 1,
+        "timestamp": 1788901200
+      },
+      {
+        "author": "@leandrogomes1423",
+        "author_id": "UCKgF4yeV6Pn4MMtxaClH1dQ",
+        "text": "👏👏👏",
+        "like_count": 0,
+        "timestamp": 1788901200
+      },
+      {
+        "author": "@ZonaNordico",
+        "author_id": "UCRkVFXOpxNmxrU85tN1EqHQ",
+        "text": "Achei o moço do TikTok um pouco emocionado",
+        "like_count": 1,
+        "timestamp": 1788901200
+      },
+      {
+        "author": "@bruxo_subiversivo",
+        "author_id": "UCuL40SPw6YLM6GZ5FgCpQXA",
+        "text": "O cara falando do sotaque com o mesmo sotaque 😂",
+        "like_count": 0,
+        "timestamp": 1788897600
+      },
+      {
+        "author": "@80Gugoo",
+        "author_id": "UCff7rKQ2eRsdc-6k6tLBN6A",
+        "text": "Porque essa porcaria foi pro cinema? kkkkkkkk",
+        "like_count": 0,
+        "timestamp": 1788897600
+      },
+      {
+        "author": "@kavall5919",
+        "author_id": "UCLRh5s9sIu6NSJSyzCMcwVQ",
+        "text": "15:15 eu sou literalmente assim! Quando percebo que a fala e as imagens parecem de IA, eu já perco o interesse no vídeo kkkkkkkk",
+        "like_count": 7,
+        "timestamp": 1788897600
+      },
+      {
+        "author": "@thrindad3479",
+        "author_id": "UCADedEmPFJo-t55Bj8g7uSg",
+        "text": "21:00 - cresci com 8 canais de tv (Globo, MTV, Santa Cecília, Record, SBT, Band, Cultura e Manchete) e realmente havia uma proximidade muito grande em especial com a MTV que fazia conteúdo jovem. Muitos são saudosos dela e até mesmo da Manchete mas elas surgissem hoje ninguém assistiria justamente pela questão apontada pelo link. Muitas opções dispersam nossa atenção.",
+        "like_count": 0,
+        "timestamp": 1788897600
+      },
+      {
+        "author": "@IsmaelAngelus",
+        "author_id": "UCZCDdZPf3mXtTPWjZ4_YxxA",
+        "text": "NIU LAI: FILME DO ANO! 🐮",
+        "like_count": 0,
+        "timestamp": 1788894000
+      },
+      {
+        "author": "@CarlosDaniel-ss4xs",
+        "author_id": "UC3PzcG4G0n34qmL-C93V7_w",
+        "text": "Milto Mencionado",
+        "like_count": 0,
+        "timestamp": 1788894000
+      },
+      {
+        "author": "@endymarco2839",
+        "author_id": "UCoCagm4Hzqj28n9ryYqKYLw",
+        "text": "Puxando para o contexto do design, pesquisem sobre design vernacular, é fácil de relacionar com arte naif!",
+        "like_count": 2,
+        "timestamp": 1788894000
+      },
+      {
+        "author": "@eduardomunizbisotto2429",
+        "author_id": "UC3T0Pc8YxWoxBreZaJSK-mA",
+        "text": "Esse cara do vídeo reagido n foi oq disse q Helena era negra? Kk",
+        "like_count": 0,
+        "timestamp": 1788894000
+      },
+      {
+        "author": "@fmunizanimationstudio272",
+        "author_id": "UClHn9c7qW3PezMplaTm_NCQ",
+        "text": "No brasil como uma mãe e um filho conseguiria colocar um filme no cinema, gostaria de saber quais as aberturas de distribuição que tem na china!",
+        "like_count": 5,
+        "timestamp": 1788890400
+      },
+      {
+        "author": "@thrindad3479",
+        "author_id": "UCADedEmPFJo-t55Bj8g7uSg",
+        "text": "Só se fosse em cinema alternativo e olhe lá.",
+        "like_count": 2,
+        "timestamp": 1788894000
+      }
+    ],
+    "com_timestamp": [
+      {
+        "author": "@rafaumtgavioli",
+        "author_id": "UCKzJI0dWtumOvhNRj5vHZEw",
+        "text": "10:39 Ahh o jogo de celular “Escondido Meu Jogo Pela Mãe” então essa é origem dele",
+        "like_count": 0,
+        "timestamp": 1788899640
+      },
+      {
+        "author": "@kavall5919",
+        "author_id": "UCLRh5s9sIu6NSJSyzCMcwVQ",
+        "text": "15:15 eu sou literalmente assim! Quando percebo que a fala e as imagens parecem de IA, eu já perco o interesse no vídeo kkkkkkkk",
+        "like_count": 7,
+        "timestamp": 1788897600
+      },
+      {
+        "author": "@thrindad3479",
+        "author_id": "UCADedEmPFJo-t55Bj8g7uSg",
+        "text": "21:00 - cresci com 8 canais de tv (Globo, MTV, Santa Cecília, Record, SBT, Band, Cultura e Manchete) e realmente havia uma proximidade muito grande em especial com a MTV que fazia conteúdo jovem. Muitos são saudosos dela e até mesmo da Manchete mas elas surgissem hoje ninguém assistiria justamente pela questão apontada pelo link. Muitas opções dispersam nossa atenção.",
+        "like_count": 0,
+        "timestamp": 1788897600
+      },
+      {
+        "author": "@saarzera",
+        "author_id": "UCXRjurDXJgNlBAMOwPCq0nA",
+        "text": "8:11 então eu acho que desde os 16 anos eu faço arte naïf, cheguei a fazer um curso de desenho, mas um dos meus colegas de lá (hoje um amigo que trabalha com ilustração) disse que a metodologia do curso que a gente fez não era lá aquelas coisas, então acho que eu nunca fui artista no fim das contas",
+        "like_count": 2,
+        "timestamp": 1788890400
+      },
+      {
+        "author": "@EmiVfa",
+        "author_id": "UCEA8cK8GAox-YOy8qRgov_A",
+        "text": "6:10 Naïf se pronuncia naífe",
+        "like_count": 2,
+        "timestamp": 1788886800
+      },
+      {
+        "author": "@A-bp9hq",
+        "author_id": "UCCIfk8fNc85q0O_neUTgASw",
+        "text": "11:20 as do Inoue são do caralho. eu AMO esse estilo de anime que... TEM NARIZ. Odeio os nariz de ponto. Ninguém liga, mas queria falar mesmo assim rs ter nariz sai um pouco do same face syndrome.",
+        "like_count": 6,
+        "timestamp": 1788886800
+      },
+      {
+        "author": "@vivianferraro",
+        "author_id": "UC6-jIotwd9tuDSwFCa7hxtw",
+        "text": "10:11 Nessa definição de arte ingenua, de quem faz \"arte\" sem intenção de faze-lo, a arte de IA entra nisso?",
+        "like_count": 5,
+        "timestamp": 1788886800
+      }
+    ],
+    "sem_likes": [
+      {
+        "author": "@CortesDaSarjeta",
+        "author_id": "UCwlVKcK99gELXWBIUiacRzw",
+        "text": "🔥🔥 Sua calvície tem tratamento! Aproveite 40% de desconto e frete grátis no seu primeiro pedido: https://www.manual.com.br/queda-de-cabelo?coupon=SARJETA&utm_source=youtube&utm_medium=promo&utm_campaign=01092026\r\n\r\nCupom: QUADRINHOS\r\n\r\nPromoção válida somente na primeira compra. Consulte as condições no site.",
+        "like_count": 8,
+        "timestamp": 1788883200
+      },
+      {
+        "author": "@luizvinicius1412",
+        "author_id": "UCels8_wlhxkXRnS1XhPuOzw",
+        "text": "A galera babando ovo do filme só porque é da China",
+        "like_count": 0,
+        "timestamp": 1788903060
+      },
+      {
+        "author": "@noguera588",
+        "author_id": "UCVq5vWmnv3flTq-4B40NIVw",
+        "text": "Melhor uma propaganda de remédio pra calvície feita por um careca do que feita por ia",
+        "like_count": 0,
+        "timestamp": 1788902580
+      },
+      {
+        "author": "@talianakamura1516",
+        "author_id": "UCIu_i3zgB3vB-UxwA9y6imQ",
+        "text": "Linck vc ja fez alguma live extensa de história da arte? Eu embrasaria.",
+        "like_count": 0,
+        "timestamp": 1788901680
+      },
+      {
+        "author": "@varuker1234",
+        "author_id": "UCuqZ5dxcRDIUam8ZquQ22-A",
+        "text": "Esses vídeos de YouTube por IA muitos são bem produzidos até. Mas pra cumprir a duração que a plataforma deve exigir, começa a repetir tudo que foi dito depois da metade do vídeo. É bem tosquinho.",
+        "like_count": 0,
+        "timestamp": 1788901560
+      },
+      {
+        "author": "@rian2614",
+        "author_id": "UCnCmF0GRl0W42nhpB9J1-kw",
+        "text": "orochinho mencionado",
+        "like_count": 0,
+        "timestamp": 1788900960
+      },
+      {
+        "author": "@hitchcoca",
+        "author_id": "UCBGf3kL3-Xns_5_iy-QJH6w",
+        "text": "Papinho de arte ingênua. Os dois só fizeram um filminho igual o povo fazia no flash nos anos 2000. Só que pior ainda! Não vão fazer outro nunca mais. Segue o baile",
+        "like_count": 0,
+        "timestamp": 1788900900
+      },
+      {
+        "author": "@Naameless_707",
+        "author_id": "UCi6kSfCrF-Gp-Xj-Dw_Pg2Q",
+        "text": "Uma das minhas webcomics e animações favoritas foram feitas com baixo orçamento mas totalmente a mão e pra mim por isso é perfeito",
+        "like_count": 1,
+        "timestamp": 1788900660
+      },
+      {
+        "author": "@0Seraii",
+        "author_id": "UCzztw2RTDYWc5cgEgKT4v-Q",
+        "text": "Arte Naif é a definição do guilty pleasure (prazer culposo *quando não há a intenção de mamar kkkkk*)",
+        "like_count": 0,
+        "timestamp": 1788900060
+      },
+      {
+        "author": "@mundoencantado-h1d",
+        "author_id": "UCIsNiM9C57fQUBVzG8ncNOw",
+        "text": "as novelinhas do tiktok são uma porcaria, não dá pra assistir até o final",
+        "like_count": 0,
+        "timestamp": 1788900000
+      },
+      {
+        "author": "@rafaumtgavioli",
+        "author_id": "UCKzJI0dWtumOvhNRj5vHZEw",
+        "text": "10:39 Ahh o jogo de celular “Escondido Meu Jogo Pela Mãe” então essa é origem dele",
+        "like_count": 0,
+        "timestamp": 1788899640
+      },
+      {
+        "author": "@davilucasvianamiranda3138",
+        "author_id": "UC8CGQwuwGumtUUgatpdWsuQ",
+        "text": "É só impressão minha ou isso é uma repostagem de um outro corte com um pouco mais de conteúdo? Porque eu tenho certeza absoluta de que já vi ele falando de arte Naif enquanto avaliava o caso de Nui Lai",
+        "like_count": 0,
+        "timestamp": 1788901200
+      }
+    ],
+    "faixa_media": [
+      {
+        "author": "@corneliahale7871",
+        "author_id": "UCUIoKAy4ktKcNpMMNbSGunw",
+        "text": "​ @brendosaldanha3484  só tô dizendo que mesmo lá na China essas questões não foram 100% resolvidas e nem sabemos se a longo prazo, de décadas pra frente, serão suficientes. Óbvio que é melhor q o q temos.",
+        "like_count": 4,
+        "timestamp": 1788890400
+      },
+      {
+        "author": "@GRZ_Art",
+        "author_id": "UCorgzVwQYosbpZH_E2DikLg",
+        "text": "Concordo com seu ponto, mas ouvi dizer que nesse caso o diretor tinha um conhecido na industria que abriu a porta para que o filme conseguisse ser exibido em algumas salas inicialmente, então não foi por programa governamental",
+        "like_count": 0,
+        "timestamp": 1788890400
+      },
+      {
+        "author": "@EmiVfa",
+        "author_id": "UCEA8cK8GAox-YOy8qRgov_A",
+        "text": "6:10 Naïf se pronuncia naífe",
+        "like_count": 2,
+        "timestamp": 1788886800
+      },
+      {
+        "author": "@pirajui493",
+        "author_id": "UC5UpgOFg8_N3e7LjVJmlkRg",
+        "text": "Mentira",
+        "like_count": 0,
+        "timestamp": 1788890400
+      },
+      {
+        "author": "@IgorNV",
+        "author_id": "UCBY8yleFs9Xwt231oj3q-MA",
+        "text": "Pois é, isso é um fenômeno que já existia, mas esse povo tá romantizando o assunto pra surfar na onda da anti-IA. Sempre tem oportunista pra tudo. \n\nRealmente arte humana não vai desaparecer, mas ela vai se tornar mais escassa e valiosa. Pelo menos até a IA conseguir ter consciência e/ou emoções. 😂\n\nÉ meio triste ver esses militantes que acham que é só eles esperniarem mais um pouco que a IA derepente vai desaparecer. É tipo o povo que reclamava de computador nos anos 2000. O gênio já saiu da lâmpada, agora a gente tem que usar ele pro bem e não pro mal.",
+        "like_count": 2,
+        "timestamp": 1788886800
+      },
+      {
+        "author": "@aaaanate",
+        "author_id": "UCWXPfqyODCJzxJiOM_M_WAQ",
+        "text": "\"O gênio já saiu da lâmpada\", \"o trem já partiu da estação\", \"se você não aderir vai ficar pra trás\"...\nTem oportunista pra tudo e esse sentimento anti-ia é diluído com essas apresentações grandiosas com notas orquestrais de fundo, mas vir com esse papo cansado e subsidiado de que essa é uma tecnologia inevitável é o que precisa parar realmente. Um argumento raso e imediatista desses, igualzinho uma imagem produzida por ia, só serve pra atrasar a discussão.",
+        "like_count": 4,
+        "timestamp": 1788897600
+      },
+      {
+        "author": "@fabiop0203",
+        "author_id": "UCKHgxxKGzhOQaQoQCNKHudA",
+        "text": "pense num oportunismo bom",
+        "like_count": 2,
+        "timestamp": 1788890400
+      },
+      {
+        "author": "@liviacruz4743",
+        "author_id": "UC_ImEYvk8m0XVNPHZbMwUVw",
+        "text": "Cabe lembrar do Mob psycho nesses momentos",
+        "like_count": 5,
+        "timestamp": 1788886800
+      },
+      {
+        "author": "@Naameless_707",
+        "author_id": "UCi6kSfCrF-Gp-Xj-Dw_Pg2Q",
+        "text": "Popee The Performer também",
+        "like_count": 1,
+        "timestamp": 1788900660
+      },
+      {
+        "author": "@SigmaTheOne",
+        "author_id": "UCSx_q5RJxy5rpJ8k20j9Bmg",
+        "text": "Posso estar sendo enviesado atacando o interlocutor mas não consigo gostar do que o Paolo em especifico fala e me incomoda muito os cortes dele (apesar disso eu concordo com parte do que ele diz sobre o filme da vaquinha)",
+        "like_count": 3,
+        "timestamp": 1788886800
+      },
+      {
+        "author": "@JoséAntônio-u4x5l",
+        "author_id": "UCxOokcVCmAVHE27JuTheteg",
+        "text": "Essa ultima parte do vídeo me faz cada vez mais ter vontade de sonhar em um sistema político por sorteio, todo ano de eleição é uma gastura e ser obrigado a votar é um saco, tudo isso pra no final eleger um monte de gente que não resolve os problemas pequenos porque não é da conta deles e nem os grandes porque são grandes demais pra se resolver. Era melhor somente sortear alguem e dar um periodo de preparação e estudo pra elaborar um plano de governo do que ter que passar por isso de 4 em 4 anos.",
+        "like_count": 3,
+        "timestamp": 1788886800
+      },
+      {
+        "author": "@A-bp9hq",
+        "author_id": "UCCIfk8fNc85q0O_neUTgASw",
+        "text": "11:20 as do Inoue são do caralho. eu AMO esse estilo de anime que... TEM NARIZ. Odeio os nariz de ponto. Ninguém liga, mas queria falar mesmo assim rs ter nariz sai um pouco do same face syndrome.",
+        "like_count": 6,
+        "timestamp": 1788886800
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@leandrogomes1423",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "👏👏👏"
+      },
+      {
+        "autor": "@williampiloto7462",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "✔️"
+      },
+      {
+        "autor": "@RodrigoPollefrone",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 8,
+        "emoji_puro": true,
+        "texto": "❤❤❤❤❤❤❤❤"
+      },
+      {
+        "autor": "@A-bp9hq",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "^"
+      },
+      {
+        "autor": "@claudiomarcio4366",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 8,
+        "emoji_puro": true,
+        "texto": "👏👏👍👍👍👍👍👍"
+      },
+      {
+        "autor": "@ASohleoc",
+        "likes": 0,
+        "h_char": 1.52,
+        "chars": 26,
+        "emoji_puro": false,
+        "texto": "CARALHOKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@LeFaell",
+        "likes": 0,
+        "h_char": 1.68,
+        "chars": 19,
+        "emoji_puro": false,
+        "texto": "KKKKKKKKKKKJJJj pqp"
+      },
+      {
+        "autor": "@Onirodenix",
+        "likes": 0,
+        "h_char": 2.73,
+        "chars": 11,
+        "emoji_puro": false,
+        "texto": "Ai que isso"
+      },
+      {
+        "autor": "@Lolneytaubia",
+        "likes": 0,
+        "h_char": 2.73,
+        "chars": 13,
+        "emoji_puro": false,
+        "texto": "Q lapada seca"
+      },
+      {
+        "autor": "@pirajui493",
+        "likes": 0,
+        "h_char": 2.81,
+        "chars": 7,
+        "emoji_puro": false,
+        "texto": "Mentira"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@CortesDaSarjeta",
+        "likes": 0,
+        "h_char": 5.02,
+        "chars": 310,
+        "emoji_puro": false,
+        "texto": "🔥🔥 Sua calvície tem tratamento! Aproveite 40% de desconto e frete grátis no seu primeiro pedido: https://www.manual.com.br/queda-de-cabelo?coupon=SARJETA&utm_source=youtube&utm_medium=promo&utm_campaign=01092026\r\n\r\nCupom: QUADRINHOS\r\n\r\nPromoção válida somente na primeira compra. Consulte as condições no site."
+      },
+      {
+        "autor": "@thrindad3479",
+        "likes": 0,
+        "h_char": 4.65,
+        "chars": 370,
+        "emoji_puro": false,
+        "texto": "21:00 - cresci com 8 canais de tv (Globo, MTV, Santa Cecília, Record, SBT, Band, Cultura e Manchete) e realmente havia uma proximidade muito grande em especial com a MTV que fazia conteúdo jovem. Muitos são saudosos dela e até mesmo da Manchete mas elas surgissem hoje ninguém assistiria justamente pela questão apontada pelo link. Muitas opções dispersam nossa atenção."
+      },
+      {
+        "autor": "@loganquasar5124",
+        "likes": 0,
+        "h_char": 4.58,
+        "chars": 301,
+        "emoji_puro": false,
+        "texto": "Muito melhor um filme \"feio\" bem feito que um \"filme\" colagem por bot. Que a IA morra de sede e gente não. E não é só a China, é Wakaliwood, é arte MUITO independente sem nem apoio de cursos menores, é exponencial e o resultado só se torna bom. Não só sobre sobrevivência. É bom mesmo por não ser bot."
+      },
+      {
+        "autor": "@corneliahale7871",
+        "likes": 0,
+        "h_char": 4.58,
+        "chars": 205,
+        "emoji_puro": false,
+        "texto": "​ @brendosaldanha3484  só tô dizendo que mesmo lá na China essas questões não foram 100% resolvidas e nem sabemos se a longo prazo, de décadas pra frente, serão suficientes. Óbvio que é melhor q o q temos."
+      },
+      {
+        "autor": "@brendosaldanha3484",
+        "likes": 0,
+        "h_char": 4.58,
+        "chars": 960,
+        "emoji_puro": false,
+        "texto": "A Arte não venceu a IA, POLITICAS PUBLICAS venceram.  mesmo que um filme como niu lai fosse feito no brasil de forma artesanal esse filme não teria o mesmo espaço que o governo chines da as suas produções, seria exibido em pequenos festivais organizados apenas pelos criadores... \nja to cansado de falar isso, mas como artista é frustrante ver artistas querendo bater de frente com a IA se afirmando melhores, e ISSO N DEVERIA SER OBVIO? IA NÃO FAZ ARTE, IA FAZ PRODUTO!!!! e ninguem fala de mudar a porra do ecossistema da profissão, regularizar os artistas, criar politicas serias de distribuição como a china tem, criar escolas serias de arte, hoje é da propria decisão dos artistas não regularizar o setor, desse jeito nossas obras magnificas feita com as mãos com tinta extraida do pau-brasil q eu plantei no meu quintal e pintei de cabeça pra baixo vai morrer sem conhecer uma sala de cinema enquanto vai ter toda semana um filme da marvel la cheio de IA"
+      },
+      {
+        "autor": "@A-bp9hq",
+        "likes": 0,
+        "h_char": 4.56,
+        "chars": 196,
+        "emoji_puro": false,
+        "texto": "11:20 as do Inoue são do caralho. eu AMO esse estilo de anime que... TEM NARIZ. Odeio os nariz de ponto. Ninguém liga, mas queria falar mesmo assim rs ter nariz sai um pouco do same face syndrome."
+      },
+      {
+        "autor": "@0Seraii",
+        "likes": 0,
+        "h_char": 4.55,
+        "chars": 101,
+        "emoji_puro": false,
+        "texto": "Arte Naif é a definição do guilty pleasure (prazer culposo *quando não há a intenção de mamar kkkkk*)"
+      },
+      {
+        "autor": "@IgorNV",
+        "likes": 0,
+        "h_char": 4.48,
+        "chars": 394,
+        "emoji_puro": false,
+        "texto": "​ @lucascopque7182  a IA não, mas ela não faz nada sozinha (pelo menos ainda não). Agora quem usa, sente.\n\nAcho que o que muda é intencionalidade. Pedir pra IA \"faz um quadro bonito pra mim\" não é exatamente tão envolvido quanto pintar um quadro.\n\nMas isso também não é uma coisa binária, acho que tem uma nuance desse envolvimento no uso da ferramenta e que afeta a autoria do resultado final."
+      },
+      {
+        "autor": "@hitchcoca",
+        "likes": 0,
+        "h_char": 4.47,
+        "chars": 163,
+        "emoji_puro": false,
+        "texto": "Papinho de arte ingênua. Os dois só fizeram um filminho igual o povo fazia no flash nos anos 2000. Só que pior ainda! Não vão fazer outro nunca mais. Segue o baile"
+      },
+      {
+        "autor": "@rafaumtgavioli",
+        "likes": 0,
+        "h_char": 4.45,
+        "chars": 82,
+        "emoji_puro": false,
+        "texto": "10:39 Ahh o jogo de celular “Escondido Meu Jogo Pela Mãe” então essa é origem dele"
+      }
+    ]
+  }
+}

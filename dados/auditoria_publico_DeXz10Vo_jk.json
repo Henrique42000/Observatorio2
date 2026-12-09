@@ -1,0 +1,1039 @@
+{
+  "video_id": "DeXz10Vo_jk",
+  "gerado_em": "2026-11-09 03:34:05 BRT",
+  "total_comentarios": 257,
+  "autores_unicos": 193,
+  "duracao_video_seg": 1092,
+  "curtidas": {
+    "total_likes": 1148,
+    "media": 4.47,
+    "mediana": 0,
+    "maximo": 196,
+    "gini": 0.8772,
+    "pct_zero_likes": 51.8,
+    "concentracao_top5_pct": 50.3,
+    "concentracao_top10_pct": 64.3,
+    "concentracao_top10pct_pct": 80.6
+  },
+  "threads": {
+    "comentarios_raiz": 157,
+    "respostas": 100,
+    "taxa_resposta_pct": 38.9,
+    "raizes_com_resposta": 58,
+    "max_respostas_em_uma_raiz": 10,
+    "top_raizes": [
+      {
+        "raiz_id": "Ugwo7pvVRLWGWMePpdl4AaABAg.AbBF2jIpKeKAbBOB17h8KR",
+        "autor_raiz": "@Thiagoventura12",
+        "respostas": 10,
+        "texto_raiz": " @tonyneto6228  Não achei normal mas vindo da Glenda é pra se desconfiar pois próprio Junito disse que ela apagou algumas mensagens dela na conversa com o Orlan"
+      },
+      {
+        "raiz_id": "Ugwo7pvVRLWGWMePpdl4AaABAg",
+        "autor_raiz": "@Thiagoventura12",
+        "respostas": 7,
+        "texto_raiz": "Resumo do vídeo da Glenda: Não rebateu nenhuma acusação, usou como desculpa que estava frágil emocionalmente e quis justificar a sua cagada usando as cagadas do"
+      },
+      {
+        "raiz_id": "Ugy1PiCNSzGQjNnesPF4AaABAg",
+        "autor_raiz": "@joaopedroalexandre8873",
+        "respostas": 7,
+        "texto_raiz": "\"Estou disposta a mentir pra atacar o Renan\". \nEspectro 50 tons de cinza."
+      },
+      {
+        "raiz_id": "UgyqeEvJdg4zpVuf0754AaABAg",
+        "autor_raiz": "@alfredneuman1",
+        "respostas": 5,
+        "texto_raiz": "Delação premiada da Glenda jogando Nando na fogueira urgente 😂😂"
+      },
+      {
+        "raiz_id": "UgwM3WvSvl5j2bRpFWJ4AaABAg",
+        "autor_raiz": "@erickmoura9355",
+        "respostas": 3,
+        "texto_raiz": "Deu pena da reação da menina, a gótica. A real expressão de quem foi enganada, traída."
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@NewYorkTreta",
+        "respostas": 14
+      },
+      {
+        "autor": "@NEStalgia",
+        "respostas": 6
+      },
+      {
+        "autor": "@Thiagoventura12",
+        "respostas": 6
+      },
+      {
+        "autor": "@tonyneto6228",
+        "respostas": 4
+      },
+      {
+        "autor": "@jeanfelipii",
+        "respostas": 3
+      },
+      {
+        "autor": "@renansantos8141",
+        "respostas": 2
+      },
+      {
+        "autor": "@jonatamartins9726",
+        "respostas": 2
+      },
+      {
+        "autor": "@SP13K3R",
+        "respostas": 2
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@eddieplenot",
+        "comentarios": 2
+      },
+      {
+        "autor": "@raiox4383",
+        "comentarios": 2
+      },
+      {
+        "autor": "@alfredneuman1",
+        "comentarios": 2
+      },
+      {
+        "autor": "@anti-heroi7198",
+        "comentarios": 2
+      },
+      {
+        "autor": "@Chadzoeiro",
+        "comentarios": 2
+      },
+      {
+        "autor": "@paulovitp",
+        "comentarios": 2
+      },
+      {
+        "autor": "@kerdson123",
+        "comentarios": 2
+      },
+      {
+        "autor": "@ranieloliveira7873",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 166,
+      "escarnio": 64,
+      "elogio": 16,
+      "tecnico": 8,
+      "indignacao": 3
+    },
+    "percentual": {
+      "neutro": 64.6,
+      "escarnio": 24.9,
+      "elogio": 6.2,
+      "tecnico": 3.1,
+      "indignacao": 1.2
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 33,
+      "likes_acumulados": 223
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 21,
+      "likes_acumulados": 306
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 4,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "New York Times",
+      "mencoes": 4,
+      "likes_acumulados": 21
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 2,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 10,
+    "comentarios_distintos": 9,
+    "faixas_decimais": [
+      3,
+      0,
+      0,
+      0,
+      1,
+      2,
+      0,
+      1,
+      2,
+      1
+    ],
+    "citacoes": [
+      {
+        "minuto": "00:00",
+        "segundos": 0,
+        "autor": "@gabrielnogueira9882",
+        "likes": 2,
+        "texto": "Guto Zacarias : 23:59  \"sou contra o aborto\"\n00:00 : \"Veja bem, é uma sucção\""
+      },
+      {
+        "minuto": "00:07",
+        "segundos": 7,
+        "autor": "@KingDasCapivaras",
+        "likes": 0,
+        "texto": "0:07 que poha de foto é essa?jdkdkdkdkkdkdkdk 😂"
+      },
+      {
+        "minuto": "01:44",
+        "segundos": 104,
+        "autor": "@MNiimai",
+        "likes": 3,
+        "texto": "Ahuaugahuauhahuauhahuauhahua\n1:44 Agora sim, esse é o profissional q o Youtube precisa, 18 minutin de resumo; \nGlenda se vitimiza o vídeo todo e tenta acusar o cara de manipular ela em falar as coisas contra o Renan, mas"
+      },
+      {
+        "minuto": "07:32",
+        "segundos": 452,
+        "autor": "@jonatamartins9726",
+        "likes": 0,
+        "texto": "7:32 gostaria de saber de a Glenda fez boletim de ocorrência ou passou para a direção do MBL sobre a \"ameaça\" de est\"+)(. Ou ela achou que era só uma piada?"
+      },
+      {
+        "minuto": "10:01",
+        "segundos": 601,
+        "autor": "@Dipirona-c1d",
+        "likes": 0,
+        "texto": "10:01 isso aqui ta estranho,na mensagem ''INFELIZMENTE TEREI QUE ESTUDAR'' tem uma mensagem abaixo  '' tbm te amo, e voce tem razao'' ai aqui 13:25 essa mensagem some,entao possivelmente ela ta apagando as mensagens pra "
+      },
+      {
+        "minuto": "10:40",
+        "segundos": 640,
+        "autor": "@J.251.M",
+        "likes": 1,
+        "texto": "10:40 - Ô MINHA SINHORA, Ô MINHA SINHORA, SE EU COLOCAR À DISPOSIÇÃO DO TABELIÃO UM DOC QUE DIZ QUE EU COMI O ** DO LULA ELE VAI ATESTAR QUE AQUELE DOC É LEGITIMO POIS ELE ATESTA TUDO O QUE VOCÊ APRESENTA NO CARTÓRIO, NÃ"
+      },
+      {
+        "minuto": "13:25",
+        "segundos": 805,
+        "autor": "@Dipirona-c1d",
+        "likes": 0,
+        "texto": "10:01 isso aqui ta estranho,na mensagem ''INFELIZMENTE TEREI QUE ESTUDAR'' tem uma mensagem abaixo  '' tbm te amo, e voce tem razao'' ai aqui 13:25 essa mensagem some,entao possivelmente ela ta apagando as mensagens pra "
+      },
+      {
+        "minuto": "15:24",
+        "segundos": 924,
+        "autor": "@KrishnaFGC",
+        "likes": 0,
+        "texto": "15:24\nkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "15:30",
+        "segundos": 930,
+        "autor": "@geanmatos1342",
+        "likes": 0,
+        "texto": "15:30 será que ele tá fingindo que é gay e anigo dela para não ser morto? 😂😂😂"
+      },
+      {
+        "minuto": "17:42",
+        "segundos": 1062,
+        "autor": "@NEStalgia",
+        "likes": 0,
+        "texto": "17:42 kkkk é problema deles"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.887,
+    "h_char_mediana": 4.08,
+    "abaixo_limiar_sintetico": 11,
+    "reacao_afetiva_sem_conteudo": 5
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "Ugy1PiCNSzGQjNnesPF4AaABAg",
+        "author": "@joaopedroalexandre8873",
+        "author_id": "UCSbmawexCb8BX6fqI00jorQ",
+        "text": "\"Estou disposta a mentir pra atacar o Renan\". \nEspectro 50 tons de cinza.",
+        "likes": 196,
+        "timestamp": 1790352000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwo7pvVRLWGWMePpdl4AaABAg",
+        "author": "@Thiagoventura12",
+        "author_id": "UCNRnl48cYwOoBvROAf_bYqA",
+        "text": "Resumo do vídeo da Glenda: Não rebateu nenhuma acusação, usou como desculpa que estava frágil emocionalmente e quis justificar a sua cagada usando as cagadas do MBL, fim.",
+        "likes": 145,
+        "timestamp": 1790352000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyDtxH_uK4WNJYm13l4AaABAg",
+        "author": "@RafaelArauj8",
+        "author_id": "UCjVAygcvO3ljbaynrKH2q4Q",
+        "text": "\"Para eu me defender, quero 20 mil likes\"",
+        "likes": 104,
+        "timestamp": 1790352000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyqeEvJdg4zpVuf0754AaABAg",
+        "author": "@alfredneuman1",
+        "author_id": "UCLHYj7a4maGIO-5eROWQGVQ",
+        "text": "Delação premiada da Glenda jogando Nando na fogueira urgente 😂😂",
+        "likes": 82,
+        "timestamp": 1790352000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwpAVkwZ6DjTuiHXDp4AaABAg",
+        "author": "@ChicoMorggan",
+        "author_id": "UCgSVjnFkepSVRvDGI8Hlbkw",
+        "text": "A Glenda só se complicou com esse vídeo dela kkkkkkkkk",
+        "likes": 51,
+        "timestamp": 1790352000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwVhv3ANcowvRyDgYF4AaABAg",
+        "author": "@blark6582",
+        "author_id": "UC62u43lWHmTmyaB5xzSplnQ",
+        "text": "A espectro também não tinha feito uma vaquinha para contar tudo do MBL com a desculpa que era para pagar o acordo de confidencia? É muito gananciosa cara.",
+        "likes": 40,
+        "timestamp": 1790352000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzByeKI-zLfOdVounh4AaABAg",
+        "author": "@ELEMER_BBH",
+        "author_id": "UCzmICOAeXY-FouLJ1z6LFww",
+        "text": "\"la dentro é horrível, eles fazem e falam coisas terríveis\"\n\nPlot twist: ela mesma confessando que o Renan não avançava o sinal e era muito bem tratada la dentro\n\nSeria bem bonito ela confessar isso tudo, falar a verdade e sumir da Internet",
+        "likes": 36,
+        "timestamp": 1790352000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxl0K1xktFCGOew1u94AaABAg",
+        "author": "@gamblerfls",
+        "author_id": "UCpmbzbjOsTuptEIfL6GpMKg",
+        "text": "Cara vcs viram o que o Renan falou sobre a sobrinha dele, o que a quadrilha tava tramando? Ficou PESADÍSSIMO isso. Eu to no youtube desde 2005, fui gado de batalha por quase 10 anos e me sinto envergonhado hoje.",
+        "likes": 33,
+        "timestamp": 1790355600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyMYA7e5yx5UsBmiBp4AaABAg",
+        "author": "@pensamentolivre-n2b",
+        "author_id": "UC_NjWE_yN8QBQVR82AjGbLA",
+        "text": "A regra é clara: não comeu matou!",
+        "likes": 28,
+        "timestamp": 1790352000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyATk6rup48tX1I6Pl4AaABAg",
+        "author": "@pobrededireita14",
+        "author_id": "UCwaHgvA840tRCaIuio5FX7A",
+        "text": "Ela só quer farmar mesmo tendo q estar presa, ela e o bafomed moura tem estar presos",
+        "likes": 23,
+        "timestamp": 1790352000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwM3WvSvl5j2bRpFWJ4AaABAg",
+        "author": "@erickmoura9355",
+        "author_id": "UCKjPFDu9xf_Cd4eqJVhcu9w",
+        "text": "Deu pena da reação da menina, a gótica. A real expressão de quem foi enganada, traída.",
+        "likes": 19,
+        "timestamp": 1790355600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyDtxH_uK4WNJYm13l4AaABAg.AbBHhZxBHYdAbBJc0lRmFo",
+        "author": "@gustavobt7",
+        "author_id": "UCyO5Qd08SNkSuzwdmosuusA",
+        "text": "Kkkk isso aí foi de foder. Quem quer se defender não fica pedindo like, mostra os fatos.",
+        "likes": 18,
+        "timestamp": 1790352000,
+        "parent_id": "UgyDtxH_uK4WNJYm13l4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy1PiCNSzGQjNnesPF4AaABAg.AbBF17JqdiYAbBH8I0LVHB",
+        "author": "@alessandroacr",
+        "author_id": "UClTh3YwCcWzOkqXymHa4ohw",
+        "text": "​ @davysalez \"disposta a mentir\" dita por ela mesma, não é opinião de ninguém",
+        "likes": 18,
+        "timestamp": 1790352000,
+        "parent_id": "Ugy1PiCNSzGQjNnesPF4AaABAg.AbBF17JqdiYAbBGKlVy23C",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz37mq-L_Zc9YnCeEN4AaABAg",
+        "author": "@SementedoSom",
+        "author_id": "UCbhqYvCRephvV5Nw8OKdVhQ",
+        "text": "Homens racionais precisam manter distância \"disso\", e não permitir que \"isso\" entre na vida deles.",
+        "likes": 16,
+        "timestamp": 1790355600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz5jLEAREASz2UD_u54AaABAg",
+        "author": "@rafael32limas",
+        "author_id": "UCw_WR7z3Sifgf4c9vF5kUfQ",
+        "text": "E ainda tem gente defendendo la no canal dela, pqp tem gente para tudo nesse youtube msm kkkkkkkk.",
+        "likes": 16,
+        "timestamp": 1790352000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwo7pvVRLWGWMePpdl4AaABAg.AbBF2jIpKeKAbBJaKUJ2fj",
+        "author": "@Zeph_007",
+        "author_id": "UCwakpp0DUPa2Tj3bTg2LjGQ",
+        "text": "Vamos fazer uma vaquinha e te pagar por mês para você resumir os vídeos do NYT que é cheio de enrolação!",
+        "likes": 16,
+        "timestamp": 1790352000,
+        "parent_id": "Ugwo7pvVRLWGWMePpdl4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwDbbarihsXNVf0u0V4AaABAg",
+        "author": "@matheus0640",
+        "author_id": "UCGDttbZl7HlHe9T4j3q3F1A",
+        "text": "percebe que o sujeito n é normal quando se pede 20 mil likes para se defender",
+        "likes": 12,
+        "timestamp": 1790352000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwDD2yk4g-R8glK3Ft4AaABAg",
+        "author": "@albertocaetano85",
+        "author_id": "UCM6VGXDvQcTIZjc--iv38fw",
+        "text": "quero que se foda traição, sexo e tudo mais, o que eu exijo de político é que entregue trabalho e não tenha corrupção, vida pessoal não atrapalhando o trabalho legislativo, foda-se!!!!!",
+        "likes": 11,
+        "timestamp": 1790355600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw9HnV5rO2BDOF6-7h4AaABAg",
+        "author": "@tonywinnerforever",
+        "author_id": "UCCWI_FeGE8ivuC0rDZOwadg",
+        "text": "Como que o MBL permite uma feminista no movimento e aínda mais dentro do partido Missão. 😮",
+        "likes": 11,
+        "timestamp": 1790355600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz9eiV27J25txmwpBN4AaABAg",
+        "author": "@lu_is_fer_nando",
+        "author_id": "UCeXMmVeWJS4ylY77dRhAw5Q",
+        "text": "Excelente resumo, Danielzão. Não se deixe abalar por comentários maldosos desses inscritos bobos... você é foda!",
+        "likes": 10,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwFtMoyEK1LGXgW_Nx4AaABAg",
+        "author": "@Leone_Leão14",
+        "author_id": "UCWloPb60ct6-s159U4ugjdg",
+        "text": "A espectro marrom e o doidinho de Embu só falam verdades. São pessoas santas. Acredito em tudo, tudo, tudo que eles dizem. 🥸",
+        "likes": 10,
+        "timestamp": 1790352000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyqeEvJdg4zpVuf0754AaABAg.AbBFdAhqcgtAbBSbL0hCRV",
+        "author": "@alfredneuman1",
+        "author_id": "UCLHYj7a4maGIO-5eROWQGVQ",
+        "text": " @SoldohimalaiaSol Quem não tem foi o psiquiatra que disse que ele tá bem 😂",
+        "likes": 8,
+        "timestamp": 1790359200,
+        "parent_id": "UgyqeEvJdg4zpVuf0754AaABAg.AbBFdAhqcgtAbBSE3Xt3Ib",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy1PiCNSzGQjNnesPF4AaABAg.AbBF17JqdiYAbBGKlVy23C",
+        "author": "@davysalez",
+        "author_id": "UC0xxcz3hm-4lUFSvrKnBZbg",
+        "text": "Se estava disposta a mentir pra atacar o Renan, ela estaria disposta a mentir pra se defender? Eis a pergunta",
+        "likes": 8,
+        "timestamp": 1790352000,
+        "parent_id": "Ugy1PiCNSzGQjNnesPF4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyDtxH_uK4WNJYm13l4AaABAg.AbBHhZxBHYdAbBKkhszUYN",
+        "author": "@Stengelz",
+        "author_id": "UCruKAPOjtTtSzJPMMrAvqgw",
+        "text": "😂😂😂😂😂😂",
+        "likes": 7,
+        "timestamp": 1790355600,
+        "parent_id": "UgyDtxH_uK4WNJYm13l4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugygz4qt6D4A-ZcLeL14AaABAg",
+        "author": "@Fco_VALDECIR.J.V",
+        "author_id": "UCIIKi2qtEcS75hMu0SYlv6A",
+        "text": "EU QUERO MAIS É QUE O CICO PEGUE FOGO. 😂😂😂",
+        "likes": 7,
+        "timestamp": 1790352000,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgwY_VbiCrSqJ88vqxB4AaABAg",
+        "author": "@MNiimai",
+        "author_id": "UC8tt0FaoNkoGcux42KpPPng",
+        "text": "Ahuaugahuauhahuauhahuauhahua\n1:44 Agora sim, esse é o profissional q o Youtube precisa, 18 minutin de resumo; \nGlenda se vitimiza o vídeo todo e tenta acusar o cara de manipular ela em falar as coisas contra o Renan, mas sobre unicamente ela ter dito em jogar a culpa na Mabel e manipular a garota ela n fala... \nSó acredita nesse papo de sonso dela quem é no mínimo sequelado",
+        "likes": 3,
+        "timestamp": 1790355600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy1PiCNSzGQjNnesPF4AaABAg.AbBF17JqdiYAbBOrBuokrm",
+        "author": "@gabrielnogueira9882",
+        "author_id": "UCqkmmOJQPxV0-klvN3LqJUA",
+        "text": "Guto Zacarias : 23:59  \"sou contra o aborto\"\n00:00 : \"Veja bem, é uma sucção\"",
+        "likes": 2,
+        "timestamp": 1790355600,
+        "parent_id": "Ugy1PiCNSzGQjNnesPF4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx_PS-8tYfy1yTpeyd4AaABAg",
+        "author": "@J.251.M",
+        "author_id": "UCWUIakuJ-JFoCOc89Dlo0bw",
+        "text": "10:40 - Ô MINHA SINHORA, Ô MINHA SINHORA, SE EU COLOCAR À DISPOSIÇÃO DO TABELIÃO UM DOC QUE DIZ QUE EU COMI O ** DO LULA ELE VAI ATESTAR QUE AQUELE DOC É LEGITIMO POIS ELE ATESTA TUDO O QUE VOCÊ APRESENTA NO CARTÓRIO, NÃO VALE BOSTA ALGUMA\n\nAgora...entrega o celular pra PF...PQ N FAZ ISSO? Eles resgatam áudios únicos, sabia?",
+        "likes": 1,
+        "timestamp": 1790355600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzokWvcecbZ-0NzLgx4AaABAg",
+        "author": "@NEStalgia",
+        "author_id": "UCj7F1tzLXohhiZ-DYF8_llQ",
+        "text": "17:42 kkkk é problema deles",
+        "likes": 0,
+        "timestamp": 1790373600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwKRnS4dhpsG3S8aa14AaABAg",
+        "author": "@Dipirona-c1d",
+        "author_id": "UCFRigrP_TukWx4QxMRUYKOw",
+        "text": "10:01 isso aqui ta estranho,na mensagem ''INFELIZMENTE TEREI QUE ESTUDAR'' tem uma mensagem abaixo  '' tbm te amo, e voce tem razao'' ai aqui 13:25 essa mensagem some,entao possivelmente ela ta apagando as mensagens pra ela mesmo,ou viajei completamente.",
+        "likes": 0,
+        "timestamp": 1790362800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy0ccdRTSQYWPUBaTd4AaABAg",
+        "author": "@KingDasCapivaras",
+        "author_id": "UCpVMd1VnWTb9-CcAT09zGqQ",
+        "text": "0:07 que poha de foto é essa?jdkdkdkdkkdkdkdk 😂",
+        "likes": 0,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxFYsp2XVANk8h8AzR4AaABAg",
+        "author": "@geanmatos1342",
+        "author_id": "UC8DMQA8aYMa646RW-WrueDw",
+        "text": "15:30 será que ele tá fingindo que é gay e anigo dela para não ser morto? 😂😂😂",
+        "likes": 0,
+        "timestamp": 1790355600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwM3WvSvl5j2bRpFWJ4AaABAg.AbBPuKbnrErAbC5ibMjmpD",
+        "author": "@jonatamartins9726",
+        "author_id": "UCrJZgX-dJuClWKV8s8SH2Zg",
+        "text": "7:32 gostaria de saber de a Glenda fez boletim de ocorrência ou passou para a direção do MBL sobre a \"ameaça\" de est\"+)(. Ou ela achou que era só uma piada?",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "UgwM3WvSvl5j2bRpFWJ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzV70ZmGW9HDI9_FJ94AaABAg",
+        "author": "@KrishnaFGC",
+        "author_id": "UCY0rabn7wzY9ai6yNygHzIw",
+        "text": "15:24\nkkkkkkkkkkkkkkkkkkkkkkk",
+        "likes": 0,
+        "timestamp": 1790352000,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgwJnln6CCs-3JBgnRZ4AaABAg",
+        "author": "@ranieloliveira7873",
+        "author_id": "UCFQg7Pqo_DlpH_Z5CLj0S3g",
+        "text": "Tem meu likezão ,pois mostra os dois lados",
+        "likes": 0,
+        "timestamp": 1790430180,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzvsA8q2AJDmzW1Lf94AaABAg",
+        "author": "@semnome0409",
+        "author_id": "UCaN52f-HFmcXZ-acr1FWy_A",
+        "text": "Cara eu entendo que a gótica não é feia, mas cara qualé a pira dos caras? É igual o meme da Zendaya direto tem uma atendente de caixa mais bonita.",
+        "likes": 0,
+        "timestamp": 1790429460,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzePE4Zx8j4mSSjXh14AaABAg",
+        "author": "@marcelllamarck6583",
+        "author_id": "UC9BRPZNMFv80mjUMhUb_zEQ",
+        "text": "cara eu só tenho uma dúvida: Tipo o Orlando não bloqueou ela até hoje?\nTipo no video dela mostra que o cara tá online DURANTE a gravação com fotinha e tudo\nque pira é essa????",
+        "likes": 0,
+        "timestamp": 1790428200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwf9wZyFLNAg5c2Qnt4AaABAg",
+        "author": "@PedroN.0",
+        "author_id": "UCvAByZgvipgWQIg2ca98B_w",
+        "text": "Até agora o que eu tô entendendo é:\nA Glenda é doida.\nO MBL precisa trocar da onça pro peixe, pois eles “morrem pela boca”. Bando de marmanjo descontrolados.\n\nVítimas: \nEmo chorosa\nGordinho juvenil que não manja\nEu, que perco meu tempo com isso tudo kkkk",
+        "likes": 0,
+        "timestamp": 1790413200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzIYILmWFn9QXEp3Kh4AaABAg",
+        "author": "@euicaro_emanuel",
+        "author_id": "UCqgANnyFFP62A82r1GeLSJw",
+        "text": "MBL é o partido mais nojento do mundo depois do PT",
+        "likes": 0,
+        "timestamp": 1790402400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyw3OWzur8iAFN5xYV4AaABAg",
+        "author": "@eddieplenot",
+        "author_id": "UCY3o4CVk2Uw_E-jzgBizTzA",
+        "text": "Eu via muitas lives da espectro e sempre reparei da forma exacerbada que ela reclamava e, por vezes, humilhava o Elan, chamando ele de idiota por fazer comentários, alguns por vezes pertinentes, durante a live.",
+        "likes": 0,
+        "timestamp": 1790395200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw7hAFs5_rnWlr8d7l4AaABAg",
+        "author": "@eddieplenot",
+        "author_id": "UCY3o4CVk2Uw_E-jzgBizTzA",
+        "text": "Tadinha da Mabel, queria abraçar e guardar ela num potinho😢",
+        "likes": 0,
+        "timestamp": 1790395200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxQw3zfRG87gqBI0qZ4AaABAg",
+        "author": "@carloshenriquedesouzabarbo8776",
+        "author_id": "UC9H78D2OWDR_93slP07AOrQ",
+        "text": "Ainda quer ganhar likes. Devia era dar um tempo de internet.",
+        "likes": 0,
+        "timestamp": 1790391600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwtDKXF5fhDEJmqw0p4AaABAg",
+        "author": "@DavidAllan7",
+        "author_id": "UCyppHXsGjoQ3ycsMokrNmNw",
+        "text": "Não tem como acreditar em nada que essa garota fala agora. Ela mesmo disse que se juntaria ao diabo e mentiria pra derrubar o Renan e o ver morto.",
+        "likes": 0,
+        "timestamp": 1790388000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwssVbyo-IdwIGmJdx4AaABAg",
+        "author": "@junianocarlos248",
+        "author_id": "UCgVwuI9W967zwo2gMuv4Xzw",
+        "text": "Essa treta da série C da política está igual aqueles filmes de formigas onde acontece uma guerra, um monte de coisas, e no final a câmera sobe e mostra que aquele mundinho é tão pequeno que não tem relevância alguma para o mundo dos animais.",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzvCz0TR1jCyLTiZ4R4AaABAg",
+        "author": "@juliano3manueL",
+        "author_id": "UCUoLGnoBeJk0QUCoM1jWdTw",
+        "text": "Pq? PQQQQQQQQQQQQQQQQQQQQQQ ela usou a tática da raluka nesse video resposta????",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz32mTV7_LqX_j71X14AaABAg",
+        "author": "@winiciuscota8853",
+        "author_id": "UCIwVLWRoYIbKNhGCytEyhlQ",
+        "text": "Renan deve ter uns 20 braços direitos rsrs",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgyGISPjXU8YJive5rR4AaABAg",
+        "author": "@AlphaNERD-c8o",
+        "author_id": "UCSjnsf6sg4j_AUwqTvbFmzg",
+        "text": "Da para acreditar em tudo que ela fala",
+        "likes": 0,
+        "timestamp": 1790352000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy1pTB_vdeEeacHWAB4AaABAg.AbBF5w99myVAbBOpycnheC",
+        "author": "@renanlopes4222",
+        "author_id": "UCwycRz7iBjOPxS9Mbk6JXvQ",
+        "text": "Tava pensando a mesma coisa kkkkkk.\n\nFez isso pra não postar mesmo",
+        "likes": 0,
+        "timestamp": 1790355600,
+        "parent_id": "Ugy1pTB_vdeEeacHWAB4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy1pTB_vdeEeacHWAB4AaABAg.AbBF5w99myVAbBUGslKx-R",
+        "author": "@Cortesdo190",
+        "author_id": "UCDGZmOjf3-gBgLHMtuNyhaQ",
+        "text": "É uma estratégia. As pessoas pensarão que ela tem algo a dizer.",
+        "likes": 0,
+        "timestamp": 1790359200,
+        "parent_id": "Ugy1pTB_vdeEeacHWAB4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwo7pvVRLWGWMePpdl4AaABAg.AbBF2jIpKeKAbB_XYOl6Cy",
+        "author": "@tonyneto6228",
+        "author_id": "UCdTwv35N2bOVBmtz65rCBNA",
+        "text": "​ @Thiagoventura12 foi verificado em cartório o print",
+        "likes": 0,
+        "timestamp": 1790362800,
+        "parent_id": "Ugwo7pvVRLWGWMePpdl4AaABAg.AbBF2jIpKeKAbBOB17h8KR",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwo7pvVRLWGWMePpdl4AaABAg.AbBF2jIpKeKAbBc4aH7C7F",
+        "author": "@Thiagoventura12",
+        "author_id": "UCNRnl48cYwOoBvROAf_bYqA",
+        "text": " @tonyneto6228  Cara mas cartório não verifica veracidades de prints ou mensagens, ele só deixa tudo registrado.",
+        "likes": 0,
+        "timestamp": 1790362800,
+        "parent_id": "Ugwo7pvVRLWGWMePpdl4AaABAg.AbBF2jIpKeKAbBOB17h8KR",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwo7pvVRLWGWMePpdl4AaABAg.AbBF2jIpKeKAbBczlR-KfJ",
+        "author": "@tonyneto6228",
+        "author_id": "UCdTwv35N2bOVBmtz65rCBNA",
+        "text": "​ @Thiagoventura12 não meu amigo, claro que verifica, é exatamente pra isso que vc Leva no cartório, pra autenticar uma mensagem e comprova sua veracidade pra algum processo etc ...",
+        "likes": 0,
+        "timestamp": 1790362800,
+        "parent_id": "Ugwo7pvVRLWGWMePpdl4AaABAg.AbBF2jIpKeKAbBOB17h8KR",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwo7pvVRLWGWMePpdl4AaABAg.AbBF2jIpKeKAbCDNPpAMnj",
+        "author": "@pfoxir",
+        "author_id": "UCGIJIY62_HaXAtQobtEDBVg",
+        "text": " @tonyneto6228 o Orlando falou merda, conheço ele do zap. O cara confiou e falou merda e como sempre foi isso. E tudo em tom de piada. Mas a net não perdoa.",
+        "likes": 0,
+        "timestamp": 1790384400,
+        "parent_id": "Ugwo7pvVRLWGWMePpdl4AaABAg.AbBF2jIpKeKAbBKjfXcYU3",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwo7pvVRLWGWMePpdl4AaABAg.AbBF2jIpKeKAbBb-iGGvVH",
+        "author": "@pfoxir",
+        "author_id": "UCGIJIY62_HaXAtQobtEDBVg",
+        "text": "Além de colocar o bocal o Orlando na fogueira. Se fodeu por ser o único amigo dela",
+        "likes": 0,
+        "timestamp": 1790362800,
+        "parent_id": "Ugwo7pvVRLWGWMePpdl4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy1PiCNSzGQjNnesPF4AaABAg.AbBF17JqdiYAbBnCLAMsfN",
+        "author": "@8Monarka8",
+        "author_id": "UCCSbeIgEc2hkqfbxaFpl_9g",
+        "text": "Kkkkkkkkk",
+        "likes": 0,
+        "timestamp": 1790370000,
+        "parent_id": "Ugy1PiCNSzGQjNnesPF4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy1PiCNSzGQjNnesPF4AaABAg.AbBF17JqdiYAbBhBuQVGDs",
+        "author": "@luizvarella3563",
+        "author_id": "UCQ42cSpz2ApGRNp_BvCE4Tw",
+        "text": " @GabrielMartins-jx7rc então pq ela queria tanto m.tar o cara?😂",
+        "likes": 0,
+        "timestamp": 1790366400,
+        "parent_id": "Ugy1PiCNSzGQjNnesPF4AaABAg.AbBF17JqdiYAbBK2tL6LdC",
+        "is_reply": true
+      },
+      {
+        "id": "UgwVhv3ANcowvRyDgYF4AaABAg.AbBEvYcvcP9AbC4JQnW9VH",
+        "author": "@winiciuscota8853",
+        "author_id": "UCIwVLWRoYIbKNhGCytEyhlQ",
+        "text": "deve ser pra pagar procedimentos estéticos pra tentar conquistar o Renan kkk",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "UgwVhv3ANcowvRyDgYF4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxRnatPX6H1GJzVKMV4AaABAg",
+        "author": "@baldassone8876",
+        "author_id": "UCCsvBHKMOf2tWmywKyni7Hg",
+        "text": "gosto bastante do seu trabalho, tu tem um carisma top, só falta parar de passar pano para o mbl. kkkkkkkkk\n\nnessa confusão toda eu quero só que continue.    entretenimento, exposed do lado obscuro de toda essa galera que se mostram os \"virtuosos\" da internet e por traz das câmeras sao um poço de podridão.   \n\nnão é de hoje que vaza coisas do Mbl por exemplo e sempre passam pano uns para os outros, no mínimo vcs deveriam se questionar a respeito.  são políticos sérios mesmo??\n\neu seguia esses caras desde 2017, mas eles mudaram totalmente desde 2019, infelizmente.",
+        "likes": 1,
+        "timestamp": 1790384400,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@NewYorkTreta",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 7,
+        "emoji_puro": true,
+        "texto": "🤬🤬🤬🤬🤬🤬🤬"
+      },
+      {
+        "autor": "@Stengelz",
+        "likes": 7,
+        "h_char": 0.0,
+        "chars": 6,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂😂😂"
+      },
+      {
+        "autor": "@MarcosVinicius-vh4uk",
+        "likes": 4,
+        "h_char": 0.0,
+        "chars": 12,
+        "emoji_puro": true,
+        "texto": "🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣"
+      },
+      {
+        "autor": "@MarcosVinicius-vh4uk",
+        "likes": 1,
+        "h_char": 0.0,
+        "chars": 15,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂"
+      },
+      {
+        "autor": "@8Monarka8",
+        "likes": 0,
+        "h_char": 0.5,
+        "chars": 9,
+        "emoji_puro": false,
+        "texto": "Kkkkkkkkk"
+      },
+      {
+        "autor": "@rogersoler01",
+        "likes": 0,
+        "h_char": 0.96,
+        "chars": 96,
+        "emoji_puro": false,
+        "texto": "ah ela é do lar jkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@jeanfelipii",
+        "likes": 4,
+        "h_char": 0.99,
+        "chars": 10,
+        "emoji_puro": false,
+        "texto": "up kkkkkkk"
+      },
+      {
+        "autor": "@FernandoCampos-d9k",
+        "likes": 2,
+        "h_char": 1.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "eu😔"
+      },
+      {
+        "autor": "@KrishnaFGC",
+        "likes": 0,
+        "h_char": 1.09,
+        "chars": 29,
+        "emoji_puro": false,
+        "texto": "15:24\nkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@NewYorkTreta",
+        "likes": 0,
+        "h_char": 1.85,
+        "chars": 24,
+        "emoji_puro": false,
+        "texto": "KKKKKKKKKKKKKK duro cara"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@J.251.M",
+        "likes": 1,
+        "h_char": 5.14,
+        "chars": 326,
+        "emoji_puro": false,
+        "texto": "10:40 - Ô MINHA SINHORA, Ô MINHA SINHORA, SE EU COLOCAR À DISPOSIÇÃO DO TABELIÃO UM DOC QUE DIZ QUE EU COMI O ** DO LULA ELE VAI ATESTAR QUE AQUELE DOC É LEGITIMO POIS ELE ATESTA TUDO O QUE VOCÊ APRESENTA NO CARTÓRIO, NÃO VALE BOSTA ALGUMA\n\nAgora...entrega o celular pra PF...PQ N FAZ ISSO? Eles resgatam áudios únicos, sabia?"
+      },
+      {
+        "autor": "@viniciuszouaindemorais2985",
+        "likes": 1,
+        "h_char": 4.91,
+        "chars": 225,
+        "emoji_puro": false,
+        "texto": "N  n n Daniel, não cabe só uma resposta dele, ELE TERÁ QUE MOSTRAR PROVAS QUE NÃO FOI O QUE O PRINT MOSTRA, ele falou que tinha tudo provas e blá blá  bla, então agora a palavra dele n vale nada, ele vai ter que mostrar tudo."
+      },
+      {
+        "autor": "@thiagoduarte2085",
+        "likes": 5,
+        "h_char": 4.66,
+        "chars": 158,
+        "emoji_puro": false,
+        "texto": "Nem assisti ainda mas o meu pensamento é COMO ACREDITAR EM QUALQUER COISA QUE A GLENDA FALAR DEPOIS DO EXPOSED, DEPOIS DOS PLANOS DE CEBOLINHA FROM HELL DELA?"
+      },
+      {
+        "autor": "@andersonoliveira9099",
+        "likes": 1,
+        "h_char": 4.63,
+        "chars": 135,
+        "emoji_puro": false,
+        "texto": "Esse Daniel é o relações-públicas do MBL! Não é possível! O cara faz de tudo pra defender político! Que patético pra um cara tão jovem!"
+      },
+      {
+        "autor": "@gamblerfls",
+        "likes": 33,
+        "h_char": 4.63,
+        "chars": 211,
+        "emoji_puro": false,
+        "texto": "Cara vcs viram o que o Renan falou sobre a sobrinha dele, o que a quadrilha tava tramando? Ficou PESADÍSSIMO isso. Eu to no youtube desde 2005, fui gado de batalha por quase 10 anos e me sinto envergonhado hoje."
+      },
+      {
+        "autor": "@Dipirona-c1d",
+        "likes": 0,
+        "h_char": 4.62,
+        "chars": 254,
+        "emoji_puro": false,
+        "texto": "10:01 isso aqui ta estranho,na mensagem ''INFELIZMENTE TEREI QUE ESTUDAR'' tem uma mensagem abaixo  '' tbm te amo, e voce tem razao'' ai aqui 13:25 essa mensagem some,entao possivelmente ela ta apagando as mensagens pra ela mesmo,ou viajei completamente."
+      },
+      {
+        "autor": "@PedroN.0",
+        "likes": 0,
+        "h_char": 4.58,
+        "chars": 254,
+        "emoji_puro": false,
+        "texto": "Até agora o que eu tô entendendo é:\nA Glenda é doida.\nO MBL precisa trocar da onça pro peixe, pois eles “morrem pela boca”. Bando de marmanjo descontrolados.\n\nVítimas: \nEmo chorosa\nGordinho juvenil que não manja\nEu, que perco meu tempo com isso tudo kkkk"
+      },
+      {
+        "autor": "@marcelllamarck6583",
+        "likes": 0,
+        "h_char": 4.58,
+        "chars": 175,
+        "emoji_puro": false,
+        "texto": "cara eu só tenho uma dúvida: Tipo o Orlando não bloqueou ela até hoje?\nTipo no video dela mostra que o cara tá online DURANTE a gravação com fotinha e tudo\nque pira é essa????"
+      },
+      {
+        "autor": "@Zeph_007",
+        "likes": 1,
+        "h_char": 4.56,
+        "chars": 187,
+        "emoji_puro": false,
+        "texto": "​ @tonyneto6228 por mim, e acho que eles deveriam fazer isso, Orlando fora! Acabou. Só que sabe o problema? É sempre peixe pequeno, nunca tem os grandes fazendo merda é sempre um \"falaro\""
+      },
+      {
+        "autor": "@kinganime-l4k",
+        "likes": 3,
+        "h_char": 4.52,
+        "chars": 149,
+        "emoji_puro": false,
+        "texto": "​ @SP13K3R não só ela \nTodo o público idiota do mbl que ficava dizendo essa feminista é boa é a única que presta etc \nAgora toma ai pra ficar esperto"
+      }
+    ]
+  }
+}

@@ -1,0 +1,867 @@
+{
+  "video_id": "pf0AmfacBQg",
+  "gerado_em": "2026-11-09 03:34:41 BRT",
+  "total_comentarios": 315,
+  "autores_unicos": 165,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 315,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@FutpediaMusic",
+        "comentarios": 13
+      },
+      {
+        "autor": "@aameira2008",
+        "comentarios": 11
+      },
+      {
+        "autor": "@NEStalgia",
+        "comentarios": 11
+      },
+      {
+        "autor": "@algoz1609",
+        "comentarios": 11
+      },
+      {
+        "autor": "@kbs6025",
+        "comentarios": 11
+      },
+      {
+        "autor": "@Meoow05",
+        "comentarios": 9
+      },
+      {
+        "autor": "@gabrielbarbosa2362",
+        "comentarios": 7
+      },
+      {
+        "autor": "@maick05",
+        "comentarios": 7
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 201,
+      "escarnio": 65,
+      "indignacao": 23,
+      "tecnico": 19,
+      "elogio": 7
+    },
+    "percentual": {
+      "neutro": 63.8,
+      "escarnio": 20.6,
+      "indignacao": 7.3,
+      "tecnico": 6.0,
+      "elogio": 2.2
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 56,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 28,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 8,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Donald Trump",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 6,
+    "comentarios_distintos": 4,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "02:36",
+        "segundos": 156,
+        "autor": "@JohnnWiller",
+        "likes": 0,
+        "texto": "02:36 mas como faz? ele nao tem nenhuma tatuagem ridiculas e mal feitas  dessas no corpo, no caso dele é so entrar em forma e cuidar, e no seu? cortar o corpo fora ou gastar toda a fortuna pra tirar esses lixos que o res"
+      },
+      {
+        "minuto": "02:44",
+        "segundos": 164,
+        "autor": "@Enzo-v3u3s",
+        "likes": 0,
+        "texto": "2:44 a minutagem em que começou"
+      },
+      {
+        "minuto": "10:16",
+        "segundos": 616,
+        "autor": "@JulianoDeCarvalho-c8b",
+        "likes": 0,
+        "texto": "10:16 MITOMANIACOS : tem essa característica, mentem tanto que acabam incorporando a mentira  e achando que aquilo é verdade"
+      },
+      {
+        "minuto": "19:18",
+        "segundos": 1158,
+        "autor": "@Thepunisher-g7p",
+        "likes": 0,
+        "texto": "19:18 Depois fala que não ataca a família de ninguém, né, rosca fina? Depois, quando falam da sua, aí você fica aí dando chilique."
+      },
+      {
+        "minuto": "19:18",
+        "segundos": 1158,
+        "autor": "@Thepunisher-g7p",
+        "likes": 0,
+        "texto": "19:18 Depois fala que não ataca a família de ninguém, né, rosca fina? Depois, quando falam da sua, aí você fica aí dando chilique."
+      },
+      {
+        "minuto": "19:18",
+        "segundos": 1158,
+        "autor": "@Thepunisher-g7p",
+        "likes": 0,
+        "texto": "19:18 Depois fala que não ataca a família de ninguém, né, rosca fina? Depois, quando falam da sua, aí você fica aí dando chilique."
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 4.076,
+    "h_char_mediana": 4.16,
+    "abaixo_limiar_sintetico": 1,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "Ugwyc1-m_2MB0VrNS8F4AaABAg",
+        "author": "@NoCommentaryGameplay09",
+        "author_id": "UCqt5sbflQlwQkVcdYX1NsWQ",
+        "text": "Sim os cara do MBL dão espaço pra pessoas com cada aparência/estilo bizarro. 99% dessas pessoas não são certas da cabeça.",
+        "timestamp": 1790171580,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgznWBk7YWjNrgdfKfR4AaABAg",
+        "author": "@heldane778",
+        "author_id": "UCOxDcDtXpg0qK88f2KejkLA",
+        "text": "Acho muito errado ficar chamando esses caras de maquiavélicos, só porque eles se dizem ser. A filosofia de Maquiavel tem muita coisa interessante e proveitosa. Essa galera é só psicopata mesmo. 😂",
+        "timestamp": 1790169780,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy-Swtj6Dm_-OeGr514AaABAg",
+        "author": "@marcelomoraes6580",
+        "author_id": "UCOa_zKLww6KBlAGDfbw99xQ",
+        "text": "Essa espectro é maníaca sexual , só fala de sexo kkkk",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugyyo7r9_v6Isq6df2F4AaABAg",
+        "author": "@matheusam1",
+        "author_id": "UCJ8y7TGP9dQgjKwkjuki7GA",
+        "text": "Não assisto muito os vídeos mas que treta é essa de vê com os caras lá ?",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwT759dxcN6F0Tadq14AaABAg",
+        "author": "@Hamilton_schuartz",
+        "author_id": "UCvNj3HaOfo9ggUFzJQv60Cg",
+        "text": "Se juntar bolsonaristas e petistas, não chegam no nível de burrice do Bafo de porra e suas cadelas de batalha, pqp, é imbecilidade e inutilidade demais",
+        "timestamp": 1790164800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy1iQ5uAcyzmSKl_pt4AaABAg",
+        "author": "@vampire789nem",
+        "author_id": "UCSmlxAmn0l66dUQIO4qRG7w",
+        "text": "Se não fosse o MBL o Nando iria perseguir outro...Na minha opinião  esse cara além de mau caráter ele e maluco. Detesto o cara da 1000 grau , mas depois de forçar o lance da Runa eu acordei. Quando pediram provas ele disse \"Minha palavra basta ...\", foi o ápice  . Ele é o Felipe Neto da direita. Eu ate hoje não acredito que fui inscrito dois anos no canal desse hipócrita. Obs: Não sou do MBL ou de esquerda.",
+        "timestamp": 1790161200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwemC0rX93IM0XRzDl4AaABAg",
+        "author": "@XTORM-TATTOO",
+        "author_id": "UCKFZFfpCNMqE-9yLNT7zd-A",
+        "text": "TEMOS AQUI O BRIGA MOLE ,AJUDA DIARIAMENTE O MAMATO ,DITO CU DE AREIA ,BRIGADEIRO LAMBE O CU DE AREIA PARA EVITAR HEMORROIDAS",
+        "timestamp": 1790143200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxZG7untQa4HbLgs414AaABAg",
+        "author": "@danielalmeida2047",
+        "author_id": "UC7Nsq26dNXCp_jElxOPN38g",
+        "text": "Fora a leveza, o cara vive numa energia pesada, negativa e maldades",
+        "timestamp": 1790143200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugw0aPFzdsnt-EnAill4AaABAg",
+        "author": "@Andre-qc4ng",
+        "author_id": "UCK8zaghRjYbX1rR01Ud-0PA",
+        "text": "Que doideira",
+        "timestamp": 1790139600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxlXCid0X1oOngWhNR4AaABAg",
+        "author": "@gleisondeandrade",
+        "author_id": "UCrpb-rnj_Q_nK_NGXp9aEuw",
+        "text": "A  Glenda foi atrás do Nando pq queria implodir o MBL, e na verdade ela conseguiu implodir o grupo do Nando pq não segurou a língua. Hahahahahaha",
+        "timestamp": 1790139600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugw8P4O4k02QyXfqADF4AaABAg",
+        "author": "@PedroHenriqueSPN",
+        "author_id": "UCjUV3E9HYIo26ij2JDcndnQ",
+        "text": "A narrativa que é um lobo solitário e 1 CPF contra um partido político caiu por terra.",
+        "timestamp": 1790139600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugxntac0I5IjuC6RUxx4AaABAg",
+        "author": "@gabrielbarbosa2362",
+        "author_id": "UCO3S-gaqwqahxH0NrEcUNQQ",
+        "text": "Da um like só quem apoia o Renan Santos.",
+        "timestamp": 1790139600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxWAzVXw4bLjWWctBx4AaABAg",
+        "author": "@fontedevida1180",
+        "author_id": "UCquq18k6WZIpq0bXP-UcaTA",
+        "text": "Depois do que nando fez com wagnao eu ja coloquei os dois pés atrás com esse ser",
+        "timestamp": 1790136000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgywGXvAjFxNcR9WysR4AaABAg",
+        "author": "@BrawnMeller",
+        "author_id": "UC8hZMSHH3pt7q9GOp8PWrSA",
+        "text": "Nando Moura, espero que esse comentário chegue até você. Você não seguiu o principal conselho do He Man, que hoje virou meme, mas na cena original, He Man NOS aconcelha de pessoas que buscam caminhos tão curtos quanto para conseguir o que querem, pois 'Sempre Há Dente de Coelho!\" .\nVocê é um Imperador Palpatine, tentou implodir a Ordem, diferente da Ordem ,  a Missão/ MBL percebeu sua manipulação do \"Lado Negro da Força \", como seu ex fã, tenho represália de você Nando e nojo, você é tão igual a pessoa que tenho nojo, como Boulos e sei lá mais quem...",
+        "timestamp": 1790136000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxCt8PAo1dUCGb7mT14AaABAg",
+        "author": "@Bauer2026",
+        "author_id": "UCo4eIrM0XuoH89716KzVwXw",
+        "text": "Brigadeiro é dos meus KKKKKKKK, deu mole é ferro 🤣🤣",
+        "timestamp": 1790136000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxS9SZNtH6xJq_qna94AaABAg",
+        "author": "@RisingForce_DMA",
+        "author_id": "UCWyfBmZtHOMzi6EHcA_FlFw",
+        "text": "\"Ninguém vai confiar em você se continuar sendo gordo\". Isso ai é uma verdade dolorosa que eu levei tempo pra assimilar. Eu sempre soube, mas me recusava a aceitar que era isso. Pra gordo ser confiável tem que ter muita reputação e muitos feitos comprovados. É mais fácil emagrecer.",
+        "timestamp": 1790136000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugw49rOjMC7LmTgxXgp4AaABAg",
+        "author": "@alamaim1563591263131",
+        "author_id": "UCsGdmbROeBMzJnbSbCAZLpw",
+        "text": "essa caipira burra fede a cebola pq é uma portadora de doença venérea kkkkkk vadia 🐄",
+        "timestamp": 1790136000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwLUiXZZSaquwMuRXt4AaABAg",
+        "author": "@OriginalKarasu",
+        "author_id": "UClldjktQd74InK3VcthDD6w",
+        "text": "Cara... o pior eh q o MBL erra muito em achar pessoas como: curtis yarvin, elon musk, charlie kirk, nick fuentes, donald trump ... como sujeitos de boas... Esses caras sao tudo merda, eu moro nos EUA e sei q sao tudo um lixo.",
+        "timestamp": 1790136000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwLUiXZZSaquwMuRXt4AaABAg.Ab4rfYtkSI9Ab5ScFmywC5",
+        "author": "@simaocesar167",
+        "author_id": "UCsp0OPgvopslkvhwqP-ZAYA",
+        "text": "O que tem haver tu morar nos Estados Unidos?",
+        "timestamp": 1790154000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwLUiXZZSaquwMuRXt4AaABAg.Ab4rfYtkSI9Ab5b7aMZyGP",
+        "author": "@Augusto-HS",
+        "author_id": "UCxmJdwSURCIghaGmQ4mDjzQ",
+        "text": "Tem um monte de gente que mora nos EUA e gosta de todos esses caras ai que vc falou, só porque vc mora aí não te dá autoridade nenhuma pra falar desses temas. Senta aí gado, vc tá se passando.",
+        "timestamp": 1790161200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyZKbM8VtK_jxGza5p4AaABAg",
+        "author": "@LOURRANSANTTOS",
+        "author_id": "UC2YGn-EYsT0lrq5ATYuCTBA",
+        "text": "Poha. Os cara expondo o que já estava exposto.\n Isso não vai mudar o fato do MBL ter aborteiro, traficante, e ainda pagar pal para Nazistas.",
+        "timestamp": 1790132400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxjHPSap9Fp-cBX0KJ4AaABAg",
+        "author": "@LOURRANSANTTOS",
+        "author_id": "UC2YGn-EYsT0lrq5ATYuCTBA",
+        "text": "Akakakakakaka\n 2 horas para fazer esse monte de merda.",
+        "timestamp": 1790132400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxvrhFJhIGROxMCxlR4AaABAg",
+        "author": "@elvissantos3821",
+        "author_id": "UCi83CGj2tjQPThBSei-kPWg",
+        "text": "Um monte de lambe saco do Nando falando que não tem crime e não tem nada ver (ja mostra baixa cognição para dizer o minimo), se isso \"não prova nada\" (segundo eles), chamar o Renam de n@zista por que um suposto perfil n@zista la na pqp elogiou o partido prova menos ainda né ? 🤌🤪 eles comem capim porque gostam só pode.",
+        "timestamp": 1790128800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzuiaR9vg_TP_hNbXR4AaABAg",
+        "author": "@williamc.d.8708",
+        "author_id": "UC_tYaSR3QnTMciP0kC8Lrow",
+        "text": "Esperei ansioso pela tal bomba, achava que seria algo do tipo de que a espectro cinza usou um cintaralho no nando moura, algo assim, \"bomba\" decepcionante.",
+        "timestamp": 1790125200,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwEKYU2SF3wYb5IIhp4AaABAg",
+        "author": "@HenriqueSilvagraça",
+        "author_id": "UChHbmFCTgBwWkfR2WbsVL2A",
+        "text": "NANDO ALÉM DE MENTIR ELE AUMENTA 😂😂😂",
+        "timestamp": 1790125200,
+        "like_count": 1,
+        "reply_count": 0
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgwfFMLoqNasnuVB5BZ4AaABAg",
+        "author": "@Thepunisher-g7p",
+        "author_id": "UC8QMHFRcEt9lXiH6I-SsfIg",
+        "text": "19:18 Depois fala que não ataca a família de ninguém, né, rosca fina? Depois, quando falam da sua, aí você fica aí dando chilique.",
+        "timestamp": 1790114400,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx2dd1rej6O5T5Cu-h4AaABAg",
+        "author": "@Thepunisher-g7p",
+        "author_id": "UC8QMHFRcEt9lXiH6I-SsfIg",
+        "text": "19:18 Depois fala que não ataca a família de ninguém, né, rosca fina? Depois, quando falam da sua, aí você fica aí dando chilique.",
+        "timestamp": 1790114400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzCL-lZBTc7DYoDbpF4AaABAg",
+        "author": "@Thepunisher-g7p",
+        "author_id": "UC8QMHFRcEt9lXiH6I-SsfIg",
+        "text": "19:18 Depois fala que não ataca a família de ninguém, né, rosca fina? Depois, quando falam da sua, aí você fica aí dando chilique.",
+        "timestamp": 1790114400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyFhRPrBkkuQprkAPB4AaABAg",
+        "author": "@Enzo-v3u3s",
+        "author_id": "UCN8EWHZPNg6ySIto1OEPQow",
+        "text": "2:44 a minutagem em que começou",
+        "timestamp": 1790110800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyYR77g-cjcXiu7DEx4AaABAg",
+        "author": "@JulianoDeCarvalho-c8b",
+        "author_id": "UCykvq-94MYHA5GhnZsdysZg",
+        "text": "10:16 MITOMANIACOS : tem essa característica, mentem tanto que acabam incorporando a mentira  e achando que aquilo é verdade",
+        "timestamp": 1790107200,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxnPhPXB84zkzO0Vpx4AaABAg",
+        "author": "@JohnnWiller",
+        "author_id": "UCEareNaut4diqr8tbsdtCqw",
+        "text": "02:36 mas como faz? ele nao tem nenhuma tatuagem ridiculas e mal feitas  dessas no corpo, no caso dele é so entrar em forma e cuidar, e no seu? cortar o corpo fora ou gastar toda a fortuna pra tirar esses lixos que o resultado final conmtinua uma merda toda borrada? Patetico demais, sem ''bomba'' apela pra criticar o fisico do cara.",
+        "timestamp": 1790107200,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "Ugwyc1-m_2MB0VrNS8F4AaABAg",
+        "author": "@NoCommentaryGameplay09",
+        "author_id": "UCqt5sbflQlwQkVcdYX1NsWQ",
+        "text": "Sim os cara do MBL dão espaço pra pessoas com cada aparência/estilo bizarro. 99% dessas pessoas não são certas da cabeça.",
+        "timestamp": 1790171580,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgznWBk7YWjNrgdfKfR4AaABAg",
+        "author": "@heldane778",
+        "author_id": "UCOxDcDtXpg0qK88f2KejkLA",
+        "text": "Acho muito errado ficar chamando esses caras de maquiavélicos, só porque eles se dizem ser. A filosofia de Maquiavel tem muita coisa interessante e proveitosa. Essa galera é só psicopata mesmo. 😂",
+        "timestamp": 1790169780,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy-Swtj6Dm_-OeGr514AaABAg",
+        "author": "@marcelomoraes6580",
+        "author_id": "UCOa_zKLww6KBlAGDfbw99xQ",
+        "text": "Essa espectro é maníaca sexual , só fala de sexo kkkk",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugyyo7r9_v6Isq6df2F4AaABAg",
+        "author": "@matheusam1",
+        "author_id": "UCJ8y7TGP9dQgjKwkjuki7GA",
+        "text": "Não assisto muito os vídeos mas que treta é essa de vê com os caras lá ?",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwT759dxcN6F0Tadq14AaABAg",
+        "author": "@Hamilton_schuartz",
+        "author_id": "UCvNj3HaOfo9ggUFzJQv60Cg",
+        "text": "Se juntar bolsonaristas e petistas, não chegam no nível de burrice do Bafo de porra e suas cadelas de batalha, pqp, é imbecilidade e inutilidade demais",
+        "timestamp": 1790164800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy1iQ5uAcyzmSKl_pt4AaABAg",
+        "author": "@vampire789nem",
+        "author_id": "UCSmlxAmn0l66dUQIO4qRG7w",
+        "text": "Se não fosse o MBL o Nando iria perseguir outro...Na minha opinião  esse cara além de mau caráter ele e maluco. Detesto o cara da 1000 grau , mas depois de forçar o lance da Runa eu acordei. Quando pediram provas ele disse \"Minha palavra basta ...\", foi o ápice  . Ele é o Felipe Neto da direita. Eu ate hoje não acredito que fui inscrito dois anos no canal desse hipócrita. Obs: Não sou do MBL ou de esquerda.",
+        "timestamp": 1790161200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwemC0rX93IM0XRzDl4AaABAg",
+        "author": "@XTORM-TATTOO",
+        "author_id": "UCKFZFfpCNMqE-9yLNT7zd-A",
+        "text": "TEMOS AQUI O BRIGA MOLE ,AJUDA DIARIAMENTE O MAMATO ,DITO CU DE AREIA ,BRIGADEIRO LAMBE O CU DE AREIA PARA EVITAR HEMORROIDAS",
+        "timestamp": 1790143200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxZG7untQa4HbLgs414AaABAg",
+        "author": "@danielalmeida2047",
+        "author_id": "UC7Nsq26dNXCp_jElxOPN38g",
+        "text": "Fora a leveza, o cara vive numa energia pesada, negativa e maldades",
+        "timestamp": 1790143200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugw0aPFzdsnt-EnAill4AaABAg",
+        "author": "@Andre-qc4ng",
+        "author_id": "UCK8zaghRjYbX1rR01Ud-0PA",
+        "text": "Que doideira",
+        "timestamp": 1790139600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxlXCid0X1oOngWhNR4AaABAg",
+        "author": "@gleisondeandrade",
+        "author_id": "UCrpb-rnj_Q_nK_NGXp9aEuw",
+        "text": "A  Glenda foi atrás do Nando pq queria implodir o MBL, e na verdade ela conseguiu implodir o grupo do Nando pq não segurou a língua. Hahahahahaha",
+        "timestamp": 1790139600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugw8P4O4k02QyXfqADF4AaABAg",
+        "author": "@PedroHenriqueSPN",
+        "author_id": "UCjUV3E9HYIo26ij2JDcndnQ",
+        "text": "A narrativa que é um lobo solitário e 1 CPF contra um partido político caiu por terra.",
+        "timestamp": 1790139600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugxntac0I5IjuC6RUxx4AaABAg",
+        "author": "@gabrielbarbosa2362",
+        "author_id": "UCO3S-gaqwqahxH0NrEcUNQQ",
+        "text": "Da um like só quem apoia o Renan Santos.",
+        "timestamp": 1790139600,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgyCpseWDt2ZxMkQbwR4AaABAg.Ab413BNUpZ5Ab41wHsrIlr",
+        "author": "@FutpediaMusic",
+        "author_id": "UCaSnWoiPw-JBK_nP2zjyneQ",
+        "text": "Fala sobre seu ídolo quadrilheiro seu gado de batalha.",
+        "timestamp": 1790107200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyCpseWDt2ZxMkQbwR4AaABAg.Ab413BNUpZ5Ab43BA43GkK",
+        "author": "@youtub-fj8mu",
+        "author_id": "UChgqi5exy2B9yUexO5ZJZMg",
+        "text": "​ @FutpediaMusic quem?",
+        "timestamp": 1790107200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyCpseWDt2ZxMkQbwR4AaABAg.Ab413BNUpZ5Ab43wVmRCPy",
+        "author": "@FutpediaMusic",
+        "author_id": "UCaSnWoiPw-JBK_nP2zjyneQ",
+        "text": "​ @youtub-fj8mu , Carlos Becker e Gustavo Aronson. Pergunta pro seu YouTuber de estimação.",
+        "timestamp": 1790107200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyCpseWDt2ZxMkQbwR4AaABAg.Ab413BNUpZ5Ab44W5NdRmG",
+        "author": "@youtub-fj8mu",
+        "author_id": "UChgqi5exy2B9yUexO5ZJZMg",
+        "text": "​​ @FutpediaMusic Não conheço nenhum deles... E que youtuber de estimação cara, kkkkkk",
+        "timestamp": 1790110800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyCpseWDt2ZxMkQbwR4AaABAg.Ab413BNUpZ5Ab461Xb_TOK",
+        "author": "@FutpediaMusic",
+        "author_id": "UCaSnWoiPw-JBK_nP2zjyneQ",
+        "text": "​ @youtub-fj8mu ,os capangas do seu YouTuber Nando Moura, o maior lixo que a Internet brasileira replicou através do YouTube.",
+        "timestamp": 1790110800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzBh_m9CZUEmW5zWQF4AaABAg",
+        "author": "@Maykoolmix",
+        "author_id": "UCdHtK7uXBbaIcjRB67u1Whw",
+        "text": "Se foderam, vcs estão colados com naziz!\nForam.pegos.",
+        "timestamp": 1790107200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxPSxXdD09cNfxzh514AaABAg",
+        "author": "@caioz121",
+        "author_id": "UC-se_RwVFc-iF9E6yUxQcdw",
+        "text": "Nenhuma surpresa irmão. Manda o Nando a merda, mete um kao e pula fora dessa turma aí KK sai na amizade e bola pra frente ...",
+        "timestamp": 1790107200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxxOXaR_bxzmtHGrCx4AaABAg",
+        "author": "@Eduardo-p8x9s",
+        "author_id": "UCQtOLa-2gzHsHpZTPbjk6MA",
+        "text": "Isso aí é a bomba, cara??? Fico espantado com a facilidade que políticos vagabundos e de mau caráter têm para ficar perdendo tempo com rixas merdas de YouTube. Juntam um partido inteiro para bater em um cara que, querendo ou não, está pagando seus salários. Fazer um vídeo de 1 hora tentando associar o Nando à Glenda a um suposto \"grupo tramando a morte de Renan Santos\" é o ápice do desespero. Vocês não são diferentes; é a mesma coisa do bolsonarismo e do petismo, que inventam narrativas mentirosas e distorcidas para ganhar alguma razão. Vocês só são o mesmo que o Nando; só muda que o Nando é um cara que paga o salário de vocês. Pensei que iam responder a alguns pontos no vídeo, mas é a maior enrolação. Vocês mostraram quem são nessa tentativa desesperada e medíocre de tentar incriminar alguém.",
+        "timestamp": 1790107200,
+        "like_count": 3,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxxOXaR_bxzmtHGrCx4AaABAg.Ab40BPdVfXgAb432mOvPqk",
+        "author": "@NEStalgia",
+        "author_id": "UCj7F1tzLXohhiZ-DYF8_llQ",
+        "text": "Comentário de uma pessoa ingênua. É lamentável que à essa altura vc ainda não tenha percebido o quanto o Nando Moura é mau-caráter. Pagar os salários de alguém não justifica o fato de cometer crime",
+        "timestamp": 1790107200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxxOXaR_bxzmtHGrCx4AaABAg.Ab40BPdVfXgAb48R7hVXD9",
+        "author": "@Eduardo-p8x9s",
+        "author_id": "UCQtOLa-2gzHsHpZTPbjk6MA",
+        "text": "​​ @NEStalgia \nTá bom, mostra a minutagem que mostra a pessoa Nando Moura ou Vini trocando mensagens 'tramando a morte do Renan Santos\". Vai lá, mostra a mensagem que declara o Anão como \"chefe de tudo isso\", que eles estavam juntos \"tramando a morte do Renan\". Mostra aí",
+        "timestamp": 1790110800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugyq5w_u8n5JwwZMzyp4AaABAg",
+        "author": "@algoz1609",
+        "author_id": "UCeEFmC04lfpDFmE0mcMo4Ug",
+        "text": "😂 Fizeram maior escarcéu da \"BOMBA\"  a bomba era 2 horas de áudio de uma maluca falando loucuras enquanto cortava pra um gordo e um anão fazendo Ilações de que a Glenda bebe água assim como Nando Moura e portanto estão ligados. 😂😂",
+        "timestamp": 1790107200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwsElYoF3cv3o6KvsF4AaABAg",
+        "author": "@BibliaMusicaIA",
+        "author_id": "UCaVkWKrCvlKtwbMDZlf2EYg",
+        "text": "Ah briga... Quem já acompanha o MBL já sabia as coisas do Nando, a surpresa mesmo foi a Glenda. Tudo isso só prova cabalmente de que o Nando é sim mentiroso, comete assassinato de reputação, um falso cristão, enfim, uma pessoa que não vale nada. Mas nada disso daí leva ele pra cadeia, infelizmente. Achei fraca a parte dele, achei q teria alguma confissão as escondidas, sei lá. Ele usa o Vini no caso né.",
+        "timestamp": 1790107200,
+        "like_count": 5,
+        "reply_count": 0
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgzWCQDTjuyhoHkrhwx4AaABAg.Ab3zYn9ZQJlAb4DFWTuZsp",
+        "author": "@Mar.ksetup",
+        "author_id": "UCyXlZdS7z7aBjb75H5srPmA",
+        "text": "O Nando que mentiu o tempo todo até agora, disse que foi arquivado e vc acredita kkkkkkkk",
+        "timestamp": 1790114400,
+        "like_count": 3,
+        "reply_count": 0
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@danielholt5015",
+        "likes": 0,
+        "h_char": 1.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "67"
+      },
+      {
+        "autor": "@Rafael_de_Oliveira_Dias",
+        "likes": 0,
+        "h_char": 2.32,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "-1 dia"
+      },
+      {
+        "autor": "@entendendoautismocompsicologia",
+        "likes": 0,
+        "h_char": 2.5,
+        "chars": 9,
+        "emoji_puro": false,
+        "texto": "Meu Deus!"
+      },
+      {
+        "autor": "@gabrielbarbosa2362",
+        "likes": 0,
+        "h_char": 2.58,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "Quais?"
+      },
+      {
+        "autor": "@bobsancler1991",
+        "likes": 0,
+        "h_char": 2.58,
+        "chars": 7,
+        "emoji_puro": false,
+        "texto": "O Meusa"
+      },
+      {
+        "autor": "@Andre-qc4ng",
+        "likes": 0,
+        "h_char": 2.91,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "Que doideira"
+      },
+      {
+        "autor": "@K1NH0_",
+        "likes": 0,
+        "h_char": 3.04,
+        "chars": 17,
+        "emoji_puro": false,
+        "texto": "Essa foi a bomba?"
+      },
+      {
+        "autor": "@Meoow05",
+        "likes": 0,
+        "h_char": 3.06,
+        "chars": 35,
+        "emoji_puro": false,
+        "texto": "KKKKKKKKKKK O BOT MAIS FRACO DO MBL"
+      },
+      {
+        "autor": "@aameira2008",
+        "likes": 0,
+        "h_char": 3.1,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "Pensei sjto."
+      },
+      {
+        "autor": "@FabianoMS-f6r",
+        "likes": 0,
+        "h_char": 3.11,
+        "chars": 28,
+        "emoji_puro": false,
+        "texto": "Kkkkkkkkk mlk tu tem 15 anos"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@aameira2008",
+        "likes": 0,
+        "h_char": 4.86,
+        "chars": 82,
+        "emoji_puro": false,
+        "texto": "​ @INTENSEBEDROOMMUSIC é porque gente burra feito você possui um cérebro de fezes."
+      },
+      {
+        "autor": "@andreratao68",
+        "likes": 0,
+        "h_char": 4.81,
+        "chars": 110,
+        "emoji_puro": false,
+        "texto": "​ @Васили-ш8ф  pq são burros, os burros tem essa mania de ADORAR Youtubers, influenciadores, políticos, etc..."
+      },
+      {
+        "autor": "@felipelira3186",
+        "likes": 0,
+        "h_char": 4.71,
+        "chars": 430,
+        "emoji_puro": false,
+        "texto": "​​ @kbs6025 Ou você é nazi ou não, e fora que essas acusações foram todas rebatidas já, tem nem mais graça tirar isso da poeira. O mais recente do Philco foi o PRÓPRIO MBL que divulgou a acusação, ele só pegou o nome basicamente pq o MBL divulgou isso. 😂Essa era a bomba? Curtis mesma bosta explicada dez vezes e o Nando ao invés de rebater os pontos ele só vai e faz outro vídeo repetindo a mesma merda.... tipo, qual o sentido??"
+      },
+      {
+        "autor": "@kbs6025",
+        "likes": 0,
+        "h_char": 4.7,
+        "chars": 704,
+        "emoji_puro": false,
+        "texto": " @memesdetudo7651  Sim, o mesmo que falou em live discaradamente: \"POR ENQUANTO é tapa na cara, depois é PRENDEU, MATOU\". É muito bonito ver um político  descaradamente dando esse tipo de discurso né? Depois não querem que sejam chamado sde autoritários...\n\nE processos, quem disse que não ganharia? O Nando perde um monte de processo, mas é pelo que ele fala: por difamação, porque ele xinga muito, mas não muda os fatos do que os próprios integrantes  disseram. Inclusive, não fique que nem um  gado ouvindo um lado. O MBL inúmeras vezes ficou comemorando até mesmo liminar. Processos há vários, outros o Nando ganha, outros perde, inclusive, MBL acabou de perder um já contra Nando Moura recentemente."
+      },
+      {
+        "autor": "@BrawnMeller",
+        "likes": 0,
+        "h_char": 4.64,
+        "chars": 557,
+        "emoji_puro": false,
+        "texto": "Nando Moura, espero que esse comentário chegue até você. Você não seguiu o principal conselho do He Man, que hoje virou meme, mas na cena original, He Man NOS aconcelha de pessoas que buscam caminhos tão curtos quanto para conseguir o que querem, pois 'Sempre Há Dente de Coelho!\" .\nVocê é um Imperador Palpatine, tentou implodir a Ordem, diferente da Ordem ,  a Missão/ MBL percebeu sua manipulação do \"Lado Negro da Força \", como seu ex fã, tenho represália de você Nando e nojo, você é tão igual a pessoa que tenho nojo, como Boulos e sei lá mais quem..."
+      },
+      {
+        "autor": "@FutpediaMusic",
+        "likes": 0,
+        "h_char": 4.63,
+        "chars": 90,
+        "emoji_puro": false,
+        "texto": "​ @youtub-fj8mu , Carlos Becker e Gustavo Aronson. Pergunta pro seu YouTuber de estimação."
+      },
+      {
+        "autor": "@FutpediaMusic",
+        "likes": 0,
+        "h_char": 4.61,
+        "chars": 353,
+        "emoji_puro": false,
+        "texto": "​ @algoz1609 , o cara tá há quase 2 anos acusando o MBL de associação ao nazismo, teve denúncia arquivada pelo MP a respeito disso. \n\nSeu ídolo é tão sujo que ele manda os outros fazerem as maracutaia que ele ia fazer. O cara combinou versão pra falar em podcast. Para irmão, quem segue ou acredita nele é doente mental. Pode ficar das 08 as 17 no CAPS."
+      },
+      {
+        "autor": "@Mar.ksetup",
+        "likes": 0,
+        "h_char": 4.61,
+        "chars": 191,
+        "emoji_puro": false,
+        "texto": " @brunocruzesilva731  Sim os áudios são IA, a ligação dos assessores do Nando, com ataques coordenados? IA. A gravação da vídeo chamada também é IA, tudo uma novela… rapaz tá nível petista em"
+      },
+      {
+        "autor": "@felipelira3186",
+        "likes": 0,
+        "h_char": 4.6,
+        "chars": 490,
+        "emoji_puro": false,
+        "texto": "​ @kbs6025 Que salto lógico patético. O Yarvin é judeu e um dos teóricos políticos mais citados pela imprensa americana hoje. O Nando pegou uma frase descontextualizada dos anos 90, rotulou de 'nazista', igualzinho a extrema-esquerda com Glauber Braga a quem ele se alinhou, e tu comprou a narrativa sem checar nada. Debater teoria política não é aliança com Lula. Se essa é a tua régua, o Nando é o quê por ter dado vitrine pra vocalista pedófilo da Carapuça e advogado agressor de esposa?"
+      },
+      {
+        "autor": "@FutpediaMusic",
+        "likes": 0,
+        "h_char": 4.6,
+        "chars": 177,
+        "emoji_puro": false,
+        "texto": "​ @IsaqueOliveira-z7j , não foi. A polícia civil e a PF abriram inquérito. Parem de defender esse bandido que há mais de 10 anos ganha a vida roubando likes e views das pessoas."
+      }
+    ]
+  }
+}

@@ -1,0 +1,1433 @@
+{
+  "video_id": "gfYjmPoLfiw",
+  "gerado_em": "2026-11-09 03:34:35 BRT",
+  "total_comentarios": 37,
+  "autores_unicos": 32,
+  "duracao_video_seg": 14770,
+  "curtidas": {
+    "total_likes": 220,
+    "media": 5.95,
+    "mediana": 2,
+    "maximo": 57,
+    "gini": 0.6862,
+    "pct_zero_likes": 18.9,
+    "concentracao_top5_pct": 61.4,
+    "concentracao_top10_pct": 80.0,
+    "concentracao_top10pct_pct": 49.5
+  },
+  "threads": {
+    "comentarios_raiz": 26,
+    "respostas": 11,
+    "taxa_resposta_pct": 29.7,
+    "raizes_com_resposta": 4,
+    "max_respostas_em_uma_raiz": 6,
+    "top_raizes": [
+      {
+        "raiz_id": "Ugye0HKFs-m4jiNXi1h4AaABAg",
+        "autor_raiz": "@jntferreira22",
+        "respostas": 6,
+        "texto_raiz": "A missão continua... Este é apenas o primeiro passo. 🟨⬛⬜"
+      },
+      {
+        "raiz_id": "UgxivhKLToFwpqEbncV4AaABAg",
+        "autor_raiz": "@Kotal-42",
+        "respostas": 3,
+        "texto_raiz": "Imagine 3%, isso mesmo só imagine"
+      },
+      {
+        "raiz_id": "UgyVh8EtbvgVJv0cxPl4AaABAg",
+        "autor_raiz": "@bruNotfear",
+        "respostas": 1,
+        "texto_raiz": "Lula = 52 Milhões de Votos\nRenan = 2 Milhões \n\nfaltou muito pouco para ele virar o Presidente Felina 😂😂"
+      },
+      {
+        "raiz_id": "UgxivhKLToFwpqEbncV4AaABAg.AbZZYPozgWpAbZaLw-zoGI",
+        "autor_raiz": "@halflife4",
+        "respostas": 1,
+        "texto_raiz": "esqueça os 3% e imagine uma padaria kkkkkkkk"
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@YagoOliveira-kh2ci",
+        "respostas": 3
+      },
+      {
+        "autor": "@DouglasSebastiany",
+        "respostas": 1
+      },
+      {
+        "autor": "@rafaelluiz9832",
+        "respostas": 1
+      },
+      {
+        "autor": "@guy-nt8xt",
+        "respostas": 1
+      },
+      {
+        "autor": "@jato_do_trap",
+        "respostas": 1
+      },
+      {
+        "autor": "@OProfessorMateus",
+        "respostas": 1
+      },
+      {
+        "autor": "@Michellkant",
+        "respostas": 1
+      },
+      {
+        "autor": "@halflife4",
+        "respostas": 1
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@gabrielfarias8394",
+        "comentarios": 2
+      },
+      {
+        "autor": "@atilauchoa2925",
+        "comentarios": 1
+      },
+      {
+        "autor": "@replayer1675",
+        "comentarios": 1
+      },
+      {
+        "autor": "@marcelosougo7224",
+        "comentarios": 1
+      },
+      {
+        "autor": "@aponi.wakona",
+        "comentarios": 1
+      },
+      {
+        "autor": "@oestranho_o",
+        "comentarios": 1
+      },
+      {
+        "autor": "@OProfessorMateus",
+        "comentarios": 1
+      },
+      {
+        "autor": "@Rafaelbarbosabr2025",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 25,
+      "escarnio": 7,
+      "tecnico": 4,
+      "elogio": 1
+    },
+    "percentual": {
+      "neutro": 67.6,
+      "escarnio": 18.9,
+      "tecnico": 10.8,
+      "elogio": 2.7
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Renan Santos",
+      "mencoes": 11,
+      "likes_acumulados": 25
+    },
+    {
+      "ator": "MBL",
+      "mencoes": 6,
+      "likes_acumulados": 27
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 2,
+      "likes_acumulados": 4
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Urna eletrônica",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "Carlos Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 8
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 0,
+    "comentarios_distintos": 0,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": []
+  },
+  "entropia": {
+    "h_char_media": 3.695,
+    "h_char_mediana": 3.85,
+    "abaixo_limiar_sintetico": 1,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": true,
+    "resolucao_mediana_seg": 60,
+    "minutos_distintos": 25,
+    "media_por_minuto": 1.48,
+    "picos_z_maior_3": [],
+    "motivo": "cadência válida"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgxivhKLToFwpqEbncV4AaABAg",
+        "author": "@Kotal-42",
+        "author_id": "UCcFtSFjrThF2QwD-Jce2LOQ",
+        "text": "Imagine 3%, isso mesmo só imagine",
+        "likes": 57,
+        "timestamp": 1791164654,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "51 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791164648,
+        "ts_max": 1791164660,
+        "resolucao_seg": 12,
+        "editado": false,
+        "origem_timestampo": "intersecao_de_snapshots",
+        "snapshots": [
+          {
+            "capturado_em": 1791165800,
+            "tempo_relativo": "19 minutes ago"
+          },
+          {
+            "capturado_em": 1791167768,
+            "tempo_relativo": "51 minutes ago"
+          }
+        ]
+      },
+      {
+        "id": "UgwT2wXtxbXWt7THJGd4AaABAg",
+        "author": "@KlebersonLaurenço",
+        "author_id": "UCe6DRAhebAXLgqpsYLz7wTg",
+        "text": "Lembrando que o kim kataguiri prometeu que se fosse 3% nas apurações ele renunciaria , mas ele não esperava que fosse menos que 3% 😂😂😂😂, vamos ver se ele tem palavra",
+        "likes": 38,
+        "timestamp": 1791164924,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "47 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791164900,
+        "ts_max": 1791164948,
+        "resolucao_seg": 48,
+        "editado": false,
+        "origem_timestampo": "intersecao_de_snapshots",
+        "snapshots": [
+          {
+            "capturado_em": 1791165800,
+            "tempo_relativo": "14 minutes ago"
+          },
+          {
+            "capturado_em": 1791167768,
+            "tempo_relativo": "47 minutes ago"
+          }
+        ]
+      },
+      {
+        "id": "Ugx9lO5hGa2tKMCuY0x4AaABAg",
+        "author": "@PauloOliveira_1988",
+        "author_id": "UCEmxuzXbyl8Lmso5Cq_yx5w",
+        "text": "Sestaro é um gatinho com a turma do MBL",
+        "likes": 14,
+        "timestamp": 1791165134,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "43 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791165128,
+        "ts_max": 1791165140,
+        "resolucao_seg": 12,
+        "editado": false,
+        "origem_timestampo": "intersecao_de_snapshots",
+        "snapshots": [
+          {
+            "capturado_em": 1791165800,
+            "tempo_relativo": "11 minutes ago"
+          },
+          {
+            "capturado_em": 1791167768,
+            "tempo_relativo": "43 minutes ago"
+          }
+        ]
+      },
+      {
+        "id": "UgxkTkWDjYqeAkW0dq14AaABAg",
+        "author": "@JoaoPedro-ki4qs",
+        "author_id": "UCcifF0Yx3fsAsWsoBc4y6ug",
+        "text": "Veremos se o kim vai manter sua palavra e renunciar ao mandato 😂😂😂😂😂",
+        "likes": 14,
+        "timestamp": 1791164984,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "46 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791164960,
+        "ts_max": 1791165008,
+        "resolucao_seg": 48,
+        "editado": false,
+        "origem_timestampo": "intersecao_de_snapshots",
+        "snapshots": [
+          {
+            "capturado_em": 1791165800,
+            "tempo_relativo": "13 minutes ago"
+          },
+          {
+            "capturado_em": 1791167768,
+            "tempo_relativo": "46 minutes ago"
+          }
+        ]
+      },
+      {
+        "id": "Ugye0HKFs-m4jiNXi1h4AaABAg.AbZ_wDlL_9_AbZa7dr1DDb",
+        "author": "@YagoOliveira-kh2ci",
+        "author_id": "UCyPHEsjUmdGnFxt3GpQnTgA",
+        "text": "Não, não é. Acabou felinas.",
+        "likes": 12,
+        "timestamp": 1791165464,
+        "parent_id": "Ugye0HKFs-m4jiNXi1h4AaABAg",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "38 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791165440,
+        "ts_max": 1791165488,
+        "resolucao_seg": 48,
+        "editado": false,
+        "origem_timestampo": "intersecao_de_snapshots",
+        "snapshots": [
+          {
+            "capturado_em": 1791165800,
+            "tempo_relativo": "5 minutes ago"
+          },
+          {
+            "capturado_em": 1791167768,
+            "tempo_relativo": "38 minutes ago"
+          }
+        ]
+      },
+      {
+        "id": "Ugye0HKFs-m4jiNXi1h4AaABAg.AbZ_wDlL_9_AbZaRGuoCQg",
+        "author": "@rafaelluiz9832",
+        "author_id": "UCiP3tu4cFLBQjpJYvaggnKw",
+        "text": "Com dois deputados e sem fundo? Acho que não, Já estavam se vitimizando, pagando de coitados por terem juntado essa nerdaiada toda e mal conseguirem bancar cinco milha. Imagina agora que acabou, KKKKKKKKKKKKKK",
+        "likes": 12,
+        "timestamp": 1791165644,
+        "parent_id": "Ugye0HKFs-m4jiNXi1h4AaABAg",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "35 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791165620,
+        "ts_max": 1791165668,
+        "resolucao_seg": 48,
+        "editado": false,
+        "origem_timestampo": "intersecao_de_snapshots",
+        "snapshots": [
+          {
+            "capturado_em": 1791165800,
+            "tempo_relativo": "2 minutes ago"
+          },
+          {
+            "capturado_em": 1791167768,
+            "tempo_relativo": "35 minutes ago"
+          }
+        ]
+      },
+      {
+        "id": "UgyzmgtY2wRemLNG2cZ4AaABAg",
+        "author": "@Retornopara2012",
+        "author_id": "UCA-lQEcLpJBX4Mwo6R2VqGw",
+        "text": "3:03:46 momento crossover",
+        "likes": 8,
+        "timestamp": 1791165464,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "38 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791165440,
+        "ts_max": 1791165488,
+        "resolucao_seg": 48,
+        "editado": false,
+        "origem_timestampo": "intersecao_de_snapshots",
+        "snapshots": [
+          {
+            "capturado_em": 1791165800,
+            "tempo_relativo": "5 minutes ago"
+          },
+          {
+            "capturado_em": 1791167768,
+            "tempo_relativo": "38 minutes ago"
+          }
+        ]
+      },
+      {
+        "id": "UgxjDs-Z4L9-KYDTV494AaABAg",
+        "author": "@brunahawk",
+        "author_id": "UCsCvlT0xoqNmowtZvl6tdFQ",
+        "text": "Que live BASED!",
+        "likes": 7,
+        "timestamp": 1791165404,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "39 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791165380,
+        "ts_max": 1791165428,
+        "resolucao_seg": 48,
+        "editado": false,
+        "origem_timestampo": "intersecao_de_snapshots",
+        "snapshots": [
+          {
+            "capturado_em": 1791165800,
+            "tempo_relativo": "6 minutes ago"
+          },
+          {
+            "capturado_em": 1791167768,
+            "tempo_relativo": "39 minutes ago"
+          }
+        ]
+      },
+      {
+        "id": "Ugye0HKFs-m4jiNXi1h4AaABAg.AbZ_wDlL_9_AbZaJ3kEAni",
+        "author": "@guy-nt8xt",
+        "author_id": "UC25-qcp0AoUVoI8llSdcqQw",
+        "text": "IMAGINE 3%",
+        "likes": 7,
+        "timestamp": 1791165584,
+        "parent_id": "Ugye0HKFs-m4jiNXi1h4AaABAg",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "36 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791165560,
+        "ts_max": 1791165608,
+        "resolucao_seg": 48,
+        "editado": false,
+        "origem_timestampo": "intersecao_de_snapshots",
+        "snapshots": [
+          {
+            "capturado_em": 1791165800,
+            "tempo_relativo": "3 minutes ago"
+          },
+          {
+            "capturado_em": 1791167768,
+            "tempo_relativo": "36 minutes ago"
+          }
+        ]
+      },
+      {
+        "id": "UgxivhKLToFwpqEbncV4AaABAg.AbZZYPozgWpAbZa123B8CF",
+        "author": "@YagoOliveira-kh2ci",
+        "author_id": "UCyPHEsjUmdGnFxt3GpQnTgA",
+        "text": "Tentei imaginar, mas só consegui imaginar 2%.",
+        "likes": 7,
+        "timestamp": 1791165404,
+        "parent_id": "UgxivhKLToFwpqEbncV4AaABAg",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "39 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791165380,
+        "ts_max": 1791165428,
+        "resolucao_seg": 48,
+        "editado": false,
+        "origem_timestampo": "intersecao_de_snapshots",
+        "snapshots": [
+          {
+            "capturado_em": 1791165800,
+            "tempo_relativo": "6 minutes ago"
+          },
+          {
+            "capturado_em": 1791167768,
+            "tempo_relativo": "39 minutes ago"
+          }
+        ]
+      },
+      {
+        "id": "UgzRIw4O4K2KKMRNs4R4AaABAg",
+        "author": "@pedrolaect",
+        "author_id": "UCj8GLa0JqEYKUrESlrWociQ",
+        "text": "Nando Moura colocou bots nas urnas e assim atrapalhando o Missão. BASED",
+        "likes": 4,
+        "timestamp": 1791166418,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "22 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791166388,
+        "ts_max": 1791166448,
+        "resolucao_seg": 60,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgyVh8EtbvgVJv0cxPl4AaABAg",
+        "author": "@bruNotfear",
+        "author_id": "UCZGmNiq8suYuECpCe1j5ysw",
+        "text": "Lula = 52 Milhões de Votos\nRenan = 2 Milhões \n\nfaltou muito pouco para ele virar o Presidente Felina 😂😂",
+        "likes": 4,
+        "timestamp": 1791165434,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "38 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791165428,
+        "ts_max": 1791165440,
+        "resolucao_seg": 12,
+        "editado": false,
+        "origem_timestampo": "intersecao_de_snapshots",
+        "snapshots": [
+          {
+            "capturado_em": 1791165800,
+            "tempo_relativo": "6 minutes ago"
+          },
+          {
+            "capturado_em": 1791167768,
+            "tempo_relativo": "38 minutes ago"
+          }
+        ]
+      },
+      {
+        "id": "Ugye0HKFs-m4jiNXi1h4AaABAg",
+        "author": "@jntferreira22",
+        "author_id": "UC2XxX_JlDr-Yh1nipHfhFjQ",
+        "text": "A missão continua... Este é apenas o primeiro passo. 🟨⬛⬜",
+        "likes": 4,
+        "timestamp": 1791165374,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "39 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791165368,
+        "ts_max": 1791165380,
+        "resolucao_seg": 12,
+        "editado": false,
+        "origem_timestampo": "intersecao_de_snapshots",
+        "snapshots": [
+          {
+            "capturado_em": 1791165800,
+            "tempo_relativo": "7 minutes ago"
+          },
+          {
+            "capturado_em": 1791167768,
+            "tempo_relativo": "39 minutes ago"
+          }
+        ]
+      },
+      {
+        "id": "UgxivhKLToFwpqEbncV4AaABAg.AbZZYPozgWpAbZaLw-zoGI",
+        "author": "@halflife4",
+        "author_id": "UChuH8Kv3eNAhKJaojhpuC9Q",
+        "text": "esqueça os 3% e imagine uma padaria kkkkkkkk",
+        "likes": 4,
+        "timestamp": 1791165584,
+        "parent_id": "UgxivhKLToFwpqEbncV4AaABAg",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "36 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791165560,
+        "ts_max": 1791165608,
+        "resolucao_seg": 48,
+        "editado": false,
+        "origem_timestampo": "intersecao_de_snapshots",
+        "snapshots": [
+          {
+            "capturado_em": 1791165800,
+            "tempo_relativo": "3 minutes ago"
+          },
+          {
+            "capturado_em": 1791167768,
+            "tempo_relativo": "36 minutes ago"
+          }
+        ]
+      },
+      {
+        "id": "UgyXApWqGzLo6hsq0W14AaABAg",
+        "author": "@Rafaelbarbosabr2025",
+        "author_id": "UCD0KPvUYs3_zTnfS2uN8PqQ",
+        "text": "Missão impossível o filme 🤣👍",
+        "likes": 3,
+        "timestamp": 1791166538,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "20 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791166508,
+        "ts_max": 1791166568,
+        "resolucao_seg": 60,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgxTHzx8JPd1nh36BGh4AaABAg",
+        "author": "@BillyWest-dp2sl",
+        "author_id": "UC1kcj28oCTPqjtgtrPwsyQA",
+        "text": "Renan Santos teve menos de 3% kkkkk. Adios felinas, o choro é livre.",
+        "likes": 3,
+        "timestamp": 1791166058,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "28 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791166028,
+        "ts_max": 1791166088,
+        "resolucao_seg": 60,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwTnicOkfCsOCKVoKF4AaABAg",
+        "author": "@Johnny_peter_lime",
+        "author_id": "UCuv1lxbiIA6N6Hlx6vPd0fg",
+        "text": "BASED",
+        "likes": 3,
+        "timestamp": 1791165104,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "44 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791165080,
+        "ts_max": 1791165128,
+        "resolucao_seg": 48,
+        "editado": false,
+        "origem_timestampo": "intersecao_de_snapshots",
+        "snapshots": [
+          {
+            "capturado_em": 1791165800,
+            "tempo_relativo": "11 minutes ago"
+          },
+          {
+            "capturado_em": 1791167768,
+            "tempo_relativo": "44 minutes ago"
+          }
+        ]
+      },
+      {
+        "id": "Ugy3ZC2iioXbJvcK5Ax4AaABAg",
+        "author": "@gabrielfarias8394",
+        "author_id": "UCRGH_bZYtjw74luLzLTHqSA",
+        "text": "\"NULOS\" teve mais votos que o Renan 😂😂😂",
+        "likes": 2,
+        "timestamp": 1791166538,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "20 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791166508,
+        "ts_max": 1791166568,
+        "resolucao_seg": 60,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgxTSD4Rv78GIFyyVcV4AaABAg",
+        "author": "@emmamiliaa",
+        "author_id": "UC8_Tg6P44B5Pxmu_EgDCwLg",
+        "text": "QUEREMOS VIDEO DA CULTURA POP",
+        "likes": 2,
+        "timestamp": 1791166118,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "27 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791166088,
+        "ts_max": 1791166148,
+        "resolucao_seg": 60,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwqARg_LHcOm-BmgfB4AaABAg",
+        "author": "@gabrielfarias8394",
+        "author_id": "UCRGH_bZYtjw74luLzLTHqSA",
+        "text": "O CPF destruiu o CNPJ 2,2%🤏😂",
+        "likes": 2,
+        "timestamp": 1791166118,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "27 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791166088,
+        "ts_max": 1791166148,
+        "resolucao_seg": 60,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgyIkxeIggkr3J2kkId4AaABAg",
+        "author": "@ÁguaVegana-w4u",
+        "author_id": "UC2JgTnzbyXVE5MZzx3itA8A",
+        "text": "2.25 não é 3%!!!!!",
+        "likes": 2,
+        "timestamp": 1791166118,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "27 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791166088,
+        "ts_max": 1791166148,
+        "resolucao_seg": 60,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgyVh8EtbvgVJv0cxPl4AaABAg.AbZa2iDp7sEAbZc6xIB1Fi",
+        "author": "@DouglasSebastiany",
+        "author_id": "UCu75DpYbC21OUsGxgvSaaCQ",
+        "text": "Candidato Nulo teve mais votos q o Renan kkkkk",
+        "likes": 2,
+        "timestamp": 1791166538,
+        "parent_id": "UgyVh8EtbvgVJv0cxPl4AaABAg",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "20 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791166508,
+        "ts_max": 1791166568,
+        "resolucao_seg": 60,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "Ugye0HKFs-m4jiNXi1h4AaABAg.AbZ_wDlL_9_AbZbdlOFvMt",
+        "author": "@jato_do_trap",
+        "author_id": "UC1mj9oTxlOVv3TmaMFg_JGw",
+        "text": "O primeiro passo pro abismo",
+        "likes": 2,
+        "timestamp": 1791166298,
+        "parent_id": "Ugye0HKFs-m4jiNXi1h4AaABAg",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "24 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791166268,
+        "ts_max": 1791166328,
+        "resolucao_seg": 60,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgyWMoc66OD0Zdc9E2h4AaABAg",
+        "author": "@replayer1675",
+        "author_id": "UCeblaHMoTpqYaVcDFEyBzYw",
+        "text": "depois do exposed do Nando, morguei total do missão. E a cada resposta, eles iam mostrando mais que tipo de pessoas eles são. Lamentável o que o Arthur do Val se tornou, gostava muito das coisas que ele fazia no passado. Tinha uma luz muito diferente de hoje, realmente o poder corrompe.",
+        "likes": 1,
+        "timestamp": 1791167678,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 minute ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791167648,
+        "ts_max": 1791167708,
+        "resolucao_seg": 60,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwnIXYYFXVMzkchNaV4AaABAg",
+        "author": "@OProfessorMateus",
+        "author_id": "UCD1qy-ceeNPtzFG8jLlwkBA",
+        "text": "Qual a chance do Kim Kataetanol cumprir a sua promessa de desistência?",
+        "likes": 1,
+        "timestamp": 1791166658,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "18 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791166628,
+        "ts_max": 1791166688,
+        "resolucao_seg": 60,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      }
+    ],
+    "com_timestamp": [],
+    "sem_likes": [
+      {
+        "id": "UgxXS8z9TsAahjKtyUV4AaABAg",
+        "author": "@atilauchoa2925",
+        "author_id": "UCVK4_JjPXb7v84KOVjtveNQ",
+        "text": "Um CPF derrubou um partido. \n\nEssa é a força de uma nação. ❤",
+        "likes": 0,
+        "timestamp": 1791167743,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "24 seconds ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791167743,
+        "ts_max": 1791167744,
+        "resolucao_seg": 1,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgzJ0bvbNVJunPewRIN4AaABAg",
+        "author": "@marcelosougo7224",
+        "author_id": "UCeLnhkfTcgpkZqHppCyOtEw",
+        "text": "Sobre o Kim kataguiri, a frase dele foi:\"-Se ele fizer 3%...\". Logo, 2% ele nao vai renunciar!.... político joga nos detalhes.😂",
+        "likes": 0,
+        "timestamp": 1791167558,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "3 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791167528,
+        "ts_max": 1791167588,
+        "resolucao_seg": 60,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwdrkPvcbRdIYau7sZ4AaABAg",
+        "author": "@aponi.wakona",
+        "author_id": "UCCyPhjfZwf-VAayx-HdZ_fg",
+        "text": "O FUTURO É 3%",
+        "likes": 0,
+        "timestamp": 1791167498,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "4 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791167468,
+        "ts_max": 1791167528,
+        "resolucao_seg": 60,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "Ugwy6uxecqWjKmQZRDZ4AaABAg",
+        "author": "@oestranho_o",
+        "author_id": "UCiMVSMj5NfenQ1zYeOLwV0g",
+        "text": "•  Dilma sofreu chacota por \"estocar vento\" e saudar a mandioca; ganhou um MEME por ter \"comido um pombo\" e um golpe institucional.\n  • Temer virou conde drácula do Brasil, virou piada por conta da \"pastilha\" e foi criticado pela reforma trabalhista; tudo em 2 anos de mandato.\n  • Jair Bolsonaro fez muitos comentários problemáticos durante a pandemia, jogou parte do Brasil na fila do osso; condenado por tentativa de golpe de estado (e ainda esperamos justiça pelos mais de 700 mil); e virou piada por soldar uma tornozeleira eletrônica.\n  • Lula conhecido por ser cachaçeiro e comedor de calango, foi preso e solto tempo depois; foi criticado até pela esquerda, principalmente pelos comunistas, e ainda segue na política aos 80 anos (acho).\n  • Flávio Bolsonaro foi criticado pelo sistema de \"rachadinhas\". Atualmente envolvido com o caso do Banco Master;  surgiu boatos de ter se envolvido com uma relação fora do casamento, suposto caso da Nossa Senhora, e está sendo  investigado durante o período eleitoral.\n\nTodo mundo segue firme na política, mesmo com tais adversidades. Mas o Renan Santos, que chegou ontem na política, mal tem plano de governo; e já surtou por causa de bots em live.\nSe ele não entender que o quão patético foi a postura dele, mesmo com o Petry explicando, ele vai ficar pra sempre com os 3%.",
+        "likes": 0,
+        "timestamp": 1791166658,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "18 minutes ago (edited)",
+        "capturado_em": 1791167768,
+        "ts_min": 1791166628,
+        "ts_max": 1791166688,
+        "resolucao_seg": 60,
+        "editado": true,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "Ugw6vsyAzpzI1ZaWrNZ4AaABAg",
+        "author": "@jovemhipocrita",
+        "author_id": "UCSAX1HknAAaQ2ePPrv6K8yQ",
+        "text": "167 MIL VIEWS??\nCTZ Q O ARTHUR PETRY TA COLOCANDO BOT NA LIVE DELE!!!!!",
+        "likes": 0,
+        "timestamp": 1791165314,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "40 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791165308,
+        "ts_max": 1791165320,
+        "resolucao_seg": 12,
+        "editado": false,
+        "origem_timestampo": "intersecao_de_snapshots",
+        "snapshots": [
+          {
+            "capturado_em": 1791165800,
+            "tempo_relativo": "8 minutes ago"
+          },
+          {
+            "capturado_em": 1791167768,
+            "tempo_relativo": "40 minutes ago"
+          }
+        ]
+      },
+      {
+        "id": "UgxivhKLToFwpqEbncV4AaABAg.AbZZYPozgWpAbZbp5ZaqiN",
+        "author": "@YagoOliveira-kh2ci",
+        "author_id": "UCyPHEsjUmdGnFxt3GpQnTgA",
+        "text": "​ @halflife4 Esquece o mérito da padaria. Imagine um glúten.",
+        "likes": 0,
+        "timestamp": 1791166358,
+        "parent_id": "UgxivhKLToFwpqEbncV4AaABAg.AbZZYPozgWpAbZaLw-zoGI",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "23 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791166328,
+        "ts_max": 1791166388,
+        "resolucao_seg": 60,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgxivhKLToFwpqEbncV4AaABAg.AbZZYPozgWpAbZeBrIvVvO",
+        "author": "@GamerXDFire",
+        "author_id": "UCLefqPaCLwugZzST6ODaPxw",
+        "text": "Imagine 2% e uma padaria",
+        "likes": 0,
+        "timestamp": 1791167618,
+        "parent_id": "UgxivhKLToFwpqEbncV4AaABAg",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "2 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791167588,
+        "ts_max": 1791167648,
+        "resolucao_seg": 60,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "Ugye0HKFs-m4jiNXi1h4AaABAg.AbZ_wDlL_9_AbZcTuDzP8j",
+        "author": "@Michellkant",
+        "author_id": "UCsfcattRr9h3kWDfyMX4ZFA",
+        "text": "🐃",
+        "likes": 1,
+        "timestamp": 1791166718,
+        "parent_id": "Ugye0HKFs-m4jiNXi1h4AaABAg",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "17 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791166688,
+        "ts_max": 1791166748,
+        "resolucao_seg": 60,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgyxoQjOgagqR4Z7pkN4AaABAg",
+        "author": "@matheusdasilveira9451",
+        "author_id": "UCK_sHOFV0EXE8BpHXc0Nx_g",
+        "text": "O grande irmão está de olho",
+        "likes": 1,
+        "timestamp": 1791165224,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "42 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791165200,
+        "ts_max": 1791165248,
+        "resolucao_seg": 48,
+        "editado": false,
+        "origem_timestampo": "intersecao_de_snapshots",
+        "snapshots": [
+          {
+            "capturado_em": 1791165800,
+            "tempo_relativo": "9 minutes ago"
+          },
+          {
+            "capturado_em": 1791167768,
+            "tempo_relativo": "42 minutes ago"
+          }
+        ]
+      },
+      {
+        "id": "Ugy3ZC2iioXbJvcK5Ax4AaABAg",
+        "author": "@gabrielfarias8394",
+        "author_id": "UCRGH_bZYtjw74luLzLTHqSA",
+        "text": "\"NULOS\" teve mais votos que o Renan 😂😂😂",
+        "likes": 2,
+        "timestamp": 1791166538,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "20 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791166508,
+        "ts_max": 1791166568,
+        "resolucao_seg": 60,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgxTSD4Rv78GIFyyVcV4AaABAg",
+        "author": "@emmamiliaa",
+        "author_id": "UC8_Tg6P44B5Pxmu_EgDCwLg",
+        "text": "QUEREMOS VIDEO DA CULTURA POP",
+        "likes": 2,
+        "timestamp": 1791166118,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "27 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791166088,
+        "ts_max": 1791166148,
+        "resolucao_seg": 60,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwqARg_LHcOm-BmgfB4AaABAg",
+        "author": "@gabrielfarias8394",
+        "author_id": "UCRGH_bZYtjw74luLzLTHqSA",
+        "text": "O CPF destruiu o CNPJ 2,2%🤏😂",
+        "likes": 2,
+        "timestamp": 1791166118,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "27 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791166088,
+        "ts_max": 1791166148,
+        "resolucao_seg": 60,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgyIkxeIggkr3J2kkId4AaABAg",
+        "author": "@ÁguaVegana-w4u",
+        "author_id": "UC2JgTnzbyXVE5MZzx3itA8A",
+        "text": "2.25 não é 3%!!!!!",
+        "likes": 2,
+        "timestamp": 1791166118,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "27 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791166088,
+        "ts_max": 1791166148,
+        "resolucao_seg": 60,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgyVh8EtbvgVJv0cxPl4AaABAg.AbZa2iDp7sEAbZc6xIB1Fi",
+        "author": "@DouglasSebastiany",
+        "author_id": "UCu75DpYbC21OUsGxgvSaaCQ",
+        "text": "Candidato Nulo teve mais votos q o Renan kkkkk",
+        "likes": 2,
+        "timestamp": 1791166538,
+        "parent_id": "UgyVh8EtbvgVJv0cxPl4AaABAg",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "20 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791166508,
+        "ts_max": 1791166568,
+        "resolucao_seg": 60,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "Ugye0HKFs-m4jiNXi1h4AaABAg.AbZ_wDlL_9_AbZbdlOFvMt",
+        "author": "@jato_do_trap",
+        "author_id": "UC1mj9oTxlOVv3TmaMFg_JGw",
+        "text": "O primeiro passo pro abismo",
+        "likes": 2,
+        "timestamp": 1791166298,
+        "parent_id": "Ugye0HKFs-m4jiNXi1h4AaABAg",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "24 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791166268,
+        "ts_max": 1791166328,
+        "resolucao_seg": 60,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgyXApWqGzLo6hsq0W14AaABAg",
+        "author": "@Rafaelbarbosabr2025",
+        "author_id": "UCD0KPvUYs3_zTnfS2uN8PqQ",
+        "text": "Missão impossível o filme 🤣👍",
+        "likes": 3,
+        "timestamp": 1791166538,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "20 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791166508,
+        "ts_max": 1791166568,
+        "resolucao_seg": 60,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgxTHzx8JPd1nh36BGh4AaABAg",
+        "author": "@BillyWest-dp2sl",
+        "author_id": "UC1kcj28oCTPqjtgtrPwsyQA",
+        "text": "Renan Santos teve menos de 3% kkkkk. Adios felinas, o choro é livre.",
+        "likes": 3,
+        "timestamp": 1791166058,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "28 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791166028,
+        "ts_max": 1791166088,
+        "resolucao_seg": 60,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwTnicOkfCsOCKVoKF4AaABAg",
+        "author": "@Johnny_peter_lime",
+        "author_id": "UCuv1lxbiIA6N6Hlx6vPd0fg",
+        "text": "BASED",
+        "likes": 3,
+        "timestamp": 1791165104,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "44 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791165080,
+        "ts_max": 1791165128,
+        "resolucao_seg": 48,
+        "editado": false,
+        "origem_timestampo": "intersecao_de_snapshots",
+        "snapshots": [
+          {
+            "capturado_em": 1791165800,
+            "tempo_relativo": "11 minutes ago"
+          },
+          {
+            "capturado_em": 1791167768,
+            "tempo_relativo": "44 minutes ago"
+          }
+        ]
+      },
+      {
+        "id": "UgzRIw4O4K2KKMRNs4R4AaABAg",
+        "author": "@pedrolaect",
+        "author_id": "UCj8GLa0JqEYKUrESlrWociQ",
+        "text": "Nando Moura colocou bots nas urnas e assim atrapalhando o Missão. BASED",
+        "likes": 4,
+        "timestamp": 1791166418,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "22 minutes ago",
+        "capturado_em": 1791167768,
+        "ts_min": 1791166388,
+        "ts_max": 1791166448,
+        "resolucao_seg": 60,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@Michellkant",
+        "likes": 1,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "🐃"
+      },
+      {
+        "autor": "@Johnny_peter_lime",
+        "likes": 3,
+        "h_char": 2.32,
+        "chars": 5,
+        "emoji_puro": false,
+        "texto": "BASED"
+      },
+      {
+        "autor": "@aponi.wakona",
+        "likes": 0,
+        "h_char": 2.92,
+        "chars": 13,
+        "emoji_puro": false,
+        "texto": "O FUTURO É 3%"
+      },
+      {
+        "autor": "@guy-nt8xt",
+        "likes": 7,
+        "h_char": 2.95,
+        "chars": 10,
+        "emoji_puro": false,
+        "texto": "IMAGINE 3%"
+      },
+      {
+        "autor": "@ÁguaVegana-w4u",
+        "likes": 2,
+        "h_char": 3.0,
+        "chars": 18,
+        "emoji_puro": false,
+        "texto": "2.25 não é 3%!!!!!"
+      },
+      {
+        "autor": "@jato_do_trap",
+        "likes": 2,
+        "h_char": 3.17,
+        "chars": 27,
+        "emoji_puro": false,
+        "texto": "O primeiro passo pro abismo"
+      },
+      {
+        "autor": "@Rafaelbarbosabr2025",
+        "likes": 3,
+        "h_char": 3.39,
+        "chars": 28,
+        "emoji_puro": false,
+        "texto": "Missão impossível o filme 🤣👍"
+      },
+      {
+        "autor": "@folk-ely",
+        "likes": 1,
+        "h_char": 3.41,
+        "chars": 39,
+        "emoji_puro": false,
+        "texto": "agora só nos resta imaginar uma padaria"
+      },
+      {
+        "autor": "@GamerXDFire",
+        "likes": 0,
+        "h_char": 3.44,
+        "chars": 24,
+        "emoji_puro": false,
+        "texto": "Imagine 2% e uma padaria"
+      },
+      {
+        "autor": "@Kotal-42",
+        "likes": 57,
+        "h_char": 3.49,
+        "chars": 33,
+        "emoji_puro": false,
+        "texto": "Imagine 3%, isso mesmo só imagine"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@marcelosougo7224",
+        "likes": 0,
+        "h_char": 4.55,
+        "chars": 127,
+        "emoji_puro": false,
+        "texto": "Sobre o Kim kataguiri, a frase dele foi:\"-Se ele fizer 3%...\". Logo, 2% ele nao vai renunciar!.... político joga nos detalhes.😂"
+      },
+      {
+        "autor": "@oestranho_o",
+        "likes": 0,
+        "h_char": 4.45,
+        "chars": 1322,
+        "emoji_puro": false,
+        "texto": "•  Dilma sofreu chacota por \"estocar vento\" e saudar a mandioca; ganhou um MEME por ter \"comido um pombo\" e um golpe institucional.\n  • Temer virou conde drácula do Brasil, virou piada por conta da \"pastilha\" e foi criticado pela reforma trabalhista; tudo em 2 anos de mandato.\n  • Jair Bolsonaro fez muitos comentários problemáticos durante a pandemia, jogou parte do Brasil na fila do osso; condenado por tentativa de golpe de estado (e ainda esperamos justiça pelos mais de 700 mil); e virou piada por soldar uma tornozeleira eletrônica.\n  • Lula conhecido por ser cachaçeiro e comedor de calango, foi preso e solto tempo depois; foi criticado até pela esquerda, principalmente pelos comunistas, e ainda segue na política aos 80 anos (acho).\n  • Flávio Bolsonaro foi criticado pelo sistema de \"rachadinhas\". Atualmente envolvido com o caso do Banco Master;  surgiu boatos de ter se envolvido com uma relação fora do casamento, suposto caso da Nossa Senhora, e está sendo  investigado durante o período eleitoral.\n\nTodo mundo segue firme na política, mesmo com tais adversidades. Mas o Renan Santos, que chegou ontem na política, mal tem plano de governo; e já surtou por causa de bots em live.\nSe ele não entender que o quão patético foi a postura dele, mesmo com o Petry explicando, ele vai ficar pra sempre com os 3%."
+      },
+      {
+        "autor": "@YagoOliveira-kh2ci",
+        "likes": 0,
+        "h_char": 4.44,
+        "chars": 60,
+        "emoji_puro": false,
+        "texto": "​ @halflife4 Esquece o mérito da padaria. Imagine um glúten."
+      },
+      {
+        "autor": "@jovemhipocrita",
+        "likes": 0,
+        "h_char": 4.4,
+        "chars": 71,
+        "emoji_puro": false,
+        "texto": "167 MIL VIEWS??\nCTZ Q O ARTHUR PETRY TA COLOCANDO BOT NA LIVE DELE!!!!!"
+      },
+      {
+        "autor": "@bruNotfear",
+        "likes": 4,
+        "h_char": 4.35,
+        "chars": 103,
+        "emoji_puro": false,
+        "texto": "Lula = 52 Milhões de Votos\nRenan = 2 Milhões \n\nfaltou muito pouco para ele virar o Presidente Felina 😂😂"
+      },
+      {
+        "autor": "@rafaelluiz9832",
+        "likes": 12,
+        "h_char": 4.34,
+        "chars": 209,
+        "emoji_puro": false,
+        "texto": "Com dois deputados e sem fundo? Acho que não, Já estavam se vitimizando, pagando de coitados por terem juntado essa nerdaiada toda e mal conseguirem bancar cinco milha. Imagina agora que acabou, KKKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@BillyWest-dp2sl",
+        "likes": 3,
+        "h_char": 4.24,
+        "chars": 68,
+        "emoji_puro": false,
+        "texto": "Renan Santos teve menos de 3% kkkkk. Adios felinas, o choro é livre."
+      },
+      {
+        "autor": "@replayer1675",
+        "likes": 1,
+        "h_char": 4.23,
+        "chars": 287,
+        "emoji_puro": false,
+        "texto": "depois do exposed do Nando, morguei total do missão. E a cada resposta, eles iam mostrando mais que tipo de pessoas eles são. Lamentável o que o Arthur do Val se tornou, gostava muito das coisas que ele fazia no passado. Tinha uma luz muito diferente de hoje, realmente o poder corrompe."
+      },
+      {
+        "autor": "@atilauchoa2925",
+        "likes": 0,
+        "h_char": 4.22,
+        "chars": 60,
+        "emoji_puro": false,
+        "texto": "Um CPF derrubou um partido. \n\nEssa é a força de uma nação. ❤"
+      },
+      {
+        "autor": "@pedrolaect",
+        "likes": 4,
+        "h_char": 4.14,
+        "chars": 71,
+        "emoji_puro": false,
+        "texto": "Nando Moura colocou bots nas urnas e assim atrapalhando o Missão. BASED"
+      }
+    ]
+  }
+}

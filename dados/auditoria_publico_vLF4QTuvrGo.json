@@ -1,0 +1,932 @@
+{
+  "video_id": "vLF4QTuvrGo",
+  "gerado_em": "2026-11-09 03:34:47 BRT",
+  "total_comentarios": 235,
+  "autores_unicos": 142,
+  "duracao_video_seg": 398,
+  "curtidas": {
+    "total_likes": 1521,
+    "media": 6.47,
+    "mediana": 1,
+    "maximo": 195,
+    "gini": 0.8204,
+    "pct_zero_likes": 41.3,
+    "concentracao_top5_pct": 40.5,
+    "concentracao_top10_pct": 53.6,
+    "concentracao_top10pct_pct": 69.6
+  },
+  "threads": {
+    "comentarios_raiz": 82,
+    "respostas": 153,
+    "taxa_resposta_pct": 65.1,
+    "raizes_com_resposta": 80,
+    "max_respostas_em_uma_raiz": 8,
+    "top_raizes": [
+      {
+        "raiz_id": "UgzP8AZ_8QSxBqKuJct4AaABAg",
+        "autor_raiz": "@thehavocmiranda",
+        "respostas": 8,
+        "texto_raiz": "Mano, o Petry é facilmente um dos melhores entrevistadores, não interrompe, pergunta coisas cirúrgicas, sabe mexer com o silêncio na velocidade do entrevistado,"
+      },
+      {
+        "raiz_id": "UgzbFUdAcJz4p5gt02Z4AaABAg",
+        "autor_raiz": "@Thiago270385",
+        "respostas": 8,
+        "texto_raiz": "Mente pra caralho e deturpa tudo esse Nando Moura.\r\nPor acaso ele falou que ele está perdendo TODOS os processos dele contra o MBL? Pra isso ele fica bem quieti"
+      },
+      {
+        "raiz_id": "UgwWHkKiYAfP3Cx00DJ4AaABAg",
+        "autor_raiz": "@douglas4934",
+        "respostas": 7,
+        "texto_raiz": "O mais triste é que se tu voltar no primeiro vídeo que o Nando fala sobre a omissão do Gentili, do Brigadeiro e do André, vai ver que ele foi super de boa e não"
+      },
+      {
+        "raiz_id": "UgywCANwmGjoLVuYYlh4AaABAg.AbJre4EUyHBAbJvK0bxWOZ",
+        "autor_raiz": "@apleaseejohnny",
+        "respostas": 6,
+        "texto_raiz": "​ @jottam014 eu acompanho o Moura desde 2015 quando ele surgiu fazendo tudo aquilo que ele critica nos outros, então, se informe. O Moura só está atacando o MBL"
+      },
+      {
+        "raiz_id": "UgwKHn10YIj6QRQMpn54AaABAg",
+        "autor_raiz": "@Ayrorah",
+        "respostas": 5,
+        "texto_raiz": "sou de esquerda, mas sempre admirei a integridade do nando moura"
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@Tesoura1",
+        "respostas": 16
+      },
+      {
+        "autor": "@nadominhoca",
+        "respostas": 10
+      },
+      {
+        "autor": "@o_mateuscampos",
+        "respostas": 6
+      },
+      {
+        "autor": "@MarrionMunhoz",
+        "respostas": 5
+      },
+      {
+        "autor": "@LopesRicarte",
+        "respostas": 5
+      },
+      {
+        "autor": "@caiocardoso8490",
+        "respostas": 4
+      },
+      {
+        "autor": "@kizaru9038",
+        "respostas": 4
+      },
+      {
+        "autor": "@VictorAraújo-t2i",
+        "respostas": 3
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@FreeGil10",
+        "comentarios": 2
+      },
+      {
+        "autor": "@AntonioNeto_199",
+        "comentarios": 2
+      },
+      {
+        "autor": "@MarrionMunhoz",
+        "comentarios": 2
+      },
+      {
+        "autor": "@Davi21k",
+        "comentarios": 2
+      },
+      {
+        "autor": "@antonioon3157",
+        "comentarios": 2
+      },
+      {
+        "autor": "@KalilCésarjunior",
+        "comentarios": 2
+      },
+      {
+        "autor": "@rafaellimadias4002",
+        "comentarios": 1
+      },
+      {
+        "autor": "@andremartins6087",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 155,
+      "escarnio": 35,
+      "tecnico": 24,
+      "elogio": 13,
+      "indignacao": 8
+    },
+    "percentual": {
+      "neutro": 66.0,
+      "escarnio": 14.9,
+      "tecnico": 10.2,
+      "elogio": 5.5,
+      "indignacao": 3.4
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 46,
+      "likes_acumulados": 267
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 10,
+      "likes_acumulados": 64
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 8,
+      "likes_acumulados": 29
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 6,
+      "likes_acumulados": 63
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 2,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 1,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "TSE",
+      "mencoes": 1,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "Valdemar Costa Neto",
+      "mencoes": 1,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 1,
+      "likes_acumulados": 3
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 1,
+    "comentarios_distintos": 1,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "05:57",
+        "segundos": 357,
+        "autor": "@mith0o0yrv",
+        "likes": 0,
+        "texto": "5:57 eles não acusaram teu pai de mamar na teta do estado,eles apenas fizeram uma pergunta com base na tua lógica de que teu pai tbm seria um mamador."
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.995,
+    "h_char_mediana": 4.14,
+    "abaixo_limiar_sintetico": 4,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgzP8AZ_8QSxBqKuJct4AaABAg",
+        "author": "@thehavocmiranda",
+        "author_id": "UC4D4pIuiYC9WIOTcy4JYhYg",
+        "text": "Mano, o Petry é facilmente um dos melhores entrevistadores, não interrompe, pergunta coisas cirúrgicas, sabe mexer com o silêncio na velocidade do entrevistado,  fala no vácuo certo do assunto pra dar continuidade a conversa, mto foda. Parabéns pelo canal, irmão.",
+        "likes": 195,
+        "timestamp": 1790640000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyO8SULTbZ7yW4FgG14AaABAg",
+        "author": "@k..553",
+        "author_id": "UCxKEwDNbThCpvIR9CR7c7DA",
+        "text": "A conversa com o NandoMoura rendeu video pelos proximos 2 meses",
+        "likes": 171,
+        "timestamp": 1790640000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwWHkKiYAfP3Cx00DJ4AaABAg",
+        "author": "@douglas4934",
+        "author_id": "UCpXp3VOi5LMmXRV57ssHDKg",
+        "text": "O mais triste é que se tu voltar no primeiro vídeo que o Nando fala sobre a omissão do Gentili, do Brigadeiro e do André, vai ver que ele foi super de boa e não ofendeu eles. Foi a reação deles que causou isso tudo.",
+        "likes": 108,
+        "timestamp": 1790640000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgywCANwmGjoLVuYYlh4AaABAg",
+        "author": "@Artur_Barossi",
+        "author_id": "UCB3pcashji7SuoifWb_CG0g",
+        "text": "vivi pra ver o nando estar certo pela primeira vez na vida",
+        "likes": 72,
+        "timestamp": 1790640000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxq3oGT8NpSMCmBhG54AaABAg",
+        "author": "@Alex-d1f5e",
+        "author_id": "UCg-8LQQaSUADLNlXE47YLFQ",
+        "text": "\"Então eu tenho a Lei da Panificagem Cidadã, que diz que qualquer cidadão pode imaginar uma padaria com qualquer político sem sofrer represália, punição ou processo. Esse é meu projeto. 🙌\"\n– Danilo Panetoni",
+        "likes": 70,
+        "timestamp": 1790643600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwKHn10YIj6QRQMpn54AaABAg",
+        "author": "@Ayrorah",
+        "author_id": "UCW0fijJPbNd2NFZwyDuSSmQ",
+        "text": "sou de esquerda, mas sempre admirei a integridade do nando moura",
+        "likes": 65,
+        "timestamp": 1790643600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwNtlGASXG9-3TxB_94AaABAg",
+        "author": "@bigodonenewmeta",
+        "author_id": "UCqQYc9GuMHfrLKSEfk_PGUQ",
+        "text": "Depois do caso da Calabresa, Danilo perdeu muita moral",
+        "likes": 42,
+        "timestamp": 1790640000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyPAQ1y6W7iGuZX6xB4AaABAg",
+        "author": "@carneirovisk",
+        "author_id": "UCA3R7ByuJE2P1uywhUuBZ4g",
+        "text": "Danilo anunciava Bet, o Nando defendia ele falando que a SBT o obrigava a anunciar, aí o Danilo vai e se associa ele mesmo a Bet.",
+        "likes": 33,
+        "timestamp": 1790683200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgywCANwmGjoLVuYYlh4AaABAg.AbJre4EUyHBAbJsiMF6p_H",
+        "author": "@jottam014",
+        "author_id": "UCdBhwi7B4Y5UPg1S70AQ2MQ",
+        "text": "Eu sou seguidor do Nando desde 2018 no auge do Bolsonarismo, de lá pra cá eu vi muita gente traindo o próprio discurso, inclusive o Pika sonsa que eu acompanhava desde a época do CQC. O Nando é o único que continua sendo o que sempre falou que era. Bolsonaro, MBL, Danilo Gentili, todos esses outros a máscara caiu",
+        "likes": 33,
+        "timestamp": 1790640000,
+        "parent_id": "UgywCANwmGjoLVuYYlh4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy-ymiqj8ue4_emqkN4AaABAg",
+        "author": "@FreeGil10",
+        "author_id": "UCVa0002LgVHkilEzXbEu9IQ",
+        "text": "Danilo é o exemplo da frase:\n\"Ou vc morre heroí, ou vive o suficiente para se tornar o vilão.\"",
+        "likes": 26,
+        "timestamp": 1790683200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz3m0fYBVEhkWG9tZh4AaABAg",
+        "author": "@Davi21k",
+        "author_id": "UC-2XwcXw9Njuf3uDyDYS2Nw",
+        "text": "Danilo imputando mil crimes sem provas a um cidadão por questionar políticos.",
+        "likes": 25,
+        "timestamp": 1790647200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzbFUdAcJz4p5gt02Z4AaABAg.AbJss2_pVBFAbJtLAZzu9L",
+        "author": "@lambtoken2708",
+        "author_id": "UC1a72Dkuo58OUob-xNP-iNg",
+        "text": "Esquece isso, cara. Imagina uma padaria.",
+        "likes": 25,
+        "timestamp": 1790640000,
+        "parent_id": "UgzbFUdAcJz4p5gt02Z4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgywCANwmGjoLVuYYlh4AaABAg.AbJre4EUyHBAbJuow25LoL",
+        "author": "@luanmendes7135",
+        "author_id": "UCCdIFuD3iVTE14VtqMMFZDw",
+        "text": "​ @jottam014  Um exemplo pequeno, mas que mostra a hipocrisia do Danilo, é o fato dele chamar quem usa \"fundão\" de bandido e não tocar mais sobre o assunto depois do mbl ter usado. É notório agora quem tem princípios e quem tem político de estimação.",
+        "likes": 25,
+        "timestamp": 1790640000,
+        "parent_id": "UgywCANwmGjoLVuYYlh4AaABAg.AbJre4EUyHBAbJsiMF6p_H",
+        "is_reply": true
+      },
+      {
+        "id": "UgxW2r9fxyAa7wuwDV94AaABAg",
+        "author": "@Globopresenter",
+        "author_id": "UCBNIZzmhHYPJ8Lf6YTKb9CA",
+        "text": "Acompanho o Nando há quase 12 anos e, sendo bem sincero, muitas vezes ele estava certo quanto ao Bolsonaro, ao MBL, ao Lula e a diversos outros políticos. Se procurarmos e analisarmos as coisas por conta própria, muitas vezes chegaremos às mesmas conclusões que ele, ou a conclusões muito próximas.\r\n\r\nInfelizmente, acho triste ver o estado em que o Nando se encontra. Eu, no lugar dele, já teria parado com o canal há muito tempo. Não é a primeira vez que ameaçam a família dele ou o próprio Nando, assim como não é a primeira vez que ele é xingado e atacado por todos os lados simplesmente por questionar uma palavra dada e, no final, cobrar aquilo que foi prometido e não cumprido — seja com ele, seja com a população.\r\n\r\nPor mais nobre que eu considere o trabalho que ele faz, acho lamentável que toda essa situação tenha chegado a esse ponto. Sinceramente, não o julgaria se simplesmente desistisse de tudo isso. Até porque, por mais que muitas vezes eu tenha discordado do que ele diz, sempre procurei as informações por conta própria para chegar às minhas próprias conclusões.\r\n\r\nConsiderando que, financeiramente, ele não depende do canal e também não depende de apoio político, vejo como algo nobre da parte dele continuar fazendo o que faz. Ao mesmo tempo, considero quase suicida colocar a própria família — ou a si mesmo — em uma situação como essa por algo que, no fim das contas, não depende apenas de nós. Por mais que ele queira ajudar, tenho cada vez mais a impressão de que a própria população não quer ser ajudada.\r\n\r\nDesconfio muito de quem ainda acredita nesta nação e acha que, algum dia, de fato seremos “grandes”. No lugar dele, provavelmente tomaria a mesma atitude que eu próprio já tomei há bastante tempo: desistiria deste país e de continuar acreditando nele.",
+        "likes": 23,
+        "timestamp": 1790643600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwWHkKiYAfP3Cx00DJ4AaABAg.AbJu22LAqt4AbJyaFhjLms",
+        "author": "@o_mateuscampos",
+        "author_id": "UCsJ77kmuF6BcK8mzn1VIl0A",
+        "text": "O Nando também demorou pra começar a cobrar o MBL de fato... Um dos primeiros vídeos que eu vi dessa \"nova fase\" foi logo que pegaram o fundão eleitoral e, vendo de fora, o Nando parecia estar mais decepcionado do que agressivo com o MBL.",
+        "likes": 22,
+        "timestamp": 1790643600,
+        "parent_id": "UgwWHkKiYAfP3Cx00DJ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw2NTfrVdYEzB4KNJV4AaABAg",
+        "author": "@otavio781",
+        "author_id": "UCsA8WatZgywjKsZ28W1JYBQ",
+        "text": "Danilo nunca me pareceu confiável.",
+        "likes": 22,
+        "timestamp": 1790640000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzbFUdAcJz4p5gt02Z4AaABAg.AbJss2_pVBFAbJtA5i9oNg",
+        "author": "@micaelmello8886",
+        "author_id": "UCMmvn_p6HAe1t9Ln3HZdoOg",
+        "text": "Só te vi repetir o que o Renan e outros membros do MBL falam. Tenta questionar a situação de fora, tira a política, tira o mérito… imagina uma padaria.",
+        "likes": 18,
+        "timestamp": 1790640000,
+        "parent_id": "UgzbFUdAcJz4p5gt02Z4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxfPxd2G0LPKJHKNUZ4AaABAg",
+        "author": "@davidjonesvba",
+        "author_id": "UC6e9W-PIqVhyYWmnWIO3OuQ",
+        "text": "Pessoal do Missão espancou um Bolsonarista na Bahia",
+        "likes": 17,
+        "timestamp": 1790640000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzF1a-LKUkk724gbrl4AaABAg",
+        "author": "@MarrionMunhoz",
+        "author_id": "UCDhaISv20jf0jQQ5ORbj12A",
+        "text": "Todo mundo está errado, todo mundo está mentindo, menos o santo engaNando Moura...",
+        "likes": 15,
+        "timestamp": 1790658000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyUcwb-LivVfwWorVN4AaABAg",
+        "author": "@opalmeirense7465",
+        "author_id": "UC1wI9jPqhejGgV7rweHKevA",
+        "text": "O Nando falando isso do Danilo é muito engraçado KKKKKKKKKKKKKK.\n\nParece que o Nando está falando do próprio Nando Moura KKKKKKKKKKK.\n\n\"ELE NÃO ACEITA SER CONTRARIADO\" KKKKKKKK O NANDO FALAR ISSO É FODA",
+        "likes": 14,
+        "timestamp": 1790650800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxd9RIsjX1e38Qk2_F4AaABAg",
+        "author": "@matheusrussoni446",
+        "author_id": "UC7BhuhRUI5oBv-hVCkymRBA",
+        "text": "Impressionante como o MBL, o movimento que começou articulando para promover o impeachment da Dilma, se organizou e se tornou partido político agora está se enforcando com a própria corda e se desfazendo em brigas internas",
+        "likes": 13,
+        "timestamp": 1790643600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgztZqUzt5mIQlgqROd4AaABAg",
+        "author": "@jubasss",
+        "author_id": "UC1bHi78k6P1XIdQD1wawv5g",
+        "text": "Caralho, esse Nando Moura é o maior mentiroso que existe nesse país, PUTA QUE O PARIU.\n\nEu assistia o canal dele até 2024 e sei muito bem que a história não foi essa que ele contou.\n\nEU LEMBRO QUANDO ELE COMEÇOU A ATACAR O DANILO GENTILI E NAO TEM PORRA NENHUMA A VER COM ESSA MENTIRA DESLAVADA AÍ.\n\nTudo começou quando ele passou a atacar o MBL em 2024 do mais absoluto NADA.\n\nO motivo: o Arthur do Val (mamaefalei) em algum podcast ao ser perguntado sobre como é a relação dele com o Nando Moura ele disse que era bom, mas que eles não eram necessariamente amigos.\n\nDesde então NM começou a farpar o Arthur nos vídeos em seu canal. \nNão eram ataques de forma direta, mas insinuações e provocações.\nAté o Arthur responder e começar a treta, primeiro com Arthur. \n\nNo meio da treta o Renato Batistta entrou pra defender o Arthur e mostrar as hipocrisias do Nando. \n\nAí o Nando passou a criticar o MBL de forma geral e com veemência. A respeito de qualquer coisinha, literalmente. Até a porra do novo logo recém criado pelo movimento era alvo de crítica. Depois veio a \"polêmica\" caixa d'água pintada de preto, que foi alvo de críticas do NM durante meses.\n\nVários especialistas disseram que ele tava errado pois a caixa d'agua pintada de preto era pra nao criar algas, e na ansia de provar que sempre esteve certo ele continua os ataques pois jamais daria o braço a torcer. \n\nVisto que ficou feio, arrumou outra desculpa pra criticar o MBL: disse que não prestaram contas dos gastos. \nRenato Batistta mostrou todas as prestações e foi deixando o Nando ainda mais puto por ser refutado.\n\nA briga escalona mês a mês. Nando se vê sozinho na briga com o MBL e começa a questionar onde estão os \"amigos\" dele pra se posicionarem contra o MBL. Os amigos são: André Guedes, Marcelo Brigadeiro e Danilo Gentili. \n\nMas tem um porém: ele tbm são amigos do MBL.\nOs 3 foram enfáticos: não temos nada a ver com essa treta, se resolvam sozinhos.\n\n\nO MBL aceitou a decisão dos 3 de não se envolverem na treta. Já o ",
+        "likes": 12,
+        "timestamp": 1790658000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzkxS8Al2qIPQnIysR4AaABAg",
+        "author": "@o_mateuscampos",
+        "author_id": "UCsJ77kmuF6BcK8mzn1VIl0A",
+        "text": "Para as felinas e para os indecisos que por ventura vejam esse comentário, recomendações de vídeos para vocês; todos do canal Filipe Boni (foi a melhor pessoa que eu consegui encontrar explicando a atual situação do MBL e do partido MISSÃO): \n\n1. \"Documentário: Curtis Yarvin, a Biografia de um M*rda\" sobre Curtis Yarvin, o \"intelectual\" defensor das maiores atrocidades que você possa imaginar. Vale lembrar que esse mesmo Curtis Yarvin foi aplaudido por Renan Santos (líder tanto do MBL quanto do partido MISSÃO) e levado aos congressos do MBL;\n2. \"Renan Santos Quer Legalizar o Vale-Tudo na Favela\", sobre a defesa do partido MISSÃO ao Direito Penal do Inimigo, uma tese que basicamente dá poderes ao governo de apontar o dedo para qualquer pessoa, acusá-la de qualquer crime, e prender sem qualquer julgamento;\n3. \"Nando Moura ERROU Sobre o MBL e a Doideira é Mais Absurda\", sobre algumas das acusações feitas pelo Nando Moura.\n\nOs dois primeiros vídeos eu julgo serem os mais importantes, mas fica aí o terceiro de recomendação também. Se depois disso você ainda apoiar o MBL/MISSÃO ou ainda estiver na dúvida se deve ou não apoiar esse partido político, você passa a ser cúmplice de tudo o que vierem a fazer.\n\n—\n\nÓtima entrevista, Petry. Foi, no mínimo, interessante ver o Nando mais \"calmo\" — por \"calmo\", entenda \"sem aquelas palhaçadas que ele normalmente faz\" XDD (entendo o motivo das brincadeiras, que é pra tentar chamar atenção pro problema mesmo mas, de qualquer forma, interessante ver o Nando mais \"sério\").",
+        "likes": 12,
+        "timestamp": 1790643600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxXSpDNqXFVqIaiDHd4AaABAg.AbJtMEX-vbgAbJw3mg1jL6",
+        "author": "@Esodum",
+        "author_id": "UCZ5beMs8HB--w-PlksJGfKA",
+        "text": "Quando me pedirem um exemplo do que é viés eu vou mandar esse comentário",
+        "likes": 12,
+        "timestamp": 1790643600,
+        "parent_id": "UgxXSpDNqXFVqIaiDHd4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzVcgUdgMk26KaHr1V4AaABAg",
+        "author": "@AugustoDalBoscoSitta",
+        "author_id": "UCq4UbzaLbJHRJMldrbWuFew",
+        "text": "oo petry, que camiseta é essa aí?? curti afu esse emblema com as araucarias",
+        "likes": 12,
+        "timestamp": 1790640000,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "Ugy2Up1PGp8qfNUbeiZ4AaABAg",
+        "author": "@mith0o0yrv",
+        "author_id": "UCy38XuhPlv5F0zG55GLenUw",
+        "text": "5:57 eles não acusaram teu pai de mamar na teta do estado,eles apenas fizeram uma pergunta com base na tua lógica de que teu pai tbm seria um mamador.",
+        "likes": 0,
+        "timestamp": 1790694000,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgxUUBhCGe9WwXBRtUB4AaABAg",
+        "author": "@FreeGil10",
+        "author_id": "UCVa0002LgVHkilEzXbEu9IQ",
+        "text": "Danilo é o exemplo da frase:\n\"Ou vc morre heroí, ou vive o suficiente para se tornar o vilão.\"\n- Batman",
+        "likes": 0,
+        "timestamp": 1790718000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzj4C2yfLpYljR_yQ94AaABAg",
+        "author": "@rafaellimadias4002",
+        "author_id": "UCjWB869rJffrAD8Efgw2oOQ",
+        "text": "Sempre quando vejo uma pessoa que é brigada com todo mundo, acredito que o problema não está nas pessoas que o cercam.",
+        "likes": 0,
+        "timestamp": 1790715600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxSQOiklxwA1opr0yF4AaABAg",
+        "author": "@andremartins6087",
+        "author_id": "UCnu1b2zq1NjqXD_eDk9-yrg",
+        "text": "Como vc é mentiroso cara kkkk !!!",
+        "likes": 0,
+        "timestamp": 1790712000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy_NwZb2rcL7wG799N4AaABAg.AbLueYKzCDkAbM74DNXqW2",
+        "author": "@cypresshill1993",
+        "author_id": "UCgweZr8Xq5_BRuGCdDJRtVA",
+        "text": "O Lula também participou de todos esses programas e não anula o fato dele ser crimino$0. Da mesma forma não anula os fatos sobre o Renan Santos. Se não entendeu, eu posso desenhar!",
+        "likes": 0,
+        "timestamp": 1790715600,
+        "parent_id": "Ugy_NwZb2rcL7wG799N4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyDW4sLjOwqg-zZGkB4AaABAg",
+        "author": "@meucanal1223",
+        "author_id": "UCK5vtsEc42OiLruD4k5YoSg",
+        "text": "Isso de pica Sonsa é a maior verdade kkkkkkkkkkk na hora do vamos ver, se faz de sonso, criança.\nChama o Rafinha Bastos (que tambem tem inimizade com o Nando) pra  o Danilo e ele fica igual uma criancinha, igual uma puta.\n\nFala manso, chora, abaixa a cabeça, diz que fez isso, que fez aquilo.\n\nAi depois quando chega nas redes, fala, provoca kkkkkkkkkkkkk\n\nUm dia o cara cansou, chamou pra a porrada e obviamente o lerdao nao foi.",
+        "likes": 0,
+        "timestamp": 1790704800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxomYZm8Dmsk6-d0P54AaABAg",
+        "author": "@canalparlamento1993",
+        "author_id": "UC6jNKpb-B1iFWKX3g98a1TA",
+        "text": "\"Não sei quem é [o nazista] Phallic Man.\" - Renan Santos \n\n\"[O nazista] Phallic Man faz parte do MBL.\" - Advogado do MBL",
+        "likes": 0,
+        "timestamp": 1790704800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwsNrKy-UGgXa5VTNV4AaABAg",
+        "author": "@vilela8787",
+        "author_id": "UCUNEzg2MK9SKVn2JBbn3ang",
+        "text": "Nando moura mentd pra caralho 😂",
+        "likes": 0,
+        "timestamp": 1790701200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy2Up1PGp8qfNUbeiZ4AaABAg",
+        "author": "@mith0o0yrv",
+        "author_id": "UCy38XuhPlv5F0zG55GLenUw",
+        "text": "5:57 eles não acusaram teu pai de mamar na teta do estado,eles apenas fizeram uma pergunta com base na tua lógica de que teu pai tbm seria um mamador.",
+        "likes": 0,
+        "timestamp": 1790694000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwqP-Rf91oSJaDuSjl4AaABAg",
+        "author": "@W.M.B.",
+        "author_id": "UCA15Sg0TZKClovzkhLbRNqQ",
+        "text": "Sera que o Nando conhece o JOKER, O PAIAÇO? PRINCIPE DO CRIME DE GOTHAM",
+        "likes": 0,
+        "timestamp": 1790690400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwQsCFRN2p150DxEUd4AaABAg.AbLLiKPu05MAbLNj-sN-Tf",
+        "author": "@charlesnabatera1180",
+        "author_id": "UCYxMYMQIKYWGGWt1uu7ySsA",
+        "text": " @ViníciusDuarte-t5i tá se fazendo cara?? O Danilo demorou a responder o Nando, antes disso o Nando ficava no canal dele direto falando do Danilo e André Guedes, cobrando posição e chamando de covarde, o Danilo foi responder só depois, antes disso Nando Moura esticava a corda todo vídeo",
+        "likes": 0,
+        "timestamp": 1790690400,
+        "parent_id": "UgwQsCFRN2p150DxEUd4AaABAg.AbLLiKPu05MAbLNLsfE3ZV",
+        "is_reply": true
+      },
+      {
+        "id": "UgwVWtOVghR8qOn-1hF4AaABAg",
+        "author": "@victorhugodealmeida1782",
+        "author_id": "UCU359pCXPDqMuza8L8SCWyg",
+        "text": "Quando vem em Brasilia?",
+        "likes": 0,
+        "timestamp": 1790686800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzjhP7HOlxNx8B4MyZ4AaABAg",
+        "author": "@nadominhoca",
+        "author_id": "UCC02SN5wpEfkgIzxsEx65qA",
+        "text": "kkkkkkk... tudo e todos contra o Nando.... o Palatino da Moralidade! O homem puro... perseguido... TODOS o querem destruir...\n\nSerio mesmo, o Nando tem um SERIO complexo de narcissismo, vitimismo... uma coisa estranha... isso deve ser algo de infancia cara.. alguma carencia de ter amigos... de se sentir abandonado... nao sei.. sao suposicoes..\n\nMas o cara esta DOENTE mesmo... perturbado.\n\nDeve ser fod@ viver assim cara...",
+        "likes": 0,
+        "timestamp": 1790686800,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "Ugz3m0fYBVEhkWG9tZh4AaABAg.AbK2pp-JWBqAbKyEfadHN9",
+        "author": "@matheus83557",
+        "author_id": "UCo57HXqiYXzrZ0_sf2xpLug",
+        "text": "​ @marcoscaldas286  um cidadão com perfil digital, deixa de ser cidadão?",
+        "likes": 1,
+        "timestamp": 1790676000,
+        "parent_id": "Ugz3m0fYBVEhkWG9tZh4AaABAg.AbK2pp-JWBqAbKTj-2x0Zx",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz3m0fYBVEhkWG9tZh4AaABAg.AbK2pp-JWBqAbLPgh159sL",
+        "author": "@Davi21k",
+        "author_id": "UC-2XwcXw9Njuf3uDyDYS2Nw",
+        "text": " @marcoscaldas286  Quem usa dinheiro público e o aparato estatal para se autopromover e projetar poder?",
+        "likes": 1,
+        "timestamp": 1790690400,
+        "parent_id": "Ugz3m0fYBVEhkWG9tZh4AaABAg.AbK2pp-JWBqAbKTj-2x0Zx",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxq3oGT8NpSMCmBhG54AaABAg.AbJx9D9KOeQAbKDcnHT_kK",
+        "author": "@PAUNOMOLUSCO",
+        "author_id": "UCswcjf3KRVJ91soHhoeeGhw",
+        "text": "😁",
+        "likes": 1,
+        "timestamp": 1790650800,
+        "parent_id": "Ugxq3oGT8NpSMCmBhG54AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwKHn10YIj6QRQMpn54AaABAg.AbJwPO9wOttAbLg9Kd4zh_",
+        "author": "@Andisq",
+        "author_id": "UCxpSUarGNFHLQMM894d-gNw",
+        "text": "Hahahahhahahah \nPor isso é de esquerda",
+        "likes": 1,
+        "timestamp": 1790701200,
+        "parent_id": "UgwKHn10YIj6QRQMpn54AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwWHkKiYAfP3Cx00DJ4AaABAg.AbJu22LAqt4AbKVB_JI29L",
+        "author": "@TheFilipi03",
+        "author_id": "UCMM8n7qPAnjaxQRV0WYQHbw",
+        "text": "@m @marcoscaldas286 Mesmo que ele seja e esteja impondo uma narrativa não quer dizer que seja irrelevante pois são coisas que o mbl disse ou fez, já acreditei muito no Arthur mas hj vejo como ele é manipulador também",
+        "likes": 1,
+        "timestamp": 1790661600,
+        "parent_id": "UgwWHkKiYAfP3Cx00DJ4AaABAg.AbJu22LAqt4AbKTV36eMHS",
+        "is_reply": true
+      },
+      {
+        "id": "UgwWHkKiYAfP3Cx00DJ4AaABAg.AbJu22LAqt4AbLQsT2NDLx",
+        "author": "@Edvaldo_Filho0",
+        "author_id": "UCFRAhkVy94WbRBJhJQIaF9g",
+        "text": "​ @ViniciusMendesAraujo-ez5ds  mas passa pano pra tudo do MBL, e nunca defendeu o Nando dos ataques dos caras... Muito pelo contrário, ele fomentava e ainda republicava os posts dos caras do MBL atacando o Nando Moura",
+        "likes": 1,
+        "timestamp": 1790694000,
+        "parent_id": "UgwWHkKiYAfP3Cx00DJ4AaABAg.AbJu22LAqt4AbL14CSgmpo",
+        "is_reply": true
+      },
+      {
+        "id": "UgzP8AZ_8QSxBqKuJct4AaABAg.AbJtqImAlQNAbLWzXPv7Rt",
+        "author": "@Maikeldassi",
+        "author_id": "UCKMoQqQQrmYDa3ZhofvHzJw",
+        "text": "Cara as entrevista dele sempre foram fod4 sempre gostei demais n sei pq ele paou de fazer eu achava que era o que ele fazia de melhor",
+        "likes": 1,
+        "timestamp": 1790694000,
+        "parent_id": "UgzP8AZ_8QSxBqKuJct4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzP8AZ_8QSxBqKuJct4AaABAg.AbJtqImAlQNAbLgN1Mw-yb",
+        "author": "@777y3kyungbrat",
+        "author_id": "UCV0CXjhhIa6VYTo0308XqZQ",
+        "text": "Um dos melhores não, ele é O MELHOR (disparado). Desde o Aderiva. Petry além de ter um raciocino e intelecto acima da media, ainda vem da \"escola\" do radio. O homi sabe oq ta fazendo",
+        "likes": 1,
+        "timestamp": 1790701200,
+        "parent_id": "UgzP8AZ_8QSxBqKuJct4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxXSpDNqXFVqIaiDHd4AaABAg.AbJtMEX-vbgAbK5R3X9JbU",
+        "author": "@kizaru9038",
+        "author_id": "UC7_P30OJW_B34x0T6ofn-aQ",
+        "text": " @vhpercincula  Já vi Danilo dizer que vai votar no Kim, e o elogiando como parlamentar, mas Nando tá agindo como se Danilo fosse responsável pelo partido ou pelo MBL todo kkk qualquer coisinha que sai sobre o MBL o Nando alfineta o Danilo ''Feeling'' como se o cara tivesse a ver. \n\nVcs tem que saber separar as coisas.",
+        "likes": 1,
+        "timestamp": 1790647200,
+        "parent_id": "UgxXSpDNqXFVqIaiDHd4AaABAg.AbJtMEX-vbgAbK0JL-Ugvs",
+        "is_reply": true
+      },
+      {
+        "id": "UgxXSpDNqXFVqIaiDHd4AaABAg.AbJtMEX-vbgAbK58rgaUPT",
+        "author": "@kizaru9038",
+        "author_id": "UC7_P30OJW_B34x0T6ofn-aQ",
+        "text": " @LopesRicarte  Tá vendo, tá com o mesmo discurso do Nando kkkkk ''omissão'' que mané omissão mano, Danilo e André não devem NADA ao Nando, pra serem obrigados a comprarem as brigas deles, vcs sofreram lavagem cerebral, saiam dessa loucura",
+        "likes": 1,
+        "timestamp": 1790647200,
+        "parent_id": "UgxXSpDNqXFVqIaiDHd4AaABAg.AbJtMEX-vbgAbJv0PDwXNa",
+        "is_reply": true
+      },
+      {
+        "id": "UgxXSpDNqXFVqIaiDHd4AaABAg.AbJtMEX-vbgAbK8PXHcMIy",
+        "author": "@caiocardoso8490",
+        "author_id": "UCNtwmnURg2wDkbGo3xoQ9wA",
+        "text": "​ @kizaru9038 mas foi isso msm pô, André inclusive foi extremamente sonso no twitter",
+        "likes": 1,
+        "timestamp": 1790650800,
+        "parent_id": "UgxXSpDNqXFVqIaiDHd4AaABAg.AbJtMEX-vbgAbJv0PDwXNa",
+        "is_reply": true
+      },
+      {
+        "id": "UgzbFUdAcJz4p5gt02Z4AaABAg.AbJss2_pVBFAbJwFjizmvX",
+        "author": "@Esodum",
+        "author_id": "UCZ5beMs8HB--w-PlksJGfKA",
+        "text": "A Dona Maria e o Seu José hipotéticos estão cientea de que o Nando Moura comete crimes eleitorais?",
+        "likes": 1,
+        "timestamp": 1790643600,
+        "parent_id": "UgzbFUdAcJz4p5gt02Z4AaABAg",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgzP8AZ_8QSxBqKuJct4AaABAg",
+        "author": "@thehavocmiranda",
+        "author_id": "UC4D4pIuiYC9WIOTcy4JYhYg",
+        "text": "Mano, o Petry é facilmente um dos melhores entrevistadores, não interrompe, pergunta coisas cirúrgicas, sabe mexer com o silêncio na velocidade do entrevistado,  fala no vácuo certo do assunto pra dar continuidade a conversa, mto foda. Parabéns pelo canal, irmão.",
+        "likes": 195,
+        "timestamp": 1790640000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzkxS8Al2qIPQnIysR4AaABAg",
+        "author": "@o_mateuscampos",
+        "author_id": "UCsJ77kmuF6BcK8mzn1VIl0A",
+        "text": "Para as felinas e para os indecisos que por ventura vejam esse comentário, recomendações de vídeos para vocês; todos do canal Filipe Boni (foi a melhor pessoa que eu consegui encontrar explicando a atual situação do MBL e do partido MISSÃO): \n\n1. \"Documentário: Curtis Yarvin, a Biografia de um M*rda\" sobre Curtis Yarvin, o \"intelectual\" defensor das maiores atrocidades que você possa imaginar. Vale lembrar que esse mesmo Curtis Yarvin foi aplaudido por Renan Santos (líder tanto do MBL quanto do partido MISSÃO) e levado aos congressos do MBL;\n2. \"Renan Santos Quer Legalizar o Vale-Tudo na Favela\", sobre a defesa do partido MISSÃO ao Direito Penal do Inimigo, uma tese que basicamente dá poderes ao governo de apontar o dedo para qualquer pessoa, acusá-la de qualquer crime, e prender sem qualquer julgamento;\n3. \"Nando Moura ERROU Sobre o MBL e a Doideira é Mais Absurda\", sobre algumas das acusações feitas pelo Nando Moura.\n\nOs dois primeiros vídeos eu julgo serem os mais importantes, mas fica aí o terceiro de recomendação também. Se depois disso você ainda apoiar o MBL/MISSÃO ou ainda estiver na dúvida se deve ou não apoiar esse partido político, você passa a ser cúmplice de tudo o que vierem a fazer.\n\n—\n\nÓtima entrevista, Petry. Foi, no mínimo, interessante ver o Nando mais \"calmo\" — por \"calmo\", entenda \"sem aquelas palhaçadas que ele normalmente faz\" XDD (entendo o motivo das brincadeiras, que é pra tentar chamar atenção pro problema mesmo mas, de qualquer forma, interessante ver o Nando mais \"sério\").",
+        "likes": 12,
+        "timestamp": 1790643600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgywCANwmGjoLVuYYlh4AaABAg.AbJre4EUyHBAbKC39lMg1h",
+        "author": "@wenzelvinicius",
+        "author_id": "UCrSmSSembtHwNV_mJqXNcqQ",
+        "text": "​​ @apleaseejohnny  O que ele fez  com o PC Siqueira, esses vídeos nem devem estar aí mais, e depois que ele se m### teve a coragem de gravar um vídeo dizendo que o considerava e queria o melhor para ele. *Até a polícia civil entendeu que não haviam indícios e ninguém fez uma nota se desculpando. Teve uma treta dele com o Pirula também, ele levou o carinha lá que não acredita no aquecimento global, e o Pirula gravou um vídeo refutando. Hoje mais maduro vejo que o Pirula é um cara da paz e só desmentiu o que estava ali e foi um verdadeiro apito de cachorro para atacar o cara. Era o que ele fazia e a militância dele era bem forte na época até mais que MBL que estava começando e o Bolsonarismo que nem existia. Só quem viu na época vai saber quem é esse aí. E é perigoso querer processar quem está comentando ainda...",
+        "likes": 1,
+        "timestamp": 1790650800,
+        "parent_id": "UgywCANwmGjoLVuYYlh4AaABAg.AbJre4EUyHBAbJvK0bxWOZ",
+        "is_reply": true
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@PAUNOMOLUSCO",
+        "likes": 1,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "😁"
+      },
+      {
+        "autor": "@nadominhoca",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 8,
+        "emoji_puro": false,
+        "texto": "kkkkkkkk"
+      },
+      {
+        "autor": "@rafaelkosmonauta",
+        "likes": 2,
+        "h_char": 1.5,
+        "chars": 5,
+        "emoji_puro": false,
+        "texto": "Up up"
+      },
+      {
+        "autor": "@Aurelius-d1l6r",
+        "likes": 0,
+        "h_char": 1.91,
+        "chars": 56,
+        "emoji_puro": false,
+        "texto": "​ @o_mateuscampos kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@Mat127-n3l",
+        "likes": 0,
+        "h_char": 2.52,
+        "chars": 9,
+        "emoji_puro": false,
+        "texto": "Pq ele é?"
+      },
+      {
+        "autor": "@Mad_Moses",
+        "likes": 0,
+        "h_char": 2.58,
+        "chars": 7,
+        "emoji_puro": false,
+        "texto": "És gay?"
+      },
+      {
+        "autor": "@ltalezz",
+        "likes": 3,
+        "h_char": 2.65,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "aí é foda..."
+      },
+      {
+        "autor": "@eugeniosimoes7078",
+        "likes": 0,
+        "h_char": 2.81,
+        "chars": 8,
+        "emoji_puro": false,
+        "texto": "O melhor"
+      },
+      {
+        "autor": "@luizfelipedebp",
+        "likes": 1,
+        "h_char": 2.91,
+        "chars": 19,
+        "emoji_puro": false,
+        "texto": "o famoso pica sonsa"
+      },
+      {
+        "autor": "@pablocarneiro7234",
+        "likes": 0,
+        "h_char": 2.99,
+        "chars": 17,
+        "emoji_puro": false,
+        "texto": "Ahhh vai se lasca"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@jubasss",
+        "likes": 12,
+        "h_char": 4.73,
+        "chars": 2000,
+        "emoji_puro": false,
+        "texto": "Caralho, esse Nando Moura é o maior mentiroso que existe nesse país, PUTA QUE O PARIU.\n\nEu assistia o canal dele até 2024 e sei muito bem que a história não foi essa que ele contou.\n\nEU LEMBRO QUANDO ELE COMEÇOU A ATACAR O DANILO GENTILI E NAO TEM PORRA NENHUMA A VER COM ESSA MENTIRA DESLAVADA AÍ.\n\nTudo começou quando ele passou a atacar o MBL em 2024 do mais absoluto NADA.\n\nO motivo: o Arthur do Val (mamaefalei) em algum podcast ao ser perguntado sobre como é a relação dele com o Nando Moura ele disse que era bom, mas que eles não eram necessariamente amigos.\n\nDesde então NM começou a farpar o Arthur nos vídeos em seu canal. \nNão eram ataques de forma direta, mas insinuações e provocações.\nAté o Arthur responder e começar a treta, primeiro com Arthur. \n\nNo meio da treta o Renato Batistta entrou pra defender o Arthur e mostrar as hipocrisias do Nando. \n\nAí o Nando passou a criticar o MBL de forma geral e com veemência. A respeito de qualquer coisinha, literalmente. Até a porra do novo logo recém criado pelo movimento era alvo de crítica. Depois veio a \"polêmica\" caixa d'água pintada de preto, que foi alvo de críticas do NM durante meses.\n\nVários especialistas disseram que ele tava errado pois a caixa d'agua pintada de preto era pra nao criar algas, e na ansia de provar que sempre esteve certo ele continua os ataques pois jamais daria o braço a torcer. \n\nVisto que ficou feio, arrumou outra desculpa pra criticar o MBL: disse que não prestaram contas dos gastos. \nRenato Batistta mostrou todas as prestações e foi deixando o Nando ainda mais puto por ser refutado.\n\nA briga escalona mês a mês. Nando se vê sozinho na briga com o MBL e começa a questionar onde estão os \"amigos\" dele pra se posicionarem contra o MBL. Os amigos são: André Guedes, Marcelo Brigadeiro e Danilo Gentili. \n\nMas tem um porém: ele tbm são amigos do MBL.\nOs 3 foram enfáticos: não temos nada a ver com essa treta, se resolvam sozinhos.\n\n\nO MBL aceitou a decisão dos 3 de não se envolverem na treta. Já o "
+      },
+      {
+        "autor": "@canalparlamento1993",
+        "likes": 0,
+        "h_char": 4.73,
+        "chars": 120,
+        "emoji_puro": false,
+        "texto": "\"Não sei quem é [o nazista] Phallic Man.\" - Renan Santos \n\n\"[O nazista] Phallic Man faz parte do MBL.\" - Advogado do MBL"
+      },
+      {
+        "autor": "@o_mateuscampos",
+        "likes": 12,
+        "h_char": 4.68,
+        "chars": 1526,
+        "emoji_puro": false,
+        "texto": "Para as felinas e para os indecisos que por ventura vejam esse comentário, recomendações de vídeos para vocês; todos do canal Filipe Boni (foi a melhor pessoa que eu consegui encontrar explicando a atual situação do MBL e do partido MISSÃO): \n\n1. \"Documentário: Curtis Yarvin, a Biografia de um M*rda\" sobre Curtis Yarvin, o \"intelectual\" defensor das maiores atrocidades que você possa imaginar. Vale lembrar que esse mesmo Curtis Yarvin foi aplaudido por Renan Santos (líder tanto do MBL quanto do partido MISSÃO) e levado aos congressos do MBL;\n2. \"Renan Santos Quer Legalizar o Vale-Tudo na Favela\", sobre a defesa do partido MISSÃO ao Direito Penal do Inimigo, uma tese que basicamente dá poderes ao governo de apontar o dedo para qualquer pessoa, acusá-la de qualquer crime, e prender sem qualquer julgamento;\n3. \"Nando Moura ERROU Sobre o MBL e a Doideira é Mais Absurda\", sobre algumas das acusações feitas pelo Nando Moura.\n\nOs dois primeiros vídeos eu julgo serem os mais importantes, mas fica aí o terceiro de recomendação também. Se depois disso você ainda apoiar o MBL/MISSÃO ou ainda estiver na dúvida se deve ou não apoiar esse partido político, você passa a ser cúmplice de tudo o que vierem a fazer.\n\n—\n\nÓtima entrevista, Petry. Foi, no mínimo, interessante ver o Nando mais \"calmo\" — por \"calmo\", entenda \"sem aquelas palhaçadas que ele normalmente faz\" XDD (entendo o motivo das brincadeiras, que é pra tentar chamar atenção pro problema mesmo mas, de qualquer forma, interessante ver o Nando mais \"sério\")."
+      },
+      {
+        "autor": "@VictorAraújo-t2i",
+        "likes": 3,
+        "h_char": 4.67,
+        "chars": 65,
+        "emoji_puro": false,
+        "texto": "\"mAs vOcÊ eStÁ cOnFunDinDO liBeRDadE dE eXpResSão cOm aTaQuEs\" 😂😂"
+      },
+      {
+        "autor": "@davidjonesvba",
+        "likes": 0,
+        "h_char": 4.66,
+        "chars": 213,
+        "emoji_puro": false,
+        "texto": "​ @nadominhoca rapaz... O missão precisa se posicionar de verdade a respeito do assunto. Tem MUITAS SITUAÇÕES MESMO associando o MBL com violência política. Mais do que a campanha Do Flávio e Do Lula neste momento"
+      },
+      {
+        "autor": "@W.M.B.",
+        "likes": 0,
+        "h_char": 4.62,
+        "chars": 71,
+        "emoji_puro": false,
+        "texto": "Sera que o Nando conhece o JOKER, O PAIAÇO? PRINCIPE DO CRIME DE GOTHAM"
+      },
+      {
+        "autor": "@opalmeirense7465",
+        "likes": 14,
+        "h_char": 4.59,
+        "chars": 202,
+        "emoji_puro": false,
+        "texto": "O Nando falando isso do Danilo é muito engraçado KKKKKKKKKKKKKK.\n\nParece que o Nando está falando do próprio Nando Moura KKKKKKKKKKK.\n\n\"ELE NÃO ACEITA SER CONTRARIADO\" KKKKKKKK O NANDO FALAR ISSO É FODA"
+      },
+      {
+        "autor": "@MarrionMunhoz",
+        "likes": 1,
+        "h_char": 4.59,
+        "chars": 613,
+        "emoji_puro": false,
+        "texto": "Engraçado que o Nando Moura vivia lambendo o saco do Gentili. Fez um xadrez 4D pra defender o Danilo por divulgar casa de aposta, inclusive falou no podcast do Vilela que ele era a pessoa mais incrível que já conheceu. Ele também fez o mesmo love bombing com o André Guedes, no mesmo podcast, dizendo que o André era a pessoa mais inteligente que você poderia conhecer e blá blá blá. Hoje, o Nando difama os dois por simplesmente não comprarem a briga pessoal dele com o MBL. Como a própria amiguinha do Nando, a Espectro Cinza Glenda Varotto), disse nos áudios vazados: \"o Nando briga com o MBL por birra mesmo\"."
+      },
+      {
+        "autor": "@MarrionMunhoz",
+        "likes": 1,
+        "h_char": 4.59,
+        "chars": 521,
+        "emoji_puro": false,
+        "texto": "Sobre a história de que chamaram o Nando de canibal: O Nando publicou um vídeo com a foto da Amanda Vettorazzo na thumbnail com o título \"TRÁFICO, ASSASSINATO e PROSTITUIÇÃO\", claramente dando a entender que a Amanda era puta e estava envolvida com assassinato e tráfico. O Junito começou a fazer a mesma coisa com o Nando. Colocava a foto do Nando na capa da live e colocava títulos bizarros, num desses títulos ele colocou \"canibal\". Ou seja, usaram a tática do Nando contra o Nando e ele se faz de vítima, como sempre."
+      },
+      {
+        "autor": "@MarrionMunhoz",
+        "likes": 0,
+        "h_char": 4.57,
+        "chars": 469,
+        "emoji_puro": false,
+        "texto": "O Nando publicou um vídeo com a foto da Amanda Vettorazzo na thumbnail com o título \"TRÁFICO, ASSASSINATO e PROSTITUIÇÃO\", claramente dando a entender que a Amanda era puta e estava envolvida com assassinato e tráfico. O Junito começou a fazer a mesma coisa com o Nando, colocava a foto do Nando na capa da live e colocava títulos bizarros, um desses títulos ele colocou \"canibal\". Ou seja, usaram a tática do Nando contra o Nando, aí ele se faz de vítima, como sempre."
+      }
+    ]
+  }
+}

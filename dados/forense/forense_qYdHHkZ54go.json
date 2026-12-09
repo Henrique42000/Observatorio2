@@ -1,0 +1,290 @@
+{
+  "total_messages": 670,
+  "video_id": "qYdHHkZ54go",
+  "telemetria": {
+    "total_com_timestamp": 670,
+    "total_sem_timestamp": 0,
+    "picos_anomalos": [
+      {
+        "minuto": "21:00",
+        "mensagens": 334,
+        "zscore": 3.64
+      }
+    ],
+    "distribuicao_horaria": [],
+    "periodo": {
+      "inicio": "2026-08-30 21:00:00",
+      "fim": "2026-09-01 10:43:00",
+      "duracao_minutos": 2263
+    }
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.745,
+      "media_shannon_palavra": 3.347,
+      "media_herdans_c": 0.961,
+      "sinteticos_estimados": 30,
+      "organicos_estimados": 565
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 644,
+    "textos_unicos": 632,
+    "pares_jaccard_confirmados": 40,
+    "grupos_near_dup": 6,
+    "scripts_coordenados_multi_autor": [
+      {
+        "texto_amostra": "O futuro é Glorioso, 14!",
+        "ocorrencias": 2,
+        "autores_distintos": 1,
+        "razao_autores": 0.5,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Renan Santos 14 para presidente!",
+        "ocorrencias": 2,
+        "autores_distintos": 1,
+        "razao_autores": 0.5,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      }
+    ],
+    "scripts_suspeitos": [
+      {
+        "texto_amostra": "😂😂😂😂😂😂😂😂😂😂",
+        "ocorrencias": 8,
+        "autores_distintos": 2,
+        "razao_autores": 0.25,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 8
+      },
+      {
+        "texto_amostra": "Esse cara é uma piada",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 1
+      },
+      {
+        "texto_amostra": "Esse plano não faz o menor sentido. Pelo que ele disse eles ficariam na delegacia, a mulher clicaria",
+        "ocorrencias": 7,
+        "autores_distintos": 1,
+        "razao_autores": 0.143,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "Parabéns, Augusto Cury! Você é o nosso Presidente Atrapalhado!\n\n​Cara, parabéns pelo \"sucesso\" da ca",
+        "ocorrencias": 3,
+        "autores_distintos": 1,
+        "razao_autores": 0.333,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      }
+    ],
+    "ruido_filtrado": [
+      {
+        "texto_amostra": "kkkkkkkkkkkkkkkkkkk",
+        "ocorrencias": 5,
+        "autores_distintos": 5,
+        "razao_autores": 1.0,
+        "categoria": "RUIDO_RISADA",
+        "variacoes_distintas": 4
+      }
+    ],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 494,
+    "autores_msg_unica": 396,
+    "top_spammers": [
+      {
+        "autor": "@ThalesCastro-q2n",
+        "total_msgs": 15,
+        "entropia_char_media": 3.917,
+        "entropia_palavra_media": 2.614,
+        "ttr_global": 0.652,
+        "single_topic_ratio": 0.2,
+        "suspeito": false
+      },
+      {
+        "autor": "@ricardovieira5550",
+        "total_msgs": 11,
+        "entropia_char_media": 3.445,
+        "entropia_palavra_media": 3.344,
+        "ttr_global": 0.504,
+        "single_topic_ratio": 0.273,
+        "suspeito": false
+      },
+      {
+        "autor": "@CaioEvangelista-n3m",
+        "total_msgs": 10,
+        "entropia_char_media": 0.642,
+        "entropia_palavra_media": 0.575,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 0.9,
+        "suspeito": true
+      },
+      {
+        "autor": "@TatuRaivoso",
+        "total_msgs": 7,
+        "entropia_char_media": 4.399,
+        "entropia_palavra_media": 6.438,
+        "ttr_global": 0.103,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@GabrielGNz11",
+        "total_msgs": 7,
+        "entropia_char_media": 4.194,
+        "entropia_palavra_media": 5.492,
+        "ttr_global": 0.443,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@italoaguiar8309",
+        "total_msgs": 7,
+        "entropia_char_media": 3.955,
+        "entropia_palavra_media": 2.986,
+        "ttr_global": 0.672,
+        "single_topic_ratio": 0.286,
+        "suspeito": false
+      },
+      {
+        "autor": "@josuehsilva7295",
+        "total_msgs": 6,
+        "entropia_char_media": 4.553,
+        "entropia_palavra_media": 5.714,
+        "ttr_global": 0.308,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@marcospinheiro1575",
+        "total_msgs": 6,
+        "entropia_char_media": 4.344,
+        "entropia_palavra_media": 5.08,
+        "ttr_global": 0.593,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      }
+    ],
+    "perfis_suspeitos": [
+      {
+        "autor": "@CaioEvangelista-n3m",
+        "total_msgs": 10,
+        "entropia_char_media": 0.642,
+        "entropia_palavra_media": 0.575,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 0.9,
+        "suspeito": true
+      },
+      {
+        "autor": "@Sandra-qf5zj",
+        "total_msgs": 3,
+        "entropia_char_media": 1.184,
+        "entropia_palavra_media": 0.751,
+        "ttr_global": 0.833,
+        "single_topic_ratio": 0.667,
+        "suspeito": true
+      },
+      {
+        "autor": "@KelitaMoreira-rl9ci",
+        "total_msgs": 2,
+        "entropia_char_media": 1.433,
+        "entropia_palavra_media": 1.0,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 1.0,
+        "suspeito": true
+      },
+      {
+        "autor": "@c_cast_vibe",
+        "total_msgs": 2,
+        "entropia_char_media": 1.981,
+        "entropia_palavra_media": 1.773,
+        "ttr_global": 0.923,
+        "single_topic_ratio": 0.5,
+        "suspeito": true
+      }
+    ]
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 3.745,
+      "media_shannon_palavra": 3.347,
+      "media_herdans_c": 0.961,
+      "sinteticos_estimados": 30,
+      "organicos_estimados": 565
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [
+      {
+        "ttp_id": "T0019",
+        "nome": "Influence Bots / Controlled Accounts",
+        "evidencia": "4 perfis com alto volume + baixa diversidade léxica (single-topic ratio > 70%) — padrão consistente com bots ou conta controlada",
+        "grau_certeza": "81%",
+        "classificacao": "ALTO"
+      }
+    ],
+    "total_ttps_detectados": 1
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [
+      {
+        "id": "E1",
+        "descricao": "2 frases quase-idênticas (J≥0.75) compartilhadas por até 1 autores distintos",
+        "H1": "I",
+        "H2": "I",
+        "H3": "C"
+      },
+      {
+        "id": "E3",
+        "descricao": "4 perfis com comportamento suspeito (volume alto + single-topic > 70%)",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      },
+      {
+        "id": "E4",
+        "descricao": "1 picos anômalos (Z-score máx = 3.6) em janelas de 1 minuto",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      },
+      {
+        "id": "E5",
+        "descricao": "30 mensagens com entropia char < 2.2 bits (4.7% do corpus)",
+        "H1": "I",
+        "H2": "I",
+        "H3": "C"
+      }
+    ],
+    "inconsistencias": {
+      "H1": 4,
+      "H2": 2,
+      "H3": 0
+    },
+    "hipotese_vencedora": "H3: Operação de Influência Coordenada (CIB / Astroturfing)",
+    "confianca_pct": 99
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "video_id": "EYgivaCOA3U",
+  "gerado_em": "2026-11-09 03:34:05 BRT",
+  "total_comentarios": 2,
+  "autores_unicos": 2,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 2,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@donesferreira8196",
+        "comentarios": 1
+      },
+      {
+        "autor": "@lunar549",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "escarnio": 1,
+      "neutro": 1
+    },
+    "percentual": {
+      "escarnio": 50.0,
+      "neutro": 50.0
+    }
+  },
+  "atores_citados": [],
+  "timestamps": {
+    "total_citacoes": 0,
+    "comentarios_distintos": 0,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": []
+  },
+  "entropia": {
+    "h_char_media": 2.93,
+    "h_char_mediana": 2.93,
+    "abaixo_limiar_sintetico": 0,
+    "reacao_afetiva_sem_conteudo": 0
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "Ugy9CEq5_sNfEiyAtU14AaABAg",
+        "parent": "root",
+        "text": "Acabou",
+        "like_count": 0,
+        "author_id": "UCBJRDTbRf_lR83BprsbB2Ug",
+        "author": "@donesferreira8196",
+        "author_thumbnail": "https://yt3.ggpht.com/P1s-lEA4kWXMo_o7Qh9gF9B-RVLKcAfROjW6FJlwVY2VKLZlkUTxN3ZInDv-r53K8FENSoSf=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@donesferreira8196",
+        "is_favorited": false,
+        "_time_text": "1 hour ago",
+        "timestamp": 1789786800,
+        "is_pinned": false
+      },
+      {
+        "id": "UgySgMesjmo5EO4ZEBJ4AaABAg",
+        "parent": "root",
+        "text": "live goyslop total",
+        "like_count": 0,
+        "author_id": "UCP5HQwJNgh6OaJ4nFXEFlzw",
+        "author": "@lunar549",
+        "author_thumbnail": "https://yt3.ggpht.com/G-p4D2l_ZtCdMfzoEsAnY_oitcl-LXnvsWxPKzY8ByYPIfAI4e0tnlXThgLcJDfqKmY9LZyS6RM=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@lunar549",
+        "is_favorited": false,
+        "_time_text": "1 hour ago",
+        "timestamp": 1789786800,
+        "is_pinned": false
+      }
+    ],
+    "com_timestamp": [],
+    "sem_likes": [
+      {
+        "id": "Ugy9CEq5_sNfEiyAtU14AaABAg",
+        "parent": "root",
+        "text": "Acabou",
+        "like_count": 0,
+        "author_id": "UCBJRDTbRf_lR83BprsbB2Ug",
+        "author": "@donesferreira8196",
+        "author_thumbnail": "https://yt3.ggpht.com/P1s-lEA4kWXMo_o7Qh9gF9B-RVLKcAfROjW6FJlwVY2VKLZlkUTxN3ZInDv-r53K8FENSoSf=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@donesferreira8196",
+        "is_favorited": false,
+        "_time_text": "1 hour ago",
+        "timestamp": 1789786800,
+        "is_pinned": false
+      },
+      {
+        "id": "UgySgMesjmo5EO4ZEBJ4AaABAg",
+        "parent": "root",
+        "text": "live goyslop total",
+        "like_count": 0,
+        "author_id": "UCP5HQwJNgh6OaJ4nFXEFlzw",
+        "author": "@lunar549",
+        "author_thumbnail": "https://yt3.ggpht.com/G-p4D2l_ZtCdMfzoEsAnY_oitcl-LXnvsWxPKzY8ByYPIfAI4e0tnlXThgLcJDfqKmY9LZyS6RM=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@lunar549",
+        "is_favorited": false,
+        "_time_text": "1 hour ago",
+        "timestamp": 1789786800,
+        "is_pinned": false
+      }
+    ],
+    "faixa_media": [],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@donesferreira8196",
+        "likes": 0,
+        "h_char": 2.58,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "Acabou"
+      },
+      {
+        "autor": "@lunar549",
+        "likes": 0,
+        "h_char": 3.28,
+        "chars": 18,
+        "emoji_puro": false,
+        "texto": "live goyslop total"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@lunar549",
+        "likes": 0,
+        "h_char": 3.28,
+        "chars": 18,
+        "emoji_puro": false,
+        "texto": "live goyslop total"
+      },
+      {
+        "autor": "@donesferreira8196",
+        "likes": 0,
+        "h_char": 2.58,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "Acabou"
+      }
+    ]
+  }
+}

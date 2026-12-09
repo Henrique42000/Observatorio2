@@ -1,0 +1,1420 @@
+{
+  "video_id": "EPMZfAfcQQI",
+  "gerado_em": "2026-11-09 03:34:05 BRT",
+  "total_comentarios": 285,
+  "autores_unicos": 229,
+  "duracao_video_seg": 4819,
+  "curtidas": {
+    "total_likes": 1601,
+    "media": 5.62,
+    "mediana": 0,
+    "maximo": 248,
+    "gini": 0.8899,
+    "pct_zero_likes": 53.3,
+    "concentracao_top5_pct": 42.6,
+    "concentracao_top10_pct": 59.3,
+    "concentracao_top10pct_pct": 84.3
+  },
+  "threads": {
+    "comentarios_raiz": 194,
+    "respostas": 91,
+    "taxa_resposta_pct": 31.9,
+    "raizes_com_resposta": 47,
+    "max_respostas_em_uma_raiz": 22,
+    "top_raizes": [
+      {
+        "raiz_id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg",
+        "autor_raiz": "@ligiaferr",
+        "respostas": 22,
+        "texto_raiz": "Finalmente o Matheus e Guigo do mundo invertido lançaram um vídeo pra almoçar 🙏"
+      },
+      {
+        "raiz_id": "UgwioWTKp_VZQT6kYip4AaABAg",
+        "autor_raiz": "@AndreMSerra",
+        "respostas": 4,
+        "texto_raiz": "58:35 Miguel entregou demais aí"
+      },
+      {
+        "raiz_id": "Ugx54YFD_VED6N-_vlp4AaABAg",
+        "autor_raiz": "@dav_msln",
+        "respostas": 4,
+        "texto_raiz": "Miguel disse que vai terminar o relacionamento pra ficar sozinho, vou mudar pra nova Petrópolis pra casar com a muie dele, levei vantagi"
+      },
+      {
+        "raiz_id": "Ugx54YFD_VED6N-_vlp4AaABAg.Ab69CdTMuYZAb6Aj3DyxD2",
+        "autor_raiz": "@deboxy7760",
+        "respostas": 4,
+        "texto_raiz": "Sai do fake lucas maia"
+      },
+      {
+        "raiz_id": "UgwWtocG2ic0WXN0M7V4AaABAg",
+        "autor_raiz": "@gustavomacedo592",
+        "respostas": 3,
+        "texto_raiz": "Eu não consigo acreditar na inocência da Converse, no minimo fizeram para causar essa mídia."
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@leonardorodrigues5833",
+        "respostas": 5
+      },
+      {
+        "autor": "@VinnyTheIgni",
+        "respostas": 4
+      },
+      {
+        "autor": "@rafaelbrancalion86",
+        "respostas": 3
+      },
+      {
+        "autor": "@victorerick9645",
+        "respostas": 2
+      },
+      {
+        "autor": "@Joaquimbruh",
+        "respostas": 2
+      },
+      {
+        "autor": "@caio8364",
+        "respostas": 2
+      },
+      {
+        "autor": "@halflingdesaovicente",
+        "respostas": 2
+      },
+      {
+        "autor": "@gabreuchaves",
+        "respostas": 2
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@davidjunior4155",
+        "comentarios": 3
+      },
+      {
+        "autor": "@ZoroBr7684",
+        "comentarios": 3
+      },
+      {
+        "autor": "@lau_oli",
+        "comentarios": 3
+      },
+      {
+        "autor": "@Laiss03",
+        "comentarios": 2
+      },
+      {
+        "autor": "@kevin_natta",
+        "comentarios": 2
+      },
+      {
+        "autor": "@celsyanesilva8084",
+        "comentarios": 2
+      },
+      {
+        "autor": "@ablublusim",
+        "comentarios": 2
+      },
+      {
+        "autor": "@Isaiasaugustoc",
+        "comentarios": 2
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 190,
+      "escarnio": 71,
+      "elogio": 14,
+      "tecnico": 7,
+      "indignacao": 3
+    },
+    "percentual": {
+      "neutro": 66.7,
+      "escarnio": 24.9,
+      "elogio": 4.9,
+      "tecnico": 2.5,
+      "indignacao": 1.1
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Lula",
+      "mencoes": 14,
+      "likes_acumulados": 5
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 9,
+      "likes_acumulados": 3
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 3,
+      "likes_acumulados": 4
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 3,
+      "likes_acumulados": 9
+    },
+    {
+      "ator": "Carlos Bolsonaro",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 43,
+    "comentarios_distintos": 40,
+    "faixas_decimais": [
+      8,
+      4,
+      10,
+      9,
+      5,
+      3,
+      2,
+      2,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "00:45",
+        "segundos": 45,
+        "autor": "@gui_jo4o",
+        "likes": 1,
+        "texto": "0:45 a falta de compromisso é grande, nem uma chuva deveria separar o amor de um casal"
+      },
+      {
+        "minuto": "01:11",
+        "segundos": 71,
+        "autor": "@celsyanesilva8084",
+        "likes": 0,
+        "texto": "1:11 nao queria dizer nada. Mas acho q o cescon fica mais a vontade no ead do que na casa do Miguel 😊😂"
+      },
+      {
+        "minuto": "01:42",
+        "segundos": 102,
+        "autor": "@marcelo3399",
+        "likes": 2,
+        "texto": "1:42 podcast só assisto vocês e o \"me conte uma fofoca\""
+      },
+      {
+        "minuto": "02:11",
+        "segundos": 131,
+        "autor": "@davidjunior4155",
+        "likes": 1,
+        "texto": "2:11 hype da política por causa das eleições"
+      },
+      {
+        "minuto": "02:36",
+        "segundos": 156,
+        "autor": "@samuelnsct",
+        "likes": 0,
+        "texto": "2:36 desculpe qualquer coisa, mas vou ter que discordar do meu mano Cescon. As pessoas acompanham qualquer bosta das figuras que gostam, eu me incluo nisso"
+      },
+      {
+        "minuto": "03:02",
+        "segundos": 182,
+        "autor": "@0pensador0riginal",
+        "likes": 2,
+        "texto": "3:02 Mas se usar essa logica pra tudo NÃO IA MAS EXISTIR PODCAST ou colab com alguem né?🤔 EXEMPLO PORQUE O EDSON CASTRO VAI PARTICIPAR DO PEWECAST SE ELE PODE FAZER O DELE ?"
+      },
+      {
+        "minuto": "05:24",
+        "segundos": 324,
+        "autor": "@Jairoszz",
+        "likes": 5,
+        "texto": "Vilela parecendo uma fusão do Richard Rasmussen com o Robert Downey Jr 😂😂 5:24"
+      },
+      {
+        "minuto": "06:20",
+        "segundos": 380,
+        "autor": "@rafaelbrancalion86",
+        "likes": 1,
+        "texto": "6:20, mas deixando o Vilela de lado, realmente devia existir essa lei, Lula e Flavio Bolsonaro sabem q vao perder voto se forem nos debates pq sao dois jumentos! Deviam obrigar ir em pelo menos uns 2, seja em TV ou podca"
+      },
+      {
+        "minuto": "08:50",
+        "segundos": 530,
+        "autor": "@Marceelo_icaro",
+        "likes": 0,
+        "texto": "8:50 o Sestaro ficou puto pq recebeu um monte de ameaça e tentativa de cancelamento por bolsonaristas birutas quando o Chiquini chamou ele de petista, só por não concordar com o que o Chiquini dizia. \nAchei bem justificá"
+      },
+      {
+        "minuto": "12:13",
+        "segundos": 733,
+        "autor": "@Laiss03",
+        "likes": 0,
+        "texto": "12:13 hellou? Forçou né Miguel tatuagem é literalmente uma arte corporal que você literalmente MORRE com ela (e os bichinhos vão comer tbm)"
+      },
+      {
+        "minuto": "13:00",
+        "segundos": 780,
+        "autor": "@dhylansoares6282",
+        "likes": 0,
+        "texto": "13:00 eu tenho uma india, 1 lobo e 2 leões tatuado"
+      },
+      {
+        "minuto": "14:40",
+        "segundos": 880,
+        "autor": "@davidjunior4155",
+        "likes": 1,
+        "texto": "14:40 a questão é que cara que fez isso com o sestaro, foi lá só pra fazer isso, tanto que quando ele vai chamar o sestaro de petista e blá blá blá, ele mandou o assessor começar a gravar por fora, e esse chiquini estava"
+      },
+      {
+        "minuto": "17:00",
+        "segundos": 1020,
+        "autor": "@JordanJSTS",
+        "likes": 0,
+        "texto": "17:00 nossa meu irmão fiz piada de gay quase me quebrou na porrada"
+      },
+      {
+        "minuto": "19:37",
+        "segundos": 1177,
+        "autor": "@luisshenrique-007",
+        "likes": 2,
+        "texto": "19:37 o Miguel claramente desconfortável com isso e tentando esconder o ciúme"
+      },
+      {
+        "minuto": "19:37",
+        "segundos": 1177,
+        "autor": "@FelipeSena-lt5yv",
+        "likes": 3,
+        "texto": "19:37 Miguel mostrando o que é ciumento kkk"
+      },
+      {
+        "minuto": "20:10",
+        "segundos": 1210,
+        "autor": "@contaprogusta",
+        "likes": 0,
+        "texto": "20:10 O Miguel ficou com ciúmes, que fofinho"
+      },
+      {
+        "minuto": "20:18",
+        "segundos": 1218,
+        "autor": "@Lucas-Dedonatti",
+        "likes": 1,
+        "texto": "20:18 minha irmã tem 4 anos e se chama Theresa kkk"
+      },
+      {
+        "minuto": "21:00",
+        "segundos": 1260,
+        "autor": "@HBMars",
+        "likes": 0,
+        "texto": "21:00 cadeirante de NASCENÇA Miguel kkkk."
+      },
+      {
+        "minuto": "22:32",
+        "segundos": 1352,
+        "autor": "@celsyanesilva8084",
+        "likes": 0,
+        "texto": "22:32 kkakakakakaka taqpariu"
+      },
+      {
+        "minuto": "22:59",
+        "segundos": 1379,
+        "autor": "@vitorlopes4975",
+        "likes": 0,
+        "texto": "22:59 GALO"
+      },
+      {
+        "minuto": "24:00",
+        "segundos": 1440,
+        "autor": "@Ivan_lucasP",
+        "likes": 0,
+        "texto": "24:00 ele deve morrer por não saber que não tem seu respeito, nem de futebol tu deveria opinar miguel, entende absolutamente nada e muito menos do folclore"
+      },
+      {
+        "minuto": "24:04",
+        "segundos": 1444,
+        "autor": "@stif_117",
+        "likes": 0,
+        "texto": "24:04 eu te entendo Miguels, também odeio bolsonarista kkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "24:07",
+        "segundos": 1447,
+        "autor": "@lucasdasilvajm",
+        "likes": 0,
+        "texto": "24:07 KKKKKKKKKKKKK EU TE AMO ZÉ MIGUÉ"
+      },
+      {
+        "minuto": "24:45",
+        "segundos": 1485,
+        "autor": "@bobbrunocarva",
+        "likes": 2,
+        "texto": "24:45 Cristiano Ronaldo uma pessoa de merda? Kkk ta de sacanagem né, um dos caras que mais faz bem e inspira as pessoas. Miguel se passou"
+      },
+      {
+        "minuto": "25:48",
+        "segundos": 1548,
+        "autor": "@Stewan9",
+        "likes": 0,
+        "texto": "25:48 Suarez sem joelho deitou aqui no Brasil, o mesmo time sem ele no ano seguinte lutou pra não cair"
+      },
+      {
+        "minuto": "27:48",
+        "segundos": 1668,
+        "autor": "@diegoalbertodelacerda4776",
+        "likes": 0,
+        "texto": "27:48 caralho eu tava ouvindo e a voz desse maluco é igual a do marcelo Bechler KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "31:10",
+        "segundos": 1870,
+        "autor": "@R.N.S125",
+        "likes": 2,
+        "texto": "31:10  Acho que essa foi a mais desnecessária desde o início do programa. Por favor Miguel e Cescon, Melhorem."
+      },
+      {
+        "minuto": "31:12",
+        "segundos": 1872,
+        "autor": "@pedroribeiro5541",
+        "likes": 1,
+        "texto": "31:12 mano eu ri igual um jumento aqui na firma KKKKKKKKKKK"
+      },
+      {
+        "minuto": "31:13",
+        "segundos": 1873,
+        "autor": "@Matiasramos94",
+        "likes": 1,
+        "texto": "31:13 O branding do CESCON é ser SAFADO kkkkk"
+      },
+      {
+        "minuto": "31:13",
+        "segundos": 1873,
+        "autor": "@Junio-x5o",
+        "likes": 23,
+        "texto": "31:13 KKKKKK CESCON É BOM DMS"
+      },
+      {
+        "minuto": "31:14",
+        "segundos": 1874,
+        "autor": "@Ygoharuno",
+        "likes": 2,
+        "texto": "31:14 meudeus cescon"
+      },
+      {
+        "minuto": "34:00",
+        "segundos": 2040,
+        "autor": "@Treehomee",
+        "likes": 0,
+        "texto": "34:00 QUE NOJO DE GENTE QUE APOSTA. A unica coisa que isso me afeta é esses anuncios insuportaveis. Mas por mim essa gente toda é só retardada e isso é seleção natural moderna. QUE SE FODA SE GENTE ASSIM PERDER TUDO."
+      },
+      {
+        "minuto": "34:03",
+        "segundos": 2043,
+        "autor": "@douglaspinheirodasilva01",
+        "likes": 0,
+        "texto": "34:03 tá bom cara, tô indo"
+      },
+      {
+        "minuto": "36:30",
+        "segundos": 2190,
+        "autor": "@cezarfilho14",
+        "likes": 0,
+        "texto": "36:30  esse amigo do Miguel se enfia em cada uma também, te contar hein...."
+      },
+      {
+        "minuto": "38:01",
+        "segundos": 2281,
+        "autor": "@gui_jo4o",
+        "likes": 1,
+        "texto": "38:01 tiktok é totalmente sorte, msm q tu siga a pessoa, ele n entrega os vídeos pra qm te segue direito"
+      },
+      {
+        "minuto": "39:02",
+        "segundos": 2342,
+        "autor": "@luiznegreiros2317",
+        "likes": 0,
+        "texto": "39:02 nunca vou entender a pira dessa galera de se agarrar com gente suada nesse jiu jitsu mano"
+      },
+      {
+        "minuto": "40:51",
+        "segundos": 2451,
+        "autor": "@UriasArtes",
+        "likes": 0,
+        "texto": "40:51 q conteúdo desgraçado!!!"
+      },
+      {
+        "minuto": "41:30",
+        "segundos": 2490,
+        "autor": "@gus_mota",
+        "likes": 0,
+        "texto": "41:30 agora entendi o nome do podcast. Desculpa qualquer coisa"
+      },
+      {
+        "minuto": "42:20",
+        "segundos": 2540,
+        "autor": "@osamuelbaum",
+        "likes": 0,
+        "texto": "42:20 KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK COMO ELES CONSEGUEM FICAR SÉRIOS KKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "51:00",
+        "segundos": 3060,
+        "autor": "@novaiiskun6915",
+        "likes": 1,
+        "texto": "51:00 Discordo veementemente desse discurso do Miguel.\nPorque o cargo que a pessoa ocupa deve determinar se alguém pode ou não pode ter interesse nos assuntos políticos ou discutir sobre.\nA partir de qual momento a polít"
+      },
+      {
+        "minuto": "53:29",
+        "segundos": 3209,
+        "autor": "@carolcorcini",
+        "likes": 0,
+        "texto": "53:29 com certeza eu vou mudar o meu voto pq meu amigo de Instagram postou em quem devemos votar kkkkkkkkkkk"
+      },
+      {
+        "minuto": "58:33",
+        "segundos": 3513,
+        "autor": "@Rhiannon_Arcaica",
+        "likes": 1,
+        "texto": "58:33 Só pq o Lucas quis ver a Elena pelada uma vez cara, cadê a amizade? 💔🥀"
+      },
+      {
+        "minuto": "58:35",
+        "segundos": 3515,
+        "autor": "@AndreMSerra",
+        "likes": 12,
+        "texto": "58:35 Miguel entregou demais aí"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.819,
+    "h_char_mediana": 4.01,
+    "abaixo_limiar_sintetico": 12,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg",
+        "author": "@ligiaferr",
+        "author_id": "UCW3njhZiZ4gHQ1eaP-0AqGw",
+        "text": "Finalmente o Matheus e Guigo do mundo invertido lançaram um vídeo pra almoçar 🙏",
+        "likes": 248,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxpvSV89R4iv4ZNK-p4AaABAg",
+        "author": "@igorreis451",
+        "author_id": "UCgA3ggf6jyrmOjlycsfiHuw",
+        "text": "Branding do Cescon é ser TIGRUDO.",
+        "likes": 156,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgycYtQjUd3EKIvD0cl4AaABAg",
+        "author": "@raphael1964",
+        "author_id": "UCN7RdkFilu5zPdiURKxYcCQ",
+        "text": "Krl câmera do Miguel ta com qualidade daquelas propaganda bonita de tv das casas bahia 👏👏👏",
+        "likes": 120,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx54YFD_VED6N-_vlp4AaABAg.Ab69CdTMuYZAb6Aj3DyxD2",
+        "author": "@deboxy7760",
+        "author_id": "UC_HK_CQZTBWvZbDQZUImyPQ",
+        "text": "Sai do fake lucas maia",
+        "likes": 81,
+        "timestamp": 1790294400,
+        "parent_id": "Ugx54YFD_VED6N-_vlp4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz2DFIcn4Uan4ivTAp4AaABAg",
+        "author": "@Arrozyzz",
+        "author_id": "UCTWGqyQCGEQPLt46vht_2Bw",
+        "text": "O pior do EAD é a falta das bolas marcando, as caçadas nos ovos, sem isso perde toda a essência",
+        "likes": 77,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz0CExjLB39U7U3XY54AaABAg",
+        "author": "@IvanRibeiroize",
+        "author_id": "UCfT48aRK1ABZSjWMXX3YH9g",
+        "text": "O brand do Cescon é deixar  a pacoteira abundante a mostra.",
+        "likes": 59,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx54YFD_VED6N-_vlp4AaABAg",
+        "author": "@dav_msln",
+        "author_id": "UCYdKQ_u0EKJMqzD4v3qFPSQ",
+        "text": "Miguel disse que vai terminar o relacionamento pra ficar sozinho, vou mudar pra nova Petrópolis pra casar com a muie dele, levei vantagi",
+        "likes": 57,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg.Ab65VDrAxg-Ab690ZwFqhh",
+        "author": "@VinnyTheIgni",
+        "author_id": "UCLyqtWR1OFiNHFbzuZ4-uIA",
+        "text": "Ressuscitando Miguel a Sussurro",
+        "likes": 55,
+        "timestamp": 1790294400,
+        "parent_id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxS5ix1CrXBxvXXDh54AaABAg",
+        "author": "@gabrielsanches9263",
+        "author_id": "UCcrQUvdA1Gm9TbXhGPP5YTQ",
+        "text": "Miguel:\n\n\"Tatuagem é coisa de imbecil\"\n\nE o cescon cheio de tatuagem akkakakakakakka",
+        "likes": 50,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxYPNZA7MKBZonoVx14AaABAg",
+        "author": "@devil333wave",
+        "author_id": "UCv5pkS7Rm8q-CbRE8gTtuMQ",
+        "text": "hoje pelo menos o cescon ta em 720p",
+        "likes": 47,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw90HybcRwjaLwx8_d4AaABAg",
+        "author": "@marc3lvitoxd17",
+        "author_id": "UCao5OAZnybD3YNzdcTLgfPg",
+        "text": "Acho uma presença de espirito muito foda do Miguel falar mal das pessoas q ele convive no dia a dia dele KKKKKKK",
+        "likes": 36,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg.Ab65VDrAxg-Ab6DlDxuUuk",
+        "author": "@emilinlais",
+        "author_id": "UCAsz7ygIX7ZfvgQq1Qy_f_w",
+        "text": "Eu dando play no video depois de ter terminado o dos Srs Matando",
+        "likes": 33,
+        "timestamp": 1790294400,
+        "parent_id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz_CBtS610h4c3mHpt4AaABAg",
+        "author": "@snopshhy",
+        "author_id": "UCPOGoYINzWBi51i6UAVFrZg",
+        "text": "Se tem Sydney Sweeney na thumb, tem assunto pra render, e tem o meu desculpa qualquer like",
+        "likes": 31,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg.Ab65VDrAxg-Ab6DkXpDnyh",
+        "author": "@thuany66",
+        "author_id": "UCl-I7tEch4qIw0bMBGxwmhg",
+        "text": "Matheus e Guido heteros sulistas",
+        "likes": 29,
+        "timestamp": 1790294400,
+        "parent_id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwWtocG2ic0WXN0M7V4AaABAg",
+        "author": "@gustavomacedo592",
+        "author_id": "UCZGrJd6fHYdPQ8g-FIjtaUA",
+        "text": "Eu não consigo acreditar na inocência da Converse, no minimo fizeram para causar essa mídia.",
+        "likes": 27,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwFXOKIWbKvwWAmjZd4AaABAg",
+        "author": "@Kauan00000",
+        "author_id": "UCxSu1UyPHBNNyTMQwlb_Jfg",
+        "text": "Sydney Sweeney é a maior amante do ragebait",
+        "likes": 27,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzqp6GnI9s6CiIBqSt4AaABAg",
+        "author": "@VinnyTheIgni",
+        "author_id": "UCLyqtWR1OFiNHFbzuZ4-uIA",
+        "text": "Os podcast ficaram anos levando todo tipo de doidinho de bairro pra ficar lá batendo palma pra eles dançarem. Hoje, não entendem porque será que gente disputando eleição não quer ir no programa.\n\nAí é fácil né.",
+        "likes": 26,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx1BaRL9bEni05Qtel4AaABAg",
+        "author": "@tiagofelipe324",
+        "author_id": "UC5uTQj7gLxbj_tMdc99V7zw",
+        "text": "branding do miguel é ser contra tudo e todos",
+        "likes": 25,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwGYunTFswPwl-pjnh4AaABAg",
+        "author": "@Junio-x5o",
+        "author_id": "UCn5xylibhh7aTWWuBy4BhaA",
+        "text": "31:13 KKKKKK CESCON É BOM DMS",
+        "likes": 23,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgztlMBW31wQyjfYe2J4AaABAg",
+        "author": "@DesculpaQualquerCoisa",
+        "author_id": "UCAuYTvtwPS1mO--mvKvh1ew",
+        "text": "@DesculpaQualquerCoisa\nhá 6 dias\nÚLTIMA CHANCE DE TER O CHINELO OFICIAL DO DESCULPA\n\nTUDO 14% OFF\n\n\nhttps://loja.hudlab.com.br/chinelo-slide/desculpa-qualquer-coisa/",
+        "likes": 20,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxH7KMgcR2Eyo1bpBF4AaABAg",
+        "author": "@Allanfontenele",
+        "author_id": "UCc2G5CMrEU3PUzHZyGdOdPA",
+        "text": "Acompanho o universo Peewee desde 2019 e é incrível a reincidência do assunto MERDA, KKKKKKKKKKKKKKKKKKKKKKKKKKKK",
+        "likes": 19,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxAKzeGyRYPWCCmEBV4AaABAg",
+        "author": "@bobbrunocarva",
+        "author_id": "UC9nRPScRai7-RMWOHNEYcfQ",
+        "text": "Os caras falando de tatuagem e eu logo tenho um lobo e um leão 😂😂😂😂😢😢",
+        "likes": 17,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg.Ab65VDrAxg-Ab6XlXfc2W5",
+        "author": "@Muitocarol",
+        "author_id": "UCCm69g2NyNyeVrpC-dHlrog",
+        "text": "Não só me surpreendi com essa comparação, como vi que muitos concordam e posso ver uma energia igualzinha mesmo",
+        "likes": 17,
+        "timestamp": 1790294400,
+        "parent_id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgycYtQjUd3EKIvD0cl4AaABAg.Ab66DJ1jS7bAb69A81_uY3",
+        "author": "@jbenpim",
+        "author_id": "UCFwNhwVF28akKkyC92UvIcg",
+        "text": "Inveja da mega câmera do Léo",
+        "likes": 16,
+        "timestamp": 1790294400,
+        "parent_id": "UgycYtQjUd3EKIvD0cl4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw4sceCpqlf-4h9iTp4AaABAg",
+        "author": "@Junio-x5o",
+        "author_id": "UCn5xylibhh7aTWWuBy4BhaA",
+        "text": "Desculpa home office, o fim está próximo.",
+        "likes": 14,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgwGYunTFswPwl-pjnh4AaABAg",
+        "author": "@Junio-x5o",
+        "author_id": "UCn5xylibhh7aTWWuBy4BhaA",
+        "text": "31:13 KKKKKK CESCON É BOM DMS",
+        "likes": 23,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwioWTKp_VZQT6kYip4AaABAg",
+        "author": "@AndreMSerra",
+        "author_id": "UC25HoxjCYrKZ_aaTcckpCIw",
+        "text": "58:35 Miguel entregou demais aí",
+        "likes": 12,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwqbDQBoarE-UO76op4AaABAg",
+        "author": "@Jairoszz",
+        "author_id": "UCUOZsmgnZKeWfAXiVPo9ttw",
+        "text": "Vilela parecendo uma fusão do Richard Rasmussen com o Robert Downey Jr 😂😂 5:24",
+        "likes": 5,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyeWLOEbC5XFgY87Dh4AaABAg",
+        "author": "@FelipeSena-lt5yv",
+        "author_id": "UCkEumymNfwEecx7mlafT_wQ",
+        "text": "19:37 Miguel mostrando o que é ciumento kkk",
+        "likes": 3,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzQaIm9hCz7lFJtnPt4AaABAg",
+        "author": "@luisshenrique-007",
+        "author_id": "UCmp9XWRLO46QlcWKcXtKf6w",
+        "text": "19:37 o Miguel claramente desconfortável com isso e tentando esconder o ciúme",
+        "likes": 2,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw3cNVfHopSogFY9AN4AaABAg",
+        "author": "@bobbrunocarva",
+        "author_id": "UC9nRPScRai7-RMWOHNEYcfQ",
+        "text": "24:45 Cristiano Ronaldo uma pessoa de merda? Kkk ta de sacanagem né, um dos caras que mais faz bem e inspira as pessoas. Miguel se passou",
+        "likes": 2,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw1VSpUgs8bjxwL19h4AaABAg",
+        "author": "@R.N.S125",
+        "author_id": "UCsxL1ixGAIeOO_WbhvRe62w",
+        "text": "31:10  Acho que essa foi a mais desnecessária desde o início do programa. Por favor Miguel e Cescon, Melhorem.",
+        "likes": 2,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxZucPDP8D8D4Uo5VN4AaABAg",
+        "author": "@0pensador0riginal",
+        "author_id": "UCexCeq0COZUSqcATdJ96z6Q",
+        "text": "3:02 Mas se usar essa logica pra tudo NÃO IA MAS EXISTIR PODCAST ou colab com alguem né?🤔 EXEMPLO PORQUE O EDSON CASTRO VAI PARTICIPAR DO PEWECAST SE ELE PODE FAZER O DELE ?",
+        "likes": 2,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxiihCjIEJN010d0wh4AaABAg",
+        "author": "@marcelo3399",
+        "author_id": "UC4_XnKHU9gc3KgimBSYxhtg",
+        "text": "1:42 podcast só assisto vocês e o \"me conte uma fofoca\"",
+        "likes": 2,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwZ7tCXLD0j3VvQVfd4AaABAg",
+        "author": "@Ygoharuno",
+        "author_id": "UCbJ5bICJFUBRwfBEP4734tA",
+        "text": "31:14 meudeus cescon",
+        "likes": 2,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxBTk4WonypKB7Lqbh4AaABAg",
+        "author": "@novaiiskun6915",
+        "author_id": "UCD7c0pwygR_rjxemqn-lQ9A",
+        "text": "51:00 Discordo veementemente desse discurso do Miguel.\nPorque o cargo que a pessoa ocupa deve determinar se alguém pode ou não pode ter interesse nos assuntos políticos ou discutir sobre.\nA partir de qual momento a política virou exclusividade de Médico ou Youtubers?\n\n\n* Podem me xingar 📩",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyZeYA4HghRuBj5A1d4AaABAg",
+        "author": "@Lucas-Dedonatti",
+        "author_id": "UCulGDZKO6jsqPKzgrCdz3NA",
+        "text": "20:18 minha irmã tem 4 anos e se chama Theresa kkk",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwsugKIuZQNXjRJpk54AaABAg",
+        "author": "@pedroribeiro5541",
+        "author_id": "UCMDlYRIw_gCKO2wIAfxLtLw",
+        "text": "31:12 mano eu ri igual um jumento aqui na firma KKKKKKKKKKK",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz7YeJsV4CSYu8f1m14AaABAg",
+        "author": "@davidjunior4155",
+        "author_id": "UCzK0-jRjHkim1fLq_KWfoaQ",
+        "text": "14:40 a questão é que cara que fez isso com o sestaro, foi lá só pra fazer isso, tanto que quando ele vai chamar o sestaro de petista e blá blá blá, ele mandou o assessor começar a gravar por fora, e esse chiquini estava de lapepa pra ficar bom pro corte que ele queria gerar encima do sestaro, e dps ele ficou fazendo \"campanha\"pra difamar a imagem do sestaro. Então esse comportamento do sestaro é totalmente justificável",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx4pasLYhnhomSs_G54AaABAg",
+        "author": "@Matiasramos94",
+        "author_id": "UCNfsv6gMEX6IZY-70oDZh0w",
+        "text": "31:13 O branding do CESCON é ser SAFADO kkkkk",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwidD8pvKikPwire_54AaABAg",
+        "author": "@davidjunior4155",
+        "author_id": "UCzK0-jRjHkim1fLq_KWfoaQ",
+        "text": "2:11 hype da política por causa das eleições",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyvBWE7VKi2Z2hOS6d4AaABAg",
+        "author": "@Rhiannon_Arcaica",
+        "author_id": "UCl0bCqjZwK9ZAZid0IgbC7g",
+        "text": "58:33 Só pq o Lucas quis ver a Elena pelada uma vez cara, cadê a amizade? 💔🥀",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxJs9UX2zR9wZdiGR14AaABAg",
+        "author": "@gui_jo4o",
+        "author_id": "UCzGmQwEJzZsgd1IcSOPHIhg",
+        "text": "38:01 tiktok é totalmente sorte, msm q tu siga a pessoa, ele n entrega os vídeos pra qm te segue direito",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxTHvE5CwfALsnn2ix4AaABAg",
+        "author": "@rafaelbrancalion86",
+        "author_id": "UCzdGYFAo0QpLE57dLK6FXBQ",
+        "text": "6:20, mas deixando o Vilela de lado, realmente devia existir essa lei, Lula e Flavio Bolsonaro sabem q vao perder voto se forem nos debates pq sao dois jumentos! Deviam obrigar ir em pelo menos uns 2, seja em TV ou podcast",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwrRrVAumga4lYG7u94AaABAg",
+        "author": "@gui_jo4o",
+        "author_id": "UCzGmQwEJzZsgd1IcSOPHIhg",
+        "text": "0:45 a falta de compromisso é grande, nem uma chuva deveria separar o amor de um casal",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgybLTie-MncjN8uJsB4AaABAg",
+        "author": "@osamuelbaum",
+        "author_id": "UC2IfVRihAWEHuZS56unh3uw",
+        "text": "42:20 KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK COMO ELES CONSEGUEM FICAR SÉRIOS KKKKKKKKKKKKKK",
+        "likes": 0,
+        "timestamp": 1790377200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwpx2M-dTcDlV608D94AaABAg",
+        "author": "@Marceelo_icaro",
+        "author_id": "UCwAHFBzv5v3l0S9Sidqki_g",
+        "text": "8:50 o Sestaro ficou puto pq recebeu um monte de ameaça e tentativa de cancelamento por bolsonaristas birutas quando o Chiquini chamou ele de petista, só por não concordar com o que o Chiquini dizia. \nAchei bem justificável. O podcast é o sustento do cara.",
+        "likes": 0,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxn_VHYrHKDjUBr0ZN4AaABAg",
+        "author": "@Treehomee",
+        "author_id": "UCuDkscZOEuZQlpqjYDXjRCw",
+        "text": "34:00 QUE NOJO DE GENTE QUE APOSTA. A unica coisa que isso me afeta é esses anuncios insuportaveis. Mas por mim essa gente toda é só retardada e isso é seleção natural moderna. QUE SE FODA SE GENTE ASSIM PERDER TUDO.",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwA0JZn01aK5NSZBKJ4AaABAg",
+        "author": "@Laiss03",
+        "author_id": "UCykt_jntNO3FosGuFI-ExMQ",
+        "text": "12:13 hellou? Forçou né Miguel tatuagem é literalmente uma arte corporal que você literalmente MORRE com ela (e os bichinhos vão comer tbm)",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxNhhR8dsHPldtGlmx4AaABAg",
+        "author": "@luiznegreiros2317",
+        "author_id": "UCxEzMkBtbAIdb9LNtfMvafg",
+        "text": "39:02 nunca vou entender a pira dessa galera de se agarrar com gente suada nesse jiu jitsu mano",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgyUdcf3D4ql9eZ-atd4AaABAg",
+        "author": "@Bia_Lovegood",
+        "author_id": "UCRmEYytl6xXU5KStmdeoJsg",
+        "text": "Eu tô louca ou o Cescon admitiu que não escuta o PeeWeeCast? POLÊMICA 😂",
+        "likes": 0,
+        "timestamp": 1790406000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgybLTie-MncjN8uJsB4AaABAg",
+        "author": "@osamuelbaum",
+        "author_id": "UC2IfVRihAWEHuZS56unh3uw",
+        "text": "42:20 KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK COMO ELES CONSEGUEM FICAR SÉRIOS KKKKKKKKKKKKKK",
+        "likes": 0,
+        "timestamp": 1790377200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxi9eoiJG9E8PD7xTp4AaABAg",
+        "author": "@lucaschroer",
+        "author_id": "UCp-1m94XOBSp2yg-HX0vW0g",
+        "text": "O que eu acho mais foda do Cescon é que ele corrige sempre os erros de português da turma que passa por baixo do radar e o Miguel nem comenta KKKKKK",
+        "likes": 0,
+        "timestamp": 1790373600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgydqNYK030IhsI8Nbp4AaABAg",
+        "author": "@JayneDias-ArtistaVisual",
+        "author_id": "UCGem4SPaj6bEd49HtQ59EJw",
+        "text": "Essa agência não estudou semiótica 😮",
+        "likes": 0,
+        "timestamp": 1790370000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwYIBm80-qk-df47jV4AaABAg",
+        "author": "@blow7254",
+        "author_id": "UCX74ofUjwWPu6QikCRVe0fg",
+        "text": "Esse ep vocês entregaram com força que  são cuzoes",
+        "likes": 0,
+        "timestamp": 1790366400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwpx2M-dTcDlV608D94AaABAg",
+        "author": "@Marceelo_icaro",
+        "author_id": "UCwAHFBzv5v3l0S9Sidqki_g",
+        "text": "8:50 o Sestaro ficou puto pq recebeu um monte de ameaça e tentativa de cancelamento por bolsonaristas birutas quando o Chiquini chamou ele de petista, só por não concordar com o que o Chiquini dizia. \nAchei bem justificável. O podcast é o sustento do cara.",
+        "likes": 0,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwLfBDBWtCKd8KT5oN4AaABAg",
+        "author": "@pedrogoes2224",
+        "author_id": "UCUI6LUgSk7yktMhUakSD0eQ",
+        "text": "sobre a historia da converse, eu acho engracado quem defende que as pessoas buscam simbolismos nas coisas que a galera viaja e fica vendo coisa onde nao tem mas duas coisas: primeiro nao tem UMA pessoa nessas empresas pra falar \"galera isso aqui ta com uma cara esquisita vamos reformular JA QUE TODA VEZ QUEM TEM ALGO ASSIM AS PESSOAS ASSOCIAM A REFERENCIAS CRIMINOSAS\" e segundo, quem trabalha com meio artistico de publicidade propaganda ou areas afins sabe quem esse tipo de coisa nao e feito do nada de forma burra em impensada, voce faz conceito moodboard estudos de cores referencias, leva pra reunioes aprova desaprova pra so ai ser lancado mas vira e mexe acontece isso e sempre de forma sem querer. sla kkkkkkkkkkk",
+        "likes": 0,
+        "timestamp": 1790355600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz2by0TGciqH7SH2fl4AaABAg",
+        "author": "@hugorocks2010",
+        "author_id": "UCeIQ5EUvWpOKhz34IOvkwsw",
+        "text": "Vivi pra ver o Savel no DQC 😂😂😂😂",
+        "likes": 0,
+        "timestamp": 1790355600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxAfSh-nEcznAOspLt4AaABAg",
+        "author": "@arielcorreacittadin998",
+        "author_id": "UC0pFi-p2MD07N--1rYyNxuw",
+        "text": "Grande discussão política, lembrou muito o Mauricio Meirelles kkkkkkkk",
+        "likes": 0,
+        "timestamp": 1790355600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyE6MQ2F0-n6Rkf1dR4AaABAg",
+        "author": "@jaoCM386",
+        "author_id": "UCIbAxf3RApEVqG2qMXMW5pQ",
+        "text": "Neymar é um ser humano desprezivel",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxjM95663X-Dr-KJDB4AaABAg",
+        "author": "@davidfranca2360",
+        "author_id": "UCTbmeWlHaGgkIC5wduzNhHg",
+        "text": "01:03:27",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxn_VHYrHKDjUBr0ZN4AaABAg",
+        "author": "@Treehomee",
+        "author_id": "UCuDkscZOEuZQlpqjYDXjRCw",
+        "text": "34:00 QUE NOJO DE GENTE QUE APOSTA. A unica coisa que isso me afeta é esses anuncios insuportaveis. Mas por mim essa gente toda é só retardada e isso é seleção natural moderna. QUE SE FODA SE GENTE ASSIM PERDER TUDO.",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgzdVh1nyeH8sLaEMQp4AaABAg.Ab65vHYUzDrAb7TgiM712A",
+        "author": "@lRompeB323",
+        "author_id": "UCJs4IrPoZEhHgqTjQRPKxoA",
+        "text": "​ @Lucas00100 kkkkkkkkkkk",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "UgzdVh1nyeH8sLaEMQp4AaABAg.Ab65vHYUzDrAb6f0DyL2XX",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz7vBjokUpveLZdxtx4AaABAg",
+        "author": "@dj_thur_sound",
+        "author_id": "UCMc7YRBkbwCtKg9TICIk1lA",
+        "text": "Desculpa qualquer skin de skatista 🛹",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg.Ab65VDrAxg-Ab9NZnNxUwt",
+        "author": "@mundodajess",
+        "author_id": "UCdk3XQLrdkjuq6B3Zuu1Eeg",
+        "text": "​ @viviannaraalves4802 siim hahaha eu amo",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg.Ab65VDrAxg-Ab9LknBe59b",
+        "is_reply": true
+      },
+      {
+        "id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg.Ab65VDrAxg-Ab6Er5kNBLm",
+        "author": "@BrunaMadonna6837",
+        "author_id": "UCoExYwo7-ygHe8SzrO52XkQ",
+        "text": "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg.Ab65VDrAxg-Ab6Ezl42Xbi",
+        "author": "@andre-v-andrade",
+        "author_id": "UCwEi0jfu6xq0zZO7_Zq0s9w",
+        "text": "HUEHAUEHAUEHUAHEUAHW ameiiii",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg.Ab65VDrAxg-Ab6ToU7qwUa",
+        "author": "@Lkakayt_",
+        "author_id": "UCR-FL59ATlxINoXZ4GNkHFQ",
+        "text": "KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK que inesperado essa associação",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg.Ab65VDrAxg-Ab6UO4MfUU3",
+        "author": "@hisllagb",
+        "author_id": "UC1GkVQcC8GvCTnhOuzYOs2w",
+        "text": "caralho passei mal",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg.Ab65VDrAxg-Ab6lWLEEsWb",
+        "author": "@luhecouto1697",
+        "author_id": "UCSj0kndOG6Giu1tfnwfOYtw",
+        "text": "Genial a conexão de bolhas desse coment",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg.Ab65VDrAxg-Ab6rShyw4Yt",
+        "author": "@nathália_0612",
+        "author_id": "UC_KsA0FxLOCOiM7HqUnr_8A",
+        "text": "genial KKKKKKKKKK",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg.Ab65VDrAxg-Ab6uhnutSx8",
+        "author": "@thassiamenotti3102",
+        "author_id": "UC2tU1r9WtNOvsUESEiEsoBA",
+        "text": "Minha cabeça explodiu com esse comentário, como eu não pensei nisso antes😂😂😂",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg.Ab65VDrAxg-Ab7X7xY3h8N",
+        "author": "@joaoviana3485",
+        "author_id": "UCcmNOuJdKV7w-nIc4g6n2Yw",
+        "text": "Ta falando em códigos agr ? Quem caralhos são essas pessoas ??",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg.Ab65VDrAxg-Ab81cPA4fsr",
+        "author": "@HerbertSalgadoo",
+        "author_id": "UCVwqCIKK5bC4A-SqagZScGw",
+        "text": "Kkkkkkkkkkkkkkkkkkkkkkkkkk genio",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "UgzuaWAQ2LaG5Xmgzbt4AaABAg",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@OverwHerbert",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 16,
+        "emoji_puro": false,
+        "texto": "kkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@Bin212",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 21,
+        "emoji_puro": false,
+        "texto": "KKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@BrunaMadonna6837",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 34,
+        "emoji_puro": false,
+        "texto": "kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@jeej52",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 4,
+        "emoji_puro": true,
+        "texto": "🎉🎉🎉❤"
+      },
+      {
+        "autor": "@victorerick9645",
+        "likes": 2,
+        "h_char": 0.72,
+        "chars": 49,
+        "emoji_puro": false,
+        "texto": "Total KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@MattheusSantos-sf3zb",
+        "likes": 0,
+        "h_char": 0.86,
+        "chars": 7,
+        "emoji_puro": false,
+        "texto": "KKKKKkk"
+      },
+      {
+        "autor": "@HerbertSalgadoo",
+        "likes": 0,
+        "h_char": 1.21,
+        "chars": 32,
+        "emoji_puro": false,
+        "texto": "Kkkkkkkkkkkkkkkkkkkkkkkkkk genio"
+      },
+      {
+        "autor": "@Lkakayt_",
+        "likes": 2,
+        "h_char": 1.54,
+        "chars": 58,
+        "emoji_puro": false,
+        "texto": " @VinnyTheIgni  kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@nathália_0612",
+        "likes": 0,
+        "h_char": 1.92,
+        "chars": 17,
+        "emoji_puro": false,
+        "texto": "genial KKKKKKKKKK"
+      },
+      {
+        "autor": "@viviannaraalves4802",
+        "likes": 0,
+        "h_char": 2.08,
+        "chars": 21,
+        "emoji_puro": false,
+        "texto": "Kakakkakakkkkkk eu ri"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@DesculpaQualquerCoisa",
+        "likes": 20,
+        "h_char": 5.19,
+        "chars": 165,
+        "emoji_puro": false,
+        "texto": "@DesculpaQualquerCoisa\nhá 6 dias\nÚLTIMA CHANCE DE TER O CHINELO OFICIAL DO DESCULPA\n\nTUDO 14% OFF\n\n\nhttps://loja.hudlab.com.br/chinelo-slide/desculpa-qualquer-coisa/"
+      },
+      {
+        "autor": "@0pensador0riginal",
+        "likes": 2,
+        "h_char": 4.94,
+        "chars": 173,
+        "emoji_puro": false,
+        "texto": "3:02 Mas se usar essa logica pra tudo NÃO IA MAS EXISTIR PODCAST ou colab com alguem né?🤔 EXEMPLO PORQUE O EDSON CASTRO VAI PARTICIPAR DO PEWECAST SE ELE PODE FAZER O DELE ?"
+      },
+      {
+        "autor": "@Treehomee",
+        "likes": 0,
+        "h_char": 4.9,
+        "chars": 216,
+        "emoji_puro": false,
+        "texto": "34:00 QUE NOJO DE GENTE QUE APOSTA. A unica coisa que isso me afeta é esses anuncios insuportaveis. Mas por mim essa gente toda é só retardada e isso é seleção natural moderna. QUE SE FODA SE GENTE ASSIM PERDER TUDO."
+      },
+      {
+        "autor": "@Gabriel_Kyosuke",
+        "likes": 1,
+        "h_char": 4.83,
+        "chars": 150,
+        "emoji_puro": false,
+        "texto": "Obrigado Felca e Janja por DIFICULTAR a vida de quem usa Discord mas pelo menos os pedofiilo N EXISTEM MAIS por causa disso !! certo ?? certo ???....."
+      },
+      {
+        "autor": "@lauto_vinni",
+        "likes": 0,
+        "h_char": 4.81,
+        "chars": 146,
+        "emoji_puro": false,
+        "texto": "Se a Mestre de cerimônia Pipokinha  for minimamente \"apta\" ela vai compor uma obra audível com o título ; \n\nME PRENDERAM POR SER GOSTOSA - ft iggy"
+      },
+      {
+        "autor": "@j-ll098",
+        "likes": 0,
+        "h_char": 4.75,
+        "chars": 72,
+        "emoji_puro": false,
+        "texto": "Não vai ter react dos áudios da aspecto cinza? TÃO PERDENDO O RALUCA 2!!"
+      },
+      {
+        "autor": "@mikros8042",
+        "likes": 9,
+        "h_char": 4.75,
+        "chars": 217,
+        "emoji_puro": false,
+        "texto": "1 - Sydney Sweeney faz a mesma coisa de sempre.\n\n2 - Atenção galera OLHA O QUE ELA FEZ QUE HORROR, atenção pessoal olha o que ela fez, Tem que deixar essa garota no esquecimento.\n\nRepete os passos 1 e 2 infinitamente."
+      },
+      {
+        "autor": "@gabrielgoncalves6948",
+        "likes": 0,
+        "h_char": 4.7,
+        "chars": 190,
+        "emoji_puro": false,
+        "texto": "Felizmente, Miguel, tem que ser adepto do BODY SPLASH pro jiu jitsu. Não dá aquele cheiro forte de perfume, mas não deixa a inhaca tbm. Agora a parte do toba não tem oque fazer, é banhão msm"
+      },
+      {
+        "autor": "@Marcosribeiro99",
+        "likes": 0,
+        "h_char": 4.61,
+        "chars": 110,
+        "emoji_puro": false,
+        "texto": "Já que abriu o assunto. Lance um Review das tatuagens do Cescon, AKA Tigrudo Gaúcho. Com avaliação do Miguelis"
+      },
+      {
+        "autor": "@pedrogoes2224",
+        "likes": 0,
+        "h_char": 4.55,
+        "chars": 724,
+        "emoji_puro": false,
+        "texto": "sobre a historia da converse, eu acho engracado quem defende que as pessoas buscam simbolismos nas coisas que a galera viaja e fica vendo coisa onde nao tem mas duas coisas: primeiro nao tem UMA pessoa nessas empresas pra falar \"galera isso aqui ta com uma cara esquisita vamos reformular JA QUE TODA VEZ QUEM TEM ALGO ASSIM AS PESSOAS ASSOCIAM A REFERENCIAS CRIMINOSAS\" e segundo, quem trabalha com meio artistico de publicidade propaganda ou areas afins sabe quem esse tipo de coisa nao e feito do nada de forma burra em impensada, voce faz conceito moodboard estudos de cores referencias, leva pra reunioes aprova desaprova pra so ai ser lancado mas vira e mexe acontece isso e sempre de forma sem querer. sla kkkkkkkkkkk"
+      }
+    ]
+  }
+}

@@ -1,0 +1,676 @@
+{
+  "video_id": "yrpXdKSxnks",
+  "gerado_em": "2026-11-09 03:34:50 BRT",
+  "total_comentarios": 100,
+  "autores_unicos": 97,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 100,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@leandersonps93",
+        "comentarios": 2
+      },
+      {
+        "autor": "@Comentando468",
+        "comentarios": 2
+      },
+      {
+        "autor": "@precimartins2931",
+        "comentarios": 2
+      },
+      {
+        "autor": "@NandoMouraOficial",
+        "comentarios": 1
+      },
+      {
+        "autor": "@vitorvill7296",
+        "comentarios": 1
+      },
+      {
+        "autor": "@MacMcCartney",
+        "comentarios": 1
+      },
+      {
+        "autor": "@JoãoVitorGonçalvesdaSilva-k1e",
+        "comentarios": 1
+      },
+      {
+        "autor": "@mr.x4980",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 68,
+      "tecnico": 12,
+      "escarnio": 11,
+      "elogio": 6,
+      "indignacao": 3
+    },
+    "percentual": {
+      "neutro": 68.0,
+      "tecnico": 12.0,
+      "escarnio": 11.0,
+      "elogio": 6.0,
+      "indignacao": 3.0
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Lula",
+      "mencoes": 14,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 6,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 4,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "André Mendonça",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "MBL",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Alexandre de Moraes",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "STF",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 4,
+    "comentarios_distintos": 4,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "10:36",
+        "segundos": 636,
+        "autor": "@felipepinto4779",
+        "likes": 0,
+        "texto": "10:36  Nando, tenta atendimento com osteopata! \nAssim que você tiver as imagens da ressonância em mãos se não se importar meu querido,  poderia me enviar por email ?"
+      },
+      {
+        "minuto": "10:52",
+        "segundos": 652,
+        "autor": "@micaeljonas1450",
+        "likes": 0,
+        "texto": "10:52 Sertralina me dá muita dor de cabeça.. eu tomo 75mg por dia"
+      },
+      {
+        "minuto": "10:54",
+        "segundos": 654,
+        "autor": "@Rafaaaaom",
+        "likes": 0,
+        "texto": "10:54 sertralina estabiliza as emoções"
+      },
+      {
+        "minuto": "26:10",
+        "segundos": 1570,
+        "autor": "@ricardobenites6026",
+        "likes": 0,
+        "texto": "26:10 é que esses templos foram construídos “pá god”. HÁ!"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.943,
+    "h_char_mediana": 4.055,
+    "abaixo_limiar_sintetico": 2,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "author": "@NandoMouraOficial",
+        "text": "Mestres do Capitalismo, edição final.\nhttps://mestresdocapitalismo.com.br/mdcefyt\n\nNando Moura por aí:\nhttps://www.youtube.com/watch?v=xa-QDz0QgVw",
+        "like_count": 136,
+        "timestamp": 1788883200
+      },
+      {
+        "author": "@vitorvill7296",
+        "text": "Aaaa Nando uma curiosidade sobre o Japão Também, dubladores dos animes quando visitão o Japão, os japoneses se sente honrados por eles darem dedicação e respeito pela cultura deles",
+        "like_count": 1,
+        "timestamp": 1788890400
+      },
+      {
+        "author": "@MacMcCartney",
+        "text": "Nando, eu não fiquei neste canal todos estes anos simplesmente para ver você lutar contra o sistema. Rimos muito e também choramos muito. Anos atrás, você até fez um vídeo com um comentário meu. Estive contigo em muitos altos e baixos. Estive nos Mestres, estive no Clube do Valor, estive contigo no RPG à espera do desenrolar da aventura — até pedi que pudessem ser aventuras \"bem diferentinhas\" e mais curtas, abordando temas cotidianos de maneira inteligente e didática.\n\nEu gostaria de ver o canal vivo e continuar contigo no meu cotidiano até o final dos tempos. Você não precisa ficar sempre na mesma tecla; pode falar de política vez ou outra. O que eu gostaria, de fato, é de ter a sua companhia honesta. Você nunca me pediu um centavo e nem me enganou. Então, por que sair? Apenas mude o formato. Reinvente-se, descubra-se!\n\nAs pessoas que estão aqui estão pelo Nando Moura. Pelo Fernando. Nosso amigo que, apesar de nunca termos nos encontrado pessoalmente, sempre esteve conosco. Você não me conhece e eu não te conheço, mas, de alguma forma, nós nos conhecemos. E sou grato por isso.\n\nSe tiver de partir, eu entenderei. Mas muitas pessoas precisam da sua luz. Este país carece de pessoas que tenham alguma relevância e que sejam corretas. Perder você é como fechar a caixa de Pandora para muitos. Alguns aqui no canal vêm para almoçar contigo porque sabem que estão passando esse tempo com quem lhes quer bem — alguém que sabemos que, apesar de falho, não nos deseja o mal.\n\nEnfim, pense bem. A decisão é sua, mas eu já desisti de muita coisa na minha vida e nunca desisti de fazer o bem ao próximo. Nos tempos de hoje, muita gente precisa de um gesto, de uma mensagem, de um apoio ou de um pouco de atenção. Você é mais importante na vida das pessoas do que sequer consegue imaginar.\n\nFica com Deus, irmão de batalha. Do começo ao fim. Que seja a vontade do Senhor.",
+        "like_count": 0,
+        "timestamp": 1788883200
+      },
+      {
+        "author": "@JoãoVitorGonçalvesdaSilva-k1e",
+        "text": "Eu gosto muito dos seus vídeos, mas se é para abrir a mão pela sua saúde abri! Porque não há nada que valioso que a sua família.",
+        "like_count": 0,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@mr.x4980",
+        "text": "Fala sobre o Remake do The Legend Of Zelda Ocarina Of Time. O trailer com a gameplay saiu hoje na live da Nintendo.",
+        "like_count": 0,
+        "timestamp": 1788909060
+      },
+      {
+        "author": "@leandersonps93",
+        "text": "Nando na sua opinião, para o sistema qual seria o \"melhor\" nome para ser presidente em 2026?",
+        "like_count": 0,
+        "timestamp": 1788909540
+      },
+      {
+        "author": "@fabinfabola2212",
+        "text": "não desista do canal, Nando!",
+        "like_count": 5,
+        "timestamp": 1788883200
+      },
+      {
+        "author": "@StrapLock",
+        "text": "@NandoMouraOficial sobre suas dores, e sua falta de diagnóstico, eu passei pelos mesmo sintomas, tinha tudo, e no início me passaram os mesmo remédios que você está tomando agora, mas foi piorando, passei por inúmeros médicos, inúmeros exames, e ninguém nunca soube oque era, e eu vivi com dores por anos, até que então,eu por conta própria decidi ir especificamente em um médico que trata dos olhos na área de estrabismo, e eu acertei, era insuficiente de convergência, por excesso de leitura próxima e telas, lá ele me passou óculos com prismas e exercícios, e só então as pontas/choques na cabeça sumiram, o tratamento é eterno, não tem cura definitiva, espero que você consiga si curar seja oque for, abraço.",
+        "like_count": 4,
+        "timestamp": 1788886800
+      },
+      {
+        "author": "@Comentando468",
+        "text": "Neste momento, só posso ter dinheiro pra fazer o curso se conseguir vender esses DVDs. Vendo todo o lote por 1.000 reais.\nNão estou pedindo que alguém pague o curso pra mim, pois nunca pedi nada a ninguém, nem lamento sobre minha vida, só quero ter dinheiro pra pagar esse curso. Sei que poucos compram DVDs, então comprem para pegar alguns do lote e joguem o resto no lixo. Parece que sou um dos poucos que quer fazer esse curso, e só terei o dinheiro se vender isso.\n\nTrilogia O Cavaleiro das Trevas (edição especial duplo)\nTrilogia Homem-Aranha\nTrilogia O Poderoso Chefão\nQuadrilogia Indiana Jones\n\nAliens: O Resgate (lacrado)\nAliens vs Predador (duplo)\nEu, Robô (duplo)\nSpartacus (55° aniversário)\nBastardos Inglórios\nOs 8 Odiados\nCorra\nO Exterminador do Futuro 2\nNo Limite do Amanhã\nBaby Driver\nDrive (lacrado)\nNocaute (lacrado)\nPoltergeist: O Fenômeno (versão estendida) (lacrado)\nAs Aventuras de Paddington (lacrado)\nAs Aventuras de Pi\nHancock (versão estentida)\nKing Kong (2005)\nGodzilla (2014)\nCírculo de Fogo (2014)\nCírculo de Fogo (2003)\nO Nome da Rosa\nA Invenção de Hugo\nKundun\nGigantes de Aço\nKaraté Kid (2011)\nPríncipe da Pérsia: As Areias do Tempo\nMinhas Adoráveis Ex-namoradas (lacrado)\nQuadrophenia (lacrado)\nColossal (lacrado)\nCensura Máxima (lacrado)\nRedes de Crime (lacrado)\nCrime Passional (lacrado)\nSem Destino (lacrado)\nPrazer em Matar-me (lacrado)\nA Garota de Petrovka (lacrado)\nO Dono da Noite (lacrado)\nSentimentos que Curam (lacrado)\nUm Bom Ano (lacrado)\nAmante a Domicílio (lacrado)\nComplicações do Amor (lacrado)\nSerá Que? (lacrado)\nSoundtrack (lacrado)\nA Canção do Arizona (lacrado)\nBarril de Pólvora (lacrado)\nO Prisioneiro de Zenda (lacrado)\nQuase Deuses\nTrainspotting\nO Ilusionista (lacrado)\nStallone Risco Total (lacrado)\nGarantia de Morte (lacrado)\nColheita Maldita (lacrado)\nA Pequena Loja Dos Horrores (lacrado)\nHammett: Mistério em Chinathown (lacrado)\nQuero Ser John Malkovich (lacrado)\nAdolescente (lacrado)\nOs Quatro Desconhecidos (lacrado)\nUm Segredo Entre Nós (lacrado)\nCódigo de Honra (lacrado)\nEfeito Dominó (lacrado)\nA Vítima Perfeita (lacrado)\nNa Época do Ragtime (lacrado)\nDeu A Louca No Mundo (lacrado)\nAdorável Professor (lacrado)\nCorações Em Conflito (lacrado)\nSimplesmente Feliz (lacrado)\nNed Kelly (lacrado)\nDavid e Golias\n\nKubo e as Cordas Mágicas (lacrado)\nRango (versão estentida)\nToy Story 3\nAs Aventuras de Tintin\nOs Smurfs (2011) (duplo)\nOs Smurfs e a Flauta Mágica\nKung-fu Panda\nKung-fu Panda 2\nKung-fu Panda e os Segredos dos Mestres + Os Segredos dos 5 Furiosos\nKung-fu Panda 3 (lacrado)\nTrolls + O Poderoso Chefinho (lacrado)\nAs Aventuras do Capitão Cueca (lacrado)\nCada Um Na Sua Casa (lacrado)\nTurbo (lacrado)\nGato de Botas\nTurma da Mônica e a Fonte da Juventude\nTurma da Mônica e o Guarda-Chuva Voador\nTurma da Mônica e a Sereia do Rio\nChaves: A Série Animada Vol. 2\nChaves: A Série Animada Vol. 3\nBob Esponja: Bagunça No Fundo Do Mar (lacrado)\nPernalonga: O Filme (lacrado)\nAngry Birds: O Filme (lacrado)\nO Bicho Vai Pegar\nO Bicho Vai Pegar 3 (+ livreto)\nA Era do Gelo 4\nA Era do Gelo 5: O Big Bang (lacrado)\nFesta No Céu (lacrado)\nAsterix e os Vikings (lacrado)\nGarfileld: O Filme\nA Princesa e o Piloto (lacrado)\nHappy Feet: O Pinguin\nBen 10: A Corrida Contra O Tempo\n\nHomem de Ferro 2\nHomem de Ferro 2 (duplo)\nCapitão América: O Primeiro Vingador\nOs Vingadores\nO Espetacular Homem-Aranha\nHoward o Pato\nHulk vs Wolverine e Hulk vs Thor (lacrado)\nOs Novos Vingadores (lacrado)\nOs Vingadores: os Super Heróis Mais Poderosos da Terra Vol. 1\nOs Vingadores: os Super Heróis Mais Poderosos da Terra Vol. 2\nHomem de Ferro: A Série Animada (1966) Vol. 1\nWatchmen\nLanterna Verde\nO Homem de Aço\nSuperman (1941)\nSuperman/Shazam: O Retorno do Adão Negro (DC Showcase Spectro, Arqueiro Verde, Jonah Rex)\nSuperman/Batman: Apocalypse\nBatman: Ano Um (DC Showcase Mulher Gato)\nA Morte do Superman\nMulher Maravilha (edição comemorativa)\nBatman: Assalto a Arkhan\nLiga da Justica: Ponto de Ignição\nLiga da Justica: Guerra\nDC Super Hero Girls: Heroina do Ano (lacrado)\nLego DC Super Hero Girls: Controle Mental (lacrado)\nLego Liga da Justica: Combate Cósmico (lacrado)\n\nKiss: Live At budokan (lacrado)\nJoe Satriani: Shot Live In Anaheim (lacrado)\nGigantes do Samba\nLeonardo 30 Anos\nLatino 10 Anos\nPaula Fernandes\nLuan Santana Ao Vivo no Rio\n\nLuan Santana (CD)\nLuan Santana (CD duplo)\nAvenida Brasil (CD)\nGaragem do Faustão (CD)\nNatal em Família (CD)\nNatal de Cavaquinho (CD)\n\n30 títulos dos Trapalhões (pirara)\nFilmes, animações e shows diversos (pirara)\n\nTambém tenho HQs:\n\nBatgirl Renascimento Vol. 1: R$30\nDetective Comics DC Renascimento (edições mensais de 2 a 9): tudo por R$50.\n\nInteressados comentem aqui que acho um jeito de me comunicar, pois o YouTube apagou o comentário com o meu contato.",
+        "like_count": 1,
+        "timestamp": 1788883200
+      },
+      {
+        "author": "@kiluazoldy",
+        "text": "​ @Comentando468 São muitos CD interessantes cara",
+        "like_count": 1,
+        "timestamp": 1788883200
+      },
+      {
+        "author": "@Comentando468",
+        "text": "​@kiluazoldy há raridades aqui que infelizmente tenho que me desfazer de tudo. Você quer ou conhece alguém que compra?",
+        "like_count": 1,
+        "timestamp": 1788886800
+      },
+      {
+        "author": "@filosofocomfotodeanimenope4347",
+        "text": "Nando pq vc não faz o react daqueles vídeos do Nando do futuro \"VIM DO FUTURO DIZER: LULA GANHOU AS ELEIÇÕES!\", e ver o que vc acertou e o que não previa kkkk",
+        "like_count": 0,
+        "timestamp": 1788894000
+      },
+      {
+        "author": "@Katrevage",
+        "text": "MAS O MENDONÇA TA ENVOLVIDO TBM NANDO",
+        "like_count": 0,
+        "timestamp": 1788911280
+      },
+      {
+        "author": "@julianossilva92",
+        "text": "Cara, não vai. Vai descansar com tua família",
+        "like_count": 0,
+        "timestamp": 1788911100
+      },
+      {
+        "author": "@BrunoS-Moura",
+        "text": "Assisto tanto anime japones, que estou facinado pelo japao e a cultura deles. meu sonho é visitar esse Pais e tudo esses lugares historicos.",
+        "like_count": 0,
+        "timestamp": 1788910980
+      },
+      {
+        "author": "@jamesbondrichard",
+        "text": "na do perdeu inscrito tava 3.8 esse YouTube tá perseguindo o nando",
+        "like_count": 0,
+        "timestamp": 1788910920
+      },
+      {
+        "author": "@lucianoaraujo9652",
+        "text": "Nando, se vc tirar a política do contexto de vida hoje e colocar o contexto bíblico, o apocalipse não nos trás melhoras viu! Por isso que hoje eu quero é que aconteça o que acontecer que tudo se cumpra e Jesus volte logo!!!!!!!!",
+        "like_count": 0,
+        "timestamp": 1788910920
+      },
+      {
+        "author": "@NeanderCremonese",
+        "text": "Pra onde correr ?;!!!! Só rezando",
+        "like_count": 0,
+        "timestamp": 1788910860
+      },
+      {
+        "author": "@micaeljonas1450",
+        "text": "10:52 Sertralina me dá muita dor de cabeça.. eu tomo 75mg por dia",
+        "like_count": 0,
+        "timestamp": 1788910620
+      },
+      {
+        "author": "@AdrianoNegaoNagoya",
+        "text": "Resumindo dependendo dos candidatos que nós temos nós tamos é fudido",
+        "like_count": 1,
+        "timestamp": 1788910500
+      },
+      {
+        "author": "@carlosweyne7800",
+        "text": "Oh Nando , vc tá pagando o Danilo , Brigadeiro e o Arthur para divulgar seu curso ? \n\nPq os caras fizeram uma live ontem , para lançar o curso deles e só falavam do mestre do capitalismo . Não conseguem passar 30 minutos falando do próprio curso , a cada 5 minutos e o mestre 😅😅😅😅",
+        "like_count": 0,
+        "timestamp": 1788910500
+      },
+      {
+        "author": "@EduardoNG1",
+        "text": "Vale a pena todo esse estresse pra combater o MBL, o partido da margem de erro? Tá óbvio que o futuro é bolsonarista, Nicholas Ferreira presidente. Acho que você tá se matando por uma cruzada pessoal inútil, mas posso estar muito enganado.",
+        "like_count": 0,
+        "timestamp": 1788910500
+      },
+      {
+        "author": "@felipevargaspires2260",
+        "text": "Cadê o canal de RPG? Desistiu?",
+        "like_count": 0,
+        "timestamp": 1788910320
+      },
+      {
+        "author": "@WashingtonF_",
+        "text": "Vai ir no Pod pah!? 😂😂\n\nVai ser difícil explicar para os moleques entenderem o óbvio.",
+        "like_count": 0,
+        "timestamp": 1788910080
+      },
+      {
+        "author": "@Jessica.Cami93",
+        "text": "Não vale a pena passar raiva por esse povo, podem me julgar, por mim não ganharia nenhum dos dois, é triste, mas depois dessa eleição, o Brasil será mais do mesmo.",
+        "like_count": 0,
+        "timestamp": 1788909960
+      }
+    ],
+    "com_timestamp": [
+      {
+        "author": "@micaeljonas1450",
+        "text": "10:52 Sertralina me dá muita dor de cabeça.. eu tomo 75mg por dia",
+        "like_count": 0,
+        "timestamp": 1788910620
+      },
+      {
+        "author": "@ricardobenites6026",
+        "text": "26:10 é que esses templos foram construídos “pá god”. HÁ!",
+        "like_count": 0,
+        "timestamp": 1788909360
+      },
+      {
+        "author": "@Rafaaaaom",
+        "text": "10:54 sertralina estabiliza as emoções",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@felipepinto4779",
+        "text": "10:36  Nando, tenta atendimento com osteopata! \nAssim que você tiver as imagens da ressonância em mãos se não se importar meu querido,  poderia me enviar por email ?",
+        "like_count": 0,
+        "timestamp": 1788904800
+      }
+    ],
+    "sem_likes": [
+      {
+        "author": "@NandoMouraOficial",
+        "text": "Mestres do Capitalismo, edição final.\nhttps://mestresdocapitalismo.com.br/mdcefyt\n\nNando Moura por aí:\nhttps://www.youtube.com/watch?v=xa-QDz0QgVw",
+        "like_count": 136,
+        "timestamp": 1788883200
+      },
+      {
+        "author": "@vitorvill7296",
+        "text": "Aaaa Nando uma curiosidade sobre o Japão Também, dubladores dos animes quando visitão o Japão, os japoneses se sente honrados por eles darem dedicação e respeito pela cultura deles",
+        "like_count": 1,
+        "timestamp": 1788890400
+      },
+      {
+        "author": "@MacMcCartney",
+        "text": "Nando, eu não fiquei neste canal todos estes anos simplesmente para ver você lutar contra o sistema. Rimos muito e também choramos muito. Anos atrás, você até fez um vídeo com um comentário meu. Estive contigo em muitos altos e baixos. Estive nos Mestres, estive no Clube do Valor, estive contigo no RPG à espera do desenrolar da aventura — até pedi que pudessem ser aventuras \"bem diferentinhas\" e mais curtas, abordando temas cotidianos de maneira inteligente e didática.\n\nEu gostaria de ver o canal vivo e continuar contigo no meu cotidiano até o final dos tempos. Você não precisa ficar sempre na mesma tecla; pode falar de política vez ou outra. O que eu gostaria, de fato, é de ter a sua companhia honesta. Você nunca me pediu um centavo e nem me enganou. Então, por que sair? Apenas mude o formato. Reinvente-se, descubra-se!\n\nAs pessoas que estão aqui estão pelo Nando Moura. Pelo Fernando. Nosso amigo que, apesar de nunca termos nos encontrado pessoalmente, sempre esteve conosco. Você não me conhece e eu não te conheço, mas, de alguma forma, nós nos conhecemos. E sou grato por isso.\n\nSe tiver de partir, eu entenderei. Mas muitas pessoas precisam da sua luz. Este país carece de pessoas que tenham alguma relevância e que sejam corretas. Perder você é como fechar a caixa de Pandora para muitos. Alguns aqui no canal vêm para almoçar contigo porque sabem que estão passando esse tempo com quem lhes quer bem — alguém que sabemos que, apesar de falho, não nos deseja o mal.\n\nEnfim, pense bem. A decisão é sua, mas eu já desisti de muita coisa na minha vida e nunca desisti de fazer o bem ao próximo. Nos tempos de hoje, muita gente precisa de um gesto, de uma mensagem, de um apoio ou de um pouco de atenção. Você é mais importante na vida das pessoas do que sequer consegue imaginar.\n\nFica com Deus, irmão de batalha. Do começo ao fim. Que seja a vontade do Senhor.",
+        "like_count": 0,
+        "timestamp": 1788883200
+      },
+      {
+        "author": "@JoãoVitorGonçalvesdaSilva-k1e",
+        "text": "Eu gosto muito dos seus vídeos, mas se é para abrir a mão pela sua saúde abri! Porque não há nada que valioso que a sua família.",
+        "like_count": 0,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@mr.x4980",
+        "text": "Fala sobre o Remake do The Legend Of Zelda Ocarina Of Time. O trailer com a gameplay saiu hoje na live da Nintendo.",
+        "like_count": 0,
+        "timestamp": 1788909060
+      },
+      {
+        "author": "@leandersonps93",
+        "text": "Nando na sua opinião, para o sistema qual seria o \"melhor\" nome para ser presidente em 2026?",
+        "like_count": 0,
+        "timestamp": 1788909540
+      },
+      {
+        "author": "@fabinfabola2212",
+        "text": "não desista do canal, Nando!",
+        "like_count": 5,
+        "timestamp": 1788883200
+      },
+      {
+        "author": "@StrapLock",
+        "text": "@NandoMouraOficial sobre suas dores, e sua falta de diagnóstico, eu passei pelos mesmo sintomas, tinha tudo, e no início me passaram os mesmo remédios que você está tomando agora, mas foi piorando, passei por inúmeros médicos, inúmeros exames, e ninguém nunca soube oque era, e eu vivi com dores por anos, até que então,eu por conta própria decidi ir especificamente em um médico que trata dos olhos na área de estrabismo, e eu acertei, era insuficiente de convergência, por excesso de leitura próxima e telas, lá ele me passou óculos com prismas e exercícios, e só então as pontas/choques na cabeça sumiram, o tratamento é eterno, não tem cura definitiva, espero que você consiga si curar seja oque for, abraço.",
+        "like_count": 4,
+        "timestamp": 1788886800
+      },
+      {
+        "author": "@Comentando468",
+        "text": "Neste momento, só posso ter dinheiro pra fazer o curso se conseguir vender esses DVDs. Vendo todo o lote por 1.000 reais.\nNão estou pedindo que alguém pague o curso pra mim, pois nunca pedi nada a ninguém, nem lamento sobre minha vida, só quero ter dinheiro pra pagar esse curso. Sei que poucos compram DVDs, então comprem para pegar alguns do lote e joguem o resto no lixo. Parece que sou um dos poucos que quer fazer esse curso, e só terei o dinheiro se vender isso.\n\nTrilogia O Cavaleiro das Trevas (edição especial duplo)\nTrilogia Homem-Aranha\nTrilogia O Poderoso Chefão\nQuadrilogia Indiana Jones\n\nAliens: O Resgate (lacrado)\nAliens vs Predador (duplo)\nEu, Robô (duplo)\nSpartacus (55° aniversário)\nBastardos Inglórios\nOs 8 Odiados\nCorra\nO Exterminador do Futuro 2\nNo Limite do Amanhã\nBaby Driver\nDrive (lacrado)\nNocaute (lacrado)\nPoltergeist: O Fenômeno (versão estendida) (lacrado)\nAs Aventuras de Paddington (lacrado)\nAs Aventuras de Pi\nHancock (versão estentida)\nKing Kong (2005)\nGodzilla (2014)\nCírculo de Fogo (2014)\nCírculo de Fogo (2003)\nO Nome da Rosa\nA Invenção de Hugo\nKundun\nGigantes de Aço\nKaraté Kid (2011)\nPríncipe da Pérsia: As Areias do Tempo\nMinhas Adoráveis Ex-namoradas (lacrado)\nQuadrophenia (lacrado)\nColossal (lacrado)\nCensura Máxima (lacrado)\nRedes de Crime (lacrado)\nCrime Passional (lacrado)\nSem Destino (lacrado)\nPrazer em Matar-me (lacrado)\nA Garota de Petrovka (lacrado)\nO Dono da Noite (lacrado)\nSentimentos que Curam (lacrado)\nUm Bom Ano (lacrado)\nAmante a Domicílio (lacrado)\nComplicações do Amor (lacrado)\nSerá Que? (lacrado)\nSoundtrack (lacrado)\nA Canção do Arizona (lacrado)\nBarril de Pólvora (lacrado)\nO Prisioneiro de Zenda (lacrado)\nQuase Deuses\nTrainspotting\nO Ilusionista (lacrado)\nStallone Risco Total (lacrado)\nGarantia de Morte (lacrado)\nColheita Maldita (lacrado)\nA Pequena Loja Dos Horrores (lacrado)\nHammett: Mistério em Chinathown (lacrado)\nQuero Ser John Malkovich (lacrado)\nAdolescente (lacrado)\nOs Quatro Desconhecidos (lacrado)\nUm Segredo Entre Nós (lacrado)\nCódigo de Honra (lacrado)\nEfeito Dominó (lacrado)\nA Vítima Perfeita (lacrado)\nNa Época do Ragtime (lacrado)\nDeu A Louca No Mundo (lacrado)\nAdorável Professor (lacrado)\nCorações Em Conflito (lacrado)\nSimplesmente Feliz (lacrado)\nNed Kelly (lacrado)\nDavid e Golias\n\nKubo e as Cordas Mágicas (lacrado)\nRango (versão estentida)\nToy Story 3\nAs Aventuras de Tintin\nOs Smurfs (2011) (duplo)\nOs Smurfs e a Flauta Mágica\nKung-fu Panda\nKung-fu Panda 2\nKung-fu Panda e os Segredos dos Mestres + Os Segredos dos 5 Furiosos\nKung-fu Panda 3 (lacrado)\nTrolls + O Poderoso Chefinho (lacrado)\nAs Aventuras do Capitão Cueca (lacrado)\nCada Um Na Sua Casa (lacrado)\nTurbo (lacrado)\nGato de Botas\nTurma da Mônica e a Fonte da Juventude\nTurma da Mônica e o Guarda-Chuva Voador\nTurma da Mônica e a Sereia do Rio\nChaves: A Série Animada Vol. 2\nChaves: A Série Animada Vol. 3\nBob Esponja: Bagunça No Fundo Do Mar (lacrado)\nPernalonga: O Filme (lacrado)\nAngry Birds: O Filme (lacrado)\nO Bicho Vai Pegar\nO Bicho Vai Pegar 3 (+ livreto)\nA Era do Gelo 4\nA Era do Gelo 5: O Big Bang (lacrado)\nFesta No Céu (lacrado)\nAsterix e os Vikings (lacrado)\nGarfileld: O Filme\nA Princesa e o Piloto (lacrado)\nHappy Feet: O Pinguin\nBen 10: A Corrida Contra O Tempo\n\nHomem de Ferro 2\nHomem de Ferro 2 (duplo)\nCapitão América: O Primeiro Vingador\nOs Vingadores\nO Espetacular Homem-Aranha\nHoward o Pato\nHulk vs Wolverine e Hulk vs Thor (lacrado)\nOs Novos Vingadores (lacrado)\nOs Vingadores: os Super Heróis Mais Poderosos da Terra Vol. 1\nOs Vingadores: os Super Heróis Mais Poderosos da Terra Vol. 2\nHomem de Ferro: A Série Animada (1966) Vol. 1\nWatchmen\nLanterna Verde\nO Homem de Aço\nSuperman (1941)\nSuperman/Shazam: O Retorno do Adão Negro (DC Showcase Spectro, Arqueiro Verde, Jonah Rex)\nSuperman/Batman: Apocalypse\nBatman: Ano Um (DC Showcase Mulher Gato)\nA Morte do Superman\nMulher Maravilha (edição comemorativa)\nBatman: Assalto a Arkhan\nLiga da Justica: Ponto de Ignição\nLiga da Justica: Guerra\nDC Super Hero Girls: Heroina do Ano (lacrado)\nLego DC Super Hero Girls: Controle Mental (lacrado)\nLego Liga da Justica: Combate Cósmico (lacrado)\n\nKiss: Live At budokan (lacrado)\nJoe Satriani: Shot Live In Anaheim (lacrado)\nGigantes do Samba\nLeonardo 30 Anos\nLatino 10 Anos\nPaula Fernandes\nLuan Santana Ao Vivo no Rio\n\nLuan Santana (CD)\nLuan Santana (CD duplo)\nAvenida Brasil (CD)\nGaragem do Faustão (CD)\nNatal em Família (CD)\nNatal de Cavaquinho (CD)\n\n30 títulos dos Trapalhões (pirara)\nFilmes, animações e shows diversos (pirara)\n\nTambém tenho HQs:\n\nBatgirl Renascimento Vol. 1: R$30\nDetective Comics DC Renascimento (edições mensais de 2 a 9): tudo por R$50.\n\nInteressados comentem aqui que acho um jeito de me comunicar, pois o YouTube apagou o comentário com o meu contato.",
+        "like_count": 1,
+        "timestamp": 1788883200
+      },
+      {
+        "author": "@kiluazoldy",
+        "text": "​ @Comentando468 São muitos CD interessantes cara",
+        "like_count": 1,
+        "timestamp": 1788883200
+      },
+      {
+        "author": "@Comentando468",
+        "text": "​@kiluazoldy há raridades aqui que infelizmente tenho que me desfazer de tudo. Você quer ou conhece alguém que compra?",
+        "like_count": 1,
+        "timestamp": 1788886800
+      },
+      {
+        "author": "@filosofocomfotodeanimenope4347",
+        "text": "Nando pq vc não faz o react daqueles vídeos do Nando do futuro \"VIM DO FUTURO DIZER: LULA GANHOU AS ELEIÇÕES!\", e ver o que vc acertou e o que não previa kkkk",
+        "like_count": 0,
+        "timestamp": 1788894000
+      }
+    ],
+    "faixa_media": [
+      {
+        "author": "@precimartins2931",
+        "text": "😢",
+        "like_count": 0,
+        "timestamp": 1788908460
+      },
+      {
+        "author": "@pliniomartinsdealmeida1263",
+        "text": "Você já provou que tem caráter e já denunciou  a farsa e hipocrisia desses políticos! Vá  cuidar da  saúde antes de sucumbir ao mal dessa corja! O povo escolheu Barrabás,  esqueceu?? Boa sorte e cuidado! Deus te proteja!",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@Maria-rIIdII",
+        "text": "Nando, procure ver esse Cloridrato de Sertralina, o Zoloft.  Serve para te dar mais ansiedade ainda. Pois eu já tomei por muito tempo para uma depressão difícil de conter.  Já o Pregabalina, é um pouco melhor, dependendo do nome comercial que ele apresenta.   Não sou médica, mas já usei os dois e a Pregabalina, causa muita dependência, não é fácil de tirar, embora os médicos digam o contrário.  Vá em outros médicos e verifique essas prescrições tuas.  Abraços e tenha muita saúde!",
+        "like_count": 0,
+        "timestamp": 1788908100
+      },
+      {
+        "author": "@Carlitos10-Decar",
+        "text": "Vamos fazer tudo que o PT quer se não o PT VOLTA! Vamos soltar o lula se não O LULA VOLTA! \n\n“Ahh, fresh lies” - Pursuer, DoD",
+        "like_count": 0,
+        "timestamp": 1788908040
+      },
+      {
+        "author": "@henriquefelixti",
+        "text": "Lula já perdeu, não sou a favor de Flávio nem de político nenhum mas se for pra tirar esse bandido do poder qualquer um menos Renan é válido.",
+        "like_count": 1,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@LucianoRodrigopirespinto",
+        "text": "Ironia no titulo😅",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@silver6762",
+        "text": "MEUUUUUUUUUUUUUH PRESUNTO 🐂",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@Макаров.307",
+        "text": "Nando, eu tomava 150 mg se sertralina e cloridrato de lítio. Fodeu meu estômago. Cuidado.",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@tadare4480",
+        "text": "Quem diria que o “Beu ministro”, o “bastião da democracia” Alexandre de Anais seria corrupto 😮",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@LorenaRaianeMelo",
+        "text": "2026",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@kevinsilva2999",
+        "text": "melhor ele doq lula",
+        "like_count": 1,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@DanielJeffersonn",
+        "text": "NANDO vc está com neuralgia do trigêmeo, procure dr Pedro Bonassoli em Curitiba PR - CURTAM ESSE COMENTÁRIO PRA QUE ELE PROCURE MAIS SOBRE.",
+        "like_count": 1,
+        "timestamp": 1788908400
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@precimartins2931",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "😢"
+      },
+      {
+        "autor": "@LorenaRaianeMelo",
+        "likes": 0,
+        "h_char": 1.5,
+        "chars": 4,
+        "emoji_puro": false,
+        "texto": "2026"
+      },
+      {
+        "autor": "@bitlifestudio7754",
+        "likes": 0,
+        "h_char": 2.25,
+        "chars": 41,
+        "emoji_puro": false,
+        "texto": "Bolsa caneta azul kkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@silver6762",
+        "likes": 0,
+        "h_char": 2.28,
+        "chars": 27,
+        "emoji_puro": false,
+        "texto": "MEUUUUUUUUUUUUUH PRESUNTO 🐂"
+      },
+      {
+        "autor": "@austelift",
+        "likes": 0,
+        "h_char": 2.78,
+        "chars": 19,
+        "emoji_puro": false,
+        "texto": "e chega de bebabah!"
+      },
+      {
+        "autor": "@Haijetski",
+        "likes": 0,
+        "h_char": 2.81,
+        "chars": 7,
+        "emoji_puro": false,
+        "texto": "Prometa"
+      },
+      {
+        "autor": "@LucianoRodrigopirespinto",
+        "likes": 0,
+        "h_char": 3.04,
+        "chars": 17,
+        "emoji_puro": false,
+        "texto": "Ironia no titulo😅"
+      },
+      {
+        "autor": "@kevinsilva2999",
+        "likes": 0,
+        "h_char": 3.08,
+        "chars": 19,
+        "emoji_puro": false,
+        "texto": "melhor ele doq lula"
+      },
+      {
+        "autor": "@danielsouzahp",
+        "likes": 0,
+        "h_char": 3.08,
+        "chars": 19,
+        "emoji_puro": false,
+        "texto": "Boa semana a todos."
+      },
+      {
+        "autor": "@cassioluisriboli",
+        "likes": 0,
+        "h_char": 3.17,
+        "chars": 28,
+        "emoji_puro": false,
+        "texto": "esse é o pior dos bolsonaros"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@filosofocomfotodeanimenope4347",
+        "likes": 0,
+        "h_char": 5.01,
+        "chars": 158,
+        "emoji_puro": false,
+        "texto": "Nando pq vc não faz o react daqueles vídeos do Nando do futuro \"VIM DO FUTURO DIZER: LULA GANHOU AS ELEIÇÕES!\", e ver o que vc acertou e o que não previa kkkk"
+      },
+      {
+        "autor": "@DanielJeffersonn",
+        "likes": 0,
+        "h_char": 4.99,
+        "chars": 139,
+        "emoji_puro": false,
+        "texto": "NANDO vc está com neuralgia do trigêmeo, procure dr Pedro Bonassoli em Curitiba PR - CURTAM ESSE COMENTÁRIO PRA QUE ELE PROCURE MAIS SOBRE."
+      },
+      {
+        "autor": "@Comentando468",
+        "likes": 0,
+        "h_char": 4.95,
+        "chars": 4748,
+        "emoji_puro": false,
+        "texto": "Neste momento, só posso ter dinheiro pra fazer o curso se conseguir vender esses DVDs. Vendo todo o lote por 1.000 reais.\nNão estou pedindo que alguém pague o curso pra mim, pois nunca pedi nada a ninguém, nem lamento sobre minha vida, só quero ter dinheiro pra pagar esse curso. Sei que poucos compram DVDs, então comprem para pegar alguns do lote e joguem o resto no lixo. Parece que sou um dos poucos que quer fazer esse curso, e só terei o dinheiro se vender isso.\n\nTrilogia O Cavaleiro das Trevas (edição especial duplo)\nTrilogia Homem-Aranha\nTrilogia O Poderoso Chefão\nQuadrilogia Indiana Jones\n\nAliens: O Resgate (lacrado)\nAliens vs Predador (duplo)\nEu, Robô (duplo)\nSpartacus (55° aniversário)\nBastardos Inglórios\nOs 8 Odiados\nCorra\nO Exterminador do Futuro 2\nNo Limite do Amanhã\nBaby Driver\nDrive (lacrado)\nNocaute (lacrado)\nPoltergeist: O Fenômeno (versão estendida) (lacrado)\nAs Aventuras de Paddington (lacrado)\nAs Aventuras de Pi\nHancock (versão estentida)\nKing Kong (2005)\nGodzilla (2014)\nCírculo de Fogo (2014)\nCírculo de Fogo (2003)\nO Nome da Rosa\nA Invenção de Hugo\nKundun\nGigantes de Aço\nKaraté Kid (2011)\nPríncipe da Pérsia: As Areias do Tempo\nMinhas Adoráveis Ex-namoradas (lacrado)\nQuadrophenia (lacrado)\nColossal (lacrado)\nCensura Máxima (lacrado)\nRedes de Crime (lacrado)\nCrime Passional (lacrado)\nSem Destino (lacrado)\nPrazer em Matar-me (lacrado)\nA Garota de Petrovka (lacrado)\nO Dono da Noite (lacrado)\nSentimentos que Curam (lacrado)\nUm Bom Ano (lacrado)\nAmante a Domicílio (lacrado)\nComplicações do Amor (lacrado)\nSerá Que? (lacrado)\nSoundtrack (lacrado)\nA Canção do Arizona (lacrado)\nBarril de Pólvora (lacrado)\nO Prisioneiro de Zenda (lacrado)\nQuase Deuses\nTrainspotting\nO Ilusionista (lacrado)\nStallone Risco Total (lacrado)\nGarantia de Morte (lacrado)\nColheita Maldita (lacrado)\nA Pequena Loja Dos Horrores (lacrado)\nHammett: Mistério em Chinathown (lacrado)\nQuero Ser John Malkovich (lacrado)\nAdolescente (lacrado)\nOs Quatro Desconhecidos (lacrado)\nUm Segredo Entre Nós (lacrado)\nCódigo de Honra (lacrado)\nEfeito Dominó (lacrado)\nA Vítima Perfeita (lacrado)\nNa Época do Ragtime (lacrado)\nDeu A Louca No Mundo (lacrado)\nAdorável Professor (lacrado)\nCorações Em Conflito (lacrado)\nSimplesmente Feliz (lacrado)\nNed Kelly (lacrado)\nDavid e Golias\n\nKubo e as Cordas Mágicas (lacrado)\nRango (versão estentida)\nToy Story 3\nAs Aventuras de Tintin\nOs Smurfs (2011) (duplo)\nOs Smurfs e a Flauta Mágica\nKung-fu Panda\nKung-fu Panda 2\nKung-fu Panda e os Segredos dos Mestres + Os Segredos dos 5 Furiosos\nKung-fu Panda 3 (lacrado)\nTrolls + O Poderoso Chefinho (lacrado)\nAs Aventuras do Capitão Cueca (lacrado)\nCada Um Na Sua Casa (lacrado)\nTurbo (lacrado)\nGato de Botas\nTurma da Mônica e a Fonte da Juventude\nTurma da Mônica e o Guarda-Chuva Voador\nTurma da Mônica e a Sereia do Rio\nChaves: A Série Animada Vol. 2\nChaves: A Série Animada Vol. 3\nBob Esponja: Bagunça No Fundo Do Mar (lacrado)\nPernalonga: O Filme (lacrado)\nAngry Birds: O Filme (lacrado)\nO Bicho Vai Pegar\nO Bicho Vai Pegar 3 (+ livreto)\nA Era do Gelo 4\nA Era do Gelo 5: O Big Bang (lacrado)\nFesta No Céu (lacrado)\nAsterix e os Vikings (lacrado)\nGarfileld: O Filme\nA Princesa e o Piloto (lacrado)\nHappy Feet: O Pinguin\nBen 10: A Corrida Contra O Tempo\n\nHomem de Ferro 2\nHomem de Ferro 2 (duplo)\nCapitão América: O Primeiro Vingador\nOs Vingadores\nO Espetacular Homem-Aranha\nHoward o Pato\nHulk vs Wolverine e Hulk vs Thor (lacrado)\nOs Novos Vingadores (lacrado)\nOs Vingadores: os Super Heróis Mais Poderosos da Terra Vol. 1\nOs Vingadores: os Super Heróis Mais Poderosos da Terra Vol. 2\nHomem de Ferro: A Série Animada (1966) Vol. 1\nWatchmen\nLanterna Verde\nO Homem de Aço\nSuperman (1941)\nSuperman/Shazam: O Retorno do Adão Negro (DC Showcase Spectro, Arqueiro Verde, Jonah Rex)\nSuperman/Batman: Apocalypse\nBatman: Ano Um (DC Showcase Mulher Gato)\nA Morte do Superman\nMulher Maravilha (edição comemorativa)\nBatman: Assalto a Arkhan\nLiga da Justica: Ponto de Ignição\nLiga da Justica: Guerra\nDC Super Hero Girls: Heroina do Ano (lacrado)\nLego DC Super Hero Girls: Controle Mental (lacrado)\nLego Liga da Justica: Combate Cósmico (lacrado)\n\nKiss: Live At budokan (lacrado)\nJoe Satriani: Shot Live In Anaheim (lacrado)\nGigantes do Samba\nLeonardo 30 Anos\nLatino 10 Anos\nPaula Fernandes\nLuan Santana Ao Vivo no Rio\n\nLuan Santana (CD)\nLuan Santana (CD duplo)\nAvenida Brasil (CD)\nGaragem do Faustão (CD)\nNatal em Família (CD)\nNatal de Cavaquinho (CD)\n\n30 títulos dos Trapalhões (pirara)\nFilmes, animações e shows diversos (pirara)\n\nTambém tenho HQs:\n\nBatgirl Renascimento Vol. 1: R$30\nDetective Comics DC Renascimento (edições mensais de 2 a 9): tudo por R$50.\n\nInteressados comentem aqui que acho um jeito de me comunicar, pois o YouTube apagou o comentário com o meu contato."
+      },
+      {
+        "autor": "@NandoMouraOficial",
+        "likes": 0,
+        "h_char": 4.85,
+        "chars": 146,
+        "emoji_puro": false,
+        "texto": "Mestres do Capitalismo, edição final.\nhttps://mestresdocapitalismo.com.br/mdcefyt\n\nNando Moura por aí:\nhttps://www.youtube.com/watch?v=xa-QDz0QgVw"
+      },
+      {
+        "autor": "@wagnerschiavon5155",
+        "likes": 0,
+        "h_char": 4.61,
+        "chars": 147,
+        "emoji_puro": false,
+        "texto": "Boa Noite Nando Moura... Sensacional, Maravilhoso e Incrível Conteúdo!!! Tenha uma Excelente Terça-Feira... TMJ Sempre!!! Like... 😎😁😃📱💁📺🎥🎬🎮🕹️💿📼👊✌️👍"
+      },
+      {
+        "autor": "@ricardobenites6026",
+        "likes": 0,
+        "h_char": 4.6,
+        "chars": 57,
+        "emoji_puro": false,
+        "texto": "26:10 é que esses templos foram construídos “pá god”. HÁ!"
+      },
+      {
+        "autor": "@Carlitos10-Decar",
+        "likes": 0,
+        "h_char": 4.58,
+        "chars": 125,
+        "emoji_puro": false,
+        "texto": "Vamos fazer tudo que o PT quer se não o PT VOLTA! Vamos soltar o lula se não O LULA VOLTA! \n\n“Ahh, fresh lies” - Pursuer, DoD"
+      },
+      {
+        "autor": "@MacMcCartney",
+        "likes": 0,
+        "h_char": 4.45,
+        "chars": 1878,
+        "emoji_puro": false,
+        "texto": "Nando, eu não fiquei neste canal todos estes anos simplesmente para ver você lutar contra o sistema. Rimos muito e também choramos muito. Anos atrás, você até fez um vídeo com um comentário meu. Estive contigo em muitos altos e baixos. Estive nos Mestres, estive no Clube do Valor, estive contigo no RPG à espera do desenrolar da aventura — até pedi que pudessem ser aventuras \"bem diferentinhas\" e mais curtas, abordando temas cotidianos de maneira inteligente e didática.\n\nEu gostaria de ver o canal vivo e continuar contigo no meu cotidiano até o final dos tempos. Você não precisa ficar sempre na mesma tecla; pode falar de política vez ou outra. O que eu gostaria, de fato, é de ter a sua companhia honesta. Você nunca me pediu um centavo e nem me enganou. Então, por que sair? Apenas mude o formato. Reinvente-se, descubra-se!\n\nAs pessoas que estão aqui estão pelo Nando Moura. Pelo Fernando. Nosso amigo que, apesar de nunca termos nos encontrado pessoalmente, sempre esteve conosco. Você não me conhece e eu não te conheço, mas, de alguma forma, nós nos conhecemos. E sou grato por isso.\n\nSe tiver de partir, eu entenderei. Mas muitas pessoas precisam da sua luz. Este país carece de pessoas que tenham alguma relevância e que sejam corretas. Perder você é como fechar a caixa de Pandora para muitos. Alguns aqui no canal vêm para almoçar contigo porque sabem que estão passando esse tempo com quem lhes quer bem — alguém que sabemos que, apesar de falho, não nos deseja o mal.\n\nEnfim, pense bem. A decisão é sua, mas eu já desisti de muita coisa na minha vida e nunca desisti de fazer o bem ao próximo. Nos tempos de hoje, muita gente precisa de um gesto, de uma mensagem, de um apoio ou de um pouco de atenção. Você é mais importante na vida das pessoas do que sequer consegue imaginar.\n\nFica com Deus, irmão de batalha. Do começo ao fim. Que seja a vontade do Senhor."
+      },
+      {
+        "autor": "@precimartins2931",
+        "likes": 0,
+        "h_char": 4.44,
+        "chars": 123,
+        "emoji_puro": false,
+        "texto": "Tô triste porque acho que tudo vai dar em nada. Até mesmo lá no STF. O Alexandre de moraes tem mtas articulações políticas."
+      },
+      {
+        "autor": "@Maria-rIIdII",
+        "likes": 0,
+        "h_char": 4.43,
+        "chars": 484,
+        "emoji_puro": false,
+        "texto": "Nando, procure ver esse Cloridrato de Sertralina, o Zoloft.  Serve para te dar mais ansiedade ainda. Pois eu já tomei por muito tempo para uma depressão difícil de conter.  Já o Pregabalina, é um pouco melhor, dependendo do nome comercial que ele apresenta.   Não sou médica, mas já usei os dois e a Pregabalina, causa muita dependência, não é fácil de tirar, embora os médicos digam o contrário.  Vá em outros médicos e verifique essas prescrições tuas.  Abraços e tenha muita saúde!"
+      }
+    ]
+  }
+}

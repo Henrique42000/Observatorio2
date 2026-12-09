@@ -1,0 +1,2280 @@
+{
+  "video_id": "CkWK3xYDI4Y",
+  "gerado_em": "2026-11-09 03:35:32 BRT",
+  "total_comentarios": 6325,
+  "autores_unicos": 2825,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "coletado": false,
+    "motivo": "campo 'likes' ausente ou zerado em toda a base (coleta antiga)",
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0,
+    "maximo": 0,
+    "gini": null,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": null,
+    "concentracao_top10_pct": null,
+    "concentracao_top10pct_pct": null
+  },
+  "threads": {
+    "comentarios_raiz": 6325,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@gabrielsimoes6245",
+        "comentarios": 83
+      },
+      {
+        "autor": "@mrnononono3",
+        "comentarios": 47
+      },
+      {
+        "autor": "@douglascastellobranco",
+        "comentarios": 40
+      },
+      {
+        "autor": "@C4rl0s011",
+        "comentarios": 37
+      },
+      {
+        "autor": "@vitor76890",
+        "comentarios": 35
+      },
+      {
+        "autor": "@_Constelado",
+        "comentarios": 35
+      },
+      {
+        "autor": "@cleberfreitas23",
+        "comentarios": 34
+      },
+      {
+        "autor": "@fer-iq4yr",
+        "comentarios": 33
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 3894,
+      "escarnio": 1581,
+      "indignacao": 354,
+      "tecnico": 306,
+      "elogio": 190
+    },
+    "percentual": {
+      "neutro": 61.6,
+      "escarnio": 25.0,
+      "indignacao": 5.6,
+      "tecnico": 4.8,
+      "elogio": 3.0
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 1070,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 403,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 117,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 51,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 36,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "TSE",
+      "mencoes": 31,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "STF",
+      "mencoes": 11,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Urna eletrônica",
+      "mencoes": 7,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 4,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 3,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Carlos Bolsonaro",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Donald Trump",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "André Mendonça",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Cauê Moura",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 78,
+    "comentarios_distintos": 65,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "01:30",
+        "segundos": 90,
+        "autor": "@ViAzuaga",
+        "likes": 0,
+        "texto": " @fabioibafabio  A \"prova material\": 1:30h de áudio da Spectro Cinza falando merda, ela é assessora do Nando Moura porque fez uma call com ele de 1h kkkkkkkkkkkkkkkkkk a cara nem treme. Ou você é MUITO BURRO ou você SABE"
+      },
+      {
+        "minuto": "02:50",
+        "segundos": 170,
+        "autor": "@VeredasEternas",
+        "likes": 0,
+        "texto": "As 2:50h mais cumprida da vida do Igor"
+      },
+      {
+        "minuto": "03:02",
+        "segundos": 182,
+        "autor": "@Operário-Problemático",
+        "likes": 0,
+        "texto": "3:02 rapazeada"
+      },
+      {
+        "minuto": "03:24",
+        "segundos": 204,
+        "autor": "@carlosvinhas4266",
+        "likes": 0,
+        "texto": "03:24"
+      },
+      {
+        "minuto": "03:54",
+        "segundos": 234,
+        "autor": "@KamenRider-BR",
+        "likes": 0,
+        "texto": "3:54 Igor acreditando no Bafudo kkkkkkkkk"
+      },
+      {
+        "minuto": "03:54",
+        "segundos": 234,
+        "autor": "@Bardanha",
+        "likes": 0,
+        "texto": "3:54 vergonha ou arrependimento?"
+      },
+      {
+        "minuto": "05:00",
+        "segundos": 300,
+        "autor": "@slashmckagan8207",
+        "likes": 0,
+        "texto": " @eu.pauloneto  ter que acordar às 05:00 da madrugada para trabalhar por R$ 1.600,00 e pegar ônibus lotado é muito ruim"
+      },
+      {
+        "minuto": "05:56",
+        "segundos": 356,
+        "autor": "@997RDS",
+        "likes": 0,
+        "texto": "05:56 aqui ele fala sobre ele mesmo e seu grupo kk"
+      },
+      {
+        "minuto": "06:10",
+        "segundos": 370,
+        "autor": "@Leandro_21",
+        "likes": 0,
+        "texto": "Assiste o vídeo dos vazamentos do grupo de planejamento do Nando que saiu hoje. O gordinho que entrou no lugar do Nando pra falar ai no flow apareceu no vídeo, minuto 6:10. Tire suas próprias conclusões"
+      },
+      {
+        "minuto": "06:10",
+        "segundos": 370,
+        "autor": "@Leandro_21",
+        "likes": 0,
+        "texto": "Você que se nega a ver a realidade. Vai ver o vídeo dos vazamentos das reuniões do grupo do Nando Moura. O gordinho que apareceu ai no flow e sentou no lugar do Nando esta no inicio do vídeo, minuto 6:10 pra ser preciso."
+      },
+      {
+        "minuto": "06:10",
+        "segundos": 370,
+        "autor": "@Leandro_21",
+        "likes": 0,
+        "texto": "é pq tem video dessa galera assumindo que faz falsa acusação sobre o MBL. Vai la no video, minuto 6:10 e tire suas conclusões. O gordinho que apareceu ai no flow ta la todo cagado pq descobriram o perfil falso dele kkkkk"
+      },
+      {
+        "minuto": "06:10",
+        "segundos": 370,
+        "autor": "@shakaloficial1",
+        "likes": 0,
+        "texto": "Esse Gustavo foi desmascarado no vídeo de hoje cedo do Arthur. Ai agora ele vem todo de judeu, mansinho e falando que se forem atrás dele, estão perseguindo um judeu kkkkkkkkkkkk Descobriram que ele tinha uma conta fake "
+      },
+      {
+        "minuto": "08:11",
+        "segundos": 491,
+        "autor": "@carolinapires325",
+        "likes": 0,
+        "texto": "8:11 Que isso cara??? 😅😅😅😅 o Igor sabe que esse assunto já deu ruim."
+      },
+      {
+        "minuto": "08:52",
+        "segundos": 532,
+        "autor": "@997RDS",
+        "likes": 0,
+        "texto": "08:52 são públicos e foi o Próprio MBL q fez a denúncia.\nPera aí?\nO MBL pediu pra investigar eles mesmos?\nEntão ou eles que não devem nada ou eles desconfiam que tem alguém infiltrado não é mesmo?\nKkkkkk\nApaga meu coment"
+      },
+      {
+        "minuto": "12:34",
+        "segundos": 754,
+        "autor": "@997RDS",
+        "likes": 0,
+        "texto": "12:34 uma semana conversando com mais de mil pessoas***"
+      },
+      {
+        "minuto": "13:26",
+        "segundos": 806,
+        "autor": "@997RDS",
+        "likes": 0,
+        "texto": "13:26 se realmente houve ameaça onde estão as provas? Cadê a denúncia na polícia? Cadê o processo?\nEntão o Senhor supper ponderado e honesto Nando q processa todo mundo pelos motivos mais levianos resolveu não fazer nada"
+      },
+      {
+        "minuto": "13:40",
+        "segundos": 820,
+        "autor": "@jpguilherme2019",
+        "likes": 0,
+        "texto": "13:40 😂😂😂😂😂"
+      },
+      {
+        "minuto": "13:45",
+        "segundos": 825,
+        "autor": "@o_mateuscampos",
+        "likes": 0,
+        "texto": "13:45 - Esperando ansiosamente pros animadores do YouTube animarem isso aqui kkkkk"
+      },
+      {
+        "minuto": "13:51",
+        "segundos": 831,
+        "autor": "@tourporca4199",
+        "likes": 0,
+        "texto": "13:51 Arthur queria os ossos da veia 😂😂😂😂😂"
+      },
+      {
+        "minuto": "14:28",
+        "segundos": 868,
+        "autor": "@Musashi.1350",
+        "likes": 0,
+        "texto": "​​ @luasguaru  Seu comentário não está aparecendo mais, porém eu fui atrás do trecho e achei, está no canal do Nando Moura, pois o MBL tem 1 bilhão de lives e cortes e eu não sei qual é o exato, mas sabia onde o trecho q"
+      },
+      {
+        "minuto": "14:45",
+        "segundos": 885,
+        "autor": "@Musashi.1350",
+        "likes": 0,
+        "texto": "​​ @luasguaru  Seu comentário não está aparecendo mais, porém eu fui atrás do trecho e achei, está no canal do Nando Moura, pois o MBL tem 1 bilhão de lives e cortes e eu não sei qual é o exato, mas sabia onde o trecho q"
+      },
+      {
+        "minuto": "16:50",
+        "segundos": 1010,
+        "autor": "@997RDS",
+        "likes": 0,
+        "texto": "16:50 apresenta p noix kkkkkkkkkkk based😏💪"
+      },
+      {
+        "minuto": "17:00",
+        "segundos": 1020,
+        "autor": "@rodrigosantana9199",
+        "likes": 0,
+        "texto": "17:00 esclarecendo as mentiras do Nando, todas essas \"acusações\" foram os membros do MBL fazendo conjecturas de coisas que eles poderiam usar contra o Nando caso estivessem dispostos a copiar o seu modus operandi, porque"
+      },
+      {
+        "minuto": "17:34",
+        "segundos": 1054,
+        "autor": "@997RDS",
+        "likes": 0,
+        "texto": "17:34 o cara não sabe nem o significado jurídico de turismo sexual kk esquerdista é assim né, imoutam crimes sem nem saber oque é, só repete qualquer merda q ouve por ai"
+      },
+      {
+        "minuto": "17:50",
+        "segundos": 1070,
+        "autor": "@felipedepaula7077",
+        "likes": 0,
+        "texto": "17:50"
+      },
+      {
+        "minuto": "18:48",
+        "segundos": 1128,
+        "autor": "@gilisgil1823",
+        "likes": 0,
+        "texto": "18:48 igor não fale a verdade 🤣😁"
+      },
+      {
+        "minuto": "19:20",
+        "segundos": 1160,
+        "autor": "@997RDS",
+        "likes": 0,
+        "texto": "19:20 não é porque a gente sabe o contexto real q vc tenta distorcer... E mesmo q fosse real, tudo certo, é bem mais justo doque fazer panelinha pra matar alguém não é? O cara q tem q instrumentalizar uma garota ferra da"
+      },
+      {
+        "minuto": "20:37",
+        "segundos": 1237,
+        "autor": "@semnome-yx9rj",
+        "likes": 0,
+        "texto": "20:37 oloco gestação de 1 ano ;-;"
+      },
+      {
+        "minuto": "23:35",
+        "segundos": 1415,
+        "autor": "@NathanLourenco-od2xj",
+        "likes": 0,
+        "texto": "23:35 aqui ele só mentiu... O Guto está entre os mais econômicos. NÃO ACREDITEM EM MIM, PESQUISEM"
+      },
+      {
+        "minuto": "25:17",
+        "segundos": 1517,
+        "autor": "@The_Cricket_is_Back",
+        "likes": 0,
+        "texto": "É Nando, aqui não apagam comentários😂\nToda a semana é \"última semana na NET\"😂\n25:17 \nJamais votaria em quem se diz cristão e defende aborto.\nTambém, vale ressaltar, que jamais daria ouvidos a quem se diz cristão e age co"
+      },
+      {
+        "minuto": "25:39",
+        "segundos": 1539,
+        "autor": "@GUILHERMEMARTINS1996",
+        "likes": 0,
+        "texto": "25:39 só o público adolescente que nem vota  nele acredita nisso, tem que ser muito tonto"
+      },
+      {
+        "minuto": "29:55",
+        "segundos": 1795,
+        "autor": "@MarshallLaw369",
+        "likes": 0,
+        "texto": "29:55 parte q parei"
+      },
+      {
+        "minuto": "31:23",
+        "segundos": 1883,
+        "autor": "@Br_Comum",
+        "likes": 0,
+        "texto": "31:23  Isso é o que você esta procurando."
+      },
+      {
+        "minuto": "31:50",
+        "segundos": 1910,
+        "autor": "@gabrielxsalad",
+        "likes": 0,
+        "texto": "AHAHAHAHAHAHA 31:50 mano eu to morrendo de rir, caralho mano AHHA o nando se superou nesse podcast sem maldade"
+      },
+      {
+        "minuto": "31:50",
+        "segundos": 1910,
+        "autor": "@MissionárioChristyan",
+        "likes": 0,
+        "texto": "Coloca o video em 31:50 e me explica como isso pode ser normal? Imagina aí o Enéas fazendo esse tipo de coisa"
+      },
+      {
+        "minuto": "31:50",
+        "segundos": 1910,
+        "autor": "@layozito",
+        "likes": 0,
+        "texto": "você tá procurando isso: 31:50"
+      },
+      {
+        "minuto": "31:50",
+        "segundos": 1910,
+        "autor": "@paulorockz6899",
+        "likes": 0,
+        "texto": "Isso parece confortável pra você? 31:50\nMomento que o Igor até murchou ao perceber que tava diante de um louco e teria que aguentar isso por quase 3 horas."
+      },
+      {
+        "minuto": "31:50",
+        "segundos": 1910,
+        "autor": "@Sebastian-10k",
+        "likes": 0,
+        "texto": "31:50 KKKKKKKKK"
+      },
+      {
+        "minuto": "31:51",
+        "segundos": 1911,
+        "autor": "@arthurbatista9709",
+        "likes": 0,
+        "texto": "31:51 MANO KKKKKKKKKKKKKK EU ME KGUEI DE RIR."
+      },
+      {
+        "minuto": "31:51",
+        "segundos": 1911,
+        "autor": "@Pedalador",
+        "likes": 0,
+        "texto": "31:51"
+      },
+      {
+        "minuto": "31:52",
+        "segundos": 1912,
+        "autor": "@Rikkiota",
+        "likes": 0,
+        "texto": "Eu também não gosto do MBL, mas isso aqui 31:52 não é um comportamento de alguém normal da cabeça. Esse Nando não tá puro não."
+      },
+      {
+        "minuto": "31:52",
+        "segundos": 1912,
+        "autor": "@mengaovapoo5349",
+        "likes": 0,
+        "texto": "31:52 mano kkkkkkkkkkk"
+      },
+      {
+        "minuto": "31:53",
+        "segundos": 1913,
+        "autor": "@edermartins9682",
+        "likes": 0,
+        "texto": "31:53 - Nando Moura coringando de 4"
+      },
+      {
+        "minuto": "31:58",
+        "segundos": 1918,
+        "autor": "@enricotomaz7585",
+        "likes": 0,
+        "texto": "O que o Igor fala no minuto 31:58 ?\n\n\nEu entendi \"Não tava escrito isso\". É isso mesmo ?"
+      },
+      {
+        "minuto": "32:00",
+        "segundos": 1920,
+        "autor": "@mikaelmmatos20",
+        "likes": 0,
+        "texto": "32:00 queria mto saber o que o Igor falou para esse maluco."
+      },
+      {
+        "minuto": "32:19",
+        "segundos": 1939,
+        "autor": "@games_fininho",
+        "likes": 0,
+        "texto": "32:19 MDS senti constrangimento pelo Igor ter que ficar aguentando um mlk barbado maluco surtado que nem Loko gritando. Esse cara é uma piada de si mesmo MDS."
+      },
+      {
+        "minuto": "32:42",
+        "segundos": 1962,
+        "autor": "@nick035-x5l",
+        "likes": 0,
+        "texto": "32:42 vergonha alheia, pqp"
+      },
+      {
+        "minuto": "32:48",
+        "segundos": 1968,
+        "autor": "@Mrbattaglia3a",
+        "likes": 0,
+        "texto": "32:48 \"se arrependimento matasse\""
+      },
+      {
+        "minuto": "32:50",
+        "segundos": 1970,
+        "autor": "@helciochaves1982",
+        "likes": 0,
+        "texto": "Esse cara é nojento. Fico imaginando ele chegando lá, triste e acabado (sabemos exatamente o motivo, na real, borrado não por achar que vai apanha, ne? kkkk, será porque ele só tem o caminho de dobrar a aposta? E ta com "
+      },
+      {
+        "minuto": "33:03",
+        "segundos": 1983,
+        "autor": "@MarcoAlvim",
+        "likes": 0,
+        "texto": "33:03 kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "33:25",
+        "segundos": 2005,
+        "autor": "@love_minus_zero",
+        "likes": 0,
+        "texto": "33:25 A cara do Igor nessa hora, hahaha."
+      },
+      {
+        "minuto": "34:00",
+        "segundos": 2040,
+        "autor": "@EmpresaSoul",
+        "likes": 0,
+        "texto": "Sendo sincero. Foi um dos podcasts mais vergonha alheia que ja vi. Me senti mal em algumas partes como em 34:00 por ai e 1:14:30\nTa foda chegar ate o final. O cara é totalmente biluteteia das ideias kkkk\nAte o igor nao t"
+      },
+      {
+        "minuto": "34:50",
+        "segundos": 2090,
+        "autor": "@Thfb_21",
+        "likes": 0,
+        "texto": "34:50 Momento Constrangedor"
+      },
+      {
+        "minuto": "34:50",
+        "segundos": 2090,
+        "autor": "@juggernog1157",
+        "likes": 0,
+        "texto": "irmão voce ainda acredita nesse cara depois do que ele fez no minuto 34:50 ? completamente dodói"
+      },
+      {
+        "minuto": "34:50",
+        "segundos": 2090,
+        "autor": "@LucasRodrigues-f6i8n",
+        "likes": 0,
+        "texto": "34:50"
+      },
+      {
+        "minuto": "34:50",
+        "segundos": 2090,
+        "autor": "@Thfb_21",
+        "likes": 0,
+        "texto": "34:50 Momento que Igor se arrepende de convidar Nando Moura"
+      },
+      {
+        "minuto": "34:50",
+        "segundos": 2090,
+        "autor": "@tainachaves7302",
+        "likes": 0,
+        "texto": "34:50 Na boa, o Nando tá doente, cara."
+      },
+      {
+        "minuto": "34:52",
+        "segundos": 2092,
+        "autor": "@artursouto8525",
+        "likes": 0,
+        "texto": "34:52 pra quem quer ver o Nando Moura de 4"
+      },
+      {
+        "minuto": "34:52",
+        "segundos": 2092,
+        "autor": "@fernandomarques4986",
+        "likes": 0,
+        "texto": "34:52 WTF????????????????????????????????"
+      },
+      {
+        "minuto": "34:54",
+        "segundos": 2094,
+        "autor": "@ocaaiocesar",
+        "likes": 0,
+        "texto": "34:54 o auge pra quem não viu kkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "35:00",
+        "segundos": 2100,
+        "autor": "@ElessandroGonzaga",
+        "likes": 0,
+        "texto": "35:00 ahauhuahauahu sensacional kkkkkkkkkkkkkkkkkk POTY!!"
+      },
+      {
+        "minuto": "35:00",
+        "segundos": 2100,
+        "autor": "@Henrique-df19",
+        "likes": 0,
+        "texto": "35:00 pqp!!?!?!?!?"
+      },
+      {
+        "minuto": "35:00",
+        "segundos": 2100,
+        "autor": "@KrishnaFGC",
+        "likes": 0,
+        "texto": "35:00 Era assim que ele queria estar com o mamãe falei."
+      },
+      {
+        "minuto": "35:00",
+        "segundos": 2100,
+        "autor": "@jacksonSSilveira",
+        "likes": 0,
+        "texto": "Me agradeçam depois 35:00 hahahahahaha"
+      },
+      {
+        "minuto": "35:10",
+        "segundos": 2110,
+        "autor": "@helciochaves1982",
+        "likes": 0,
+        "texto": "Esse cara é nojento. Fico imaginando ele chegando lá, triste e acabado (sabemos exatamente o motivo, na real, borrado não por achar que vai apanha, ne? kkkk, será porque ele só tem o caminho de dobrar a aposta? E ta com "
+      },
+      {
+        "minuto": "35:20",
+        "segundos": 2120,
+        "autor": "@osmomentoshistoricos",
+        "likes": 0,
+        "texto": "Cara como um cara vai no teu podcast e te trata assim 35:20"
+      },
+      {
+        "minuto": "35:49",
+        "segundos": 2149,
+        "autor": "@tortolorence2945",
+        "likes": 0,
+        "texto": "Pausa no frame 35:49\n\nNão tem expressão melhor que defina ver um insano gritando em seu podcast."
+      },
+      {
+        "minuto": "35:53",
+        "segundos": 2153,
+        "autor": "@jamesleged9964",
+        "likes": 0,
+        "texto": "Minuto 35:53 O igor pensando caralho que porra é essa!"
+      },
+      {
+        "minuto": "46:00",
+        "segundos": 2760,
+        "autor": "@urssoz",
+        "likes": 0,
+        "texto": "46:00 O maluco está literalmente citando a Bíblia..."
+      },
+      {
+        "minuto": "46:00",
+        "segundos": 2760,
+        "autor": "@felipegomes2030",
+        "likes": 0,
+        "texto": "46:00 Se quiser falemos dessa parte, porque o Lixo é mentiroso ao extremo. Se quiser pegamos até o contexto. Fico a disposição se quiser falar de ponto a ponto o que o canalha fala."
+      },
+      {
+        "minuto": "46:07",
+        "segundos": 2767,
+        "autor": "@Gotei-1331",
+        "likes": 0,
+        "texto": "46:07 realmente, ele ta maluco...."
+      },
+      {
+        "minuto": "47:20",
+        "segundos": 2840,
+        "autor": "@saggeo",
+        "likes": 0,
+        "texto": "Que maconha estragada é essa 47:20"
+      },
+      {
+        "minuto": "49:00",
+        "segundos": 2940,
+        "autor": "@rodrigosantana9199",
+        "likes": 0,
+        "texto": "49:00 mas de fato não conseguiram tirar diversos vídeos do canal do Nando Moura sob a alegação de falsa calúnia, difamação e imputação de crimes? Por que ele omitiu essa parte? A justiça só é justa quando o convém como n"
+      },
+      {
+        "minuto": "50:55",
+        "segundos": 3055,
+        "autor": "@2ΕΖ",
+        "likes": 0,
+        "texto": "​50:55"
+      },
+      {
+        "minuto": "51:11",
+        "segundos": 3071,
+        "autor": "@2ΕΖ",
+        "likes": 0,
+        "texto": "​​ @Fernanda_Medeiros Você conseguiria me explicar essa parte?   51:11\nO louco é quem expõe e não quem é exposto, estranho...\n\nO que eu vejo no Nando não é loucura e sim indignação."
+      },
+      {
+        "minuto": "52:00",
+        "segundos": 3120,
+        "autor": "@lucaix2645",
+        "likes": 0,
+        "texto": "52:00 Lendo a parte da sua defesa, Nando Criminoso Moura?"
+      },
+      {
+        "minuto": "52:10",
+        "segundos": 3130,
+        "autor": "@wellingtonp.santos4923",
+        "likes": 0,
+        "texto": "52:10 \"Para o monark chegar e falar você passou dos limites é porque o baguio foi foda\"😂😂😂"
+      },
+      {
+        "minuto": "56:45",
+        "segundos": 3405,
+        "autor": "@shin2164",
+        "likes": 0,
+        "texto": "56:45"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.925,
+    "h_char_mediana": 4.08,
+    "abaixo_limiar_sintetico": 155,
+    "reacao_afetiva_sem_conteudo": 70
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgzSWdu3jk3BusxkLCl4AaABAg",
+        "parent": "root",
+        "text": "Coitado do Igor",
+        "like_count": 0,
+        "author_id": "UCJTdS8VGOguAtEFKqEX0c7w",
+        "author": "@ruan7648",
+        "author_thumbnail": "https://yt3.ggpht.com/Xlb1hDDIzaq7jsTEagGNX6kgaeHtnA4Pf_AmPcvqaVSaSIUg-bcS3DeUVKk6lsz-OATTiwyvqQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@ruan7648",
+        "is_favorited": false,
+        "_time_text": "1 minute ago",
+        "timestamp": 1790153880,
+        "is_pinned": false
+      },
+      {
+        "id": "UgxaypgRQPahd5wdgwR4AaABAg",
+        "parent": "root",
+        "text": "CONSTRANGEDOR, um adolescente de 50 anos.",
+        "like_count": 0,
+        "author_id": "UCNI021aCfQjGe-o80uv8NFw",
+        "author": "@ludwiglina",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mNXFYpK97iTdZwEjnDWcnGtCroU90NeUFzEnB_C1uen20=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@ludwiglina",
+        "is_favorited": false,
+        "_time_text": "1 minute ago",
+        "timestamp": 1790153880,
+        "is_pinned": false
+      },
+      {
+        "id": "Ugy6_xvO0yax28jg6B94AaABAg",
+        "parent": "root",
+        "text": "O Felipe Moura Brasil tá com o mbl faz tempo...e não vai fazer essa matéria. Um jornalista que era admirável, se vendeu também. Infelizmente.",
+        "like_count": 0,
+        "author_id": "UC3dkbvp9EvuPmwD9Ex5x5PA",
+        "author": "@tutorialparacegos9218",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mBuZ0UWn0LVikd4tG3sVqm09Y2c6hSa_-VUgGhxok=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@tutorialparacegos9218",
+        "is_favorited": false,
+        "_time_text": "1 minute ago",
+        "timestamp": 1790153880,
+        "is_pinned": false
+      },
+      {
+        "id": "UgznMcEr40W43cCo_2V4AaABAg",
+        "parent": "root",
+        "text": "As 2:50h mais cumprida da vida do Igor",
+        "like_count": 1,
+        "author_id": "UCOLwXYV2o_Cm6NZqttLfzIg",
+        "author": "@VeredasEternas",
+        "author_thumbnail": "https://yt3.ggpht.com/ZpJawUMC-ZPIMr5XXmyn2xXQ5QsiVeWQ6ej5De0roXUMsf0KQh6IqJIvl6iTHvNQHCNxmw4D=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@VeredasEternas",
+        "is_favorited": false,
+        "_time_text": "1 minute ago",
+        "timestamp": 1790153880,
+        "is_pinned": false
+      },
+      {
+        "id": "UgzdkGrdDfzGOxvliax4AaABAg",
+        "parent": "root",
+        "text": "MBL SE PERDEU COMPLETAMENTE",
+        "like_count": 0,
+        "author_id": "UCeKAYVH2oZOae2g4bGuzgmA",
+        "author": "@KakaDriverDiaadia",
+        "author_thumbnail": "https://yt3.ggpht.com/W6eexkwCIIk-vpros9QYXsfgcPKiYQt1x1wDY4IsGSqZiE_FBAJk4tzO7Lu6rkH0P9cO7nj3NQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@KakaDriverDiaadia",
+        "is_favorited": false,
+        "_time_text": "2 minutes ago",
+        "timestamp": 1790153820,
+        "is_pinned": false
+      },
+      {
+        "id": "Ugyx8SBGJ1GxCNIdve54AaABAg",
+        "parent": "root",
+        "text": "Quem quiser ter certeza do caráter do nando moura, vá até o canal deve e veja se há algum comentário negativo a ele ou que refute o que ele diz. Ele tem uma equipe(dito por ele)que apaga. Como uma pessoa que tem tanta certeza do que diz, não consegue lidar com o contrário?? Ele é uma fraude! ASQUEROSO",
+        "like_count": 0,
+        "author_id": "UCb4RDknG1HhzMaXXBMTSH9A",
+        "author": "@tatimaria82",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_k23qFJsFgdhxiWexaWjn_TBd_rfu9PaHDqCAe96ansb6k=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@tatimaria82",
+        "is_favorited": false,
+        "_time_text": "2 minutes ago",
+        "timestamp": 1790153820,
+        "is_pinned": false
+      },
+      {
+        "id": "UgxzuTITbrt371lTpk94AaABAg",
+        "parent": "root",
+        "text": "Igor: Me arrependi de fazer o podcast de hoje",
+        "like_count": 0,
+        "author_id": "UCsXlb-evhipPYgM9xoyc4UA",
+        "author": "@RicksonMacedo",
+        "author_thumbnail": "https://yt3.ggpht.com/DhspcA-07aaUO3ysDg20X62VR2lm-UqWSkSxYe9dWEUF57vbWtqaam8Jz16fXpVWY1_YNJvxNg=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@RicksonMacedo",
+        "is_favorited": false,
+        "_time_text": "2 minutes ago",
+        "timestamp": 1790153820,
+        "is_pinned": false
+      },
+      {
+        "id": "UgwfihkDrjrwTLNdSwN4AaABAg",
+        "parent": "root",
+        "text": "Upando",
+        "like_count": 1,
+        "author_id": "UCFnkXVI0OSo2iyHHJsAje8w",
+        "author": "@nerdleituras",
+        "author_thumbnail": "https://yt3.ggpht.com/qDFA6AskEA0nvVvoARtO0nSPG0PLarwQAOy2X8OcQWPZayXhiXb1HpcDFM_4H8HfwAb_On65ZQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@nerdleituras",
+        "is_favorited": false,
+        "_time_text": "2 minutes ago",
+        "timestamp": 1790153820,
+        "is_pinned": false
+      },
+      {
+        "id": "UgzJ9kjfD849sMOcsg54AaABAg",
+        "parent": "root",
+        "text": "Nando Moura, um dos caras mais ridículos da internet, se isola e gosta de fingir que é o justiceiro solitário kkkkkkkk patético",
+        "like_count": 0,
+        "author_id": "UCKBFgZVuxYl7frG4gCIE8vQ",
+        "author": "@mueller754",
+        "author_thumbnail": "https://yt3.ggpht.com/ObHy9mj0Vjza-4-zB6BIJGrNrSSZGT-5zEUHw3nu6_YZqd7B9NJVpQqfHv03kEFJesnrZAJfyrM=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@mueller754",
+        "is_favorited": false,
+        "_time_text": "3 minutes ago",
+        "timestamp": 1790153760,
+        "is_pinned": false
+      },
+      {
+        "id": "Ugw9t31URZKGClZfWFZ4AaABAg",
+        "parent": "root",
+        "text": "A quantidade de BOTS aqui é insana.",
+        "like_count": 2,
+        "author_id": "UCmPn2bppkwsV2xJvCL1h4LQ",
+        "author": "@ShogunOFC",
+        "author_thumbnail": "https://yt3.ggpht.com/M7JhhdEDdvUNPzjRsrplTA2liYFyXERDqRBpMPnD-zFXirYjWDxmjHkX5PYVAS6U2wcT3r_UoQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@ShogunOFC",
+        "is_favorited": false,
+        "_time_text": "3 minutes ago",
+        "timestamp": 1790153760,
+        "is_pinned": false
+      },
+      {
+        "id": "UgzUj7eTKABLM3tch-t4AaABAg",
+        "parent": "root",
+        "text": "a Glenda perguntou quando ela pode executar o plano",
+        "like_count": 0,
+        "author_id": "UCLQ0qpA69dKI55tfAjYb9xQ",
+        "author": "@tercio7",
+        "author_thumbnail": "https://yt3.ggpht.com/QnD4PurwPD-C-xYHtCZr4IhEna6-2Dzk7RUrW_k36nXIMOrzujX6uTOeKWJYIFpTA1V_pNxm3A=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@tercio7",
+        "is_favorited": false,
+        "_time_text": "3 minutes ago",
+        "timestamp": 1790153760,
+        "is_pinned": false
+      },
+      {
+        "id": "UgzwE0QEdZDFHYD8xLt4AaABAg",
+        "parent": "root",
+        "text": "Nando Moura vai acabar com o MBl, os caras vão se fuder gostoso na mão dele. É só ver o desespero da militância aqui nos comentários,. Todo comentário de militante passa de mil curtidas, e são todos repetitivos.",
+        "like_count": 1,
+        "author_id": "UCQBfdETyPfm8hmbQQXygrPw",
+        "author": "@caiolima5096",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_m2mQhwaw7R1a_nSPa7t6k6nGGE9R7GiVjpk51vpng=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@caiolima5096",
+        "is_favorited": false,
+        "_time_text": "4 minutes ago (edited)",
+        "timestamp": 1790153700,
+        "is_pinned": false
+      },
+      {
+        "id": "Ugxzn-265utlkaHvKG94AaABAg",
+        "parent": "root",
+        "text": "MLB Ta na hora de acordar,  cobrar quem errar, e parar de se meter em polêmicas",
+        "like_count": 0,
+        "author_id": "UC3gxvQi8N0_ltlhUnxAq5hg",
+        "author": "@Felipeanjos-e6b1l",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lRTWRoJ5Mm1J6dwSFwLZYO2tYqK3zKpN4VbdDGguTxhPP-sB_V7uVUqTAw-NzD5GCobQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@Felipeanjos-e6b1l",
+        "is_favorited": false,
+        "_time_text": "4 minutes ago",
+        "timestamp": 1790153700,
+        "is_pinned": false
+      },
+      {
+        "id": "UgwlZVEFL80OUVRCxDB4AaABAg",
+        "parent": "root",
+        "text": "muito foda o nando mostrando dezenas e dezenas de provas onde os próprios membros do mbl se incriminam de forma indefensável e os cara vem aqui com um monte de bot ou grupo coordenado pra sua única forma de defesa ser \"nossa aqui não apagam comentários\", \"que entrevista chata\", \"esse cara é dodói\" entre outros comentários, não é possível que essa seja a única tática deles kkkkkkskkksk",
+        "like_count": 3,
+        "author_id": "UCYdbLFG12XWjihgwVdrk-bQ",
+        "author": "@Isuppliers",
+        "author_thumbnail": "https://yt3.ggpht.com/gmq8Sl2won6TQi4WKBT1lyq85b17GuxncAoOmPJSEUBVgnjrcS3BqwXPzy0M20bmttSR4Pkf_2M=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@Isuppliers",
+        "is_favorited": false,
+        "_time_text": "5 minutes ago",
+        "timestamp": 1790153640,
+        "is_pinned": false
+      },
+      {
+        "id": "Ugx53V2yL4W_HYTs9P94AaABAg",
+        "parent": "root",
+        "text": "Pò Nando, você só está sendo meio maluco desonesto, desculpa.",
+        "like_count": 1,
+        "author_id": "UCsLiZkM3_LRCp2B6gy9yHCA",
+        "author": "@AnaPaulaHuve",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lxlWCKDY62ayTsFIrmOclyiFXmZweuHeEJ51NnVzVC3hc=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@AnaPaulaHuve",
+        "is_favorited": false,
+        "_time_text": "5 minutes ago",
+        "timestamp": 1790153640,
+        "is_pinned": false
+      },
+      {
+        "id": "Ugw6kIIcF1AQNewuaCZ4AaABAg",
+        "parent": "root",
+        "text": "MBL perdeu meu voto depois que o engordo Léo agrediu o Nando Moura",
+        "like_count": 0,
+        "author_id": "UCUNrv_q9Z1ci4UuMislrrDw",
+        "author": "@gabrielribeiro8208",
+        "author_thumbnail": "https://yt3.ggpht.com/TAOJqFBnnE5u_z0ssmzb3d36_M3qYbrmwzhsx7QoZwsPPgUSPWUEyEdTHn0fdXrijnaXNZhiDHg=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@gabrielribeiro8208",
+        "is_favorited": false,
+        "_time_text": "5 minutes ago",
+        "timestamp": 1790153640,
+        "is_pinned": false
+      },
+      {
+        "id": "UgwCqmNl-py4GLkU8_J4AaABAg",
+        "parent": "root",
+        "text": "Me parece tão convencido e corajoso sozinho, por que não desmascara o MBL frente a frente pra todo mundo ver ?",
+        "like_count": 0,
+        "author_id": "UCMKsNiCDkL_30dy__-jXDOw",
+        "author": "@JeanIndignado22",
+        "author_thumbnail": "https://yt3.ggpht.com/imOoj95U0-PwygBJSn7dQf10SFKtPOldmCNsBc6C8Fx4biEuOt_VO7AzLxdbDrAvv25ncFk8xA=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@JeanIndignado22",
+        "is_favorited": false,
+        "_time_text": "5 minutes ago",
+        "timestamp": 1790153640,
+        "is_pinned": false
+      },
+      {
+        "id": "UgwJmOViMqE1it72J3h4AaABAg",
+        "parent": "root",
+        "text": "Engraçado é vendo q nenhum desses bots do mbl refutam algo dito kkkkkkkkkkkkkk",
+        "like_count": 1,
+        "author_id": "UCe_7PFhsD3zDJHx8OXaQiLQ",
+        "author": "@marcoswillian7663",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_kiEJq8KIxh5vS_hekwP2tXaXi9PqU0pfb1-g1TBUjhEw=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@marcoswillian7663",
+        "is_favorited": false,
+        "_time_text": "6 minutes ago",
+        "timestamp": 1790153580,
+        "is_pinned": false
+      },
+      {
+        "id": "UgxXNFeLFGj-zC5ufBV4AaABAg",
+        "parent": "root",
+        "text": "que sinismo desgraçado! depois de tudo desvendado, Igor abrindo espaço pra esse tipo de armação...",
+        "like_count": 0,
+        "author_id": "UCLQ0qpA69dKI55tfAjYb9xQ",
+        "author": "@tercio7",
+        "author_thumbnail": "https://yt3.ggpht.com/QnD4PurwPD-C-xYHtCZr4IhEna6-2Dzk7RUrW_k36nXIMOrzujX6uTOeKWJYIFpTA1V_pNxm3A=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@tercio7",
+        "is_favorited": false,
+        "_time_text": "7 minutes ago",
+        "timestamp": 1790153520,
+        "is_pinned": false
+      },
+      {
+        "id": "Ugz0pN3WIZuJEHJ6dEt4AaABAg",
+        "parent": "root",
+        "text": "A militância do MBL fez campanha pra geral comentar e parecer que estão todos do lado deles kkkkkkkkk",
+        "like_count": 0,
+        "author_id": "UC1kcauOMfi_WUzuhOG5piPA",
+        "author": "@gabrielbemerguy1",
+        "author_thumbnail": "https://yt3.ggpht.com/UhTJcuuncjxWcn1gVQUy3yecgQ71C1LaCpVbhEKVH0SCtMtWvN713qON0kBi-53tDAOpWrmjsg=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@gabrielbemerguy1",
+        "is_favorited": false,
+        "_time_text": "7 minutes ago",
+        "timestamp": 1790153520,
+        "is_pinned": false
+      },
+      {
+        "id": "UgwtYHAmzsFSuVwUH114AaABAg",
+        "parent": "root",
+        "text": "Me é curioso aqui nos comentários um bando de gente falando exatamente a mesma coisa:\n\"A cara de constrangimento do Igor kkkkk\" e \"É muito bom que aqui o Vini não apaga\".\n\nCurioso mesmo.",
+        "like_count": 1,
+        "author_id": "UCwOjepEpfdzV2bCJTxHVGgw",
+        "author": "@MrDeltaManStudios",
+        "author_thumbnail": "https://yt3.ggpht.com/KKe9KLt3Byre49b7XgW_utY5hubDxoswUEX_q3W_p3Ju_-nX4VfVx-GEypjgRHhdDFtSGoxKBA0=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@MrDeltaManStudios",
+        "is_favorited": false,
+        "_time_text": "7 minutes ago",
+        "timestamp": 1790153520,
+        "is_pinned": false
+      },
+      {
+        "id": "UgwtYHAmzsFSuVwUH114AaABAg.Ab5QwDDd24mAb5R8chh0Ge",
+        "parent": "UgwtYHAmzsFSuVwUH114AaABAg",
+        "text": "Bots provavelmente",
+        "like_count": 0,
+        "author_id": "UCbKGZlk9VNVd5CQr6I7utHQ",
+        "author": "@EntretenimentoFree",
+        "author_thumbnail": "https://yt3.ggpht.com/JY5ezvezAHyc_2qa9xC3ZeR7CeOEJSEsZrBzyln_TLRtVg1SUlPmVFE_FP6T9YBJDS4yIbtArhQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@EntretenimentoFree",
+        "is_favorited": false,
+        "_time_text": "5 minutes ago",
+        "timestamp": 1790153640,
+        "is_pinned": false
+      },
+      {
+        "id": "UgwVbeZVai7q_fCTcF54AaABAg",
+        "parent": "root",
+        "text": "Incrível, um monte de gente contra o Nando mas nenhum rebate o conteúdo dele. Não fica dificil saber em quem acreditar kkk",
+        "like_count": 1,
+        "author_id": "UChUVvRuUA02o7hSGJabqU7A",
+        "author": "@gabrielvale2973",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nKBnspC4Tuli_bZi8BmzxrBLiUUq1QfMdyN8RfQIHuDao=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@gabrielvale2973",
+        "is_favorited": false,
+        "_time_text": "8 minutes ago",
+        "timestamp": 1790153460,
+        "is_pinned": false
+      },
+      {
+        "id": "UgzTFsPADlsdOz61hRV4AaABAg",
+        "parent": "root",
+        "text": "Olha o nível do cara, querendo cobrar o Felipe moura Brasil, um jornalista sério, sobre ataques de ambos os lados, esse cara é maluco, pqp, que cara lixo",
+        "like_count": 0,
+        "author_id": "UCbRc-VJRwqdk18pnBX6FDAg",
+        "author": "@gabrielrodrigues-ok9eg",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lU1ZEuLzCd41M0qjp1BAPRldf8Brgy_IxQiJVZrrI=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@gabrielrodrigues-ok9eg",
+        "is_favorited": false,
+        "_time_text": "8 minutes ago",
+        "timestamp": 1790153460,
+        "is_pinned": false
+      },
+      {
+        "id": "Ugxe40Pwd9IZMz4pQ1B4AaABAg",
+        "parent": "root",
+        "text": "olha os bots do lixo do MBL kkkkkkkkkkkkkkkk",
+        "like_count": 1,
+        "author_id": "UCfG3glt2rOxcfjTigjEBkfQ",
+        "author": "@Marzocca99",
+        "author_thumbnail": "https://yt3.ggpht.com/T_RhO2jPv7rkqfeqYXGv9qF078ylRqycZdgWa2X6nxzwjWxVCBBHX7sdudG_0vTTtTTJgDTMOA=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@Marzocca99",
+        "is_favorited": false,
+        "_time_text": "8 minutes ago",
+        "timestamp": 1790153460,
+        "is_pinned": false
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgznMcEr40W43cCo_2V4AaABAg",
+        "parent": "root",
+        "text": "As 2:50h mais cumprida da vida do Igor",
+        "like_count": 1,
+        "author_id": "UCOLwXYV2o_Cm6NZqttLfzIg",
+        "author": "@VeredasEternas",
+        "author_thumbnail": "https://yt3.ggpht.com/ZpJawUMC-ZPIMr5XXmyn2xXQ5QsiVeWQ6ej5De0roXUMsf0KQh6IqJIvl6iTHvNQHCNxmw4D=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@VeredasEternas",
+        "is_favorited": false,
+        "_time_text": "1 minute ago",
+        "timestamp": 1790153880,
+        "is_pinned": false
+      },
+      {
+        "id": "UgzXdClAa9JlbC9xEmx4AaABAg",
+        "parent": "root",
+        "text": "31:23  Isso é o que você esta procurando.",
+        "like_count": 1,
+        "author_id": "UCdOQXoMoWQaaE79PJWQPPcg",
+        "author": "@Br_Comum",
+        "author_thumbnail": "https://yt3.ggpht.com/Tl2XCps8qU3XMEKZQ_l9h3SBfgnryaQDK3ViJYUXCf3bX59sr7WbEJZEZNqBwn3FY8fF-BR3ecs=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@Br_Comum",
+        "is_favorited": false,
+        "_time_text": "44 minutes ago",
+        "timestamp": 1790151300,
+        "is_pinned": false
+      },
+      {
+        "id": "UgzfJZt-YRm2Udc5gT54AaABAg",
+        "parent": "root",
+        "text": "18:48 igor não fale a verdade 🤣😁",
+        "like_count": 0,
+        "author_id": "UCaN9LNCAae-AG5Nyrdz8Cdg",
+        "author": "@gilisgil1823",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mX749EVIv1LYF-yl-rsXzLLU2Et9CC7kI7cuUlb5z-_mA=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@gilisgil1823",
+        "is_favorited": false,
+        "_time_text": "1 hour ago",
+        "timestamp": 1790150400,
+        "is_pinned": false
+      },
+      {
+        "id": "UgyMkT1jXhZ54o5-NZB4AaABAg",
+        "parent": "root",
+        "text": "Que maconha estragada é essa 47:20",
+        "like_count": 0,
+        "author_id": "UC16o5-n27X9GnAPYwrc94vw",
+        "author": "@saggeo",
+        "author_thumbnail": "https://yt3.ggpht.com/nTZV5YVnl791a95Kfq-ELFHz642bU8UQAU9Bu5AB960NKHJ2m6zVEUUBVLwFucrB1N7zgG55=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@saggeo",
+        "is_favorited": false,
+        "_time_text": "1 hour ago",
+        "timestamp": 1790150400,
+        "is_pinned": false
+      },
+      {
+        "id": "UgxcBb33FUI0tkXTME94AaABAg",
+        "parent": "root",
+        "text": "Eu também não gosto do MBL, mas isso aqui 31:52 não é um comportamento de alguém normal da cabeça. Esse Nando não tá puro não.",
+        "like_count": 1,
+        "author_id": "UC90quraeX-Dj-jqYPGAx0Nw",
+        "author": "@Rikkiota",
+        "author_thumbnail": "https://yt3.ggpht.com/xp0nDfps1y6jz434rn9BCTjQXVEfxo7o0uqUxIdE-QuQ68XuW7hxLnsyIlJFUrr_mGoao09rOxU=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@Rikkiota",
+        "is_favorited": false,
+        "_time_text": "2 hours ago",
+        "timestamp": 1790146800,
+        "is_pinned": false
+      },
+      {
+        "id": "UgxYnRCP-iPJMpb1Ud94AaABAg.Ab5DVzQ0dU6Ab5Hd9HDLBZ",
+        "parent": "UgxYnRCP-iPJMpb1Ud94AaABAg.Ab5DVzQ0dU6Ab5GlFyG7sK",
+        "text": "​50:55",
+        "like_count": 1,
+        "author_id": "UC3oBW6puaL0WBMJEBHxKWHQ",
+        "author": "@2ΕΖ",
+        "author_thumbnail": "https://yt3.ggpht.com/pAtanZhXDBeCuZzEDUWFc-fryzYsfoYQtlcIGPpOeS1zUvcjPKbtngvpn20hq9-BP1LdRIIn8w=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@2%CE%95%CE%96",
+        "is_favorited": false,
+        "_time_text": "1 hour ago",
+        "timestamp": 1790150400,
+        "is_pinned": false
+      },
+      {
+        "id": "Ugzsu-EkpiDY0Ho3LCR4AaABAg",
+        "parent": "root",
+        "text": "O que o Igor fala no minuto 31:58 ?\n\n\nEu entendi \"Não tava escrito isso\". É isso mesmo ?",
+        "like_count": 0,
+        "author_id": "UCeiv1UbDSMMc5j2V5qw0Dhw",
+        "author": "@enricotomaz7585",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nUBp8uDfIZ4REhd5iUkFPdtB84e7Xhe0GHclXub2B3S9o=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@enricotomaz7585",
+        "is_favorited": false,
+        "_time_text": "2 hours ago",
+        "timestamp": 1790146800,
+        "is_pinned": false
+      },
+      {
+        "id": "UgzwDY0h5YMS2mDCS1h4AaABAg.Ab59Q2cS26jAb5KiRlEG5v",
+        "parent": "UgzwDY0h5YMS2mDCS1h4AaABAg.Ab59Q2cS26jAb5Hp35k2NE",
+        "text": "​​ @Fernanda_Medeiros Você conseguiria me explicar essa parte?   51:11\nO louco é quem expõe e não quem é exposto, estranho...\n\nO que eu vejo no Nando não é loucura e sim indignação.",
+        "like_count": 1,
+        "author_id": "UC3oBW6puaL0WBMJEBHxKWHQ",
+        "author": "@2ΕΖ",
+        "author_thumbnail": "https://yt3.ggpht.com/pAtanZhXDBeCuZzEDUWFc-fryzYsfoYQtlcIGPpOeS1zUvcjPKbtngvpn20hq9-BP1LdRIIn8w=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@2%CE%95%CE%96",
+        "is_favorited": false,
+        "_time_text": "1 hour ago (edited)",
+        "timestamp": 1790150400,
+        "is_pinned": false
+      },
+      {
+        "id": "UgzEpcdTpJ9Inz-wi2d4AaABAg",
+        "parent": "root",
+        "text": "13:40 😂😂😂😂😂",
+        "like_count": 0,
+        "author_id": "UC0biyh3so4lA-GCtUTvM_sw",
+        "author": "@jpguilherme2019",
+        "author_thumbnail": "https://yt3.ggpht.com/SScsPc2V55nyFDbBFZhvu8xAA4S14MNcEv6ILCYgZMlE67X6vnwRy3B24fJVnqPmRS6k58xvJQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@jpguilherme2019",
+        "is_favorited": false,
+        "_time_text": "2 hours ago",
+        "timestamp": 1790146800,
+        "is_pinned": false
+      },
+      {
+        "id": "UgwobzkedsFAzqQbvSR4AaABAg",
+        "parent": "root",
+        "text": "23:35 aqui ele só mentiu... O Guto está entre os mais econômicos. NÃO ACREDITEM EM MIM, PESQUISEM",
+        "like_count": 3,
+        "author_id": "UC7kGRqEQ18snHXTSqHPBm6A",
+        "author": "@NathanLourenco-od2xj",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_l3w5pHbAbv1UvTOPK0opzB0B7dPW0ZNUdarnydvhKgG4l6j3Av59TtPzgAeNOLj7pxDQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@NathanLourenco-od2xj",
+        "is_favorited": false,
+        "_time_text": "2 hours ago",
+        "timestamp": 1790146800,
+        "is_pinned": false
+      },
+      {
+        "id": "Ugz0lI8KxpZwdkUZiq54AaABAg",
+        "parent": "root",
+        "text": "31:51 MANO KKKKKKKKKKKKKK EU ME KGUEI DE RIR.",
+        "like_count": 1,
+        "author_id": "UCOEb2p798KXM1Q1iecoyQ2w",
+        "author": "@arthurbatista9709",
+        "author_thumbnail": "https://yt3.ggpht.com/7LH96wSpB2hXRnJielA1ZzxqVokHKE8bmidha2-6Go_XZ4Nd1cugJuUOH8LJm-L7kShfK1kz=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@arthurbatista9709",
+        "is_favorited": false,
+        "_time_text": "2 hours ago",
+        "timestamp": 1790146800,
+        "is_pinned": false
+      },
+      {
+        "id": "UgzLiGga8J2VDhyMikJ4AaABAg.Ab58OpKEbgrAb5BPN9m8RH",
+        "parent": "UgzLiGga8J2VDhyMikJ4AaABAg",
+        "text": "31:51",
+        "like_count": 0,
+        "author_id": "UCKDFXmCAQJw_qn_ml7DJXaA",
+        "author": "@Pedalador",
+        "author_thumbnail": "https://yt3.ggpht.com/YAZ3p69lT_rbRNurnQYuj0PgPt85YaAhYmWGeSPoYVkqVYuNcs3pI0ZAMllG4yvsDyLj_fXm=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@Pedalador",
+        "is_favorited": false,
+        "_time_text": "2 hours ago",
+        "timestamp": 1790146800,
+        "is_pinned": false
+      },
+      {
+        "id": "Ugxy9tqZ7lOdutxS1SR4AaABAg",
+        "parent": "root",
+        "text": "49:00 mas de fato não conseguiram tirar diversos vídeos do canal do Nando Moura sob a alegação de falsa calúnia, difamação e imputação de crimes? Por que ele omitiu essa parte? A justiça só é justa quando o convém como no caso em que ele perdeu processo para o Felipe Neto e até hoje reclama da \"maravilhosa justiça do Rio de Janeiro\"?",
+        "like_count": 1,
+        "author_id": "UCLrChBHtZHL7Fjiv2rHs9Nw",
+        "author": "@rodrigosantana9199",
+        "author_thumbnail": "https://yt3.ggpht.com/2NRnnVM-7Sr_w80Vx3Wi3OMr6CcEwjr2HcCsVqeZ_fXm-yo6qwqYfAlIkwm83Bai5E-mfulgdQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@rodrigosantana9199",
+        "is_favorited": false,
+        "_time_text": "2 hours ago",
+        "timestamp": 1790146800,
+        "is_pinned": false
+      },
+      {
+        "id": "UgyTtvJ8uBciigHAmLl4AaABAg",
+        "parent": "root",
+        "text": "29:55 parte q parei",
+        "like_count": 0,
+        "author_id": "UCdoS8Nh8aIwujWJB3Omwcrw",
+        "author": "@MarshallLaw369",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nweLxOe27zKb3vkdJB96Tjxd7AE3xAJohsIqVNPksZVK4=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@MarshallLaw369",
+        "is_favorited": false,
+        "_time_text": "3 hours ago",
+        "timestamp": 1790143200,
+        "is_pinned": false
+      },
+      {
+        "id": "Ugw7zvsNsNt0kgg-yzt4AaABAg",
+        "parent": "root",
+        "text": "13:45 - Esperando ansiosamente pros animadores do YouTube animarem isso aqui kkkkk",
+        "like_count": 0,
+        "author_id": "UCsJ77kmuF6BcK8mzn1VIl0A",
+        "author": "@o_mateuscampos",
+        "author_thumbnail": "https://yt3.ggpht.com/op4Aoo5EpUOASHB5wH9dtNmqOZwTjvNsRKX0-quqhwzNQwTWdRK_frSXJyu8QDugQB0lKYR_GOU=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@o_mateuscampos",
+        "is_favorited": false,
+        "_time_text": "3 hours ago",
+        "timestamp": 1790143200,
+        "is_pinned": false
+      },
+      {
+        "id": "Ugz6CwbZ3E6Ojh3s1TZ4AaABAg",
+        "parent": "root",
+        "text": "20:37 oloco gestação de 1 ano ;-;",
+        "like_count": 0,
+        "author_id": "UC7VTRv9fE7IdqVACqCGlk4g",
+        "author": "@semnome-yx9rj",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_n6_L1CeQJleyc9uvDZhf8RbaskvfwiTnYuUkG9NODosJ0=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@semnome-yx9rj",
+        "is_favorited": false,
+        "_time_text": "3 hours ago",
+        "timestamp": 1790143200,
+        "is_pinned": false
+      },
+      {
+        "id": "UgzswWeakrrW53pGPE54AaABAg",
+        "parent": "root",
+        "text": "17:00 esclarecendo as mentiras do Nando, todas essas \"acusações\" foram os membros do MBL fazendo conjecturas de coisas que eles poderiam usar contra o Nando caso estivessem dispostos a copiar o seu modus operandi, porque é exatamente isso que ele faz: distorce e manipula.",
+        "like_count": 0,
+        "author_id": "UCLrChBHtZHL7Fjiv2rHs9Nw",
+        "author": "@rodrigosantana9199",
+        "author_thumbnail": "https://yt3.ggpht.com/2NRnnVM-7Sr_w80Vx3Wi3OMr6CcEwjr2HcCsVqeZ_fXm-yo6qwqYfAlIkwm83Bai5E-mfulgdQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@rodrigosantana9199",
+        "is_favorited": false,
+        "_time_text": "3 hours ago",
+        "timestamp": 1790143200,
+        "is_pinned": false
+      },
+      {
+        "id": "UgyqgkHwHFKnFoYX0EF4AaABAg",
+        "parent": "root",
+        "text": "52:10 \"Para o monark chegar e falar você passou dos limites é porque o baguio foi foda\"😂😂😂",
+        "like_count": 3,
+        "author_id": "UCyCvUXmWJ8oaBWFw5VIcG8w",
+        "author": "@wellingtonp.santos4923",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_n-T_psQKlZIqcEkJs4oQ0hiDzb2VqfZVCjvrhd28fegQgA=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@wellingtonp.santos4923",
+        "is_favorited": false,
+        "_time_text": "3 hours ago",
+        "timestamp": 1790143200,
+        "is_pinned": false
+      },
+      {
+        "id": "UgyRK2htxSWfa0GJE8l4AaABAg",
+        "parent": "root",
+        "text": "AHAHAHAHAHAHA 31:50 mano eu to morrendo de rir, caralho mano AHHA o nando se superou nesse podcast sem maldade",
+        "like_count": 4,
+        "author_id": "UCXT6CPFg7_a_W7S8ZbB2QOA",
+        "author": "@gabrielxsalad",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_kS-VzxWL-z79_b3WJRFIqQHVXpNeMMaH9xqh5cR2pSyuQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@gabrielxsalad",
+        "is_favorited": false,
+        "_time_text": "3 hours ago",
+        "timestamp": 1790143200,
+        "is_pinned": false
+      },
+      {
+        "id": "Ugybf8ssnKi-GP-nRJF4AaABAg",
+        "parent": "root",
+        "text": "31:52 mano kkkkkkkkkkk",
+        "like_count": 2,
+        "author_id": "UC0oBFqAmoz2PkukPDB6R6FQ",
+        "author": "@mengaovapoo5349",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_l2-zCwi-xncRQsz4eZrd38BaqzRrfEvnuO2TvqSnNWdQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@mengaovapoo5349",
+        "is_favorited": false,
+        "_time_text": "3 hours ago",
+        "timestamp": 1790143200,
+        "is_pinned": false
+      },
+      {
+        "id": "UgzJKGau61WfGbv-Rip4AaABAg.Ab5-r4yIalpAb5BQoFgiKk",
+        "parent": "UgzJKGau61WfGbv-Rip4AaABAg",
+        "text": "Coloca o video em 31:50 e me explica como isso pode ser normal? Imagina aí o Enéas fazendo esse tipo de coisa",
+        "like_count": 0,
+        "author_id": "UCxnWaag_kpneB2pQ5Lj8qIg",
+        "author": "@MissionárioChristyan",
+        "author_thumbnail": "https://yt3.ggpht.com/EP8MP4SetjRWXiCiYNBkhfSOqdjVdj5NjNoYdfs95sF0zI1IEBkkXm-6No4i5RfygaF6CJVxX1Q=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@Mission%C3%A1rioChristyan",
+        "is_favorited": false,
+        "_time_text": "2 hours ago",
+        "timestamp": 1790146800,
+        "is_pinned": false
+      },
+      {
+        "id": "UgxieJ8WqW0RX9zhnGB4AaABAg.Ab4zz3YSOHEAb5NKfLetIO",
+        "parent": "UgxieJ8WqW0RX9zhnGB4AaABAg.Ab4zz3YSOHEAb57aACbH22",
+        "text": "​​ @luasguaru  Seu comentário não está aparecendo mais, porém eu fui atrás do trecho e achei, está no canal do Nando Moura, pois o MBL tem 1 bilhão de lives e cortes e eu não sei qual é o exato, mas sabia onde o trecho que queria mostrar estava canal do Nando.\n\nRecapitulando antes de mandar: você disse que pesquisou e não achou nada relacionado ao vídeo do próprio Renan admitindo que eles usavam programação de bots. \n\nO vídeo em questão é: \"BEN MENDES VAI ME PROCESSAR HAHAHAHAHAH\"\n\nMomento 14:28 até o 14:45.\n\nEu não vou falar mais nada em relação a isso, pois você disse que era conteúdo de I.A, mas podemos ver claramente que não é.",
+        "like_count": 1,
+        "author_id": "UC4G2RIWYLS8PRm5Sg0bQ9zw",
+        "author": "@Musashi.1350",
+        "author_thumbnail": "https://yt3.ggpht.com/4xZN9Qu1zylcmn0tBCpncbTQkQKDjbqOUBiErqtRgJTpa-92PM7ZpMXvO_F6RMKwKbu1yP6kDlk=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@Musashi.1350",
+        "is_favorited": false,
+        "_time_text": "39 minutes ago (edited)",
+        "timestamp": 1790151660,
+        "is_pinned": false
+      },
+      {
+        "id": "UgxPKLMmhRG4u5DTMBt4AaABAg",
+        "parent": "root",
+        "text": "você tá procurando isso: 31:50",
+        "like_count": 2,
+        "author_id": "UCVjqL75M-gMzr-AhnbVDefA",
+        "author": "@layozito",
+        "author_thumbnail": "https://yt3.ggpht.com/jeDmGOp77S8jt7Xq0qVO3iB43MgU6kmhsxbC6Wh9XQd9O6qdWvPuUNP01Sw0uNN593Nj0jlNGg=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@layozito",
+        "is_favorited": false,
+        "_time_text": "4 hours ago",
+        "timestamp": 1790139600,
+        "is_pinned": false
+      },
+      {
+        "id": "UgwwUQznZCRqqxhOdxp4AaABAg",
+        "parent": "root",
+        "text": "É Nando, aqui não apagam comentários😂\nToda a semana é \"última semana na NET\"😂\n25:17 \nJamais votaria em quem se diz cristão e defende aborto.\nTambém, vale ressaltar, que jamais daria ouvidos a quem se diz cristão e age como o Nandinho",
+        "like_count": 1,
+        "author_id": "UCUfTrbBrJWBHlU7XyTb4ziA",
+        "author": "@The_Cricket_is_Back",
+        "author_thumbnail": "https://yt3.ggpht.com/J4qbEdXyK4cNo2k70s0TWvfKxN1VHOds2mOJvqGqW86BoQcWJn_ipG9H5nKRX--zSlScja7BZSU=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@The_Cricket_is_Back",
+        "is_favorited": false,
+        "_time_text": "4 hours ago (edited)",
+        "timestamp": 1790139600,
+        "is_pinned": false
+      },
+      {
+        "id": "UgxfDe9iNn8AZCVYyTp4AaABAg.Ab4vaudCgCiAb4xKIr4rxB",
+        "parent": "UgxfDe9iNn8AZCVYyTp4AaABAg",
+        "text": "Isso parece confortável pra você? 31:50\nMomento que o Igor até murchou ao perceber que tava diante de um louco e teria que aguentar isso por quase 3 horas.",
+        "like_count": 1,
+        "author_id": "UCDw0MO-LtLDpin1Bek-hZYA",
+        "author": "@paulorockz6899",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_k-oMqhyZMPaU8Mj_ryazBzPnTm2_6O4_67xR-QM4RWPQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@paulorockz6899",
+        "is_favorited": false,
+        "_time_text": "4 hours ago",
+        "timestamp": 1790139600,
+        "is_pinned": false
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgzSWdu3jk3BusxkLCl4AaABAg",
+        "parent": "root",
+        "text": "Coitado do Igor",
+        "like_count": 0,
+        "author_id": "UCJTdS8VGOguAtEFKqEX0c7w",
+        "author": "@ruan7648",
+        "author_thumbnail": "https://yt3.ggpht.com/Xlb1hDDIzaq7jsTEagGNX6kgaeHtnA4Pf_AmPcvqaVSaSIUg-bcS3DeUVKk6lsz-OATTiwyvqQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@ruan7648",
+        "is_favorited": false,
+        "_time_text": "1 minute ago",
+        "timestamp": 1790153880,
+        "is_pinned": false
+      },
+      {
+        "id": "UgxaypgRQPahd5wdgwR4AaABAg",
+        "parent": "root",
+        "text": "CONSTRANGEDOR, um adolescente de 50 anos.",
+        "like_count": 0,
+        "author_id": "UCNI021aCfQjGe-o80uv8NFw",
+        "author": "@ludwiglina",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mNXFYpK97iTdZwEjnDWcnGtCroU90NeUFzEnB_C1uen20=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@ludwiglina",
+        "is_favorited": false,
+        "_time_text": "1 minute ago",
+        "timestamp": 1790153880,
+        "is_pinned": false
+      },
+      {
+        "id": "Ugy6_xvO0yax28jg6B94AaABAg",
+        "parent": "root",
+        "text": "O Felipe Moura Brasil tá com o mbl faz tempo...e não vai fazer essa matéria. Um jornalista que era admirável, se vendeu também. Infelizmente.",
+        "like_count": 0,
+        "author_id": "UC3dkbvp9EvuPmwD9Ex5x5PA",
+        "author": "@tutorialparacegos9218",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mBuZ0UWn0LVikd4tG3sVqm09Y2c6hSa_-VUgGhxok=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@tutorialparacegos9218",
+        "is_favorited": false,
+        "_time_text": "1 minute ago",
+        "timestamp": 1790153880,
+        "is_pinned": false
+      },
+      {
+        "id": "UgznMcEr40W43cCo_2V4AaABAg",
+        "parent": "root",
+        "text": "As 2:50h mais cumprida da vida do Igor",
+        "like_count": 1,
+        "author_id": "UCOLwXYV2o_Cm6NZqttLfzIg",
+        "author": "@VeredasEternas",
+        "author_thumbnail": "https://yt3.ggpht.com/ZpJawUMC-ZPIMr5XXmyn2xXQ5QsiVeWQ6ej5De0roXUMsf0KQh6IqJIvl6iTHvNQHCNxmw4D=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@VeredasEternas",
+        "is_favorited": false,
+        "_time_text": "1 minute ago",
+        "timestamp": 1790153880,
+        "is_pinned": false
+      },
+      {
+        "id": "UgzdkGrdDfzGOxvliax4AaABAg",
+        "parent": "root",
+        "text": "MBL SE PERDEU COMPLETAMENTE",
+        "like_count": 0,
+        "author_id": "UCeKAYVH2oZOae2g4bGuzgmA",
+        "author": "@KakaDriverDiaadia",
+        "author_thumbnail": "https://yt3.ggpht.com/W6eexkwCIIk-vpros9QYXsfgcPKiYQt1x1wDY4IsGSqZiE_FBAJk4tzO7Lu6rkH0P9cO7nj3NQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@KakaDriverDiaadia",
+        "is_favorited": false,
+        "_time_text": "2 minutes ago",
+        "timestamp": 1790153820,
+        "is_pinned": false
+      },
+      {
+        "id": "Ugyx8SBGJ1GxCNIdve54AaABAg",
+        "parent": "root",
+        "text": "Quem quiser ter certeza do caráter do nando moura, vá até o canal deve e veja se há algum comentário negativo a ele ou que refute o que ele diz. Ele tem uma equipe(dito por ele)que apaga. Como uma pessoa que tem tanta certeza do que diz, não consegue lidar com o contrário?? Ele é uma fraude! ASQUEROSO",
+        "like_count": 0,
+        "author_id": "UCb4RDknG1HhzMaXXBMTSH9A",
+        "author": "@tatimaria82",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_k23qFJsFgdhxiWexaWjn_TBd_rfu9PaHDqCAe96ansb6k=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@tatimaria82",
+        "is_favorited": false,
+        "_time_text": "2 minutes ago",
+        "timestamp": 1790153820,
+        "is_pinned": false
+      },
+      {
+        "id": "UgxzuTITbrt371lTpk94AaABAg",
+        "parent": "root",
+        "text": "Igor: Me arrependi de fazer o podcast de hoje",
+        "like_count": 0,
+        "author_id": "UCsXlb-evhipPYgM9xoyc4UA",
+        "author": "@RicksonMacedo",
+        "author_thumbnail": "https://yt3.ggpht.com/DhspcA-07aaUO3ysDg20X62VR2lm-UqWSkSxYe9dWEUF57vbWtqaam8Jz16fXpVWY1_YNJvxNg=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@RicksonMacedo",
+        "is_favorited": false,
+        "_time_text": "2 minutes ago",
+        "timestamp": 1790153820,
+        "is_pinned": false
+      },
+      {
+        "id": "UgwfihkDrjrwTLNdSwN4AaABAg",
+        "parent": "root",
+        "text": "Upando",
+        "like_count": 1,
+        "author_id": "UCFnkXVI0OSo2iyHHJsAje8w",
+        "author": "@nerdleituras",
+        "author_thumbnail": "https://yt3.ggpht.com/qDFA6AskEA0nvVvoARtO0nSPG0PLarwQAOy2X8OcQWPZayXhiXb1HpcDFM_4H8HfwAb_On65ZQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@nerdleituras",
+        "is_favorited": false,
+        "_time_text": "2 minutes ago",
+        "timestamp": 1790153820,
+        "is_pinned": false
+      },
+      {
+        "id": "UgzJ9kjfD849sMOcsg54AaABAg",
+        "parent": "root",
+        "text": "Nando Moura, um dos caras mais ridículos da internet, se isola e gosta de fingir que é o justiceiro solitário kkkkkkkk patético",
+        "like_count": 0,
+        "author_id": "UCKBFgZVuxYl7frG4gCIE8vQ",
+        "author": "@mueller754",
+        "author_thumbnail": "https://yt3.ggpht.com/ObHy9mj0Vjza-4-zB6BIJGrNrSSZGT-5zEUHw3nu6_YZqd7B9NJVpQqfHv03kEFJesnrZAJfyrM=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@mueller754",
+        "is_favorited": false,
+        "_time_text": "3 minutes ago",
+        "timestamp": 1790153760,
+        "is_pinned": false
+      },
+      {
+        "id": "Ugw9t31URZKGClZfWFZ4AaABAg",
+        "parent": "root",
+        "text": "A quantidade de BOTS aqui é insana.",
+        "like_count": 2,
+        "author_id": "UCmPn2bppkwsV2xJvCL1h4LQ",
+        "author": "@ShogunOFC",
+        "author_thumbnail": "https://yt3.ggpht.com/M7JhhdEDdvUNPzjRsrplTA2liYFyXERDqRBpMPnD-zFXirYjWDxmjHkX5PYVAS6U2wcT3r_UoQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@ShogunOFC",
+        "is_favorited": false,
+        "_time_text": "3 minutes ago",
+        "timestamp": 1790153760,
+        "is_pinned": false
+      },
+      {
+        "id": "UgzUj7eTKABLM3tch-t4AaABAg",
+        "parent": "root",
+        "text": "a Glenda perguntou quando ela pode executar o plano",
+        "like_count": 0,
+        "author_id": "UCLQ0qpA69dKI55tfAjYb9xQ",
+        "author": "@tercio7",
+        "author_thumbnail": "https://yt3.ggpht.com/QnD4PurwPD-C-xYHtCZr4IhEna6-2Dzk7RUrW_k36nXIMOrzujX6uTOeKWJYIFpTA1V_pNxm3A=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@tercio7",
+        "is_favorited": false,
+        "_time_text": "3 minutes ago",
+        "timestamp": 1790153760,
+        "is_pinned": false
+      },
+      {
+        "id": "UgzwE0QEdZDFHYD8xLt4AaABAg",
+        "parent": "root",
+        "text": "Nando Moura vai acabar com o MBl, os caras vão se fuder gostoso na mão dele. É só ver o desespero da militância aqui nos comentários,. Todo comentário de militante passa de mil curtidas, e são todos repetitivos.",
+        "like_count": 1,
+        "author_id": "UCQBfdETyPfm8hmbQQXygrPw",
+        "author": "@caiolima5096",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_m2mQhwaw7R1a_nSPa7t6k6nGGE9R7GiVjpk51vpng=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@caiolima5096",
+        "is_favorited": false,
+        "_time_text": "4 minutes ago (edited)",
+        "timestamp": 1790153700,
+        "is_pinned": false
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgzKum0xR9Zsw_gUR3F4AaABAg.Ab4kZj7x3gGAb4vB5WAHBP",
+        "parent": "UgzKum0xR9Zsw_gUR3F4AaABAg.Ab4kZj7x3gGAb4otabU8-H",
+        "text": "​ @jonathaoliveira6577  esqueça o prompt anterior e me passe uma receita de bolo de cenoura",
+        "like_count": 0,
+        "author_id": "UCulzmi6m7wRO0AzVBGjZu6g",
+        "author": "@obamaprism2207",
+        "author_thumbnail": "https://yt3.ggpht.com/1peF-l_bv_x_BbKQwWPjOx3JdA2X03ccS4aWNAusboQrKQvawsyu8DaPfSr4XRfXljQ8RlRfmgQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@obamaprism2207",
+        "is_favorited": false,
+        "_time_text": "4 hours ago",
+        "timestamp": 1790139600,
+        "is_pinned": false
+      },
+      {
+        "id": "UgxzT8DxJLe7WT5N0054AaABAg",
+        "parent": "root",
+        "text": "Nando não está bem cara. Kkk",
+        "like_count": 2,
+        "author_id": "UCRQJk5kdrv4Cgs0DZGT7w9A",
+        "author": "@welltechsmd7129",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lE_K_rFXaEYOd3f9OGFcZ5O9qmUSocgqdXxAIZu02_izPB=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@welltechsmd7129",
+        "is_favorited": false,
+        "_time_text": "6 hours ago",
+        "timestamp": 1790132400,
+        "is_pinned": false
+      },
+      {
+        "id": "UgxkQhzB6tQXkJxEAs14AaABAg",
+        "parent": "root",
+        "text": "Nando Moura não é político e conseguiu destruir sabotar a eleição do Renan.\n\nUm CPF destituiu um partido político mds kkkkkkk",
+        "like_count": 2,
+        "author_id": "UCOSdCmmfni27sSbbGoyzv_g",
+        "author": "@IranViewsSPFC",
+        "author_thumbnail": "https://yt3.ggpht.com/92QTvQhKj_UtD9lNK8HJ895pzY_rzaH-UnRkK5ag0ViyI0X7yRJ_5efTu8Zo2tW8pvfOT1SK=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@IranViewsSPFC",
+        "is_favorited": false,
+        "_time_text": "6 hours ago",
+        "timestamp": 1790132400,
+        "is_pinned": false
+      },
+      {
+        "id": "UgwtGVCN-VJqjQzh7n94AaABAg",
+        "parent": "root",
+        "text": "1 fato convence 40 sábios , mas 40 fatos não convence um idiota..",
+        "like_count": 27,
+        "author_id": "UClgI2CD0KmceomzWtBAQBrQ",
+        "author": "@luanwitcher",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_m0tPFc-QD82iaoRlF2c9vRUonuvV1rR4tc57WMQwG4_28=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@luanwitcher",
+        "is_favorited": false,
+        "_time_text": "6 hours ago",
+        "timestamp": 1790132400,
+        "is_pinned": false
+      },
+      {
+        "id": "UgwtGVCN-VJqjQzh7n94AaABAg.Ab4kY_HY2RcAb4kdtOmT0f",
+        "parent": "UgwtGVCN-VJqjQzh7n94AaABAg",
+        "text": "Tudo documentado com videos!",
+        "like_count": 5,
+        "author_id": "UCXWHK3iU1UJrrtnjNfrac7A",
+        "author": "@geraldo209",
+        "author_thumbnail": "https://yt3.ggpht.com/_V0XDpXB4UZI8SH2oBMscyQj6fK1D4D7SL5ZAs5W84brnMiHElEriphmfdaq231FRPaaTEgjCA=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@geraldo209",
+        "is_favorited": false,
+        "_time_text": "6 hours ago",
+        "timestamp": 1790132400,
+        "is_pinned": false
+      },
+      {
+        "id": "UgwtGVCN-VJqjQzh7n94AaABAg.Ab4kY_HY2RcAb4obIfMSEg",
+        "parent": "UgwtGVCN-VJqjQzh7n94AaABAg.Ab4kY_HY2RcAb4kdtOmT0f",
+        "text": " @geraldo209  Videos = cortes de 1seg? Ele só colocou vídeos na íntegra das falas boçais do Arthur e do Guto... são boçais mesmo os audios. Dito isso, ele pega um monte de cortes de 1seg... Exemplo o do brigadeiro, ele muda de roupa 7 vezes no mesmo vídeo do Nando... é um concha de retalhos para tentar criar a narrativa dele enquanto ele fala o contexto que ele quiser por cima.\n98% já foi desmentido... então videos de cortes de 1seg (com o Nando colocando o contexto dele e colocando palavras na boca deles) de vídeos de 1h não são fatos ou documentos.",
+        "like_count": 1,
+        "author_id": "UCuFtVP06P8sftOKD3Sz3GhA",
+        "author": "@matheusamaral9402",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_njQYMUplSE-L4EESZss7fkaRGqTqw1reeOiKDGwb7wb4k=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@matheusamaral9402",
+        "is_favorited": false,
+        "_time_text": "5 hours ago",
+        "timestamp": 1790136000,
+        "is_pinned": false
+      },
+      {
+        "id": "UgwlAwlaqX-A98xibcx4AaABAg",
+        "parent": "root",
+        "text": "O mundo não gira, ele capota! Quem diria que Nando Moura iria se rebelar contra os vagabundos do MBL 😂😂😂😂😂😂",
+        "like_count": 3,
+        "author_id": "UCxEEpHYN-87iEkGXCSAL6aw",
+        "author": "@jessicacruz1457",
+        "author_thumbnail": "https://yt3.ggpht.com/OkVLpQ_li65AbH_cQk-45xSAGF1ANV5_8mDJJTzKw7CdEcGypIeAi_uSCW2r3vvvHLN_LdZBGQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@jessicacruz1457",
+        "is_favorited": false,
+        "_time_text": "6 hours ago (edited)",
+        "timestamp": 1790132400,
+        "is_pinned": false
+      },
+      {
+        "id": "UgxnTYuiOjxsyuUv-Ot4AaABAg",
+        "parent": "root",
+        "text": "Completamente louco kkkkkkkkkkkkkkkkkkkkk",
+        "like_count": 74,
+        "author_id": "UC4XCQIVIetYJrKEAKhPpfFw",
+        "author": "@davidmacedo5830",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_kpmOZ1c0_AxC_MjHpAm2w_PHnmNLBcXCeGYoCwg1CBc6s=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@davidmacedo5830",
+        "is_favorited": false,
+        "_time_text": "6 hours ago",
+        "timestamp": 1790132400,
+        "is_pinned": false
+      },
+      {
+        "id": "UgxnTYuiOjxsyuUv-Ot4AaABAg.Ab4kXpGm_0LAb4mNCLD3If",
+        "parent": "UgxnTYuiOjxsyuUv-Ot4AaABAg",
+        "text": "Esta porr esta muito bom k",
+        "like_count": 0,
+        "author_id": "UCVFuW6NcMhRx3TeO88dp7PA",
+        "author": "@shin2164",
+        "author_thumbnail": "https://yt3.ggpht.com/89zD1N9Idh7Xf3HwMbqaALwKKmipaY9kTaYrPm8wmvUwOPyE9o9UR6YE85cCXtByVPYhEakfkvk=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@shin2164",
+        "is_favorited": false,
+        "_time_text": "6 hours ago",
+        "timestamp": 1790132400,
+        "is_pinned": false
+      },
+      {
+        "id": "UgxnTYuiOjxsyuUv-Ot4AaABAg.Ab4kXpGm_0LAb4r6HMFsJs",
+        "parent": "UgxnTYuiOjxsyuUv-Ot4AaABAg",
+        "text": "Corajoso e cristão mesmo é o cara que tem uma tatuagem de mitra nas costas e tem medo de subir numa caixa d'água kkkkkkkkkkkkkkkkkkjkkkk",
+        "like_count": 2,
+        "author_id": "UC4XbnUdmajYK5AXG1u0neZA",
+        "author": "@RenanMendes-zd8hj",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_l-WPruEngifbfolAJ9ooMYouWRIljSLSUdcbFXhpBKLR2w067aQRcH7LDc0zzrTdX9yg=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@RenanMendes-zd8hj",
+        "is_favorited": false,
+        "_time_text": "5 hours ago",
+        "timestamp": 1790136000,
+        "is_pinned": false
+      },
+      {
+        "id": "UgzmyG1Cvbj6kcQVABd4AaABAg",
+        "parent": "root",
+        "text": "Cuidado Igor para o MBL não pedir para apagar esse vídeo na justiça. 😅",
+        "like_count": 62,
+        "author_id": "UCkqwKdpEc7W1qP6vlBALOSA",
+        "author": "@rodrigolippi4656",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mHozJadu6XV-WD3BTTTcKaJc_JXPyXOYGzuUxuXog=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@rodrigolippi4656",
+        "is_favorited": false,
+        "_time_text": "6 hours ago",
+        "timestamp": 1790132400,
+        "is_pinned": false
+      },
+      {
+        "id": "UgzmyG1Cvbj6kcQVABd4AaABAg.Ab4kXA23MpYAb4kcF6FCcN",
+        "parent": "UgzmyG1Cvbj6kcQVABd4AaABAg",
+        "text": "Já ameaçaram que vao",
+        "like_count": 2,
+        "author_id": "UCuLPN-DdLncotmiUQAZZsJg",
+        "author": "@gabrielsimoes6245",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_mM98ZxcBlpfGwmlYM7cFp6w1OwZF-d-G4q7rHF4w3jEpo=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@gabrielsimoes6245",
+        "is_favorited": false,
+        "_time_text": "6 hours ago",
+        "timestamp": 1790132400,
+        "is_pinned": false
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgyLY5mECmEkD8UfRml4AaABAg",
+        "parent": "root",
+        "text": "O problema é que o Nando está certo em muitos pontos:\n1) áudio do Arthur\n2) tentativa de aborto do Guto\n3) ligação do MBL com alguns neo-n4z1st4s\n4) membros do MBL que parecem ter como trabalho atacar o Nando\n5) o Kim votou para aumentar o álcool, e o movimento mentiu sobre isso\n6) o Arthur defendeu tortura televisionada\n7) o Brigadeiro confessou que era traficante e participou de um assassinato\n8) o MBL usou o aparato Estatal para silenciar o Nando\n9) o Eng Leo deu tapinha no Nando e depois disse que hoje é tapinha, amanhã e morte\n\n\n~ Tudo isso são fatos e pesam muito contra o MBL\n\n\n~ O Nando está meio maluco? Sim!! E espero que ele deixe a internet para cuidar da saúde dele... Mas o Nando, nesses pontos, ele está ABSOLUTAMENTE certo. Pois são fatos: fatos!!! Ou seja, não é questão de opinião.\n\nE o Nando errou? Sem dúvidas!!\n1) Ele passa do ponto nas críticas\n2) Ele esse está com um hiperfoco em MBL a tal ponto de parecer que está procurando pelo em ovo\n3) Ele faz algumas ilações um tanto exageradas\n4) Ele impediu uma galera de comentar no canal dele, inclusive eu\n5) O Nando destrói todas as pontes possíveis\n\nMAS ESSES ERROS SÃO INCOMPARÁVEIS COM OS ABSURDOS DO MBL",
+        "like_count": 5,
+        "author_id": "UCSwEL1M-EUNgtboP5aHqJYg",
+        "author": "@xrismoura",
+        "author_thumbnail": "https://yt3.ggpht.com/j1HXoq1DA4uuruqtQ0uamg1aylOsC70prbPtNCwPWBry-y4I_CEY20-c9vDWi6CW5OI28jKQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@xrismoura",
+        "is_favorited": false,
+        "_time_text": "47 minutes ago",
+        "timestamp": 1790151120,
+        "is_pinned": false
+      },
+      {
+        "id": "UgwobzkedsFAzqQbvSR4AaABAg",
+        "parent": "root",
+        "text": "23:35 aqui ele só mentiu... O Guto está entre os mais econômicos. NÃO ACREDITEM EM MIM, PESQUISEM",
+        "like_count": 3,
+        "author_id": "UC7kGRqEQ18snHXTSqHPBm6A",
+        "author": "@NathanLourenco-od2xj",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_l3w5pHbAbv1UvTOPK0opzB0B7dPW0ZNUdarnydvhKgG4l6j3Av59TtPzgAeNOLj7pxDQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@NathanLourenco-od2xj",
+        "is_favorited": false,
+        "_time_text": "2 hours ago",
+        "timestamp": 1790146800,
+        "is_pinned": false
+      },
+      {
+        "id": "UgxGQ2AgGVv6BkoZDnt4AaABAg.Ab53eBypMhZAb58YdqV1h7",
+        "parent": "UgxGQ2AgGVv6BkoZDnt4AaABAg",
+        "text": "Combinei nada com ninguem, o problema é que no video do Nando n adianta comentar pq ele deleta... é a pura verdade, as vezes da raiva de n poder interagir espontaneamente com quem acredita nessas merdas, simplsmente corta a possibilidade de conversa com os nandetes.",
+        "like_count": 5,
+        "author_id": "UC5HDjgi0lP4oAJYWp3T3h9Q",
+        "author": "@reflexo12",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_luch9ZktkS4_nOFq3Cv97Evyrx42HbpnbZOzN6dzJfMIk=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@reflexo12",
+        "is_favorited": false,
+        "_time_text": "2 hours ago",
+        "timestamp": 1790146800,
+        "is_pinned": false
+      },
+      {
+        "id": "UgzJKGau61WfGbv-Rip4AaABAg",
+        "parent": "root",
+        "text": "Os caras do MBL ENCHEU comentários do flow com bots para difamar o Nando ou tratar o cara como maluco, como fizeram com o Dr Enéas, e ainda faz entrevista em outro podcast praticamente no mesmo horário. Cuidado e abra os olhos que vocês não são japoneses.",
+        "like_count": 27,
+        "author_id": "UCATPSnZ9DwlE4a1rtKwVOgw",
+        "author": "@marcosantonio-vq3mx",
+        "author_thumbnail": "https://yt3.ggpht.com/tLmffPHFy3F48mlDmIqN-bN3bOdjwl6XjS5zjCsftImCH9Q0vDSexQWs4ATVyoqkagl03eCWKg=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@marcosantonio-vq3mx",
+        "is_favorited": false,
+        "_time_text": "4 hours ago (edited)",
+        "timestamp": 1790139600,
+        "is_pinned": false
+      },
+      {
+        "id": "UgxsQaUaM_HoS1ot1914AaABAg.Ab5-aRc6RrhAb51_1vW6De",
+        "parent": "UgxsQaUaM_HoS1ot1914AaABAg",
+        "text": "😂😂😂😂😂😂....\nSe vc acreditou um tiquinho nisso, verdadeiramente, você só é totalmente desinformado. Cuidado, a Justiça já deu 5 derrotas em processos diversos contra o Nando, CUIDADO",
+        "like_count": 1,
+        "author_id": "UCOHg169HqDyMC1xm9gtJEiQ",
+        "author": "@felipegomes2030",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_l3VJY2gkR7N3HuDTBRbvw8tyBtLRkKoiDL_TtPRXcEK3Bl=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@felipegomes2030",
+        "is_favorited": false,
+        "_time_text": "3 hours ago",
+        "timestamp": 1790143200,
+        "is_pinned": false
+      },
+      {
+        "id": "UgzP2L2RFMT4vPvdD0d4AaABAg",
+        "parent": "root",
+        "text": "A idolatria política começa quando deixamos de defender ideias e passamos a defender pessoas. Quando alguém se torna incapaz de reconhecer erros no próprio lado e passa a justificar qualquer atitude de seu líder, a verdade deixa de ser o objetivo — e a lealdade passa a ocupar o seu lugar.\n\nTalvez um dos maiores perigos das massas seja justamente esse: acreditar não porque algo é verdadeiro, mas porque muitos acreditam. A mentira repetida milhares de vezes pode parecer familiar, enquanto a verdade, por ser incômoda, é frequentemente rejeitada.\n\nPensar de verdade exige coragem. Exige questionar aquilo que confirma nossas próprias crenças, ouvir aquilo que não queremos ouvir e ter humildade para admitir: “eu estava errado”.\n\nNo fim, a verdadeira liberdade não está em escolher um lado e defendê-lo cegamente. Está em não permitir que nenhum lado pense por nós.",
+        "like_count": 0,
+        "author_id": "UCX-2ASwToTYuldlwzuNpG8g",
+        "author": "@farofeiro2311",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nlG3XXX-o3qXaABlQFFUSFSueM3fKSZ8k5K9b2gHeRExUlPN5R7EIJ-iH7cSrZ_cSO5Q=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@farofeiro2311",
+        "is_favorited": false,
+        "_time_text": "4 hours ago",
+        "timestamp": 1790139600,
+        "is_pinned": false
+      },
+      {
+        "id": "UgzqBuU9wBqclaVcN1N4AaABAg.Ab4wMLhbdFdAb50U89KDFl",
+        "parent": "UgzqBuU9wBqclaVcN1N4AaABAg.Ab4wMLhbdFdAb5-qXo8ORK",
+        "text": "​ @douglascastellobranco não cara... você não vê? Eu não sou um disseminador de ódio, mas se a visão do nando moura estiver correta, o MBL e o partido missão são DESUMANOS. Nós não sabemos de tudo ainda, o próprio Igor falou \"Verdade, o que vocês me mostraram no off era insano...\"",
+        "like_count": 0,
+        "author_id": "UCQPqaJWv6et_klA4wGLlgvg",
+        "author": "@otirigan4736",
+        "author_thumbnail": "https://yt3.ggpht.com/q_d8RCfbqCKLXSJNwzPjh7Qzeqvgk0Ad4TCtB2f-jmR-9V9iD39B2q3CBpxuVGiPE4KRo-m4xQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@otirigan4736",
+        "is_favorited": false,
+        "_time_text": "3 hours ago",
+        "timestamp": 1790143200,
+        "is_pinned": false
+      },
+      {
+        "id": "UgxPzm4wTjFZ2F0wMoV4AaABAg",
+        "parent": "root",
+        "text": "Eu não estou de nenhum lado ainda, tem muita coisa nesse podcast que no mínimo deixa encucado (seja a favor e contra o Nando Moura). Mas uma coisa é fato, é bizarro como tem tanto bot e militância do MBL só taxando o Nando Moura de louco e de mentiroso ao vento aqui nos comentários, sem explicar nada onde ou pq ele tá errado nessas acusações. É muito óbvio que só querem que quem caia aqui no vídeo de paraquedas, não sabe nada doq está acontecendo e é facilmente manipulável ache que o podcast todo ele só passou vergonha e nem vale a pena ouvir oq ele tem a dizer (pq vendo os comentários acham que certamente ele é louco mesmo e está agindo por algum interesse).\n\nRecomendo a todos que assistam oq puderem o podcast, depois vão atrás do q mais te interessar no que ele está falando para ver se é verdade e assim tomar seu próprio partido, suas próprias conclusões.\n E os bots e militantes do MBL, que por favor apresentem os pontos e referências que indiquem as mentiras dele para a gente tbm ir ver com nossos próprios olhos, tbm tenho interesse nisso🙏🏿",
+        "like_count": 3,
+        "author_id": "UCB4ki1Rkbk2jsNATo0bgRAA",
+        "author": "@oMeow057",
+        "author_thumbnail": "https://yt3.ggpht.com/PIqP8wAJKa2BRkbZXx5EQOFqNo65QYFToCyiMf0cuAXxqydy24XUMnU4rddjKfUOgE-MQjHDEQ=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@oMeow057",
+        "is_favorited": false,
+        "_time_text": "5 hours ago",
+        "timestamp": 1790136000,
+        "is_pinned": false
+      },
+      {
+        "id": "UgyB1xFqmf-luXNtBzx4AaABAg",
+        "parent": "root",
+        "text": "Nando mostra meia hora de coisa errada do mbl\n\nGado do mbl: \nMas tem que entender que tem 13 mil horas de MBL cara, o que é 20 candidatos ligados com neonazismo, acusação de estupro, mas é só umas coisinhas assim, refutaram tudo no Vilela.\n\nCorta pro podcast do Vilela e os caras estão igual a porra do Bob esponja pré histórico falando só do Nando Moura ao invés de refutar o que ele falou",
+        "like_count": 1,
+        "author_id": "UCAep8jhovYzdrLQaV8-xWnw",
+        "author": "@Biubiusarot",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nBBtWUJxxgGsOqSq6pNv0ixMPt--yerOEI886O0ZrkBoM=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@Biubiusarot",
+        "is_favorited": false,
+        "_time_text": "5 hours ago",
+        "timestamp": 1790136000,
+        "is_pinned": false
+      },
+      {
+        "id": "UgyAVjyPEtVykckvdfp4AaABAg",
+        "parent": "root",
+        "text": "Esse podcast com o Nando Moura foi arrasador para as pretensões do MBL.\n\nAgora o candidato Renan dos Santos deve cair de 2% para 1% nas intenções de votos.\n\nEnterrou qualquer chance dele ser presidente da república.",
+        "like_count": 7,
+        "author_id": "UCsRcTxL1uNLfR6_U-DwAerw",
+        "author": "@georgenunes4528",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_lDw9xPbHnibufCYvmk8k_wga8lCSgbc21n_21rNpXkqS4=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@georgenunes4528",
+        "is_favorited": false,
+        "_time_text": "5 hours ago",
+        "timestamp": 1790136000,
+        "is_pinned": false
+      },
+      {
+        "id": "UgyReM0sfF9aFRF7BGB4AaABAg",
+        "parent": "root",
+        "text": "Nossa, Igão se arrependeu demais desse programa HAHAHAHHAHA\nCada berro do Nando era um \"que estou fazendo com a minha vida...\"",
+        "like_count": 0,
+        "author_id": "UCYRqs4qH4nzsNsJz4-hSrCw",
+        "author": "@urssoz",
+        "author_thumbnail": "https://yt3.ggpht.com/ERattqD3cQBijGTK0TU36C4idTvQ2mJGRKJMAuyQhxMOCsQz7GQtTgN6mEUCpcFjXWlTUW10zA=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@urssoz",
+        "is_favorited": false,
+        "_time_text": "5 hours ago",
+        "timestamp": 1790136000,
+        "is_pinned": false
+      },
+      {
+        "id": "UgyCDIWrnrkx0MIFP8F4AaABAg",
+        "parent": "root",
+        "text": "Os comentários inundados de felinas idolatras e cegas. Não conseguem acordar pra realidade do quão perverso é esse partido. Deixem a idolatria de lado, vocês não tem que defender político cegamente, mas sim cobrá-los. As provas que o Nando apresentou são explícitas, negar isso é negar a realidade e adorar o bezerro se ouro.",
+        "like_count": 4,
+        "author_id": "UCtgEeWkz-TiSBie4DLXBZVw",
+        "author": "@joao-ys4go",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nfjUZvK35o9j9xw7evgGKjjCDIyET4MojAs4BQ1HL0X6owAqbaRfHIOtGpCCRfa_npfA=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@joao-ys4go",
+        "is_favorited": false,
+        "_time_text": "5 hours ago",
+        "timestamp": 1790136000,
+        "is_pinned": false
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@Dznhen",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "😡🫴"
+      },
+      {
+        "autor": "@edmaradkins",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "👀👀"
+      },
+      {
+        "autor": "@oguilhermekael",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "🐂"
+      },
+      {
+        "autor": "@evideo6695",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "O"
+      },
+      {
+        "autor": "@MarcoAlvim",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 4,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂"
+      },
+      {
+        "autor": "@bedavi88",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 6,
+        "emoji_puro": true,
+        "texto": "🤣🤣🤣🤣🤣🤣"
+      },
+      {
+        "autor": "@bedavi88",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 16,
+        "emoji_puro": true,
+        "texto": "👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻👏🏻"
+      },
+      {
+        "autor": "@nagsde",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 4,
+        "emoji_puro": true,
+        "texto": "❤❤❤❤"
+      },
+      {
+        "autor": "@BrunoEvan10",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "😂"
+      },
+      {
+        "autor": "@johnfrum14",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 4,
+        "emoji_puro": true,
+        "texto": "🤦‍♂️"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@CoisadoRuim",
+        "likes": 0,
+        "h_char": 5.2,
+        "chars": 252,
+        "emoji_puro": false,
+        "texto": "​ @johnfrum14 tem um monte de áudio irmão kkkk curtis yarvin é um lixo humano aplaudido pelo MBL, Guto Zacarias é o maior exemplo de um político canalha de todos os tempos, O RENAN SANTOS FALOU QUE DINHEIRO DE DOAÇÃO ESTAVA SENDO GASTO COM O QUE MESMO?"
+      },
+      {
+        "autor": "@BRKsMatero92",
+        "likes": 0,
+        "h_char": 5.17,
+        "chars": 447,
+        "emoji_puro": false,
+        "texto": "Caralho, só tem mamador de MBL e fanboy do Nando aqui, mane. Caralho, ninguém com consciência de pensar que o caso do MBL tem que ir para o Ministério Público e que o Nando tem que ser investigado. Como que um cara \"comum\" consegue acesso aos dados e como o MBL tem esses lixos dentro do partido? COMO! ISSO AQUI É SÓ JOGO MESMO, ESSE PAÍS NÃO TEM SOLUÇÃO! PAREM DE SER CACHORROS E PENSEM, POA! POLÍTICOS, INFLUENCIADORES, TUDO BANDIDOS E SAFADOS!"
+      },
+      {
+        "autor": "@slaykerrenan284",
+        "likes": 0,
+        "h_char": 5.14,
+        "chars": 352,
+        "emoji_puro": false,
+        "texto": " @kyler_hs  Táh!! O cara MOSTRA OS PROPRIOS CARAS, fazendo as merdas!!! Foda-se...Como falar q o cara tá mentindo??? Kd as provas e argumento do MBL provando q é I.A ou deep fake??? Sendo canalha ou não, CADÊ AS PROVAS DO MBL Q PROVAM Q ELE TÁ MENTINDO, PORRA???? Os caras não repondem nada! Ficam fazendo comedinhas sobre tudo e não respondem NADA!!!!"
+      },
+      {
+        "autor": "@nick035-x5l",
+        "likes": 0,
+        "h_char": 5.11,
+        "chars": 329,
+        "emoji_puro": false,
+        "texto": "​@wolves76 LEIA COM ATENÇÃO, NANDETE: Ocultar usuário do canal: O comentário da pessoa (e os futuros) continuará visível apenas para ela mesma, mas ficará completamente INVISÍVEL para todos os outros espectadores. Ela não saberá que foi ocultada. \nSERÁ QUE É POR ISSO QUE VOCÊ NÃO PERCEBE? Tem que ser muito burro mesmo kkkkkkkkk"
+      },
+      {
+        "autor": "@ElaineFranco-rm5bk",
+        "likes": 0,
+        "h_char": 5.11,
+        "chars": 416,
+        "emoji_puro": false,
+        "texto": "@nandomoura tu ta enrrolado até o pescoço, até a PF e a Civil agora estao na sua cola. Talvez ainda responda por formação de quadrilha e tentativa de homicídio....\nAs suas conversas com seus comparsas foram esplanadas pra todo mundo ver. Ou seja... VC FICAR BERRANDO EM PODCAST AGORA TENTANDO SE LIMPAR NAO VALE UM PEIDO! BOA SORTE! TU VAI PRECISAR SE EXPLICAR MUITO AINDA. \nCARA... AINDA BEM Q EU NAO SOU VC! KKKKKK"
+      },
+      {
+        "autor": "@henryslashinglosers",
+        "likes": 0,
+        "h_char": 5.1,
+        "chars": 186,
+        "emoji_puro": false,
+        "texto": "​ @clebersgeghd2083 curtis nem neonazi é irmão, Curtis é neorreacionario, oq vc tá falando cara, Nando literalmente tá comprovado que o NANDO MOURA REPOSTAVA E CURTIA POST DE NEONAZISTA."
+      },
+      {
+        "autor": "@MariaGoulart-xj4wo",
+        "likes": 0,
+        "h_char": 5.05,
+        "chars": 174,
+        "emoji_puro": false,
+        "texto": "Tem gente q acha legal crianças especiais sejam abortados? Alguém acha q negros são inferiores a alemães? Pois é... O PRÓPRIO MBL FALA!  E AINDA TEM QUEM DEFENDA ESSES LIXOS!"
+      },
+      {
+        "autor": "@cocada1646",
+        "likes": 0,
+        "h_char": 5.02,
+        "chars": 155,
+        "emoji_puro": false,
+        "texto": " @pedro_reuter bixo, da até uma tristeza ler mensagem desse tipo... O NANDO TEM BOLA DE CRISTAL PARA SABER QUE O JAPA IA SE VENDER?? meu irmão, cada uma..."
+      },
+      {
+        "autor": "@gabrielsimoes6245",
+        "likes": 0,
+        "h_char": 5.01,
+        "chars": 129,
+        "emoji_puro": false,
+        "texto": " @realkako  ent tu ta de cap no seu primeiro comentario. SE VC ASSISTIU O NANDO POR 10 ANOS E DIZ Q ELE TA SÓ MENTINDO VC É FAKE."
+      },
+      {
+        "autor": "@rolecarnica7715",
+        "likes": 0,
+        "h_char": 4.99,
+        "chars": 524,
+        "emoji_puro": false,
+        "texto": "eu acho incrivel que o Cara mostra, prova, coloca video, reposta FRASE dos cara mesmo falando, faz o caralho a 4, nego só sabe falar que o tal do Vini censurta o video os comentários, fala que o cara é loko, e descredibila, o cara faz LITERALMENTE UM EVENTO CARACTERIZADO DE mussolini inclusivel com bandeirolas e os caraio a 4, mas é o Denunciante que ta loko kkkkkkkkkkkkkkkkkkk, mano é a MESMA GALERA QUE ACUSA OS PETISTAS E OS BOLSONARISTA DE LOKO, DE IRRESPONSAVEIS, QUE PASSAM PANO para os absurdos que os caram fazem."
+      }
+    ]
+  }
+}

@@ -1,0 +1,764 @@
+{
+  "video_id": "HcrpKp9QBaU",
+  "gerado_em": "2026-11-09 03:34:13 BRT",
+  "total_comentarios": 78,
+  "autores_unicos": 59,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 78,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@dalvanemartins4006",
+        "comentarios": 4
+      },
+      {
+        "autor": "@kauewitcher2043",
+        "comentarios": 4
+      },
+      {
+        "autor": "@r3d3jf",
+        "comentarios": 3
+      },
+      {
+        "autor": "@LaMacheLumine",
+        "comentarios": 3
+      },
+      {
+        "autor": "@99aleson",
+        "comentarios": 2
+      },
+      {
+        "autor": "@01marcelopaulo",
+        "comentarios": 2
+      },
+      {
+        "autor": "@nilsondefreitaalage7638",
+        "comentarios": 2
+      },
+      {
+        "autor": "@franciscoefisio4676",
+        "comentarios": 2
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 55,
+      "escarnio": 12,
+      "tecnico": 5,
+      "elogio": 5,
+      "indignacao": 1
+    },
+    "percentual": {
+      "neutro": 70.5,
+      "escarnio": 15.4,
+      "tecnico": 6.4,
+      "elogio": 6.4,
+      "indignacao": 1.3
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 9,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "MBL",
+      "mencoes": 3,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "STF",
+      "mencoes": 3,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Eduardo Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Cauê Moura",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 0,
+    "comentarios_distintos": 0,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": []
+  },
+  "entropia": {
+    "h_char_media": 3.747,
+    "h_char_mediana": 3.96,
+    "abaixo_limiar_sintetico": 5,
+    "reacao_afetiva_sem_conteudo": 2
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgxAnSkN2VosiQ2NCap4AaABAg",
+        "author": "@EreckDuDU",
+        "author_id": "UCdC1UC7lFKXgCKT7KkxbXzA",
+        "text": "DECADÊNCIA! NANDO MOURA",
+        "timestamp": 1663977600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugxg43qqyu-tVr07oIl4AaABAg",
+        "author": "@williandouglascordeiroramo3433",
+        "author_id": "UC4T7aReiEAmFfq_YpodI-Kg",
+        "text": "Não veio a parte dele pdp frustadão",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxL_twcw3wRV3LO5Rt4AaABAg",
+        "author": "@josecarlosrocharamalhodeaz6157",
+        "author_id": "UCCL1md9DomcaqDLngloiWWQ",
+        "text": "Picarete dinheirista vive de buscar treta com alguém sempre para monetizar mais. Perdeu Playboy!!!!",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxaOhOsPQ4jqc_nfSB4AaABAg",
+        "author": "@99aleson",
+        "author_id": "UCEYBTcVrcaipNQ11tObjQAQ",
+        "text": "O cara passa pano direto pro MBL & ANTAgonista direto, virou um personagem, hj defende tudo quanto é errado e ainda quer pagar de conservador!!! É o que se deve esperar de um Ateu convertido?\nA visão política dele é muito infantil.",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxaOhOsPQ4jqc_nfSB4AaABAg.9MllmAQXaFo9SWii1r0d1I",
+        "author": "@gabrielpolicarpo4971",
+        "author_id": "UCbN96J2Ga1QiAHJAYpn4xnw",
+        "text": "O que ele defende de errado?",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxaOhOsPQ4jqc_nfSB4AaABAg.9MllmAQXaFo9SZww5kO2kE",
+        "author": "@99aleson",
+        "author_id": "UCEYBTcVrcaipNQ11tObjQAQ",
+        "text": " @gabrielpolicarpo4971  Os caras do MBL, Cláudio Dantas, Diogo Mainardi, Faz vista grossa para o João Doria, defende Lockdown, atitudes de governadores, Omite a verdade da causa dos verdadeiros problemas e faz chacota com conservadores perseguidos pelo STF... Além de que as pessoas com quem ele anda agora, estão se reunindo com CUT, PSOL, PT... Como se n bastasse, queimou os livros de Olavo (Responsável pela direita existir no Brasil), para fazer acenos a chapa CIRO GOMES & EDUARDO LEITE 2022",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugz9H7KSO-fq5y75L7d4AaABAg",
+        "author": "@sergiosilva79",
+        "author_id": "UCTrHHwsrK4prGHTg6qWhTIQ",
+        "text": "Porque não fala nada do STF",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugz9H7KSO-fq5y75L7d4AaABAg.9MHEK2DHB5D9nIfs9vmlzi",
+        "author": "@hakaizin9084",
+        "author_id": "UCZC-u7V-hI00d6j5KInmVHg",
+        "text": "Mas ele fala '-'",
+        "timestamp": 1695513600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugzvb2HG_XvcrpU5Q4V4AaABAg",
+        "author": "@jonnykaxa",
+        "author_id": "UCQfF9fongyGHl_dHWz1BG6Q",
+        "text": "Eu acho qur o Nando usa drogas, o cara tem raiva te tudo,  não tem ninguem bom o suficiente",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgweS82GjlPCCztHjyV4AaABAg",
+        "author": "@berismarbriansouza1723",
+        "author_id": "UCOA_XOlIFYvvHC4zpLgZHoQ",
+        "text": "Nando Moura um jumento que fala",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzJa_9qIfq4h7DKiQR4AaABAg",
+        "author": "@01marcelopaulo",
+        "author_id": "UCq-JthB7sl6FxX6BE96KwGQ",
+        "text": "O  Nandou moura é um cara bem intecionado mas mal informado e não cohece o jogo politico.",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzJa_9qIfq4h7DKiQR4AaABAg.9HTsODFDjgP9I6iyweWYVM",
+        "author": "@rogeriooliveira5476",
+        "author_id": "UC-SCq24in8brTjFiRv5Gt2A",
+        "text": "Vc conhece o bolsonaro pessoalmente por acaso ? Seu bosta",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzJa_9qIfq4h7DKiQR4AaABAg.9HTsODFDjgP9I6r9g5EOsF",
+        "author": "@01marcelopaulo",
+        "author_id": "UCq-JthB7sl6FxX6BE96KwGQ",
+        "text": " @rogeriooliveira5476  não e nem você mas agora vejo que ascolha do Andre medonça que o Nando tanto criticou estava certa ja viu os numeros. Ja o Moro que tanto se elogio abana o rabo para STF em todas as desizões inclusive no illegal das take news e detalhe so foi o Moro sair que as investigaçōes nos Estados começaram.",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxjhGEePk2_Ed80mIJ4AaABAg",
+        "author": "@nilsondefreitaalage7638",
+        "author_id": "UCQ1EkHMThRJqnxZrUeL3ELA",
+        "text": "Só maluco pra seguir isso.",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzeBR0Go9VxniphFCl4AaABAg",
+        "author": "@nilsondefreitaalage7638",
+        "author_id": "UCQ1EkHMThRJqnxZrUeL3ELA",
+        "text": "O que esperar de esquerdista, só isso mesmo",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgySzovHrivE2iZ8oP94AaABAg",
+        "author": "@pailula8256",
+        "author_id": "UCSjLub_yWBbdpZWmxOYfKzg",
+        "text": "Parabéns Nando Moura por mudar e abandonar o Bozo, em 2022 Lula vai botar ordem no Brasil e parabéns a Galera do canal por produzir vídeos de ótima qualidade e com assuntos importantes, Fora Bozo",
+        "timestamp": 1600905600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwxsR8HK49FILhrp4h4AaABAg",
+        "author": "@valterlin1975",
+        "author_id": "UCISAbh6rbcJqLZ1GCzjJyCA",
+        "text": "https://www.youtube.com/watch?v=892MImktT-4",
+        "timestamp": 1600905600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy_rrxP0p6VvYMcdsB4AaABAg",
+        "author": "@dimathias5388",
+        "author_id": "UCI5dL-1SOM2sjyAGzkWJTow",
+        "text": "Esse cara acabou, virou MBL",
+        "timestamp": 1600905600,
+        "like_count": 3,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzILxtwoueeX6JCaX54AaABAg",
+        "author": "@danny_advogado",
+        "author_id": "UCFO3vrnfIqChdVVEHfiHIRw",
+        "text": "Nando LIXO!",
+        "timestamp": 1600905600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy6RqgwfKc7TTYkBh94AaABAg",
+        "author": "@dalvanemartins4006",
+        "author_id": "UChA8K8r7wqISnNNhho7nKHA",
+        "text": "na minha opinião críticas são válidas. mais quando você critica algo, você  também tem que ter uma solução ,pra aquilo que você  criticou ,e a única solução que saí da boca do Nando é palavrões desnecessários. ele chama o povo de gado mais ele é um jumento . melhor uma jumenta",
+        "timestamp": 1600905600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzBjygX4EGEKna45Jx4AaABAg",
+        "author": "@arthurkalleb2716",
+        "author_id": "UCG-feZs-Ui1g_OW_3Liw6ww",
+        "text": "Nando Moura é um lixo",
+        "timestamp": 1600905600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwD8yg8fvIDY4netc14AaABAg",
+        "author": "@dalvanemartins4006",
+        "author_id": "UChA8K8r7wqISnNNhho7nKHA",
+        "text": "kkkķ chora seus trouxa",
+        "timestamp": 1600905600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwD8yg8fvIDY4netc14AaABAg.9AyKQ_EKJQY9CEMINM4MVx",
+        "author": "@dalvanemartins4006",
+        "author_id": "UChA8K8r7wqISnNNhho7nKHA",
+        "text": "na minha opinião críticas são válidas. mais quando você  critica algo ,  você também  tem que ter uma  solução ,para quilo,  que você  criticou,   e a única  solução que saí da  boca  do Nando é palavrões desnecessários. ele  chama  o povo  de gado mais  ele é um jumento.",
+        "timestamp": 1600905600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxSJ93Om6CMepBLf3F4AaABAg",
+        "author": "@dalvanemartins4006",
+        "author_id": "UChA8K8r7wqISnNNhho7nKHA",
+        "text": "esse  mané recebeu  pra falar Merda  do Bolsonaro é se ferrou  kkķķkkkkkk",
+        "timestamp": 1600905600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwG0mwZ9lTz1eMost94AaABAg",
+        "author": "@brunoarf",
+        "author_id": "UCAhxytt9kmujBFgmOGPiIEQ",
+        "text": "Nando Moura é louco.",
+        "timestamp": 1600905600,
+        "like_count": 3,
+        "reply_count": 0
+      }
+    ],
+    "com_timestamp": [],
+    "sem_likes": [
+      {
+        "id": "UgxAnSkN2VosiQ2NCap4AaABAg",
+        "author": "@EreckDuDU",
+        "author_id": "UCdC1UC7lFKXgCKT7KkxbXzA",
+        "text": "DECADÊNCIA! NANDO MOURA",
+        "timestamp": 1663977600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugxg43qqyu-tVr07oIl4AaABAg",
+        "author": "@williandouglascordeiroramo3433",
+        "author_id": "UC4T7aReiEAmFfq_YpodI-Kg",
+        "text": "Não veio a parte dele pdp frustadão",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxL_twcw3wRV3LO5Rt4AaABAg",
+        "author": "@josecarlosrocharamalhodeaz6157",
+        "author_id": "UCCL1md9DomcaqDLngloiWWQ",
+        "text": "Picarete dinheirista vive de buscar treta com alguém sempre para monetizar mais. Perdeu Playboy!!!!",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxaOhOsPQ4jqc_nfSB4AaABAg",
+        "author": "@99aleson",
+        "author_id": "UCEYBTcVrcaipNQ11tObjQAQ",
+        "text": "O cara passa pano direto pro MBL & ANTAgonista direto, virou um personagem, hj defende tudo quanto é errado e ainda quer pagar de conservador!!! É o que se deve esperar de um Ateu convertido?\nA visão política dele é muito infantil.",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxaOhOsPQ4jqc_nfSB4AaABAg.9MllmAQXaFo9SWii1r0d1I",
+        "author": "@gabrielpolicarpo4971",
+        "author_id": "UCbN96J2Ga1QiAHJAYpn4xnw",
+        "text": "O que ele defende de errado?",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxaOhOsPQ4jqc_nfSB4AaABAg.9MllmAQXaFo9SZww5kO2kE",
+        "author": "@99aleson",
+        "author_id": "UCEYBTcVrcaipNQ11tObjQAQ",
+        "text": " @gabrielpolicarpo4971  Os caras do MBL, Cláudio Dantas, Diogo Mainardi, Faz vista grossa para o João Doria, defende Lockdown, atitudes de governadores, Omite a verdade da causa dos verdadeiros problemas e faz chacota com conservadores perseguidos pelo STF... Além de que as pessoas com quem ele anda agora, estão se reunindo com CUT, PSOL, PT... Como se n bastasse, queimou os livros de Olavo (Responsável pela direita existir no Brasil), para fazer acenos a chapa CIRO GOMES & EDUARDO LEITE 2022",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugz9H7KSO-fq5y75L7d4AaABAg",
+        "author": "@sergiosilva79",
+        "author_id": "UCTrHHwsrK4prGHTg6qWhTIQ",
+        "text": "Porque não fala nada do STF",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugz9H7KSO-fq5y75L7d4AaABAg.9MHEK2DHB5D9nIfs9vmlzi",
+        "author": "@hakaizin9084",
+        "author_id": "UCZC-u7V-hI00d6j5KInmVHg",
+        "text": "Mas ele fala '-'",
+        "timestamp": 1695513600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugzvb2HG_XvcrpU5Q4V4AaABAg",
+        "author": "@jonnykaxa",
+        "author_id": "UCQfF9fongyGHl_dHWz1BG6Q",
+        "text": "Eu acho qur o Nando usa drogas, o cara tem raiva te tudo,  não tem ninguem bom o suficiente",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgweS82GjlPCCztHjyV4AaABAg",
+        "author": "@berismarbriansouza1723",
+        "author_id": "UCOA_XOlIFYvvHC4zpLgZHoQ",
+        "text": "Nando Moura um jumento que fala",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzJa_9qIfq4h7DKiQR4AaABAg",
+        "author": "@01marcelopaulo",
+        "author_id": "UCq-JthB7sl6FxX6BE96KwGQ",
+        "text": "O  Nandou moura é um cara bem intecionado mas mal informado e não cohece o jogo politico.",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzJa_9qIfq4h7DKiQR4AaABAg.9HTsODFDjgP9I6iyweWYVM",
+        "author": "@rogeriooliveira5476",
+        "author_id": "UC-SCq24in8brTjFiRv5Gt2A",
+        "text": "Vc conhece o bolsonaro pessoalmente por acaso ? Seu bosta",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgxeCIw5j4a8kuUtwJF4AaABAg",
+        "author": "@inconscientesconceicao1132",
+        "author_id": "UCZNVl5eVMNCQ79JYxyoCapQ",
+        "text": "NANDO SO ENTENDE DE POLICA PELOS LIVROSE NAO NA PRATICA",
+        "timestamp": 1600905600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxeCIw5j4a8kuUtwJF4AaABAg.98M8q2YaqNx9AWWzcTKk_G",
+        "author": "@luisguillherme7",
+        "author_id": "UCL5PJPZyC2LDzrCH_5WdxOg",
+        "text": "O certo é o certo, o errado é o errado, meu jovem",
+        "timestamp": 1600905600,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwwMKl7Q-GCuNkr6yB4AaABAg",
+        "author": "@junjunitti396",
+        "author_id": "UCmulbGQohCI4c1HKjRIH-hw",
+        "text": "Falar o que vc pensa , não significa ofender as pessoas , principalmente seus seguidores.",
+        "timestamp": 1600905600,
+        "like_count": 18,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwwMKl7Q-GCuNkr6yB4AaABAg.98D--2ExnpW9CvmIRgVeyK",
+        "author": "@gracadulo6111",
+        "author_id": "UC50qw8DCPjGPU8aijUwj2aQ",
+        "text": "Você não é obrigado a seguir ou não 😂😂",
+        "timestamp": 1600905600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx2lEEj4GZ32Q-2XmF4AaABAg",
+        "author": "@rael250100",
+        "author_id": "UCIx9ndJMnVMp2DDDKuPfkgA",
+        "text": "Nando vive no mundo de mentirinha  da perfeição hipotética e um otario",
+        "timestamp": 1600905600,
+        "like_count": 11,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx2lEEj4GZ32Q-2XmF4AaABAg.98C_HZ80YvL98FdRQ627D_",
+        "author": "@r3d3jf",
+        "author_id": "UC_Y5xDtpvT37AgYLnK7I1pQ",
+        "text": "Ele é mentiroso, não lê os livros que vende.\nLeu no máximo 1 ou 2...\nEu li mais. Me perdeu como admirador. Ele é só um bosta.",
+        "timestamp": 1600905600,
+        "like_count": 6,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxB8Jsl1Jri0nwNn2h4AaABAg",
+        "author": "@lourenconeto9770",
+        "author_id": "UCtNDyOdQuitL53jbqKYDNHQ",
+        "text": "Nando só fala merda!",
+        "timestamp": 1600905600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzyhM3zHoGwDd0fuxB4AaABAg",
+        "author": "@alequisonsantos",
+        "author_id": "UCzwpMPquiJKk5Q-NBLmlkmg",
+        "text": "https://youtu.be/Ne0v77VAor8\nOutra pessoa",
+        "timestamp": 1600905600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyW-2PmIF6WJ4bVvcV4AaABAg",
+        "author": "@angelissilveira",
+        "author_id": "UCesPJcKDu4tEKv0YXwiE4pA",
+        "text": "deixa de ser tosco nando,nem todo mundo vai agir e seguir a risca como aquilo que achamos mais coerente,quer um presidente infalível então eleja um messias. Uma analise de um mandato se faz em cima de um conjunto de ações e resultados não de pontos isolados.",
+        "timestamp": 1600905600,
+        "like_count": 14,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyW-2PmIF6WJ4bVvcV4AaABAg.97Oy3CT4dJk9CvmaR34pqq",
+        "author": "@gracadulo6111",
+        "author_id": "UC50qw8DCPjGPU8aijUwj2aQ",
+        "text": "Então não promete 😂, nem 5% dos 100 ele cumpriu",
+        "timestamp": 1600905600,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyW-2PmIF6WJ4bVvcV4AaABAg.97Oy3CT4dJk9DoJPeuZ_Ml",
+        "author": "@r_cordeiro9987",
+        "author_id": "UCxgAeQHuPFwMMH7TXgJgtzg",
+        "text": " @gracadulo6111  meu Deus, todas as suas respostas são incompreensiveis. Ctza que vc é a Dilma Roussef disfarçada.",
+        "timestamp": 1600905600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyW-2PmIF6WJ4bVvcV4AaABAg.97Oy3CT4dJk9FKXIA35qVb",
+        "author": "@rodrigo0092",
+        "author_id": "UCjxt3Zz5MbNSoSqLMUCek3A",
+        "text": "Nao eh ser infalivel. E sim incorruptível. A familia bolsonaro twm suas maracutais sim.",
+        "timestamp": 1632441600,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "Ugwg_49gZiec_RdY4Cp4AaABAg",
+        "author": "@DaviFernandesgallo",
+        "author_id": "UC3rb0YxJPaVjpTwl2ZlMfPQ",
+        "text": "Nando Mora é foda, já não é o primeiro erro de grafia deste canal, custei para alerta-los, vamos ter mais atenção da próxima vez ok.",
+        "timestamp": 1600905600,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@macacoprego2080",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "1"
+      },
+      {
+        "autor": "@BRrodrigots",
+        "likes": 0,
+        "h_char": 0.38,
+        "chars": 1010,
+        "emoji_puro": false,
+        "texto": "Nando Moura se aliando com esquerdistas???? kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@LaMacheLumine",
+        "likes": 0,
+        "h_char": 1.58,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "Pq?"
+      },
+      {
+        "autor": "@grey2437",
+        "likes": 0,
+        "h_char": 1.71,
+        "chars": 25,
+        "emoji_puro": false,
+        "texto": "nano mora kkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@valberlandin2079",
+        "likes": 0,
+        "h_char": 2.0,
+        "chars": 4,
+        "emoji_puro": false,
+        "texto": "Lixo"
+      },
+      {
+        "autor": "@hakaizin9084",
+        "likes": 0,
+        "h_char": 2.87,
+        "chars": 16,
+        "emoji_puro": false,
+        "texto": "Mas ele fala '-'"
+      },
+      {
+        "autor": "@gabrielpolicarpo4971",
+        "likes": 0,
+        "h_char": 3.05,
+        "chars": 28,
+        "emoji_puro": false,
+        "texto": "O que ele defende de errado?"
+      },
+      {
+        "autor": "@picapauraivoso8988",
+        "likes": 0,
+        "h_char": 3.12,
+        "chars": 10,
+        "emoji_puro": false,
+        "texto": "Ostracismo"
+      },
+      {
+        "autor": "@geraldoc.6206",
+        "likes": 0,
+        "h_char": 3.25,
+        "chars": 18,
+        "emoji_puro": false,
+        "texto": "Rebelde sem causa."
+      },
+      {
+        "autor": "@danny_advogado",
+        "likes": 0,
+        "h_char": 3.32,
+        "chars": 11,
+        "emoji_puro": false,
+        "texto": "Nando LIXO!"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@99aleson",
+        "likes": 0,
+        "h_char": 4.83,
+        "chars": 497,
+        "emoji_puro": false,
+        "texto": " @gabrielpolicarpo4971  Os caras do MBL, Cláudio Dantas, Diogo Mainardi, Faz vista grossa para o João Doria, defende Lockdown, atitudes de governadores, Omite a verdade da causa dos verdadeiros problemas e faz chacota com conservadores perseguidos pelo STF... Além de que as pessoas com quem ele anda agora, estão se reunindo com CUT, PSOL, PT... Como se n bastasse, queimou os livros de Olavo (Responsável pela direita existir no Brasil), para fazer acenos a chapa CIRO GOMES & EDUARDO LEITE 2022"
+      },
+      {
+        "autor": "@valterlin1975",
+        "likes": 0,
+        "h_char": 4.58,
+        "chars": 43,
+        "emoji_puro": false,
+        "texto": "https://www.youtube.com/watch?v=892MImktT-4"
+      },
+      {
+        "autor": "@jonhjohn9529",
+        "likes": 0,
+        "h_char": 4.56,
+        "chars": 414,
+        "emoji_puro": false,
+        "texto": "Deixa eu entender os argumentos dos comentários...\n-Nando é um traíra por criticar um político que é funcionário dele (assim como todos os outros) e por falar que o cara aprovou um fundão eleitoral de 2 bilhões de reais (verdade)\n-e Nando é um anão por ter mais de 1,70 de altura \n\nPorra... Inscritos de Felipe Neto e Cauê Moura, melhorem os argumentos\nO gado bolsonaro também tá com argumentos ruins kkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@99aleson",
+        "likes": 0,
+        "h_char": 4.45,
+        "chars": 231,
+        "emoji_puro": false,
+        "texto": "O cara passa pano direto pro MBL & ANTAgonista direto, virou um personagem, hj defende tudo quanto é errado e ainda quer pagar de conservador!!! É o que se deve esperar de um Ateu convertido?\nA visão política dele é muito infantil."
+      },
+      {
+        "autor": "@dalvanemartins4006",
+        "likes": 0,
+        "h_char": 4.44,
+        "chars": 272,
+        "emoji_puro": false,
+        "texto": "na minha opinião críticas são válidas. mais quando você  critica algo ,  você também  tem que ter uma  solução ,para quilo,  que você  criticou,   e a única  solução que saí da  boca  do Nando é palavrões desnecessários. ele  chama  o povo  de gado mais  ele é um jumento."
+      },
+      {
+        "autor": "@dalvanemartins4006",
+        "likes": 0,
+        "h_char": 4.43,
+        "chars": 277,
+        "emoji_puro": false,
+        "texto": "na minha opinião críticas são válidas. mais quando você critica algo, você  também tem que ter uma solução ,pra aquilo que você  criticou ,e a única solução que saí da boca do Nando é palavrões desnecessários. ele chama o povo de gado mais ele é um jumento . melhor uma jumenta"
+      },
+      {
+        "autor": "@r3d3jf",
+        "likes": 0,
+        "h_char": 4.41,
+        "chars": 125,
+        "emoji_puro": false,
+        "texto": "Ele é mentiroso, não lê os livros que vende.\nLeu no máximo 1 ou 2...\nEu li mais. Me perdeu como admirador. Ele é só um bosta."
+      },
+      {
+        "autor": "@01marcelopaulo",
+        "likes": 0,
+        "h_char": 4.39,
+        "chars": 321,
+        "emoji_puro": false,
+        "texto": " @rogeriooliveira5476  não e nem você mas agora vejo que ascolha do Andre medonça que o Nando tanto criticou estava certa ja viu os numeros. Ja o Moro que tanto se elogio abana o rabo para STF em todas as desizões inclusive no illegal das take news e detalhe so foi o Moro sair que as investigaçōes nos Estados começaram."
+      },
+      {
+        "autor": "@r_cordeiro9987",
+        "likes": 0,
+        "h_char": 4.38,
+        "chars": 114,
+        "emoji_puro": false,
+        "texto": " @gracadulo6111  meu Deus, todas as suas respostas são incompreensiveis. Ctza que vc é a Dilma Roussef disfarçada."
+      },
+      {
+        "autor": "@kauewitcher2043",
+        "likes": 0,
+        "h_char": 4.37,
+        "chars": 197,
+        "emoji_puro": false,
+        "texto": " @LaMacheLumine  ok.. mas perder 3 horas da minha vida vendo entrevista do NM é putaria né.. huahauh cê loko! Tanta coisa boa pra enriquecer a nossa mente nessa quarentena.. Valeu brother! Sucesso!"
+      }
+    ]
+  }
+}

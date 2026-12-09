@@ -1,0 +1,73 @@
+{
+  "versao": "1.0",
+  "descricao": "Dicionário Forense de Evasão Lexical e Leet-Speak — Observatório 2026",
+  "total_padroes": 34,
+  "regras_ofuscacao": {
+    "substituicao_leet": {
+      "0": ["o", "O"],
+      "1": ["i", "I", "l", "L"],
+      "3": ["e", "E"],
+      "4": ["a", "A"],
+      "5": ["s", "S"],
+      "7": ["t", "T"]
+    },
+    "espacamento_intercalado": "Separação de caracteres com espaços (ex: f 0 d a, p 0 h a)",
+    "pontuacao_evasiva": "Uso de vírgulas, pontos ou asteriscos no meio de palavras (ex: fe,zes, p*rra)"
+  },
+  "categorias": {
+    "extremismo_e_ideologia": {
+      "descricao": "Termos de ódio, eugenia, nazismo e fascismo ofuscados para burlar filtros",
+      "termos": [
+        {"regex": "ne0n4z\\w*", "termo_base": "neonazista", "exemplo_real": "ne0n4zis, ne0n4z1s"},
+        {"regex": "n4z1\\w*", "termo_base": "nazista", "exemplo_real": "n4z1sm0, n4z1"},
+        {"regex": "f4sc1\\w*", "termo_base": "fascista", "exemplo_real": "f4sc1sta, f4sc1sm0"},
+        {"regex": "eugen1\\w*", "termo_base": "eugenista", "exemplo_real": "eugen1sta, eugen1smo"},
+        {"regex": "h1tl\\w*", "termo_base": "hitler", "exemplo_real": "h1tler, h1tlerista"},
+        {"regex": "suprem4c\\w*", "termo_base": "supremacista", "exemplo_real": "suprem4c1sta"}
+      ]
+    },
+    "crimes_e_violencia": {
+      "descricao": "Tipificações penais, ameaças e violência física",
+      "termos": [
+        {"regex": "ab0rt\\w*", "termo_base": "aborto", "exemplo_real": "ab0rt0, ab0rtar"},
+        {"regex": "c0a[çc]\\w*", "termo_base": "coação", "exemplo_real": "c0ação, c0acionar"},
+        {"regex": "ame4[çc]\\w*", "termo_base": "ameaça", "exemplo_real": "ame4ç4ndo, ame4ça"},
+        {"regex": "b4ndid\\w*", "termo_base": "bandido", "exemplo_real": "b4ndid4, b4ndidos"},
+        {"regex": "cr1m\\w*", "termo_base": "crime", "exemplo_real": "cr1mes, cr1minoso"},
+        {"regex": "vi0la\\w*", "termo_base": "violação/violência", "exemplo_real": "vi0lação, vi0lento"},
+        {"regex": "ch4nt4g\\w*", "termo_base": "chantagem", "exemplo_real": "ch4nt4gem, ch4ntagear"},
+        {"regex": "tr4f1c\\w*", "termo_base": "tráfico", "exemplo_real": "tr4f1cante, tr4f1co"},
+        {"regex": "m0rt\\w*", "termo_base": "morte", "exemplo_real": "m0rte, m0rrer"},
+        {"regex": "m4t4r\\w*", "termo_base": "matar", "exemplo_real": "m4tar, m4tando"}
+      ]
+    },
+    "ofensas_e_palavroes_camuflados": {
+      "descricao": "Ofensas de alta gravidade usadas em ataques direcionados",
+      "termos": [
+        {"regex": "f\\s*0\\s*d\\s*a", "termo_base": "foda", "exemplo_real": "f 0 d a, f0da"},
+        {"regex": "p\\s*0\\s*h\\s*a", "termo_base": "porra", "exemplo_real": "p 0 h a, p0ha"},
+        {"regex": "fe\\s*,\\s*zes", "termo_base": "fezes", "exemplo_real": "fe,zes"},
+        {"regex": "lix0", "termo_base": "lixo", "exemplo_real": "lix0"},
+        {"regex": "v3rm\\w*", "termo_base": "verme", "exemplo_real": "v3rme, v3rmes"},
+        {"regex": "m3rd\\w*", "termo_base": "merda", "exemplo_real": "m3rda, m3rdão"},
+        {"regex": "pvt4\\w*", "termo_base": "puta", "exemplo_real": "pvt4, pvtaria"},
+        {"regex": "c\\s*u\\s*d\\s*e\\s*a\\s*r\\s*e\\s*i\\s*a", "termo_base": "ofensa anatômica", "exemplo_real": "uc de areia, ku de areia"}
+      ]
+    },
+    "pejorativos_politicos_e_partidarios": {
+      "descricao": "Apelidos depreciativos e deformações nominais para guerrilha digital",
+      "termos": [
+        {"regex": "p4rtid\\w*", "termo_base": "partido", "exemplo_real": "p4rtid0"},
+        {"regex": "mblix\\w*", "termo_base": "MBL lixo", "exemplo_real": "mblixo, mblix0"},
+        {"regex": "pikka", "termo_base": "pejorativo contra Danilo Gentili", "exemplo_real": "pikka, pikka sonsa"},
+        {"regex": "s0nsa", "termo_base": "pejorativo contra Danilo Gentili", "exemplo_real": "s0nsa, pikka sonsa"},
+        {"regex": "p4pel4t\\w*", "termo_base": "pejorativo contra Renato Batista", "exemplo_real": "p4pel4to, papelato dilacerado"},
+        {"regex": "m4m4t\\w*", "termo_base": "pejorativo contra Arthur do Val / Mamãefalei", "exemplo_real": "m4m4to, mamato dilacerado"},
+        {"regex": "hip0cr\\w*", "termo_base": "hipocrisia", "exemplo_real": "hip0cr1sias, hip0crita"},
+        {"regex": "felin\\w*", "termo_base": "pejorativo contra militância do MBL", "exemplo_real": "felinazis, felines"},
+        {"regex": "lul4dr\\w*", "termo_base": "pejorativo contra Lula", "exemplo_real": "lul4drao, lul4drão"},
+        {"regex": "b0lz\\w*", "termo_base": "pejorativo contra Bolsonaro", "exemplo_real": "b0lzo, b0lzonaro"}
+      ]
+    }
+  }
+}

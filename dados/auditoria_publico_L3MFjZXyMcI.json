@@ -1,0 +1,3413 @@
+{
+  "video_id": "L3MFjZXyMcI",
+  "gerado_em": "2026-11-09 03:34:15 BRT",
+  "total_comentarios": 5711,
+  "autores_unicos": 4772,
+  "duracao_video_seg": 1576,
+  "curtidas": {
+    "total_likes": 72635,
+    "media": 12.72,
+    "mediana": 0,
+    "maximo": 5700,
+    "gini": 0.9714,
+    "pct_zero_likes": 60.4,
+    "concentracao_top5_pct": 29.0,
+    "concentracao_top10_pct": 46.3,
+    "concentracao_top10pct_pct": 96.6
+  },
+  "threads": {
+    "comentarios_raiz": 4930,
+    "respostas": 781,
+    "taxa_resposta_pct": 13.7,
+    "raizes_com_resposta": 331,
+    "max_respostas_em_uma_raiz": 43,
+    "top_raizes": [
+      {
+        "raiz_id": "UgyEIT5Ryovzt6QOTU54AaABAg",
+        "autor_raiz": "@silvaandre828",
+        "respostas": 43,
+        "texto_raiz": "Kim Kataguiri depois de dizer que iria renunciar:  \"Renan, Renan,Renan, fiz merda! \""
+      },
+      {
+        "raiz_id": "UgwLEG_p1p6UJpeEzZJ4AaABAg",
+        "autor_raiz": "@NandoMouraOficial",
+        "respostas": 38,
+        "texto_raiz": "Mestres do Capitalismo, edição final.\nhttps://mestresdocapitalismo.com.br/mdcefyt"
+      },
+      {
+        "raiz_id": "UgyO4ytp13PGYIq9vdN4AaABAg",
+        "autor_raiz": "@Joao_Paulo-Afa",
+        "respostas": 37,
+        "texto_raiz": "Kim já deu a desculpa de que ele só iria renunciar se fosse exatamente 3% KKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "raiz_id": "Ugwyj_e3JjPnWncrScZ4AaABAg",
+        "autor_raiz": "@samusu8382",
+        "respostas": 20,
+        "texto_raiz": "Meu celular está com 4% de bateria e o Renan ficou com 2% nas eleições.. o futuro é guloso ✍️🔥"
+      },
+      {
+        "raiz_id": "UgzyiwrjrLMNbxO75xJ4AaABAg",
+        "autor_raiz": "@SpeedRacerBR01",
+        "respostas": 17,
+        "texto_raiz": "Foi uma honra Nando, obrigado por tudo. Tú foi um dos únicos Youtubers que nunca mudou a essência."
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@Lovelyyyaa-g4l",
+        "respostas": 8
+      },
+      {
+        "autor": "@gilvandasilva5879",
+        "respostas": 8
+      },
+      {
+        "autor": "@itriopeixoto9245",
+        "respostas": 8
+      },
+      {
+        "autor": "@T-rex-vegano-6k",
+        "respostas": 7
+      },
+      {
+        "autor": "@JoãoVictorFerreira-v1i",
+        "respostas": 7
+      },
+      {
+        "autor": "@NandoMouraOficial",
+        "respostas": 6
+      },
+      {
+        "autor": "@CavaloMarítimo",
+        "respostas": 6
+      },
+      {
+        "autor": "@BrunoJoseTardim",
+        "respostas": 6
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@JoãoVictorFerreira-v1i",
+        "comentarios": 11
+      },
+      {
+        "autor": "@pedroferreiradasilvajr239",
+        "comentarios": 8
+      },
+      {
+        "autor": "@bnviniciusnd2697",
+        "comentarios": 7
+      },
+      {
+        "autor": "@musiquinhasdaoras",
+        "comentarios": 7
+      },
+      {
+        "autor": "@carolinecaldeira6318",
+        "comentarios": 7
+      },
+      {
+        "autor": "@BrunoJoseTardim",
+        "comentarios": 7
+      },
+      {
+        "autor": "@neek1310",
+        "comentarios": 6
+      },
+      {
+        "autor": "@Leandro97Silva28",
+        "comentarios": 5
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 3420,
+      "escarnio": 1317,
+      "elogio": 644,
+      "tecnico": 290,
+      "indignacao": 40
+    },
+    "percentual": {
+      "neutro": 59.9,
+      "escarnio": 23.1,
+      "elogio": 11.3,
+      "tecnico": 5.1,
+      "indignacao": 0.7
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 507,
+      "likes_acumulados": 3811
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 499,
+      "likes_acumulados": 23573
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 99,
+      "likes_acumulados": 184
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 55,
+      "likes_acumulados": 69
+    },
+    {
+      "ator": "Urna eletrônica",
+      "mencoes": 44,
+      "likes_acumulados": 345
+    },
+    {
+      "ator": "STF",
+      "mencoes": 8,
+      "likes_acumulados": 4
+    },
+    {
+      "ator": "TSE",
+      "mencoes": 2,
+      "likes_acumulados": 7
+    },
+    {
+      "ator": "Alexandre de Moraes",
+      "mencoes": 2,
+      "likes_acumulados": 3
+    },
+    {
+      "ator": "Valdemar Costa Neto",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Donald Trump",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Carlos Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 4
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 184,
+    "comentarios_distintos": 160,
+    "faixas_decimais": [
+      30,
+      22,
+      3,
+      12,
+      11,
+      28,
+      29,
+      24,
+      4,
+      21
+    ],
+    "citacoes": [
+      {
+        "minuto": "00:00",
+        "segundos": 0,
+        "autor": "@thiagocastroGAMESOFICIAL",
+        "likes": 1,
+        "texto": "23:59 - nós somos os escolhidos!!! nós!!!!\n00:00 - não temos nem 3%....\neu : kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "00:00",
+        "segundos": 0,
+        "autor": "@emersoncaetano6933",
+        "likes": 0,
+        "texto": "23:59 O futuro será glorioso! \n00:00 Esqueça o futuro, imagina uma padaria"
+      },
+      {
+        "minuto": "00:00",
+        "segundos": 0,
+        "autor": "@LuizReimberg001",
+        "likes": 0,
+        "texto": "23:59 Kim” eu vou renunciar tá ok“\n00:00 Kim “ Era brincadeira”"
+      },
+      {
+        "minuto": "00:01",
+        "segundos": 1,
+        "autor": "@AlexyRam",
+        "likes": 2,
+        "texto": "Você tem uma cara de sínico Nando, mas é bom ver você \"Feliz\". 00:01"
+      },
+      {
+        "minuto": "00:10",
+        "segundos": 10,
+        "autor": "@lllDanilo",
+        "likes": 0,
+        "texto": "quem tava esperando esse video kkkkkkkkk   0:10 esse discurso lembra alguém ?  enfim..."
+      },
+      {
+        "minuto": "00:11",
+        "segundos": 11,
+        "autor": "@Lxzone_3am",
+        "likes": 1,
+        "texto": "E la vamos 00:11"
+      },
+      {
+        "minuto": "00:12",
+        "segundos": 12,
+        "autor": "@IndianaraMiguel",
+        "likes": 0,
+        "texto": "00:12 A entrada dele véi kkkkk"
+      },
+      {
+        "minuto": "00:26",
+        "segundos": 26,
+        "autor": "@gabriellopes9271",
+        "likes": 0,
+        "texto": "0:26 a vozinha fina do renan não dá"
+      },
+      {
+        "minuto": "00:28",
+        "segundos": 28,
+        "autor": "@picuudo666",
+        "likes": 0,
+        "texto": "0:28 realmente não tem 3% tem 2% 😂😂😂😂"
+      },
+      {
+        "minuto": "00:28",
+        "segundos": 28,
+        "autor": "@estevanmatos8405",
+        "likes": 0,
+        "texto": "0:28 né que o Renan tava absolutamente correto? nem fodendo e com uma melancia amarrada no pescoço era 3%."
+      },
+      {
+        "minuto": "00:29",
+        "segundos": 29,
+        "autor": "@skatemaniac9507",
+        "likes": 0,
+        "texto": "0:29 essa é a melhor parte kkkkkkkkkkkkk. Realmente, ele não tinha 3%, tinha 2%."
+      },
+      {
+        "minuto": "00:29",
+        "segundos": 29,
+        "autor": "@jgamerbr21",
+        "likes": 0,
+        "texto": "0:29 de fato não tinham 3% mesmo"
+      },
+      {
+        "minuto": "00:29",
+        "segundos": 29,
+        "autor": "@leandrodossantos8",
+        "likes": 1,
+        "texto": "00:29 \"A gente não tem 3%; nem Fud3nd0, é impossível; a gente tem 2%\" 💩"
+      },
+      {
+        "minuto": "00:30",
+        "segundos": 30,
+        "autor": "@WeslleySR",
+        "likes": 1,
+        "texto": "A carinha de satisfação 0:30 kkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "00:30",
+        "segundos": 30,
+        "autor": "@AtumalacabBro",
+        "likes": 3,
+        "texto": "0:30 kkkkkkkkkk realmente não tem 3% tem 2"
+      },
+      {
+        "minuto": "00:31",
+        "segundos": 31,
+        "autor": "@leandrooliveira1573",
+        "likes": 0,
+        "texto": "0:31 e ele tinha razão"
+      },
+      {
+        "minuto": "00:44",
+        "segundos": 44,
+        "autor": "@bl4ckh4rd10",
+        "likes": 0,
+        "texto": "Parabéns irmão mais uma batalha vencida, você merece esse gosto da vitória 0:44"
+      },
+      {
+        "minuto": "00:45",
+        "segundos": 45,
+        "autor": "@marcos1910f",
+        "likes": 15,
+        "texto": "0:45 vamos todos na frente da folha ver ele renunciando okkkkkkkkkkkk"
+      },
+      {
+        "minuto": "00:47",
+        "segundos": 47,
+        "autor": "@PauloRobertoKrebs",
+        "likes": 0,
+        "texto": "0:47 Ele não vai renunciar pq realmente não teve 3%, teve 2% 🤣🤣🤣🤣🤣🤣🤣🤣🤣"
+      },
+      {
+        "minuto": "00:50",
+        "segundos": 50,
+        "autor": "@ueslei_garcia",
+        "likes": 0,
+        "texto": "0:50 Felina de carteirinha!"
+      },
+      {
+        "minuto": "00:52",
+        "segundos": 52,
+        "autor": "@pedroferreiradasilvajr239",
+        "likes": 0,
+        "texto": "0:52 é muito engraçado. \nKim é realmente um FANTOCHE DO RENAN SANTOS... \nEle é tão fraco, de que não tem autonomia nenhuma. Foi na soberba mais pura. Se fudeu.... Claro... Nâo pode se demitir. O Renan manda nele e usando"
+      },
+      {
+        "minuto": "00:53",
+        "segundos": 53,
+        "autor": "@guilhermehenriquematias982",
+        "likes": 0,
+        "texto": "0:53 todos os votos do Renan num único vídeo 😂😂😂😂😂😂"
+      },
+      {
+        "minuto": "01:00",
+        "segundos": 60,
+        "autor": "@muzenn1862",
+        "likes": 0,
+        "texto": "1:00 eu ri pra krl disso pqp \"você vai cumprir sim!\""
+      },
+      {
+        "minuto": "01:01",
+        "segundos": 61,
+        "autor": "@juniorjesus5416",
+        "likes": 0,
+        "texto": "1:01  não vai não . Ele disse 3%  foi um pouco menos 😂😂😂😂"
+      },
+      {
+        "minuto": "01:10",
+        "segundos": 70,
+        "autor": "@vick.bass24",
+        "likes": 0,
+        "texto": "1:10 colhe based"
+      },
+      {
+        "minuto": "01:15",
+        "segundos": 75,
+        "autor": "@Kaua_verissimoo",
+        "likes": 250,
+        "texto": "1:15 nando fazendo o emote do angry bird orelhudo"
+      },
+      {
+        "minuto": "01:16",
+        "segundos": 76,
+        "autor": "@gustaalimaaa",
+        "likes": 0,
+        "texto": "1:16 cosplay de angry birds😂😂😂"
+      },
+      {
+        "minuto": "01:16",
+        "segundos": 76,
+        "autor": "@JoãoVictorFerreira-v1i",
+        "likes": 0,
+        "texto": "1:16 - R= 2%"
+      },
+      {
+        "minuto": "01:23",
+        "segundos": 83,
+        "autor": "@PERSAN11",
+        "likes": 1,
+        "texto": "1:23 Meme do Angry bird kkkkkkkkkkkjj"
+      },
+      {
+        "minuto": "02:37",
+        "segundos": 157,
+        "autor": "@teteussantos829",
+        "likes": 3,
+        "texto": "2:37 😂😂😂😂😂😂😂😂😂"
+      },
+      {
+        "minuto": "02:48",
+        "segundos": 168,
+        "autor": "@gabrielteixeira5874",
+        "likes": 0,
+        "texto": "2:48 se isso não é humilhação, eu não sei mais o que é 😂"
+      },
+      {
+        "minuto": "02:51",
+        "segundos": 171,
+        "autor": "@Wyverngar",
+        "likes": 0,
+        "texto": "2:51 Risadinha do Rei Agamemnon kkkkkkkk"
+      },
+      {
+        "minuto": "02:52",
+        "segundos": 172,
+        "autor": "@mob_2558",
+        "likes": 0,
+        "texto": "2:52 a carinha dele 😀"
+      },
+      {
+        "minuto": "02:59",
+        "segundos": 179,
+        "autor": "@fran8899",
+        "likes": 3,
+        "texto": "2:59 pavanato com 3 milhões de votos... oq esperar de um estado que vota em tiririca"
+      },
+      {
+        "minuto": "03:16",
+        "segundos": 196,
+        "autor": "@leonardovargas229",
+        "likes": 2,
+        "texto": "¹⁶ \"Porque Deus amou tanto o mundo que deu seu Filho único, para que todo o que nele crer não pereça, mas tenha a vida eterna.\r\n¹⁷ Deus enviou seu Filho ao mundo não para condenar o mundo, mas para salvá-lo por meio dele"
+      },
+      {
+        "minuto": "03:24",
+        "segundos": 204,
+        "autor": "@JoãoVictorFerreira-v1i",
+        "likes": 0,
+        "texto": "3:24 R= 1%"
+      },
+      {
+        "minuto": "03:26",
+        "segundos": 206,
+        "autor": "@70m473",
+        "likes": 60,
+        "texto": "3:26  fantasma das urnas foi foda 😂"
+      },
+      {
+        "minuto": "03:27",
+        "segundos": 207,
+        "autor": "@marcos1910f",
+        "likes": 24,
+        "texto": "3:27 fantasma das urnas kkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "03:35",
+        "segundos": 215,
+        "autor": "@thiagoandrade3703",
+        "likes": 0,
+        "texto": "3:35 Dilacerado na areia da praia kkkkkkkkkkk"
+      },
+      {
+        "minuto": "03:35",
+        "segundos": 215,
+        "autor": "@joaogustavorocha3700",
+        "likes": 0,
+        "texto": "3:35 não ria 😐"
+      },
+      {
+        "minuto": "03:36",
+        "segundos": 216,
+        "autor": "@uiltorres",
+        "likes": 0,
+        "texto": "3:36 este não é o Mamato, é o Costenaro"
+      },
+      {
+        "minuto": "03:40",
+        "segundos": 220,
+        "autor": "@CavaloMarítimo",
+        "likes": 0,
+        "texto": "3:40 não ria😐\nCumerumamato😂"
+      },
+      {
+        "minuto": "03:42",
+        "segundos": 222,
+        "autor": "@nx6nuftg",
+        "likes": 0,
+        "texto": "3:42 KKKKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "03:43",
+        "segundos": 223,
+        "autor": "@ViperidaeDydrian",
+        "likes": 0,
+        "texto": "3:43 “você não ria disso, é coisa séria” 🧐."
+      },
+      {
+        "minuto": "03:44",
+        "segundos": 224,
+        "autor": "@7sEveN340",
+        "likes": 0,
+        "texto": "3:44 e 14:19 Nando Brazilian Joker..."
+      },
+      {
+        "minuto": "03:44",
+        "segundos": 224,
+        "autor": "@sadamcolass",
+        "likes": 0,
+        "texto": "3:44 essa foi a risada mais foda e fim de filme do Nando, os caras foram dilacerados"
+      },
+      {
+        "minuto": "03:44",
+        "segundos": 224,
+        "autor": "@ofilósofo11",
+        "likes": 1,
+        "texto": "3:44 Cumerum o mamato 😮"
+      },
+      {
+        "minuto": "03:46",
+        "segundos": 226,
+        "autor": "@GiozaoGravacoes",
+        "likes": 1,
+        "texto": "3:46 Essa risadinha asmática me quebra cara kkkkkkk"
+      },
+      {
+        "minuto": "03:47",
+        "segundos": 227,
+        "autor": "@musiquinhasdaoras",
+        "likes": 37,
+        "texto": "3:47 não ria, Nando."
+      },
+      {
+        "minuto": "03:50",
+        "segundos": 230,
+        "autor": "@Tiozerotv",
+        "likes": 0,
+        "texto": "3:50 Pobre mamato, não sobrou nada, literalmente nada, nem o c# intacto. 😔😔😔😔😔"
+      },
+      {
+        "minuto": "04:47",
+        "segundos": 287,
+        "autor": "@MatheusVini-b5i",
+        "likes": 1,
+        "texto": "4:47 Minato namikaze?"
+      },
+      {
+        "minuto": "04:47",
+        "segundos": 287,
+        "autor": "@zZBLISTERZz",
+        "likes": 3,
+        "texto": "4:47 Minato?"
+      },
+      {
+        "minuto": "05:35",
+        "segundos": 335,
+        "autor": "@EhrenSTR-bb4ff",
+        "likes": 3,
+        "texto": "5:35 ele tá igual o Zema \"num me avisaru\""
+      },
+      {
+        "minuto": "07:19",
+        "segundos": 439,
+        "autor": "@PAUNOMOLUSCO",
+        "likes": 1,
+        "texto": "7:19 Lá vem o Gutão sugado na eleição… 🎶"
+      },
+      {
+        "minuto": "07:32",
+        "segundos": 452,
+        "autor": "@tiagohermes3211",
+        "likes": 3,
+        "texto": "7:32 kakskskakaksk o emoji do angry birds 😂😂😂😂"
+      },
+      {
+        "minuto": "07:54",
+        "segundos": 474,
+        "autor": "@josealysson2166",
+        "likes": 51,
+        "texto": "7:54 parece que os eleitores quiseram uma pessoa mais \"eficiente\" que ele😂"
+      },
+      {
+        "minuto": "08:00",
+        "segundos": 480,
+        "autor": "@DanielOliveira-zu5si",
+        "likes": 0,
+        "texto": "08:00 cadê o pescoço?! KKKKKKKKKKKK"
+      },
+      {
+        "minuto": "08:08",
+        "segundos": 488,
+        "autor": "@victorprado5697",
+        "likes": 0,
+        "texto": "8:08 obesos são produtivos ou menos produtivos ?"
+      },
+      {
+        "minuto": "08:25",
+        "segundos": 505,
+        "autor": "@danielcamilo",
+        "likes": 0,
+        "texto": "08:25 \"fANTASMA DA URNA\" KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "09:02",
+        "segundos": 542,
+        "autor": "@Matheusfelipy23",
+        "likes": 1,
+        "texto": "Eu amo quando o Nando da a risada do Coringa kkkkk\n9:02"
+      },
+      {
+        "minuto": "09:06",
+        "segundos": 546,
+        "autor": "@diegodesouza5260",
+        "likes": 0,
+        "texto": "9:06  kkkkkkkkkkkkkkkkkkkkkkkk........"
+      },
+      {
+        "minuto": "09:08",
+        "segundos": 548,
+        "autor": "@RayBLIGHT",
+        "likes": 1,
+        "texto": "9:08 Quem diria, ele realmente ficou vendo \"pa.u.l\" (palver)."
+      },
+      {
+        "minuto": "09:16",
+        "segundos": 556,
+        "autor": "@BrunoJoseTardim",
+        "likes": 46,
+        "texto": "09:16 “ lá na PADARIA do ARISTÓTELES “ Cheguei a cuspir o almoço aqui 😂😂😂😂😂"
+      },
+      {
+        "minuto": "09:46",
+        "segundos": 586,
+        "autor": "@fabi_chan562",
+        "likes": 1,
+        "texto": "9:46 não tanko nada não o Nando bixo HHAHAHAHHAHAHAHA 😂😂"
+      },
+      {
+        "minuto": "09:49",
+        "segundos": 589,
+        "autor": "@vick.bass24",
+        "likes": 0,
+        "texto": "9:49 o data folha sendo bom com eles e eles fazendo isso😂"
+      },
+      {
+        "minuto": "09:51",
+        "segundos": 591,
+        "autor": "@gabriel_salles",
+        "likes": 79,
+        "texto": "9:51 e o pior é que o datafolha foi generoso com eles pow! Jogou um ponto a mais! 😂😂😂"
+      },
+      {
+        "minuto": "09:58",
+        "segundos": 598,
+        "autor": "@nicolaszk1439",
+        "likes": 0,
+        "texto": "09:58"
+      },
+      {
+        "minuto": "10:43",
+        "segundos": 643,
+        "autor": "@fallspf7244",
+        "likes": 1,
+        "texto": "Não ficou de lançar aquela outra parte da bomba do mbl de uma ou duas horas de vídeo? https://youtu.be/m7f9MwJtUn4?si=eIjtVKBwmggHdJgD no minuto 10:43"
+      },
+      {
+        "minuto": "11:58",
+        "segundos": 718,
+        "autor": "@Lucas-w9e8y",
+        "likes": 1,
+        "texto": "11:58 Danilo se vendeu de uma forma....."
+      },
+      {
+        "minuto": "11:58",
+        "segundos": 718,
+        "autor": "@tharlerfranca5262",
+        "likes": 1,
+        "texto": "11:58 Danilo se prostituiu. Quem diria, agora ele vai querer perseguir a Maria do Rosario."
+      },
+      {
+        "minuto": "12:06",
+        "segundos": 726,
+        "autor": "@ElvisFullRock",
+        "likes": 0,
+        "texto": "12:06 parece que nem os mais de 10 milhões de seguidores rendeu mais de 3% de votos 😂😂😂😂😂😂😂😂😂😂😂😂😂😂 10 milhões de bots"
+      },
+      {
+        "minuto": "12:12",
+        "segundos": 732,
+        "autor": "@vegetaintelectual991",
+        "likes": 4,
+        "texto": "12:12 Renan nesse frame parecendo muito com o CanaBrava"
+      },
+      {
+        "minuto": "12:35",
+        "segundos": 755,
+        "autor": "@Drácula-j3i",
+        "likes": 30,
+        "texto": "12:35 Só mais 72 horas."
+      },
+      {
+        "minuto": "12:36",
+        "segundos": 756,
+        "autor": "@x___大好き___x",
+        "likes": 1,
+        "texto": "12:36 Boca de suvela 😂😂"
+      },
+      {
+        "minuto": "12:47",
+        "segundos": 767,
+        "autor": "@JoãoVictorFerreira-v1i",
+        "likes": 0,
+        "texto": "12:47 só mais 72h"
+      },
+      {
+        "minuto": "12:48",
+        "segundos": 768,
+        "autor": "@nikkiis7",
+        "likes": 0,
+        "texto": "Só mais 72 horas 12:48 kkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "12:58",
+        "segundos": 778,
+        "autor": "@gatocaipira",
+        "likes": 0,
+        "texto": "12:58 vou tirar você daqui e levar para Ucrânia 😂"
+      },
+      {
+        "minuto": "13:05",
+        "segundos": 785,
+        "autor": "@kodaroo5467",
+        "likes": 0,
+        "texto": "13:05 \"O meu eu tirei\"\n\n17:30 Se ele pode ir para Europa, ele pode pagar muito bem R$ 88 MI. Os oitos devem ficar juntos, Nando."
+      },
+      {
+        "minuto": "13:15",
+        "segundos": 795,
+        "autor": "@rzago2522",
+        "likes": 1,
+        "texto": "13:15 saída do Brasil é o aeroporto.."
+      },
+      {
+        "minuto": "13:37",
+        "segundos": 817,
+        "autor": "@Andreyylima",
+        "likes": 1,
+        "texto": "13:37 😂😂😂😂😂😂😂😂😂😂😂😂"
+      },
+      {
+        "minuto": "13:37",
+        "segundos": 817,
+        "autor": "@lucaspereirapinheiro10",
+        "likes": 0,
+        "texto": "13:37 Sobra o que mesmo pro Betinha?"
+      },
+      {
+        "minuto": "13:37",
+        "segundos": 817,
+        "autor": "@cherrypie4867",
+        "likes": 0,
+        "texto": "13:37 dei uma risada sincera 🤣"
+      },
+      {
+        "minuto": "13:37",
+        "segundos": 817,
+        "autor": "@Soldiersneverdie",
+        "likes": 0,
+        "texto": "13:37 KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK NÃO ESPERAVA POR ISSO"
+      },
+      {
+        "minuto": "13:40",
+        "segundos": 820,
+        "autor": "@felipeassuncao1134",
+        "likes": 24,
+        "texto": "13:40 Meu Deus do céu,n sobrou nada. kkkkkkkk"
+      },
+      {
+        "minuto": "13:40",
+        "segundos": 820,
+        "autor": "@davivieira4942",
+        "likes": 1,
+        "texto": "13:40 😂😂😂😂😂😂 pqp"
+      },
+      {
+        "minuto": "13:42",
+        "segundos": 822,
+        "autor": "@MichaelBenicio97",
+        "likes": 0,
+        "texto": "13:42 😂😂😂😂😂😂😂😂😂😂 Não sobrou nada. O pior inimigo do missão são eles mesmos. Se perderam."
+      },
+      {
+        "minuto": "14:10",
+        "segundos": 850,
+        "autor": "@joaopedroalelaf1402",
+        "likes": 29,
+        "texto": "14:10 o cara disse que eles eram os \"escolhidos\", agora tá dizendo pra abandonar o barco kkkkk"
+      },
+      {
+        "minuto": "14:15",
+        "segundos": 855,
+        "autor": "@cirynalata3612",
+        "likes": 1,
+        "texto": "14:15 concordo com o nando nessa fala"
+      },
+      {
+        "minuto": "14:17",
+        "segundos": 857,
+        "autor": "@motomoto8274",
+        "likes": 0,
+        "texto": "14:17 ja não era mais ele rindo kkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "14:19",
+        "segundos": 859,
+        "autor": "@7sEveN340",
+        "likes": 0,
+        "texto": "3:44 e 14:19 Nando Brazilian Joker..."
+      },
+      {
+        "minuto": "14:36",
+        "segundos": 876,
+        "autor": "@NandoMourafera",
+        "likes": 9,
+        "texto": "14:36 da tarde e eu ainda não almocei 🤬🤬🤬🤬🤬🤬🤬🤬🤬🤬🤬🤬"
+      },
+      {
+        "minuto": "14:37",
+        "segundos": 877,
+        "autor": "@vitorguilhen4902",
+        "likes": 1,
+        "texto": "Rapaz, é por nada não. Mas o Renan no minuto 14:37 ta com uma cara de um certo homem que existiu uma vez"
+      },
+      {
+        "minuto": "14:41",
+        "segundos": 881,
+        "autor": "@tharlerfranca5262",
+        "likes": 41,
+        "texto": "14:41 que Tal o Renan agora comprar o curso: quero viver de pudim."
+      },
+      {
+        "minuto": "14:55",
+        "segundos": 895,
+        "autor": "@rubensjuniords",
+        "likes": 0,
+        "texto": "14:55 que se arrombe ao meio,"
+      },
+      {
+        "minuto": "14:55",
+        "segundos": 895,
+        "autor": "@nexustrickstar6661",
+        "likes": 1,
+        "texto": "Opinião sobre minas 14:55"
+      },
+      {
+        "minuto": "14:58",
+        "segundos": 898,
+        "autor": "@eduardopontes3750",
+        "likes": 2,
+        "texto": "14:58 Esse \"Based!\" só vive do ódio aos opositores do MBL, diante do fracasso no desempenho dele nas provas do Enem com médias de 580."
+      },
+      {
+        "minuto": "15:00",
+        "segundos": 900,
+        "autor": "@maxxpitter",
+        "likes": 0,
+        "texto": "qual o nome do canal desse animal? 15:00"
+      },
+      {
+        "minuto": "15:00",
+        "segundos": 900,
+        "autor": "@V-Alves",
+        "likes": 0,
+        "texto": "15:00, onde acharam isso? Faltou com respeito ao meu povo."
+      },
+      {
+        "minuto": "15:00",
+        "segundos": 900,
+        "autor": "@HAMSTERKBTDIARIO",
+        "likes": 0,
+        "texto": "15:00, mano esse cara conseguiu me estressar de casa, vontade de quebrar esse verme"
+      },
+      {
+        "minuto": "15:00",
+        "segundos": 900,
+        "autor": "@joaquimrabello3695",
+        "likes": 17,
+        "texto": "15:00 esse cara é muito deplorável"
+      },
+      {
+        "minuto": "15:02",
+        "segundos": 902,
+        "autor": "@wmsfsr1373",
+        "likes": 0,
+        "texto": "15:02 Ixi mano, olha o nivel desse cara. Ja pensou isso no poder?"
+      },
+      {
+        "minuto": "15:30",
+        "segundos": 930,
+        "autor": "@klebersonnsantana5827",
+        "likes": 3,
+        "texto": "15:30 Nando ele falou essas coisas, mas vc tem que ver com bons olhos..."
+      },
+      {
+        "minuto": "15:33",
+        "segundos": 933,
+        "autor": "@five.k.o.5789",
+        "likes": 0,
+        "texto": "15:33 Based !!!"
+      },
+      {
+        "minuto": "15:40",
+        "segundos": 940,
+        "autor": "@ragnew9669",
+        "likes": 2,
+        "texto": "Bixo, nao consigo parar de rir do nando beijando a tela do computador  em 15:40. Isso é a coisa mais engraçada que eu ja vi kkkkkkk"
+      },
+      {
+        "minuto": "15:42",
+        "segundos": 942,
+        "autor": "@RayBLIGHT",
+        "likes": 0,
+        "texto": "15:42 Nesse próximos minutos podemos ver como ele fica quando o dinheiro pros \"cacetinhinhos\" acabar! O pobre ficou sem \"cacetes\"! O \"Homem Fálico\" não o visitou essa noite!"
+      },
+      {
+        "minuto": "15:44",
+        "segundos": 944,
+        "autor": "@GuilhermeFerreira-es7be",
+        "likes": 1,
+        "texto": "Sabemos que quando ele beija a tela é porque não tá fácil pra ele ouvir, na verdade tem vontade de socar o monitor kkkkk \n15:44"
+      },
+      {
+        "minuto": "15:46",
+        "segundos": 946,
+        "autor": "@neoteny43",
+        "likes": 1,
+        "texto": "15:46 sincronia perfeita"
+      },
+      {
+        "minuto": "15:55",
+        "segundos": 955,
+        "autor": "@Gabump",
+        "likes": 7,
+        "texto": "15:55 atacando trabalhador de graça assim?? Onde esse cara vai comprar as coisas sem repositor e gente pra abastecer?? \nComo tem gente que apoia um cara assim PQP"
+      },
+      {
+        "minuto": "16:08",
+        "segundos": 968,
+        "autor": "@yCamoRedi",
+        "likes": 0,
+        "texto": "16:08 kkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "16:09",
+        "segundos": 969,
+        "autor": "@Jonathanvvvv",
+        "likes": 1,
+        "texto": "16:09 eu depois de ve o lula sendo reeleito pelos nordestino"
+      },
+      {
+        "minuto": "16:35",
+        "segundos": 995,
+        "autor": "@davivieira4942",
+        "likes": 6,
+        "texto": "Pqp que nojo 16:35"
+      },
+      {
+        "minuto": "16:55",
+        "segundos": 1015,
+        "autor": "@lucydornelas4996",
+        "likes": 0,
+        "texto": "16:55  Perdão a quem tiver as orelhas grandes, mas olha as orelhas de abano desse cara KKKKKKKKKKKKKKKKKKKKKKKK PQP"
+      },
+      {
+        "minuto": "16:57",
+        "segundos": 1017,
+        "autor": "@jgamerbr21",
+        "likes": 0,
+        "texto": "16:57 a cara do nando kkkkkkkkkk"
+      },
+      {
+        "minuto": "16:58",
+        "segundos": 1018,
+        "autor": "@ezequielbertoglio829",
+        "likes": 1,
+        "texto": "16:58 quem sabe o Sestaro veja o Impera humilhando e detonando o povo inteiro de MG com bons olhos! 😍"
+      },
+      {
+        "minuto": "16:59",
+        "segundos": 1019,
+        "autor": "@Tecnobolso",
+        "likes": 0,
+        "texto": "16:59 o cara fala de caipira, eu sou de zona rural e pode ter certeza que um cara desses aqui seria o mais burro. Tá todo mundo se formando em alguma área pra colher o máximo possível. Ou trabalhar em grandes setores e n"
+      },
+      {
+        "minuto": "16:59",
+        "segundos": 1019,
+        "autor": "@rafaelat3296",
+        "likes": 0,
+        "texto": "16:59 \nBrabão hein"
+      },
+      {
+        "minuto": "16:59",
+        "segundos": 1019,
+        "autor": "@JoãoVictorFerreira-v1i",
+        "likes": 11,
+        "texto": "MINEIROS 16:59"
+      },
+      {
+        "minuto": "16:59",
+        "segundos": 1019,
+        "autor": "@JoãoVictorFerreira-v1i",
+        "likes": 0,
+        "texto": "16:59 MANDA O LINK DO VIDEO NANDO.\nNós mineiros vamos denunciar isso. É inadmissível.\nVamos no MP"
+      },
+      {
+        "minuto": "16:59",
+        "segundos": 1019,
+        "autor": "@JoãoVictorFerreira-v1i",
+        "likes": 1,
+        "texto": "16:59 Mineiro ainda vota nisso. \nNós MINEIROS não aceitamos isso. Pqp isso é xenofobia crlh"
+      },
+      {
+        "minuto": "17:00",
+        "segundos": 1020,
+        "autor": "@matheusferreira-bi1qw",
+        "likes": 0,
+        "texto": "17:00 eu como paulista, me deu vontade de arrancar os dentes desse lixo humano daqui de sp"
+      },
+      {
+        "minuto": "17:00",
+        "segundos": 1020,
+        "autor": "@eletronicoscarmonaedigital",
+        "likes": 4,
+        "texto": "17:00 esse cara deve ser denunciado o mais rápido possível! Denúncias gravíssimas."
+      },
+      {
+        "minuto": "17:02",
+        "segundos": 1022,
+        "autor": "@zindiegame7986",
+        "likes": 0,
+        "texto": "17:02 a felicidade na cara do Nando eh contagiante , este sorriso eh BEM LINDO , que sorriso espontâneo neste video kkkkk mostra a felicidade genuina"
+      },
+      {
+        "minuto": "17:08",
+        "segundos": 1028,
+        "autor": "@DJGDBEATS",
+        "likes": 0,
+        "texto": "17:08 olha o nível do cara"
+      },
+      {
+        "minuto": "17:10",
+        "segundos": 1030,
+        "autor": "@wild1686",
+        "likes": 2,
+        "texto": "17:10 tá louca 😂😂😂😂😂😂😂"
+      },
+      {
+        "minuto": "17:19",
+        "segundos": 1039,
+        "autor": "@Soldiersneverdie",
+        "likes": 0,
+        "texto": "17:19 ESSE CARA NÃO DURA UM ÚNICO DIA AQUI EM BH ZÉ DRX"
+      },
+      {
+        "minuto": "17:20",
+        "segundos": 1040,
+        "autor": "@pedrolin2239",
+        "likes": 42,
+        "texto": "17:20 eu como cidadão de MG fiquei extremamente puto com a fala desse canalha maldito. Espero que seja processado e que perca tudo que tem"
+      },
+      {
+        "minuto": "17:25",
+        "segundos": 1045,
+        "autor": "@heltonjose5841",
+        "likes": 1,
+        "texto": "17:25 eu como mineiro tenho direito de processar esse vagabundo?\nZoação,😅 mas ainda sim acho melhor esse Cleitinho do que qualquer um do missão."
+      },
+      {
+        "minuto": "17:30",
+        "segundos": 1050,
+        "autor": "@kodaroo5467",
+        "likes": 0,
+        "texto": "13:05 \"O meu eu tirei\"\n\n17:30 Se ele pode ir para Europa, ele pode pagar muito bem R$ 88 MI. Os oitos devem ficar juntos, Nando."
+      },
+      {
+        "minuto": "17:30",
+        "segundos": 1050,
+        "autor": "@vargeoux5275",
+        "likes": 5,
+        "texto": "17:30, por favor faça isso"
+      },
+      {
+        "minuto": "17:32",
+        "segundos": 1052,
+        "autor": "@angelicaangel8684",
+        "likes": 1,
+        "texto": "17:32 O doído disse que poderia morar na Europa se quisesse, pode ir, vai difícil continuar no Brasil depois desse vídeo!!"
+      },
+      {
+        "minuto": "17:35",
+        "segundos": 1055,
+        "autor": "@lucasmoraisqz",
+        "likes": 1,
+        "texto": "17:35 tem que fazer isso mesmo, ate pq esse paraíba é rico"
+      },
+      {
+        "minuto": "17:35",
+        "segundos": 1055,
+        "autor": "@seucanaldefotebol",
+        "likes": 0,
+        "texto": "17:35 que esse cara vá para o inferno.\nSou mineiro, pode ter certeza, esse cara vai ser vítima do que está falando."
+      },
+      {
+        "minuto": "17:35",
+        "segundos": 1055,
+        "autor": "@leonardorodrigues6125",
+        "likes": 9,
+        "texto": "17:35 = A\nSestenaro  = Mas quero ver com bons olhos.\n\nEU nunca vou esqueci isso, a maior escrotidão que eu já pude presenciar em toda minha vida."
+      },
+      {
+        "minuto": "17:50",
+        "segundos": 1070,
+        "autor": "@marcelobatista_",
+        "likes": 3,
+        "texto": "17:50 envia pro defensor público, Nando."
+      },
+      {
+        "minuto": "18:00",
+        "segundos": 1080,
+        "autor": "@RogerioJunior16",
+        "likes": 1,
+        "texto": "Mano, to com ódio desse corno de óculos com chapéu que aparece por volta dos 18:00"
+      },
+      {
+        "minuto": "18:54",
+        "segundos": 1134,
+        "autor": "@HerbertGaldino",
+        "likes": 1,
+        "texto": "18:54 O cara sem controle algum parecendo um adolescente mimado dando chilique, imagina esse tipo de pessoa com o mínimo de poder em mãos. Que o estado de Minas tome as devidas providências."
+      },
+      {
+        "minuto": "18:58",
+        "segundos": 1138,
+        "autor": "@submissiongrappler.3846",
+        "likes": 0,
+        "texto": "Aos 18:58 quando faltou os votos das felinas pro Bozo vencer eles riram e zoaram, agora quer cobrar o voto dos bolsominions pro canal brava😂😂😂😂😂😂😂"
+      },
+      {
+        "minuto": "19:00",
+        "segundos": 1140,
+        "autor": "@AndreLuiz-gh7pq",
+        "likes": 5,
+        "texto": "Nós 19:00 min será q ele grita assim quando tão empurrando nele? Algum mineiro deve ter passado a pomba para ele tá revoltado."
+      },
+      {
+        "minuto": "19:17",
+        "segundos": 1157,
+        "autor": "@4lifVieira",
+        "likes": 2,
+        "texto": "19:17 velho que cara desprezível"
+      },
+      {
+        "minuto": "19:18",
+        "segundos": 1158,
+        "autor": "@mynameisGiobanniGiorgio",
+        "likes": 0,
+        "texto": "19:18 Aiinnn nossa... Fiquei ofendido aqui por ter xingado os mineiros... não vou dormir hoje... que triste"
+      },
+      {
+        "minuto": "19:20",
+        "segundos": 1160,
+        "autor": "@Fernando_064",
+        "likes": 0,
+        "texto": "19:20 isso não é mau-caratismo \n\nIsso é crime, que negócio pavoroso, cara patético, palhaço, covarde"
+      },
+      {
+        "minuto": "19:20",
+        "segundos": 1160,
+        "autor": "@vtdoyoutube027",
+        "likes": 6,
+        "texto": "19:20 Nando, TENHA BONS OLHOS."
+      },
+      {
+        "minuto": "19:25",
+        "segundos": 1165,
+        "autor": "@Lucas-w9e8y",
+        "likes": 0,
+        "texto": "19:25 cortar cana com foice kkkkk"
+      },
+      {
+        "minuto": "19:29",
+        "segundos": 1169,
+        "autor": "@jameslima9533",
+        "likes": 51,
+        "texto": "19:29 eu consigo mover uma ação contra esse cara com tudo que ele falou do povo de Minas? Eu sou mineiro, minha família é 90% de Minas! Somos trabalhadores e pagamos nossos impostos. Isso que esse cara fala é um absurdo!"
+      },
+      {
+        "minuto": "19:30",
+        "segundos": 1170,
+        "autor": "@pettersondiniz6734",
+        "likes": 0,
+        "texto": "19:30 calma, Nando. É piada. 😂😂\n\n\n\nÉ sarcasmo, só pra deixar claro."
+      },
+      {
+        "minuto": "19:33",
+        "segundos": 1173,
+        "autor": "@JorginhoBR-o2x",
+        "likes": 0,
+        "texto": "esse sussurro do nando, me causou arrepios agora 19:33 😅"
+      },
+      {
+        "minuto": "19:37",
+        "segundos": 1177,
+        "autor": "@brothermc88",
+        "likes": 0,
+        "texto": "19:37 / Cadeia para abaixar a testosterona"
+      },
+      {
+        "minuto": "19:37",
+        "segundos": 1177,
+        "autor": "@Jimmydosgames",
+        "likes": 1,
+        "texto": "19:37 é sério mesmo que tem gente que concorda com isso?. \nInacreditável o nível de desrespeito desse rapaz!\nQue ele pague por esse discurso nazi dele."
+      },
+      {
+        "minuto": "19:38",
+        "segundos": 1178,
+        "autor": "@caiobashow",
+        "likes": 0,
+        "texto": "19:38 que bichinha mais histérica! 😂"
+      },
+      {
+        "minuto": "20:00",
+        "segundos": 1200,
+        "autor": "@jovife1565",
+        "likes": 0,
+        "texto": "20:00 nunca me senti ofendido por uns chingamento de um cabra desse tendo um ataque, mas a vontade que tô de esmurrar esse cara não tá escrito"
+      },
+      {
+        "minuto": "20:00",
+        "segundos": 1200,
+        "autor": "@Soldiersneverdie",
+        "likes": 5,
+        "texto": "Eu vou sentir saudade de chegar do trabalho às 20:00 todo dia e sevar meu bucho com os vídeos do Nando."
+      },
+      {
+        "minuto": "20:18",
+        "segundos": 1218,
+        "autor": "@GuGaGameryt20",
+        "likes": 4,
+        "texto": "Fantasma da urna é um baita apelido kkk 20:18 neste momento eu previ o beijo \"BASED\""
+      },
+      {
+        "minuto": "20:23",
+        "segundos": 1223,
+        "autor": "@art_666z",
+        "likes": 34,
+        "texto": "20:23 nando moura demonstrando seu afeto emocional kkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "20:26",
+        "segundos": 1226,
+        "autor": "@kelsserb",
+        "likes": 1,
+        "texto": "20:26 aqui eu perdi tudo kkkkkkkkkkkkkk BASED"
+      },
+      {
+        "minuto": "20:26",
+        "segundos": 1226,
+        "autor": "@borntowin2011",
+        "likes": 0,
+        "texto": "20:26 based kkkkkkk"
+      },
+      {
+        "minuto": "20:33",
+        "segundos": 1233,
+        "autor": "@y_oliveira22",
+        "likes": 6,
+        "texto": "Como é o nome do criminoso 20:33? Precisamos marcar o Ministério Público de MG nas publicações deste verme e do MBL."
+      },
+      {
+        "minuto": "20:39",
+        "segundos": 1239,
+        "autor": "@FeeScarpin",
+        "likes": 0,
+        "texto": "20:39 e esse cara vai alegar liberdade de expressão"
+      },
+      {
+        "minuto": "20:50",
+        "segundos": 1250,
+        "autor": "@michelkcimba4465",
+        "likes": 1,
+        "texto": "To pra morrer no 20:50 😂😂😂😂😂😂😂😂😂😂😂😂😂😂"
+      },
+      {
+        "minuto": "21:00",
+        "segundos": 1260,
+        "autor": "@L.L1507",
+        "likes": 2,
+        "texto": "21:00 qual que é o nome do cara do vídeo q tava falando um monte de merda sobre Minas Gerais? Quem for de Minas denuncia o vídeo desse lixo pro MPMG"
+      },
+      {
+        "minuto": "23:00",
+        "segundos": 1380,
+        "autor": "@jgamerbr21",
+        "likes": 2,
+        "texto": "23:00 b a s e d"
+      },
+      {
+        "minuto": "23:10",
+        "segundos": 1390,
+        "autor": "@thiagogil3731",
+        "likes": 0,
+        "texto": "23:10 apenas fatos com documentos públicos. MBLIXO NAZI e Renan Jack 14"
+      },
+      {
+        "minuto": "23:20",
+        "segundos": 1400,
+        "autor": "@porrehomerico",
+        "likes": 0,
+        "texto": "23:20 meu ouvido poha"
+      },
+      {
+        "minuto": "23:35",
+        "segundos": 1415,
+        "autor": "@lucaspereirapinheiro10",
+        "likes": 2,
+        "texto": "23:35 Bebê Andrezinho só que bebê 😂"
+      },
+      {
+        "minuto": "23:39",
+        "segundos": 1419,
+        "autor": "@luizdca",
+        "likes": 1,
+        "texto": "E o Wilkiiiiiiiiiiiinho????\n23:39"
+      },
+      {
+        "minuto": "23:50",
+        "segundos": 1430,
+        "autor": "@iproducoes1084",
+        "likes": 5,
+        "texto": "23:50 o fim de uma era... muito obrigado por ajudar a todos nós a \"abrir\" os olhos para muita coisa que não era \"visível\" mesmo estando explícito."
+      },
+      {
+        "minuto": "23:52",
+        "segundos": 1432,
+        "autor": "@Astra-1000",
+        "likes": 1,
+        "texto": "23:52 Bem amigos, terminou"
+      },
+      {
+        "minuto": "23:59",
+        "segundos": 1439,
+        "autor": "@thiagocastroGAMESOFICIAL",
+        "likes": 1,
+        "texto": "23:59 - nós somos os escolhidos!!! nós!!!!\n00:00 - não temos nem 3%....\neu : kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "23:59",
+        "segundos": 1439,
+        "autor": "@emersoncaetano6933",
+        "likes": 0,
+        "texto": "23:59 O futuro será glorioso! \n00:00 Esqueça o futuro, imagina uma padaria"
+      },
+      {
+        "minuto": "23:59",
+        "segundos": 1439,
+        "autor": "@LuizReimberg001",
+        "likes": 0,
+        "texto": "23:59 Kim” eu vou renunciar tá ok“\n00:00 Kim “ Era brincadeira”"
+      },
+      {
+        "minuto": "24:03",
+        "segundos": 1443,
+        "autor": "@washcb9125",
+        "likes": 4,
+        "texto": "24:03\n\nO trabalho está feito e estará sempre… eu sou inevitável \n\n- Nando Boura 2k26"
+      },
+      {
+        "minuto": "24:05",
+        "segundos": 1445,
+        "autor": "@walterrodrigues1992",
+        "likes": 1,
+        "texto": "Vapo, só faltou o Nando comentar: \" combati o bom combate, acabei a carreira e guardei a fé\" 24:05.\n\nBoa Nando"
+      },
+      {
+        "minuto": "24:11",
+        "segundos": 1451,
+        "autor": "@vanercsilva",
+        "likes": 1,
+        "texto": "24:11 OU SEJA, PESSOAL, PROVAVELMENTE ESSA SEMANA JÁ VOLTA KKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "24:20",
+        "segundos": 1460,
+        "autor": "@paulomoreira6091",
+        "likes": 5,
+        "texto": "24:20 como 2 + 2 são 4, vai aparecer.  Mas pode ter certeza."
+      },
+      {
+        "minuto": "24:25",
+        "segundos": 1465,
+        "autor": "@JhonTop1551",
+        "likes": 5,
+        "texto": "O Nando fez esse video com a maior vontade, o tanto que ele se divertiu kkkkkk\n24:25 kkkkkkkkkk \"eu voltarei\""
+      },
+      {
+        "minuto": "24:46",
+        "segundos": 1486,
+        "autor": "@SamuelPedroCarvalho",
+        "likes": 1,
+        "texto": "24:46 Tá Porra kkkkkkkkkkkkkkk\n\nSe renan Santos ouve esse trecho o cu dele treme kkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "24:47",
+        "segundos": 1487,
+        "autor": "@YanSouzaP.",
+        "likes": 0,
+        "texto": "24:47 Aura"
+      },
+      {
+        "minuto": "24:48",
+        "segundos": 1488,
+        "autor": "@Drácula-j3i",
+        "likes": 0,
+        "texto": "24:48 Já salva o vídeo desse imbecil \"based\" falando de minas gerais."
+      },
+      {
+        "minuto": "24:50",
+        "segundos": 1490,
+        "autor": "@caiomoura7443",
+        "likes": 5,
+        "texto": "24:50 É isso amigos... um cpf venceu um grupo político 🙌"
+      },
+      {
+        "minuto": "24:53",
+        "segundos": 1493,
+        "autor": "@SafegamesGS",
+        "likes": 1,
+        "texto": "Nando Moura o terror do MBL 24:53"
+      },
+      {
+        "minuto": "25:00",
+        "segundos": 1500,
+        "autor": "@pedroferreiradasilvajr239",
+        "likes": 0,
+        "texto": "No minuto 25:00, Nando fala como um autêntico exterminador de Felinas... kkkkk"
+      },
+      {
+        "minuto": "25:04",
+        "segundos": 1504,
+        "autor": "@alexandrelacerda2",
+        "likes": 0,
+        "texto": "MBL além de tirar o 3° via da estrada, depois dos áudio do Arthur. \nDepois disso, atirou e agora nessa eleição descobrimos q enterrou uma 3° vias por pelo menos 10 anos.\nSe falar que ele fizeram isso com eles mesmo. Até "
+      },
+      {
+        "minuto": "26:00",
+        "segundos": 1560,
+        "autor": "@ofilósofo11",
+        "likes": 9,
+        "texto": "26:00 NANDO MONTA O SEU CANAL DE VIAGENS. POSTA UM VLOG DA SUA VIAGEM AO JAPÃO. MAS NÃO NOS DEIXE 😢"
+      },
+      {
+        "minuto": "26:06",
+        "segundos": 1566,
+        "autor": "@davihilario6558",
+        "likes": 3,
+        "texto": "Você é um paspalho Nando Moura, na sua guerrinha por motivos pessoais irrisórios com seu grupinho, auxiliou os brasileiros a votarem aos montes em um único partido que hoje se quiser pode transformar nosso país em uma di"
+      },
+      {
+        "minuto": "26:10",
+        "segundos": 1570,
+        "autor": "@golyas1",
+        "likes": 2,
+        "texto": "Obrigado por abrir meus olhos. Eu era eleitor do Partido Missão, mas, desde os áudios, comecei a desconfiar deles. Fui um dos que sempre assistiam a todos os vídeos do MBL, mas, desde que eles se voltaram contra você, co"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.642,
+    "h_char_mediana": 3.88,
+    "abaixo_limiar_sintetico": 325,
+    "reacao_afetiva_sem_conteudo": 134
+  },
+  "brigading": {
+    "aplicavel": false,
+    "resolucao_mediana_seg": 86400,
+    "minutos_distintos": 30,
+    "media_por_minuto": 190.37,
+    "picos_z_maior_3": [
+      {
+        "minuto_epoch": 1791172380,
+        "mensagens": 5247,
+        "zscore": 5.38
+      }
+    ],
+    "motivo": "resolução de 86400s impede leitura por minuto"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgzyiwrjrLMNbxO75xJ4AaABAg",
+        "author": "@SpeedRacerBR01",
+        "author_id": "UC07ndp064JH_TIgwRNjicZw",
+        "text": "Foi uma honra Nando, obrigado por tudo. Tú foi um dos únicos Youtubers que nunca mudou a essência.",
+        "likes": 5700,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago (edited)",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": true,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgyEIT5Ryovzt6QOTU54AaABAg",
+        "author": "@silvaandre828",
+        "author_id": "UC3awFoyfBOTIfLAlgS_K2kw",
+        "text": "Kim Kataguiri depois de dizer que iria renunciar:  \"Renan, Renan,Renan, fiz merda! \"",
+        "likes": 4600,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "Ugybvq7Ukib5YSYTfxt4AaABAg",
+        "author": "@ThiagoAdriano",
+        "author_id": "UCnUtr5n6v5PoO8MRbVXf4yg",
+        "text": "No fim, Renan estava certo, ele nao tinha 3%, tinha é 2% kkkkkkkkkkkkkkkkkkkkkkk",
+        "likes": 4000,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgzF9S4zxQ3VvAfMNDt4AaABAg",
+        "author": "@caiohenriquesp",
+        "author_id": "UCjdIfQEAysJgYTr7YnFipXw",
+        "text": "O Nando Moura é o culpado dos meus 2% 😭\n\n- Renan Prantos",
+        "likes": 3600,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "Ugwyj_e3JjPnWncrScZ4AaABAg",
+        "author": "@samusu8382",
+        "author_id": "UCiyi6MMvbVP4MzZ-diFRY5g",
+        "text": "Meu celular está com 4% de bateria e o Renan ficou com 2% nas eleições.. o futuro é guloso ✍️🔥",
+        "likes": 3200,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgzHQg4OsnD4gxVXOAN4AaABAg",
+        "author": "@Joao_Paulo-Afa",
+        "author_id": "UC9AWuQDkTkbkRiZKceErong",
+        "text": "Abortaram a candidatura do Gutinho KKKKKKKKKKKKKK",
+        "likes": 2700,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwehQoISkMTJ5yBAbl4AaABAg",
+        "author": "@ANTHONNYCOLLECTION",
+        "author_id": "UC2-U83r7jDu6lK-a-D38dPA",
+        "text": "Muito obrigado, Nando. \nMuito obrigado, Petry.\nMuito obrigado, pessoa que vazou os audios do mamaefalei.",
+        "likes": 2700,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgyxUAqJ4RybzUM2k0B4AaABAg",
+        "author": "@marlon_thiago",
+        "author_id": "UCBh2Vy6Afh61oiOKtUUe0SA",
+        "text": "guto sucção: \"agora eu vou ter tempo para cuidar do meu filho, e serei um bom pai.\"",
+        "likes": 2700,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "Ugwfac2J-i8e5_wcOyZ4AaABAg",
+        "author": "@spardaplaylists4116",
+        "author_id": "UCuURCLiPsppVH221qxHyh8A",
+        "text": "Peguem suas pipocas, senhores, o dia finalmente chegou",
+        "likes": 2600,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "Ugz8918ozVDn5zO7SIZ4AaABAg",
+        "author": "@VictorAraújo-t2i",
+        "author_id": "UCpy2J_TN2_6AhJmB5gJTwSg",
+        "text": "Fantasma da luta: ✅\nFantasma das Urnas: ✅",
+        "likes": 1800,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgyVTcCqmDdtV5S3acV4AaABAg",
+        "author": "@Jennifer.Lynn.Connelly",
+        "author_id": "UCxnjP_ZxWiOBOcKiYUoYqwg",
+        "text": "O RENAN ESQUECEU QUE BOT NÃO VOTA🤣.",
+        "likes": 1700,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgyO4ytp13PGYIq9vdN4AaABAg",
+        "author": "@Joao_Paulo-Afa",
+        "author_id": "UC9AWuQDkTkbkRiZKceErong",
+        "text": "Kim já deu a desculpa de que ele só iria renunciar se fosse exatamente 3% KKKKKKKKKKKKKKKKKKK",
+        "likes": 1700,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwGHI-Wnwqk8FiOg7d4AaABAg",
+        "author": "@LeliCardo",
+        "author_id": "UCFjc4-bHohPMBQrur2Cgp4A",
+        "text": "Meus parabéns, cara! Você não lutou sozinho nessa. Foi uma honra ter participando ao seu lado pra derrubar esse projeto de poder do demônio! Lutamos juntos, e conseguimos juntos!\nAgora, meu amigo... Vá descansar, você merece. Essa luta cobrou seu preço, e você merece agora paz e tranquilidade. Você é um cara sensacional!",
+        "likes": 977,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwXK6PT4ZIu9ShW7O14AaABAg",
+        "author": "@luisfeliperochabarbosa2614",
+        "author_id": "UCOQcwyMRONJpKBc5vkSnDoQ",
+        "text": "O Nando tem mais inscritos que o Renan teve de votos kkkkkkkkkkkkkkk",
+        "likes": 950,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgxZDsiFaum3XG7Z9rJ4AaABAg",
+        "author": "@Jorje_Ferreira",
+        "author_id": "UCuu131CFwNmdnAn4joPQM3w",
+        "text": "Gutinho com 0,1% : Abortar missão e abrir uma padaria",
+        "likes": 930,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwICfMHxorvlPf5y0V4AaABAg",
+        "author": "@pedroemanuel3303",
+        "author_id": "UC1dnn2o3HJgsD5BUus3VEXA",
+        "text": "\"Esqueçam os 2%, imaginem uma padaria\"",
+        "likes": 785,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgxNu73nMfDEYb3hF3l4AaABAg",
+        "author": "@Kakaroto_Cachaceiro",
+        "author_id": "UCBNcZ_2ioUWFJCH6f9OTLPQ",
+        "text": "Urgente: Gasolina sobre 3% e ultrapassou Renan santos.",
+        "likes": 776,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwtyMr9dAffi9o5LHd4AaABAg",
+        "author": "@Jogador87-15",
+        "author_id": "UCMc8P-TLofshUK0BbNWxkVg",
+        "text": "Léo teve menos voto que a menina da bota kkkkkkkkkkkkkkkkkkkķkkkķkkkkkkkkkkkkkkkkk",
+        "likes": 732,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgzcD1oWnpj9cdNovvd4AaABAg",
+        "author": "@Macedoruizao",
+        "author_id": "UCgidFJZnjcVixzYyLgykuAA",
+        "text": "Nunca vi o Nando Moura gravar tão feliz na vida dele KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK",
+        "likes": 703,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "Ugzv6m5egJ9xiQcf-bp4AaABAg",
+        "author": "@Eu_Flavim",
+        "author_id": "UCB4nYK-LTSQKQWCj7bq5Gsw",
+        "text": "Nando Moura conseguiu acabar com os cara, no quarto da casa dele KKKKKKK",
+        "likes": 694,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwLEG_p1p6UJpeEzZJ4AaABAg",
+        "author": "@NandoMouraOficial",
+        "author_id": "UCOOCeqi5txwviDZ4M5W9QSg",
+        "text": "Mestres do Capitalismo, edição final.\nhttps://mestresdocapitalismo.com.br/mdcefyt",
+        "likes": 659,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": true,
+        "author_is_uploader": true,
+        "author_is_verified": true,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgxeGkLeu1mb0xn1KIh4AaABAg",
+        "author": "@luisvanique1087",
+        "author_id": "UCET9Ck9Pu6Nn06KrXOUNsaw",
+        "text": "\"Não renunciarei, pois nao teve 3% e sim 2%\" kkkkkkkkk",
+        "likes": 659,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "Ugze5FEGRlPRwrJNogp4AaABAg",
+        "author": "@Phellipos",
+        "author_id": "UCtLax-UZAL3FchP3UEnkU9Q",
+        "text": "Nando Moura humilhou o MBL, igual o Trem Bala humilhou o Capitão Pátria KKKKKKKKKKKKKKKKKKKKKK",
+        "likes": 610,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "Ugx49xkHxyTK1tCfQsp4AaABAg",
+        "author": "@clebinhominecraft6151",
+        "author_id": "UCLX-V88FxBJV6wDd8nmNAaw",
+        "text": "obrigado por tudo, Nando\num CPF enterrou um partido político 😂😂",
+        "likes": 608,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "Ugyo1SShthPOxHRGnhJ4AaABAg",
+        "author": "@unstoppablesoundsx",
+        "author_id": "UCB9CyzhCDwfW33dBbA4BDow",
+        "text": "Marcelo Brigadeiro 1% kkkkkkkkkkkkkkkkkkkkk",
+        "likes": 603,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgxWt57WwwmBz6fZ0uZ4AaABAg",
+        "author": "@Kaua_verissimoo",
+        "author_id": "UC58Czgf3Q3a5Y77f6SCnDig",
+        "text": "1:15 nando fazendo o emote do angry bird orelhudo",
+        "likes": 250,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "Ugw-A0cLXxIk4jeO0RN4AaABAg",
+        "author": "@gabriel_salles",
+        "author_id": "UC7X5esKFryAQ80R6mYM66Cw",
+        "text": "9:51 e o pior é que o datafolha foi generoso com eles pow! Jogou um ponto a mais! 😂😂😂",
+        "likes": 79,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "Ugx08KIeNa62QmcYaH14AaABAg",
+        "author": "@70m473",
+        "author_id": "UCwohvL6mFvLUGW7C4erBJlQ",
+        "text": "3:26  fantasma das urnas foi foda 😂",
+        "likes": 60,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago (edited)",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": true,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgytvRXn-tXvm8Ajxb54AaABAg",
+        "author": "@jameslima9533",
+        "author_id": "UCDv6cIIz_aZvoaocv-7Twmg",
+        "text": "19:29 eu consigo mover uma ação contra esse cara com tudo que ele falou do povo de Minas? Eu sou mineiro, minha família é 90% de Minas! Somos trabalhadores e pagamos nossos impostos. Isso que esse cara fala é um absurdo!",
+        "likes": 51,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwQQk2RSusVKnxmQwt4AaABAg",
+        "author": "@josealysson2166",
+        "author_id": "UCb1XsQsmB8As-FUsE7Emm4w",
+        "text": "7:54 parece que os eleitores quiseram uma pessoa mais \"eficiente\" que ele😂",
+        "likes": 51,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago (edited)",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": true,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "Ugz1S_SyoCVZZ_AVrxZ4AaABAg",
+        "author": "@BrunoJoseTardim",
+        "author_id": "UC3qhr10GWCm8CNboMNxcRfw",
+        "text": "09:16 “ lá na PADARIA do ARISTÓTELES “ Cheguei a cuspir o almoço aqui 😂😂😂😂😂",
+        "likes": 46,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgzFTUB0uwSqZbVJcKV4AaABAg",
+        "author": "@pedrolin2239",
+        "author_id": "UCMG6n2NghW5fskMr_KKCoQw",
+        "text": "17:20 eu como cidadão de MG fiquei extremamente puto com a fala desse canalha maldito. Espero que seja processado e que perca tudo que tem",
+        "likes": 42,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgyjfXYNmvtEOlYDaGN4AaABAg",
+        "author": "@tharlerfranca5262",
+        "author_id": "UClFORhgmXvOmPxodqvIa4hQ",
+        "text": "14:41 que Tal o Renan agora comprar o curso: quero viver de pudim.",
+        "likes": 41,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgxOOVxHmFmyI1B-oUh4AaABAg",
+        "author": "@musiquinhasdaoras",
+        "author_id": "UCDvud5QjujP72gr_Uraa1Ow",
+        "text": "3:47 não ria, Nando.",
+        "likes": 37,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgzviR5vdq69InMIypd4AaABAg",
+        "author": "@art_666z",
+        "author_id": "UCn36zznMe74VE1Hvp59tCkw",
+        "text": "20:23 nando moura demonstrando seu afeto emocional kkkkkkkkkkkkkkkkkkkkkkk",
+        "likes": 34,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgxDRMC1TN6GtxkHIK94AaABAg",
+        "author": "@Drácula-j3i",
+        "author_id": "UCtNfdIQu4qPDzG4UwGxaliA",
+        "text": "12:35 Só mais 72 horas.",
+        "likes": 30,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "Ugw3nd30kE87N1_UWPB4AaABAg",
+        "author": "@joaopedroalelaf1402",
+        "author_id": "UC838bbykN80meDSy_B38fvw",
+        "text": "14:10 o cara disse que eles eram os \"escolhidos\", agora tá dizendo pra abandonar o barco kkkkk",
+        "likes": 29,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgyxsSf2WUB44lyKiIV4AaABAg",
+        "author": "@felipeassuncao1134",
+        "author_id": "UCGCMmuoNi17Kz36H-JqrTnA",
+        "text": "13:40 Meu Deus do céu,n sobrou nada. kkkkkkkk",
+        "likes": 24,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgyYR4QxPpxkIjgyTsl4AaABAg",
+        "author": "@marcos1910f",
+        "author_id": "UCi9pt-y3mATBZp6Md-WBCzQ",
+        "text": "3:27 fantasma das urnas kkkkkkkkkkkkkk",
+        "likes": 24,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "Ugyla-rljHWi6g8HwWl4AaABAg",
+        "author": "@joaquimrabello3695",
+        "author_id": "UCRJvezwO9_YxGY-ga2cn_rg",
+        "text": "15:00 esse cara é muito deplorável",
+        "likes": 17,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgxEE7V-5oL8MKsRwtR4AaABAg",
+        "author": "@marcos1910f",
+        "author_id": "UCi9pt-y3mATBZp6Md-WBCzQ",
+        "text": "0:45 vamos todos na frente da folha ver ele renunciando okkkkkkkkkkkk",
+        "likes": 15,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgxEFlS3B3KNesayb8V4AaABAg",
+        "author": "@JoãoVictorFerreira-v1i",
+        "author_id": "UCVvrpesME8SrEeM6YYak6Fg",
+        "text": "MINEIROS 16:59",
+        "likes": 11,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgzdGGx2umUFPnmw0PJ4AaABAg",
+        "author": "@NandoMourafera",
+        "author_id": "UC6xlgij8zLHEZ53_2dEsU-A",
+        "text": "14:36 da tarde e eu ainda não almocei 🤬🤬🤬🤬🤬🤬🤬🤬🤬🤬🤬🤬",
+        "likes": 9,
+        "timestamp": 1791307418,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "10 hours ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791305618,
+        "ts_max": 1791309218,
+        "resolucao_seg": 3600,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "Ugw7PIYZwzpfXM-IjFN4AaABAg",
+        "author": "@ofilósofo11",
+        "author_id": "UCXyhaYB1R8In_9mmCLW-iyw",
+        "text": "26:00 NANDO MONTA O SEU CANAL DE VIAGENS. POSTA UM VLOG DA SUA VIAGEM AO JAPÃO. MAS NÃO NOS DEIXE 😢",
+        "likes": 9,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgyTtSZQPBW-O19I3R14AaABAg",
+        "author": "@leonardorodrigues6125",
+        "author_id": "UCZQ4KFBuFQf2VY8f245MQ-g",
+        "text": "17:35 = A\nSestenaro  = Mas quero ver com bons olhos.\n\nEU nunca vou esqueci isso, a maior escrotidão que eu já pude presenciar em toda minha vida.",
+        "likes": 9,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "Ugyw6qbMEG-JQaUXo954AaABAg",
+        "author": "@Gabump",
+        "author_id": "UCt4_XcrC7ZhVTBiDHIGkpaw",
+        "text": "15:55 atacando trabalhador de graça assim?? Onde esse cara vai comprar as coisas sem repositor e gente pra abastecer?? \nComo tem gente que apoia um cara assim PQP",
+        "likes": 7,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgxNEzVkK4j78ZpDjGt4AaABAg",
+        "author": "@y_oliveira22",
+        "author_id": "UCJWqhoR_il3mlyD_DnQUFXA",
+        "text": "Como é o nome do criminoso 20:33? Precisamos marcar o Ministério Público de MG nas publicações deste verme e do MBL.",
+        "likes": 6,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgxULl8XoQZRqSKcBoF4AaABAg",
+        "author": "@vtdoyoutube027",
+        "author_id": "UCxpvPNb7Lk7CYp0ktnmyiUg",
+        "text": "19:20 Nando, TENHA BONS OLHOS.",
+        "likes": 6,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago (edited)",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": true,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgxtTV9xpivGj0vr61B4AaABAg",
+        "author": "@davivieira4942",
+        "author_id": "UCSZG2AKdcFHf2FOLOobC8lQ",
+        "text": "Pqp que nojo 16:35",
+        "likes": 6,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago (edited)",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": true,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "Ugx_pZovPQZ61APdl094AaABAg",
+        "author": "@iproducoes1084",
+        "author_id": "UCyxXzvdWreZW-KR8eZn5-Gw",
+        "text": "23:50 o fim de uma era... muito obrigado por ajudar a todos nós a \"abrir\" os olhos para muita coisa que não era \"visível\" mesmo estando explícito.",
+        "likes": 5,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgwLEG_p1p6UJpeEzZJ4AaABAg.Aba-1uKqczdAbbsbYxIOax",
+        "author": "@diovvaneoliveira",
+        "author_id": "UCALHT6O-Pndv5h2HQgWwPRg",
+        "text": "​ @EdsonSCCP-q9p olha as opções: patrus???? O atual q tocou 30 milhoes no rabo de time de futebol? Kaliu? Culpa não é do eleitor mas dos partidos que lancaram essas bostas. Votamos na menos fedorenta 😂😂😂😂😂😂",
+        "likes": 0,
+        "timestamp": 1791275018,
+        "parent_id": "UgwLEG_p1p6UJpeEzZJ4AaABAg.Aba-1uKqczdAbaEWiJo1WO",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "19 hours ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791273218,
+        "ts_max": 1791276818,
+        "resolucao_seg": 3600,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwLEG_p1p6UJpeEzZJ4AaABAg.Aba-1uKqczdAbchIcUQAlr",
+        "author": "@Lovelyyyaa-g4l",
+        "author_id": "UCY1N0ZCLXwg063mC-VXQ0eg",
+        "text": "​​ @EdsonSCCP-q9p  Pq toda essa frescura com o Cleitinho? Única coisa q achei ridículo nele foi tirar selfie com a Virgínia, mas comparado com os bebedores de detergente, ele é bem mais coerente.",
+        "likes": 0,
+        "timestamp": 1791303818,
+        "parent_id": "UgwLEG_p1p6UJpeEzZJ4AaABAg.Aba-1uKqczdAbaEWiJo1WO",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "11 hours ago (edited)",
+        "capturado_em": 1791345218,
+        "ts_min": 1791302018,
+        "ts_max": 1791305618,
+        "resolucao_seg": 3600,
+        "editado": true,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwLEG_p1p6UJpeEzZJ4AaABAg.Aba-1uKqczdAbax4BvAD0s",
+        "author": "@MatiasFernandes-l1n",
+        "author_id": "UCI-5dPSzGgBdmFHZw5t6RPQ",
+        "text": "​ @sergiooliveira-s4k ficou com o Rabinho entre as pernas kkkkkk",
+        "likes": 0,
+        "timestamp": 1791215618,
+        "parent_id": "UgwLEG_p1p6UJpeEzZJ4AaABAg.Aba-1uKqczdAbal_8nKe_t",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwLEG_p1p6UJpeEzZJ4AaABAg.Aba-1uKqczdAbaBvp8ZA3a",
+        "author": "@GatoPreto-m9g",
+        "author_id": "UCVEw-lAAzi2b_rsrno6cNlQ",
+        "text": "Compreendi Wizard of The Tempest. Um professor de música, um CPF, por meio de sacrifício e dor, dilacerou um partido político inteiro.\nNão precisamos de heróis da nação. Então, espero não precisar mais de você Nando caso um dia essas felinas saiam da cova qual você as colocou.",
+        "likes": 0,
+        "timestamp": 1791215618,
+        "parent_id": "UgwLEG_p1p6UJpeEzZJ4AaABAg",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwLEG_p1p6UJpeEzZJ4AaABAg.Aba-1uKqczdAbbNMIh3llo",
+        "author": "@kellybin5628",
+        "author_id": "UCYjUovbKpRsPCcUrC0zi6gA",
+        "text": "Obrigada Nando por abrir os olhos de muita gente, essa vitória também é sua por mérito, eles não entrarão 🙏🏻, enquanto tentam te tirar de louco nós sabemos a verdade, parabéns pela coragem.",
+        "likes": 0,
+        "timestamp": 1791260618,
+        "parent_id": "UgwLEG_p1p6UJpeEzZJ4AaABAg",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "23 hours ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791258818,
+        "ts_max": 1791262418,
+        "resolucao_seg": 3600,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwLEG_p1p6UJpeEzZJ4AaABAg.Aba-1uKqczdAbc6NtZ9giy",
+        "author": "@fabiobpm",
+        "author_id": "UCEmH3zmWn7ch9ryx2cSeECg",
+        "text": "CARALHO NANDO!!!\nVOCÊ ESQUECEU DO BEN MENDES no SEU VÍDEO!!!! KKKKKKKKK",
+        "likes": 0,
+        "timestamp": 1791282218,
+        "parent_id": "UgwLEG_p1p6UJpeEzZJ4AaABAg",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "17 hours ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791280418,
+        "ts_max": 1791284018,
+        "resolucao_seg": 3600,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwLEG_p1p6UJpeEzZJ4AaABAg.Aba-1uKqczdAbcg18NU1q5",
+        "author": "@JuniorPereira-tb4vh",
+        "author_id": "UCGbc8ryL8uBlRs77FGOb0iA",
+        "text": "O patolino também fez muito poucos votos no Paraná.",
+        "likes": 0,
+        "timestamp": 1791303818,
+        "parent_id": "UgwLEG_p1p6UJpeEzZJ4AaABAg",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "11 hours ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791302018,
+        "ts_max": 1791305618,
+        "resolucao_seg": 3600,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwLEG_p1p6UJpeEzZJ4AaABAg.Aba-1uKqczdAbdMz5UiU_X",
+        "author": "@fabiobpm",
+        "author_id": "UCEmH3zmWn7ch9ryx2cSeECg",
+        "text": "​ @JuniorPereira-tb4vh não peguei a Referência, quem é Patolino? Rs",
+        "likes": 0,
+        "timestamp": 1791325418,
+        "parent_id": "UgwLEG_p1p6UJpeEzZJ4AaABAg.Aba-1uKqczdAbcg18NU1q5",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "5 hours ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791323618,
+        "ts_max": 1791327218,
+        "resolucao_seg": 3600,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwLEG_p1p6UJpeEzZJ4AaABAg.Aba-1uKqczdAbdNVtJvhK_",
+        "author": "@JuniorPereira-tb4vh",
+        "author_id": "UCGbc8ryL8uBlRs77FGOb0iA",
+        "text": "​ @fabiobpm Um que saiu pra deputado estadual, que sentava o cacete no ratinho.",
+        "likes": 0,
+        "timestamp": 1791325418,
+        "parent_id": "UgwLEG_p1p6UJpeEzZJ4AaABAg.Aba-1uKqczdAbdMz5UiU_X",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "5 hours ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791323618,
+        "ts_max": 1791327218,
+        "resolucao_seg": 3600,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwLEG_p1p6UJpeEzZJ4AaABAg.Aba-1uKqczdAbd-Z7iJTAk",
+        "author": "@davihilario6558",
+        "author_id": "UCIQOjbvolMfePjpj96F_1pA",
+        "text": "Veremos os próximos capítulos, se agr vc terá culhão de criticar o próximo governo, ou se vai fugir como uma franga pra outro lugar 👀",
+        "likes": 0,
+        "timestamp": 1791314618,
+        "parent_id": "UgwLEG_p1p6UJpeEzZJ4AaABAg",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "8 hours ago (edited)",
+        "capturado_em": 1791345218,
+        "ts_min": 1791312818,
+        "ts_max": 1791316418,
+        "resolucao_seg": 3600,
+        "editado": true,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwLEG_p1p6UJpeEzZJ4AaABAg.Aba-1uKqczdAbd_iz4YjbD",
+        "author": "@bryanzucolotto",
+        "author_id": "UCg3L_VIPVt5vOrQoSCBB9Mg",
+        "text": "💥💥💥 entrevista nova do renan https://youtu.be/a8Tfy8OmK18?is=HBZajPY3c_tYXtRR",
+        "likes": 0,
+        "timestamp": 1791332618,
+        "parent_id": "UgwLEG_p1p6UJpeEzZJ4AaABAg",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "3 hours ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791330818,
+        "ts_max": 1791334418,
+        "resolucao_seg": 3600,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwLEG_p1p6UJpeEzZJ4AaABAg.Aba-1uKqczdAbdaMLNuwuU",
+        "author": "@Andersonds13",
+        "author_id": "UCYQi67znI0XR3o8yqql7q-A",
+        "text": "Você pdoe me ajudar a participar?",
+        "likes": 0,
+        "timestamp": 1791332618,
+        "parent_id": "UgwLEG_p1p6UJpeEzZJ4AaABAg",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "3 hours ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791330818,
+        "ts_max": 1791334418,
+        "resolucao_seg": 3600,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgyZ0-DoN_diDT5qMvh4AaABAg",
+        "author": "@dsm-edits8149",
+        "author_id": "UC-GbBm0Ioq9uR3MsUMGIs-A",
+        "text": "mas quem poderia imaginar?",
+        "likes": 0,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "Ugx-bzX7o5InxbYsgCd4AaABAg",
+        "author": "@alitarapadura",
+        "author_id": "UCED-NOtqVitauaFcDvUjNYg",
+        "text": "O futuro é glorioso, gente? Não acompanho muito bem",
+        "likes": 0,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgxDQ0Wt1Tw9jLRTVWV4AaABAg",
+        "author": "@arquimedesrodrigues6539",
+        "author_id": "UCi5Hm9qZa1XoBUdN8xILXrg",
+        "text": "O bem venceu",
+        "likes": 0,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwxFfqRvd0iBqTGwZd4AaABAg",
+        "author": "@musiquinhasdaoras",
+        "author_id": "UCDvud5QjujP72gr_Uraa1Ow",
+        "text": "Sobrou nada na padaria do Aristóteles.",
+        "likes": 0,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "Ugxesi-JV3IMVa48n_p4AaABAg",
+        "author": "@alexandre1891",
+        "author_id": "UCHnv2coCYhIz8alveSSlRig",
+        "text": "Tundercats é foda",
+        "likes": 0,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "Ugx-zCfeAO1eUonaK294AaABAg",
+        "author": "@Marcosalves-J",
+        "author_id": "UCsN3ByR16E2KpDuPKDieZkw",
+        "text": "Será que os eleitores não conseguiriam ver está eleição com bons olhos?",
+        "likes": 0,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "Ugxm06dMboGO_WNNayZ4AaABAg",
+        "author": "@silaskintsugi8980",
+        "author_id": "UCf88nOFNozIIUtUAanQgZtQ",
+        "text": "O almoço hoje, curiosamente se tornou um banquete!",
+        "likes": 0,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgyIXosCtqWqaKK56pN4AaABAg",
+        "author": "@seminarioiesso",
+        "author_id": "UCN7myKxKwA9BF8PIMuzBH_Q",
+        "text": "Imagino eles chorando e dizendo \nAinda vamos ter que  aguentar os vídeos do Nando 😭😭😭😭😭",
+        "likes": 0,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "Ugz7BzufISnETLIu5td4AaABAg",
+        "author": "@JeffersonSantos-mx4ec",
+        "author_id": "UCr0QXwlYW9NRsNS10pm0dQg",
+        "text": "Nosssssssss",
+        "likes": 0,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwKBudc-ipxGJG6c-54AaABAg",
+        "author": "@trezeii57",
+        "author_id": "UC4ARqMZMw60dgyPp9fQ_BBQ",
+        "text": "cadê a renuncia do kim até agora nada? ou não tem palavra?",
+        "likes": 0,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwOxPb_hBGa-Dg5Nix4AaABAg",
+        "author": "@matheuspimentel5786",
+        "author_id": "UCv1KffXLYU2Fut2MUaoyh_g",
+        "text": "Estava esperando por isso 😂❤❤😂😂🎉🎉🎉",
+        "likes": 0,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgyItGgca_i9V1-UqyB4AaABAg",
+        "author": "@pedroferreiradasilvajr239",
+        "author_id": "UCKrISe7hNHV7XTS7xUf1WFA",
+        "text": "Realmente, não tem 3%. Tem menos... \nO Bucholini foi dar uma live bem brochado. 😂😂 Pq ele sabe sobre a situação feia de estagnação dele.",
+        "likes": 0,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago (edited)",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": true,
+        "origem_timestampo": "bracket_tempo_relativo"
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgxNEraA5FHNif_tI454AaABAg",
+        "author": "@Otaviorocks",
+        "author_id": "UCDTIotGQuJyplJxX92u4nyg",
+        "text": "O erro dos cara foi colocar um rei na barriga depois ter criado o missão se tivesse humildade pra ouvir as crítica tinha apoio do seu canal",
+        "likes": 4,
+        "timestamp": 1791289418,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "15 hours ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791287618,
+        "ts_max": 1791291218,
+        "resolucao_seg": 3600,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgzQ9DYLg1pxnoHEpZt4AaABAg",
+        "author": "@LuisRojas-vq8sx",
+        "author_id": "UCGJQjPY7kqMqsUOXw_neXGA",
+        "text": "Cara, a derrota foi geral. Não dá pra creditar o fracasso no MBL, a população votou no bolsonarismo e ninguém aguenta mais o PT. Acho que você tá fazendo uma guerra pessoal, mas considerando que até ontem vc era oposição ao Bolsonarismo, você também perdeu!",
+        "likes": 2,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgyYvKmXKeo1gwlGwNR4AaABAg",
+        "author": "@ilyasisasalahad-din8568",
+        "author_id": "UCIxx8nfm-gUSyCbSKFHdlYw",
+        "text": "Salaam Alaikum Nando, uma honra estar aqui nesse canal assistindo de pé a derrota das Felinas Nazi e com louvor a sua vitória, está vendo como a sua luta e o bom serviço de educar o povo deu um excelente resultado, parabéns guerreiro !!! 👏🥳👏",
+        "likes": 1,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwIkPnDNrBr9oUF0Hd4AaABAg",
+        "author": "@canalrafaelsouza",
+        "author_id": "UCM--GaUmk4GAu_ElP6lz3JQ",
+        "text": "Nando, o Canabrava teve 2.675.887 votos brutos. Se tivessem 5 pessoas que ainda acreditassem nesse canalha já seria um absurdo. O importante é que pelo menos ele não saiu da margem de erro. Grande abraço.",
+        "likes": 1,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwPQMklIU1ql2nMmW14AaABAg",
+        "author": "@TiagoMeira-c2d",
+        "author_id": "UCQQWIcYOQngR95uKJrA31Sg",
+        "text": "Parabenizo-o por toda a sua luta, garra e resiliência. Mesmo diante das adversidades enfrentadas, você manteve-se firme ao alertar os brasileiros sobre o movimento MBL (Missão). De fato, a colheita sempre chega e, neste caso, não tardou. Quem semeia vento, colhe tempestade. Você não é perfeito, como ninguém o é, pois também comete falhas e diz coisas indevidas; contudo, não possui mau caráter, é cristão e sabe reconhecer seus erros, assim como todos nós, que somos falhos e pecadores. Continue sendo genuíno e autêntico. Saiba que fez um trabalho importantíssimo alertando o povo brasileiro acerca desse grupo político tenebroso. Espero que não desista do seu canal no YouTube e continue firme na luta, pois o futuro, infelizmente, é sombrio, já que a população terá que escolher no segundo turno entre a bosta e o cocô e ver qual fede menos e qual fará um estrago menor em nosso país.",
+        "likes": 0,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "Ugz4Hwl1AlzATqdYhH94AaABAg",
+        "author": "@eugarciafn",
+        "author_id": "UCeVuoou2blfFGqZb_Zbgidw",
+        "text": "Dei bom dia pra margem de erro no canal do Arthur do Pau. Pensa num povo fefoso rapaz kkkkk",
+        "likes": 0,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwEwwB_Vo-XbkkMX-h4AaABAg",
+        "author": "@GislaineFonseca9",
+        "author_id": "UCbKzb2kUmZcz7JlUm7v1X6w",
+        "text": "Será que vai ter animação, naquele canalzinho, sobre a derrota massiva do Omissão?",
+        "likes": 0,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgyEgaw44yTdrxDZNH94AaABAg",
+        "author": "@BangBang-hm3zo",
+        "author_id": "UCu4ALlZRCxnT9DdFuS4xRrw",
+        "text": "Acho que é a primeira vez que vejo um movimento político ir tão para o fundo do poço igual o mbl, nem o petismo depois do impechment ficou tão ruim das pernas assim, o mbl usou todas as fichas, tentou tudo, e no final terminou com 2 eleitos, 2 deputados em decadência ainda, o kim faz ano que não é popular igual antes e o minato foi eleito colado no kim, os influencer e podcast tipo o red cast já largaram a mão do mbl, nem a internet que era o grande trunfo do mbl está funcionando, até na internet eles estão perdendo impacto, tipo o que sobrou para o renan e a turma do mbl?\n Não acho que eles vão ser realmente extinto, porque sendo um partido e o renan sendo lider eles sempre podem fazem acordos e se vender ou para o pt ou para o bolsonarismo, mas parece que vão virar um partido periferico, uma sombra de todos as virtudes e objetivos que tinham no inicio do movimento.\n Mas foi um prazer ver tudo o que aconteceu até chegar nesse resultado patetico nas eleições, o maior inimigo do mbl são eles mesmos, um movimento criado esperando virtudes gigantes, que porém que tem fundadores e membros que não estão aptos a corresponder as virtudes que se esperam deles.",
+        "likes": 0,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgzRtbDalmYyQn1wy4h4AaABAg",
+        "author": "@hidrobrs",
+        "author_id": "UCEnIPqxKFZrNi3XALc9VBUw",
+        "text": "Nando, queria te agradecer pelo seu excelente trabalho em desmascarar o MBL. Você, junto com muitos outros youtubers, foram os responsáveis pela derrota desses canalh4as, mas foi principalmente graças a você que o MBL caiu. Não sei se você vai ler essa mensagem, mas de qualquer forma, agradeço novamente pela sua enorme contribuição. Você fez a diferença, Deus te abençoe!",
+        "likes": 0,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgzbDr_luNBJM_P3L1l4AaABAg",
+        "author": "@JhonnyCastleGL7",
+        "author_id": "UCB61N8CQDJj8ZW5GVtSz3Ew",
+        "text": "Voce acha mesmo que Kim bai renunciar ? kkkkk So trouxa e otario e eleitor MBL que acresita nas palavras desses play boys mimados que surtam e nao sabem perder, querem cargos e dominarem o país e se acham, tiveram golpe forte da realidade que nao é bem assim!!!  Voces viram a cara do renan, kim, mamae falei e outros desolados como se time de futebol perdesse campeonato???  Politica nao é time, mas sim algo serio a governar o país!!!!",
+        "likes": 0,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      },
+      {
+        "id": "UgwOQlB7yCpX3OAay9h4AaABAg",
+        "author": "@matheusmonteiro3025",
+        "author_id": "UC1OFLWLRH77yVWrL_8waEcw",
+        "text": "Belo vídeo Nando, mas peço q no próximo q se açoite pelo erro de confundir \" mamato\" com \" minato\" é inadmissível confundir um canalha com um dos melhores hokages da aldeia da folha.",
+        "likes": 0,
+        "timestamp": 1791215618,
+        "parent_id": "root",
+        "is_reply": true,
+        "is_pinned": false,
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "tempo_relativo": "1 day ago",
+        "capturado_em": 1791345218,
+        "ts_min": 1791172418,
+        "ts_max": 1791258818,
+        "resolucao_seg": 86400,
+        "editado": false,
+        "origem_timestampo": "bracket_tempo_relativo"
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@otakariabr1825",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "😊"
+      },
+      {
+        "autor": "@josefinopinto6357",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "😂😂😂"
+      },
+      {
+        "autor": "@kleber1089",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 6,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂😂😂"
+      },
+      {
+        "autor": "@Marcia-oh1yy",
+        "likes": 1,
+        "h_char": 0.0,
+        "chars": 4,
+        "emoji_puro": true,
+        "texto": "🎉🎉🎉🎉"
+      },
+      {
+        "autor": "@Barbadi-k7l",
+        "likes": 3,
+        "h_char": -0.0,
+        "chars": 6,
+        "emoji_puro": true,
+        "texto": "22🇧🇷🎩🌷"
+      },
+      {
+        "autor": "@diogoalencarferreira5879",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 7,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂😂😂😂"
+      },
+      {
+        "autor": "@alanferreiraBNF",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 7,
+        "emoji_puro": true,
+        "texto": "❤❤❤❤🎉🎉🎉"
+      },
+      {
+        "autor": "@rtpstick3112",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "😅😅😅"
+      },
+      {
+        "autor": "@paulofernando7838",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 8,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂😂😂😂😂"
+      },
+      {
+        "autor": "@samirdantasjoubran",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 10,
+        "emoji_puro": false,
+        "texto": "kkkkkkkkkk"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@marleudolazaro2610",
+        "likes": 0,
+        "h_char": 5.46,
+        "chars": 121,
+        "emoji_puro": false,
+        "texto": "E o Kim que não vai cumprir a Promessa \n\nhttp://youtube.com/post/UgkxVLLl2TNzh0E0FLXMaSMnkmvjTRlYKY9O?si=T2vG-5lwZS5P-2tc"
+      },
+      {
+        "autor": "@igorsestevamadvocacia989",
+        "likes": 0,
+        "h_char": 5.02,
+        "chars": 62,
+        "emoji_puro": false,
+        "texto": "https://youtu.be/FKzTRaVfUIs?is=8xGMUFvlooPD0hQi  encontrei..."
+      },
+      {
+        "autor": "@fallspf7244",
+        "likes": 1,
+        "h_char": 5.0,
+        "chars": 150,
+        "emoji_puro": false,
+        "texto": "Não ficou de lançar aquela outra parte da bomba do mbl de uma ou duas horas de vídeo? https://youtu.be/m7f9MwJtUn4?si=eIjtVKBwmggHdJgD no minuto 10:43"
+      },
+      {
+        "autor": "@Lídiacostureira",
+        "likes": 0,
+        "h_char": 4.99,
+        "chars": 58,
+        "emoji_puro": false,
+        "texto": "https://youtube.com/shorts/1O3v5ScQwrc?si=oTqUau_kg8KhqMLC"
+      },
+      {
+        "autor": "@DiegoBrunoski",
+        "likes": 1,
+        "h_char": 4.97,
+        "chars": 373,
+        "emoji_puro": false,
+        "texto": "Que decepção Kim, o último homem que tinha moral no mbl...agora acabou...A PALAVRA DE UM HOMEM É A COISA MAIS VALIOSA QUE ELE POSSUI...E A ATITUDE! AÇÃO E PALAVRA...desonesto, mentiroso e desumilde...Por essas e outras vocês bailaram simples assim!!! Não adianta ficar criando cenários hipotéticos para justificar o fracasso...a verdade é essa e o resultado todos já sabem."
+      },
+      {
+        "autor": "@bryanzucolotto",
+        "likes": 0,
+        "h_char": 4.95,
+        "chars": 77,
+        "emoji_puro": false,
+        "texto": "💥💥💥 entrevista nova do renan https://youtu.be/a8Tfy8OmK18?is=HBZajPY3c_tYXtRR"
+      },
+      {
+        "autor": "@sams10esamtv64",
+        "likes": 0,
+        "h_char": 4.93,
+        "chars": 114,
+        "emoji_puro": false,
+        "texto": "Não foi nem sequer 2,9 ou 2,8. Ou sequer 2,7?\n\nFORAM ENTRONDOSOS DOIS VÍRGULA VINTE E QUATRO! UHULLLLL! VAI ONÇA!!"
+      },
+      {
+        "autor": "@BrunoJoseTardim",
+        "likes": 46,
+        "h_char": 4.92,
+        "chars": 75,
+        "emoji_puro": false,
+        "texto": "09:16 “ lá na PADARIA do ARISTÓTELES “ Cheguei a cuspir o almoço aqui 😂😂😂😂😂"
+      },
+      {
+        "autor": "@OliverStudartStudart",
+        "likes": 2,
+        "h_char": 4.92,
+        "chars": 296,
+        "emoji_puro": false,
+        "texto": "E quem disse que ele queria mudar o Brasil? se a culpa do Brasil está desse jeito são os ELEITORES MEDÍOCRES e BURROS que IDOLATRAM  políticos?\nNando Moura SÓ FEZ mesmo foi ATIRAR PÉROLAS aos PORCOS! este zé povim só merece mesmo as MIGALHAS que caem das fartas mesas dos corruptos que IDOLATRAM!"
+      },
+      {
+        "autor": "@jhonxdbr",
+        "likes": 1,
+        "h_char": 4.91,
+        "chars": 232,
+        "emoji_puro": false,
+        "texto": "Não vou mentir, eu ainda achei muito 2 milhões de pessoas votarem nesse casa como presidente kkkkkkkk, uma grande quantidade ainda foi daqui de Alagoas kkkkkkkk que PIADA.\nOBRIGADO NANDO POR LUTAR E DAR VOZ AOS ABSURDOS DO MISSÃO <3"
+      }
+    ]
+  }
+}

@@ -1,0 +1,620 @@
+{
+  "video_id": "vObAqKYUqDs",
+  "gerado_em": "2026-11-09 03:34:47 BRT",
+  "total_comentarios": 100,
+  "autores_unicos": 92,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 100,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@iamiam5647",
+        "comentarios": 3
+      },
+      {
+        "autor": "@alexandrevieira9468",
+        "comentarios": 2
+      },
+      {
+        "autor": "@NerdyZdrada1",
+        "comentarios": 2
+      },
+      {
+        "autor": "@Vampnismo",
+        "comentarios": 2
+      },
+      {
+        "autor": "@CielMorningstar",
+        "comentarios": 2
+      },
+      {
+        "autor": "@ybrepspark57",
+        "comentarios": 2
+      },
+      {
+        "autor": "@Leo-lnacil",
+        "comentarios": 2
+      },
+      {
+        "autor": "@KyllnaVoz",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 63,
+      "escarnio": 28,
+      "elogio": 5,
+      "tecnico": 3,
+      "indignacao": 1
+    },
+    "percentual": {
+      "neutro": 63.0,
+      "escarnio": 28.0,
+      "elogio": 5.0,
+      "tecnico": 3.0,
+      "indignacao": 1.0
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Lula",
+      "mencoes": 3,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 2,
+    "comentarios_distintos": 2,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "10:09",
+        "segundos": 609,
+        "autor": "@Calvodesenhista",
+        "likes": 0,
+        "texto": "10:09 \"TÁ BOM, TÁ BOM, TÁ BOM, QUANTOS SENTIMENTOS, TÁ BOM, TÁ BOM, TÁ BOM\""
+      },
+      {
+        "minuto": "14:26",
+        "segundos": 866,
+        "autor": "@try_yhuten",
+        "likes": 0,
+        "texto": "14:26 Tô me sentindo em um episódio de One Piece kkskkkkkkkk"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.799,
+    "h_char_mediana": 3.975,
+    "abaixo_limiar_sintetico": 4,
+    "reacao_afetiva_sem_conteudo": 0
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "author": "@KyllnaVoz",
+        "text": "300 views em 7 minutos? apaga o canal",
+        "like_count": 103,
+        "timestamp": 1788998400
+      },
+      {
+        "author": "@Leo-ykk",
+        "text": "Kyll com transtorno de personalidade",
+        "like_count": 12,
+        "timestamp": 1788998400
+      },
+      {
+        "author": "@littlemarshimellow",
+        "text": "Faliu kkk",
+        "like_count": 1,
+        "timestamp": 1788998400
+      },
+      {
+        "author": "@Cesar_avc",
+        "text": "Sim",
+        "like_count": 1,
+        "timestamp": 1788998400
+      },
+      {
+        "author": "@CanalBacktracking",
+        "text": "Por coincidência tudo que postei hoje simplesmente não deu nada de view kkkkkkk algoritmo tá mto doido",
+        "like_count": 1,
+        "timestamp": 1788998400
+      },
+      {
+        "author": "@gleristonsamambaia2.0",
+        "text": "KKKKKKKKKK",
+        "like_count": 0,
+        "timestamp": 1788998400
+      },
+      {
+        "author": "@cannabinoide777",
+        "text": "apaga, achei ofensivo",
+        "like_count": 0,
+        "timestamp": 1788998400
+      },
+      {
+        "author": "@alexandrevieira9468",
+        "text": "7 vídeos em 300 minutos? Acana o pagal!",
+        "like_count": 0,
+        "timestamp": 1789041600
+      },
+      {
+        "author": "@Ellie_Atropelada",
+        "text": "11h e nem 10k de vieram, já pode vender bolinha no semaforo",
+        "like_count": 0,
+        "timestamp": 1789048800
+      },
+      {
+        "author": "@Josuehigashikatadiamantelouco",
+        "text": "Esquizofrenia ta forte hoje",
+        "like_count": 0,
+        "timestamp": 1789066800
+      },
+      {
+        "author": "@rafafaelvidal",
+        "text": "Sensacionalismo atraí visualizações msm normal!",
+        "like_count": 0,
+        "timestamp": 1789070400
+      },
+      {
+        "author": "@arthuriyx4908",
+        "text": "Eu achei loucura esses dias fui jogar Need For Speed 2015 e tive que colocar meus documentos pra poder jogar",
+        "like_count": 0,
+        "timestamp": 1789095600
+      },
+      {
+        "author": "@Kabuszs",
+        "text": "IDEIA DE VIDEO, tomar um shot cada vez que o fey repetir uma informação",
+        "like_count": 0,
+        "timestamp": 1789088400
+      },
+      {
+        "author": "@TheJukinha32",
+        "text": "Ele fez na I.A. e esqueceu de ler o roteiro",
+        "like_count": 0,
+        "timestamp": 1789088400
+      },
+      {
+        "author": "@Greemorium",
+        "text": "Foda é que no fim, eles já são ricos e podem simplesmente parar a qualquer momento. Ou seguir a vida fora do Bananil.",
+        "like_count": 0,
+        "timestamp": 1789084800
+      },
+      {
+        "author": "@dollynxd",
+        "text": "Eles vão analisar ainda. 😂",
+        "like_count": 0,
+        "timestamp": 1789084800
+      },
+      {
+        "author": "@tiagoserrano7082",
+        "text": "Eu nao entendi muito bem, o fey poderia ter explicado um pouco melhor",
+        "like_count": 1,
+        "timestamp": 1789081200
+      },
+      {
+        "author": "@NerdyZdrada1",
+        "text": "o Fey parece adolescente fazendo redação, enrola pra kct só pra dar 30 linhas",
+        "like_count": 0,
+        "timestamp": 1789081200
+      },
+      {
+        "author": "@silvaress",
+        "text": "KAKAKAKAKKAAKKAKAKAKAKAKAKA TNCFEY",
+        "like_count": 0,
+        "timestamp": 1789077600
+      },
+      {
+        "author": "@Vampnismo",
+        "text": "MDS kkkkkkkk tadinho do Kyll",
+        "like_count": 0,
+        "timestamp": 1789074000
+      },
+      {
+        "author": "@Uzia-Yaakov",
+        "text": "Mds esse cara é muito redudante se repetindo demais pra enrolar o tempo pra atingir monetização, dá uma angústia os vídeos desse Fey.",
+        "like_count": 0,
+        "timestamp": 1789074000
+      },
+      {
+        "author": "@sundaeDV61",
+        "text": "O, botava aquelas tela pretas ate da 8 minutos logo kkkk",
+        "like_count": 0,
+        "timestamp": 1789074000
+      },
+      {
+        "author": "@ArquivosDasSombrass",
+        "text": "isso so mostra que os cara ta sendo comido quieto tlgd? governo faz oque quer com os cara",
+        "like_count": 0,
+        "timestamp": 1789070400
+      },
+      {
+        "author": "@Gal.0_0",
+        "text": "Fey tá falando até agora que não é certeza e que ainda pode ser analisado, Que não é certeza e que ainda pode ser analisado, Que não é certeza..",
+        "like_count": 3,
+        "timestamp": 1789066800
+      },
+      {
+        "author": "@LunaMendonça19",
+        "text": "A não diga 😂😂😂😂",
+        "like_count": 4,
+        "timestamp": 1789070400
+      }
+    ],
+    "com_timestamp": [
+      {
+        "author": "@Calvodesenhista",
+        "text": "10:09 \"TÁ BOM, TÁ BOM, TÁ BOM, QUANTOS SENTIMENTOS, TÁ BOM, TÁ BOM, TÁ BOM\"",
+        "like_count": 0,
+        "timestamp": 1789063200
+      },
+      {
+        "author": "@try_yhuten",
+        "text": "14:26 Tô me sentindo em um episódio de One Piece kkskkkkkkkk",
+        "like_count": 3,
+        "timestamp": 1788998400
+      }
+    ],
+    "sem_likes": [
+      {
+        "author": "@KyllnaVoz",
+        "text": "300 views em 7 minutos? apaga o canal",
+        "like_count": 103,
+        "timestamp": 1788998400
+      },
+      {
+        "author": "@Leo-ykk",
+        "text": "Kyll com transtorno de personalidade",
+        "like_count": 12,
+        "timestamp": 1788998400
+      },
+      {
+        "author": "@littlemarshimellow",
+        "text": "Faliu kkk",
+        "like_count": 1,
+        "timestamp": 1788998400
+      },
+      {
+        "author": "@Cesar_avc",
+        "text": "Sim",
+        "like_count": 1,
+        "timestamp": 1788998400
+      },
+      {
+        "author": "@CanalBacktracking",
+        "text": "Por coincidência tudo que postei hoje simplesmente não deu nada de view kkkkkkk algoritmo tá mto doido",
+        "like_count": 1,
+        "timestamp": 1788998400
+      },
+      {
+        "author": "@gleristonsamambaia2.0",
+        "text": "KKKKKKKKKK",
+        "like_count": 0,
+        "timestamp": 1788998400
+      },
+      {
+        "author": "@cannabinoide777",
+        "text": "apaga, achei ofensivo",
+        "like_count": 0,
+        "timestamp": 1788998400
+      },
+      {
+        "author": "@alexandrevieira9468",
+        "text": "7 vídeos em 300 minutos? Acana o pagal!",
+        "like_count": 0,
+        "timestamp": 1789041600
+      },
+      {
+        "author": "@Ellie_Atropelada",
+        "text": "11h e nem 10k de vieram, já pode vender bolinha no semaforo",
+        "like_count": 0,
+        "timestamp": 1789048800
+      },
+      {
+        "author": "@Josuehigashikatadiamantelouco",
+        "text": "Esquizofrenia ta forte hoje",
+        "like_count": 0,
+        "timestamp": 1789066800
+      },
+      {
+        "author": "@rafafaelvidal",
+        "text": "Sensacionalismo atraí visualizações msm normal!",
+        "like_count": 0,
+        "timestamp": 1789070400
+      },
+      {
+        "author": "@arthuriyx4908",
+        "text": "Eu achei loucura esses dias fui jogar Need For Speed 2015 e tive que colocar meus documentos pra poder jogar",
+        "like_count": 0,
+        "timestamp": 1789095600
+      }
+    ],
+    "faixa_media": [
+      {
+        "author": "@xrismoura",
+        "text": "resumindo: está em análise hehehehe",
+        "like_count": 0,
+        "timestamp": 1789045200
+      },
+      {
+        "author": "@brunobordini7696",
+        "text": "A famosa Buneca Du Karalio 😂",
+        "like_count": 0,
+        "timestamp": 1789045200
+      },
+      {
+        "author": "@infinotir",
+        "text": "KKKKKK krlh q agonia o cara repete a mesma merda o video inteiro pqp",
+        "like_count": 0,
+        "timestamp": 1789045200
+      },
+      {
+        "author": "@Qatastrophis",
+        "text": "Temos que proteger as crianças, e a Xuxa (que fazia vídeo clipes com crianças gemendo) veio em rede nacional mostrar a sua preocupação.",
+        "like_count": 0,
+        "timestamp": 1789045200
+      },
+      {
+        "author": "@dreyfelix6351",
+        "text": "Se for analisar isso só afeta os streamers ( e o objetivo é esse mesmo) Não vai proibir a venda do jogo e sim fazer conteudo dele em live com risco de expor as crianças a conteudo sensivel.",
+        "like_count": 0,
+        "timestamp": 1789041600
+      },
+      {
+        "author": "@caliquinha085",
+        "text": "KKKKKKKKKKKKKK O CARA MAIS REDUNDANTE DO YOUTUBE",
+        "like_count": 2,
+        "timestamp": 1789041600
+      },
+      {
+        "author": "@gabrielrios3833",
+        "text": "A rockstar vai ter que implementar um ''Modo Streamer'' nas opções de game, pra que quando ativada, censure algumas cenas",
+        "like_count": 1,
+        "timestamp": 1789041600
+      },
+      {
+        "author": "@alexandrevieira9468",
+        "text": "O vídeo não sabe fazer Fey.",
+        "like_count": 0,
+        "timestamp": 1789041600
+      },
+      {
+        "author": "@lord_soldadoson",
+        "text": "Militar 🪖",
+        "like_count": 0,
+        "timestamp": 1789041600
+      },
+      {
+        "author": "@GeraçãoVanilla",
+        "text": "Brasil\n\nBanco Master ✔️\nRoubo do INSS ✔️ \nLava jato✔️ \n\nGTA 6 ❌❌❌❌ \n\nIsso aí o nosso Brasil tá indo pra um caminho bem certo. \n\n❌",
+        "like_count": 0,
+        "timestamp": 1789041600
+      },
+      {
+        "author": "@MrDukesRJ",
+        "text": "PANZER. Bons tempos de GTA vice city",
+        "like_count": 1,
+        "timestamp": 1789041600
+      },
+      {
+        "author": "@rathuuuuuuu",
+        "text": "Eu quero q sfd, faz o L streamers, se eu conseguir jogar é oq importa kkkkkkkkk",
+        "like_count": 0,
+        "timestamp": 1789038000
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@gleristonsamambaia2.0",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 10,
+        "emoji_puro": false,
+        "texto": "KKKKKKKKKK"
+      },
+      {
+        "autor": "@DanT.",
+        "likes": 0,
+        "h_char": 0.86,
+        "chars": 14,
+        "emoji_puro": false,
+        "texto": "KKKKKKKKKK????"
+      },
+      {
+        "autor": "@Cesar_avc",
+        "likes": 0,
+        "h_char": 1.58,
+        "chars": 3,
+        "emoji_puro": false,
+        "texto": "Sim"
+      },
+      {
+        "autor": "@silvaress",
+        "likes": 0,
+        "h_char": 1.97,
+        "chars": 34,
+        "emoji_puro": false,
+        "texto": "KAKAKAKAKKAAKKAKAKAKAKAKAKA TNCFEY"
+      },
+      {
+        "autor": "@CielMorningstar",
+        "likes": 0,
+        "h_char": 2.39,
+        "chars": 37,
+        "emoji_puro": false,
+        "texto": "heroi aonde doente KKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@littlemarshimellow",
+        "likes": 0,
+        "h_char": 2.41,
+        "chars": 9,
+        "emoji_puro": false,
+        "texto": "Faliu kkk"
+      },
+      {
+        "autor": "@lord_soldadoson",
+        "likes": 0,
+        "h_char": 2.52,
+        "chars": 9,
+        "emoji_puro": false,
+        "texto": "Militar 🪖"
+      },
+      {
+        "autor": "@ybrepspark57",
+        "likes": 0,
+        "h_char": 2.75,
+        "chars": 11,
+        "emoji_puro": false,
+        "texto": "Façam o L😂B"
+      },
+      {
+        "autor": "@LunaMendonça19",
+        "likes": 0,
+        "h_char": 3.0,
+        "chars": 15,
+        "emoji_puro": false,
+        "texto": "A não diga 😂😂😂😂"
+      },
+      {
+        "autor": "@Vampnismo",
+        "likes": 0,
+        "h_char": 3.33,
+        "chars": 28,
+        "emoji_puro": false,
+        "texto": "MDS kkkkkkkk tadinho do Kyll"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@PéVermelho101",
+        "likes": 0,
+        "h_char": 4.73,
+        "chars": 201,
+        "emoji_puro": false,
+        "texto": "E esses pilantras (Em especial a Nilce) limitam os comentários nas fotos do Instagram… Uai, não quis lacrar? Agora mata no peito poha! Porque vocês não podem ser criticados? Vocês NÃO SÃO INTOCÁVEIS!!!"
+      },
+      {
+        "autor": "@Mysterymarcos",
+        "likes": 0,
+        "h_char": 4.62,
+        "chars": 403,
+        "emoji_puro": false,
+        "texto": ":face-orange-biting-nails::face-orange-biting-nails:Aí meu nobre Mais uma vez twiteros com 1 Mi views no post esta citando o alanzakarias é Cell imperfeito por causa dos \"competentes\" do Brasil é Ky fazendo vídeo Olha o olha j olha i :face-orange-biting-nails::face-orange-biting-nails::face-orange-biting-nails::face-orange-biting-nails: HAAAII BIZAARU :hand-orange-covering-eyes: [Sound effect fnaf 2]"
+      },
+      {
+        "autor": "@HenriquerikedsgnRocha",
+        "likes": 0,
+        "h_char": 4.57,
+        "chars": 112,
+        "emoji_puro": false,
+        "texto": "Kyll, você é um frustrado invejoso 😂, e essa cara de cansado aí, tá cansado do PT?, se liga, 2026 é LULA de novo"
+      },
+      {
+        "autor": "@chatosourza2164",
+        "likes": 0,
+        "h_char": 4.54,
+        "chars": 88,
+        "emoji_puro": false,
+        "texto": "Sugestão De Tema:\nO vídeo A \"Neurociência\" do YouTube está te adoecendo do Alex Carozza."
+      },
+      {
+        "autor": "@GeraçãoVanilla",
+        "likes": 0,
+        "h_char": 4.5,
+        "chars": 129,
+        "emoji_puro": false,
+        "texto": "Brasil\n\nBanco Master ✔️\nRoubo do INSS ✔️ \nLava jato✔️ \n\nGTA 6 ❌❌❌❌ \n\nIsso aí o nosso Brasil tá indo pra um caminho bem certo. \n\n❌"
+      },
+      {
+        "autor": "@Kabuszs",
+        "likes": 0,
+        "h_char": 4.5,
+        "chars": 71,
+        "emoji_puro": false,
+        "texto": "IDEIA DE VIDEO, tomar um shot cada vez que o fey repetir uma informação"
+      },
+      {
+        "autor": "@hashtagtutorias2253",
+        "likes": 0,
+        "h_char": 4.48,
+        "chars": 671,
+        "emoji_puro": false,
+        "texto": "A galera tá achando que em algum nível a “justiça” está sendo feita kkkk. No fim do dia quem continua com a vida feita são eles. Quem perdeu uma boa ferramenta de comunicação e até de trabalho somos nós. Eles não precisam do gta 6 pra continuarem ricos, mas tirou as chances de algum ou outro criador de conteúdo que poderia ascender com o lançamento do jogo. Somente nós mortais que perdemos. Esses caras vivem em uma bolha própria onde a opinião alheia não importa e nem faz diferença. O celbitt é tão idolatrado pela galera que chegou no ponto de colocar na regras que elogiar ele é passível de ban kkk. Não vai ser um “Faz o L” no chat dele que vai fazer alguma coisa"
+      },
+      {
+        "autor": "@NicoleDemara-t4h",
+        "likes": 0,
+        "h_char": 4.44,
+        "chars": 128,
+        "emoji_puro": false,
+        "texto": "não apaga o vídeo ainda, espera o fey terminar de explicar ² ADM: YungPaladin\nCurso do fey como fazer o vídeo dura oito minutos."
+      },
+      {
+        "autor": "@viniciusbeserra8279",
+        "likes": 0,
+        "h_char": 4.38,
+        "chars": 101,
+        "emoji_puro": false,
+        "texto": "8 minutos que poderiam ser em 45 segundos. Não tem jeito, é o Geraldo Luiz dos canais de opinião kkkk"
+      },
+      {
+        "autor": "@MrDukesRJ",
+        "likes": 0,
+        "h_char": 4.35,
+        "chars": 36,
+        "emoji_puro": false,
+        "texto": "PANZER. Bons tempos de GTA vice city"
+      }
+    ]
+  }
+}

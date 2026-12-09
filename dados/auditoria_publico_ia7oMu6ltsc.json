@@ -1,0 +1,632 @@
+{
+  "video_id": "ia7oMu6ltsc",
+  "gerado_em": "2026-11-09 03:34:35 BRT",
+  "total_comentarios": 100,
+  "autores_unicos": 73,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 100,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@thulio1920",
+        "comentarios": 6
+      },
+      {
+        "autor": "@VozinhaVascaino",
+        "comentarios": 4
+      },
+      {
+        "autor": "@noturnosoturno369",
+        "comentarios": 4
+      },
+      {
+        "autor": "@psyab9375",
+        "comentarios": 3
+      },
+      {
+        "autor": "@jogadortrader6772",
+        "comentarios": 3
+      },
+      {
+        "autor": "@cutler002",
+        "comentarios": 3
+      },
+      {
+        "autor": "@f.miller801",
+        "comentarios": 2
+      },
+      {
+        "autor": "@rorschachlebowski8464",
+        "comentarios": 2
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 56,
+      "tecnico": 21,
+      "indignacao": 9,
+      "escarnio": 8,
+      "elogio": 6
+    },
+    "percentual": {
+      "neutro": 56.0,
+      "tecnico": 21.0,
+      "indignacao": 9.0,
+      "escarnio": 8.0,
+      "elogio": 6.0
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Alexandre de Moraes",
+      "mencoes": 16,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "André Mendonça",
+      "mencoes": 13,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "STF",
+      "mencoes": 13,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 10,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 4,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 4,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Marco Rubio",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 1,
+    "comentarios_distintos": 1,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "12:35",
+        "segundos": 755,
+        "autor": "@thulio1920",
+        "likes": 0,
+        "texto": "12:35 o regimento diz que só relator pode encaminhar um julgamento de turma para o plenário. Tanto que o facchin queria mandar a plenário o caso da quebra do sigilo de fonte e o Moraes não permitiu e o caso ficou na 1 tu"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 4.062,
+    "h_char_mediana": 4.135,
+    "abaixo_limiar_sintetico": 1,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "author": "@rafinhasupersayagin",
+        "text": "Vê a galera da esquerda reclamando sobre o Mendonça, exatamente as mesmas coisas que a galera da direita reclamava do Moraes ta sendo engraçado kkkkkk é tipo vê o chicote mudando de mãos. Moraes cansou de fazer isso.",
+        "like_count": 0,
+        "timestamp": 1788910980
+      },
+      {
+        "author": "@Jorge__Braga",
+        "text": "Saudades de um tempo em que eu nem sabia que fazia parte do STF",
+        "like_count": 0,
+        "timestamp": 1788910740
+      },
+      {
+        "author": "@erikaplikusas6896",
+        "text": "A esquerda tá sofrendo tanto de ver seu \"herói \" Moraes , nessa situação,  só isso já me deixa extremamente feliz 😂😂😂😂",
+        "like_count": 0,
+        "timestamp": 1788910680
+      },
+      {
+        "author": "@ericalves5514",
+        "text": "Longe de mim ser fiscal de nada, mas pra chamar uma empresa de TV, n tem q ter concessão e tudo mais?",
+        "like_count": 0,
+        "timestamp": 1788909840
+      },
+      {
+        "author": "@BG_JOGA",
+        "text": "O golpe tá ai",
+        "like_count": 0,
+        "timestamp": 1788909600
+      },
+      {
+        "author": "@skykiller8386",
+        "text": "Que se investigue todos, Moraes, Mendonça e Tofolli. Que investiguem também o Gilmar Mendes, porque esse cara é tudo menos limpo.",
+        "like_count": 0,
+        "timestamp": 1788909240
+      },
+      {
+        "author": "@marcelosouza8373",
+        "text": "Esse ministro André Mendonça está tão enlameado quanto o Moraes nesse caso do Vorcaro. Bando de hipocritas pilantras.",
+        "like_count": 0,
+        "timestamp": 1788909120
+      },
+      {
+        "author": "@joselucasrodriguesolgado8903",
+        "text": "Realmente, vc está cada vez mais num rumo ideológico em suas analises. Uma pena. No começo eu achava que fosse ingenuidade.",
+        "like_count": 0,
+        "timestamp": 1788909060
+      },
+      {
+        "author": "@psyab9375",
+        "text": "Eu não tô entendendo a sua, Coiote.\n\nMoraes não deixou o Bolsonaro indicar o diretor da PF.\n\nNão tinha prova alguma, ele só não quis. \nNa época, não lembro de você se indignar.",
+        "like_count": 0,
+        "timestamp": 1788908880
+      },
+      {
+        "author": "@mandjaco",
+        "text": "Não dá pra esperar muita coisa do Edson Fraquin",
+        "like_count": 0,
+        "timestamp": 1788908820
+      },
+      {
+        "author": "@ladymorwendaebrethil-feani4031",
+        "text": "Entao eh assim que vao roubar a eleição desse ano.",
+        "like_count": 0,
+        "timestamp": 1788908700
+      },
+      {
+        "author": "@DonizeteBarbozadaSilvaDoni",
+        "text": "tava dormindo coiote, acorda porra a AGU ja entrou com pedido de revogação",
+        "like_count": 0,
+        "timestamp": 1788908160
+      },
+      {
+        "author": "@tassiocbjr",
+        "text": "Seu ódio pelo bolsonarismo te cegou coiote",
+        "like_count": 1,
+        "timestamp": 1788907860
+      },
+      {
+        "author": "@f.miller801",
+        "text": "Vamos fingir que o que o Mendonça fez é algo extraordinário e esquecer o que o restante do STF vem fazendo desde 2018",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@f.miller801",
+        "text": "Ministro faz falcatrua de 200 milhões com banqueiro, governo passa 4 anos chafurdando com o tal ministro e criando a figura que o ministro é a própria democracia, as informações vem à tona. A culpa é de quem?\n\n- Da única figura que pode fazer alguma coisa sobre isso.",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@jogadortrader6772",
+        "text": "Pensei que fosse análise política, mas tá parecendo uma análise ideológica",
+        "like_count": 2,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@jogadortrader6772",
+        "text": "Não disse se a decisão de Mendonça foi no processo do fim do mundo, se foi um pedido de alguém ou se foi uma decisão de ofício . Não disse se a decisão foi pra turma ou ficou restrita a decisão monocrática. Não disse se além das alegações foram juntadas provas . Nem o teor da decisão. Mas criticou o ministro com teor puramente ideológico",
+        "like_count": 0,
+        "timestamp": 1788909120
+      },
+      {
+        "author": "@gabrielmorais971",
+        "text": "Se até o Estadão que é de direita relata que Mendonça impede as investigações na PF... é a prova de que Mendonça quer conturbar todo ambiente da República, proteger toda direita e tb se vingar de Moraes... que junto com o STF salvou o Br do golpe de Estado da familicia carioca.",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@Jhonysboy1",
+        "text": "O dia todo vendo uns retardados comemorando o fato do diretor da PF ser afastado kkkkkkkkkkkkkk que povinho maluco eu me pergunto o que sera que se passa na cabeça desses animais",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@jogadortrader6772",
+        "text": "Esqueceu de dizer que o relatório era apócrifo e a própria polícia federal negou a existência",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@azevedo2152",
+        "text": "Todo mundo fechando os olhos para os fatos.\nCritica-se o vazamento, mas não o conteúdo do vazamento.",
+        "like_count": 9,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@carlosalexandrerezende3714",
+        "text": "Seu discurso parece bem ingênuo. Joaquim Barbosa teria sido indicado por ser negro, Fux  por ter prometido a liberdade do José Dirceu, Gilmar Mendes e Alexandre de Moraes por serem ligados s do PSDB e o Toffoli por ser ligado ao PT",
+        "like_count": 1,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@felipecosta8563",
+        "text": "Haja pano....",
+        "like_count": 2,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@VictorSilva-gp5lf",
+        "text": "Mas não era assim como xandão e o inquérito das fakenews  ???? Todas as ilegalidades e abusos que xandão cometia eram validade pela primeira turma do STF e tava tudo certo , já que foi referendado pelo STF. Agora não vale mais ?????  O stf abriu essa porta, agora vamos atravessar sem choramingar.",
+        "like_count": 1,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@JeffersonSantos-xn3wi",
+        "text": "muito legal quando da para ver um jornalista que leu a decisão do mendonça e um jornalista que não leu e saiu dando opinião. Que pena que uns viram capacho de um lado politico",
+        "like_count": 0,
+        "timestamp": 1788908400
+      }
+    ],
+    "com_timestamp": [
+      {
+        "author": "@thulio1920",
+        "text": "12:35 o regimento diz que só relator pode encaminhar um julgamento de turma para o plenário. Tanto que o facchin queria mandar a plenário o caso da quebra do sigilo de fonte e o Moraes não permitiu e o caso ficou na 1 turma",
+        "like_count": 3,
+        "timestamp": 1788904800
+      }
+    ],
+    "sem_likes": [
+      {
+        "author": "@rafinhasupersayagin",
+        "text": "Vê a galera da esquerda reclamando sobre o Mendonça, exatamente as mesmas coisas que a galera da direita reclamava do Moraes ta sendo engraçado kkkkkk é tipo vê o chicote mudando de mãos. Moraes cansou de fazer isso.",
+        "like_count": 0,
+        "timestamp": 1788910980
+      },
+      {
+        "author": "@Jorge__Braga",
+        "text": "Saudades de um tempo em que eu nem sabia que fazia parte do STF",
+        "like_count": 0,
+        "timestamp": 1788910740
+      },
+      {
+        "author": "@erikaplikusas6896",
+        "text": "A esquerda tá sofrendo tanto de ver seu \"herói \" Moraes , nessa situação,  só isso já me deixa extremamente feliz 😂😂😂😂",
+        "like_count": 0,
+        "timestamp": 1788910680
+      },
+      {
+        "author": "@ericalves5514",
+        "text": "Longe de mim ser fiscal de nada, mas pra chamar uma empresa de TV, n tem q ter concessão e tudo mais?",
+        "like_count": 0,
+        "timestamp": 1788909840
+      },
+      {
+        "author": "@BG_JOGA",
+        "text": "O golpe tá ai",
+        "like_count": 0,
+        "timestamp": 1788909600
+      },
+      {
+        "author": "@skykiller8386",
+        "text": "Que se investigue todos, Moraes, Mendonça e Tofolli. Que investiguem também o Gilmar Mendes, porque esse cara é tudo menos limpo.",
+        "like_count": 0,
+        "timestamp": 1788909240
+      },
+      {
+        "author": "@marcelosouza8373",
+        "text": "Esse ministro André Mendonça está tão enlameado quanto o Moraes nesse caso do Vorcaro. Bando de hipocritas pilantras.",
+        "like_count": 0,
+        "timestamp": 1788909120
+      },
+      {
+        "author": "@joselucasrodriguesolgado8903",
+        "text": "Realmente, vc está cada vez mais num rumo ideológico em suas analises. Uma pena. No começo eu achava que fosse ingenuidade.",
+        "like_count": 0,
+        "timestamp": 1788909060
+      },
+      {
+        "author": "@psyab9375",
+        "text": "Eu não tô entendendo a sua, Coiote.\n\nMoraes não deixou o Bolsonaro indicar o diretor da PF.\n\nNão tinha prova alguma, ele só não quis. \nNa época, não lembro de você se indignar.",
+        "like_count": 0,
+        "timestamp": 1788908880
+      },
+      {
+        "author": "@mandjaco",
+        "text": "Não dá pra esperar muita coisa do Edson Fraquin",
+        "like_count": 0,
+        "timestamp": 1788908820
+      },
+      {
+        "author": "@ladymorwendaebrethil-feani4031",
+        "text": "Entao eh assim que vao roubar a eleição desse ano.",
+        "like_count": 0,
+        "timestamp": 1788908700
+      },
+      {
+        "author": "@DonizeteBarbozadaSilvaDoni",
+        "text": "tava dormindo coiote, acorda porra a AGU ja entrou com pedido de revogação",
+        "like_count": 0,
+        "timestamp": 1788908160
+      }
+    ],
+    "faixa_media": [
+      {
+        "author": "@José33240",
+        "text": "Mendonça citou votos de Moraes, Dino , Cármen Lúcia e Fachin para embasar o voto dele . \nVale lembrar que outro dia o Dino afastou um presidente do tribunal de justiça do Maranhão .",
+        "like_count": 7,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@maisflormenosarma",
+        "text": "Religiao e Justica ja conhecemos,  chama-se Inquisicao.",
+        "like_count": 11,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@wandellemos2036",
+        "text": "TV CoyopT",
+        "like_count": 0,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@higorchavess",
+        "text": "Precedente criado pelo próprio xandao quando afastou a indicação do diretor da PF pelo bolsonaro.. Lula deveria ter afastado o diretor antes da segunda turma ter que fazer isso",
+        "like_count": 11,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@lucaum4",
+        "text": "Vc tem que postar uns 3 vidros por dia pra falar dessa treta rapaz  D:",
+        "like_count": 5,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@rodrigorocha202",
+        "text": "na teoria, o temperamento do Facchin é o ideal, para um país normal, na suprema corte...",
+        "like_count": 1,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@mathycruz3380",
+        "text": "Certicissimo, Andrei é um bandido",
+        "like_count": 0,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@treter96",
+        "text": "Isso se assemelha demais à uma máfia 😮",
+        "like_count": 9,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@cutler002",
+        "text": "Por isso não se pode subverter o regramento jurídico com interpretações extensivas, como Moraes fez nos últimos anos. Agora estão usando o mesmo chicote que ele criou pra bater nele.",
+        "like_count": 27,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@psyab9375",
+        "text": "A esquerda vivia comemorando, mas eu avisei sempre que um dia, cedo ou tarde o chicote ia mudar de mão.\n\nSe o Flávio ganhar, aí eu quero ver, pois a direita vai ter maioria no STF.",
+        "like_count": 2,
+        "timestamp": 1788908940
+      },
+      {
+        "author": "@nanibrisque",
+        "text": "​​ @psyab9375 tem algo que é nítido para mim, toda a Direita brigou e se separou para que se Flávio passar para segundo turno, se juntam em apoio.",
+        "like_count": 0,
+        "timestamp": 1788911100
+      },
+      {
+        "author": "@alunosouza8931",
+        "text": "PGR está envolvido também",
+        "like_count": 2,
+        "timestamp": 1788904800
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@fredericochaves7485",
+        "likes": 0,
+        "h_char": 1.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "Up"
+      },
+      {
+        "autor": "@wandellemos2036",
+        "likes": 0,
+        "h_char": 2.5,
+        "chars": 9,
+        "emoji_puro": false,
+        "texto": "TV CoyopT"
+      },
+      {
+        "autor": "@felipecosta8563",
+        "likes": 0,
+        "h_char": 2.52,
+        "chars": 13,
+        "emoji_puro": false,
+        "texto": "Haja pano...."
+      },
+      {
+        "autor": "@rubensg8441",
+        "likes": 0,
+        "h_char": 2.85,
+        "chars": 11,
+        "emoji_puro": false,
+        "texto": "novo golpe?"
+      },
+      {
+        "autor": "@LucasOP1009",
+        "likes": 0,
+        "h_char": 2.91,
+        "chars": 25,
+        "emoji_puro": false,
+        "texto": "Para de chorar cara. hehe"
+      },
+      {
+        "autor": "@adrielyteixeira-i7m",
+        "likes": 0,
+        "h_char": 2.95,
+        "chars": 10,
+        "emoji_puro": false,
+        "texto": "que doença"
+      },
+      {
+        "autor": "@BG_JOGA",
+        "likes": 0,
+        "h_char": 3.32,
+        "chars": 13,
+        "emoji_puro": false,
+        "texto": "O golpe tá ai"
+      },
+      {
+        "autor": "@treter96",
+        "likes": 0,
+        "h_char": 3.4,
+        "chars": 38,
+        "emoji_puro": false,
+        "texto": "Isso se assemelha demais à uma máfia 😮"
+      },
+      {
+        "autor": "@nanciaparecidadasilva1872",
+        "likes": 0,
+        "h_char": 3.43,
+        "chars": 33,
+        "emoji_puro": false,
+        "texto": "Estava esperando por este vídeo 😊"
+      },
+      {
+        "autor": "@matheusmelo1368",
+        "likes": 0,
+        "h_char": 3.56,
+        "chars": 34,
+        "emoji_puro": false,
+        "texto": "o marco rubio comeu minha mulher!!"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@tatyalcantara724",
+        "likes": 0,
+        "h_char": 4.86,
+        "chars": 794,
+        "emoji_puro": false,
+        "texto": "Eu simplesmente adorando tudo isso.\nKkkkkkkkkkkkkkkk \nO supremo futebol clube pelo que parece saiu da zona de conforto e estão se CANIBALIZANDO .\nA TAL DA DEMOCRACIA RELATIVA ESTÁ IMPLODINDO POR DENTRO.\nO SISTEMA É BRUTO.\nTODOS COM O PÉ 👣 NA LAMA DA PODRIDÃO DO PODER.\nA INSEGURANÇA JURÍDICA VAI DAR INÍCIO A DESOBEDIÊNCIA CIVIL.\nO BRASIL É SOBERANO NO CRIME ORGANIZADO.\nA POPULAÇÃO REFÉM DO CRIME ORGANIZADO, TRAFICO DE DROGAS E DA DITADURA DA TOGA.\nO BRASIL SÓ ESTÁ VIVENDO E VIVENCIANDO TUDO ISSO PORQUE AUTORIDADES , POLÍTICOS, EMPRESÁRIOS, ESTÃO ENVOLVIDOS COM O CRIME ORGANIZADO.\nA POPULAÇÃO BRASILEIRA É CÚMPLICE POR SER OMISSA E ELEGER ESSES POLÍTICOS.\nESQUERDA E DIREITA SÃO TODOS IGUAIS.\nSÓ USAM O CARGO EM BENEFÍCIO PRÓPRIO.\nGOVERNO NÃO É PAÍS MAS TODO PAÍS TEM O GOVERNO QUE MERECE."
+      },
+      {
+        "autor": "@noturnosoturno369",
+        "likes": 0,
+        "h_char": 4.75,
+        "chars": 147,
+        "emoji_puro": false,
+        "texto": "Muito menos? O Claudinho simplesmente \"investiu\" mais de 3 bilhões no Banco Master msm sabendo que tava tudo errado! TOMA-VERGONHA-NA-CARA, nelore!"
+      },
+      {
+        "autor": "@fabiogoncalves7675",
+        "likes": 0,
+        "h_char": 4.73,
+        "chars": 146,
+        "emoji_puro": false,
+        "texto": "​ @cutler002 ERROUUU!!! quando o Vorcaro foi preso em seu jatinho, prestes a sair do país, lá em novembro de 2025, o caso sequer tinha ido ao STF."
+      },
+      {
+        "autor": "@VozinhaVascaino",
+        "likes": 0,
+        "h_char": 4.51,
+        "chars": 152,
+        "emoji_puro": false,
+        "texto": "​ @thulio1920  Já vi o tipo de gente que você é quando chamou de \"muito menos\" o caso do Cláudio Castro. O tipo que merece desprezo, repulsa e malquerer"
+      },
+      {
+        "autor": "@f.miller801",
+        "likes": 0,
+        "h_char": 4.48,
+        "chars": 267,
+        "emoji_puro": false,
+        "texto": "Ministro faz falcatrua de 200 milhões com banqueiro, governo passa 4 anos chafurdando com o tal ministro e criando a figura que o ministro é a própria democracia, as informações vem à tona. A culpa é de quem?\n\n- Da única figura que pode fazer alguma coisa sobre isso."
+      },
+      {
+        "autor": "@Nicolas_mr0",
+        "likes": 0,
+        "h_char": 4.46,
+        "chars": 128,
+        "emoji_puro": false,
+        "texto": "o Andrei da PF tá envolvido até a tampa com o Master e o Moraes, foi ele que foi em degustação de Uísque e charuto em Nova York."
+      },
+      {
+        "autor": "@noturnosoturno369",
+        "likes": 0,
+        "h_char": 4.46,
+        "chars": 88,
+        "emoji_puro": false,
+        "texto": "O Terrivelmente-golpista tá ousado, né... mas eu \"tenho fé\" que a casinha dele vai cair!"
+      },
+      {
+        "autor": "@cutler002",
+        "likes": 0,
+        "h_char": 4.45,
+        "chars": 122,
+        "emoji_puro": false,
+        "texto": " @fabiogoncalves7675 ele já tava com pedido de prisão em aberto amigão, a PF não pode prender ninguém sem pedido judicial."
+      },
+      {
+        "autor": "@SanadaGamer",
+        "likes": 0,
+        "h_char": 4.45,
+        "chars": 115,
+        "emoji_puro": false,
+        "texto": "​ @joaopalmeira9072 foi o Rivaldo Barbosa q prendeu o Lessa kkkk significa. ele não estv envolvido no caso mariele?"
+      },
+      {
+        "autor": "@fabiogoncalves7675",
+        "likes": 0,
+        "h_char": 4.44,
+        "chars": 120,
+        "emoji_puro": false,
+        "texto": "​ @Nicolas_mr0 ir a degustação não significa absolutamente NADA!! Me fale ai alguma medida do Andrei em favor do Master?"
+      }
+    ]
+  }
+}

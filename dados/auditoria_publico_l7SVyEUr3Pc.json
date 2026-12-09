@@ -1,0 +1,800 @@
+{
+  "video_id": "l7SVyEUr3Pc",
+  "gerado_em": "2026-11-09 03:34:36 BRT",
+  "total_comentarios": 188,
+  "autores_unicos": 106,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 188,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@amorosodasilvabr",
+        "comentarios": 10
+      },
+      {
+        "autor": "@TorcedorSãopaulino",
+        "comentarios": 8
+      },
+      {
+        "autor": "@victor27cm",
+        "comentarios": 7
+      },
+      {
+        "autor": "@luiskly",
+        "comentarios": 7
+      },
+      {
+        "autor": "@apolloica7009",
+        "comentarios": 6
+      },
+      {
+        "autor": "@hawkecoustley4439",
+        "comentarios": 5
+      },
+      {
+        "autor": "@GauchoGaucho-ed5mr",
+        "comentarios": 5
+      },
+      {
+        "autor": "@matheusmonsores",
+        "comentarios": 5
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 94,
+      "escarnio": 47,
+      "indignacao": 21,
+      "elogio": 15,
+      "tecnico": 11
+    },
+    "percentual": {
+      "neutro": 50.0,
+      "escarnio": 25.0,
+      "indignacao": 11.2,
+      "elogio": 8.0,
+      "tecnico": 5.9
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 60,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 33,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 5,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 5,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 1,
+    "comentarios_distintos": 1,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "09:27",
+        "segundos": 567,
+        "autor": "@LuizHenrique11Out",
+        "likes": 0,
+        "texto": "9:27"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 4.149,
+    "h_char_mediana": 4.265,
+    "abaixo_limiar_sintetico": 2,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "Ugz4e3M5XZ6YACKl1CZ4AaABAg",
+        "author": "@MiojoQueimadu",
+        "author_id": "UC3BvXu4AEViIjaBjrvUgHfA",
+        "text": "se antes com o caso do Alba, chief e outros não ficou claro pra alguns, talvez agora entendam de uma vez por todas que o Nando joga sujo e mente, isso é fato",
+        "timestamp": 1790157600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxbFks3WIt8fbs2le14AaABAg",
+        "author": "@lalkar-u7b",
+        "author_id": "UCjF5gYPF3DZAresplK8uipw",
+        "text": "Oq o Guto falou quando ela chamou a ex mulher dele de miserável? Isso importa também. Ele defendeu ela? Ora..",
+        "timestamp": 1790132400,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxbFks3WIt8fbs2le14AaABAg.Ab4k5Nyb_dJAb4kCRWEplY",
+        "author": "@lalkar-u7b",
+        "author_id": "UCjF5gYPF3DZAresplK8uipw",
+        "text": "Pq ela se sentia tão a vontade em ser assim? Pq não mostra eles repreendendo ela?",
+        "timestamp": 1790132400,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxqLL5IDONv04R-4th4AaABAg",
+        "author": "@modafoca9021",
+        "author_id": "UCj3iHKQjtRh1R0scBBhTlJA",
+        "text": "Renan Santos 14 é a única solução... 😊🎉😊🎉😊",
+        "timestamp": 1790128800,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyxAx7ETbm1Qd_4uYl4AaABAg",
+        "author": "@matheuscleber4061",
+        "author_id": "UCB9OwLvvjxGteHHLLLsF2NA",
+        "text": "2:34:49 pra mim isso foi o cheque mate, ela afirmando que o Nando queria taxar o Renan de Neonazis… para alguém matar ele. Ela afirma isso, se as pessoas tinham dúvidas se ele estava envolvido, aí está a prova está envolvido até o pescoço e espero que seja preso.",
+        "timestamp": 1790128800,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxUeJ9nCUyuHUP5cd14AaABAg",
+        "author": "@daniel_jjb",
+        "author_id": "UCHozXjYzJeXXjAPlCDVO3lA",
+        "text": "Engraçado as reações dele.. parece aquele meme do Chapolin com o fone de ouvindo 😂",
+        "timestamp": 1790128800,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzaF5AUPgUGyoUw8x54AaABAg",
+        "author": "@edwardnigh1765",
+        "author_id": "UCNuc0Na8Qjp8lHSv5lqeHRQ",
+        "text": "Engraçado é que mesmo com todas essas provas mesmo assim tem gente que acredita no N.M e esta lá no Flow agora endeusando ele...cheio de bots se fazendo que são do partido missão...",
+        "timestamp": 1790125200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxKnuCTYkCIfZPD0UN4AaABAg",
+        "author": "@BibliaMusicaIA",
+        "author_id": "UCaVkWKrCvlKtwbMDZlf2EYg",
+        "text": "O Daniel, faz um vídeo só sobre as partes do Vini e explica certinho quem é esse Vini, pq o pessoal tá aqui achando que não tem nada com o Nando, sendo que esse Vini é funcionário, braço direito do Nando Moura, TUDO que ele faz é a mando do mesmo. E teve coisas bem pesadas aí em relação a isso. O pessoal não tá entendendo.",
+        "timestamp": 1790121600,
+        "like_count": 4,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx2XMEDBDyJXrwWCXR4AaABAg",
+        "author": "@diegolemos3913",
+        "author_id": "UCqYL5Wy6pigMjhlOxtJSiOA",
+        "text": "Anunciaram uma bomba e acabou sendo uma biribinha contra o Nando",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwTgr9RYJTIk9AZV8R4AaABAg",
+        "author": "@MatheusCodex",
+        "author_id": "UCYsKdEOjIHGEMfJWVTAQveA",
+        "text": "Ninguém se diverte mais com tudo isso do que o cabeçudo da pior espécie 😂😂😂😂",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwnJNp0rODhCKSfQ9F4AaABAg",
+        "author": "@O_Rei",
+        "author_id": "UCkEtUKxxDOn-3pHZDNQFksw",
+        "text": "⚠️ BOMBA sim: 1) contra a Cinquenta Tons de Espectro Cinza por motivos óbvios, mas também 2) contra Nando, porque mostrou com áudios e mensagens que ELE E O ASSESSOR DELE sabiam que estavam cometendo ilegalidades ao admitir que escolheram a dedo o sujeito que morava em faveIa exatamente porque ele não poderia ser intimado para responder a processo penal nem preso.",
+        "timestamp": 1790118000,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugxg-IbtbkmzTGsFn6x4AaABAg",
+        "author": "@sabaoempo2320",
+        "author_id": "UCeYqSb-qn1Z0e4ZgrFqsyfw",
+        "text": "Essa bombinha de São João nem se compara a bomba atômica do dando",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyL0TXmZ1uLbx6AwNJ4AaABAg",
+        "author": "@LuizHenrique11Out",
+        "author_id": "UC2iCXaHyKVVouHJuD8d2PLQ",
+        "text": "9:27",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwk99-2LM47H8l0EgN4AaABAg",
+        "author": "@jose_erik",
+        "author_id": "UCXfKHFPDUESrPFk3GKezu8w",
+        "text": "Certeza que o Raluca deve está emocionado vendo esse \"expossed\"",
+        "timestamp": 1790118000,
+        "like_count": 16,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwk99-2LM47H8l0EgN4AaABAg.Ab4IM0X5syNAb4hhV0D0MO",
+        "author": "@RodrigoOliveira-r2q",
+        "author_id": "UCSaHhdbyeLfX0HGpiNGWI2A",
+        "text": "Ela comentou no vídeo comemorando",
+        "timestamp": 1790128800,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwk99-2LM47H8l0EgN4AaABAg.Ab4IM0X5syNAb5saWXKTRh",
+        "author": "@andremusic2222",
+        "author_id": "UCjqQUTsjPqIUYfTuF70GcAQ",
+        "text": "Verdade 😅😅😅",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzFjFr7Km9_9X8APC14AaABAg",
+        "author": "@hawkecoustley4439",
+        "author_id": "UCtCqOqrkgwt5HPnjWHo_PXg",
+        "text": "4:16:00 Primeiramente, vamos lá, nesse cénario \"hipotético\", Flavio teria todas as suas acusações de corrupção? Rachadinha, histórias de envolvimento com milicas do rio de janeiro, envolvimento no banco master, etc. Se, nesse cenário hipotetico ele tem todas essas acusações, é dificil você não desconfiar. Flavio teria que comprovar isso. Não é mesma coisa de você pegar o Renan que NÃO TEM ACUSAÇÕES DE CORRUPÇÃO e comparar com o Flavio fazendo isso. Simples assim. \n\nAGORA, se o Flavio não tem essas acusações e fez um serviço que NÃO foi superfaturado, tá tudo certo. Foi uma empresa privada prestando um serviço ao qual entregou corretamente. \"Ain, mas é imoral\". Mas é uma empresa que foi contratada, entregou o serviço e não superfaturou o valor. O que tem de errado? Meu deus, é tão dificil assim falar o basico?\n\nedit: krl, hoje comprovei que as pessoas estão mais BURRAS do que eu imaginei. \nTÁ DESENHADO que os assessores do Nando sabiam, e o pessoal reage como: \"NÃO TAM NADA, LALALALA! O NANDO NÃO TÁ NO MEIO, LALALA!\". Na boa, vou ser sincero, se tivesse algo muito pesado contra o MBL, eu assumiria que o Nando está correto. MAS NÃO TEM. Só tem provas que desmentem o Nando e enfraquecem as narrativas dele. É sério, estou impressionado. As pessoas estão tão alienadas assim? Tiveram uma lavagem cerebral? Eu era bolsonarista, no primeiro momento que vi que tinha algo errado bati no bolsonarismo. As pessoas não querem dar o braço a torcer que a narrativa do Nando está errada? Cara, é papo de você ficar maluco com todo mundo agindo como time de torcida. Parem de babar ovo. Se amanhã sair algo de errado do MBL e comprovar que é verdade, pau neles. Depois o pessoal quer falar sobre idolatria. MDS.",
+        "timestamp": 1790118000,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx1jWJyBVZiyKC8Imx4AaABAg",
+        "author": "@EBJorge-ql1ii",
+        "author_id": "UCbw3ayKCk8Fc-Ac3Z459lMA",
+        "text": "Os caras faziam reuniões pra ver que mentiras iriam plantar sobre MBL. Se dedicavam, bolavam planos, gastavam tempo e recurso pra isso.",
+        "timestamp": 1790114400,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwc6tdZiwAtc46WEHJ4AaABAg",
+        "author": "@aranhaplaygames",
+        "author_id": "UC4sZ_RuU8B-iJX8mhN3wUDQ",
+        "text": "Nando sabia de tudo isso da Glenda. Foi por isso que ele gravou video passando pano. Se ele não tivesse sabendo ele teria repudiado se fosse uma pessoa honesta.",
+        "timestamp": 1790114400,
+        "like_count": 13,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzbRpPJPZMWOVqitq14AaABAg",
+        "author": "@Vechnoeak",
+        "author_id": "UCq464FpukvZ9TPznOK0LChw",
+        "text": "bicho, defender nando moura, a essa altura do campeonato, é ser mt cuckold 🤣😂😂😂",
+        "timestamp": 1790114400,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugz1Keu_IGnAw0jVbpR4AaABAg",
+        "author": "@joaoricardopapasidio",
+        "author_id": "UCV1B3rIFK89cZ96D7v0e-KQ",
+        "text": "Não tem graça  nenhuma essa situação. Essa menina está em surto e precisa de ajuda antes que ela faça mal a alguém ou a si propria.",
+        "timestamp": 1790114400,
+        "like_count": 7,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugz1Keu_IGnAw0jVbpR4AaABAg.Ab4FUdMCusiAb5Jz4kxhjF",
+        "author": "@kerdson123",
+        "author_id": "UCGx2d_cv29PGaRPa4V1E4DQ",
+        "text": "Tenho pena do professor, acho q ela vai mudar o alvo dela",
+        "timestamp": 1790150400,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugz1Keu_IGnAw0jVbpR4AaABAg.Ab4FUdMCusiAb4n8QA6wO7",
+        "author": "@pedrovictor9138",
+        "author_id": "UC4113XKdePag1tbETelvleA",
+        "text": "Parece borderline",
+        "timestamp": 1790132400,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugyr1QcN6QAbV9WSn-Z4AaABAg",
+        "author": "@Vanisssm",
+        "author_id": "UCWsK20NRcuNwTjpMvvM5UKg",
+        "text": "Gostava da Glenda, ela sempre disse tanto sobre honestidade intelectual… Nem sei oque pensar…",
+        "timestamp": 1790114400,
+        "like_count": 16,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugyr1QcN6QAbV9WSn-Z4AaABAg.Ab4ErUXVWqfAb4PqGH8PaW",
+        "author": "@soucarinealves",
+        "author_id": "UCtLcckezZIVRmJuMYuZ9LbA",
+        "text": "Ela era a única feminista que eu gostava",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgyL0TXmZ1uLbx6AwNJ4AaABAg",
+        "author": "@LuizHenrique11Out",
+        "author_id": "UC2iCXaHyKVVouHJuD8d2PLQ",
+        "text": "9:27",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "Ugz4e3M5XZ6YACKl1CZ4AaABAg",
+        "author": "@MiojoQueimadu",
+        "author_id": "UC3BvXu4AEViIjaBjrvUgHfA",
+        "text": "se antes com o caso do Alba, chief e outros não ficou claro pra alguns, talvez agora entendam de uma vez por todas que o Nando joga sujo e mente, isso é fato",
+        "timestamp": 1790157600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxbFks3WIt8fbs2le14AaABAg",
+        "author": "@lalkar-u7b",
+        "author_id": "UCjF5gYPF3DZAresplK8uipw",
+        "text": "Oq o Guto falou quando ela chamou a ex mulher dele de miserável? Isso importa também. Ele defendeu ela? Ora..",
+        "timestamp": 1790132400,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxbFks3WIt8fbs2le14AaABAg.Ab4k5Nyb_dJAb4kCRWEplY",
+        "author": "@lalkar-u7b",
+        "author_id": "UCjF5gYPF3DZAresplK8uipw",
+        "text": "Pq ela se sentia tão a vontade em ser assim? Pq não mostra eles repreendendo ela?",
+        "timestamp": 1790132400,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxqLL5IDONv04R-4th4AaABAg",
+        "author": "@modafoca9021",
+        "author_id": "UCj3iHKQjtRh1R0scBBhTlJA",
+        "text": "Renan Santos 14 é a única solução... 😊🎉😊🎉😊",
+        "timestamp": 1790128800,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyxAx7ETbm1Qd_4uYl4AaABAg",
+        "author": "@matheuscleber4061",
+        "author_id": "UCB9OwLvvjxGteHHLLLsF2NA",
+        "text": "2:34:49 pra mim isso foi o cheque mate, ela afirmando que o Nando queria taxar o Renan de Neonazis… para alguém matar ele. Ela afirma isso, se as pessoas tinham dúvidas se ele estava envolvido, aí está a prova está envolvido até o pescoço e espero que seja preso.",
+        "timestamp": 1790128800,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxUeJ9nCUyuHUP5cd14AaABAg",
+        "author": "@daniel_jjb",
+        "author_id": "UCHozXjYzJeXXjAPlCDVO3lA",
+        "text": "Engraçado as reações dele.. parece aquele meme do Chapolin com o fone de ouvindo 😂",
+        "timestamp": 1790128800,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzaF5AUPgUGyoUw8x54AaABAg",
+        "author": "@edwardnigh1765",
+        "author_id": "UCNuc0Na8Qjp8lHSv5lqeHRQ",
+        "text": "Engraçado é que mesmo com todas essas provas mesmo assim tem gente que acredita no N.M e esta lá no Flow agora endeusando ele...cheio de bots se fazendo que são do partido missão...",
+        "timestamp": 1790125200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxKnuCTYkCIfZPD0UN4AaABAg",
+        "author": "@BibliaMusicaIA",
+        "author_id": "UCaVkWKrCvlKtwbMDZlf2EYg",
+        "text": "O Daniel, faz um vídeo só sobre as partes do Vini e explica certinho quem é esse Vini, pq o pessoal tá aqui achando que não tem nada com o Nando, sendo que esse Vini é funcionário, braço direito do Nando Moura, TUDO que ele faz é a mando do mesmo. E teve coisas bem pesadas aí em relação a isso. O pessoal não tá entendendo.",
+        "timestamp": 1790121600,
+        "like_count": 4,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx2XMEDBDyJXrwWCXR4AaABAg",
+        "author": "@diegolemos3913",
+        "author_id": "UCqYL5Wy6pigMjhlOxtJSiOA",
+        "text": "Anunciaram uma bomba e acabou sendo uma biribinha contra o Nando",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwTgr9RYJTIk9AZV8R4AaABAg",
+        "author": "@MatheusCodex",
+        "author_id": "UCYsKdEOjIHGEMfJWVTAQveA",
+        "text": "Ninguém se diverte mais com tudo isso do que o cabeçudo da pior espécie 😂😂😂😂",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwnJNp0rODhCKSfQ9F4AaABAg",
+        "author": "@O_Rei",
+        "author_id": "UCkEtUKxxDOn-3pHZDNQFksw",
+        "text": "⚠️ BOMBA sim: 1) contra a Cinquenta Tons de Espectro Cinza por motivos óbvios, mas também 2) contra Nando, porque mostrou com áudios e mensagens que ELE E O ASSESSOR DELE sabiam que estavam cometendo ilegalidades ao admitir que escolheram a dedo o sujeito que morava em faveIa exatamente porque ele não poderia ser intimado para responder a processo penal nem preso.",
+        "timestamp": 1790118000,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugxg-IbtbkmzTGsFn6x4AaABAg",
+        "author": "@sabaoempo2320",
+        "author_id": "UCeYqSb-qn1Z0e4ZgrFqsyfw",
+        "text": "Essa bombinha de São João nem se compara a bomba atômica do dando",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "Ugwcud1OzRiZEURwt794AaABAg.Ab43hDnTlzrAb4Blzp3egv",
+        "author": "@CL.Alencar",
+        "author_id": "UCzAN4gX8-yKN2dYFDBfoTqg",
+        "text": "​ @Matheuspalma  Chiefzet Detected.",
+        "timestamp": 1790114400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwcud1OzRiZEURwt794AaABAg.Ab43hDnTlzrAb460D72mao",
+        "author": "@Dennysk9",
+        "author_id": "UCJ8nPoZypzlW1CKm_8EgO7g",
+        "text": "UP",
+        "timestamp": 1790110800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwcud1OzRiZEURwt794AaABAg.Ab43hDnTlzrAb460Owo-bW",
+        "author": "@luiskly",
+        "author_id": "UCUGe_psI82N_SYWaQJXOIVw",
+        "text": "Eu não vi nada demais nesse vídeo do Arthur, tinha mais áudios da Glenda assumindo os próprios crimes do que qualquer coisa sobre o Nando Moura, vídeo fraquíssimo, esperava mais.",
+        "timestamp": 1790110800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwcud1OzRiZEURwt794AaABAg.Ab43hDnTlzrAb47GY6MkqU",
+        "author": "@victor27cm",
+        "author_id": "UCORralebwFqKdld3D5i-96g",
+        "text": " @luiskly  mano literalmente tem prints do Nando e turminha falando sobre imputar o MBL de nazi para alguém fazer algo com eles. E a própria Glenda, em um dos áudios, admitiu que o plano do Nando era esse. Então se pra vc, taxar alguém de nazi para algum terceiro o mate tá dboa, aí vc tá maluco",
+        "timestamp": 1790110800,
+        "like_count": 4,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwcud1OzRiZEURwt794AaABAg.Ab43hDnTlzrAb47arrc_fq",
+        "author": "@luiskly",
+        "author_id": "UCUGe_psI82N_SYWaQJXOIVw",
+        "text": "​ @victor27cm me manda o momento do vídeo que isso aparece",
+        "timestamp": 1790110800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwcud1OzRiZEURwt794AaABAg.Ab43hDnTlzrAb48nA8Sc4j",
+        "author": "@Dracuro",
+        "author_id": "UCc6P8f8pJAn0_ksxtkR3NUg",
+        "text": " @luiskly o cara do comment original fixou tempos ali, só voltar lá e ver.",
+        "timestamp": 1790110800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwcud1OzRiZEURwt794AaABAg.Ab43hDnTlzrAb48Sev_C7N",
+        "author": "@iamjoaovicente",
+        "author_id": "UCvAidmKCuEwistfeOIplAgw",
+        "text": "​ @luiskly  Os assessores do Nando tinham contato direto com ela, tem que desenhar pra vcs? Óbvio que não tem o Nando ali, pq ele mandava outras pessoas no lugar. Tem partes que o cara fala \"Conversei com o nando x e y\"",
+        "timestamp": 1790110800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwcud1OzRiZEURwt794AaABAg.Ab43hDnTlzrAb4AXS5wawF",
+        "author": "@matheusmonsores",
+        "author_id": "UCgiC3bav9ViAjh-FYaWDXzg",
+        "text": "​ @luiskly rapaz, então vc não viu o vídeo colega. Cara, basicamente o ódio que a maior parte das pessoas tem do MBL foi baseado em mentiras inventadas por essa galera. É brabo, mas o MBL é a vítima de verdade",
+        "timestamp": 1790110800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwcud1OzRiZEURwt794AaABAg.Ab43hDnTlzrAb4OUVXF3b8",
+        "author": "@luiskly",
+        "author_id": "UCUGe_psI82N_SYWaQJXOIVw",
+        "text": "​ @matheusmonsores tabom cara, o vídeo foi tão bom, mas tão bom que o Nando Moura está se cagando de medo, a PF está na porta dele nesse momento armado até o dentes porque ele cometeu crimes gravíssimos, a prisão é inevitável, e ele ficará 30 anos na cadeia, essa sim é a verdade!!!!!",
+        "timestamp": 1790118000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwcud1OzRiZEURwt794AaABAg.Ab43hDnTlzrAb4OuZO8qaY",
+        "author": "@matheusmonsores",
+        "author_id": "UCgiC3bav9ViAjh-FYaWDXzg",
+        "text": "​ @luiskly vc não entendeu cara. O seu ódio no MBL veio de MENTIRAS inventadas. E a pessoa que vc tá defendendo fez parte disso. Acorda manoooo",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwcud1OzRiZEURwt794AaABAg.Ab43hDnTlzrAb4Rnmj2cpm",
+        "author": "@luiskly",
+        "author_id": "UCUGe_psI82N_SYWaQJXOIVw",
+        "text": " @matheusmonsores  agora me diz aí... onde eu destilei ódio ao MBL e que mentiras eu acreditei?",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwcud1OzRiZEURwt794AaABAg.Ab43hDnTlzrAb4SrilrDFf",
+        "author": "@matheusmonsores",
+        "author_id": "UCgiC3bav9ViAjh-FYaWDXzg",
+        "text": "​ @luiskly sua defesa ao Nando faz presumir isso. Vc não ter visto nada demais no exposed presume isso. É muito semelhant a forma que os Nandetes estão falando e tbm aqueles que não gostam do MBL.\nSe vc não é um desses, me desculpe.",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "Ugwcud1OzRiZEURwt794AaABAg.Ab43hDnTlzrAb47Ym8IKHC",
+        "author": "@hawkecoustley4439",
+        "author_id": "UCtCqOqrkgwt5HPnjWHo_PXg",
+        "text": " @apolloica7009  Por que será que o Nando não procura nada? Porque os assessores dele já fazem isso por ele, simples. Ele não precisa ir atrás de nada, eles que vão atrás e depois enviam as informações para o Nando. Não esqueça que no grupo dos ultimos cavaleiros da terra, sei lá, há certo momento que eles planejam acusar o Kim de NeoN@zi e dizem que, mesmo sabendo que o Kim não é, só a acusação já vai pesar. E o que o Nando faz? Segue acusando eles de N@zi. Não tem como confiar em alguém que MENTIU pra cacete nos últimos meses.\n\n1. Disse que não tinha envolvimento com ninguém, adivinha? Ele tinha.\n2. Começou essa história de neon@zi por causa do Ben Pontes. Adivinha? Tá juntinho do Ben Pontes. \n3. Falou que não fazia parte de grupos. Adivinha? Fazia parte de grupos. \n\nNão tem como confiar em um cara que mente, depois passa 2/3 dias, vê que tudo era mentira. E se as acusações dele que o MBL é Neon@zi são verdadeiras, porque não denunciou para a policia? O MBL fez o vídeo, mas mandaram para abriram um B.O para a policia investigar. Sei não, tendo acreditar mais que o Nando seja um fdp do que o MBL estar mentindo sobre isso.",
+        "timestamp": 1790110800,
+        "like_count": 3,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwcud1OzRiZEURwt794AaABAg.Ab43hDnTlzrAb4CQq5Mpqr",
+        "author": "@hawkecoustley4439",
+        "author_id": "UCtCqOqrkgwt5HPnjWHo_PXg",
+        "text": " @apolloica7009  Não é possivel que tenha visto o vídeo e o não entendeu isso.\n\n1. Ele falou que era um lobo solitário e que tinha nenhum contato com essas pessoas, que ele apenas pegava as denúncias, mas o que mostrou ser mentira. Ele estava usando essas pessoas para ter informações para seus vídeos.\n\n2. o BEN PONTES está no grupo da Glenda denúnciando o MBL, então, se o Nando Moura estava junto da Glenda, em contrapartida, ele estava junto do Ben Pontes. Simples. Se segundo ele quem está junto de neon@zi é N@zi, então, Nando Moura é o quê? Era só ele não se aproximar dessas pessoas. Simples assim, mas não, ele se aproximou dessas pessoas e usou as narrativas delas porque era vantajoso para ele. Se ele acreditava FIELMENTE que o cara era nazista, era só ele não usar a narrativa desse pessoal porque era muito provável que fosse mentira.\n\n3. O Nando disse que não tinha grupo, depois saiu dos últimos cavaleiros da terra. Falou que não tinha nenhuma equipe de assassinato de reputação para o Andre guedes, depois se provou ser mentira. Um membro dos cavaleiros diz que era bom acusarem o Kim de N@zismo mesmo SEM PROVAS que a acusação já pesaria mais que a verdade (E era uma das pessoas que ajudavam o Nando com seus vídeos), depois brigadeiro, andre e danilo se afastaram dele porque viram que o cara só era problema. ALÉM DISSO, teve que apagar inúmeros vídeos porque perdeu na justiça. DESCULPA, mas não tem, NÃO TEM, como os assessores do cara saberem de tudo isso e ele não saber. É a mesma coisa de alguém conviver com um tr@ficante e depois dizer que não sabia que o cara era um tr@ficante. É mais fácil acreditar que o Nando é um fdp do que o vídeo estar mentindo.\n\nE, como eu já disse, se tudo que o Nando diz é verdade, porque ele não foi na policia dar parte? Porque ele não levou tudo isso para a policia há tempos? O MBL fez isso e provávelmente deve ter mais coisa na mão da policia. O que me deixa bolado é: Beleza, são NeoN@zi, cadê as provas cabais? Abriu uma denúncia? Anda falando disso há meses. Cadê? Até perdeu na justiça e teve que tirar inúmeros vídeos do ar. Tudo leva a crer que o Nando está errado nessa história.\n\nSe o MBL tem algo muito errado, que se foda eles. MAS NÃO TEM NENHUMA PROVA!! Enquanto, do Nando, mesmo não tendo nada ligando a ele diretamente, tem aos assessõres (dificilmente ele não sabia). Ou ele mal carater ou é muito, MUITO, BURRO.",
+        "timestamp": 1790114400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwcud1OzRiZEURwt794AaABAg.Ab43hDnTlzrAb4VjWbDzUR",
+        "author": "@hawkecoustley4439",
+        "author_id": "UCtCqOqrkgwt5HPnjWHo_PXg",
+        "text": "​​ @christianvinicius284  Vamos lá, posso explicar? Porque eu fui atrás dos dois lados e não só aceitei o que o NANDINHO diz.\n\n1. O Kim não votou para colocar álcool na gasolina, ele votou para que tivesse limite na Pec que originalmente não tinha. O Nando distorceu a narrativa. \n\n2. Ele foi inocentado e a garota alegou que, de fato, mentiu sobre a acusação. \n\n3. Eles não disseram que ele não deu like, foi o Nando que disse que ele era NeoN@zi e o MBL era por defender ele. Mas, agora, está com o Nando Moura para atacar o MBL. \n\n4. O Eng Leo não defende o aborto. Ele quis dizer que, em uma situação hipotética, se um casal tivesse dois filhos e um deles tivesse síndrome de Down severo, poderia impedir de ter o segundo filho por causa da sobrecarga. Mas, ele deixa claro que é contra a interrupção, Nando novamente tirou de contexto. \n\n5. Series de crimes = Merdas em baladas. Coisa que eu conheço pessoas que fariam essas merdas. E outra coisa, o Brigadeiro mesmo disse que era coisa de babaca. E TEM MAIS: O NANDO NÃO ERA AMIGO DELE? Ele sabia disso antes e defendia o brigadeiro. \n\n6. Tá certo. Eu sou do Rio De Janeiro e já vi muita maldade que traficantes fizeram com pessoas, tratar elas como baratas, como vermes. Tem lugares aqui que não pode entrar senão vira estampa de camisa. Aqui, onde moro, sempre tenho que ouvir: “Olha, não entro aqui não, porque é área de risco.” Eles assaltam. Eles matam a sangue frio. Eles estupr@m jovens. Eu NÃO vou ter pena de traficante. Quero mais é que se F@dam mesmo. \n\n7. Cogumelos alucinógenos, corrigindo. Sestaro usa. Direita americana usa. E não é contra lei.\n\n8. Eles o apoiaram depois que ele explicou a situação. Ele tinha uma ligação com uma empresa que tinha coisas muito suspeitas, depois ele provou não saber que essa empresa tinha essas coisas de errado e se desligou dela, aí eles o apoiaram depois.\n\n9. Necessariamente, ele não precisa fazer isso para dizer que ele pravaricou por lei. Não precisa fazer isso, mas abre sim uma discurso jurídica e SIM, essa é uma crítica válida! E deve ser cobrado.\n\n10. Aí é foda. Ele não defendeu. Ele disse que: “Acho que por mais idiotas, absurdas e antidemocráticas que sejam, elas não deviam ser criminalizadas, porque a melhor forma de COMBATER é pelo debate aberto e rejeição pública”. Isso é defender? Não. Ele só acredita que é melhor combater assim. E MAIS, NANDO O DEFENDEU!! Eu já seguia o Nando nessa época.\n\nEstá vendo? Eu não defendo cegamente, amigo, eu vou atrás das respostas. E, pelo que vi, o Nando só mentiu, tirou coisas de contexto e inventou histórias. Aí, eu te digo NOVAMENTE, quais críticas são válidas? Talvez a do Guto, de fato, mas é só essa? Dentre tantas? Quais crimes eles cometeram?",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@Dennysk9",
+        "likes": 0,
+        "h_char": 1.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "UP"
+      },
+      {
+        "autor": "@LuizHenrique11Out",
+        "likes": 0,
+        "h_char": 2.0,
+        "chars": 4,
+        "emoji_puro": false,
+        "texto": "9:27"
+      },
+      {
+        "autor": "@andremusic2222",
+        "likes": 0,
+        "h_char": 2.24,
+        "chars": 11,
+        "emoji_puro": false,
+        "texto": "Verdade 😅😅😅"
+      },
+      {
+        "autor": "@soucarinealves",
+        "likes": 0,
+        "h_char": 2.24,
+        "chars": 7,
+        "emoji_puro": false,
+        "texto": "Verdade"
+      },
+      {
+        "autor": "@Darkness2179",
+        "likes": 0,
+        "h_char": 2.5,
+        "chars": 9,
+        "emoji_puro": false,
+        "texto": "Carai véi"
+      },
+      {
+        "autor": "@Jean_Roger10",
+        "likes": 0,
+        "h_char": 2.69,
+        "chars": 20,
+        "emoji_puro": false,
+        "texto": "🦧ta bom mano, ta bom"
+      },
+      {
+        "autor": "@VinniciusCostta",
+        "likes": 0,
+        "h_char": 2.89,
+        "chars": 19,
+        "emoji_puro": false,
+        "texto": "Farm infinita kkkkk"
+      },
+      {
+        "autor": "@cleberrodrigues2048",
+        "likes": 0,
+        "h_char": 3.08,
+        "chars": 14,
+        "emoji_puro": false,
+        "texto": "Live da Glenda"
+      },
+      {
+        "autor": "@zack2575",
+        "likes": 0,
+        "h_char": 3.14,
+        "chars": 20,
+        "emoji_puro": false,
+        "texto": "“É só isso ?”\n\n-Zoio"
+      },
+      {
+        "autor": "@popefrancis16",
+        "likes": 0,
+        "h_char": 3.18,
+        "chars": 26,
+        "emoji_puro": false,
+        "texto": "Nossa, coitada! 😅😢😢😢😢😂😂😂😂😂"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@JonathasBispo-q5t",
+        "likes": 0,
+        "h_char": 5.2,
+        "chars": 292,
+        "emoji_puro": false,
+        "texto": "Não vi crime nem um do Nanico Moura, mas o Nanico ACABOU com o BUMBUM livre com um vídeo PROVANDO que tem um NAZI BILIONÁRIO bancando eles.\n\nTrás o víde do Naanico,  @NewYorkTreta\n\nQUAL É O PROBLEMA DA MENINA DIZER QUE A ENGRAVIDADA É \"POBRE E LASCADA\"???\n\nNADA JUSTIFICA O ABORTO... PORRA!!!"
+      },
+      {
+        "autor": "@Qporradnomedisponive",
+        "likes": 0,
+        "h_char": 5.16,
+        "chars": 427,
+        "emoji_puro": false,
+        "texto": "Danielzão, veja que EXATAMENTE AOS 2:51:12 a Glenda solta uma das partes que talvez seja mais esclarecedoras do vídeo. Ela diz que O VINI (ACESSOR DO NANDO) \"...ME PERGUNTOU ATÉ ONDE TU CONSEGUE IR, QUAIS SÃO SUAS CAPACIDADES, O TEU NÍVEL DE TECNICIDADE, TALVEZ ATÉ DE CORAGEM, NÉ, PRA DAÍ A GENTE CONSEGUIR BOLAR UM PLANO\"... Cara, isso aqui pra mim, é o cara sondando se ela teria mesmo CAPACIDADE E CORAGEM DE ZERAR O RENAN."
+      },
+      {
+        "autor": "@amorosodasilvabr",
+        "likes": 0,
+        "h_char": 4.79,
+        "chars": 419,
+        "emoji_puro": false,
+        "texto": " @JoaoAlmeida-nv6qe  Ficou bem claro, tal qual a relação do MBL com Naz. O q é pior, relação do Nando com a Glenda ou relação do MBL com Phalic man e Curtis Yarvin? Observação importante: tem foto real do Renan abraçado com o Naz Curtis Yarvin e tem vídeo do Renan aplaudindo ele. Vai argumentar oq? Q é SUPER POSSÍVEL vc atrair um NAZ pro Brasil e concordar com tudo oq ele prega e discordar só da parte racista e naz?"
+      },
+      {
+        "autor": "@TorcedorSãopaulino",
+        "likes": 0,
+        "h_char": 4.79,
+        "chars": 1753,
+        "emoji_puro": false,
+        "texto": "Será? \n\nO envolvimento de Nando Moura nas denúncias e acusações apresentadas no vídeo é descrito pelos apresentadores como o de um \"chefe de quadrilha\" que orquestra ataques contra o MBL (Movimento Brasil Livre) e seus integrantes. Segundo a denúncia, seu modus operandi envolve:\n\nArticulação de aliados: Nando Moura é apontado como o líder de um grupo que utiliza assessores e aliados (como Gustavo Aronson, William Tavares, Glenda Varotto, entre outros) para realizar ataques, fabricar dossiês e promover denúncias enquanto ele mantém uma imagem pública de distanciamento ou de \"lobo solitário\" (0:00:49-0:04:39, 0:15:22-0:18:35).\n\nFabricação de narrativas: O vídeo alega que o grupo trabalhou ativamente para imputar falsamente crimes graves aos membros do MBL, como o nazismo, mesmo quando reconheciam internamente que o material coletado era \"fraco\" ou ineficaz, priorizando o impacto da acusação sobre a veracidade (0:09:14-0:11:34).\n\nUso de perfis falsos e vazamentos: É demonstrado que assessores próximos a ele administravam perfis anônimos (como o \"DuplaFace5\") para atacar adversários políticos e vazar documentos em sigilo de justiça, com a anuência ou comando direto de Nando Moura (0:05:58-0:07:06, 0:18:17-0:18:35).\n\nPlanejamento de ataques físicos: O capítulo final do vídeo apresenta áudios e depoimentos que sugerem que o grupo, alinhado às diretrizes de Nando Moura, teria chegado a discutir ou planejar ataques físicos e até o atentado contra a vida de Renan Santos (1:04:29-1:36:02).\n\n\nOs apresentadores afirmam que todo esse material, que inclui áudios, prints e transcrições, foi entregue às autoridades competentes, estando sob investigação tanto pela Polícia Federal quanto pela Polícia Civil (0:00:40-0:00:50, 1:40:10-1:40:27)."
+      },
+      {
+        "autor": "@TorcedorSãopaulino",
+        "likes": 0,
+        "h_char": 4.78,
+        "chars": 1745,
+        "emoji_puro": false,
+        "texto": "O envolvimento de Nando Moura nas denúncias e acusações apresentadas no vídeo é descrito pelos apresentadores como o de um \"chefe de quadrilha\" que orquestra ataques contra o MBL (Movimento Brasil Livre) e seus integrantes. Segundo a denúncia, seu modus operandi envolve:\n\nArticulação de aliados: Nando Moura é apontado como o líder de um grupo que utiliza assessores e aliados (como Gustavo Aronson, William Tavares, Glenda Varotto, entre outros) para realizar ataques, fabricar dossiês e promover denúncias enquanto ele mantém uma imagem pública de distanciamento ou de \"lobo solitário\" (0:00:49-0:04:39, 0:15:22-0:18:35).\n\nFabricação de narrativas: O vídeo alega que o grupo trabalhou ativamente para imputar falsamente crimes graves aos membros do MBL, como o nazismo, mesmo quando reconheciam internamente que o material coletado era \"fraco\" ou ineficaz, priorizando o impacto da acusação sobre a veracidade (0:09:14-0:11:34).\n\nUso de perfis falsos e vazamentos: É demonstrado que assessores próximos a ele administravam perfis anônimos (como o \"DuplaFace5\") para atacar adversários políticos e vazar documentos em sigilo de justiça, com a anuência ou comando direto de Nando Moura (0:05:58-0:07:06, 0:18:17-0:18:35).\n\nPlanejamento de ataques físicos: O capítulo final do vídeo apresenta áudios e depoimentos que sugerem que o grupo, alinhado às diretrizes de Nando Moura, teria chegado a discutir ou planejar ataques físicos e até o atentado contra a vida de Renan Santos (1:04:29-1:36:02).\n\n\nOs apresentadores afirmam que todo esse material, que inclui áudios, prints e transcrições, foi entregue às autoridades competentes, estando sob investigação tanto pela Polícia Federal quanto pela Polícia Civil (0:00:40-0:00:50, 1:40:10-1:40:27)."
+      },
+      {
+        "autor": "@hawkecoustley4439",
+        "likes": 0,
+        "h_char": 4.76,
+        "chars": 1716,
+        "emoji_puro": false,
+        "texto": "4:16:00 Primeiramente, vamos lá, nesse cénario \"hipotético\", Flavio teria todas as suas acusações de corrupção? Rachadinha, histórias de envolvimento com milicas do rio de janeiro, envolvimento no banco master, etc. Se, nesse cenário hipotetico ele tem todas essas acusações, é dificil você não desconfiar. Flavio teria que comprovar isso. Não é mesma coisa de você pegar o Renan que NÃO TEM ACUSAÇÕES DE CORRUPÇÃO e comparar com o Flavio fazendo isso. Simples assim. \n\nAGORA, se o Flavio não tem essas acusações e fez um serviço que NÃO foi superfaturado, tá tudo certo. Foi uma empresa privada prestando um serviço ao qual entregou corretamente. \"Ain, mas é imoral\". Mas é uma empresa que foi contratada, entregou o serviço e não superfaturou o valor. O que tem de errado? Meu deus, é tão dificil assim falar o basico?\n\nedit: krl, hoje comprovei que as pessoas estão mais BURRAS do que eu imaginei. \nTÁ DESENHADO que os assessores do Nando sabiam, e o pessoal reage como: \"NÃO TAM NADA, LALALALA! O NANDO NÃO TÁ NO MEIO, LALALA!\". Na boa, vou ser sincero, se tivesse algo muito pesado contra o MBL, eu assumiria que o Nando está correto. MAS NÃO TEM. Só tem provas que desmentem o Nando e enfraquecem as narrativas dele. É sério, estou impressionado. As pessoas estão tão alienadas assim? Tiveram uma lavagem cerebral? Eu era bolsonarista, no primeiro momento que vi que tinha algo errado bati no bolsonarismo. As pessoas não querem dar o braço a torcer que a narrativa do Nando está errada? Cara, é papo de você ficar maluco com todo mundo agindo como time de torcida. Parem de babar ovo. Se amanhã sair algo de errado do MBL e comprovar que é verdade, pau neles. Depois o pessoal quer falar sobre idolatria. MDS."
+      },
+      {
+        "autor": "@TorcedorSãopaulino",
+        "likes": 0,
+        "h_char": 4.75,
+        "chars": 3269,
+        "emoji_puro": false,
+        "texto": "Para aqueles que estão alegando que não tem nenhuma bomba sobre o Nando:\n\nO envolvimento de Nando Moura nas denúncias e acusações apresentadas no vídeo é descrito pelos apresentadores como o de um \"chefe de quadrilha\" que orquestra ataques contra o MBL (Movimento Brasil Livre) e seus integrantes. Segundo a denúncia, seu modus operandi envolve:\n\nArticulação de aliados: Nando Moura é apontado como o líder de um grupo que utiliza assessores e aliados (como Gustavo Aronson, William Tavares, Glenda Varotto, entre outros) para realizar ataques, fabricar dossiês e promover denúncias enquanto ele mantém uma imagem pública de distanciamento ou de \"lobo solitário\" (0:00:49-0:04:39, 0:15:22-0:18:35).\n\nFabricação de narrativas: O vídeo alega que o grupo trabalhou ativamente para imputar falsamente crimes graves aos membros do MBL, como o nazismo, mesmo quando reconheciam internamente que o material coletado era \"fraco\" ou ineficaz, priorizando o impacto da acusação sobre a veracidade (0:09:14-0:11:34).\n\nUso de perfis falsos e vazamentos: É demonstrado que assessores próximos a ele administravam perfis anônimos (como o \"DuplaFace5\") para atacar adversários políticos e vazar documentos em sigilo de justiça, com a anuência ou comando direto de Nando Moura (0:05:58-0:07:06, 0:18:17-0:18:35).\n\nPlanejamento de ataques físicos: O capítulo final do vídeo apresenta áudios e depoimentos que sugerem que o grupo, alinhado às diretrizes de Nando Moura, teria chegado a discutir ou planejar ataques físicos e até o atentado contra a vida de Renan Santos (1:04:29-1:36:02).\n\n\nOs apresentadores afirmam que todo esse material, que inclui áudios, prints e transcrições, foi entregue às autoridades competentes, estando sob investigação tanto pela Polícia Federal quanto pela Polícia Civil (0:00:40-0:00:50, 1:40:10-1:40:27).\n\nPossíveis crimes: \n\nAssociação Criminosa ou Organização Criminosa: O crime de associação (art. 288 do Código Penal) prevê reclusão de 1 a 3 anos. Caso seja configurado como \"organização criminosa\" (Lei 12.850/2013), a pena é mais severa, variando de 3 a 8 anos de reclusão.\n\nDifamação e Calúnia: Crimes contra a honra possuem penas menores, geralmente de detenção, mas podem ser aumentadas se cometidos por meio que facilite a divulgação (como redes sociais).\n\nVazamento de Sigilo: A divulgação de documentos protegidos por segredo de justiça pode configurar crimes específicos contra a administração da justiça, com penas variáveis.\n\nPlanejamento de Homicídio: Este é o ponto mais grave. A tentativa de homicídio ou o planejamento (conspiração) pode levar a penas severas. Se houver condenação por crimes contra a vida, a pena de reclusão pode ser longa, chegando a patamares elevados dependendo da qualificação (como motivo torpe ou emboscada).\n\n[Edit]\n\nVoltando aqui porque estão falando que fiz um prompt enviesado pra I.A. \n\nApenas pedi pra I.A do próprio YouTube, dentro do vídeo, citar quais são as denúncias contra Nando, e segundo essas denúncias, os possíveis crimes. \n\nIsso é enviesar? \nCreio que não! \n\nTem gente que se preocupa mais em alegar que eu, que estou apenas citando quais denúncias foram feitas, está manipulando as coisas, do que se preocupar com os possíveis crimes cometidos. \n\nNão afirmei nada, 3 não dei nenhum veredito!"
+      },
+      {
+        "autor": "@hawkecoustley4439",
+        "likes": 0,
+        "h_char": 4.72,
+        "chars": 2716,
+        "emoji_puro": false,
+        "texto": "​​ @christianvinicius284  Vamos lá, posso explicar? Porque eu fui atrás dos dois lados e não só aceitei o que o NANDINHO diz.\n\n1. O Kim não votou para colocar álcool na gasolina, ele votou para que tivesse limite na Pec que originalmente não tinha. O Nando distorceu a narrativa. \n\n2. Ele foi inocentado e a garota alegou que, de fato, mentiu sobre a acusação. \n\n3. Eles não disseram que ele não deu like, foi o Nando que disse que ele era NeoN@zi e o MBL era por defender ele. Mas, agora, está com o Nando Moura para atacar o MBL. \n\n4. O Eng Leo não defende o aborto. Ele quis dizer que, em uma situação hipotética, se um casal tivesse dois filhos e um deles tivesse síndrome de Down severo, poderia impedir de ter o segundo filho por causa da sobrecarga. Mas, ele deixa claro que é contra a interrupção, Nando novamente tirou de contexto. \n\n5. Series de crimes = Merdas em baladas. Coisa que eu conheço pessoas que fariam essas merdas. E outra coisa, o Brigadeiro mesmo disse que era coisa de babaca. E TEM MAIS: O NANDO NÃO ERA AMIGO DELE? Ele sabia disso antes e defendia o brigadeiro. \n\n6. Tá certo. Eu sou do Rio De Janeiro e já vi muita maldade que traficantes fizeram com pessoas, tratar elas como baratas, como vermes. Tem lugares aqui que não pode entrar senão vira estampa de camisa. Aqui, onde moro, sempre tenho que ouvir: “Olha, não entro aqui não, porque é área de risco.” Eles assaltam. Eles matam a sangue frio. Eles estupr@m jovens. Eu NÃO vou ter pena de traficante. Quero mais é que se F@dam mesmo. \n\n7. Cogumelos alucinógenos, corrigindo. Sestaro usa. Direita americana usa. E não é contra lei.\n\n8. Eles o apoiaram depois que ele explicou a situação. Ele tinha uma ligação com uma empresa que tinha coisas muito suspeitas, depois ele provou não saber que essa empresa tinha essas coisas de errado e se desligou dela, aí eles o apoiaram depois.\n\n9. Necessariamente, ele não precisa fazer isso para dizer que ele pravaricou por lei. Não precisa fazer isso, mas abre sim uma discurso jurídica e SIM, essa é uma crítica válida! E deve ser cobrado.\n\n10. Aí é foda. Ele não defendeu. Ele disse que: “Acho que por mais idiotas, absurdas e antidemocráticas que sejam, elas não deviam ser criminalizadas, porque a melhor forma de COMBATER é pelo debate aberto e rejeição pública”. Isso é defender? Não. Ele só acredita que é melhor combater assim. E MAIS, NANDO O DEFENDEU!! Eu já seguia o Nando nessa época.\n\nEstá vendo? Eu não defendo cegamente, amigo, eu vou atrás das respostas. E, pelo que vi, o Nando só mentiu, tirou coisas de contexto e inventou histórias. Aí, eu te digo NOVAMENTE, quais críticas são válidas? Talvez a do Guto, de fato, mas é só essa? Dentre tantas? Quais crimes eles cometeram?"
+      },
+      {
+        "autor": "@hawkecoustley4439",
+        "likes": 0,
+        "h_char": 4.69,
+        "chars": 1140,
+        "emoji_puro": false,
+        "texto": " @apolloica7009  Por que será que o Nando não procura nada? Porque os assessores dele já fazem isso por ele, simples. Ele não precisa ir atrás de nada, eles que vão atrás e depois enviam as informações para o Nando. Não esqueça que no grupo dos ultimos cavaleiros da terra, sei lá, há certo momento que eles planejam acusar o Kim de NeoN@zi e dizem que, mesmo sabendo que o Kim não é, só a acusação já vai pesar. E o que o Nando faz? Segue acusando eles de N@zi. Não tem como confiar em alguém que MENTIU pra cacete nos últimos meses.\n\n1. Disse que não tinha envolvimento com ninguém, adivinha? Ele tinha.\n2. Começou essa história de neon@zi por causa do Ben Pontes. Adivinha? Tá juntinho do Ben Pontes. \n3. Falou que não fazia parte de grupos. Adivinha? Fazia parte de grupos. \n\nNão tem como confiar em um cara que mente, depois passa 2/3 dias, vê que tudo era mentira. E se as acusações dele que o MBL é Neon@zi são verdadeiras, porque não denunciou para a policia? O MBL fez o vídeo, mas mandaram para abriram um B.O para a policia investigar. Sei não, tendo acreditar mais que o Nando seja um fdp do que o MBL estar mentindo sobre isso."
+      },
+      {
+        "autor": "@amorosodasilvabr",
+        "likes": 0,
+        "h_char": 4.68,
+        "chars": 225,
+        "emoji_puro": false,
+        "texto": " @amadeusk525  “Curtis Yarvin não tem nada demais” Parei de ler aqui, o cara ASSUMIDAMENTE racista e vagabundo não vê problema. Valeu aí projetinho de Neo NZ, teve sua mente completamente lavada pelos engenheiros de narrativa"
+      }
+    ]
+  }
+}

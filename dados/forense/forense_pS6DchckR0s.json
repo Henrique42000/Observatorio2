@@ -1,0 +1,235 @@
+{
+  "total_messages": 84,
+  "video_id": "pS6DchckR0s",
+  "telemetria": {
+    "total_com_timestamp": 84,
+    "total_sem_timestamp": 0,
+    "granularidade": {
+      "mensagens_com_timestamp": 84,
+      "resolucao_mediana_seg": 604800,
+      "pct_alinhado_a_hora": 0.0,
+      "pct_alinhado_a_dia": 0.0,
+      "buckets_distintos": 3,
+      "bucket_seg": 86400,
+      "cadencia_valida": false,
+      "motivo": "resolução temporal de 604800s → janelas de 24 h; cadência por minuto é inexistente"
+    },
+    "cadencia_valida": false,
+    "bucket_seg": 86400,
+    "picos_anomalos": [],
+    "distribuicao_horaria": [
+      {
+        "janela": "2026-11-20",
+        "unidade": "dia",
+        "mensagens": 82,
+        "pct": 97.62
+      },
+      {
+        "janela": "2026-11-29",
+        "unidade": "dia",
+        "mensagens": 1,
+        "pct": 1.19
+      },
+      {
+        "janela": "2026-12-07",
+        "unidade": "dia",
+        "mensagens": 1,
+        "pct": 1.19
+      }
+    ],
+    "periodo": {
+      "inicio": "2026-11-21 12:03:48",
+      "fim": "2026-12-08 09:33:48",
+      "duracao_minutos": 24330
+    },
+    "aviso": "resolução temporal de 604800s → janelas de 24 h; cadência por minuto é inexistente",
+    "mensagens_fora_do_zscore": 82
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.957,
+      "media_shannon_palavra": 3.442,
+      "media_herdans_c": 0.983,
+      "sinteticos_estimados": 0,
+      "reacao_afetiva": 0,
+      "organicos_estimados": 76
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 84,
+    "textos_unicos": 84,
+    "pares_jaccard_confirmados": 0,
+    "grupos_near_dup": 0,
+    "total_scripts_confirmados": 0,
+    "total_scripts_suspeitos": 0,
+    "total_ruido_filtrado": 0,
+    "total_exact_scripts": 0,
+    "scripts_coordenados_multi_autor": [],
+    "scripts_suspeitos": [],
+    "ruido_filtrado": [],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 61,
+    "autores_msg_unica": 47,
+    "total_perfis_suspeitos": 0,
+    "total_top_spammers": 0,
+    "top_autores_volume": [
+      {
+        "autor": "@Justdoktor",
+        "total_msgs": 4,
+        "entropia_char_media": 4.141,
+        "entropia_palavra_media": 3.556,
+        "ttr_global": 0.78,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@SUKUNA-q4i7m",
+        "total_msgs": 4,
+        "entropia_char_media": 4.042,
+        "entropia_palavra_media": 3.564,
+        "ttr_global": 0.833,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@ThigsBest",
+        "total_msgs": 3,
+        "entropia_char_media": 3.936,
+        "entropia_palavra_media": 3.464,
+        "ttr_global": 0.902,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@FlamengoTCS-m5w",
+        "total_msgs": 3,
+        "entropia_char_media": 3.66,
+        "entropia_palavra_media": 2.778,
+        "ttr_global": 0.862,
+        "single_topic_ratio": 0.333,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@Xedotay2",
+        "total_msgs": 3,
+        "entropia_char_media": 4.211,
+        "entropia_palavra_media": 4.836,
+        "ttr_global": 0.772,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@lilianssilvaluz",
+        "total_msgs": 3,
+        "entropia_char_media": 4.308,
+        "entropia_palavra_media": 4.219,
+        "ttr_global": 0.778,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@athosgustavo4345",
+        "total_msgs": 3,
+        "entropia_char_media": 3.582,
+        "entropia_palavra_media": 2.735,
+        "ttr_global": 0.862,
+        "single_topic_ratio": 0.333,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@deboracassimiro9057",
+        "total_msgs": 2,
+        "entropia_char_media": 3.748,
+        "entropia_palavra_media": 3.196,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@AnilsonAlves-g7z",
+        "total_msgs": 2,
+        "entropia_char_media": 4.203,
+        "entropia_palavra_media": 3.336,
+        "ttr_global": 0.957,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@MathInAmérica",
+        "total_msgs": 2,
+        "entropia_char_media": 4.319,
+        "entropia_palavra_media": 3.585,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      }
+    ],
+    "total_contas_cadastradas": 1,
+    "top_spammers": [],
+    "perfis_suspeitos": [],
+    "contas_cadastradas_detectadas": [
+      {
+        "autor": "@Joseph.Gomes63",
+        "author_id": "UCZ8pUbybZG-V77Q-GSrpBFw",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 76.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      }
+    ]
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 3.957,
+      "media_shannon_palavra": 3.442,
+      "media_herdans_c": 0.983,
+      "sinteticos_estimados": 0,
+      "reacao_afetiva": 0,
+      "organicos_estimados": 76
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [],
+    "total_ttps_detectados": 0
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [],
+    "inconsistencias": {
+      "H1": 0,
+      "H2": 0,
+      "H3": 0
+    },
+    "hipotese_vencedora": "INCONCLUSIVO — base sem evidência discriminante",
+    "hipotese_nao_conclusiva": true,
+    "confianca_pct": 0,
+    "motivo": "0 evidências: nenhum script coordenado, nenhum perfil suspeito, nenhum pico anômalo e nenhum TTP DISARM. Empate em 0 inconsistências não elege hipótese."
+  }
+}

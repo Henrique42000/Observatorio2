@@ -1,0 +1,905 @@
+{
+  "video_id": "ZuJYd46JjbI",
+  "gerado_em": "2026-12-09 01:19:34 BRT",
+  "total_comentarios": 112,
+  "autores_unicos": 98,
+  "duracao_video_seg": 1220,
+  "curtidas": {
+    "coletado": true,
+    "total_likes": 945,
+    "media": 8.44,
+    "mediana": 2,
+    "maximo": 167,
+    "gini": 0.813,
+    "pct_zero_likes": 33.9,
+    "concentracao_top5_pct": 52.8,
+    "concentracao_top10_pct": 68.1,
+    "concentracao_top10pct_pct": 72.6
+  },
+  "threads": {
+    "comentarios_raiz": 83,
+    "respostas": 29,
+    "taxa_resposta_pct": 25.9,
+    "raizes_com_resposta": 11,
+    "max_respostas_em_uma_raiz": 7,
+    "top_raizes": [
+      {
+        "raiz_id": "Ugzg1ni7otqehoI1_t14AaABAg",
+        "autor_raiz": "@edwardribeiro",
+        "respostas": 7,
+        "texto_raiz": "Engenheiro Léo foi lá conseguir UM CORTE e saiu com DOIS! 😂"
+      },
+      {
+        "raiz_id": "UgznAm3tz7y1YS3sPKB4AaABAg",
+        "autor_raiz": "@RicoCorreia",
+        "respostas": 6,
+        "texto_raiz": "Há de se convir, a variedade de insultos que o Nando conseguiu criar pra ofender o engenheiro leo é admiravel. \"Cremogema\" foi inesperado"
+      },
+      {
+        "raiz_id": "UgxnunUWJLDuQMRSIVd4AaABAg",
+        "autor_raiz": "@Juninhodekta",
+        "respostas": 4,
+        "texto_raiz": "É aquele velho ditado \"The life snake\".\nA vida cobra (Pra quem não manja muito dos inglês)"
+      },
+      {
+        "raiz_id": "Ugz79a6S4MS_sAOwNXl4AaABAg",
+        "autor_raiz": "@sheylapereira4716",
+        "respostas": 3,
+        "texto_raiz": "Camarada Malévola como  não tomou os meios de produção, resolveu acertar o meio de produção dele com o megafone."
+      },
+      {
+        "raiz_id": "UgzQCfOabGoVDVjs7BV4AaABAg",
+        "autor_raiz": "@armortier",
+        "respostas": 2,
+        "texto_raiz": "O melhor é que depois da megafonada até a homofobia dele foi curada."
+      },
+      {
+        "raiz_id": "UgyvFko72c3OPBOUOex4AaABAg",
+        "autor_raiz": "@bibubbles",
+        "respostas": 2,
+        "texto_raiz": "rods tô com um pouco de ciúme dessa treta existir pq antes o eng leo era pauta patenteada sua agr os outros youtubers de fofoca tbm sabem da existência dele"
+      },
+      {
+        "raiz_id": "Ugwl9hdMV9qM0stvuVd4AaABAg",
+        "autor_raiz": "@VirtualRBZ",
+        "respostas": 1,
+        "texto_raiz": "Imagina fazer um bolão para ver quem vingaria o Nando Moura, nem um ser de outro universo, acertaria Malevola kkkkkkkk"
+      },
+      {
+        "raiz_id": "Ugy5S924M3nOVqFWhS94AaABAg",
+        "autor_raiz": "@pablo_retamoso",
+        "respostas": 1,
+        "texto_raiz": "“Abriu a cabeça”, e não tem absolutamente nada dentro…"
+      },
+      {
+        "raiz_id": "UgzuWPoCF99ZbRvsW-x4AaABAg",
+        "autor_raiz": "@r0ckambole",
+        "respostas": 1,
+        "texto_raiz": "Eu gosto da semiótica da coisa... Léo sempre foi um reaça que interrompe as pessoas nos debates, por isso não tem um símbolo melhor que um MEGAFONE calando a sua boca e abrindo a sua cabeça para novas idéias.\n\nCura para a Transfobia = 📢"
+      },
+      {
+        "raiz_id": "Ugz-Ppoxbs6JgIbdWzt4AaABAg",
+        "autor_raiz": "@sergiowithlasers",
+        "respostas": 1,
+        "texto_raiz": "Eng Leo à passos largos pra ser o Charlie Kirk brasileiro 🙏"
+      }
+    ]
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 87,
+      "escarnio": 23,
+      "tecnico": 2,
+      "elogio": 0
+    },
+    "percentual": {
+      "neutro": 77.7,
+      "escarnio": 20.5,
+      "tecnico": 1.8,
+      "elogio": 0
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Engenheiro Léo",
+      "mencoes": 20,
+      "likes_acumulados": 322
+    },
+    {
+      "ator": "Nando Moura",
+      "mencoes": 18,
+      "likes_acumulados": 282
+    },
+    {
+      "ator": "Megafone / Agressão Física",
+      "mencoes": 9,
+      "likes_acumulados": 80
+    },
+    {
+      "ator": "Malévola Alves",
+      "mencoes": 7,
+      "likes_acumulados": 168
+    },
+    {
+      "ator": "Polícia / Justiça / Lei",
+      "mencoes": 3,
+      "likes_acumulados": 21
+    },
+    {
+      "ator": "Transfobia / Pauta Trans",
+      "mencoes": 3,
+      "likes_acumulados": 72
+    },
+    {
+      "ator": "MBL / Missão",
+      "mencoes": 2,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "Danilo Gentili",
+      "mencoes": 1,
+      "likes_acumulados": 3
+    },
+    {
+      "ator": "Esquerda / Progressistas",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 8,
+    "comentarios_distintos": 8,
+    "faixas_decimais": [
+      0,
+      0,
+      1,
+      0,
+      2,
+      3,
+      1,
+      0,
+      1,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "10:48",
+        "segundos": 648,
+        "autor": "@PauloHenrique-v1b1g",
+        "likes": 3,
+        "texto": "10:48 Mano, como ela conseguiu fazer isso? Que pontaria kkkkkk"
+      },
+      {
+        "minuto": "18:10",
+        "segundos": 1090,
+        "autor": "@Faraday-w3q",
+        "likes": 2,
+        "texto": "18:10 Pelo jeito, foi uma cirurgia de alto risco."
+      },
+      {
+        "minuto": "10:09",
+        "segundos": 609,
+        "autor": "@William66521",
+        "likes": 1,
+        "texto": "10:09 pior que pelo ângulo aqui nem parece que foi grande coisa 🤣🤣🤣🤣🤣🤣🤣"
+      },
+      {
+        "minuto": "05:39",
+        "segundos": 339,
+        "autor": "@jumina123",
+        "likes": 0,
+        "texto": "5:39 percebe se claramente a alegria do rodz ao ver essa cena pela 57a vez"
+      },
+      {
+        "minuto": "08:26",
+        "segundos": 506,
+        "autor": "@Alexander.........",
+        "likes": 0,
+        "texto": "8:26 Não me agrade? 🧐"
+      },
+      {
+        "minuto": "10:14",
+        "segundos": 614,
+        "autor": "@Abibliotecária_17",
+        "likes": 0,
+        "texto": "10:14 alerta de fofura"
+      },
+      {
+        "minuto": "10:37",
+        "segundos": 637,
+        "autor": "@eduardomilani77",
+        "likes": 0,
+        "texto": "10:37 unicornio do MBL"
+      },
+      {
+        "minuto": "12:25",
+        "segundos": 745,
+        "autor": "@PlumeriaObtusa",
+        "likes": 0,
+        "texto": "12:25 caralho essa mina é guerreira\nela ta se segurando horrores pra não rir"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.54,
+    "h_char_mediana": 3.86,
+    "abaixo_limiar_sintetico": 4,
+    "reacao_afetiva_sem_conteudo": 8
+  },
+  "brigading": {
+    "aplicavel": false,
+    "resolucao_mediana_seg": 604800,
+    "minutos_distintos": 0,
+    "media_por_minuto": 0,
+    "picos_z_maior_3": [],
+    "motivo": "resolução de 604800s impede leitura por minuto nos comentários permanentes"
+  },
+  "reviravoltas_ironicas": [],
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "Ugzg1ni7otqehoI1_t14AaABAg",
+        "author": "@edwardribeiro",
+        "author_id": "UCyWS-C4SgKcbq5S_JMNttUg",
+        "text": "Engenheiro Léo foi lá conseguir UM CORTE e saiu com DOIS! 😂",
+        "likes": 167,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugwl9hdMV9qM0stvuVd4AaABAg",
+        "author": "@VirtualRBZ",
+        "author_id": "UCQl-niXFP-IyBk5f2jjINHA",
+        "text": "Imagina fazer um bolão para ver quem vingaria o Nando Moura, nem um ser de outro universo, acertaria Malevola kkkkkkkk",
+        "likes": 113,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxnunUWJLDuQMRSIVd4AaABAg",
+        "author": "@Juninhodekta",
+        "author_id": "UC2mxwy-3PkclgH2YACGNZpg",
+        "text": "É aquele velho ditado \"The life snake\".\nA vida cobra (Pra quem não manja muito dos inglês)",
+        "likes": 92,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgznAm3tz7y1YS3sPKB4AaABAg",
+        "author": "@RicoCorreia",
+        "author_id": "UCcUTd16aAXwH-06l4ytF4og",
+        "text": "Há de se convir, a variedade de insultos que o Nando conseguiu criar pra ofender o engenheiro leo é admiravel. \"Cremogema\" foi inesperado",
+        "likes": 81,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzQCfOabGoVDVjs7BV4AaABAg",
+        "author": "@armortier",
+        "author_id": "UCPf6scLW4-6U81Nv69S2LrQ",
+        "text": "O melhor é que depois da megafonada até a homofobia dele foi curada.",
+        "likes": 46,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugy5S924M3nOVqFWhS94AaABAg",
+        "author": "@pablo_retamoso",
+        "author_id": "UCBc0kVTQCAfyJLwcbjikeUg",
+        "text": "“Abriu a cabeça”, e não tem absolutamente nada dentro…",
+        "likes": 42,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugz79a6S4MS_sAOwNXl4AaABAg",
+        "author": "@sheylapereira4716",
+        "author_id": "UCUUwpjohN4zl09CC4v3NjJg",
+        "text": "Camarada Malévola como  não tomou os meios de produção, resolveu acertar o meio de produção dele com o megafone.",
+        "likes": 32,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas (editado)"
+      },
+      {
+        "id": "Ugw771R-GcSuszK9YYR4AaABAg",
+        "author": "@joaocunha1343",
+        "author_id": "UCm-a6VVEVXpW_Lbe03IFzJQ",
+        "text": "O Kiko cresceu e conseguiu se formar em engenharia civil.",
+        "likes": 25,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwH8NgfJveDzzSNYc94AaABAg",
+        "author": "@Leonardo_Winter",
+        "author_id": "UCf6lurRmiCvRWPJ2VRIOSHw",
+        "text": "Me sinto vendo um urubuzinho todo feliz e saltitante encontrando uma carcaça de alta qualidade. Nando Moura se empanturrou kkk.",
+        "likes": 23,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyEyzdjzI8G8GYJWkJ4AaABAg",
+        "author": "@WilliamTerraa",
+        "author_id": "UCCAMtWgHFcjHWUhQZ91NXYQ",
+        "text": "Prendeu matou? Acertou chorou?",
+        "likes": 23,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzuWPoCF99ZbRvsW-x4AaABAg",
+        "author": "@r0ckambole",
+        "author_id": "UCvC-weGQ1vADoEBkkblrImQ",
+        "text": "Eu gosto da semiótica da coisa... Léo sempre foi um reaça que interrompe as pessoas nos debates, por isso não tem um símbolo melhor que um MEGAFONE calando a sua boca e abrindo a sua cabeça para novas idéias.\n\nCura para a Transfobia = 📢",
+        "likes": 21,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgznAm3tz7y1YS3sPKB4AaABAg.AdaZVLCozr_Ada_gZSgweT",
+        "author": "@PcR9292",
+        "author_id": "UCRVWhwN4otL6gGOFMypLTfA",
+        "text": "Nando Moura e Helder maldonado são imbatíveis nos apelidos ofensivos kkkkkkkk",
+        "likes": 21,
+        "timestamp": 1795277606,
+        "parent_id": "UgznAm3tz7y1YS3sPKB4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugwy6cVbwtC6jz6IRDd4AaABAg",
+        "author": "@GRinald1",
+        "author_id": "UCTyC62PpFiER5D6RL8FpRNw",
+        "text": "Jorge quiere ser hardcore pero su mamá no lo deja",
+        "likes": 18,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyQCRpqWXDnpMNQzwZ4AaABAg",
+        "author": "@g.estima.g",
+        "author_id": "UCE7RWz21qaRrudGpOoatvGw",
+        "text": "Já assisti Nando Moura uma época por causa de vídeos de música.\nJá odiei ele outra época.\nAgora tô rindo de vários vídeos dele.\nNinguém pode dizer que o cara não se reinventa.\nAliado de ocasião.",
+        "likes": 18,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxsjTLGPY1AOtQWhit4AaABAg",
+        "author": "@CommandSnake",
+        "author_id": "UCjYZ2jsl0aCkhE8c4lWy6SQ",
+        "text": "Eu sou à favor em que qualquer tipo de crime sendo cometido contra o Eng. Leo, não seja crime.",
+        "likes": 15,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugz79a6S4MS_sAOwNXl4AaABAg.AdafL9IyoqWAdah7JtyVH-",
+        "author": "@TheMellyThan",
+        "author_id": "UC0ITj-R1HKGBAw9-xRLpJ7Q",
+        "text": "Foda que a fábrica tava abandonada há décadas",
+        "likes": 13,
+        "timestamp": 1795277606,
+        "parent_id": "Ugz79a6S4MS_sAOwNXl4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyAwvUL8zSRre1Awh54AaABAg",
+        "author": "@Oyasumi_Songs",
+        "author_id": "UCUc6Rc7yU8ksA47i5bYKbGw",
+        "text": "sempre foi marrentão, agr pagou de marrentão denovo e levou da malevola, remedio pra doido é 1 doido e meio",
+        "likes": 10,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyGJapJ4IY3uZ5oe_B4AaABAg",
+        "author": "@urikofazendeira",
+        "author_id": "UC3Rd1yrxiaopMyeDMacq9-g",
+        "text": "O frame do megafone na testa é uma obra renascentista",
+        "likes": 10,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyMJg851ANvPt0lmMR4AaABAg",
+        "author": "@felixcat1299",
+        "author_id": "UCabT9CyLkipsEK65OtDgctA",
+        "text": "Oq o Porpeta Leo não entendeu é que essa posse de marrentão agressivo só da pra usar com quem não pode se defender foi usar com uma doida se lascou todo e pra piorar como ele tem má fama e o contexto todo foi pra integra a maioria das pessoas com cérebro tá contra ele",
+        "likes": 10,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyvFko72c3OPBOUOex4AaABAg",
+        "author": "@bibubbles",
+        "author_id": "UCXPeIwIi9tK74BQQKdSPVqQ",
+        "text": "rods tô com um pouco de ciúme dessa treta existir pq antes o eng leo era pauta patenteada sua agr os outros youtubers de fofoca tbm sabem da existência dele",
+        "likes": 9,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxyTZkEsBnbLXCPsIh4AaABAg",
+        "author": "@The_comunista",
+        "author_id": "UCqQx6yUOt28P7G_do5-lkgg",
+        "text": "Os vídeos do Nando Moura depois que alguém Foi escaralhado, é o que ela diz depois do \" tudo o que ela pode dizer é não\"",
+        "likes": 9,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyxmDkOiBSUCztxYZd4AaABAg",
+        "author": "@mbrg8555",
+        "author_id": "UCi2guSzMFOWm3wytyk7p5Jw",
+        "text": "personalidade do ano:\nmalevola alves",
+        "likes": 7,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugxfx_XD38dNTcpoa6B4AaABAg",
+        "author": "@ursinhaold",
+        "author_id": "UCbZTCONb7W2p5khhIk-IMmw",
+        "text": "2026 ta tendo um dos melhores roteiros 😂😂😂",
+        "likes": 7,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyvFko72c3OPBOUOex4AaABAg.AdaYo3ZyGu3AdaZRmuD_C0",
+        "author": "@NexoAlgum",
+        "author_id": "UCIbsXNHLIY69trszYv3d4rA",
+        "text": "kkkkkkkkkkkkk o mundo copia a serie j",
+        "likes": 7,
+        "timestamp": 1795277606,
+        "parent_id": "UgyvFko72c3OPBOUOex4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugz-Ppoxbs6JgIbdWzt4AaABAg",
+        "author": "@sergiowithlasers",
+        "author_id": "UCzm7Y2CDA2Pn_juUPw9wjSQ",
+        "text": "Eng Leo à passos largos pra ser o Charlie Kirk brasileiro 🙏",
+        "likes": 6,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgxRX73Rm4HF9UBpel54AaABAg",
+        "author": "@PauloHenrique-v1b1g",
+        "author_id": "UClWiKInD3PpWtQ9K_P_grJQ",
+        "text": "10:48 Mano, como ela conseguiu fazer isso? Que pontaria kkkkkk",
+        "likes": 3,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugwj3kyW73Gx1YLSOeR4AaABAg",
+        "author": "@Faraday-w3q",
+        "author_id": "UC9gjubwdlNnMGHudcxd173w",
+        "text": "18:10 Pelo jeito, foi uma cirurgia de alto risco.",
+        "likes": 2,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzSJFe5fbK0jM2QPlx4AaABAg",
+        "author": "@William66521",
+        "author_id": "UCMANRIhD8kc7mYfSUhiL97w",
+        "text": "10:09 pior que pelo ângulo aqui nem parece que foi grande coisa 🤣🤣🤣🤣🤣🤣🤣",
+        "likes": 1,
+        "timestamp": 1795623206,
+        "parent_id": "root",
+        "tempo_relativo": "há 13 dias"
+      },
+      {
+        "id": "UgxFiy42O_VD6teBgOd4AaABAg",
+        "author": "@eduardomilani77",
+        "author_id": "UCWdQgnT7_k1Cm87KFaONbzw",
+        "text": "10:37 unicornio do MBL",
+        "likes": 0,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxoGu3Tgb5zlP--XWd4AaABAg",
+        "author": "@jumina123",
+        "author_id": "UCT_9tFi60qnsHFotQ-14GLA",
+        "text": "5:39 percebe se claramente a alegria do rodz ao ver essa cena pela 57a vez",
+        "likes": 0,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas (editado)"
+      },
+      {
+        "id": "Ugx_SKTQPLt5LHdu59R4AaABAg",
+        "author": "@Abibliotecária_17",
+        "author_id": "UCoyVD40GVy9gSCGt-xI8Xmg",
+        "text": "10:14 alerta de fofura",
+        "likes": 0,
+        "timestamp": 1795623206,
+        "parent_id": "root",
+        "tempo_relativo": "há 13 dias"
+      },
+      {
+        "id": "Ugx89f6_JIoytY8gfhF4AaABAg",
+        "author": "@PlumeriaObtusa",
+        "author_id": "UCXYOmUHzW0yLACXw6Tzxlww",
+        "text": "12:25 caralho essa mina é guerreira\nela ta se segurando horrores pra não rir",
+        "likes": 0,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwlkzobujI0C_WrbAx4AaABAg",
+        "author": "@Alexander.........",
+        "author_id": "UC8YQt5tqAsO6zyvyYlk32jw",
+        "text": "8:26 Não me agrade? 🧐",
+        "likes": 0,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgzcOiYQYqUhKRdXbzF4AaABAg",
+        "author": "@LivierLima",
+        "author_id": "UCX-r5_ezyl8s2brFwNa-ASQ",
+        "text": "ele começando o vídeo rindo já é bom demais",
+        "likes": 0,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxoGu3Tgb5zlP--XWd4AaABAg",
+        "author": "@jumina123",
+        "author_id": "UCT_9tFi60qnsHFotQ-14GLA",
+        "text": "5:39 percebe se claramente a alegria do rodz ao ver essa cena pela 57a vez",
+        "likes": 0,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas (editado)"
+      },
+      {
+        "id": "UgwPbkVilZ3yyYJTtnd4AaABAg",
+        "author": "@AlineAlves-vh9ze",
+        "author_id": "UC8Bi2mluoUjYRXKHhtzLq3w",
+        "text": "pelo menos agora ninguém pode dizer que o engenheiro leo não é mente aberta, agora ele é mais mente aberta de todos nós",
+        "likes": 0,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxNpu9RctFd44aGa7h4AaABAg",
+        "author": "@CamilaPicheco",
+        "author_id": "UCvlfZEFKK0rDhCMOVIxz-3A",
+        "text": "ela tentou abriu a mente dele à força xD",
+        "likes": 0,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxOIR2es7XRK9b5gqJ4AaABAg",
+        "author": "@dantinha-l7d",
+        "author_id": "UCR7mr2UhswpMqZWI2m2vUow",
+        "text": "pior que ela foi MT certeira, malevola sniper mds",
+        "likes": 0,
+        "timestamp": 1795623206,
+        "parent_id": "root",
+        "tempo_relativo": "há 13 dias"
+      },
+      {
+        "id": "Ugy8ihUMcaxWGVs8TdB4AaABAg",
+        "author": "@duda.1441",
+        "author_id": "UCshEADihzAqDJyttGFWL1fA",
+        "text": "o tanto de serotonina e dopamina q o Nando Moura tá sentindo agora não tá no gibi",
+        "likes": 0,
+        "timestamp": 1795709606,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgwS5A9IXqqQ5RkcJw94AaABAg",
+        "author": "@flaviabulla",
+        "author_id": "UC-so5KKrb__t1SW1yjEuqBQ",
+        "text": "Engenheiro Leo tentou assassinar Nando Moura.",
+        "likes": 0,
+        "timestamp": 1795709606,
+        "parent_id": "root",
+        "tempo_relativo": "há 12 dias"
+      },
+      {
+        "id": "UgxpghXTPCtCXujN8ep4AaABAg",
+        "author": "@KoodiePipoca",
+        "author_id": "UCFhQ-xZXUV5wquZlMjrE4mA",
+        "text": "@NexoAlgum Durante a mesa, quando ele bate na mesa, ela não deu um tapa nele, ela jogou um copo plástico descartável vazio.",
+        "likes": 0,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugx89f6_JIoytY8gfhF4AaABAg",
+        "author": "@PlumeriaObtusa",
+        "author_id": "UCXYOmUHzW0yLACXw6Tzxlww",
+        "text": "12:25 caralho essa mina é guerreira\nela ta se segurando horrores pra não rir",
+        "likes": 0,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxKQktJbLcHKj28Rnp4AaABAg",
+        "author": "@NataliaSilvasnt",
+        "author_id": "UCkkZ1-mVo3KGyx-EinDIKhA",
+        "text": "Uma coisa ninguém pode negar, o Nando é muito bom de xingamentos e apelidinhos kkkkkkkk",
+        "likes": 0,
+        "timestamp": 1795623206,
+        "parent_id": "root",
+        "tempo_relativo": "há 13 dias"
+      },
+      {
+        "id": "UgyruymmWzunctPqSMF4AaABAg",
+        "author": "@sandrorodrigues2138",
+        "author_id": "UC_yC4jaMG78yGjLtK3i3-Xw",
+        "text": "O eng Leo ta tentando \"cavar\" essa falta faz tempo.",
+        "likes": 0,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxDrkL6vZFBSTs0-kp4AaABAg",
+        "author": "@Thiago_Annibal",
+        "author_id": "UC0A_NTxQLTentkLByJ3ZiFw",
+        "text": "a risada do nando tem dano psicologico",
+        "likes": 0,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgzsvN-OgiR4FiUIubB4AaABAg",
+        "author": "@aguilerat.b.",
+        "author_id": "UCrOgdpBTO7Kx81rcBM_5sJQ",
+        "text": "Eu amo q o Nando Moura pega o hype de qualquer coisa pra criticar o MBL. Empenhadíssimo em destruir essa gente kkkkkk",
+        "likes": 2,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyLAW4D31pJyQM_j6R4AaABAg",
+        "author": "@dino2502",
+        "author_id": "UCXqBw4CQOnQlZdBfZITBQLA",
+        "text": "que delícia de vídeo. acho difícil melhorar depois desse hein kkkkkkkkkkkkkkkk",
+        "likes": 2,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugz5I0B_fKvLMUVYtZh4AaABAg",
+        "author": "@Tablete-c7b",
+        "author_id": "UC7TDKzsktiTDpS6GZeGhkiQ",
+        "text": "A menina controlando o riso",
+        "likes": 2,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugx4Im0xRbbp3qlrew14AaABAg",
+        "author": "@hlonghi",
+        "author_id": "UCJk4dHN5CPZwb2XHdqkewkA",
+        "text": "Um absurdo isso. Vocês viram isso que ridículo? Um canal dessa MAGNITUDE. Usando Megafone da Shopee, feito de plástico. Na minha época uma megafonada dessa era caixão e vela kkkk 😂",
+        "likes": 2,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugxc4QdZgWMu81KPucV4AaABAg",
+        "author": "@Abreuziin",
+        "author_id": "UCm7w7QVLk0rQG73lItdaajw",
+        "text": "Eu não gosto do Nando Mouro, acho um ser desprezível, mas nessa ai ele foi GIGANTE KKkkkkkkkkkkkkk",
+        "likes": 2,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwHVIcvVhweNseVRP54AaABAg",
+        "author": "@AnthonyRafha",
+        "author_id": "UCxsaY2q9YCamubNB836xzXw",
+        "text": "Nunca vi uma coisa tão engraçada! 🤣 O cara falando: para, para, ele falou para não rir ele vai processar quem rir. E o Nando: você teve a cabeça dilacerada?! 🤣🤣",
+        "likes": 2,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugwj3kyW73Gx1YLSOeR4AaABAg",
+        "author": "@Faraday-w3q",
+        "author_id": "UC9gjubwdlNnMGHudcxd173w",
+        "text": "18:10 Pelo jeito, foi uma cirurgia de alto risco.",
+        "likes": 2,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzA0G4hEEaPJjPL5jl4AaABAg",
+        "author": "@Fillipe94",
+        "author_id": "UCLF9kifpiltS6Id__FlzacQ",
+        "text": "Imagina vc fazer 5 anos de Engenharia pra acabar dessa forma kkkk Precisar famar likes e views😂😂😂😂 Muito patético, o engenheiro Leo precisa fazer um currículo na Catho",
+        "likes": 2,
+        "timestamp": 1795277606,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas (editado)"
+      },
+      {
+        "id": "Ugwl9hdMV9qM0stvuVd4AaABAg.Adad2TnHZu7Adbf2XjSgFV",
+        "author": "@matteomartins6948",
+        "author_id": "UC2kqQDo7IYjchuUa2Gtiqhw",
+        "text": "😂😂😂😂😂😂 real",
+        "likes": 2,
+        "timestamp": 1795277606,
+        "parent_id": "Ugwl9hdMV9qM0stvuVd4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzQCfOabGoVDVjs7BV4AaABAg.AdajQdT7LLIAddpQuZVAOI",
+        "author": "@atoademenos",
+        "author_id": "UCzBQY7NBghNkdJsNxQEWZ3g",
+        "text": "Arrisco dizer que ele foi curado até da eugenia! 😅",
+        "likes": 2,
+        "timestamp": 1795623206,
+        "parent_id": "UgzQCfOabGoVDVjs7BV4AaABAg",
+        "tempo_relativo": "há 13 dias"
+      },
+      {
+        "id": "UgznAm3tz7y1YS3sPKB4AaABAg.AdaZVLCozr_AdadTgFCDP8",
+        "author": "@IgorBPSouza",
+        "author_id": "UCx76waywCHy_WOPawT52bsQ",
+        "text": "Especialidade do cara é essa kkkkkkk",
+        "likes": 2,
+        "timestamp": 1795277606,
+        "parent_id": "UgznAm3tz7y1YS3sPKB4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgznAm3tz7y1YS3sPKB4AaABAg.AdaZVLCozr_AdaykAEV1Rh",
+        "author": "@o_mateuscampos",
+        "author_id": "UCsJ77kmuF6BcK8mzn1VIl0A",
+        "text": " @crescebrasil7111  Esse aí não foi criado pelo Nando; dá pra perceber isso porque não é um apelido tão bom assim...",
+        "likes": 2,
+        "timestamp": 1795277606,
+        "parent_id": "UgznAm3tz7y1YS3sPKB4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "author": "@luciosoliveira",
+        "h_char": 1.474,
+        "text": "Bá.😂😂😂😂"
+      },
+      {
+        "author": "@edsonmartinsviana2457",
+        "h_char": 1.531,
+        "text": "😂😂😂😂😂😂 boa"
+      },
+      {
+        "author": "@matteomartins6948",
+        "h_char": 1.732,
+        "text": "😂😂😂😂😂😂 real"
+      },
+      {
+        "author": "@ari-AMR",
+        "h_char": 2.278,
+        "text": "É o karma kkkkkkk"
+      },
+      {
+        "author": "@Tablete-c7b",
+        "h_char": 2.595,
+        "text": "Fefoso 😂"
+      },
+      {
+        "author": "@SirfetchMVP",
+        "h_char": 3.027,
+        "text": "0 reflexo kkk"
+      },
+      {
+        "author": "@Bela.32154",
+        "h_char": 3.085,
+        "text": "A gente gosta"
+      },
+      {
+        "author": "@TheRoland19111",
+        "h_char": 3.107,
+        "text": "Vou roubar essa"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "author": "@hlonghi",
+        "h_char": 4.563,
+        "text": "Um absurdo isso. Vocês viram isso que ridículo? Um canal dessa MAGNITUDE. Usando Megafone da Shopee, feito de plástico. Na minha época uma megafonada dessa era caixão e vela kkkk \ud83d"
+      },
+      {
+        "author": "@Juninhodekta",
+        "h_char": 4.436,
+        "text": "É aquele velho ditado \"The life snake\".\nA vida cobra (Pra quem não manja muito dos inglês)"
+      },
+      {
+        "author": "@edwardribeiro",
+        "h_char": 4.401,
+        "text": "Engenheiro Léo foi lá conseguir UM CORTE e saiu com DOIS! 😂"
+      },
+      {
+        "author": "@gabriel_cavalari",
+        "h_char": 4.369,
+        "text": "Passou batido o nosso gênio do QI altíssimo falando NÃO ME AGRADE ao invés de NÃO ME AGRIDE"
+      },
+      {
+        "author": "@Abreuziin",
+        "h_char": 4.345,
+        "text": "Eu não gosto do Nando Mouro, acho um ser desprezível, mas nessa ai ele foi GIGANTE KKkkkkkkkkkkkkk"
+      },
+      {
+        "author": "@Claudia_Poa-RS",
+        "h_char": 4.334,
+        "text": "Bom de ver que os amigos do engenheiro e o próprio só faltaram esfregar o catchup no corpo todo neh? A cena dele com as duas mãos cheias de catchup então! Os homens que fazem a bar"
+      },
+      {
+        "author": "@PauloHenrique-v1b1g",
+        "h_char": 4.306,
+        "text": "10:48 Mano, como ela conseguiu fazer isso? Que pontaria kkkkkk"
+      },
+      {
+        "author": "@o_mateuscampos",
+        "h_char": 4.298,
+        "text": " @crescebrasil7111  Esse aí não foi criado pelo Nando; dá pra perceber isso porque não é um apelido tão bom assim..."
+      }
+    ]
+  }
+}

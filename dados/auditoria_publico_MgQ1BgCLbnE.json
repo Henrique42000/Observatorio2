@@ -1,0 +1,689 @@
+{
+  "video_id": "MgQ1BgCLbnE",
+  "gerado_em": "2026-11-09 03:34:17 BRT",
+  "total_comentarios": 150,
+  "autores_unicos": 126,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 150,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@sergiorenatocostalopes",
+        "comentarios": 4
+      },
+      {
+        "autor": "@paulojleite",
+        "comentarios": 4
+      },
+      {
+        "autor": "@nocontratempoREBELADO",
+        "comentarios": 4
+      },
+      {
+        "autor": "@AlexandreLimaBezerra",
+        "comentarios": 3
+      },
+      {
+        "autor": "@carlosotaviozamberlan4606",
+        "comentarios": 2
+      },
+      {
+        "autor": "@cortesdafe8434",
+        "comentarios": 2
+      },
+      {
+        "autor": "@renatoflausino9242",
+        "comentarios": 2
+      },
+      {
+        "autor": "@Isaia908",
+        "comentarios": 2
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 122,
+      "elogio": 16,
+      "escarnio": 7,
+      "tecnico": 4,
+      "indignacao": 1
+    },
+    "percentual": {
+      "neutro": 81.3,
+      "elogio": 10.7,
+      "escarnio": 4.7,
+      "tecnico": 2.7,
+      "indignacao": 0.7
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Lula",
+      "mencoes": 3,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "MBL",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Carlos Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "STF",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 9,
+    "comentarios_distintos": 2,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "06:39",
+        "segundos": 399,
+        "autor": "@evilash2388",
+        "likes": 0,
+        "texto": "6:39 ínicio."
+      },
+      {
+        "minuto": "06:40",
+        "segundos": 400,
+        "autor": "@Pedrinho2.10",
+        "likes": 0,
+        "texto": "Minutagem aproximada:\n\n6:40 Apresentação de Rubão (Geoforça) e início do debate\n7:42 A ausência de um \"manual para a vida\" e a atuação política de Rubão\n25:30 Crítica ao luxo excessivo no Poder Judiciário\n37:01 Discussão"
+      },
+      {
+        "minuto": "07:42",
+        "segundos": 462,
+        "autor": "@Pedrinho2.10",
+        "likes": 0,
+        "texto": "Minutagem aproximada:\n\n6:40 Apresentação de Rubão (Geoforça) e início do debate\n7:42 A ausência de um \"manual para a vida\" e a atuação política de Rubão\n25:30 Crítica ao luxo excessivo no Poder Judiciário\n37:01 Discussão"
+      },
+      {
+        "minuto": "25:30",
+        "segundos": 1530,
+        "autor": "@Pedrinho2.10",
+        "likes": 0,
+        "texto": "Minutagem aproximada:\n\n6:40 Apresentação de Rubão (Geoforça) e início do debate\n7:42 A ausência de um \"manual para a vida\" e a atuação política de Rubão\n25:30 Crítica ao luxo excessivo no Poder Judiciário\n37:01 Discussão"
+      },
+      {
+        "minuto": "37:01",
+        "segundos": 2221,
+        "autor": "@Pedrinho2.10",
+        "likes": 0,
+        "texto": "Minutagem aproximada:\n\n6:40 Apresentação de Rubão (Geoforça) e início do debate\n7:42 A ausência de um \"manual para a vida\" e a atuação política de Rubão\n25:30 Crítica ao luxo excessivo no Poder Judiciário\n37:01 Discussão"
+      },
+      {
+        "minuto": "44:07",
+        "segundos": 2647,
+        "autor": "@Pedrinho2.10",
+        "likes": 0,
+        "texto": "Minutagem aproximada:\n\n6:40 Apresentação de Rubão (Geoforça) e início do debate\n7:42 A ausência de um \"manual para a vida\" e a atuação política de Rubão\n25:30 Crítica ao luxo excessivo no Poder Judiciário\n37:01 Discussão"
+      },
+      {
+        "minuto": "45:32",
+        "segundos": 2732,
+        "autor": "@Pedrinho2.10",
+        "likes": 0,
+        "texto": "Minutagem aproximada:\n\n6:40 Apresentação de Rubão (Geoforça) e início do debate\n7:42 A ausência de um \"manual para a vida\" e a atuação política de Rubão\n25:30 Crítica ao luxo excessivo no Poder Judiciário\n37:01 Discussão"
+      },
+      {
+        "minuto": "47:59",
+        "segundos": 2879,
+        "autor": "@Pedrinho2.10",
+        "likes": 0,
+        "texto": "Minutagem aproximada:\n\n6:40 Apresentação de Rubão (Geoforça) e início do debate\n7:42 A ausência de um \"manual para a vida\" e a atuação política de Rubão\n25:30 Crítica ao luxo excessivo no Poder Judiciário\n37:01 Discussão"
+      },
+      {
+        "minuto": "59:09",
+        "segundos": 3549,
+        "autor": "@Pedrinho2.10",
+        "likes": 0,
+        "texto": "Minutagem aproximada:\n\n6:40 Apresentação de Rubão (Geoforça) e início do debate\n7:42 A ausência de um \"manual para a vida\" e a atuação política de Rubão\n25:30 Crítica ao luxo excessivo no Poder Judiciário\n37:01 Discussão"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.596,
+    "h_char_mediana": 3.88,
+    "abaixo_limiar_sintetico": 9,
+    "reacao_afetiva_sem_conteudo": 6
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "author": "@SESTAROLOKODETREMBOLONA",
+        "text": "CADE A POHA DO DECRETO?",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@cosmicmeth",
+        "text": "😂😂😂😂😂😂😂😂😂😂",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@sousawpssousa4501",
+        "text": "Agora, sim",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@luisfelipedm",
+        "text": "Rubão é demais, muito obrigado Sestaro. A conversa foi muito boa",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@marcbatista8811",
+        "text": "Rubão, atente: o sistema jurídico dos Estados Unidos é baseado na common law. Talvez o senhor tenha se equivocado ao afirmar o contrário.",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@salenaj9783",
+        "text": "Nacionalismo, trabalhismo, as melhores saídas!",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@fabriciosantosaraujo9968",
+        "text": "O Vídeo da Gari do Lula foi cortado e compartilhado... Ele não falou que o gari tem vergonha de ser o que é, pelo contrário.",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@fabioto-y7w",
+        "text": "Fodastico esse Rubão. Pena que eu não moro em Rio, quer dizer, felizmente eu não moro em Rio, ee não votaria nele.",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@luccaalmeida2372",
+        "text": "Que podcast foda velho",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@Formvlavin",
+        "text": "Essa estatização de uber que propuseram é pura bobagem",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@AlexandreAugustodeOliveiraGaru",
+        "text": "46 minutos assistindo e faço uma pergunta, porque rubao não se filia ao missão, o cara pensa 99%igual renan santos,14 nas urnas",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@MariaDocarmo-r3g7g",
+        "text": "Podem até não gostarem mas eu voto em Rubão ele sempre dá um papo reto",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@thiagoborsari7364",
+        "text": "Grande Rubao!!",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@carlosotaviozamberlan4606",
+        "text": "Putz falar da fala dos guris? Tá de brincadeira? Tá pegando corte agora?",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@wilnermanga6628",
+        "text": "3500 na cabeça, Nosso deputado federal Rubem Gonzales l!!",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@carlosotaviozamberlan4606",
+        "text": "Bandeirantes heróis? Forçou...caçadores de indígenas pra escravizar...",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@adrianodoca4689",
+        "text": "O Rubão é genial, pena que ele tira a credibilidade quando se mostra o personagem. Olha que podcast incrivel e a postura do Rubão perfeita!",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@574Johnny",
+        "text": "👏👏👏\n✓BELO HORIZONTE [MG]\n                     🥃🥃",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@alexandrehodgson6326",
+        "text": "Rubao é quem mais entende de Geopolítica no Brasil.",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@rael23terra75",
+        "text": "Aí esse podcast foi do caralho top !",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@josueolivera3279",
+        "text": "Rubão é o cara!",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@Vitorhlife",
+        "text": "SE EU FOSSE DO RIO DE JANEIRO,EU IRIA VOTAR NO RUBÃO",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@maquiavel628",
+        "text": "Tem comercial de cinco minutos sem pular aí fica difícil assistir com o navegador do Google vou para o Brave para cortar esse anúncio",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@Daniel-jy2cg",
+        "text": "Quem é esse cyberpunk vândalo?",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@cortesdafe8434",
+        "text": "que papo furado heinn!! uma das piores, como colocar valor nas sandices deste senhor",
+        "like_count": 0,
+        "published_at": null
+      }
+    ],
+    "com_timestamp": [
+      {
+        "author": "@evilash2388",
+        "text": "6:39 ínicio.",
+        "like_count": 1,
+        "published_at": null
+      },
+      {
+        "author": "@Pedrinho2.10",
+        "text": "Minutagem aproximada:\n\n6:40 Apresentação de Rubão (Geoforça) e início do debate\n7:42 A ausência de um \"manual para a vida\" e a atuação política de Rubão\n25:30 Crítica ao luxo excessivo no Poder Judiciário\n37:01 Discussão sobre corrupção, gastos públicos e os privilégios de certas instituições\n44:07 Propostas para o Judiciário, mandatos e o uso de IA na primeira instância\n45:32 Crítica ao Tribunal de Contas e proposta de auditoria privada\n47:59 O perigo da criminalidade com jovens de alto QI\n59:09 Crítica ao ativismo LGBT e à militância como commodity\n1:03:29 Discussão sobre a Parada LGBT e a exposição de crianças\n1:06:27 Crítica aos sindicatos e à figura do atual presidente\n1:12:26 A questão do discurso político versus a realidade de contratos (Palestina/Israel)\n1:13:06 O debate sobre presidentes e o uso de sósias ou clones\n1:19:08 O entreguismo e a economicidade no setor de defesa (KC-390)\n1:19:43 O problema dos aplicativos de transporte (Uber) e a solução via IA\n1:20:47 Geopolítica do Ocidente, Irã e a mudança de poder global\n1:25:58 O projeto dos caças suecos (Gripen) e a síndrome de vira-lata\n1:28:50 Rússia, a guerra na Ucrânia e a reindustrialização russa\n1:49:04 O uso do termo \"fascista\" e a perseguição política atual\n1:51:01 Reflexão sobre o bolsonarismo, o STF e a falta de coesão nacional\n1:56:08 Crítica à justiça como elemento de vingança pessoal\n1:57:18 A proposta de auditoria online para um mandato de deputado federal\n2:00:00 Estrutura dos três setores da sociedade\n2:08:42 O problema das leis que forçam contratações e o ativismo no ambiente corporativo\n2:09:30 Considerações finais e a importância da coerência e da verdade",
+        "like_count": 5,
+        "published_at": null
+      }
+    ],
+    "sem_likes": [
+      {
+        "author": "@SESTAROLOKODETREMBOLONA",
+        "text": "CADE A POHA DO DECRETO?",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@cosmicmeth",
+        "text": "😂😂😂😂😂😂😂😂😂😂",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@sousawpssousa4501",
+        "text": "Agora, sim",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@luisfelipedm",
+        "text": "Rubão é demais, muito obrigado Sestaro. A conversa foi muito boa",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@marcbatista8811",
+        "text": "Rubão, atente: o sistema jurídico dos Estados Unidos é baseado na common law. Talvez o senhor tenha se equivocado ao afirmar o contrário.",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@salenaj9783",
+        "text": "Nacionalismo, trabalhismo, as melhores saídas!",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@fabriciosantosaraujo9968",
+        "text": "O Vídeo da Gari do Lula foi cortado e compartilhado... Ele não falou que o gari tem vergonha de ser o que é, pelo contrário.",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@fabioto-y7w",
+        "text": "Fodastico esse Rubão. Pena que eu não moro em Rio, quer dizer, felizmente eu não moro em Rio, ee não votaria nele.",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@luccaalmeida2372",
+        "text": "Que podcast foda velho",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@Formvlavin",
+        "text": "Essa estatização de uber que propuseram é pura bobagem",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@AlexandreAugustodeOliveiraGaru",
+        "text": "46 minutos assistindo e faço uma pergunta, porque rubao não se filia ao missão, o cara pensa 99%igual renan santos,14 nas urnas",
+        "like_count": 0,
+        "published_at": null
+      },
+      {
+        "author": "@MariaDocarmo-r3g7g",
+        "text": "Podem até não gostarem mas eu voto em Rubão ele sempre dá um papo reto",
+        "like_count": 0,
+        "published_at": null
+      }
+    ],
+    "faixa_media": [
+      {
+        "author": "@williamsalves1363",
+        "text": "Rubão sempre pontual",
+        "like_count": 2,
+        "published_at": null
+      },
+      {
+        "author": "@luapereira1348",
+        "text": "Sou de Nikiti e vou de 3500",
+        "like_count": 1,
+        "published_at": null
+      },
+      {
+        "author": "@joseleal9603",
+        "text": "Para deputado federal Rubão 3500",
+        "like_count": 4,
+        "published_at": null
+      },
+      {
+        "author": "@joseleal9603",
+        "text": "Rubão na cabeça 3500",
+        "like_count": 3,
+        "published_at": null
+      },
+      {
+        "author": "@tonyzin_s",
+        "text": "Rubão presidente",
+        "like_count": 3,
+        "published_at": null
+      },
+      {
+        "author": "@pósguerraXXI",
+        "text": "Rubão",
+        "like_count": 5,
+        "published_at": null
+      },
+      {
+        "author": "@pósguerraXXI",
+        "text": "Valeu família Nacionalista",
+        "like_count": 4,
+        "published_at": null
+      },
+      {
+        "author": "@sergiorenatocostalopes",
+        "text": "Grande Rubão!",
+        "like_count": 5,
+        "published_at": null
+      },
+      {
+        "author": "@sergiorenatocostalopes",
+        "text": "👊🏼👊🏼👊🏼👊🏼👊🏼👊🏼👊🏼",
+        "like_count": 1,
+        "published_at": null
+      },
+      {
+        "author": "@alexandreoliveira6555",
+        "text": "O Ruben era necessário nos debates com candidatos a presidência.",
+        "like_count": 5,
+        "published_at": null
+      },
+      {
+        "author": "@drRODZPAIVA",
+        "text": "ESSE FINAL FOI EPICO. PQP",
+        "like_count": 5,
+        "published_at": null
+      },
+      {
+        "author": "@JohnnyLemes1985",
+        "text": "Rui Costa Pimenta presidente do Brasil 🇧🇷🙏",
+        "like_count": 1,
+        "published_at": null
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@cosmicmeth",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 10,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂😂😂😂😂😂😂"
+      },
+      {
+        "autor": "@sergiorenatocostalopes",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 18,
+        "emoji_puro": true,
+        "texto": "👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼"
+      },
+      {
+        "autor": "@sergiorenatocostalopes",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 14,
+        "emoji_puro": true,
+        "texto": "👊🏼👊🏼👊🏼👊🏼👊🏼👊🏼👊🏼"
+      },
+      {
+        "autor": "@onacionalistadeaco",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 7,
+        "emoji_puro": true,
+        "texto": "👏🇧🇷👏🇧🇷👏"
+      },
+      {
+        "autor": "@paulojleite",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "😁🫡"
+      },
+      {
+        "autor": "@diogoalves3989",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "👏👏👏"
+      },
+      {
+        "autor": "@JorgeFilho-t6l",
+        "likes": 0,
+        "h_char": 1.5,
+        "chars": 4,
+        "emoji_puro": false,
+        "texto": "3500"
+      },
+      {
+        "autor": "@JorgeFilho-t6l",
+        "likes": 0,
+        "h_char": 1.5,
+        "chars": 4,
+        "emoji_puro": false,
+        "texto": "3500"
+      },
+      {
+        "autor": "@Doguito-z3y",
+        "likes": 0,
+        "h_char": 1.58,
+        "chars": 3,
+        "emoji_puro": false,
+        "texto": "Top"
+      },
+      {
+        "autor": "@nocontratempoREBELADO",
+        "likes": 0,
+        "h_char": 2.22,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "Miorim kkkkk"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@Pedrinho2.10",
+        "likes": 0,
+        "h_char": 4.86,
+        "chars": 1660,
+        "emoji_puro": false,
+        "texto": "Minutagem aproximada:\n\n6:40 Apresentação de Rubão (Geoforça) e início do debate\n7:42 A ausência de um \"manual para a vida\" e a atuação política de Rubão\n25:30 Crítica ao luxo excessivo no Poder Judiciário\n37:01 Discussão sobre corrupção, gastos públicos e os privilégios de certas instituições\n44:07 Propostas para o Judiciário, mandatos e o uso de IA na primeira instância\n45:32 Crítica ao Tribunal de Contas e proposta de auditoria privada\n47:59 O perigo da criminalidade com jovens de alto QI\n59:09 Crítica ao ativismo LGBT e à militância como commodity\n1:03:29 Discussão sobre a Parada LGBT e a exposição de crianças\n1:06:27 Crítica aos sindicatos e à figura do atual presidente\n1:12:26 A questão do discurso político versus a realidade de contratos (Palestina/Israel)\n1:13:06 O debate sobre presidentes e o uso de sósias ou clones\n1:19:08 O entreguismo e a economicidade no setor de defesa (KC-390)\n1:19:43 O problema dos aplicativos de transporte (Uber) e a solução via IA\n1:20:47 Geopolítica do Ocidente, Irã e a mudança de poder global\n1:25:58 O projeto dos caças suecos (Gripen) e a síndrome de vira-lata\n1:28:50 Rússia, a guerra na Ucrânia e a reindustrialização russa\n1:49:04 O uso do termo \"fascista\" e a perseguição política atual\n1:51:01 Reflexão sobre o bolsonarismo, o STF e a falta de coesão nacional\n1:56:08 Crítica à justiça como elemento de vingança pessoal\n1:57:18 A proposta de auditoria online para um mandato de deputado federal\n2:00:00 Estrutura dos três setores da sociedade\n2:08:42 O problema das leis que forçam contratações e o ativismo no ambiente corporativo\n2:09:30 Considerações finais e a importância da coerência e da verdade"
+      },
+      {
+        "autor": "@urubu-ilustrador",
+        "likes": 0,
+        "h_char": 4.7,
+        "chars": 199,
+        "emoji_puro": false,
+        "texto": "O curso do Rubão terá módulos discorrendo sobre os golpes da \"mineirada\": 1889 (República) e 1960 (Brasília e a Nova República)?! Sim, pois se não tiverem esses módulos, o curso vai estar incompleto."
+      },
+      {
+        "autor": "@AlexandreLimaBezerra",
+        "likes": 0,
+        "h_char": 4.59,
+        "chars": 98,
+        "emoji_puro": false,
+        "texto": "​ @Ogro2023-zq5rf um exemplo dado de um indivíduo que tem certas práticas não muito transparentes!"
+      },
+      {
+        "autor": "@urubu-ilustrador",
+        "likes": 0,
+        "h_char": 4.47,
+        "chars": 143,
+        "emoji_puro": false,
+        "texto": "\"Brasília MATOU o Brasil. Todos os motivos usados pelo 'mineirinho' para justificar a construção de Brasília foram falsos.\" (Olavo de Carvalho)"
+      },
+      {
+        "autor": "@twilightzone268",
+        "likes": 0,
+        "h_char": 4.38,
+        "chars": 203,
+        "emoji_puro": false,
+        "texto": "😂fascinante amigo,   fascinante,  Rubão fala Tudo,  Tudo que tá Entalado na garganta das pessoas honestas deste país, .  excelente , excelente conteúdo, . Melhor q Rubão deputado,  é Rubão presidente.👍👍👍"
+      },
+      {
+        "autor": "@pilulas_da_riqueza",
+        "likes": 0,
+        "h_char": 4.38,
+        "chars": 203,
+        "emoji_puro": false,
+        "texto": "Transferi meu título do Rio para a cidade do interior do estado do Rio que hoje vivo só pra votar nele. Há 6 anos pagando multa, mas ele merece minha ida ao colégio em outubro para votar. Parabéns Rubão!"
+      },
+      {
+        "autor": "@cortesdafe8434",
+        "likes": 0,
+        "h_char": 4.37,
+        "chars": 213,
+        "emoji_puro": false,
+        "texto": "Ahhhh desculpa mas esse é o típico do \"veio\" que lê muito livro, acha que sabe tudo porque começa a imaginar coisas por conta, é o típico veio que se pendurou na frente do caminhão. Não passa credibilidade nenhuma"
+      },
+      {
+        "autor": "@Danielddiniz",
+        "likes": 0,
+        "h_char": 4.36,
+        "chars": 245,
+        "emoji_puro": false,
+        "texto": "Dr. podcaster Bob, gosto do Rubao, mas vocês simplificam demais problemas complexos. Vejam os exemplos nacionalistas que funcionaram nos outros países e sugiram mudanças aqui. E acreditar em mudança com essa direita canalha e maldita? Por favor…"
+      },
+      {
+        "autor": "@fabriciosantosaraujo9968",
+        "likes": 0,
+        "h_char": 4.36,
+        "chars": 124,
+        "emoji_puro": false,
+        "texto": "O Vídeo da Gari do Lula foi cortado e compartilhado... Ele não falou que o gari tem vergonha de ser o que é, pelo contrário."
+      },
+      {
+        "autor": "@marcbatista8811",
+        "likes": 0,
+        "h_char": 4.35,
+        "chars": 137,
+        "emoji_puro": false,
+        "texto": "Rubão, atente: o sistema jurídico dos Estados Unidos é baseado na common law. Talvez o senhor tenha se equivocado ao afirmar o contrário."
+      }
+    ]
+  }
+}

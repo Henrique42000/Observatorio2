@@ -1,0 +1,1008 @@
+{
+  "video_id": "bPG2lqqjRnk",
+  "gerado_em": "2026-11-09 03:34:29 BRT",
+  "total_comentarios": 643,
+  "autores_unicos": 409,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 643,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@covinhas137",
+        "comentarios": 33
+      },
+      {
+        "autor": "@drielisantana1186",
+        "comentarios": 12
+      },
+      {
+        "autor": "@wndesigner4995",
+        "comentarios": 10
+      },
+      {
+        "autor": "@dan_alighieri",
+        "comentarios": 10
+      },
+      {
+        "autor": "@ranierea4650",
+        "comentarios": 9
+      },
+      {
+        "autor": "@alexalmeida6893",
+        "comentarios": 9
+      },
+      {
+        "autor": "@Neves_G",
+        "comentarios": 8
+      },
+      {
+        "autor": "@idlesia",
+        "comentarios": 8
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 404,
+      "escarnio": 158,
+      "indignacao": 34,
+      "elogio": 25,
+      "tecnico": 22
+    },
+    "percentual": {
+      "neutro": 62.8,
+      "escarnio": 24.6,
+      "indignacao": 5.3,
+      "elogio": 3.9,
+      "tecnico": 3.4
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 128,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 38,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 23,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 6,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 5,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "André Mendonça",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Dark Horse",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 10,
+    "comentarios_distintos": 10,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "01:30",
+        "segundos": 90,
+        "autor": "@VemSenhorJesus",
+        "likes": 0,
+        "texto": "1:30 como é possível alguém tentar matar a filha no ventre por quase um ano se a gravidez só tem 9 meses!???"
+      },
+      {
+        "minuto": "02:50",
+        "segundos": 170,
+        "autor": "@gilbertodc92",
+        "likes": 0,
+        "texto": "2:50 e to saindo, que maluco insuportável"
+      },
+      {
+        "minuto": "06:31",
+        "segundos": 391,
+        "autor": "@matheuswgr",
+        "likes": 0,
+        "texto": "6:31 fui olha aque os outros deputados estão com 55 servidores lotados e o dele 36"
+      },
+      {
+        "minuto": "11:11",
+        "segundos": 671,
+        "autor": "@gabrielarruda2610",
+        "likes": 0,
+        "texto": "11:11 KKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "13:25",
+        "segundos": 805,
+        "autor": "@EuRaulVini",
+        "likes": 0,
+        "texto": "13:25 divirta-se no replay"
+      },
+      {
+        "minuto": "13:30",
+        "segundos": 810,
+        "autor": "@Souosbur",
+        "likes": 0,
+        "texto": "13:30 o Igor completamente desconfortável"
+      },
+      {
+        "minuto": "13:48",
+        "segundos": 828,
+        "autor": "@PerfectGarou",
+        "likes": 0,
+        "texto": "13:48 não faça como eu, que só ouve sem ver as imagens KKKKKKKKKK"
+      },
+      {
+        "minuto": "13:53",
+        "segundos": 833,
+        "autor": "@eduardogoesmkt",
+        "likes": 0,
+        "texto": "13:53 😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂"
+      },
+      {
+        "minuto": "14:23",
+        "segundos": 863,
+        "autor": "@roberttobarros4150",
+        "likes": 0,
+        "texto": "14:23 😂😂😂 a cara do Igor"
+      },
+      {
+        "minuto": "14:24",
+        "segundos": 864,
+        "autor": "@mie_000",
+        "likes": 0,
+        "texto": "14:24 \"É... acho que tô arrependido?\"\n\n- 3K, Igor."
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.952,
+    "h_char_mediana": 4.1,
+    "abaixo_limiar_sintetico": 10,
+    "reacao_afetiva_sem_conteudo": 4
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "Ugx2bVrbqQVniAwS5C94AaABAg",
+        "author": "@jonathanandrade6367",
+        "author_id": "UC2Ml0RHk-Sz8y-UoBYloGOA",
+        "text": "Nando Moura está correto, contra provas não há argumentos.\n\nEle está exaltado, pois não está acostumado com podcast há tempos e também está sofrendo ameaças de gente perversa há anos.",
+        "timestamp": 1790172780,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwfsH1dsxCAezocMwt4AaABAg",
+        "author": "@jonathanandrade6367",
+        "author_id": "UC2Ml0RHk-Sz8y-UoBYloGOA",
+        "text": "Achei que Nando iria dar uma tapa na cara do Igor no \" IAiiiiii    Caraalho!\".",
+        "timestamp": 1790172600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxvwDi09Yd16bn4AZd4AaABAg",
+        "author": "@PerfectGarou",
+        "author_id": "UCBKoTsSuuZV8M683Cr4hu5w",
+        "text": "13:48 não faça como eu, que só ouve sem ver as imagens KKKKKKKKKK",
+        "timestamp": 1790172540,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugyp_qqjX-We3jzB-aF4AaABAg",
+        "author": "@PerfectGarou",
+        "author_id": "UCBKoTsSuuZV8M683Cr4hu5w",
+        "text": "Kkkkkkkk nando tá monark lore kkkkkkkk",
+        "timestamp": 1790172420,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx4Y2ekkUtGgpdNdb94AaABAg",
+        "author": "@andrelobosf",
+        "author_id": "UC7p9Q3dv4Jml1Lx10WmgHsw",
+        "text": "ta bom claudia, senta lá!",
+        "timestamp": 1790172360,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwPl50xyyyq7WTAFZ94AaABAg",
+        "author": "@talitaramos6998",
+        "author_id": "UCPwyyO5PuVJahHU8vB2bN9Q",
+        "text": "Parece que esse Renan disse NÃO pra mais um.",
+        "timestamp": 1790172300,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxhQDWwDuMQHATGa954AaABAg",
+        "author": "@andreboechat806",
+        "author_id": "UC2wMArvcmVFfdKUBZcm2-nQ",
+        "text": "Não vota  , não tem direito de falar",
+        "timestamp": 1790171940,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxtXlB6ilwmhHLpTgt4AaABAg",
+        "author": "@EduardoCruz360",
+        "author_id": "UCUcJ7-9HT6rPRpHi2vhac_Q",
+        "text": "Meu irmão Nando Moura pirou mesmo. Acompanhei o início dele no youtube. Ele tinha relevância na época. Até tinha boas opiniões e argumentação. Hoje?? Pqp sem sentido nenhum. Parece que é o desespero por ter se perdido e perdido a relevância que ja teve. Acabou de se enterrar de vez...",
+        "timestamp": 1790171940,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzPVv4pgWxng-Ibud14AaABAg",
+        "author": "@nicksonlescano7224",
+        "author_id": "UCcnuWYoekfK65IRXrrHYa_Q",
+        "text": "Muito bom, Igor tendo flashbacks de guerra quando o Nando começou a gritar \"não é divertido ser naz....??????\" KKKKKKKKKK. Dito isso ele não mentiu sobre o MBL.",
+        "timestamp": 1790171820,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgysrmD8-qe-qRYnpC94AaABAg",
+        "author": "@cezarguto6412",
+        "author_id": "UC1AqFgMUngqLF_ARtnTejbA",
+        "text": "O cara tá surtado de raiva? Tá! Beleza… mas tá só falando verdades, mostrando vídeos e falas dos próprios caras do MBL… e tá cheio de felininhas aqui nos comentários tentando passar pano pra político de estimação e querendo desmoralizar o cara…Bando de vermes!",
+        "timestamp": 1790171760,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzJtGuVp9aCFXGVfFN4AaABAg",
+        "author": "@BeaaaLu",
+        "author_id": "UC_Mt57xHNjrvxhmSudLcTpA",
+        "text": "Ele só está indignado com a insensatez das pessoas em acharem que seus políticos de estimação são os salvadores da pátria, quando esquecem de que o poder de compra tá uma merda, escola uma merda, hospitais uma merda, indústria 0, país miserável, pessoas que não chegam a 15 dias com um salário mínimo e precisam recorrer aos juros ABUSIVOS dos bancos para fechar seu mês, pessoas que apostam o que já não tem em casas de apostas sem garantia de que aquele dinheiro volta numa ânsia de sair daquela situação, enfim, são muitas camadas e vocês acham que ele está louco? Acordem!",
+        "timestamp": 1790171760,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugzm3wPbZZZJ0QuXETF4AaABAg",
+        "author": "@ronaldo45957506",
+        "author_id": "UClyinkZ_RJmymhUgLUivaRg",
+        "text": "Mano, é impossível ouvir esse cara, 30 segundos vc surta",
+        "timestamp": 1790171340,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyWs_aSnAORVoj8FDd4AaABAg",
+        "author": "@antoniobezerra4100",
+        "author_id": "UCP_8OU36RX949iAxVkjqTdw",
+        "text": "Concordo com a hipocrisia do Guto, maaaaass em relação aos gastos de gabinete do Guto há ai uma manipulação da verdade, basta pesquisar p ver q n é propiamente mentira mas a verdade pode ser manipulada de acordo c uma narrativa.\n\nLíder em Economia na Cota Geral: Nos balanços auditados e divulgados sobre a cota de manutenção de mandato (Verba de Gabinete), Guto Zacarias figura como o deputado mais econômico da ALESP. Em seu primeiro ano legislativo, por exemplo, ele consumiu apenas R$ 47.419,63 do montante geral disponibilizado, enquanto outros deputados chegaram a gastar mais de R$ 400.000,00 no mesmo período.Quadro de Assessores Reduzido: Cada deputado estadual paulista tem o direito de nomear até 32 assessores comissionados para atuar no gabinete político. Historicamente, a equipe ativa de Guto Zacarias oscila em patamares substancialmente inferiores a esse limite permitido.\n\nAgora se o nando possui os valores pagos c folha seria interessante ele divulgar o link onde ele conseguiu, pq até onde eu pesquisei a ALESP n divulga esse dado.\n\nEu falar q o Nando está manipulando uma narrativa n isenta o Guto da hipocrisia dele, q fique bem claro, quem julgar o ato dele imoral ou n é de cunho particular, mas q é hipócrita isso é, pq se vc defende o aborto fale, se n defende n tente fazer um  na encolha.",
+        "timestamp": 1790171160,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugw9c4Cq3UkO3sATznV4AaABAg",
+        "author": "@LucasDasFlores",
+        "author_id": "UC7Tdf4j6rXgABf4KcwZEVXw",
+        "text": "Cara eu fico pensando , porqueno povo pega quem critica e faz piada , ao invés de pensar sobre ou questionar.",
+        "timestamp": 1790171160,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzzP34hcVQICrMhaXh4AaABAg",
+        "author": "@GustavoSilva-v4g5g",
+        "author_id": "UCJPxahNo2v1pogGjD5EI6VQ",
+        "text": "Engraçado mesmo o candidato virar um católico 3 meses antes da eleição...",
+        "timestamp": 1790171160,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwp1WZuagazAE4G-zh4AaABAg",
+        "author": "@feliperoano",
+        "author_id": "UCz9KuMlHQPJLk8uQaHhTWew",
+        "text": "Absorver e lutar por conta da mensagem? Não, vamos atacar o mensageiro kkkkk",
+        "timestamp": 1790171100,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugxf7ASPB9TSYbiLq1t4AaABAg",
+        "author": "@felipepvbsb",
+        "author_id": "UCdkO-K0-5MmOSBIeX1bcf7g",
+        "text": "Esse cara vive a muito tempo de falar mal dos outros, não faz nada de produtivo, só destilando ódio. Não sou fã de ninguém, muito menos de políticos mas esse cara é um idiota.",
+        "timestamp": 1790170920,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzCmhfAPyy05pQdPAJ4AaABAg",
+        "author": "@williamperondi4591",
+        "author_id": "UCtbGLxmWusF5gYMaceC6skA",
+        "text": "Nando vai ser internado numa clínica psiquiatrica  e quando sair vai ser preso kkkkkkkkkkkkkkkkkkk",
+        "timestamp": 1790170860,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwsZ5f02zeXDMM2ZwB4AaABAg",
+        "author": "@Maccoygames",
+        "author_id": "UC-EenOj4Ahi59CDZhrstO6g",
+        "text": "Nando expor as hipocrisia do MBL, ao vivo, e os doente fanáticos, criticam o cara como se ele fosse louco.\nEsse fanatismo por politico acaba com nosso País.",
+        "timestamp": 1790170800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugxmf0gq6eNvPmIDhsB4AaABAg",
+        "author": "@MauricioBento-k4x",
+        "author_id": "UCWbx4v8U5RxE4xIZKNV4E8Q",
+        "text": "o cara mostra um monte de vídeos exclusivos onde todos os vídeos são públicos 😂😂😂😂😂😂😂😂",
+        "timestamp": 1790170620,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugxssvlzd6wTmud6Mnx4AaABAg",
+        "author": "@leandromorales3588",
+        "author_id": "UCwqBwcOaA4aRdAag5VbVc9g",
+        "text": "Outro lado\r\n\r\nApós a publicação da reportagem, a ex-companheira do deputado procurou o Brasil de Fato e afirmou que pediu que o arquivamento do processo. Porém, como o Ministério Público é o autor da ação, e a jovem é apresentada como vítima, somente o órgão pode requerer o arquivamento.\r\n\r\nEla também saiu em defesa do deputado estadual. “Guto jamais tentou me forçar a nada. Houve uma briga, houve instabilidade, atravessamos um período difícil e, orientada por um advogado — com quem hoje já não atuo —, agi por impulso”, disse. “O que prevaleceu foi o amor e a proteção à nossa filha”, afirmou. A jovem concluiu dizendo que o parlamentar é “um grande pai” e que sua “filha tem uma mãe presente, amorosa e determinada a defender a dignidade e o futuro dela contra qualquer tentativa de destruição”.\r\n\r\nGuto Zacarias segue sem posicionar sobre a acusação e o processo. O parlamentar chegou a atender as ligações da reportagem, mas não se manifestou. Caso haja um posicionamento, o texto será atualizado.\r\n\r\n*Matéria atualizada em 02 de abril, 13h18.",
+        "timestamp": 1790170560,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwK56rh7nLduuc5U9p4AaABAg",
+        "author": "@davimachado1824",
+        "author_id": "UCg6xV_KUX-faDp8j8x40xPw",
+        "text": "Falem o qur quiser, Nando Moura é um cara genuinamente engraçado lkklk",
+        "timestamp": 1790170500,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwslE_yJAvXu1MlAXZ4AaABAg",
+        "author": "@zecagadoo-t1m",
+        "author_id": "UCTme1MYos12ZLXaSDFKO_dA",
+        "text": "Esse desespero é pq sabe que vai ser preso?",
+        "timestamp": 1790170500,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyetVQE_S3z2W0Yy6V4AaABAg",
+        "author": "@gustavogugu2577",
+        "author_id": "UC6iphCdauQl_06OiCbj3C3A",
+        "text": "nando cool de areia kkkkkkkkk (arthur do val)",
+        "timestamp": 1790170500,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugxj8-UuSnBzmlh0wG54AaABAg",
+        "author": "@Maxgames_26",
+        "author_id": "UC5JRncbwlowQ4Z2akJqINfg",
+        "text": "CLARAMEN6TE O NANDO PRECISA DE TERAPIA",
+        "timestamp": 1790170260,
+        "like_count": 1,
+        "reply_count": 0
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgxvwDi09Yd16bn4AZd4AaABAg",
+        "author": "@PerfectGarou",
+        "author_id": "UCBKoTsSuuZV8M683Cr4hu5w",
+        "text": "13:48 não faça como eu, que só ouve sem ver as imagens KKKKKKKKKK",
+        "timestamp": 1790172540,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyKVBtOWQ6aDZ39As14AaABAg",
+        "author": "@mie_000",
+        "author_id": "UCTqdCe5DU67TQKLZ6fnph-w",
+        "text": "14:24 \"É... acho que tô arrependido?\"\n\n- 3K, Igor.",
+        "timestamp": 1790168400,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxcYOQfO5oLdAZN3_14AaABAg",
+        "author": "@gilbertodc92",
+        "author_id": "UCCfCSMc1puAP3-qYKWMkEEg",
+        "text": "2:50 e to saindo, que maluco insuportável",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugz7oL42gCyaT3sIkGF4AaABAg",
+        "author": "@eduardogoesmkt",
+        "author_id": "UCGa3WAbttgNYGte-4xrNH1g",
+        "text": "13:53 😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂",
+        "timestamp": 1790164800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzI8SOxOif_larpDaV4AaABAg",
+        "author": "@roberttobarros4150",
+        "author_id": "UCuLs5WTdfZASsMIfXgTmI7w",
+        "text": "14:23 😂😂😂 a cara do Igor",
+        "timestamp": 1790164800,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzJsLna89EJE_kRcER4AaABAg",
+        "author": "@matheuswgr",
+        "author_id": "UCwz9ndCQeuuJ3jHMY1_V4Bg",
+        "text": "6:31 fui olha aque os outros deputados estão com 55 servidores lotados e o dele 36",
+        "timestamp": 1790161200,
+        "like_count": 5,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwb1PU3-qmtKAdDS814AaABAg",
+        "author": "@Souosbur",
+        "author_id": "UCgwu3a-bIhj0XHOXuobPTMQ",
+        "text": "13:30 o Igor completamente desconfortável",
+        "timestamp": 1790161200,
+        "like_count": 8,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx2ERMTju44GjgjfSN4AaABAg",
+        "author": "@EuRaulVini",
+        "author_id": "UCsSSIzZ-Sc22YXaEHAygpGw",
+        "text": "13:25 divirta-se no replay",
+        "timestamp": 1790150400,
+        "like_count": 59,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwcZchL6YQOMn-Iog54AaABAg",
+        "author": "@VemSenhorJesus",
+        "author_id": "UCOch_bHtLf-Le8oYQdIt9TQ",
+        "text": "1:30 como é possível alguém tentar matar a filha no ventre por quase um ano se a gravidez só tem 9 meses!???",
+        "timestamp": 1790136000,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxtQNTnqiPu2RfdhyB4AaABAg",
+        "author": "@gabrielarruda2610",
+        "author_id": "UCDdJmlQi3OExzh3rPDFTkSw",
+        "text": "11:11 KKKKKKKKKKKKKKKKKKK",
+        "timestamp": 1790136000,
+        "like_count": 7,
+        "reply_count": 0
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "Ugx2bVrbqQVniAwS5C94AaABAg",
+        "author": "@jonathanandrade6367",
+        "author_id": "UC2Ml0RHk-Sz8y-UoBYloGOA",
+        "text": "Nando Moura está correto, contra provas não há argumentos.\n\nEle está exaltado, pois não está acostumado com podcast há tempos e também está sofrendo ameaças de gente perversa há anos.",
+        "timestamp": 1790172780,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwfsH1dsxCAezocMwt4AaABAg",
+        "author": "@jonathanandrade6367",
+        "author_id": "UC2Ml0RHk-Sz8y-UoBYloGOA",
+        "text": "Achei que Nando iria dar uma tapa na cara do Igor no \" IAiiiiii    Caraalho!\".",
+        "timestamp": 1790172600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxvwDi09Yd16bn4AZd4AaABAg",
+        "author": "@PerfectGarou",
+        "author_id": "UCBKoTsSuuZV8M683Cr4hu5w",
+        "text": "13:48 não faça como eu, que só ouve sem ver as imagens KKKKKKKKKK",
+        "timestamp": 1790172540,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugyp_qqjX-We3jzB-aF4AaABAg",
+        "author": "@PerfectGarou",
+        "author_id": "UCBKoTsSuuZV8M683Cr4hu5w",
+        "text": "Kkkkkkkk nando tá monark lore kkkkkkkk",
+        "timestamp": 1790172420,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx4Y2ekkUtGgpdNdb94AaABAg",
+        "author": "@andrelobosf",
+        "author_id": "UC7p9Q3dv4Jml1Lx10WmgHsw",
+        "text": "ta bom claudia, senta lá!",
+        "timestamp": 1790172360,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwPl50xyyyq7WTAFZ94AaABAg",
+        "author": "@talitaramos6998",
+        "author_id": "UCPwyyO5PuVJahHU8vB2bN9Q",
+        "text": "Parece que esse Renan disse NÃO pra mais um.",
+        "timestamp": 1790172300,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxhQDWwDuMQHATGa954AaABAg",
+        "author": "@andreboechat806",
+        "author_id": "UC2wMArvcmVFfdKUBZcm2-nQ",
+        "text": "Não vota  , não tem direito de falar",
+        "timestamp": 1790171940,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxtXlB6ilwmhHLpTgt4AaABAg",
+        "author": "@EduardoCruz360",
+        "author_id": "UCUcJ7-9HT6rPRpHi2vhac_Q",
+        "text": "Meu irmão Nando Moura pirou mesmo. Acompanhei o início dele no youtube. Ele tinha relevância na época. Até tinha boas opiniões e argumentação. Hoje?? Pqp sem sentido nenhum. Parece que é o desespero por ter se perdido e perdido a relevância que ja teve. Acabou de se enterrar de vez...",
+        "timestamp": 1790171940,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzPVv4pgWxng-Ibud14AaABAg",
+        "author": "@nicksonlescano7224",
+        "author_id": "UCcnuWYoekfK65IRXrrHYa_Q",
+        "text": "Muito bom, Igor tendo flashbacks de guerra quando o Nando começou a gritar \"não é divertido ser naz....??????\" KKKKKKKKKK. Dito isso ele não mentiu sobre o MBL.",
+        "timestamp": 1790171820,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgysrmD8-qe-qRYnpC94AaABAg",
+        "author": "@cezarguto6412",
+        "author_id": "UC1AqFgMUngqLF_ARtnTejbA",
+        "text": "O cara tá surtado de raiva? Tá! Beleza… mas tá só falando verdades, mostrando vídeos e falas dos próprios caras do MBL… e tá cheio de felininhas aqui nos comentários tentando passar pano pra político de estimação e querendo desmoralizar o cara…Bando de vermes!",
+        "timestamp": 1790171760,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzJtGuVp9aCFXGVfFN4AaABAg",
+        "author": "@BeaaaLu",
+        "author_id": "UC_Mt57xHNjrvxhmSudLcTpA",
+        "text": "Ele só está indignado com a insensatez das pessoas em acharem que seus políticos de estimação são os salvadores da pátria, quando esquecem de que o poder de compra tá uma merda, escola uma merda, hospitais uma merda, indústria 0, país miserável, pessoas que não chegam a 15 dias com um salário mínimo e precisam recorrer aos juros ABUSIVOS dos bancos para fechar seu mês, pessoas que apostam o que já não tem em casas de apostas sem garantia de que aquele dinheiro volta numa ânsia de sair daquela situação, enfim, são muitas camadas e vocês acham que ele está louco? Acordem!",
+        "timestamp": 1790171760,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugzm3wPbZZZJ0QuXETF4AaABAg",
+        "author": "@ronaldo45957506",
+        "author_id": "UClyinkZ_RJmymhUgLUivaRg",
+        "text": "Mano, é impossível ouvir esse cara, 30 segundos vc surta",
+        "timestamp": 1790171340,
+        "like_count": 1,
+        "reply_count": 0
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgxNSeq-nngpVeDB-TF4AaABAg.Ab5d6uJwdSaAb5prs-ahdR",
+        "author": "@Neves_G",
+        "author_id": "UC-KOCtSQ9KFapTjf4f0tWag",
+        "text": "Nando acusa os caras de Nazi, mas na época do próprio vídeo que ele critica do Kim no flow, defendeu o japa.\nSe for seguir a lógica do Nando, ele é nazi também. \nO discurso não se sustenta por uma linha de raciocínio.",
+        "timestamp": 1790168400,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxNSeq-nngpVeDB-TF4AaABAg.Ab5d6uJwdSaAb5qboeiUOH",
+        "author": "@rafaelmarques6648",
+        "author_id": "UCFFrmq_faLlbM0az166G-tg",
+        "text": "Brasil está podre e o mbl são os novos Lindbergh, Ciro Gomes , Collor e tantos os da política",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxNSeq-nngpVeDB-TF4AaABAg.Ab5d6uJwdSaAb5r3_BY5be",
+        "author": "@Neves_G",
+        "author_id": "UC-KOCtSQ9KFapTjf4f0tWag",
+        "text": "​ @rafaelmarques6648  são sim, há anos com candidatos eleitos e nenhum esquema de corrupção nas costas, e os que tentaram foram expulsos do movimento. \nSai desse ceticismo barato de velho, pô.",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxNSeq-nngpVeDB-TF4AaABAg.Ab5d6uJwdSaAb5xer2MhJg",
+        "author": "@rafaelmarques6648",
+        "author_id": "UCFFrmq_faLlbM0az166G-tg",
+        "text": "Como o tempo vai vc iria observar manin",
+        "timestamp": 1790171220,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxNSeq-nngpVeDB-TF4AaABAg.Ab5d6uJwdSaAb5yKg3t80R",
+        "author": "@Neves_G",
+        "author_id": "UC-KOCtSQ9KFapTjf4f0tWag",
+        "text": "​ @rafaelmarques6648  estamos observando, o Kim mesmo já tem 8 anos de mandato. \nO Arthur só foi cassado por ser combativo e acabar com privilégio, o áudio foi o pretexto perfeito. \nO próprio Nando falava, na época que investigaram o Kim - O foda é achar.\nO que o Nando tá fazendo é absurdo e por puro ressentimento. Até dois anos atrás ele defendia o MBL com unhas e dentes.",
+        "timestamp": 1790171580,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxNSeq-nngpVeDB-TF4AaABAg.Ab5d6uJwdSaAb5t9Ragd3i",
+        "author": "@ranierea4650",
+        "author_id": "UCsGusMd0g342vobty2GoGhQ",
+        "text": "Kim disse esses dias que todo mundo que fez algo que eles não consideram certo foi expulso do movimento. Eles não expulsaram o Guto pq nunca se importaram com aborto e só não deixam claro isso pra não perder voto . Essa é a única realidade",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxNSeq-nngpVeDB-TF4AaABAg.Ab5d6uJwdSaAb5tlJQsJrL",
+        "author": "@Neves_G",
+        "author_id": "UC-KOCtSQ9KFapTjf4f0tWag",
+        "text": "​ @ranierea4650  cada membro tem direito a sua opinião, mas o partido não apoia ou condiz com a descriminalização do aborto. O Guto errou em cogitar a possibilidade e se prevaricou de fato, que se foda, deve ser expulso. Mas ele não abortou e assumiu o dever como pai, se ele se arrependeu, ótimo!",
+        "timestamp": 1790168400,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxNSeq-nngpVeDB-TF4AaABAg.Ab5d6uJwdSaAb5uqiPkmi2",
+        "author": "@ranierea4650",
+        "author_id": "UCsGusMd0g342vobty2GoGhQ",
+        "text": "​​ @Neves_G quem não abortou foi a mulher, graças ao novo namorado. Se o Guto tivesse o poder teria feito isso. Vcs deveriam lembrar quando fingiam que iam cobrar todos os erros do mbl. Pq aparentemente vcs já esqueceram disso e viraram um nova variância do bolsonarismo",
+        "timestamp": 1790169780,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxNSeq-nngpVeDB-TF4AaABAg.Ab5d6uJwdSaAb5vTyfzbfT",
+        "author": "@Neves_G",
+        "author_id": "UC-KOCtSQ9KFapTjf4f0tWag",
+        "text": "​ @ranierea4650  claro que sim, o Guto levaria ela contra a vontade pra realizar o procedimento. Sai do fake, Nando.",
+        "timestamp": 1790170080,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxNSeq-nngpVeDB-TF4AaABAg.Ab5d6uJwdSaAb5wp3OAqLK",
+        "author": "@ranierea4650",
+        "author_id": "UCsGusMd0g342vobty2GoGhQ",
+        "text": "​ @Neves_G se ele tivesse o poder de fazer isso ele faria. Tá muito desesperado pra defender seu político vagabundo, gadinho inútil. Não é muito diferente dos inuteis defendendo a rachadinha  do Flávio\nNo fim, são iguais e vc tá provando isso muito bem",
+        "timestamp": 1790170800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyR-SmxawzPyfKPqsh4AaABAg",
+        "author": "@brenohenriqe1",
+        "author_id": "UCZLkrU5pzquidxZeVdQ8SMg",
+        "text": "Nando Moura é doente",
+        "timestamp": 1790161200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwCWUNb7Ak17cBpTeZ4AaABAg",
+        "author": "@leoss1515",
+        "author_id": "UCDkCXR6pOjRxg4kB_oDYadQ",
+        "text": "Nando Moura ta obcecado pelo MBL, ele ta doente",
+        "timestamp": 1790161200,
+        "like_count": 42,
+        "reply_count": 0
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgwHC9JVDUeMZx1lRod4AaABAg",
+        "author": "@Oexterminadordegados",
+        "author_id": "UCDLT2aAt2yDsH1D1RUHvs4w",
+        "text": "Nando Moura é um ser abjeto, porém eu não acredito na remissão do Guto Zacarias. O MBL erros em não afastar ele.",
+        "timestamp": 1790164800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyW7HH33iqC4WqtrVV4AaABAg.Ab5heWt35bVAb5pnOB-0nz",
+        "author": "@nunui3602",
+        "author_id": "UCCB8TP8rKX5xP5CFO9q9r4g",
+        "text": "​ @rogeriogomes119 do que adianta atacar o argumento? Tudo que foi falado por esse cara já foi contra argumentado,/desmentido, mas ele continua falando e besta acreditando. Eu já gostei do Nando um dia e sei como é, o que ele falava parecia ser regra. Nunca estava errado, porque eu não via o outro lado. Você só começa a ter pensamento crítico, quando você para de olhar por favoritismo e vai buscar os dois lados da história. Em todas as tretas do Nando, depois que eu parei de adotar sua palavra como verdade e fui atrás do contra argumento, ele nunca esteve certo em nenhuma delas. Ele sempre mentiu e distorceu argumentos, bateu em narrativas, quando o seu \"oponente\" já tinha respondido, mas ninguém ia lá ver a resposta do cara que o Nando estava massacrando, né? Daí fica fácil. Enfim, mal caráter e quem ainda segue ele, é idólatra.",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugyp1ZcRx5ZKGkB6U5Z4AaABAg",
+        "author": "@ricardobrenner4554",
+        "author_id": "UC70Z1_lVTIThYbPgX9nkOPA",
+        "text": "Nando moura e muito desequilibrado, mas dito isso.\n Ele mostrou varias provas sobre os integrantes do MBL, se você vê tudo isso e não encherga nada....\nJá reparei outra coisa, comparem os comentarios em outro corte, os bots se repetem assim como qualquer liver, são mesmos bots do MBL.",
+        "timestamp": 1790161200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxNSeq-nngpVeDB-TF4AaABAg.Ab5d6uJwdSaAb5uqiPkmi2",
+        "author": "@ranierea4650",
+        "author_id": "UCsGusMd0g342vobty2GoGhQ",
+        "text": "​​ @Neves_G quem não abortou foi a mulher, graças ao novo namorado. Se o Guto tivesse o poder teria feito isso. Vcs deveriam lembrar quando fingiam que iam cobrar todos os erros do mbl. Pq aparentemente vcs já esqueceram disso e viraram um nova variância do bolsonarismo",
+        "timestamp": 1790169780,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugxlj59leYEcXnM8CiZ4AaABAg.Ab4mqDAIR8kAb5dJ0Tr1GQ",
+        "author": "@wndesigner4995",
+        "author_id": "UCJ1vopayCn8jIPSDrO06vBA",
+        "text": "​ @LeonioDetonados cara nada que eu fale vai mudar sua opinião pois você e toda essa galera já tem uma paixão cega pelo movimento, não sei qual a sua idade, provavelmente é alguém mais jovem que eu, mas esse não é o ponto, o ponto é que eu consigo olhar pro petismo e apontar os erros, olhar pro bolsonarismo e apontar os erros, e olhar pro MBL e apontar erros que vocês não conseguem, tudo o que vocês desdenham e amenizam sobre o MBL é a mesma coisa que os petistas e bolsonaristas fazem quando o candidato deles são cobrados.\n\nSer bom em um debate não significa estar certo, existem estratégias pra se ganhar uma discussão sem precisar ter a razão. Mas isso você irá ver com o passar do tempo, assim como ex membros do MBL aprenderam e saíram do movimento por falta de coerência.",
+        "timestamp": 1790161200,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugxlj59leYEcXnM8CiZ4AaABAg.Ab4mqDAIR8kAb5g0WiaMSb",
+        "author": "@KevinMCruzP",
+        "author_id": "UCto43trx4FsHQujQwNhJRQw",
+        "text": " @wndesigner4995  \"Eu consigo, vocês não conseguem\", teu narcisismo perde toda predibilidade, \"eu sou o bom aqui e vocês tudo alienado\", \"não sei qual a sua idade, provavelmente é alguém mais jovem que eu\", que ar de superioridade você tem jovem, uma coisa é saber que todo mundo é humano e comete erros, inclusive nós, inclusive já que você se considera velho, quanto mais velho, mais erros você tem cometido, o fato de que renan e sua turma tem ficha limpa e teus candidatos não tem está aí, agora quer votar em corrupto, fica a vontade, lamentavelmente tem essa possibilidade, mas bata no peito que vai votar em corrupto, sem medo, grita aí na tua cadeira, vou votar em corrupto.",
+        "timestamp": 1790161200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugxlj59leYEcXnM8CiZ4AaABAg.Ab4mqDAIR8kAb5uCMfai9T",
+        "author": "@wndesigner4995",
+        "author_id": "UCJ1vopayCn8jIPSDrO06vBA",
+        "text": "​ @KevinMCruzP mas vocês quem? É isso que não entendi, você não sabe qual é meu posicionamento político e já me taxou como defensor de políticos corruptos, me fala, qual foi o político que eu defendi? E não adianta tentar me taxar de vitimista, ou de qualquer coisa, o fato é, o partido que você defende está envolvido com muita coisa errada, inclusive tem acusações de envolvimento com neo nazistas, e vocês não vão em busca de informações, a fonte de informações de vocês é o próprio partido. \n\nRenan foi acusado de tal coisa\n\nPessoa inteligente: vou averiguar os fatos, buscar fontes e ver se isso tem veracidade\n\nAlienado: deixa eu verificar o que o Renan respondeu sobre isso, se não o Renan, talvez o partido, mas alguém do MBL vai refutar essa acusação e ainda vão mitar, ou maquiar a acusação e devolver com um: eles são corruptos por isso não podem nos atacar.",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyVvbxmdf0SKNTmrC94AaABAg.Ab4mVH22_sYAb5hR_RwM8L",
+        "author": "@MuySe",
+        "author_id": "UCJ1GI-D0drp9gNRWRkyoINA",
+        "text": "De onde você tirou que ele não denunciou? O primeiro vídeo dele falando sobre essa ligação do MBL com pessoas de vertente eugenista/nazista, menciona algumas denuncias em processo. \n\nVocês, felinas, só atacam espantalhos. Não sabem nem que dia é hoje.",
+        "timestamp": 1790164800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgxGbEvpWq6UvUwO-fJ4AaABAg",
+        "author": "@WBorges08",
+        "author_id": "UC4hw8L8umXtr38NDmVAFvpw",
+        "text": "Caralho!! Sabe quando um maluco para você na rua, vc fica sem assunto e doido pra aparecer alguém pra te tirar dali?  Foram convidar um doido pro programa pra ele fazer extensão do canal dele...  Dando chilique, berros, fazendo imitações sem graça...\nIgor se fudeu nessa 😂😂",
+        "timestamp": 1790132400,
+        "like_count": 3,
+        "reply_count": 0
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@gladstonedelfino",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "😮"
+      },
+      {
+        "autor": "@Heuler-d5v",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 16,
+        "emoji_puro": true,
+        "texto": "😅😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂"
+      },
+      {
+        "autor": "@jd825",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "😂😂😂"
+      },
+      {
+        "autor": "@lukebasso85",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 27,
+        "emoji_puro": false,
+        "texto": "KKKKKKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@VemSenhorJesus",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 4,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂"
+      },
+      {
+        "autor": "@pedrohenriquebatista1862",
+        "likes": 0,
+        "h_char": 0.5,
+        "chars": 9,
+        "emoji_puro": false,
+        "texto": "Kkkkkkkkk"
+      },
+      {
+        "autor": "@viniciusalexandre3941",
+        "likes": 0,
+        "h_char": 0.72,
+        "chars": 5,
+        "emoji_puro": false,
+        "texto": "Kkkkk"
+      },
+      {
+        "autor": "@al4nfelip665",
+        "likes": 0,
+        "h_char": 0.72,
+        "chars": 121,
+        "emoji_puro": false,
+        "texto": "A cara do Igor kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@gabrielarruda2610",
+        "likes": 0,
+        "h_char": 0.89,
+        "chars": 25,
+        "emoji_puro": false,
+        "texto": "11:11 KKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@eduardogoesmkt",
+        "likes": 0,
+        "h_char": 1.92,
+        "chars": 29,
+        "emoji_puro": false,
+        "texto": "13:53 😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@matheusroberto2076",
+        "likes": 0,
+        "h_char": 5.06,
+        "chars": 419,
+        "emoji_puro": false,
+        "texto": "@cov @covinhas137  com a polícia já chegado, PROVADO EM ÁUDIO PELA CADELINHA DELE QUERENDO ASSASSINAR UMA PESSOA! Quem disse que é roubo e pegou fundão? A missão era contra e depois se explicou falou que ia pegar e pegou oq tem d errado? Votar com o PT todo mundo vota imbecil se não, não existe projeto nenhum, mas você é pobretão e tá passando pano pra quem só lucro com a desgraça alheia? Pqp é pior doque imaginado…"
+      },
+      {
+        "autor": "@73bayer",
+        "likes": 0,
+        "h_char": 4.85,
+        "chars": 2016,
+        "emoji_puro": false,
+        "texto": "verba de Gabinete do deputado estadual Guto Zacarias   ?\n     O deputado estadual Guto Zacarias (União Brasil) destacou-se na Assembleia Legislativa de São Paulo (Alesp) por registrar um dos menores volumes de gastos com a verba de gabinete, totalizando cerca de R$ 47.419,63 em levantamentos divulgados sobre o exercício de 2023, o que o colocou entre os parlamentares mais econômicos da Casa.Detalhes dos Gastos e EstruturaValor Gasto: R$ 47.419,63 (referente ao período inicial de mandato avaliado pela Revista Oeste).Posição no Ranking: Considerado o deputado mais econômico em relatórios de transparência de gastos de gabinete daquele período.Equipe de Servidores: O gabinete conta com lotação registrada de servidores para o auxílio nas atividades parlamentares e fiscalizatórias na Alesp.Consulta de Contas: Os detalhes e comprovantes de cada despesa mensal reembolsada podem ser acompanhados diretamente na página de Prestação de Contas da Alesp.Assembleia Legislativa do Estado de São PauloDep. Guto Zacarias - AlespGuto, movido pelos ideais de defesa da educação pública de qualidade, do combate ao corporativismo e à ideologia progressista, ingressou no Movimento Brasil Liv...Assembleia Legislativa do Estado de São PauloLotação dos ServidoresLotação: GABINETE DEP. GUTO ZACARIAS Total: 35 servidores Servidores: ADRIANO RIBEIRO NASCIMENTO, ANDRÉ ANDRADE SILVA PEREIRA, ARTHUR CAETANO CAMPOS, BENJAMIN D...Revista OesteAlesp: os gastos da verba de gabinete da assembleia - Revista Oeste5 de abr. de 2024 — Veja quanto cada deputado estadual gastou da verba de gabinete. Foto do autor Cristyan Costa. Cristyan Costa. 05 abr 2024 - 11h19 | 2min de leitura. Formado em ...Assembleia Legislativa do Estado de São PauloPrestação de Contas dos Deputados - AlespPara desenvolverem plenamente seu papel de fiscalização dos atos do Executivo e defenderem os interesses da população, os deputados estaduais têm direito a uma ...YouTube·Jovem Pan News2mDeputados estaduais em SP gastam mais de R$ 32 milhões em 2023"
+      },
+      {
+        "autor": "@caiofischersantana805",
+        "likes": 0,
+        "h_char": 4.77,
+        "chars": 266,
+        "emoji_puro": false,
+        "texto": "​ @LUBRAX15W40  errado em que? Nando Moura provou todas as afirmações que ele fez usando o conteúdo do próprio MBL e seus membros. Inclusive ele tem postado TODAS as decisões judiciais, favoráveis e contrárias... Agora quero que você explique em que ele está errado?"
+      },
+      {
+        "autor": "@dan_alighieri",
+        "likes": 0,
+        "h_char": 4.73,
+        "chars": 52,
+        "emoji_puro": false,
+        "texto": " @NYCK_CG  Vamos questionar TUDO!!! (menos o MBL...)"
+      },
+      {
+        "autor": "@odiasdan",
+        "likes": 0,
+        "h_char": 4.72,
+        "chars": 138,
+        "emoji_puro": false,
+        "texto": "Fontes do Nando: IMBP (Instituto Minha Bunda de Pesquisa). Tem denúncia, coloca no MP e vê se ganha. Dá última vez acabou perdendo, não é?"
+      },
+      {
+        "autor": "@TulioTorres",
+        "likes": 0,
+        "h_char": 4.71,
+        "chars": 103,
+        "emoji_puro": false,
+        "texto": "Esse cara é um LOUCO PERIGOSO. A CADEIA ESTA PRÓXIMA e vai ser lindo ver esse canalha atrás das grades."
+      },
+      {
+        "autor": "@likefatherandson",
+        "likes": 0,
+        "h_char": 4.67,
+        "chars": 411,
+        "emoji_puro": false,
+        "texto": " @LUBRAX15W40  Na verdade o vídeo do MBL só expõe a Glenda e criam, repito, CRIAM uma narrativa para colocar o Nando como se fosse o chefão mas pelo óbvio vc e os outros idiotas lambedores de políticos não perceberam algo tão nítido.... Só a narrativa já te levou ao erro né animal de tetas kkkkkkk O Nando afirma com próvas ano após anos e daí uma mera narrativa já te leva goela abaixo na sua ignorância kkkkk"
+      },
+      {
+        "autor": "@drielisantana1186",
+        "likes": 0,
+        "h_char": 4.64,
+        "chars": 849,
+        "emoji_puro": false,
+        "texto": "Eu gosto do plano de Governo da Missão , os projetos políticos deles são bons , os argumentos deles tem coerência pra mim. Quando aparecer escândalo de corrupção ,ai posso rever meu voto em relação ao partido, dependendo da decisão que eles tomar em relação ao corrupto  encontrado .. agora se for um esquema que envolve TODO o partido ... Vou ter continua procurando candidatis, que queira   fazer algo diferente , independente do partido ( CASO ISSO SE CONCRETIZE NO FUTURO COM O PARTIDO MISSÃO ).\nPois já vi governos e prefeito fazer bons trabalhos mesmo seus partidos tendo alguns com histórico de corrupção na política nacional.\n\nE outra não temos opinião sobre a vida pessoal da maioria pq não expõe seus pensamentos e opiniões ou publicamente assim com os integrantes do MBL/ Missão fazem , então temos  conceitos superficiais sobre ou outros"
+      },
+      {
+        "autor": "@ricardodesouzaleles8640",
+        "likes": 0,
+        "h_char": 4.63,
+        "chars": 153,
+        "emoji_puro": false,
+        "texto": "​ @covinhas137 quero que Nando MBL se explodam. A salvação é individual, foque em melhorar sua vida e não espere nada de política. O Brasil não tem jeito"
+      },
+      {
+        "autor": "@paulopalmeiraa",
+        "likes": 0,
+        "h_char": 4.63,
+        "chars": 167,
+        "emoji_puro": false,
+        "texto": " @pedroguarilha2100  mano eu vejo que o Nando exagera mais foi foda o GUTO FOI UM  PUTA HIPOCRITA isso não da pra negar oquanto as pessoas sao mentirosas nas cameras ."
+      }
+    ]
+  }
+}

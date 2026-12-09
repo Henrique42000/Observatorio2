@@ -1,0 +1,777 @@
+{
+  "video_id": "7B2vRu406-U",
+  "gerado_em": "2026-12-09 01:19:32 BRT",
+  "total_comentarios": 440,
+  "autores_unicos": 338,
+  "duracao_video_seg": 917,
+  "curtidas": {
+    "coletado": true,
+    "total_likes": 1597,
+    "media": 3.63,
+    "mediana": 0,
+    "maximo": 248,
+    "gini": 0.909,
+    "pct_zero_likes": 61.4,
+    "concentracao_top5_pct": 44.6,
+    "concentracao_top10_pct": 60.6,
+    "concentracao_top10pct_pct": 85.4
+  },
+  "threads": {
+    "comentarios_raiz": 293,
+    "respostas": 147,
+    "taxa_resposta_pct": 33.4,
+    "raizes_com_resposta": 44,
+    "max_respostas_em_uma_raiz": 22,
+    "top_raizes": [
+      {
+        "raiz_id": "Ugz__2zlOeejm5rnlPp4AaABAg",
+        "autor_raiz": "@andreaaparecida1779",
+        "respostas": 22,
+        "texto_raiz": "Ele chamou ela pra briga e se ferrou amei ."
+      },
+      {
+        "raiz_id": "Ugx-gdhFHdCYdbZMuo54AaABAg",
+        "autor_raiz": "@AlyssonWilyan-s1r",
+        "respostas": 12,
+        "texto_raiz": "Quando deu o tapa na mesa, já  iniciou a briga."
+      },
+      {
+        "raiz_id": "UgwgAWKQveUQKCAnXNN4AaABAg",
+        "autor_raiz": "@AdemirTrindade-v8x",
+        "respostas": 12,
+        "texto_raiz": "Independente d quem seja agressão física tem q ter punição mais aqui é Brasil, infelizmente as leis não são justas"
+      },
+      {
+        "raiz_id": "UgwOIE6AgXoZ6gM3TZd4AaABAg",
+        "autor_raiz": "@JeffWeynne",
+        "respostas": 9,
+        "texto_raiz": "Tentativa de assassinato com um megafone 😂"
+      },
+      {
+        "raiz_id": "Ugxj4yvYBb80mZeUtQl4AaABAg",
+        "autor_raiz": "@DannyMúsicaOficial",
+        "respostas": 9,
+        "texto_raiz": "O cara deu um porradao na mesa pra dar uma de machão e depois que o contato chegou ele se faz de vítima ahh pelo amor né"
+      },
+      {
+        "raiz_id": "UgyRlsl4oBKZyW86CfF4AaABAg",
+        "autor_raiz": "@glaubersilva8013",
+        "respostas": 9,
+        "texto_raiz": "Esses caras do MBL/MIJAO são patéticos mesmo, \"tentativa de assassinato\"? 🤣🤣🤣"
+      },
+      {
+        "raiz_id": "UgysXXcFXswrJ9d6cFR4AaABAg",
+        "autor_raiz": "@AnaizaAndrade-y8i",
+        "respostas": 6,
+        "texto_raiz": "Tentativa de assassinato foi engraçado de mais kakkakakakakkakakakakkaka"
+      },
+      {
+        "raiz_id": "Ugxt207E2CRVKrc8R4V4AaABAg",
+        "autor_raiz": "@LLLLLLLLLLLLCCC",
+        "respostas": 6,
+        "texto_raiz": "Resumindo..... \n\n(Léo)> Art. 2º-A. Injuriar alguém, ofendendo-lhe a dignidade ou o decoro, em razão de raça, cor, etnia ou procedência nacional [estendido pelo STF à identidade de gênero e orientação sexual].\r\nPena: reclusão, de 2 (dois) a 5 (cinco) anos, e mu"
+      },
+      {
+        "raiz_id": "UgxJMQc-5EZAFdeOZlZ4AaABAg",
+        "autor_raiz": "@lissandrocordeiro4715",
+        "respostas": 5,
+        "texto_raiz": "Agrediu e precisa pagar na justiça."
+      },
+      {
+        "raiz_id": "Ugw2EeGIG_8I5jOxp5x4AaABAg",
+        "autor_raiz": "@vaniadesouza4631",
+        "respostas": 4,
+        "texto_raiz": "Gente abusada tem que levar na cara mesmo."
+      }
+    ]
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 330,
+      "escarnio": 91,
+      "tecnico": 11,
+      "elogio": 8
+    },
+    "percentual": {
+      "neutro": 75,
+      "escarnio": 20.7,
+      "tecnico": 2.5,
+      "elogio": 1.8
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Megafone / Agressão Física",
+      "mencoes": 103,
+      "likes_acumulados": 595
+    },
+    {
+      "ator": "Malévola Alves",
+      "mencoes": 51,
+      "likes_acumulados": 107
+    },
+    {
+      "ator": "Polícia / Justiça / Lei",
+      "mencoes": 37,
+      "likes_acumulados": 29
+    },
+    {
+      "ator": "Engenheiro Léo",
+      "mencoes": 30,
+      "likes_acumulados": 44
+    },
+    {
+      "ator": "Nando Moura",
+      "mencoes": 27,
+      "likes_acumulados": 41
+    },
+    {
+      "ator": "Transfobia / Pauta Trans",
+      "mencoes": 19,
+      "likes_acumulados": 17
+    },
+    {
+      "ator": "MBL / Missão",
+      "mencoes": 8,
+      "likes_acumulados": 78
+    },
+    {
+      "ator": "Redpill / Conservadores",
+      "mencoes": 8,
+      "likes_acumulados": 12
+    },
+    {
+      "ator": "Pablo Marçal / Datena",
+      "mencoes": 3,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Bolsonaro / Bolsonarismo",
+      "mencoes": 1,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "Nikolas Ferreira",
+      "mencoes": 1,
+      "likes_acumulados": 6
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 0,
+    "comentarios_distintos": 0,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": []
+  },
+  "entropia": {
+    "h_char_media": 3.61,
+    "h_char_mediana": 3.83,
+    "abaixo_limiar_sintetico": 17,
+    "reacao_afetiva_sem_conteudo": 16
+  },
+  "brigading": {
+    "aplicavel": false,
+    "resolucao_mediana_seg": 604800,
+    "minutos_distintos": 0,
+    "media_por_minuto": 0,
+    "picos_z_maior_3": [],
+    "motivo": "resolução de 604800s impede leitura por minuto nos comentários permanentes"
+  },
+  "reviravoltas_ironicas": [],
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "Ugz__2zlOeejm5rnlPp4AaABAg",
+        "author": "@andreaaparecida1779",
+        "author_id": "UCJP_YMoJFN8XeRrR7RTT62A",
+        "text": "Ele chamou ela pra briga e se ferrou amei .",
+        "likes": 248,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwOIE6AgXoZ6gM3TZd4AaABAg",
+        "author": "@JeffWeynne",
+        "author_id": "UCnN83c4ETOWXT7QbzgouRdg",
+        "text": "Tentativa de assassinato com um megafone 😂",
+        "likes": 167,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugw2EeGIG_8I5jOxp5x4AaABAg",
+        "author": "@vaniadesouza4631",
+        "author_id": "UCpAyesKQH9xiSV7bQjs80lg",
+        "text": "Gente abusada tem que levar na cara mesmo.",
+        "likes": 122,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwO-WewWb4K8ghb79R4AaABAg",
+        "author": "@FabricioVanBrant",
+        "author_id": "UCuqimpOEyXoqwvt5PM9eeew",
+        "text": "Não é ele que gosta de agredir? O mundo da voltas❤ Primeiro é tapa na cara, e depois é prendeu matou 😂",
+        "likes": 92,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas (editado)"
+      },
+      {
+        "id": "UgysXXcFXswrJ9d6cFR4AaABAg",
+        "author": "@AnaizaAndrade-y8i",
+        "author_id": "UC1nTMHixTdSHi6fSU7uWzuA",
+        "text": "Tentativa de assassinato foi engraçado de mais kakkakakakakkakakakakkaka",
+        "likes": 84,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugx-gdhFHdCYdbZMuo54AaABAg",
+        "author": "@AlyssonWilyan-s1r",
+        "author_id": "UCrx70PB5OiMs3GkirVSwhyQ",
+        "text": "Quando deu o tapa na mesa, já  iniciou a briga.",
+        "likes": 70,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyRlsl4oBKZyW86CfF4AaABAg",
+        "author": "@glaubersilva8013",
+        "author_id": "UCYaN1HYWtu-K5Bkd4wirC_g",
+        "text": "Esses caras do MBL/MIJAO são patéticos mesmo, \"tentativa de assassinato\"? 🤣🤣🤣",
+        "likes": 66,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgygYBuATL9h1tUvpTF4AaABAg",
+        "author": "@Hugochico2",
+        "author_id": "UCaVP3U00TrFbUhI8XcLA8aA",
+        "text": "O doido só é doido até achar um mais doido que ele",
+        "likes": 47,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyH2-HpGxyTpTKNqvJ4AaABAg",
+        "author": "@andreaaparecida1779",
+        "author_id": "UCJP_YMoJFN8XeRrR7RTT62A",
+        "text": "Bem feito pra ele gostei",
+        "likes": 38,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzrE6lhSd3g6uJ7rdx4AaABAg",
+        "author": "@marcelachristo",
+        "author_id": "UCvUpbK1fQresgpjh1Aby8SA",
+        "text": "A pessoa estabelece o limite: “Aceito conversar e debater desde que não me desrespeite.” \nA outra vai lá e desrespeita, quem tá ao redor aplaude. O que não foi mencionado é que antes de bater na mesa, o sem noção ENCOSTA nela e ela pede mais de três vezes pra ele não encostar nela, e ai ELE fica nervoso e bate na mesa. Ele pediu o contato e o contato veio. \nAlém disso ai tudo, desrespeitou ela nas falas o tempo todo, se referindo a ela no masculino. Depois que apanhou, só xingou ela no feminino. Que engraçado…",
+        "likes": 33,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugxx7kmEAQ9Qoq2ia7F4AaABAg",
+        "author": "@naturepeaceandlife",
+        "author_id": "UCMPmfwI7C43gg3jUHwZwzcg",
+        "text": "Parabéns Malévola kkkkkkkk da nele",
+        "likes": 31,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugw5wwLUcvXy92s5wN14AaABAg",
+        "author": "@kennedyOliveira1010",
+        "author_id": "UCP0-gHzYUAgzQ6oPjYqARCQ",
+        "text": "O mesmo quando deu um tapa na cara do mando Moura achou bom , agora ele que lasque estou pela treta não chora não 😂😂😂😂",
+        "likes": 26,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugxj4yvYBb80mZeUtQl4AaABAg",
+        "author": "@DannyMúsicaOficial",
+        "author_id": "UCMNWCp53_4n2LGUHndDJY_w",
+        "text": "O cara deu um porradao na mesa pra dar uma de machão e depois que o contato chegou ele se faz de vítima ahh pelo amor né",
+        "likes": 25,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyWjNEFmsfgdHHjDgl4AaABAg",
+        "author": "@gloomysunday8242",
+        "author_id": "UCc-243_Bi6y7QDuKQrxAYgw",
+        "text": "Não foi agressão, foi educação",
+        "likes": 24,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxHAqMU3W14BAMC-FB4AaABAg",
+        "author": "@Suzz627",
+        "author_id": "UCGFu7Lxh4lK2nS_jHO8z2HQ",
+        "text": "Quanto mi-mi-mi,  ele só levou uma na cara.",
+        "likes": 23,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwEBhvljP63J-Q2ILh4AaABAg",
+        "author": "@Marcusrafaelfet",
+        "author_id": "UC5taIQfiw2llfxr2Lk1WdNg",
+        "text": "Não existe dialogo com quem é contra o nosso direito de existir. Quem começou a agressão foi o Eng, primeiro verbalmente negando a identidade dela, depois batendo na mesa e ainda chamou pra cima dizendo que os dois tem a \"mesma força\", aí quando levou ficou chorando. Apanhou foi pouco.",
+        "likes": 20,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas (editado)"
+      },
+      {
+        "id": "Ugz__2zlOeejm5rnlPp4AaABAg.AdWRO0YAWKPAdXBwC4Eq8W",
+        "author": "@antoniooliveira5548",
+        "author_id": "UCqGEk6eB4LiSZ2tKtycZ9tg",
+        "text": "Exatamente, deu tapa na mesa e achou que não ia dar nada, agora é tentativa de assassinato kkkkkkkkk \nLogo quem defende aborto, \"prendeu matou\", entre outras coisas absurdados... malévola tbm é outro ser humano desprezível, nessa briga, os dois que se matem",
+        "likes": 20,
+        "timestamp": 1795277545,
+        "parent_id": "Ugz__2zlOeejm5rnlPp4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyRU762muBRR8RpHvR4AaABAg",
+        "author": "@bruno.roxstar",
+        "author_id": "UCCfIcFBv8SgDyhla5isJfeg",
+        "text": "A violência de um lado pode, do outro não. Se fosse o eng Leo tirando sangue da Malévola dlentaria na cadeia hoje",
+        "likes": 15,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwgAWKQveUQKCAnXNN4AaABAg.AdWKMO_OatqAdWLMeOHcQ-",
+        "author": "@Rafaelstay",
+        "author_id": "UClJ7gZfnfkN38xm9hm0TiRg",
+        "text": "Nesse caso não tem que ter punição nenhuma.\nEsses tempos ele bateu na cara do Nando moura por nada e agora o karma pegou ele de jeito.",
+        "likes": 14,
+        "timestamp": 1795277545,
+        "parent_id": "UgwgAWKQveUQKCAnXNN4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyCiFGujVYvufPn9kN4AaABAg",
+        "author": "@INGLÊSemUMflash",
+        "author_id": "UCBXpzYf_mXZcU9M-il8ZEiA",
+        "text": "Viu sanguinho e já achou q iria morrer 🫣",
+        "likes": 13,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugy3hv-pzygSB6OHJeh4AaABAg",
+        "author": "@charlesleitebr",
+        "author_id": "UCc95kQ-eOTADYQbIAIFGYeg",
+        "text": "Se fosse o contrário já sabemos oq iria acontecer..... Mais algumas classes tem privilégio né.....enfim Brasil...",
+        "likes": 13,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas (editado)"
+      },
+      {
+        "id": "UgwgAWKQveUQKCAnXNN4AaABAg",
+        "author": "@AdemirTrindade-v8x",
+        "author_id": "UC_4FwAXDUKjLcdWoJ7pO9eQ",
+        "text": "Independente d quem seja agressão física tem q ter punição mais aqui é Brasil, infelizmente as leis não são justas",
+        "likes": 12,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxJMQc-5EZAFdeOZlZ4AaABAg",
+        "author": "@lissandrocordeiro4715",
+        "author_id": "UCZDMeq8bsQUQcNVrU9qIFHg",
+        "text": "Agrediu e precisa pagar na justiça.",
+        "likes": 12,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzoCuJVvcAFMa0ZfIl4AaABAg",
+        "author": "@KarinaBueno-g6k",
+        "author_id": "UCFncc0E7PWjc9e_3j4PsIJw",
+        "text": "Tentativa de assassinato foi foda kkkkkkkkkkkkkk",
+        "likes": 11,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyqNoBao3egR7Vbp7p4AaABAg",
+        "author": "@gundamzerostrike",
+        "author_id": "UCNi7rBk3ellcUSGnciNR9tA",
+        "text": "Achei foi pouco. Tinha que fazer igual com o Pablo e jogar a cadeira.",
+        "likes": 10,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas (editado)"
+      }
+    ],
+    "com_timestamp": [],
+    "sem_likes": [
+      {
+        "id": "UgwwfVpyjd_BxM1qai14AaABAg",
+        "author": "@tonisouza26",
+        "author_id": "UCWgTqfVXqUNqI1HoQHeM6qg",
+        "text": "Eu assisti esse cara lá em 2009, fazendo unbox do PS3. Ver o que ele se tornou hoje é de dar pena.",
+        "likes": 0,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzHLHthTBdoKoruObp4AaABAg",
+        "author": "@Eloah-k1w9e",
+        "author_id": "UCxG9fQAIIvE4Bfc1RYzi2Vw",
+        "text": "Ele falando assassinato me pegou 😂😂😂😂",
+        "likes": 0,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyCV4v9eCDznbWgErR4AaABAg",
+        "author": "@rebittencourt8244",
+        "author_id": "UC_8uybtHlBydFzyJlUJUs1w",
+        "text": "Quando vai sair esse vídeo pelo amor",
+        "likes": 0,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwC5H-1V1HMuRAsbDF4AaABAg",
+        "author": "@Nandinha-j2y",
+        "author_id": "UC0uV_2C3VO2FpsM8akihdnQ",
+        "text": "Queria assistir esse podcast inteiro. Alguém sabe como acho pra assistir?",
+        "likes": 0,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzBWFeubp_v1Ia16gt4AaABAg",
+        "author": "@diegolima4100",
+        "author_id": "UCrJ82kR_nmQp2dpRmWpAeDw",
+        "text": "Coloca o quadro do seu vídeo maior, pois está pequeno ver sua cara reagindo no vídeo",
+        "likes": 0,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxiFXQZpffUTiMXxAJ4AaABAg",
+        "author": "@ProfessorPrótonOficial",
+        "author_id": "UCdgGeLF7lSFRTDmi67UZQTQ",
+        "text": "Caraça essa mulher tem a força de um homem. Incrível 😮",
+        "likes": 0,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzE4D1So36eXdXUn4d4AaABAg",
+        "author": "@JoãoAlves-y4z",
+        "author_id": "UCyQ8HGzyKHdtmFyM_Zz7wcQ",
+        "text": "Mano aonde está o vídeo pra assistir",
+        "likes": 0,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgztVaxihSAlvU1uMbV4AaABAg",
+        "author": "@arnaldobraga2115",
+        "author_id": "UCYaHYJLAZEQ4BZdZ0l1JuuA",
+        "text": "Palavras não ferem fisicamente, no entanto ferem mentalmente.",
+        "likes": 0,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzaZ8pRnNC34s3ZCsN4AaABAg",
+        "author": "@fellipeaguilar1492",
+        "author_id": "UCOj-Y86ldpQu7TRXa2Cpbug",
+        "text": "Arremesso de handebol, teria sido golaço",
+        "likes": 0,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxDX8xStTM2YFtUk9t4AaABAg",
+        "author": "@KatharinaZanata",
+        "author_id": "UCQSS1ZCFtU4soHygOjBFZYw",
+        "text": "“Tentativa de assassinato” KAKAKAKKKKKKAKAKAKKAKAKAKAK",
+        "likes": 0,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgycgBVNH1rQDw0lbfp4AaABAg",
+        "author": "@oannestavares3586",
+        "author_id": "UCreB5TT3QNBLksMN9VoTXFw",
+        "text": "Esse tipo de atitude da Malévola só atrai ainda mais aquilo que esses movimentos identitários tanto quer combater, ódio.",
+        "likes": 0,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugz0xdPlk9JuAg__o-p4AaABAg",
+        "author": "@OliverWo-t8u",
+        "author_id": "UC4HGwpivhYp3oh-EqCbtE6Q",
+        "text": "“Tentativa de assassinato” KKKKKKKKKKKKKKKKKKKKK",
+        "likes": 0,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgzE4D1So36eXdXUn4d4AaABAg",
+        "author": "@JoãoAlves-y4z",
+        "author_id": "UCyQ8HGzyKHdtmFyM_Zz7wcQ",
+        "text": "Mano aonde está o vídeo pra assistir",
+        "likes": 0,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgztVaxihSAlvU1uMbV4AaABAg",
+        "author": "@arnaldobraga2115",
+        "author_id": "UCYaHYJLAZEQ4BZdZ0l1JuuA",
+        "text": "Palavras não ferem fisicamente, no entanto ferem mentalmente.",
+        "likes": 0,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzaZ8pRnNC34s3ZCsN4AaABAg",
+        "author": "@fellipeaguilar1492",
+        "author_id": "UCOj-Y86ldpQu7TRXa2Cpbug",
+        "text": "Arremesso de handebol, teria sido golaço",
+        "likes": 0,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxDX8xStTM2YFtUk9t4AaABAg",
+        "author": "@KatharinaZanata",
+        "author_id": "UCQSS1ZCFtU4soHygOjBFZYw",
+        "text": "“Tentativa de assassinato” KAKAKAKKKKKKAKAKAKKAKAKAKAK",
+        "likes": 0,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyoGf4UXvjxc8N0SWt4AaABAg",
+        "author": "@Dimas_Paiva",
+        "author_id": "UCuz87TRxibDMu1sasTmpbgg",
+        "text": "Que maravilha 😅",
+        "likes": 0,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxD_8RFlVj3PjsSSxZ4AaABAg",
+        "author": "@haroncruz7130",
+        "author_id": "UCBu5UfEJCQB1YPc6m7kPKTQ",
+        "text": "Eu ameeei ele mereceuu",
+        "likes": 0,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgycgBVNH1rQDw0lbfp4AaABAg",
+        "author": "@oannestavares3586",
+        "author_id": "UCreB5TT3QNBLksMN9VoTXFw",
+        "text": "Esse tipo de atitude da Malévola só atrai ainda mais aquilo que esses movimentos identitários tanto quer combater, ódio.",
+        "likes": 0,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugz0xdPlk9JuAg__o-p4AaABAg",
+        "author": "@OliverWo-t8u",
+        "author_id": "UC4HGwpivhYp3oh-EqCbtE6Q",
+        "text": "“Tentativa de assassinato” KKKKKKKKKKKKKKKKKKKKK",
+        "likes": 0,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxhgS3PqpiWPRBuRNJ4AaABAg",
+        "author": "@AlessandroBarreto-vk9qb",
+        "author_id": "UCEXI5ry8y5s-30FeopaSbFQ",
+        "text": "Esse macho que se apelida de malevolo é cabuloso kkk",
+        "likes": 0,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwtMIpA8EpoZJSeew54AaABAg",
+        "author": "@VidaNew-x5w",
+        "author_id": "UCY5AEygBd93h-qppqe4-elA",
+        "text": "Esse Band aid me pegou kkkk",
+        "likes": 0,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwQRhCIXYY2s8h0vAd4AaABAg",
+        "author": "@antoniorobertogiraofilho",
+        "author_id": "UCK6bQPRwZgbONrnxJ06s0Nw",
+        "text": "Tem que ir pro octógono, vão fazer sucesso!",
+        "likes": 0,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwD0MCRUd1cMoqKGzx4AaABAg",
+        "author": "@KhyanDiniz",
+        "author_id": "UC-bVh8kJbJz7LTfPNj0uQgA",
+        "text": "O melhor remédio pra um doido e outro doido bater em sua porta por tanto levou foi certo",
+        "likes": 0,
+        "timestamp": 1795277545,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "author": "@RafaelHorst22",
+        "h_char": 1.548,
+        "text": "que mira kkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "author": "@LucimaraQuinto",
+        "h_char": 1.585,
+        "text": "Sim😂😂😂"
+      },
+      {
+        "author": "@LucimaraQuinto",
+        "h_char": 1.585,
+        "text": "😂😂😂sim"
+      },
+      {
+        "author": "@LobisomemFaminto",
+        "h_char": 1.675,
+        "text": "Se ferrou kkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "author": "@SailorPandaX",
+        "h_char": 1.698,
+        "text": "Bem feito KKKKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "author": "@LucimaraQuinto",
+        "h_char": 1.723,
+        "text": "😂😂😂amei😂"
+      },
+      {
+        "author": "@ETdeMarte-08",
+        "h_char": 2.008,
+        "text": "AMOOO AKAKAKAKKA"
+      },
+      {
+        "author": "@YuriNunespereira-c3v",
+        "h_char": 2.046,
+        "text": "Kkkkkkkk amooooo"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "author": "@LLLLLLLLLLLLCCC",
+        "h_char": 4.62,
+        "text": "Resumindo..... \n\n(Léo)> Art. 2º-A. Injuriar alguém, ofendendo-lhe a dignidade ou o decoro, em razão de raça, cor, etnia ou procedência nacional [estendido pelo STF à identidade de "
+      },
+      {
+        "author": "@bortokoo",
+        "h_char": 4.502,
+        "text": "23;59 - \"Você é homem biológico\"  \"Ele tentou me agredir\"\n00;00 - \"Você é uma criminosa\" \"Você é bandida\" \"Ou segura ela ou vai ....\" \"Eu quero ela presa agora\"\n\nMalévola descobriu"
+      },
+      {
+        "author": "@LLLLLLLLLLLLCCC",
+        "h_char": 4.44,
+        "text": "​ @brunoplay3117 Ainda continua sendo lei. E ela será aplicada mesmo você não \"ligando\"."
+      },
+      {
+        "author": "@LLLLLLLLLLLLCCC",
+        "h_char": 4.437,
+        "text": "Bom. Analisando os dois lados. Dizem que essa malévola só tem registros ruins. Mas vamos analisar o fato que ocorreu. Bom, apesar da jogada do objeto na testa do Léo, não justifica"
+      },
+      {
+        "author": "@Abbie_Art515",
+        "h_char": 4.435,
+        "text": "​ @Rafaelstay  Discordo, é já expliquei do porque não justifica. Mais tire suas próprias conclusões."
+      },
+      {
+        "author": "@Abbie_Art515",
+        "h_char": 4.389,
+        "text": "​​ @lissandrocordeiro4715   Exato. Tem uma grande diferença de agressão física, é verbal. Ambos estão errados, agressão, não justifica o agressor ser agredido."
+      },
+      {
+        "author": "@jonasdaniel2634",
+        "h_char": 4.388,
+        "text": "Achei ele frouxo, pq ele agrediu Nando Moura num evento publico e agora não revidou esse cara (biológico)...kkkk"
+      },
+      {
+        "author": "@luutypires",
+        "h_char": 4.38,
+        "text": "KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK\n\nUé Engenheiro Leo, não podemos compactuar com a violência? \n Mas e o tapa na cara do Nando enquanto ele estava com toda a família no evento, por"
+      }
+    ]
+  }
+}

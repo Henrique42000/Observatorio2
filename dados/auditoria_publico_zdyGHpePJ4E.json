@@ -1,0 +1,810 @@
+{
+  "video_id": "zdyGHpePJ4E",
+  "gerado_em": "2026-11-09 03:34:50 BRT",
+  "total_comentarios": 42,
+  "autores_unicos": 35,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 42,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@jackmatheus",
+        "comentarios": 5
+      },
+      {
+        "autor": "@misaemaria",
+        "comentarios": 2
+      },
+      {
+        "autor": "@PulvereStudio",
+        "comentarios": 2
+      },
+      {
+        "autor": "@jlcb-j6r",
+        "comentarios": 2
+      },
+      {
+        "autor": "@eunaotenhon0me708",
+        "comentarios": 1
+      },
+      {
+        "autor": "@rorschachlebowski8464",
+        "comentarios": 1
+      },
+      {
+        "autor": "@LucasmncLima",
+        "comentarios": 1
+      },
+      {
+        "autor": "@ramboramboli",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 34,
+      "escarnio": 6,
+      "tecnico": 2
+    },
+    "percentual": {
+      "neutro": 81.0,
+      "escarnio": 14.3,
+      "tecnico": 4.8
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 7,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 6,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 6,
+    "comentarios_distintos": 3,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "06:42",
+        "segundos": 402,
+        "autor": "@dianafariasz",
+        "likes": 0,
+        "texto": "6:42 - O Misa: Eii, eu não fiz nada, eu não disse nada 👀👀... NÃO BOTA ESSE B.O NAS MINHAS COSTAS, NANDO 🫣🫣 kkkkkkkk\n•Misa a cada 5 segundos: JaCOUse kkkkk"
+      },
+      {
+        "minuto": "27:46",
+        "segundos": 1666,
+        "autor": "@jackmatheus",
+        "likes": 0,
+        "texto": "27:46 quando vc processa até sua mãe, uma hora vc faz merda"
+      },
+      {
+        "minuto": "34:50",
+        "segundos": 2090,
+        "autor": "@TravisCorn-h5s",
+        "likes": 0,
+        "texto": "34:50, 45:56, 01:10:40"
+      },
+      {
+        "minuto": "42:30",
+        "segundos": 2550,
+        "autor": "@jackmatheus",
+        "likes": 0,
+        "texto": "42:30 42:31 mas em Israel a maioria é a favor sim!"
+      },
+      {
+        "minuto": "42:31",
+        "segundos": 2551,
+        "autor": "@jackmatheus",
+        "likes": 0,
+        "texto": "42:30 42:31 mas em Israel a maioria é a favor sim!"
+      },
+      {
+        "minuto": "45:56",
+        "segundos": 2756,
+        "autor": "@TravisCorn-h5s",
+        "likes": 0,
+        "texto": "34:50, 45:56, 01:10:40"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.955,
+    "h_char_mediana": 4.095,
+    "abaixo_limiar_sintetico": 1,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgwyCvCg9zG-DQ2UE-d4AaABAg",
+        "author": "@eunaotenhon0me708",
+        "author_id": "UC2pXx0EOMWsZ9F2GYxwjyXw",
+        "text": "Eu ainda fico maluco que eutanásia e o aborto não são legalizadas pelo governo, isso é um direito básico do ser humano, BÁSICO",
+        "timestamp": 1790170800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgymrSiO46iYFOlhddN4AaABAg",
+        "author": "@rorschachlebowski8464",
+        "author_id": "UCmwRV-UdsWh32SATgp-ne_w",
+        "text": "Sobre a tempestade que rolou aí... Começou as 3h porque esse é o horário preferido do nosso querido Azazel 🖤",
+        "timestamp": 1790169420,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwp1YPIwx7ts5V45Sp4AaABAg",
+        "author": "@LucasmncLima",
+        "author_id": "UCtbMb22amHC2LpC4ijR0ZbA",
+        "text": "Por incrível que pareça, o Nando é o único que tem lutado contra esse partido do MBL. Sempre ele está denunciando.",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyZBmZQ8GfzGpr9fgh4AaABAg",
+        "author": "@ramboramboli",
+        "author_id": "UCnlR7Im_I8Valn2HGuSeP4w",
+        "text": "A lendaria historia do Homem Fálico",
+        "timestamp": 1790164800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyKgsBhMXsuWTzTeQd4AaABAg",
+        "author": "@Rorokego",
+        "author_id": "UC2avesGK9rSnppfkeJ8Fr9A",
+        "text": "acho mt engraçado como o nando moura é o maior anti herói da politica brasileira\nele ta do lado errado e nunca teve efeito bom pra ninguem, mas sempre aparece pra falar quando tem gente pior que ele\nacho que assim da pra saber quando alguém só é burro e não mau carater.",
+        "timestamp": 1790132400,
+        "like_count": 5,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyKgsBhMXsuWTzTeQd4AaABAg.Ab4npn1khNwAb5ReyB2qlm",
+        "author": "@scot05786",
+        "author_id": "UCMSlsUIUV4VudQslLqNxIrQ",
+        "text": "Meu traço tóxico é gostar do Nando Moura",
+        "timestamp": 1790154000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwIB-ir4FG4vNsTOFl4AaABAg",
+        "author": "@punisherpunk",
+        "author_id": "UCCNIG_KpH4q8hMdgv2__dLQ",
+        "text": "Desde de quando eu me identifiquei como Antifascista, eu já via o MBL como NeoNazistas!",
+        "timestamp": 1790125200,
+        "like_count": 5,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwnApm2sFEGNWUVvuV4AaABAg",
+        "author": "@Meu_Ex",
+        "author_id": "UCtTKhmfRXccl2FSxCUOJfyg",
+        "text": "Esse papo sobre eutanásia a Valéria está certíssima! Cara, eu posso falar por experiência própria; em um momento da minha vida eu pensei em fazer. Eu sabia que ninguém iria me achar nem tão cedo. No final eu percebi que eu só tentava TANTO não incomodar as pessoas que me isolei e cortei laços. Meu eu pegou a \"não quero incomodar ninguém\" e transformou em \"eles estão melhor sem mim\" SIMMMM, só estou comentando pq tinha alguém pra me mostrar que eu estava errado. Se o cenário que a Valéria Celine Dragão fosse uma realidade, eu não precisava nem chegar ao extremo isolamento!",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwhzdrqUNtvVSL3rG14AaABAg",
+        "author": "@jackmatheus",
+        "author_id": "UCIZyH7cMWdWyW48EE9St2LQ",
+        "text": "1:05:31 ces num acha que ele tem tudo para chegar ao poder em 2030? É um discurso muito fácil e muito convidativo + velhos fading out e jovens revolts vindo ai…. ?",
+        "timestamp": 1790110800,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwhzdrqUNtvVSL3rG14AaABAg.Ab48cOZM_t7Ab4CMLGRivB",
+        "author": "@Felipe_f",
+        "author_id": "UC1vFqRvVRKxMpi4Zq6VnUhA",
+        "text": "Depende. Até lá tem muito chão para eles serem desmascarados.",
+        "timestamp": 1790114400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwhzdrqUNtvVSL3rG14AaABAg.Ab48cOZM_t7Ab4CyiPsLbQ",
+        "author": "@jackmatheus",
+        "author_id": "UCIZyH7cMWdWyW48EE9St2LQ",
+        "text": "​ @Felipe_f  claro td pode mudar....",
+        "timestamp": 1790114400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyfqEnjSaQDvH2sdzN4AaABAg",
+        "author": "@jackmatheus",
+        "author_id": "UCIZyH7cMWdWyW48EE9St2LQ",
+        "text": "42:30 42:31 mas em Israel a maioria é a favor sim!",
+        "timestamp": 1790110800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugxuky5ltrokCI99Y2Z4AaABAg",
+        "author": "@idrezzerhdz",
+        "author_id": "UCgPL1zWk0-VxtNg_CCsmMhw",
+        "text": "Não Misa, como assim vc quer dar um destino digno, de paz, aceitação à pessoa e aos seus familiares? Cadê a graça de chegar em casa e ver teu filho pendurado no quarto dele com fio no pescoço? Como vou postar textinho na rede social? \n\nQuando perceberem que se tu der um meio seguro para aquele que queira quitar do server haverá diminuição dos índices, irá segurar a onda, irão ficar em chosque.",
+        "timestamp": 1790107200,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzfxlYfhQ4SuN8H_q14AaABAg",
+        "author": "@jackmatheus",
+        "author_id": "UCIZyH7cMWdWyW48EE9St2LQ",
+        "text": "27:46 quando vc processa até sua mãe, uma hora vc faz merda",
+        "timestamp": 1790107200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwnyzGSF-mhiwkj8614AaABAg",
+        "author": "@jackmatheus",
+        "author_id": "UCIZyH7cMWdWyW48EE9St2LQ",
+        "text": "Elite genética = quem chupar as bola do partido direitinho",
+        "timestamp": 1790107200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy5VZtoMx-BG5UZmkR4AaABAg",
+        "author": "@joserobertobarbosa3589",
+        "author_id": "UC3drVVL_cOki3prpMmeUJfg",
+        "text": "Comando Maluco era do programa do Dede.",
+        "timestamp": 1790107200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugw2FpROR2UwdeW6ef54AaABAg",
+        "author": "@MarceloSouza-j3o",
+        "author_id": "UCtYqDDZ3Gx7ibdGFXRJEUHQ",
+        "text": "Não gosto do Nando Moura e odeio mbl",
+        "timestamp": 1790100000,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugw2FpROR2UwdeW6ef54AaABAg.Ab3oXqnQpA5Ab3r8a3xhUs",
+        "author": "@zTicoLiro",
+        "author_id": "UCZdWhLRRVmOKpQ4AvUACS5g",
+        "text": "E ta tudo bem",
+        "timestamp": 1790100000,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx8a5-KI9Y7Sv9bNfZ4AaABAg",
+        "author": "@TravisCorn-h5s",
+        "author_id": "UCUg1GQ9XTm2TOvUlOcWwhvQ",
+        "text": "34:50, 45:56, 01:10:40",
+        "timestamp": 1790100000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwha1LYBc8sM6pe2ch4AaABAg",
+        "author": "@96tax",
+        "author_id": "UCBAUCcQavdrBMNLlti7_Pnw",
+        "text": "Kkkkkk depois de tudo que saiu da glenda e desse grupo de exMBL admitindo que mentem pra tentar manchar a imagem do renan e pior ainda, planejando assassinato do cara, ainda conseguem acreditar nesses caras",
+        "timestamp": 1790096400,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyXx1qkb1E5NzQvxNJ4AaABAg",
+        "author": "@ErissomKiefer-bg8cs",
+        "author_id": "UCmMQXDtojBapSmqod7usxHQ",
+        "text": "\"Teocracia mitraista na América do Sul\" 😮",
+        "timestamp": 1790096400,
+        "like_count": 3,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy1jlFyQNiA9vv_iUp4AaABAg",
+        "author": "@brunoZCL",
+        "author_id": "UCCEneQhvUyi3f2YADebOiMg",
+        "text": "Eu concordo com vc na questão da eutanásia. Tenho um amigo q perdeu a mãe e o irmão e tive um primo e um amigo q tbm fizeram a mesma coisa. \nSe eles pudessem escolher, as pessoas aqui não teriam q cortar a corda para tentar reverter, ou não teriam visto o filho no térreo do prédio , todo torto no chão. Para os q foram, zero sofrimento, mas para os q ficaram uma vida de sofrimento e sem respostas.",
+        "timestamp": 1790092800,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugz0J9V9cyNhFYJaa5t4AaABAg",
+        "author": "@cwb9233",
+        "author_id": "UCEjnTi6NFpnw8UWaYqS-jaQ",
+        "text": "Esse pessoal do MBL/Missão conseguiram o que queriam, fizeram igual a esquerda no passado, que é pegar o voto do público jovem. Eles vão chegar ao poder, não dessa vez, mas na próxima década é certeza. Dito isso, não tem escape.",
+        "timestamp": 1790092800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyfggQRgY31FGh7j5R4AaABAg",
+        "author": "@izistekinha",
+        "author_id": "UC3JxjcyWzxe5nv24qODeN5w",
+        "text": "Apesar do esforço, nunca serão a treta raluca kkkk n existe melhor",
+        "timestamp": 1790092800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyfggQRgY31FGh7j5R4AaABAg.Ab3_SZ_w5MoAb3zYNWQFtg",
+        "author": "@misaemaria",
+        "author_id": "UC-eAIFfuUPnB9TGRfJMZN0Q",
+        "text": "Chegou perto",
+        "timestamp": 1790107200,
+        "like_count": 1,
+        "reply_count": 0
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgyfqEnjSaQDvH2sdzN4AaABAg",
+        "author": "@jackmatheus",
+        "author_id": "UCIZyH7cMWdWyW48EE9St2LQ",
+        "text": "42:30 42:31 mas em Israel a maioria é a favor sim!",
+        "timestamp": 1790110800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgzfxlYfhQ4SuN8H_q14AaABAg",
+        "author": "@jackmatheus",
+        "author_id": "UCIZyH7cMWdWyW48EE9St2LQ",
+        "text": "27:46 quando vc processa até sua mãe, uma hora vc faz merda",
+        "timestamp": 1790107200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx8a5-KI9Y7Sv9bNfZ4AaABAg",
+        "author": "@TravisCorn-h5s",
+        "author_id": "UCUg1GQ9XTm2TOvUlOcWwhvQ",
+        "text": "34:50, 45:56, 01:10:40",
+        "timestamp": 1790100000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy0xWU4H9H_myILtZ54AaABAg",
+        "author": "@dianafariasz",
+        "author_id": "UCpsekcVbLAB5SDy7Rof8Ikw",
+        "text": "6:42 - O Misa: Eii, eu não fiz nada, eu não disse nada 👀👀... NÃO BOTA ESSE B.O NAS MINHAS COSTAS, NANDO 🫣🫣 kkkkkkkk\n•Misa a cada 5 segundos: JaCOUse kkkkk",
+        "timestamp": 1790121600,
+        "like_count": 1,
+        "reply_count": 0
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgwyCvCg9zG-DQ2UE-d4AaABAg",
+        "author": "@eunaotenhon0me708",
+        "author_id": "UC2pXx0EOMWsZ9F2GYxwjyXw",
+        "text": "Eu ainda fico maluco que eutanásia e o aborto não são legalizadas pelo governo, isso é um direito básico do ser humano, BÁSICO",
+        "timestamp": 1790170800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgymrSiO46iYFOlhddN4AaABAg",
+        "author": "@rorschachlebowski8464",
+        "author_id": "UCmwRV-UdsWh32SATgp-ne_w",
+        "text": "Sobre a tempestade que rolou aí... Começou as 3h porque esse é o horário preferido do nosso querido Azazel 🖤",
+        "timestamp": 1790169420,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwp1YPIwx7ts5V45Sp4AaABAg",
+        "author": "@LucasmncLima",
+        "author_id": "UCtbMb22amHC2LpC4ijR0ZbA",
+        "text": "Por incrível que pareça, o Nando é o único que tem lutado contra esse partido do MBL. Sempre ele está denunciando.",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyZBmZQ8GfzGpr9fgh4AaABAg",
+        "author": "@ramboramboli",
+        "author_id": "UCnlR7Im_I8Valn2HGuSeP4w",
+        "text": "A lendaria historia do Homem Fálico",
+        "timestamp": 1790164800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyKgsBhMXsuWTzTeQd4AaABAg",
+        "author": "@Rorokego",
+        "author_id": "UC2avesGK9rSnppfkeJ8Fr9A",
+        "text": "acho mt engraçado como o nando moura é o maior anti herói da politica brasileira\nele ta do lado errado e nunca teve efeito bom pra ninguem, mas sempre aparece pra falar quando tem gente pior que ele\nacho que assim da pra saber quando alguém só é burro e não mau carater.",
+        "timestamp": 1790132400,
+        "like_count": 5,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyKgsBhMXsuWTzTeQd4AaABAg.Ab4npn1khNwAb5ReyB2qlm",
+        "author": "@scot05786",
+        "author_id": "UCMSlsUIUV4VudQslLqNxIrQ",
+        "text": "Meu traço tóxico é gostar do Nando Moura",
+        "timestamp": 1790154000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwIB-ir4FG4vNsTOFl4AaABAg",
+        "author": "@punisherpunk",
+        "author_id": "UCCNIG_KpH4q8hMdgv2__dLQ",
+        "text": "Desde de quando eu me identifiquei como Antifascista, eu já via o MBL como NeoNazistas!",
+        "timestamp": 1790125200,
+        "like_count": 5,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwnApm2sFEGNWUVvuV4AaABAg",
+        "author": "@Meu_Ex",
+        "author_id": "UCtTKhmfRXccl2FSxCUOJfyg",
+        "text": "Esse papo sobre eutanásia a Valéria está certíssima! Cara, eu posso falar por experiência própria; em um momento da minha vida eu pensei em fazer. Eu sabia que ninguém iria me achar nem tão cedo. No final eu percebi que eu só tentava TANTO não incomodar as pessoas que me isolei e cortei laços. Meu eu pegou a \"não quero incomodar ninguém\" e transformou em \"eles estão melhor sem mim\" SIMMMM, só estou comentando pq tinha alguém pra me mostrar que eu estava errado. Se o cenário que a Valéria Celine Dragão fosse uma realidade, eu não precisava nem chegar ao extremo isolamento!",
+        "timestamp": 1790121600,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwhzdrqUNtvVSL3rG14AaABAg",
+        "author": "@jackmatheus",
+        "author_id": "UCIZyH7cMWdWyW48EE9St2LQ",
+        "text": "1:05:31 ces num acha que ele tem tudo para chegar ao poder em 2030? É um discurso muito fácil e muito convidativo + velhos fading out e jovens revolts vindo ai…. ?",
+        "timestamp": 1790110800,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwhzdrqUNtvVSL3rG14AaABAg.Ab48cOZM_t7Ab4CMLGRivB",
+        "author": "@Felipe_f",
+        "author_id": "UC1vFqRvVRKxMpi4Zq6VnUhA",
+        "text": "Depende. Até lá tem muito chão para eles serem desmascarados.",
+        "timestamp": 1790114400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgwhzdrqUNtvVSL3rG14AaABAg.Ab48cOZM_t7Ab4CyiPsLbQ",
+        "author": "@jackmatheus",
+        "author_id": "UCIZyH7cMWdWyW48EE9St2LQ",
+        "text": "​ @Felipe_f  claro td pode mudar....",
+        "timestamp": 1790114400,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyfqEnjSaQDvH2sdzN4AaABAg",
+        "author": "@jackmatheus",
+        "author_id": "UCIZyH7cMWdWyW48EE9St2LQ",
+        "text": "42:30 42:31 mas em Israel a maioria é a favor sim!",
+        "timestamp": 1790110800,
+        "like_count": 0,
+        "reply_count": 0
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgwnyzGSF-mhiwkj8614AaABAg",
+        "author": "@jackmatheus",
+        "author_id": "UCIZyH7cMWdWyW48EE9St2LQ",
+        "text": "Elite genética = quem chupar as bola do partido direitinho",
+        "timestamp": 1790107200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy5VZtoMx-BG5UZmkR4AaABAg",
+        "author": "@joserobertobarbosa3589",
+        "author_id": "UC3drVVL_cOki3prpMmeUJfg",
+        "text": "Comando Maluco era do programa do Dede.",
+        "timestamp": 1790107200,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugw2FpROR2UwdeW6ef54AaABAg",
+        "author": "@MarceloSouza-j3o",
+        "author_id": "UCtYqDDZ3Gx7ibdGFXRJEUHQ",
+        "text": "Não gosto do Nando Moura e odeio mbl",
+        "timestamp": 1790100000,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugw2FpROR2UwdeW6ef54AaABAg.Ab3oXqnQpA5Ab3r8a3xhUs",
+        "author": "@zTicoLiro",
+        "author_id": "UCZdWhLRRVmOKpQ4AvUACS5g",
+        "text": "E ta tudo bem",
+        "timestamp": 1790100000,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugx8a5-KI9Y7Sv9bNfZ4AaABAg",
+        "author": "@TravisCorn-h5s",
+        "author_id": "UCUg1GQ9XTm2TOvUlOcWwhvQ",
+        "text": "34:50, 45:56, 01:10:40",
+        "timestamp": 1790100000,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugwha1LYBc8sM6pe2ch4AaABAg",
+        "author": "@96tax",
+        "author_id": "UCBAUCcQavdrBMNLlti7_Pnw",
+        "text": "Kkkkkk depois de tudo que saiu da glenda e desse grupo de exMBL admitindo que mentem pra tentar manchar a imagem do renan e pior ainda, planejando assassinato do cara, ainda conseguem acreditar nesses caras",
+        "timestamp": 1790096400,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyXx1qkb1E5NzQvxNJ4AaABAg",
+        "author": "@ErissomKiefer-bg8cs",
+        "author_id": "UCmMQXDtojBapSmqod7usxHQ",
+        "text": "\"Teocracia mitraista na América do Sul\" 😮",
+        "timestamp": 1790096400,
+        "like_count": 3,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy1jlFyQNiA9vv_iUp4AaABAg",
+        "author": "@brunoZCL",
+        "author_id": "UCCEneQhvUyi3f2YADebOiMg",
+        "text": "Eu concordo com vc na questão da eutanásia. Tenho um amigo q perdeu a mãe e o irmão e tive um primo e um amigo q tbm fizeram a mesma coisa. \nSe eles pudessem escolher, as pessoas aqui não teriam q cortar a corda para tentar reverter, ou não teriam visto o filho no térreo do prédio , todo torto no chão. Para os q foram, zero sofrimento, mas para os q ficaram uma vida de sofrimento e sem respostas.",
+        "timestamp": 1790092800,
+        "like_count": 2,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugz0J9V9cyNhFYJaa5t4AaABAg",
+        "author": "@cwb9233",
+        "author_id": "UCEjnTi6NFpnw8UWaYqS-jaQ",
+        "text": "Esse pessoal do MBL/Missão conseguiram o que queriam, fizeram igual a esquerda no passado, que é pegar o voto do público jovem. Eles vão chegar ao poder, não dessa vez, mas na próxima década é certeza. Dito isso, não tem escape.",
+        "timestamp": 1790092800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyfggQRgY31FGh7j5R4AaABAg",
+        "author": "@izistekinha",
+        "author_id": "UC3JxjcyWzxe5nv24qODeN5w",
+        "text": "Apesar do esforço, nunca serão a treta raluca kkkk n existe melhor",
+        "timestamp": 1790092800,
+        "like_count": 0,
+        "reply_count": 0
+      },
+      {
+        "id": "UgyfggQRgY31FGh7j5R4AaABAg.Ab3_SZ_w5MoAb3zYNWQFtg",
+        "author": "@misaemaria",
+        "author_id": "UC-eAIFfuUPnB9TGRfJMZN0Q",
+        "text": "Chegou perto",
+        "timestamp": 1790107200,
+        "like_count": 1,
+        "reply_count": 0
+      },
+      {
+        "id": "Ugy_D2jlfo-NWSwS3Gt4AaABAg",
+        "author": "@helena5775",
+        "author_id": "UCzxYa8qJb7yzie54zP20YLw",
+        "text": "Lembrando que o Nandinho foi um dos cornos que ajudou a levantar essa corja, mesmo com todas as redflags e agora fica nessa de \"eu não sabia onde estava me metendo\". Que massa que agora que eles são inimigos ele tá \"\"\"expondo\"\" pro público dele o que todo o resto já sabia, mas ele já entrou no bonde sabendo das problemáticas que rodeavam esse grupinho mequetrefe.",
+        "timestamp": 1790089200,
+        "like_count": 7,
+        "reply_count": 0
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@misaemaria",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 0,
+        "emoji_puro": true,
+        "texto": ""
+      },
+      {
+        "autor": "@TravisCorn-h5s",
+        "likes": 0,
+        "h_char": 2.85,
+        "chars": 22,
+        "emoji_puro": false,
+        "texto": "34:50, 45:56, 01:10:40"
+      },
+      {
+        "autor": "@misaemaria",
+        "likes": 0,
+        "h_char": 3.1,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "Chegou perto"
+      },
+      {
+        "autor": "@zTicoLiro",
+        "likes": 0,
+        "h_char": 3.12,
+        "chars": 13,
+        "emoji_puro": false,
+        "texto": "E ta tudo bem"
+      },
+      {
+        "autor": "@joserobertobarbosa3589",
+        "likes": 0,
+        "h_char": 3.63,
+        "chars": 39,
+        "emoji_puro": false,
+        "texto": "Comando Maluco era do programa do Dede."
+      },
+      {
+        "autor": "@MarceloSouza-j3o",
+        "likes": 0,
+        "h_char": 3.66,
+        "chars": 36,
+        "emoji_puro": false,
+        "texto": "Não gosto do Nando Moura e odeio mbl"
+      },
+      {
+        "autor": "@jlcb-j6r",
+        "likes": 0,
+        "h_char": 3.75,
+        "chars": 42,
+        "emoji_puro": false,
+        "texto": "Em qualquer lugar mas tem algum no Brasil?"
+      },
+      {
+        "autor": "@biladadoedunabocadoleon",
+        "likes": 0,
+        "h_char": 3.81,
+        "chars": 50,
+        "emoji_puro": false,
+        "texto": "pior é aquele biologo que tem a tatuagem do kratos"
+      },
+      {
+        "autor": "@LUKASZ11Nnn",
+        "likes": 0,
+        "h_char": 3.84,
+        "chars": 66,
+        "emoji_puro": false,
+        "texto": "Esse papinho de tudo ser de extrema direita só fode com a esquerda"
+      },
+      {
+        "autor": "@scot05786",
+        "likes": 0,
+        "h_char": 3.86,
+        "chars": 40,
+        "emoji_puro": false,
+        "texto": "Meu traço tóxico é gostar do Nando Moura"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@dianafariasz",
+        "likes": 0,
+        "h_char": 4.79,
+        "chars": 154,
+        "emoji_puro": false,
+        "texto": "6:42 - O Misa: Eii, eu não fiz nada, eu não disse nada 👀👀... NÃO BOTA ESSE B.O NAS MINHAS COSTAS, NANDO 🫣🫣 kkkkkkkk\n•Misa a cada 5 segundos: JaCOUse kkkkk"
+      },
+      {
+        "autor": "@jackmatheus",
+        "likes": 0,
+        "h_char": 4.55,
+        "chars": 163,
+        "emoji_puro": false,
+        "texto": "1:05:31 ces num acha que ele tem tudo para chegar ao poder em 2030? É um discurso muito fácil e muito convidativo + velhos fading out e jovens revolts vindo ai…. ?"
+      },
+      {
+        "autor": "@PulvereStudio",
+        "likes": 0,
+        "h_char": 4.49,
+        "chars": 204,
+        "emoji_puro": false,
+        "texto": "​ @cultstudio5423 por algum motivo ele não fala diretamente mas tem a live que ele fez com o biólogo Henrique , e na live de ontem ele tbem diz que a solução para o Brasil é o 14, que é o número do Renan."
+      },
+      {
+        "autor": "@cwb9233",
+        "likes": 0,
+        "h_char": 4.49,
+        "chars": 228,
+        "emoji_puro": false,
+        "texto": "Esse pessoal do MBL/Missão conseguiram o que queriam, fizeram igual a esquerda no passado, que é pegar o voto do público jovem. Eles vão chegar ao poder, não dessa vez, mas na próxima década é certeza. Dito isso, não tem escape."
+      },
+      {
+        "autor": "@Meu_Ex",
+        "likes": 0,
+        "h_char": 4.49,
+        "chars": 578,
+        "emoji_puro": false,
+        "texto": "Esse papo sobre eutanásia a Valéria está certíssima! Cara, eu posso falar por experiência própria; em um momento da minha vida eu pensei em fazer. Eu sabia que ninguém iria me achar nem tão cedo. No final eu percebi que eu só tentava TANTO não incomodar as pessoas que me isolei e cortei laços. Meu eu pegou a \"não quero incomodar ninguém\" e transformou em \"eles estão melhor sem mim\" SIMMMM, só estou comentando pq tinha alguém pra me mostrar que eu estava errado. Se o cenário que a Valéria Celine Dragão fosse uma realidade, eu não precisava nem chegar ao extremo isolamento!"
+      },
+      {
+        "autor": "@diogorbarbosa5695",
+        "likes": 0,
+        "h_char": 4.45,
+        "chars": 277,
+        "emoji_puro": false,
+        "texto": "​ @cultstudio5423 ele apoia o biológico Henrique. Eu acho que o Henrique não está pelo missão, porém apoia o renan, e o Antônio apoia o Henrique, logo, acha que o missão é a solução. \nO Henrique depois que começou a dar as caras ao missão está vindo com umas ideias bem tortas."
+      },
+      {
+        "autor": "@eunaotenhon0me708",
+        "likes": 0,
+        "h_char": 4.44,
+        "chars": 126,
+        "emoji_puro": false,
+        "texto": "Eu ainda fico maluco que eutanásia e o aborto não são legalizadas pelo governo, isso é um direito básico do ser humano, BÁSICO"
+      },
+      {
+        "autor": "@LucasmncLima",
+        "likes": 0,
+        "h_char": 4.35,
+        "chars": 114,
+        "emoji_puro": false,
+        "texto": "Por incrível que pareça, o Nando é o único que tem lutado contra esse partido do MBL. Sempre ele está denunciando."
+      },
+      {
+        "autor": "@idrezzerhdz",
+        "likes": 0,
+        "h_char": 4.34,
+        "chars": 396,
+        "emoji_puro": false,
+        "texto": "Não Misa, como assim vc quer dar um destino digno, de paz, aceitação à pessoa e aos seus familiares? Cadê a graça de chegar em casa e ver teu filho pendurado no quarto dele com fio no pescoço? Como vou postar textinho na rede social? \n\nQuando perceberem que se tu der um meio seguro para aquele que queira quitar do server haverá diminuição dos índices, irá segurar a onda, irão ficar em chosque."
+      },
+      {
+        "autor": "@jackmatheus",
+        "likes": 0,
+        "h_char": 4.31,
+        "chars": 59,
+        "emoji_puro": false,
+        "texto": "27:46 quando vc processa até sua mãe, uma hora vc faz merda"
+      }
+    ]
+  }
+}

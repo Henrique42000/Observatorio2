@@ -1,0 +1,768 @@
+{
+  "video_id": "tqcLu2rKCo4",
+  "gerado_em": "2026-12-09T05:15:10.608Z",
+  "total_comentarios": 241,
+  "autores_unicos": 184,
+  "duracao_video_seg": 676,
+  "curtidas": {
+    "coletado": true,
+    "total_likes": 2454,
+    "media": 10.18,
+    "mediana": 1,
+    "maximo": 337,
+    "gini": 0.8752,
+    "pct_zero_likes": 36.9,
+    "concentracao_top5_pct": 46.9,
+    "concentracao_top10_pct": 64.1
+  },
+  "threads": {
+    "comentarios_raiz": 173,
+    "respostas": 68,
+    "taxa_resposta_pct": 28.2,
+    "raizes_com_resposta": 36,
+    "max_respostas_em_uma_raiz": 9,
+    "top_raizes": [
+      {
+        "raiz_id": "Ugy5vm1LfXt51EqGA6t4AaABAg.AdZsIuh8rgZAd_AltehbLx",
+        "autor_raiz": "@nanazhang2963",
+        "respostas": 9,
+        "texto_raiz": " @GabrielGNz11  resposta pra transfobico eh essa mesmo. n gosto da malevola mas ela acertou aí"
+      },
+      {
+        "raiz_id": "UgyDmbEnZX1LvXGpPut4AaABAg",
+        "autor_raiz": "@danielcoelhorj",
+        "respostas": 7,
+        "texto_raiz": "Foda foi o machão depois aparecendo com um band-aid dizendo que registrou uma ocorrência por tentativa de homicídio. A galera da direita é fraca demais."
+      },
+      {
+        "raiz_id": "Ugy5vm1LfXt51EqGA6t4AaABAg.AdZsIuh8rgZAd_0jJEB3eZ",
+        "autor_raiz": "@GabrielGNz11",
+        "respostas": 5,
+        "texto_raiz": "acho que o copo de agua na cara, era pareado com a agressão dele, mas tacar um bagulho pesado pra krl na cabeça do mano, é desproporcional, e vendo o historico dela, nem convidada era pra ter sido"
+      },
+      {
+        "raiz_id": "UgyFC74Pk3VNzyv6Nc14AaABAg",
+        "autor_raiz": "@higorxavier4270",
+        "respostas": 4,
+        "texto_raiz": "se fosse ele que tivesse metido um soco e aberto o supercílio da trans o teor do video seria diferente kkkk vcs passam pano pra agressão até ser com o lado de vcs...continua fomentando essas atitudes que logo logo o prim"
+      },
+      {
+        "raiz_id": "UgyDmbEnZX1LvXGpPut4AaABAg.AdZni9V_vneAd_1ITfnkIX",
+        "autor_raiz": "@julia_condor",
+        "respostas": 3,
+        "texto_raiz": "a hora que eu escutei \"tentativa de homicídio\" me escapou uma gargalhada alta e espontânea"
+      },
+      {
+        "raiz_id": "UgyWsKGQHjeOcRXORDR4AaABAg",
+        "autor_raiz": "@ellaaamaral",
+        "respostas": 3,
+        "texto_raiz": "Fascinante como a cura pra transfobia foi descoberta pela Malévola pois assim que ela agrediu esse FDP ele passou a usar os pronomes dela certinho 🥰"
+      },
+      {
+        "raiz_id": "UgxCUQLvtmdElCgtvUB4AaABAg.AdZvLx8cTJBAd_dluLbNSp",
+        "autor_raiz": "@ValentinBrito7",
+        "respostas": 3,
+        "texto_raiz": "\"Ela tentou me assassinar\""
+      },
+      {
+        "raiz_id": "UgwBYePYdXFfUrZjHCh4AaABAg",
+        "autor_raiz": "@uaunossa",
+        "respostas": 2,
+        "texto_raiz": "o cara não precisou nem de tomografia, tá com um band aid (nem esparadrapo é!) na testa e vem falar que tava completamente ensanguentado, tentativa de homicídio.... Frouxo demais, não sustenta a violência verbal e intimi"
+      }
+    ]
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 146,
+      "escarnio": 44,
+      "indignacao": 15,
+      "elogio": 13,
+      "tecnico": 23
+    },
+    "percentual": {
+      "neutro": 60.6,
+      "escarnio": 18.3,
+      "indignacao": 6.2,
+      "elogio": 5.4,
+      "tecnico": 9.5
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Malévola Alves",
+      "mencoes": 38,
+      "pct": 15.8,
+      "likes_total": 687
+    },
+    {
+      "ator": "Polícia / Justiça / Lei",
+      "mencoes": 9,
+      "pct": 3.7,
+      "likes_total": 49
+    },
+    {
+      "ator": "Bolsonaro / Lula / Política",
+      "mencoes": 7,
+      "pct": 2.9,
+      "likes_total": 255
+    },
+    {
+      "ator": "Engenheiro Léo / MBL",
+      "mencoes": 6,
+      "pct": 2.5,
+      "likes_total": 65
+    },
+    {
+      "ator": "Luide / Cauê / Ian / Jones",
+      "mencoes": 6,
+      "pct": 2.5,
+      "likes_total": 5
+    },
+    {
+      "ator": "3vê / Convidados / Haters",
+      "mencoes": 3,
+      "pct": 1.2,
+      "likes_total": 3
+    },
+    {
+      "ator": "Felca / Nando / Ben Mendes",
+      "mencoes": 2,
+      "pct": 0.8,
+      "likes_total": 1
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 8,
+    "comentarios_distintos": 8,
+    "faixas_decimais": [
+      0,
+      0,
+      1,
+      2,
+      0,
+      0,
+      4,
+      0,
+      0,
+      1
+    ],
+    "citacoes": [
+      {
+        "segundos": 199,
+        "minuto": "03:19",
+        "autor": "@hlonghi",
+        "likes": 11,
+        "trecho": "3:19 Malévola com a mão melhor que o quarterback dos Colts kkkkkkkkk"
+      },
+      {
+        "segundos": 210,
+        "minuto": "03:30",
+        "autor": "@Malcxn",
+        "likes": 1,
+        "trecho": "3:30 na minha cabeça tocou o barulho do sonic perdendo os aneis kkkkkkkkkkkk"
+      },
+      {
+        "segundos": 654,
+        "minuto": "10:54",
+        "autor": "@annyy5tas",
+        "likes": 1,
+        "trecho": "10:54 Putz Caue kkkkkkkk"
+      },
+      {
+        "segundos": 265,
+        "minuto": "04:25",
+        "autor": "@argaio-fenecho",
+        "likes": 1,
+        "trecho": "4:25 - \"Realmente agressão física é crime\"\n\nAssim como Transfobia é, Cauê Moura. Crime de racismo."
+      },
+      {
+        "segundos": 469,
+        "minuto": "07:49",
+        "autor": "@MrLukasg3",
+        "likes": 0,
+        "trecho": "7:49 já é certo kkkkkkkkkkkkk"
+      },
+      {
+        "segundos": 467,
+        "minuto": "07:47",
+        "autor": "@Malcxn",
+        "likes": 0,
+        "trecho": "7:47 Quando faz TUUUM já é certo"
+      },
+      {
+        "segundos": 470,
+        "minuto": "07:50",
+        "autor": "@benzboy5046",
+        "likes": 0,
+        "trecho": "7:50 - Quando faz tuuum, já é certo!"
+      },
+      {
+        "segundos": 459,
+        "minuto": "07:39",
+        "autor": "@JoiceAmandaLM",
+        "likes": 0,
+        "trecho": "7:39 exatamente... ele tava implorando por isso. Por isso tá fazendo muito vídeo pra farmar. E chamaram só transfobico."
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.824,
+    "h_char_mediana": 3.99,
+    "abaixo_limiar_sintetico": 2,
+    "reacao_afetiva_sem_conteudo": 5
+  },
+  "brigading": {
+    "aplicavel": false,
+    "resolucao_mediana_seg": 604800,
+    "picos_z_maior_3": []
+  },
+  "reviravoltas_ironicas": [],
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgyzJDd_Ycfb6jd1es14AaABAg",
+        "author": "@bondedomao",
+        "likes": 337,
+        "is_reply": false,
+        "text": "Violência não é a resposta. É a pergunta, e a resposta é sim.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgyDmbEnZX1LvXGpPut4AaABAg",
+        "author": "@danielcoelhorj",
+        "likes": 238,
+        "is_reply": false,
+        "text": "Foda foi o machão depois aparecendo com um band-aid dizendo que registrou uma ocorrência por tentativa de homicídio. A galera da direita é fraca demais.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgyvB_fqH8CP5Kg-_Dh4AaABAg",
+        "author": "@ellaaamaral",
+        "likes": 234,
+        "is_reply": false,
+        "text": "A Malévola provando que remédio pra maluco É REALMENTE um maluco e meio",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgyWsKGQHjeOcRXORDR4AaABAg",
+        "author": "@ellaaamaral",
+        "likes": 186,
+        "is_reply": false,
+        "text": "Fascinante como a cura pra transfobia foi descoberta pela Malévola pois assim que ela agrediu esse FDP ele passou a usar os pronomes dela certinho 🥰",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgxCUQLvtmdElCgtvUB4AaABAg",
+        "author": "@sidartaagapitorocha1723",
+        "likes": 157,
+        "is_reply": false,
+        "text": "Antes do debate: é prendeu matou\nDepois do debate: violência",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugy5vm1LfXt51EqGA6t4AaABAg",
+        "author": "@TheGoldWilson",
+        "likes": 118,
+        "is_reply": false,
+        "text": "Dar tapão na mesa assim é AGRESSÃO e tentativa de intimidar. A retaliação dela foi de acordo.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzgqQR2LqUyjg7I9tZ4AaABAg",
+        "author": "@TheGoldWilson",
+        "likes": 100,
+        "is_reply": false,
+        "text": "Engraçado que depois da porrada na cabeça ele acerta o pronome e chama ela de \"criminosa\" hahahahahahha.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgxLZCKQFNNOj_g-g8p4AaABAg",
+        "author": "@MariaEduardaGarcia-n5p",
+        "likes": 71,
+        "is_reply": false,
+        "text": "Ele: vem que vc vai apanhar\nela vai\nEle corre kkkkkkkkkkkkk",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzzrRmohznBw39R8M94AaABAg",
+        "author": "@eduardonakandakare2672",
+        "likes": 68,
+        "is_reply": false,
+        "text": "Nunca vi alguém ensinar algo com megafone, mas, aparentemente, funciona...",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzlJCPxxIKS7SmTBIF4AaABAg",
+        "author": "@LigiaBento",
+        "likes": 63,
+        "is_reply": false,
+        "text": "Agradeçam: a Malévola fez um carinho na moleira de transfóbico, reiniciou o sistema dele, e num instante ele começou a falar os pronomes corretos. A violência não é a resposta; às vezes é a pergunta e a resposta é sim.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugx5sB469ev4GTA8SzJ4AaABAg",
+        "author": "@klawstecno2083",
+        "likes": 60,
+        "is_reply": false,
+        "text": "Olha como a vida, mesmo com seu amargor, também é poética:\nA história do Engenheiro e a fragilidade da sua própria estrutura🤷🏻",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgwBYePYdXFfUrZjHCh4AaABAg",
+        "author": "@uaunossa",
+        "likes": 58,
+        "is_reply": false,
+        "text": "o cara não precisou nem de tomografia, tá com um band aid (nem esparadrapo é!) na testa e vem falar que tava completamente ensanguentado, tentativa de homicídio.... Frouxo demais, não sustenta a violência verbal e intimidação física que mandou em cima dela!",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgyDmbEnZX1LvXGpPut4AaABAg.AdZni9V_vneAd_1ITfnkIX",
+        "author": "@julia_condor",
+        "likes": 51,
+        "is_reply": true,
+        "text": "a hora que eu escutei \"tentativa de homicídio\" me escapou uma gargalhada alta e espontânea",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgymDZ4SlxQElZIv09p4AaABAg",
+        "author": "@RaizesnaEstrada1",
+        "likes": 32,
+        "is_reply": false,
+        "text": "Ele tanto a enxerga como uma mulher que  ele bate na mesa como todo covarde misogeno faz pra intimidar mulheres....ele tomou merecido demais ❤❤❤❤",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgxYo7rbydbVDdb_MWx4AaABAg",
+        "author": "@priscilaoliveira9635",
+        "likes": 31,
+        "is_reply": false,
+        "text": "Eu Indo em todos os videos deixando meu engajamento para que o ministerio da cura chegue em todas as pessoas, malevola curando a transfobia do Engenheiro Leo! Batizado no megafone da fé!",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugy5vm1LfXt51EqGA6t4AaABAg.AdZsIuh8rgZAd_AltehbLx",
+        "author": "@nanazhang2963",
+        "likes": 30,
+        "is_reply": true,
+        "text": " @GabrielGNz11  resposta pra transfobico eh essa mesmo. n gosto da malevola mas ela acertou aí",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugzo3Mc1JwZHqOML_WN4AaABAg",
+        "author": "@miguelcitnegrao1717",
+        "likes": 29,
+        "is_reply": false,
+        "text": "Eita, ele acertou o pronome!? Agora não dá pra dizer que o engenheiro não é um cara cabeça aberta 😂😂😂😂😂",
+        "tempo_relativo": "2 weeks ago (edited)"
+      },
+      {
+        "id": "UgxCUQLvtmdElCgtvUB4AaABAg.AdZvLx8cTJBAd_dluLbNSp",
+        "author": "@ValentinBrito7",
+        "likes": 26,
+        "is_reply": true,
+        "text": "\"Ela tentou me assassinar\"",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugzc43TBweb5NK2432l4AaABAg",
+        "author": "@DiFRM",
+        "likes": 24,
+        "is_reply": false,
+        "text": "Sinceramente, 500 motivos pra criticar a Malevola e o povo lá só tava atacando ela sendo transfóbico...",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgwtRGpQWhsdMDhWIwV4AaABAg",
+        "author": "@SuperWeeding",
+        "likes": 23,
+        "is_reply": false,
+        "text": "e tem um story com o  engenheiro leo com outra mulher, antes do debate,  falando que iam Humilhar ela .....",
+        "tempo_relativo": "2 weeks ago (edited)"
+      },
+      {
+        "id": "UgyWsKGQHjeOcRXORDR4AaABAg.AdZp58qZtT7Ad_dsHwS5J_",
+        "author": "@ValentinBrito7",
+        "likes": 20,
+        "is_reply": true,
+        "text": "Vou andar com dois megafones a partir de hoje, quero ver alguém errar meu pronome de propósito",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugw8sx6zLQAwSg9RLl54AaABAg",
+        "author": "@BenMontagna",
+        "likes": 17,
+        "is_reply": false,
+        "text": "Não confunda a reação do oprimido com a violência do opressor",
+        "tempo_relativo": "2 weeks ago (edited)"
+      },
+      {
+        "id": "UgwJlrCgVfAMThLbIGh4AaABAg",
+        "author": "@jvn-1337",
+        "likes": 17,
+        "is_reply": false,
+        "text": "Pergunta para o engenheiro: \nUm corpo de massa considerável viaja a 40km/h e se choca com uma caixa vazia. Dói?",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzoOj0RhOXYiwtVtbl4AaABAg",
+        "author": "@ewdini",
+        "likes": 17,
+        "is_reply": false,
+        "text": "crime?\nnão vi nada demais, ela foi injuriada com o crime de transfobia e devolveu o troco\nachei leve",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgwLvbbFKasMKIf2qeR4AaABAg",
+        "author": "@rudnelsson",
+        "likes": 16,
+        "is_reply": false,
+        "text": "Particularmente acho esquisito quando o pessoal fala que ele sofreu uma agressão desproporcional  dando a entender que ela não, simplesmente porque a dele foi física e a sofrida por dela foi verbal, mas não sabemos o tamanho da dor de cada um, há agressões verbais que reverberam o físico, o mental e trazem muitas vezes as piores lembranças da vida, me parece ser o caso.",
+        "tempo_relativo": "2 weeks ago"
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "Ugy0qjkUPegOGoEu-TB4AaABAg",
+        "author": "@hlonghi",
+        "likes": 11,
+        "is_reply": false,
+        "text": "3:19 Malévola com a mão melhor que o quarterback dos Colts kkkkkkkkk",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugyl1KFn7C6k8xDOjBF4AaABAg",
+        "author": "@Malcxn",
+        "likes": 1,
+        "is_reply": false,
+        "text": "3:30 na minha cabeça tocou o barulho do sonic perdendo os aneis kkkkkkkkkkkk",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgwGYj0y07G2i76tfSJ4AaABAg",
+        "author": "@annyy5tas",
+        "likes": 1,
+        "is_reply": false,
+        "text": "10:54 Putz Caue kkkkkkkk",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgxY9QLDhG-REIy8IbB4AaABAg",
+        "author": "@argaio-fenecho",
+        "likes": 1,
+        "is_reply": false,
+        "text": "4:25 - \"Realmente agressão física é crime\"\n\nAssim como Transfobia é, Cauê Moura. Crime de racismo.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzcRO0kbiw7oLRQoWR4AaABAg",
+        "author": "@MrLukasg3",
+        "likes": 0,
+        "is_reply": false,
+        "text": "7:49 já é certo kkkkkkkkkkkkk",
+        "tempo_relativo": "2 weeks ago (edited)"
+      },
+      {
+        "id": "UgyjqqZXR6HhW-O3G6t4AaABAg",
+        "author": "@Malcxn",
+        "likes": 0,
+        "is_reply": false,
+        "text": "7:47 Quando faz TUUUM já é certo",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgxdiuYiEQ0eW0lw-oZ4AaABAg",
+        "author": "@benzboy5046",
+        "likes": 0,
+        "is_reply": false,
+        "text": "7:50 - Quando faz tuuum, já é certo!",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgwL4L8XKvf2Ui-JhQR4AaABAg",
+        "author": "@JoiceAmandaLM",
+        "likes": 0,
+        "is_reply": false,
+        "text": "7:39 exatamente... ele tava implorando por isso. Por isso tá fazendo muito vídeo pra farmar. E chamaram só transfobico.",
+        "tempo_relativo": "13 days ago"
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgwWZkvjJn-UwlD1WM94AaABAg",
+        "author": "@Mene0",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Mano o barulho é perfeito kkkkkkkkkkk",
+        "tempo_relativo": "12 days ago"
+      },
+      {
+        "id": "UgzsRUFdWVDK7oZoVTR4AaABAg",
+        "author": "@the_cego3712",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Mano o som que faz quando acerta mto bom kjkkjkjkk😅",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgwlSic48FZw_Yke4FN4AaABAg",
+        "author": "@MatheusHenrique-ol9tt",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Faltou colocar alerta de fofura",
+        "tempo_relativo": "12 days ago"
+      },
+      {
+        "id": "UgwvdVTagIuFfzeNF1J4AaABAg",
+        "author": "@K4iserbr",
+        "likes": 0,
+        "is_reply": false,
+        "text": "😂😂😂 referência do molodoy kkkkkk, me mijei de rir",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugy7YNo9vGhGZjuEOZZ4AaABAg",
+        "author": "@kellsinhoreli7940",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Legal que todos adoraram o coice 😂😂😂😂😂",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgwdNNRQzvGVz5X2MRd4AaABAg",
+        "author": "@francisco007carlos",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Violência e dinheiro, quando poucos não resolvem o problema.",
+        "tempo_relativo": "13 days ago"
+      },
+      {
+        "id": "UgyF1OmmYmYLHvffCF14AaABAg",
+        "author": "@RobsonMov",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Esse Eng. Léo. Fazia uns conteúdos de games nas antigas, não fazia?",
+        "tempo_relativo": "13 days ago"
+      },
+      {
+        "id": "UgxWdznQVgLheRE3cQJ4AaABAg",
+        "author": "@guilhermel.c.6500",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Resolveu no Diálogo 🏏 😂",
+        "tempo_relativo": "12 days ago"
+      },
+      {
+        "id": "UgxJpYL-dqEg1EAVlId4AaABAg",
+        "author": "@andradeejorgee",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Ref de Molodoy e Aimlab hahaha <3",
+        "tempo_relativo": "13 days ago"
+      },
+      {
+        "id": "UgxroI8VN7kz2b6is0Z4AaABAg",
+        "author": "@iTzChris011",
+        "likes": 0,
+        "is_reply": false,
+        "text": "É igual aqueles video q joga um escorpião no aquario com umonte de aranha pra ver quem ganha 😂",
+        "tempo_relativo": "13 days ago"
+      },
+      {
+        "id": "UgyW-ENwk7o_G4jCVqB4AaABAg",
+        "author": "@HenriqueRaposoHenryClaro",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Rapaaaz, escutei daqui o \"PÉIM!\" do Chaves na hora do impacto 😂\n\nP.S.: no aguardo sobre o estado de saúde do megafone. 🙏📢🙏",
+        "tempo_relativo": "13 days ago"
+      },
+      {
+        "id": "Ugz2lhLGTfoiBhy3Yup4AaABAg",
+        "author": "@matthewlewis757",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Eu não vi ninguém acertando o Operário Leo. Aquilo foi autoinfligido",
+        "tempo_relativo": "2 weeks ago"
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "Ugz9n3E6507q8XX7sTp4AaABAg",
+        "author": "@shogunbr5204",
+        "likes": 1,
+        "is_reply": false,
+        "text": "\"Essa aqui foi especifica\" 🤣🤣🤣🤣",
+        "tempo_relativo": "13 days ago"
+      },
+      {
+        "id": "UgyfOxB7n8Z2ntLE6LN4AaABAg",
+        "author": "@monicatoledo9356",
+        "likes": 1,
+        "is_reply": false,
+        "text": "Nunca pensei que eu fosse bater palma pra Malévola 😅",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugx2CItA3ACCBIrcqM54AaABAg",
+        "author": "@CeresBrunorodosSantos",
+        "likes": 1,
+        "is_reply": false,
+        "text": "Chamou de homem, apanhou e aprendeu o pronome instantaneamente, só chamou ela depois no feminino 😂",
+        "tempo_relativo": "13 days ago"
+      },
+      {
+        "id": "UgwAdL4i9YLQiCAkR7x4AaABAg",
+        "author": "@marcioborgesf1",
+        "likes": 1,
+        "is_reply": false,
+        "text": "O mais impressionante é que essa ameba sangra, achei que era composto só óleo, chorume e sebo.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgyH-F7EYwOLuL_8KZ94AaABAg",
+        "author": "@ronaldalmeida1544",
+        "likes": 1,
+        "is_reply": false,
+        "text": "Engenheiro na obra sem capacete, headshot.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugx-5sXJKQXQOaGIfwd4AaABAg",
+        "author": "@TeuIrmãoVelho",
+        "likes": 1,
+        "is_reply": false,
+        "text": "Ter essa mira era meu sonho quando jogava basquete na escola 😂❤kkkkkkkkkkk.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgzIuuEVZ3J1tMmQ23F4AaABAg",
+        "author": "@Mouradoque",
+        "likes": 1,
+        "is_reply": false,
+        "text": "Não é ele que quer ir atrás de quem discorda pra dar tapa na cara e depois prender e matar?",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugxi4ImV3F2Ty2l8AD54AaABAg",
+        "author": "@tattoomoita2028",
+        "likes": 1,
+        "is_reply": false,
+        "text": "Alguém tem que fazer o remix desse barulho do Megafone acertando a cabeça dele",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "Ugyl1KFn7C6k8xDOjBF4AaABAg",
+        "author": "@Malcxn",
+        "likes": 1,
+        "is_reply": false,
+        "text": "3:30 na minha cabeça tocou o barulho do sonic perdendo os aneis kkkkkkkkkkkk",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgwM3AIzwY1w0OJM38p4AaABAg",
+        "author": "@choisaeran",
+        "likes": 1,
+        "is_reply": false,
+        "text": "A energia caótica da Malévola é incrível demais KKKKKK quando eu acho que não dá pra se apaixonar mais por ela, ela transforma um autofalante num míssil teleguiado num piscar de olhos, diva demais.",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgyIWEJx5l-yqOx0mFd4AaABAg",
+        "author": "@andressasilvasantos3296",
+        "likes": 1,
+        "is_reply": false,
+        "text": "Malévola me deu orgulho DEMAIS. Gustavo Machado, Malévola, Cauê Moura e Jones Manoel são exemplos de como tratar gente que não tem respeito pelo outro. AMEI! ❤",
+        "tempo_relativo": "2 weeks ago"
+      },
+      {
+        "id": "UgwVA5r6ARZ2CghPIHZ4AaABAg",
+        "author": "@drodrigues574",
+        "likes": 1,
+        "is_reply": false,
+        "text": "Chama o contato pq sabe que a galera vai separar. Aí toma um headshot fica em panico",
+        "tempo_relativo": "2 weeks ago"
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "Ugwvo0NXRCOeiEbbl9N4AaABAg",
+        "author": "@kim8283",
+        "likes": 0,
+        "is_reply": false,
+        "text": "Os comentários dos nossos camaradas nesse canal não decepcionam nunca, ameiii que ta todo mundo cagando pra esse idiota transfobico. \nAmei inclusive que eu não conhecia esse energúmeno e conhecia ele através dessa maravilha pedagogia que dona Malévola nos proporcionou",
+        "tempo_relativo": "2 weeks ago"
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menores_nao_afetivos": [
+      {
+        "author": "@Rebeca_ET",
+        "h_char": 1,
+        "text": "HAHAHAHAHAHAAHAHAH"
+      },
+      {
+        "author": "@Thiago_Annibal",
+        "h_char": 1.889,
+        "text": "KKKKKKKKKKKKKKK O FINAL"
+      },
+      {
+        "author": "@JRPage07",
+        "h_char": 2.322,
+        "text": "Eu vi"
+      },
+      {
+        "author": "@oLucasBalduino",
+        "h_char": 2.546,
+        "text": "SACA A GLOCK KKKKKKK"
+      },
+      {
+        "author": "@aaaaamandaaaaa",
+        "h_char": 2.633,
+        "text": "DEVIA JOGAR MAAAAAAAAAAAAIS"
+      },
+      {
+        "author": "@brunasoares4178",
+        "h_char": 2.732,
+        "text": "Eu tbm kkkkkkkkkkkkk ri alto"
+      },
+      {
+        "author": "@eduardonakandakare2672",
+        "h_char": 2.75,
+        "text": "headshot"
+      },
+      {
+        "author": "@MrLukasg3",
+        "h_char": 2.923,
+        "text": "7:49 já é certo kkkkkkkkkkkkk"
+      }
+    ],
+    "maiores": [
+      {
+        "author": "@ElisaToretto",
+        "h_char": 4.957,
+        "text": "Direitista antes de apanhar: \n\n\"Esquerdalha mimizenta, não aguenta piadinha leve, bando de floquinho de neve Há há há há\"\n\n\nDireitistas depois apanham:\n\n\"SOFRI "
+      },
+      {
+        "author": "@TeuIrmãoVelho",
+        "h_char": 4.729,
+        "text": "​ @GabrielGNz11  Ué irmão, então vendo LITERALMENTE o histórico desse cara com AGRESSÕES em público... Ele não deveria ter sido convidado tbm 🤡"
+      },
+      {
+        "author": "@maryrabelo.s.wagner8346",
+        "h_char": 4.65,
+        "text": "A DIVA dando aula prática de Lançamento de Projétil para o engenheiro e professor hater (!!!). Nunca vi uma trajetória tão perfeita! A „megafonada“ até realinho"
+      },
+      {
+        "author": "@TeuIrmãoVelho",
+        "h_char": 4.549,
+        "text": "Mermão antes de eu saber quem era o cara, na hora que eu ouvi \"VC É BANDIDA, VC É BANDIDA\" Eu sabia que era um bolsonarista sendo tr4nsfobico 😂kkkkkk. \n Pesqui"
+      },
+      {
+        "author": "@TheGoldWilson",
+        "h_char": 4.506,
+        "text": "Só pra vocês saberem :Não é a toa que ele fala \"COM BATERIA\" tantas vezes. \r\n\r\n Ao enfatizar que o megafone estava \"com bateria\", o influenciador Leonardo Calic"
+      }
+    ]
+  }
+}

@@ -1,0 +1,209 @@
+{
+  "total_messages": 97,
+  "video_id": "DeXz10Vo_jk",
+  "telemetria": {
+    "total_com_timestamp": 97,
+    "total_sem_timestamp": 0,
+    "picos_anomalos": [
+      {
+        "minuto": "12:00",
+        "mensagens": 30,
+        "zscore": 6.38
+      }
+    ],
+    "distribuicao_horaria": [],
+    "periodo": {
+      "inicio": "2026-09-25 12:00:00",
+      "fim": "2026-09-25 13:26:00",
+      "duracao_minutos": 86
+    }
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.821,
+      "media_shannon_palavra": 3.644,
+      "media_herdans_c": 0.945,
+      "sinteticos_estimados": 6,
+      "organicos_estimados": 87
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 95,
+    "textos_unicos": 95,
+    "pares_jaccard_confirmados": 1,
+    "grupos_near_dup": 1,
+    "scripts_coordenados_multi_autor": [],
+    "scripts_suspeitos": [
+      {
+        "texto_amostra": "🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣",
+        "ocorrencias": 2,
+        "autores_distintos": 1,
+        "razao_autores": 0.5,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      }
+    ],
+    "ruido_filtrado": [],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 86,
+    "autores_msg_unica": 76,
+    "top_spammers": [],
+    "perfis_suspeitos": [
+      {
+        "autor": "@MarcosVinicius-vh4uk",
+        "total_msgs": 2,
+        "entropia_char_media": 0.0,
+        "entropia_palavra_media": 0.0,
+        "ttr_global": 0,
+        "single_topic_ratio": 1.0,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@Thiagoventura12",
+        "total_msgs": 2,
+        "entropia_char_media": 4.374,
+        "entropia_palavra_media": 4.882,
+        "ttr_global": 0.887,
+        "single_topic_ratio": 0.0,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      }
+    ],
+    "contas_cadastradas_detectadas": [
+      {
+        "autor": "@fundamentalistaIsento",
+        "author_id": "UCzThbZdAH6BBc6Tcb7yhtQA",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 23.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@HanrryMG42",
+        "author_id": "UCF01bUljhxkAg7OSZw_s8rQ",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 23.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@EfsunDoVelhoTestamento",
+        "author_id": "UCVmyBMUMYD4d2bOdLpIQg5g",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 15.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@MarcosVinicius-vh4uk",
+        "author_id": "UCQZjUd-zemSaYJ6fZNl4CVA",
+        "total_msgs_aqui": 2,
+        "joined_date": "Inscreveu-se em 10 de fev. de 2021",
+        "imc_score": 25.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@Thiagoventura12",
+        "author_id": "UCNRnl48cYwOoBvROAf_bYqA",
+        "total_msgs_aqui": 2,
+        "joined_date": "Indisponível",
+        "imc_score": 15.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@tonyneto6228",
+        "author_id": "UCdTwv35N2bOVBmtz65rCBNA",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 70.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@joaopedroalexandre8873",
+        "author_id": "UCSbmawexCb8BX6fqI00jorQ",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 15.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      }
+    ]
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 3.821,
+      "media_shannon_palavra": 3.644,
+      "media_herdans_c": 0.945,
+      "sinteticos_estimados": 6,
+      "organicos_estimados": 87
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [
+      {
+        "ttp_id": "T0016",
+        "nome": "Flooding / Narrative Drowning",
+        "evidencia": "6 mensagens com H_char < 2.2 bits (6.2% do corpus) sugerem flooding por automação ou spam coordenado",
+        "grau_certeza": "69%",
+        "classificacao": "ALTO"
+      }
+    ],
+    "total_ttps_detectados": 1
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [
+      {
+        "id": "E3",
+        "descricao": "2 perfis com comportamento suspeito (volume alto + single-topic > 70%)",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      },
+      {
+        "id": "E4",
+        "descricao": "1 picos anômalos (Z-score máx = 6.4) em janelas de 1 minuto",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      },
+      {
+        "id": "E5",
+        "descricao": "6 mensagens com entropia char < 2.2 bits (6.3% do corpus)",
+        "H1": "I",
+        "H2": "I",
+        "H3": "C"
+      }
+    ],
+    "inconsistencias": {
+      "H1": 3,
+      "H2": 1,
+      "H3": 0
+    },
+    "hipotese_vencedora": "H3: Operação de Influência Coordenada (CIB / Astroturfing)",
+    "confianca_pct": 89
+  }
+}

@@ -1,0 +1,959 @@
+{
+  "video_id": "HTwsyd7j-vM",
+  "gerado_em": "2026-11-09 03:34:12 BRT",
+  "total_comentarios": 1441,
+  "autores_unicos": 1117,
+  "duracao_video_seg": 94,
+  "curtidas": {
+    "total_likes": 5231,
+    "media": 3.63,
+    "mediana": 0,
+    "maximo": 709,
+    "gini": 0.9346,
+    "pct_zero_likes": 65.0,
+    "concentracao_top5_pct": 38.5,
+    "concentracao_top10_pct": 52.9,
+    "concentracao_top10pct_pct": 89.9
+  },
+  "threads": {
+    "comentarios_raiz": 991,
+    "respostas": 450,
+    "taxa_resposta_pct": 31.2,
+    "raizes_com_resposta": 177,
+    "max_respostas_em_uma_raiz": 22,
+    "top_raizes": [
+      {
+        "raiz_id": "Ugx_a8hFHw5-DTO-moR4AaABAg",
+        "autor_raiz": "@KaikBrown",
+        "respostas": 22,
+        "texto_raiz": "Globo também estava faturando alto fazendo propaganda de bets."
+      },
+      {
+        "raiz_id": "Ugzc8hMUgstTk69KNyR4AaABAg",
+        "autor_raiz": "@Malicia2000",
+        "respostas": 16,
+        "texto_raiz": "As bets começaram e acabaram e eu nunca nem vi 😂😂😂😂 não sei nem como funcionava isso e agora não saberei mais...kkkk"
+      },
+      {
+        "raiz_id": "UgwSgsVBm_fzzgfcehF4AaABAg",
+        "autor_raiz": "@Marcio.A-f9b",
+        "respostas": 15,
+        "texto_raiz": "Por isso que a mídia está apoiando o Flávio, eles perderam o dim dim das Bets kakakaka!"
+      },
+      {
+        "raiz_id": "UgwSgsVBm_fzzgfcehF4AaABAg.AbEMtNHRVHWAbEOuO7Zf5X",
+        "autor_raiz": "@Gustavo-o4q6q",
+        "respostas": 15,
+        "texto_raiz": "​ @BrunoSoares-cw4zo você sabe que a Lei ruanet utiliza dinheiro de empresas privadas né?"
+      },
+      {
+        "raiz_id": "UgyltY3GSxcltBLAQtR4AaABAg",
+        "autor_raiz": "@thais_ares",
+        "respostas": 14,
+        "texto_raiz": "Vai acabar o que nunca deveria ter existido."
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@showcaseSampa",
+        "respostas": 16
+      },
+      {
+        "autor": "@dekumidoriya77",
+        "respostas": 11
+      },
+      {
+        "autor": "@rrc4193",
+        "respostas": 9
+      },
+      {
+        "autor": "@BrunoSoares-cw4zo",
+        "respostas": 8
+      },
+      {
+        "autor": "@thiagopintonunes5554",
+        "respostas": 6
+      },
+      {
+        "autor": "@hitchcock3904",
+        "respostas": 6
+      },
+      {
+        "autor": "@Jabuticabalube",
+        "respostas": 6
+      },
+      {
+        "autor": "@Goncalves-i1l",
+        "respostas": 6
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@hitchcock3904",
+        "comentarios": 4
+      },
+      {
+        "autor": "@janeteoliveiraoliveira5097",
+        "comentarios": 3
+      },
+      {
+        "autor": "@vandersonmoreira2926",
+        "comentarios": 3
+      },
+      {
+        "autor": "@audiumline4615",
+        "comentarios": 3
+      },
+      {
+        "autor": "@BarrosoVb",
+        "comentarios": 2
+      },
+      {
+        "autor": "@Karol-x7i-w2g",
+        "comentarios": 2
+      },
+      {
+        "autor": "@IsraelPereira",
+        "comentarios": 2
+      },
+      {
+        "autor": "@lindomarreis9644",
+        "comentarios": 2
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 905,
+      "escarnio": 217,
+      "tecnico": 187,
+      "elogio": 91,
+      "indignacao": 41
+    },
+    "percentual": {
+      "neutro": 62.8,
+      "escarnio": 15.1,
+      "tecnico": 13.0,
+      "elogio": 6.3,
+      "indignacao": 2.8
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Lula",
+      "mencoes": 225,
+      "likes_acumulados": 214
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 132,
+      "likes_acumulados": 917
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 37,
+      "likes_acumulados": 25
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 35,
+      "likes_acumulados": 309
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 8,
+      "likes_acumulados": 43
+    },
+    {
+      "ator": "STF",
+      "mencoes": 5,
+      "likes_acumulados": 4
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 3,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Alexandre de Moraes",
+      "mencoes": 2,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "Marco Rubio",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "MBL",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "André Mendonça",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 2,
+    "comentarios_distintos": 2,
+    "faixas_decimais": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "00:00",
+        "segundos": 0,
+        "autor": "@LourdesGomes-c5s",
+        "likes": 0,
+        "texto": "😮 0:00"
+      },
+      {
+        "minuto": "00:26",
+        "segundos": 26,
+        "autor": "@EdsonBagatin-n6t1q",
+        "likes": 0,
+        "texto": "Tem que proibir tambem os jogos da caixa 0:26"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.805,
+    "h_char_mediana": 3.99,
+    "abaixo_limiar_sintetico": 47,
+    "reacao_afetiva_sem_conteudo": 21
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "Ugx_a8hFHw5-DTO-moR4AaABAg",
+        "author": "@KaikBrown",
+        "author_id": "UCqtzV7JXP1oD-I6rq2AyGZw",
+        "text": "Globo também estava faturando alto fazendo propaganda de bets.",
+        "likes": 709,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyuH_bx_vtFd-0GR8V4AaABAg",
+        "author": "@Maneru5978",
+        "author_id": "UCSwkIOtx_KPEtOCv6uU-_iA",
+        "text": "Amém. Já vão tarde essas porcarias.",
+        "likes": 525,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyltY3GSxcltBLAQtR4AaABAg",
+        "author": "@thais_ares",
+        "author_id": "UCn0GkdF0TrHKC-ocaM3C_BQ",
+        "text": "Vai acabar o que nunca deveria ter existido.",
+        "likes": 316,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxwzNfpKc2nkN_Bh314AaABAg",
+        "author": "@claytonolliver",
+        "author_id": "UC_UC13jvDgAdCR1W2tqqYGg",
+        "text": "Tem que ser tiradas do YouTube também.",
+        "likes": 237,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwSgsVBm_fzzgfcehF4AaABAg",
+        "author": "@Marcio.A-f9b",
+        "author_id": "UC7rLicvtmzMFS7JQOrrI--Q",
+        "text": "Por isso que a mídia está apoiando o Flávio, eles perderam o dim dim das Bets kakakaka!",
+        "likes": 229,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy_IpyIzkWZgxFlzRV4AaABAg",
+        "author": "@Brasilamado-v1e",
+        "author_id": "UCYfLY_TY0Q6ewBqxIVxEbdw",
+        "text": "Amem aleluia isso e desgastante 😊",
+        "likes": 184,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz5tV6pz1LYi_nLQuV4AaABAg",
+        "author": "@anaaraujo7597",
+        "author_id": "UCMvL3yKW40XWRXetonsobWg",
+        "text": "Propagandas de BETS são afrontosas. Nunca me acostumei com esse escândalo e nem vou me acostumar.",
+        "likes": 153,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzc8hMUgstTk69KNyR4AaABAg",
+        "author": "@Malicia2000",
+        "author_id": "UC01O3klfQ9vACqc3hcTh7DA",
+        "text": "As bets começaram e acabaram e eu nunca nem vi 😂😂😂😂 não sei nem como funcionava isso e agora não saberei mais...kkkk",
+        "likes": 150,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz59eKwbx0UjnF_BaB4AaABAg",
+        "author": "@Kira_emolovesjester-42",
+        "author_id": "UCHeHi26vFVzJly9rrxHAbiA",
+        "text": "EBAAAAAAA SENHOR DÁ GLÓRIA",
+        "likes": 132,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgymBDqMJzPI0081_JF4AaABAg",
+        "author": "@Raulporcino",
+        "author_id": "UCKFFvOYjQe656JsPL2i9aNw",
+        "text": "O YouTube apela muito para as propagandas do \"tigrinho\".",
+        "likes": 131,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwCtkRK9FrabfRTALh4AaABAg",
+        "author": "@gracietecalistro3626",
+        "author_id": "UCj7hMezpkGtA4ZLp-plN0fg",
+        "text": "Muito bom, graças à Deus, porque está destruindo a mente dos que jogam",
+        "likes": 87,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxYr-4DIhfldDXCNrp4AaABAg",
+        "author": "@AntônioLuizBastos",
+        "author_id": "UC4MunBALj7YohW5VZ5WH3Hw",
+        "text": "Realmente tem que tirar mesmo!🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉",
+        "likes": 77,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwv5nffwD0tWUlIY3V4AaABAg",
+        "author": "@solidris",
+        "author_id": "UCYypd7vftzy7NONG8WKvviA",
+        "text": "E festa ! mano ate que fim 1% de dignidade",
+        "likes": 77,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyQVFBrgMZQr0l2bbh4AaABAg",
+        "author": "@Raulporcino",
+        "author_id": "UCKFFvOYjQe656JsPL2i9aNw",
+        "text": "Nem era para existe devido a d3struição de familias.",
+        "likes": 74,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxlH6QJPwfPpWM2F3p4AaABAg",
+        "author": "@cesarmachado8864",
+        "author_id": "UC397V-UWRRrarxO5cz9r_sQ",
+        "text": "Lula é foda! \nEstou muito triste. Jogadores de futebol e influencers vão ter que parar de comprar mansões, Ferraris, jatinhos, iates e relógios milionários, às custas principalmente dos pobres viciados em bets. Que desgraça! É o fim do mundo! Kkkkkkkk",
+        "likes": 60,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxKTV4oWIz9BvcKUWd4AaABAg",
+        "author": "@dougsa586",
+        "author_id": "UCC0dNKwnEZlRXhxZe3efwBA",
+        "text": "Globo dando exemplo e cumprindo a lei o quanto antes, chega de BETS neste país",
+        "likes": 54,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzTSFk4SP4dyan3rAB4AaABAg",
+        "author": "@RuShAfps",
+        "author_id": "UCWsZAyPjr6cSXmNQIwZ1UuQ",
+        "text": "Ja passou da hora!",
+        "likes": 50,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxRmlfPpeXp-mQ7enJ4AaABAg",
+        "author": "@LuzeniLeite-sv9tx",
+        "author_id": "UCP03j_quFwxp81osjylWGWw",
+        "text": "Glória a Deus!!!!!",
+        "likes": 47,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgytM1UItU7GagU5CSx4AaABAg",
+        "author": "@claudioribeiro3670",
+        "author_id": "UCRSq_L9bLRKm39-Cl9bBWLA",
+        "text": "Faz o L kkkklll",
+        "likes": 43,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwSgsVBm_fzzgfcehF4AaABAg.AbEMtNHRVHWAbEOPnFHUZo",
+        "author": "@BrunoSoares-cw4zo",
+        "author_id": "UCFDnveqeA7ACf6DP_lLFzbg",
+        "text": "Mídia apoiando a direita ? Kkkkk quem foi que cortou lei Rouanet em 2019 gerando uma grande revolta nos artistas da globis mesmo ?",
+        "likes": 41,
+        "timestamp": 1790456400,
+        "parent_id": "UgwSgsVBm_fzzgfcehF4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxwPHA7e72WLD_Id0d4AaABAg",
+        "author": "@LUISPedro-f2y",
+        "author_id": "UCbz1xL57K5sPd3S8iLn3itg",
+        "text": "TEM QUE PROIBIR TODOS OS APLICATIVOS.",
+        "likes": 41,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw0w2sw1LJPD-7aXGx4AaABAg",
+        "author": "@famikugacha3872",
+        "author_id": "UCIXQZEx3YTGZ8lRjOe4EcaA",
+        "text": "Engraçado que as bets foram proibidas uma semana antes das eleições, quando elas poderiam ter sido proibidas muito antes 🤔",
+        "likes": 39,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwHbatW2ItYWXq8zLp4AaABAg",
+        "author": "@sandragrassmannpolcino499",
+        "author_id": "UC-WK0isXJQ1j-QAjGWU9P9A",
+        "text": "Demorou!",
+        "likes": 38,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx5uRRMyaKIzC_0oYV4AaABAg",
+        "author": "@labiovisuals",
+        "author_id": "UCfGxplSuTi-ZIaZJnLaLLYw",
+        "text": "Toma, GLOBO!!! \nJa podem pedir pra abrir o sigilo bancário do Flavio Vorcaro agora e fazer meia hora de jornal nacional só falando disso.",
+        "likes": 38,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx_a8hFHw5-DTO-moR4AaABAg.AbENwWemURNAbEQsywGaiZ",
+        "author": "@Goncalves-i1l",
+        "author_id": "UCSkMk22JgZ_GupmQOxev0Ew",
+        "text": "Não só a globo mais todos os canais que divulga boa tarde",
+        "likes": 34,
+        "timestamp": 1790456400,
+        "parent_id": "Ugx_a8hFHw5-DTO-moR4AaABAg",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgwTHINaJb9YjhXgvpN4AaABAg",
+        "author": "@EdsonBagatin-n6t1q",
+        "author_id": "UCYkD_ignVYdP-7UC313Nx_g",
+        "text": "Tem que proibir tambem os jogos da caixa 0:26",
+        "likes": 0,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzr1KK116R-oy0wG7F4AaABAg",
+        "author": "@Placaresevinhetasporaqui",
+        "author_id": "UCHR3ZHH0FLpiAOs77ZffCHg",
+        "text": "Porque Deus amou o mundo de tal maneira que deu o seu Filho unigênito, para que todo o que nele crê não pereça, mas tenha a vida eterna.”João 3:16",
+        "likes": 0,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy6fwP0teHgHv8WfFt4AaABAg.AbEP9fBUQ57AbETmGJAxii",
+        "author": "@LourdesGomes-c5s",
+        "author_id": "UCAQHZTLhKJmXOEepEQBxu9g",
+        "text": "😮 0:00",
+        "likes": 0,
+        "timestamp": 1790456400,
+        "parent_id": "Ugy6fwP0teHgHv8WfFt4AaABAg",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "Ugzm0xAv1iAeA8U3y-94AaABAg",
+        "author": "@crisoliveira2644",
+        "author_id": "UCiTyjXo8fX8fEsZ_zFu5xpQ",
+        "text": "Globo passou décadas sendo propagandista da guerra às drogas, para no final virar traficante de crack eletrônico...",
+        "likes": 0,
+        "timestamp": 1790491560,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwsxIiifCAcCEKqetR4AaABAg",
+        "author": "@andretorressilva",
+        "author_id": "UCe6t5M1dfgWLokWU8VHwcsg",
+        "text": "É aki no YouTube?",
+        "likes": 0,
+        "timestamp": 1790488800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyEM838ZL4yELrmbQ54AaABAg",
+        "author": "@ruybarbosa8535",
+        "author_id": "UChAAgd_vlxI4q7wT5L-tAvQ",
+        "text": "Kkkķkk a direita tá batendo cabeça",
+        "likes": 0,
+        "timestamp": 1790488800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwt3hkgGxEYHW_uLJF4AaABAg",
+        "author": "@StinsonSwarley",
+        "author_id": "UClDyDIwDzsVhYV1SDl9MZoA",
+        "text": "Lembram daquele meme? : \"Parabéns, vc n fez mais do que sua obrigação\"\nPois então",
+        "likes": 0,
+        "timestamp": 1790485200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw6llnG2unhrZc61RV4AaABAg",
+        "author": "@antonioevangelisto532iw",
+        "author_id": "UCt-QbVUzOM9v9L-1LB9SGbw",
+        "text": "O Lula fazendo chantagem ele deveria anunciar o fim das loterias, mega sena e outras tambem anunciar o fim dos impostos e da corrupção esse gosta de pegar os trouxas",
+        "likes": 0,
+        "timestamp": 1790481600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxXTYhAq7MRC-R6-JV4AaABAg",
+        "author": "@luizcavalca9808",
+        "author_id": "UCQ6SS5UAg2VNZptof9S_LeQ",
+        "text": "Flávio Bolsonaro ....Eu e minha Familia inteira no Voto estamos com 22 Flávio Bolsonaro Presidente do Brasil e Junto no VOTO 02 Senadores em cada Estado do Brasil e Dep Federais ...Governadores ...Dep Estaduais TODOS DA DIREITA .!!! FORA LULA FORA LULA FORA PT FORA ESQUERDA FORA EXTREMA ESQUERDA ...SÃO TUDO ATRASO DE VIDA .",
+        "likes": 0,
+        "timestamp": 1790481600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw8vSjsQY1H36MIzUh4AaABAg",
+        "author": "@ighorkingeski8944",
+        "author_id": "UCnPKdq_fAA9gwmqyONBIqJA",
+        "text": "Pra ti ver, precisou ser proibido pelo governo pra tirar. Enquanto fosse legalizado eles iriam deixar. Se escravizar voltasse a ser legalizado a globo iria fazer propaganda de venda de escravos",
+        "likes": 0,
+        "timestamp": 1790481600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyS3n45v3ZcyYj_Joh4AaABAg",
+        "author": "@SiborgueTarantino",
+        "author_id": "UCwZ2u3AJnFllPprrUCmyjaQ",
+        "text": "DINHEIRO DE BTS E AMALDIÇOADO.",
+        "likes": 0,
+        "timestamp": 1790478000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwkZ7mzV4t0Kydncrh4AaABAg",
+        "author": "@max-i8l4w",
+        "author_id": "UCjKgZyAlvgTRTEMRGbrA6rA",
+        "text": "Que maravilha!!!!!😂",
+        "likes": 0,
+        "timestamp": 1790478000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzGE-0cPsx2pW4jkn14AaABAg",
+        "author": "@ClariceTNMA",
+        "author_id": "UCtpFWhPycgYlz5kk7Jonmgg",
+        "text": "Quem sair por último,  apaga a luz.😂",
+        "likes": 0,
+        "timestamp": 1790474400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyUnbVzaQI7EmB4Wrh4AaABAg",
+        "author": "@alexvideobiblio",
+        "author_id": "UCceuiej8ZwoUEWKLV9mCqZQ",
+        "text": "As tvs vão quebrar! Tô nem ai!",
+        "likes": 0,
+        "timestamp": 1790474400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw-vDz27ER83zvp7g94AaABAg",
+        "author": "@rickclash169",
+        "author_id": "UCoNSARby3PjSMhW4G_YShZA",
+        "text": "Agora chegou a hora de vcs perder bets tá achando que é só ganhar,some e nunca mais aparece no Brasil,seus enganadores.",
+        "likes": 0,
+        "timestamp": 1790474400,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgxBjVwsNK0wV7zRdRN4AaABAg",
+        "author": "@fullcomf",
+        "author_id": "UCKOBvTdedZRObZQP01lt9Zg",
+        "text": "Sem as Bets a Globo vai falir .",
+        "likes": 0,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyYFaWceuCvn68augV4AaABAg",
+        "author": "@plone3399",
+        "author_id": "UCj2ddulNKNe93F269ImZ-FA",
+        "text": "quero que todos, principalmente a globo e os influmerdas se lasquem, acabaram com a vida de um monte de gente.",
+        "likes": 0,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyp5b7kzm-2f6Oer0F4AaABAg",
+        "author": "@ClaudioSantos-j3t",
+        "author_id": "UCkHEku5WvXHUfjEygh8kRlA",
+        "text": "Lula e Brasil porra",
+        "likes": 0,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyBsU9WduNvqCibAHN4AaABAg",
+        "author": "@valtercruz1965",
+        "author_id": "UCVJDW06_oGaxO_UeQF8DFuA",
+        "text": "Olha o Lula fudendo geral aí gente! Chegou pra todos.",
+        "likes": 0,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw-G1VLl-v-h4RlxHR4AaABAg",
+        "author": "@eduardovianapereirajunior9001",
+        "author_id": "UCRBO7IkY1DNGHmJSh01yJXg",
+        "text": "Vixi... sem Lula dar prejuízo pra eles eles já eram contra, imagina agora!!!",
+        "likes": 0,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwXwNqBVA6m-r6Ncz54AaABAg",
+        "author": "@junior-358",
+        "author_id": "UC1ZoFNpm2TlWhfuC8p1PBVw",
+        "text": "Vai reclamar com Bolsonaro 😂😂😂😂 e 13 e lulaaaa,",
+        "likes": 0,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyr_7LLrfQRpiyYcT54AaABAg",
+        "author": "@Blackfish-b5r",
+        "author_id": "UCQoDUZuVd2VabOwTp_HIXIg",
+        "text": "É em momentos como este que me lembro do Ronaldinho do Broxada sinistra pod Cast, kkkkkk aquele anão miserável deve tá muito puto una hora dessas só ganhava dinheiro com essas porcaria kkkkkkk",
+        "likes": 0,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyrqzySAklBr5Go4Dd4AaABAg",
+        "author": "@veraleitefagundes9303",
+        "author_id": "UCKxSGh3Md6aexeEnZiVlnoQ",
+        "text": "Acabou a grana, faz o L",
+        "likes": 0,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzqYh0KYg0on3h2HU14AaABAg",
+        "author": "@AprendizDeGuerra",
+        "author_id": "UCLMLnBR2YPhRBU4IZNlnkcw",
+        "text": "Podia ter liberado aposta grátis para quem tem bolsa família pra ver se ganha",
+        "likes": 0,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwXD7Fu-nRxdsfE8ex4AaABAg.AbEOLQIh8KfAbEUhhcV84n",
+        "author": "@elianramon2013",
+        "author_id": "UCsKgEXRS4Cccyq41jUFSDuw",
+        "text": "Cara, você pode bloquear os anúncios. Se está vendo, é porque vê alguma coisa relacionada a bet, como os esportes",
+        "likes": 0,
+        "timestamp": 1790456400,
+        "parent_id": "UgwXD7Fu-nRxdsfE8ex4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzgHvoCulGPEmwF0AZ4AaABAg",
+        "author": "@celiamariaferreiradesouza6061",
+        "author_id": "UCjas23E5dDfRqPpFx66NUxQ",
+        "text": "Demorou!!!\n\nAlgumas pessoas estão viciadas em jogos e estão ficando endividadas pensando que vão ficar rica e outros problemas com jogos ex: famílias destruídas por dívidas de jogos\nEssas Bets está deixando o povo pobre e com a mente cansada \nE os ricos com a vida boa curtindo cada dia com dinheiro 💸 do pobre 😂😂😂😂😂😂😂😂😂😂😂\nFora Bets \nDemorou !!",
+        "likes": 0,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxCXxvFe5GtXOs77Fx4AaABAg",
+        "author": "@SB-alucard_br",
+        "author_id": "UC6Fm1PMt3qfYxPQsb21W7AQ",
+        "text": "Já tava na hora essa merda de bets",
+        "likes": 0,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgzE_XnejfuP9TZF6NB4AaABAg",
+        "author": "@erikadesouza9285",
+        "author_id": "UCX5vCDCZlHrLI-cziZvR7bw",
+        "text": "Acho que muita gente não sabe oq é regulamentação. Isso é diferente de autorização, que foi dada pelo governo Temer e durante o governo do Bolsonaro ficou totalmente largado o assunto, enchendo de bet clandestina e cheia de lavagem de dinheiro. A regulamentação dessas empresas serviu para organizar isso. A crise de saúde pública que se desdobrou depois não é culpa da regulamentação, é culpa do negócio em si. Proibir agora é o mínimo que pode ser feito. Os próximos passos é ajudar as pessoas doentes com isso e apoiar com crédito para sanar a dívida, ou até mesmo perdão e devolução do dinheiro por parte das bets.",
+        "likes": 0,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwSgsVBm_fzzgfcehF4AaABAg.AbEMtNHRVHWAbEbKjkcyjV",
+        "author": "@dyonemarques3774",
+        "author_id": "UC2tHk_freDQPYp3x8G3aM_g",
+        "text": "​ @performance6709 Sei da história, vcs não sabem a diferença de liberar e regulamentar, mas não respondem se são a favor ou contra e Jesus \" seria \" a favor ou contra as bets .",
+        "likes": 0,
+        "timestamp": 1790463600,
+        "parent_id": "UgwSgsVBm_fzzgfcehF4AaABAg.AbEMtNHRVHWAbEQ4clHmUi",
+        "is_reply": true
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@lincongobbi8450",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 6,
+        "emoji_puro": true,
+        "texto": "🎉🎉🎉🎉🎉🎉"
+      },
+      {
+        "autor": "@raimundojosepereiradesouza6104",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "22"
+      },
+      {
+        "autor": "@tiagocabral5377",
+        "likes": 1,
+        "h_char": 0.0,
+        "chars": 4,
+        "emoji_puro": true,
+        "texto": "🙌🙌🙌🙌"
+      },
+      {
+        "autor": "@consultormultidisciplinar369",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 4,
+        "emoji_puro": true,
+        "texto": "🤔 😂😂"
+      },
+      {
+        "autor": "@Arthur-martins",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "GG"
+      },
+      {
+        "autor": "@IsabelleVicky",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 5,
+        "emoji_puro": true,
+        "texto": "🎉🎉🎉🎉🎉"
+      },
+      {
+        "autor": "@luizmarim",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "😮"
+      },
+      {
+        "autor": "@GloriaBezerra-k2w",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 12,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂😂😂😂😂😂😂😂😂"
+      },
+      {
+        "autor": "@ednapereira9364",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 8,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂😂😂😂😂"
+      },
+      {
+        "autor": "@AnderViking",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "🇭🇰"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@lindomarreis9644",
+        "likes": 0,
+        "h_char": 5.36,
+        "chars": 387,
+        "emoji_puro": false,
+        "texto": "ESSE LARAPIO SO NÃO FALA QUE FOI ELE MESMO QUE LIBEROU, E OUTRA COISA O DECRETO SO VAI ATE 08/09... OU SEJA QUANDO ELE PERDER AS ELEIÇOES A BUCHA FICA PRA OUTRO \nRegulamentação (2023): O presidente Luiz Inácio Lula da Silva sancionou a Lei nº 14.790/2023 (a Lei das Bets), estabelecendo regras de taxação, fiscalização e a inclusão de jogos online de quota fixa\nQUEM DUVIDAR DA UM GOOGLE"
+      },
+      {
+        "autor": "@claromooca",
+        "likes": 0,
+        "h_char": 5.06,
+        "chars": 314,
+        "emoji_puro": false,
+        "texto": "CONTRA FATOS NÃO HA ARGUMENTOS\n\nGoverno Luiz Inácio Lula da Silva (2023): Regulamentou a lei em dezembro de 2023 (Lei 14.790), estabelecendo regras de tributação, fiscalização e cobrança de impostos para as plataformas Bets operarem legalmente\n\nÉ só  ler a lei 14..790 de 2023 assinada por lula e parar as fakeNews"
+      },
+      {
+        "autor": "@performance6709",
+        "likes": 0,
+        "h_char": 4.96,
+        "chars": 475,
+        "emoji_puro": false,
+        "texto": "​​ @rrc4193 O Grupo Globo recebeu um total de R$ 462 milhões em publicidade do governo federal (administração direta) desde o início do terceiro mandato de Luiz Inácio Lula da Silva em 2023. Esse valor representa 49,4% de todo o dinheiro gasto com propaganda televisiva pelo governo Lula até o momento. \n\nOs recursos foram distribuídos da seguinte forma:\n\n2023: R$ 175,5 milhões;\n\n2024: R$ 169,8 milhões;\n\n2025: R$ 116,3 milhões.  Caso de dúvidas é só digitar isso no Google."
+      },
+      {
+        "autor": "@saymon9122",
+        "likes": 0,
+        "h_char": 4.93,
+        "chars": 255,
+        "emoji_puro": false,
+        "texto": "OS CARAS ESTÃO REALMENTE APAVORADO. me veio umas 10 propaganda de bet por SMS. Haaa e por que o vagabundo do Lula só fez agora? Ein? Sendo que criou comissão no ministério da Fazenda para isso em 2023 esse lula calma. Que é temporário ano que vem volta. 😊"
+      },
+      {
+        "autor": "@s.andrade2898",
+        "likes": 1,
+        "h_char": 4.92,
+        "chars": 317,
+        "emoji_puro": false,
+        "texto": "Titulo correto:  Após proibição \"TEMPORÁRIA\" das bets, Globo se movimenta e envia comunicado às afiliadas\r\n\n\nAté onde sei, Medida Provisória é TEMPORÁRIA, ou seja, só \"suspendeu temporariamente\" (por até 4 meses) a atuação das bets.... ao final do prazo elas VOLTAM A OPERAR NORMALMENTE. (caso uma lei não seja feita)"
+      },
+      {
+        "autor": "@luizcavalca9808",
+        "likes": 0,
+        "h_char": 4.9,
+        "chars": 325,
+        "emoji_puro": false,
+        "texto": "Flávio Bolsonaro ....Eu e minha Familia inteira no Voto estamos com 22 Flávio Bolsonaro Presidente do Brasil e Junto no VOTO 02 Senadores em cada Estado do Brasil e Dep Federais ...Governadores ...Dep Estaduais TODOS DA DIREITA .!!! FORA LULA FORA LULA FORA PT FORA ESQUERDA FORA EXTREMA ESQUERDA ...SÃO TUDO ATRASO DE VIDA ."
+      },
+      {
+        "autor": "@rodolfopolonio8786",
+        "likes": 0,
+        "h_char": 4.82,
+        "chars": 91,
+        "emoji_puro": false,
+        "texto": "Não sejam TROUXAS e não se enganem, pois toda essa PORCARIA voltará após a \"ELEIÇÃO\"!!! 🤮🤮🤮"
+      },
+      {
+        "autor": "@herbertdiego8957",
+        "likes": 0,
+        "h_char": 4.81,
+        "chars": 1111,
+        "emoji_puro": false,
+        "texto": "​ @performance6709  passa vergonha não! Blz \n\nAs apostas esportivas (\"bets\") foram legalizadas no Brasil em 2018, por meio da Lei nº 13.756/2018, sancionada no governo do ex-presidente Michel Temer. [1]\n\nAbaixo estão os principais marcos históricos da modalidade no país:\n\n2018 (Legalização): O então presidente Michel Temer criou a modalidade de aposta esportiva de \"quota fixa\", estabelecendo que o governo teria até quatro anos para regulamentá-la. [1]\n\n2018–2022 (Período sem regras): O governo de Jair Bolsonaro não concluiu a regulamentação do setor dentro do prazo, fazendo com que as empresas de apostas operassem no país sem fiscalização ou cobrança de impostos locais. [1]\n\n2023 (Regulamentação): O governo do presidente Luiz Inácio Lula da Silva sancionou a Lei nº 14.790/2023 em dezembro de 2023, estabelecendo as regras de taxação e funcionamento para as empresas no Brasil. [1]\n\n2026 (Proibição): Em setembro de 2026, o governo federal editou uma nova medida provisória determinando a proibição da exploração, oferta e publicidade de apostas esportivas e jogos online em todo o território nacional"
+      },
+      {
+        "autor": "@Zacarias3000-g9v",
+        "likes": 0,
+        "h_char": 4.79,
+        "chars": 327,
+        "emoji_puro": false,
+        "texto": "“Se comprometeu” lkkkkkk eles GANHARAM COM ISSO PORRA, ja receberam o dinheiro adiantado e agora tem espaço pra mais publicidade, puta merda, por isso q eu odeio o Brasil, as noticias fazem a gente de idiota, TODA HORA CHAMANDO DE IDIOTA CARALH0, o que a globo fez é a mesma coisa q ela estar vendendo e nao entregando, so isso"
+      },
+      {
+        "autor": "@PATRIOTA-ORGULHO",
+        "likes": 0,
+        "h_char": 4.78,
+        "chars": 133,
+        "emoji_puro": false,
+        "texto": "Já já vai aparecer \"Danilixolima\" do UOL criticando quem ela tanto defende. Dani, este e a PICANHA que vc queria do 9DEDOS. Tai. kkkk"
+      }
+    ]
+  }
+}

@@ -1,0 +1,647 @@
+{
+  "video_id": "Ou2__2hbW5I",
+  "gerado_em": "2026-11-09 03:34:18 BRT",
+  "total_comentarios": 85,
+  "autores_unicos": 78,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 85,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@sandramarcia3973",
+        "comentarios": 4
+      },
+      {
+        "autor": "@lelireceitas8214",
+        "comentarios": 4
+      },
+      {
+        "autor": "@fernando_de_aries2253",
+        "comentarios": 2
+      },
+      {
+        "autor": "@guilhermetanure6546",
+        "comentarios": 1
+      },
+      {
+        "autor": "@marcosbernardes8516",
+        "comentarios": 1
+      },
+      {
+        "autor": "@jadcampos",
+        "comentarios": 1
+      },
+      {
+        "autor": "@olgam.doreylandsberg-wiese9533",
+        "comentarios": 1
+      },
+      {
+        "autor": "@martamarialimacarvalho2603",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 47,
+      "escarnio": 17,
+      "tecnico": 10,
+      "elogio": 6,
+      "indignacao": 5
+    },
+    "percentual": {
+      "neutro": 55.3,
+      "escarnio": 20.0,
+      "tecnico": 11.8,
+      "elogio": 7.1,
+      "indignacao": 5.9
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "André Mendonça",
+      "mencoes": 8,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 7,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "STF",
+      "mencoes": 6,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 6,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Alexandre de Moraes",
+      "mencoes": 5,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 3,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Dark Horse",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Eduardo Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Donald Trump",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Kássio Nunes Marques",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 1,
+    "comentarios_distintos": 1,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "07:18",
+        "segundos": 438,
+        "autor": "@massaookazaki1898",
+        "likes": 0,
+        "texto": "7:18 min, o Pavinato não errou em citar que o Mendonça atropelou...., não sou jurista, mas o Mendonça não errou em nada :face-red-droopy-eyes::face-red-droopy-eyes::face-orange-raised-eyebrow::face-blue-wide-eyes::person"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.859,
+    "h_char_mediana": 4.01,
+    "abaixo_limiar_sintetico": 4,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "author": "@guilhermetanure6546",
+        "text": "Na mais alta corte tem gente que não conhece direito e além de não conhecer. Atropela tudo a própria conveniência de si e de seus escolhidos. Acabou a instituição. O que virou aquilo é impublicável.",
+        "like_count": 0,
+        "timestamp": 1789130692
+      },
+      {
+        "author": "@sandramarcia3973",
+        "text": "André Mendonça é um Homem/Ministro HONRADO. De CARÁTER, infelizmente o ÚNICO!!!",
+        "like_count": 0,
+        "timestamp": 1789130580
+      },
+      {
+        "author": "@marcosbernardes8516",
+        "text": "É mais fácil o lularapio virar honesto.",
+        "like_count": 0,
+        "timestamp": 1789130520
+      },
+      {
+        "author": "@jadcampos",
+        "text": "HADDAD E LULA SÃO PESSOAS ESPECIAIS! VOTEMOS NELE!",
+        "like_count": 1,
+        "timestamp": 1789130460
+      },
+      {
+        "author": "@olgam.doreylandsberg-wiese9533",
+        "text": "Como a politica brasileira esquerdista está tumultuada!! Pobre Brasil",
+        "like_count": 0,
+        "timestamp": 1789130460
+      },
+      {
+        "author": "@martamarialimacarvalho2603",
+        "text": "Triste 😢 realidade do Brasil. STF VERGONHA NACIONAL. ACORDEM BRASILEIROS. Pavinato Deus te abençoe grandemente ❤️.",
+        "like_count": 0,
+        "timestamp": 1789130400
+      },
+      {
+        "author": "@valeriarodrigues344",
+        "text": "Eu quero que Flávio, Alexandre e Andrei sejam punidos por suas relações com Vorcaro, assim como qualquer outro... Feio é a direita passando pano pro Flavio",
+        "like_count": 0,
+        "timestamp": 1789130280
+      },
+      {
+        "author": "@alecsandrasantos8499",
+        "text": "André Mendonça já disse que ele está exercendo a lei, as pessoas ficam o julgando o tempo todo, o povo não é bobo não",
+        "like_count": 2,
+        "timestamp": 1789130220
+      },
+      {
+        "author": "@railsonbarbosa5483",
+        "text": "Mussoline da Mooca...kkkkkkkkkkk...esse Pavinatto!",
+        "like_count": 0,
+        "timestamp": 1789130160
+      },
+      {
+        "author": "@fabriciofgtechsolucoesemti4567",
+        "text": "Não é pelo Flávio, claro né ? é gratidão ao \"Pai\". Vamos abrir um pouco a mente ? O cara te coloca lá...este cara está preso e todo enrolado, mas se o filho dele ganhar resolve seu problema ?! Então vou ajudar a quem me ajudou. Será que não dá para enxergar isso? \nNem tudo gira em torno de 1 x 1 neste mundo. Flávio = Família bolsonaro (Incluindo o chefe ou líder dela) 😉",
+        "like_count": 0,
+        "timestamp": 1789130160
+      },
+      {
+        "author": "@VeraLúcia-c7v",
+        "text": "STF está contaminado pela corrupção e pela depravação!!😮😮",
+        "like_count": 0,
+        "timestamp": 1789130040
+      },
+      {
+        "author": "@daniloisidoro6086",
+        "text": "A sua forma de explicar realmente e muito boas e fácil de de entender o que se passa, parabéns!",
+        "like_count": 1,
+        "timestamp": 1789129920
+      },
+      {
+        "author": "@pedropaulo-xg7qe",
+        "text": "Perfeito pavinatto. Mendonça não se iguala a eles com medidas eleitoreira.",
+        "like_count": 1,
+        "timestamp": 1789129920
+      },
+      {
+        "author": "@paulobrancoarquitect",
+        "text": "MUSSOLINI SEM MOCA ERA UM DITADOR CARECA FOI ELIMINADO E PENDURADO EM PRAÇA PUBICA JUNTO COM A MULHER...BRASILEIROS CRIEM VERGONHA E PASSEM Á ACÇÃO.",
+        "like_count": 0,
+        "timestamp": 1789129860
+      },
+      {
+        "author": "@bjgamep",
+        "text": "Esperaram o ataque da esquerda ao Flávio sobre o filme Dark Horse, por isso ele cancelou o pronunciamento.",
+        "like_count": 0,
+        "timestamp": 1789129800
+      },
+      {
+        "author": "@CirlonPereira",
+        "text": "O consórcio de mídia está com medo do monstro que o mesmo criou e agora tá comendo do monstro se tornar presidente da corte e comer o rabo do consórcio, calando todos.",
+        "like_count": 0,
+        "timestamp": 1789129680
+      },
+      {
+        "author": "@FoxAncap",
+        "text": "RESO TODOS OS DIAS PARA VOCÊ PAVINATO TER CONDIÇÕES DE PROCURAR UMA EMISSORA DESCENTE PARA TRABALHAR! VOCÊ MERECE COISA MUITO MELHOR!\nMENTIROPOLES!",
+        "like_count": 0,
+        "timestamp": 1789129620
+      },
+      {
+        "author": "@tapankumarsen2337",
+        "text": "Excelente, parabéns!",
+        "like_count": 1,
+        "timestamp": 1789129560
+      },
+      {
+        "author": "@paulocheliga7175",
+        "text": "Temos que eliminar esses gafanhotos de toga urgente, esses que destroem nossa nação, principalmente o grande chefe o Sr. Ignacio..!!😮",
+        "like_count": 0,
+        "timestamp": 1789129500
+      },
+      {
+        "author": "@taniameirasilveira7646",
+        "text": "Pq Fachim não tirou todo o inquérito das fake News de Moraes? \nEsse inquérito não acabou, continua com Moraes e Fachim ficou só com as PET. Os advogados continuam sem ter acesso",
+        "like_count": 0,
+        "timestamp": 1789129500
+      },
+      {
+        "author": "@DemétrioLucca",
+        "text": "\"Mussolini da Mooca\" me quebrou 😂😂",
+        "like_count": 0,
+        "timestamp": 1789129500
+      },
+      {
+        "author": "@anaeliza8138",
+        "text": "Nao se pronunciou pq Fackin fez o pedido dos documentos do Mendonça para se prepararem e rebaterem o Mendonça jogo sujo dos cupinchas",
+        "like_count": 0,
+        "timestamp": 1789129380
+      },
+      {
+        "author": "@ninguem_da_silva",
+        "text": "Soberaniaaaaaaaaaaaa",
+        "like_count": 0,
+        "timestamp": 1789129380
+      },
+      {
+        "author": "@lelireceitas8214",
+        "text": "Eles ficam inventando mentiras para  atrapalhar e  ganhar tempo",
+        "like_count": 0,
+        "timestamp": 1789129320
+      },
+      {
+        "author": "@eudesaraujo8241",
+        "text": "Falso juiz... verdadeiro ladrão isso sim. Como explica isso?",
+        "like_count": 1,
+        "timestamp": 1789129320
+      }
+    ],
+    "com_timestamp": [
+      {
+        "author": "@massaookazaki1898",
+        "text": "7:18 min, o Pavinato não errou em citar que o Mendonça atropelou...., não sou jurista, mas o Mendonça não errou em nada :face-red-droopy-eyes::face-red-droopy-eyes::face-orange-raised-eyebrow::face-blue-wide-eyes::person-turquoise-writing-headphones:",
+        "like_count": 0,
+        "timestamp": 1789127460
+      }
+    ],
+    "sem_likes": [
+      {
+        "author": "@guilhermetanure6546",
+        "text": "Na mais alta corte tem gente que não conhece direito e além de não conhecer. Atropela tudo a própria conveniência de si e de seus escolhidos. Acabou a instituição. O que virou aquilo é impublicável.",
+        "like_count": 0,
+        "timestamp": 1789130692
+      },
+      {
+        "author": "@sandramarcia3973",
+        "text": "André Mendonça é um Homem/Ministro HONRADO. De CARÁTER, infelizmente o ÚNICO!!!",
+        "like_count": 0,
+        "timestamp": 1789130580
+      },
+      {
+        "author": "@marcosbernardes8516",
+        "text": "É mais fácil o lularapio virar honesto.",
+        "like_count": 0,
+        "timestamp": 1789130520
+      },
+      {
+        "author": "@jadcampos",
+        "text": "HADDAD E LULA SÃO PESSOAS ESPECIAIS! VOTEMOS NELE!",
+        "like_count": 1,
+        "timestamp": 1789130460
+      },
+      {
+        "author": "@olgam.doreylandsberg-wiese9533",
+        "text": "Como a politica brasileira esquerdista está tumultuada!! Pobre Brasil",
+        "like_count": 0,
+        "timestamp": 1789130460
+      },
+      {
+        "author": "@martamarialimacarvalho2603",
+        "text": "Triste 😢 realidade do Brasil. STF VERGONHA NACIONAL. ACORDEM BRASILEIROS. Pavinato Deus te abençoe grandemente ❤️.",
+        "like_count": 0,
+        "timestamp": 1789130400
+      },
+      {
+        "author": "@valeriarodrigues344",
+        "text": "Eu quero que Flávio, Alexandre e Andrei sejam punidos por suas relações com Vorcaro, assim como qualquer outro... Feio é a direita passando pano pro Flavio",
+        "like_count": 0,
+        "timestamp": 1789130280
+      },
+      {
+        "author": "@alecsandrasantos8499",
+        "text": "André Mendonça já disse que ele está exercendo a lei, as pessoas ficam o julgando o tempo todo, o povo não é bobo não",
+        "like_count": 2,
+        "timestamp": 1789130220
+      },
+      {
+        "author": "@railsonbarbosa5483",
+        "text": "Mussoline da Mooca...kkkkkkkkkkk...esse Pavinatto!",
+        "like_count": 0,
+        "timestamp": 1789130160
+      },
+      {
+        "author": "@fabriciofgtechsolucoesemti4567",
+        "text": "Não é pelo Flávio, claro né ? é gratidão ao \"Pai\". Vamos abrir um pouco a mente ? O cara te coloca lá...este cara está preso e todo enrolado, mas se o filho dele ganhar resolve seu problema ?! Então vou ajudar a quem me ajudou. Será que não dá para enxergar isso? \nNem tudo gira em torno de 1 x 1 neste mundo. Flávio = Família bolsonaro (Incluindo o chefe ou líder dela) 😉",
+        "like_count": 0,
+        "timestamp": 1789130160
+      },
+      {
+        "author": "@VeraLúcia-c7v",
+        "text": "STF está contaminado pela corrupção e pela depravação!!😮😮",
+        "like_count": 0,
+        "timestamp": 1789130040
+      },
+      {
+        "author": "@daniloisidoro6086",
+        "text": "A sua forma de explicar realmente e muito boas e fácil de de entender o que se passa, parabéns!",
+        "like_count": 1,
+        "timestamp": 1789129920
+      }
+    ],
+    "faixa_media": [
+      {
+        "author": "@vanderluciaeamanda7960",
+        "text": "O sistema vai cair. ⚜️🤌🏻🙏🏻",
+        "like_count": 2,
+        "timestamp": 1789128960
+      },
+      {
+        "author": "@sandramarcia3973",
+        "text": "Amém!!!",
+        "like_count": 0,
+        "timestamp": 1789130711
+      },
+      {
+        "author": "@JonasEliasFerreiradosSantos",
+        "text": "Necessitamos de manifestações sucessivas ordeiras e legais nas ruas exigindo do Senado a abertura dos impeachments!!",
+        "like_count": 3,
+        "timestamp": 1789128960
+      },
+      {
+        "author": "@sandramarcia3973",
+        "text": "Em Brasília!",
+        "like_count": 0,
+        "timestamp": 1789130694
+      },
+      {
+        "author": "@DiegoBoffa_Belmont",
+        "text": "Mrs. Universe ghetto version hahaha",
+        "like_count": 0,
+        "timestamp": 1789128900
+      },
+      {
+        "author": "@jetherweb",
+        "text": "Andre Mendonça, joga sujo, se pegar pegou, mas como não pegou, que a lei o puna com a devida eficiência.",
+        "like_count": 0,
+        "timestamp": 1789128900
+      },
+      {
+        "author": "@crstv-r9f",
+        "text": "Mussolini da Mooca kakakakakakakak",
+        "like_count": 0,
+        "timestamp": 1789128840
+      },
+      {
+        "author": "@ACELERAGALERA",
+        "text": "Será que a loira que vale 130 milhões só fazia serviço advocatícios ou tem alguma coisa mais? Porque para ganhar um jato e helicóptero tem mais servicinhos por ai.",
+        "like_count": 0,
+        "timestamp": 1789128720
+      },
+      {
+        "author": "@MARIAOLIVEIRA-f7b",
+        "text": "Senhor, faz uma limpa nesse STF de facção",
+        "like_count": 0,
+        "timestamp": 1789128720
+      },
+      {
+        "author": "@MarinaldoSouzaFreire",
+        "text": "Esse pavinato 😂😂😂",
+        "like_count": 0,
+        "timestamp": 1789128660
+      },
+      {
+        "author": "@joselitochagas8373",
+        "text": "O Moraes só estava \"defendendo a democracia\", enquanto enriquecia com a prática de crimes. Kkkkkkkkkk",
+        "like_count": 7,
+        "timestamp": 1789128360
+      },
+      {
+        "author": "@gabrielgabgab",
+        "text": "É sei que é muito difícil e muito pra pedir, mas sem entrar no mérito de privilegiar ou prejudicar alguém na eleição, e se ninguém fosse corrupto e ladrão? Evitaria qualquer disputa sobre o assunto, mas a prioridade nunca foi  a eleição. É o $",
+        "like_count": 0,
+        "timestamp": 1789128360
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@felipevollkopf",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "👏👏👏"
+      },
+      {
+        "autor": "@guysil7592",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 3,
+        "emoji_puro": false,
+        "texto": "kkk"
+      },
+      {
+        "autor": "@sandramarcia3973",
+        "likes": 0,
+        "h_char": 1.84,
+        "chars": 7,
+        "emoji_puro": false,
+        "texto": "Amém!!!"
+      },
+      {
+        "autor": "@ninguem_da_silva",
+        "likes": 0,
+        "h_char": 1.92,
+        "chars": 20,
+        "emoji_puro": false,
+        "texto": "Soberaniaaaaaaaaaaaa"
+      },
+      {
+        "autor": "@lelireceitas8214",
+        "likes": 0,
+        "h_char": 2.32,
+        "chars": 7,
+        "emoji_puro": false,
+        "texto": "É  isto"
+      },
+      {
+        "autor": "@sandramarcia3973",
+        "likes": 0,
+        "h_char": 2.58,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "Exato!"
+      },
+      {
+        "autor": "@crstv-r9f",
+        "likes": 0,
+        "h_char": 2.91,
+        "chars": 34,
+        "emoji_puro": false,
+        "texto": "Mussolini da Mooca kakakakakakakak"
+      },
+      {
+        "autor": "@celioalvescosta5116",
+        "likes": 0,
+        "h_char": 3.07,
+        "chars": 293,
+        "emoji_puro": false,
+        "texto": "Impostos e impostos e taxas impostos e taxas impostos e taxas impostos e taxas impostos e taxas impostos e taxas impostos e taxas impostos e taxas impostos e taxas impostos e taxas impostos e taxas impostos e taxas impostos e taxas impostos e taxas impostos e taxas impostos e taxas impostos e"
+      },
+      {
+        "autor": "@MarinaldoSouzaFreire",
+        "likes": 0,
+        "h_char": 3.25,
+        "chars": 17,
+        "emoji_puro": false,
+        "texto": "Esse pavinato 😂😂😂"
+      },
+      {
+        "autor": "@vanderluciaeamanda7960",
+        "likes": 0,
+        "h_char": 3.28,
+        "chars": 26,
+        "emoji_puro": false,
+        "texto": "O sistema vai cair. ⚜️🤌🏻🙏🏻"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@maluoliveura3954",
+        "likes": 0,
+        "h_char": 4.98,
+        "chars": 220,
+        "emoji_puro": false,
+        "texto": "Porque será que DEUS ❤autorizou os ANJOS ❤ usarem ARMAS ???\nAlberto Monção presidente do PSOL ESTRUPOU VÁRIAS CRIANÇAS AUTISTAS ❤.  Google. 👇Turma do LULA PT e PSOL votaram CONTRA aumentar penalidade para ESTRUPADORES!!!"
+      },
+      {
+        "autor": "@martamarialimacarvalho2603",
+        "likes": 0,
+        "h_char": 4.82,
+        "chars": 114,
+        "emoji_puro": false,
+        "texto": "Triste 😢 realidade do Brasil. STF VERGONHA NACIONAL. ACORDEM BRASILEIROS. Pavinato Deus te abençoe grandemente ❤️."
+      },
+      {
+        "autor": "@sandramarcia3973",
+        "likes": 0,
+        "h_char": 4.77,
+        "chars": 79,
+        "emoji_puro": false,
+        "texto": "André Mendonça é um Homem/Ministro HONRADO. De CARÁTER, infelizmente o ÚNICO!!!"
+      },
+      {
+        "autor": "@fabriciofgtechsolucoesemti4567",
+        "likes": 0,
+        "h_char": 4.61,
+        "chars": 372,
+        "emoji_puro": false,
+        "texto": "Não é pelo Flávio, claro né ? é gratidão ao \"Pai\". Vamos abrir um pouco a mente ? O cara te coloca lá...este cara está preso e todo enrolado, mas se o filho dele ganhar resolve seu problema ?! Então vou ajudar a quem me ajudou. Será que não dá para enxergar isso? \nNem tudo gira em torno de 1 x 1 neste mundo. Flávio = Família bolsonaro (Incluindo o chefe ou líder dela) 😉"
+      },
+      {
+        "autor": "@josecelsovicente9809",
+        "likes": 0,
+        "h_char": 4.57,
+        "chars": 152,
+        "emoji_puro": false,
+        "texto": "infelizmente a gente é refém de psicopatas que estão no poder. OS CARAS GANHAM MAIS de 70 mil mes e ainda fazem coisas às escondidas! revoltante demais!"
+      },
+      {
+        "autor": "@CARLOSANTONIOTRAJANOBORGES",
+        "likes": 0,
+        "h_char": 4.49,
+        "chars": 938,
+        "emoji_puro": false,
+        "texto": "\"\"BRASIL;  PAÍS DOS CANALHAS E DOS NARCO TRAFICANTES\"\"!!!    LEMA DOS CANALHAS :   \"\"\" O BRASIL QUE SE EXPLÔDA ; EU QUERO, É ME ARRUMAR\"\"\" !!!\r\n\r\nALÔ \"\"FROUXAS ARMADAS\"\"!!!! \r\n\r\nPREPARAI-VOS PARA \"\"CONTER\"\" A \"\"DESOBEDIÊNCIA CIVIL\"\"!!! \r\n\r\nPELO O ANDAR DA CARRUAGEM; A DISCÓRDIA, A DESÍDIA, A ROUBALHEIRA ; VAI SER CONTIDA SOMENTE COM O \"\"PODER DA PÓLVORA E DO ESTANHO\"\" (BALA) !!!\r\n\r\n ALÔ \"\"LARANJÃO\"\" (DONALD TRUMP) ; ENVIAI AO BRASIL URGENTEMENTE UMA \"\"FÔRÇA TAREFA\"\" ( CIA , INTERPOL , MOSSAD ) ; POIS O BRASIL VIROU O MAIS PURO \"\"\"NARCO ESTADO\"\"\" DO OCIDENTE!!!\r\n\r\nSENADORES E DEPUTADOS FEDERAIS CANALHAS: SERÁ QUE VOCÊS AINDA NÃO ENXERGARAM O TAMANHO DA \"\"MERDA\"\" QUE VOCÊS FIZERAM , LÁ ATRÁS? A \"\"CAPIVARA DE VOCÊS\"\" , OS LEVARÁR À GUILHOTINA TAMBÉM, NUM BREVE ESPAÇO DE TEMPO!!!\r\n\r\nQUEM BRINCA COM FOGO, INEXORAVELMENTE SAI QUEIMADO!!!\r\n\r\nQUANDO O \"\"POVO\"\" PEGAR EM ARMAS, O SANGUE DE VOCÊS TAMBÉM \"ROLARÁ\" NAS SARJETAS DA VIDA!!!"
+      },
+      {
+        "autor": "@moniquinhaRS",
+        "likes": 0,
+        "h_char": 4.48,
+        "chars": 155,
+        "emoji_puro": false,
+        "texto": "'Mussolini da Moca\". Esse Pavinatto me mata de rir!😂😂😂😂😂 Também duvido que ele renuncie. Esse cara tem algum transtorno psiquiátrico sério. Não é possível!"
+      },
+      {
+        "autor": "@victorbastos8740",
+        "likes": 0,
+        "h_char": 4.47,
+        "chars": 279,
+        "emoji_puro": false,
+        "texto": "Os filhos do kassio e do Fux os encontros do Mendonça nenhuma palavra ???? Mendonça libertando bandidos do roubo do INSS devolve bens do roubos nenhuma palavra ??, mídia imparcial sempre tem algum patrocínio por trás!!! Só apreciando este vídeo da bem pra ver quem é o vagabuno !"
+      },
+      {
+        "autor": "@massaookazaki1898",
+        "likes": 0,
+        "h_char": 4.45,
+        "chars": 250,
+        "emoji_puro": false,
+        "texto": "7:18 min, o Pavinato não errou em citar que o Mendonça atropelou...., não sou jurista, mas o Mendonça não errou em nada :face-red-droopy-eyes::face-red-droopy-eyes::face-orange-raised-eyebrow::face-blue-wide-eyes::person-turquoise-writing-headphones:"
+      },
+      {
+        "autor": "@almirfagundes928",
+        "likes": 0,
+        "h_char": 4.43,
+        "chars": 230,
+        "emoji_puro": false,
+        "texto": "Passando pano para o Mendonça, por isso é pequeno. Mendonça não faz ativismo político, simplesmente escolhe o que ele quer tornar público, até agora a relação do Máster e o filme Dark Horse nada. Ministro que solta quem a PF pega."
+      }
+    ]
+  }
+}

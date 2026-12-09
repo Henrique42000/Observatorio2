@@ -1,0 +1,33 @@
+# Mídia bruta e arquivos binários pesados (excedem limite de 100 MB do GitHub)
+*.mp4
+*.webm
+*.mkv
+*.avi
+*.mov
+*.wav
+*.m4a
+*.mp3
+*.aac
+*.db
+*.sqlite
+*.sqlite3
+GLOBO CANCELADA*.info.json
+
+# Caches, temporários e backups
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+tmp_probe/
+*.bak-*
+*_backup*
+node_modules/
+dist/
+
+# Credenciais, cookies e arquivos não pertencentes ao projeto
+.env
+.env.*
+cookies.txt
+*cookies*.txt
+_sistema/
+Restaurar_steam_emu.bat

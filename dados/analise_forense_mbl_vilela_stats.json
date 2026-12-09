@@ -1,0 +1,124 @@
+{
+  "video_id": "wMEXIkViOVY",
+  "total_comentarios": 2117,
+  "top_comentarios": [
+    {
+      "autor": "@edgehc3193",
+      "likes": 909,
+      "texto": "Um PARTIDO todo Unido contra 1 CPF é vergonhoso d+😂"
+    },
+    {
+      "autor": "@MatheusOliveira-sp8dm",
+      "likes": 665,
+      "texto": "Nando Moura nunca terá coragem de debater com o Arthur.\n\nSó digo isso."
+    },
+    {
+      "autor": "@brunolopes_",
+      "likes": 624,
+      "texto": "Mano, deveria ter mandado o Vivela ligar pro Igor ao vivo KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK Ia ser bom demais."
+    },
+    {
+      "autor": "@Mapplesproductions",
+      "likes": 609,
+      "texto": "Deveriam ter ligado pro Nando por meme, ia ter resenha louca kkkkkkkk"
+    },
+    {
+      "autor": "@alexpmont",
+      "likes": 509,
+      "texto": "O melhor é que aqui não dá pra apagar os comentários kkkkkkkk"
+    },
+    {
+      "autor": "@DiFerreira0046",
+      "likes": 393,
+      "texto": "Baita BOMBA meo!"
+    },
+    {
+      "autor": "@palitoscopio",
+      "likes": 350,
+      "texto": "Só as fotos de anime comentando aqui kkkkkkkkkkkkkk"
+    },
+    {
+      "autor": "@pwworld5222",
+      "likes": 324,
+      "texto": "Bomba, É O ANO DA COLHEITAAAAAAAAA KKKKKKKKKKKKKKK"
+    },
+    {
+      "autor": "@MatheusOliveira-sp8dm",
+      "likes": 312,
+      "texto": "Arthur e Renato expondo os bots do Nando Moura foi cinema kkkkk"
+    },
+    {
+      "autor": "@odespertarmasculino",
+      "likes": 303,
+      "texto": "Mamato arregão.. falou que ia em todos os podcasts do Nando, mas no primeiro, já. \"marcou compromisso\".. hahaha"
+    }
+  ],
+  "scripts_repetidos": [
+    {
+      "texto": "pl do mensalão junto com lula",
+      "ocorrencias": 17,
+      "autores": 1
+    },
+    {
+      "texto": "eu até estava pensando em conhecer esse nando, mas abri um vídeo no canal dele, e ele estava lambendo um boneco, e usando uma cartola gigantesca. fechei o vídeo imediatamente.",
+      "ocorrencias": 9,
+      "autores": 1
+    },
+    {
+      "texto": "bomba!",
+      "ocorrencias": 8,
+      "autores": 8
+    },
+    {
+      "texto": "bomba 💣",
+      "ocorrencias": 4,
+      "autores": 4
+    },
+    {
+      "texto": "renatto batista não foi o que disse que ia em todos os podcasts atrás do nando pra questionar e bater de frente com ele? dá para confiar num político que não cumpre nem esse tipo de promessa? reveja seu voto pra deputado estadual, aí, galera segundo. falta 11 dias pra eleição e o canditado ta preocupado com youtuberzinho fazendo video de 2horas e indo em podcast falar dele. francamente, não da pra creditar voto emm renato batista",
+      "ocorrencias": 4,
+      "autores": 1
+    },
+    {
+      "texto": "quem é emanuel?",
+      "ocorrencias": 3,
+      "autores": 3
+    },
+    {
+      "texto": "1:53:20 - so assistir.",
+      "ocorrencias": 3,
+      "autores": 1
+    },
+    {
+      "texto": "bomba.",
+      "ocorrencias": 3,
+      "autores": 3
+    }
+  ],
+  "clusters": {
+    "Cluster A: Apoio ao MBL / Missão ('Renan Presidente / Missão / Voto')": {
+      "total": 65,
+      "entropia_shannon": 4.146,
+      "ttr_lexico": 0.888
+    },
+    "Cluster B: Defesa de Nando Moura ('Nando / Nando Moura / Certo / Verdade')": {
+      "total": 554,
+      "entropia_shannon": 4.171,
+      "ttr_lexico": 0.897
+    },
+    "Cluster C: Acusações / Treta / Descrédito de ambos ('Circo / Mentira / Vergonha / Sujo')": {
+      "total": 77,
+      "entropia_shannon": 4.188,
+      "ttr_lexico": 0.909
+    },
+    "Cluster D: Caso Espectro Cinza / Glenda ('Glenda / Espectro / Yarvin / Dossiê')": {
+      "total": 66,
+      "entropia_shannon": 4.317,
+      "ttr_lexico": 0.864
+    }
+  },
+  "tempo": {
+    "primeiro": "2026-09-22 23:00:00",
+    "ultimo": "2026-09-23 06:09:00"
+  }
+}

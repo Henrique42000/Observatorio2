@@ -1,0 +1,1149 @@
+{
+  "video_id": "tX4G6MFsAVE",
+  "gerado_em": "2026-11-09 03:34:46 BRT",
+  "total_comentarios": 377,
+  "autores_unicos": 266,
+  "duracao_video_seg": 4165,
+  "curtidas": {
+    "total_likes": 1202,
+    "media": 3.19,
+    "mediana": 1,
+    "maximo": 122,
+    "gini": 0.8043,
+    "pct_zero_likes": 36.1,
+    "concentracao_top5_pct": 32.4,
+    "concentracao_top10_pct": 47.1,
+    "concentracao_top10pct_pct": 72.5
+  },
+  "threads": {
+    "comentarios_raiz": 257,
+    "respostas": 120,
+    "taxa_resposta_pct": 31.8,
+    "raizes_com_resposta": 89,
+    "max_respostas_em_uma_raiz": 4,
+    "top_raizes": [
+      {
+        "raiz_id": "UgwK2gDPV81o59jWsZ14AaABAg",
+        "autor_raiz": "@JoatanAlves",
+        "respostas": 4,
+        "texto_raiz": "Receber alimento do Nando Moura é quase um pacto de sangue, aparentemente."
+      },
+      {
+        "raiz_id": "UgwQEwxZh0H-oYj6CsB4AaABAg.AbBWGekYzVYAbDaYF9S8OF",
+        "autor_raiz": "@Gabriel14931",
+        "respostas": 4,
+        "texto_raiz": "​ @Felipe_Silvah Fora tudo ?"
+      },
+      {
+        "raiz_id": "Ugx3cAi7TcWQoW85yoh4AaABAg",
+        "autor_raiz": "@vanillaice1267",
+        "respostas": 4,
+        "texto_raiz": "Esse canal é oficial do Chief?"
+      },
+      {
+        "raiz_id": "Ugzl__rtYw7RKSKIb054AaABAg",
+        "autor_raiz": "@deathstroke7744",
+        "respostas": 3,
+        "texto_raiz": "Chief ta na total razão em não querer se aliar com o Nando, na epoca que essa treta entre dois estourou eu admito que tinha uma visão bem negativa a respeito do"
+      },
+      {
+        "raiz_id": "Ugzl__rtYw7RKSKIb054AaABAg.AbBVjvao8_zAbC1rxYQThq",
+        "autor_raiz": "@CanalMaestrianosestudos",
+        "respostas": 3,
+        "texto_raiz": " @marcospereira0602  me diga oq o Chief falou de racista, ou vc só segue a manada? Quem fez a piada nem foi ele"
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@Freidenker2",
+        "respostas": 13
+      },
+      {
+        "autor": "@nekoanimesoficial",
+        "respostas": 9
+      },
+      {
+        "autor": "@janebarbosacardosi6693",
+        "respostas": 7
+      },
+      {
+        "autor": "@rafaelmoises4984",
+        "respostas": 7
+      },
+      {
+        "autor": "@Felipe_Silvah",
+        "respostas": 6
+      },
+      {
+        "autor": "@Wolfgam",
+        "respostas": 5
+      },
+      {
+        "autor": "@JUCACOO",
+        "respostas": 3
+      },
+      {
+        "autor": "@bernazL",
+        "respostas": 3
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@vitorstraliottopimentel3459",
+        "comentarios": 3
+      },
+      {
+        "autor": "@popcornenglishonline9548",
+        "comentarios": 3
+      },
+      {
+        "autor": "@littlebossx",
+        "comentarios": 3
+      },
+      {
+        "autor": "@MarceloDuarteFUT",
+        "comentarios": 2
+      },
+      {
+        "autor": "@LuizFernandodacruzRibeiro",
+        "comentarios": 2
+      },
+      {
+        "autor": "@OHomemMacaco0",
+        "comentarios": 2
+      },
+      {
+        "autor": "@VITORIA_DO_MAU",
+        "comentarios": 2
+      },
+      {
+        "autor": "@kyssusthomas6330",
+        "comentarios": 2
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 260,
+      "escarnio": 70,
+      "tecnico": 18,
+      "elogio": 15,
+      "indignacao": 14
+    },
+    "percentual": {
+      "neutro": 69.0,
+      "escarnio": 18.6,
+      "tecnico": 4.8,
+      "elogio": 4.0,
+      "indignacao": 3.7
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 59,
+      "likes_acumulados": 116
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 14,
+      "likes_acumulados": 20
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 9,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 9,
+      "likes_acumulados": 16
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 5,
+      "likes_acumulados": 4
+    },
+    {
+      "ator": "STF",
+      "mencoes": 2,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 2,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "André Mendonça",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "New York Times",
+      "mencoes": 1,
+      "likes_acumulados": 2
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 12,
+    "comentarios_distintos": 10,
+    "faixas_decimais": [
+      6,
+      4,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "00:18",
+        "segundos": 18,
+        "autor": "@danielmacieiraborges6723",
+        "likes": 12,
+        "texto": "CHIEF, NINGUEM REPAROU NISSO. VOLTA NOS 0:18 SEG. E VEJA que quando ele te elogia, por fazer um bom trabalho e diz que ele mesmo não teve a capacidade de fazer, ELE OLHA PARA O VINI que esta sentado ali e fica sério. Na "
+      },
+      {
+        "minuto": "02:38",
+        "segundos": 158,
+        "autor": "@popcornenglishonline9548",
+        "likes": 1,
+        "texto": "2:38 money money 🤑"
+      },
+      {
+        "minuto": "03:30",
+        "segundos": 210,
+        "autor": "@OnçaVegana1964",
+        "likes": 13,
+        "texto": "3:30 o Chief é o cara, sabe destruir bem a hipocrisia deles"
+      },
+      {
+        "minuto": "03:40",
+        "segundos": 220,
+        "autor": "@gustavomarques7427",
+        "likes": 0,
+        "texto": "3:40 puts... Lembro vagamente deste vídeo."
+      },
+      {
+        "minuto": "04:00",
+        "segundos": 240,
+        "autor": "@popcornenglishonline9548",
+        "likes": 1,
+        "texto": "4:00 Ainda está no canal e é constrangedor, assim como ele ter usado o Lito em vídeo recentes"
+      },
+      {
+        "minuto": "05:31",
+        "segundos": 331,
+        "autor": "@RayDt7",
+        "likes": 2,
+        "texto": "5:31 cara o Leo disse isso pq no show dele haviam infiltrados que o denunciavam. E ele está certo, chama um qualquer de macaco na rua? Um show de humor é uma coisa. Vc fazer piada com outros exige certo decoro ou intimid"
+      },
+      {
+        "minuto": "09:55",
+        "segundos": 595,
+        "autor": "@RayDt7",
+        "likes": 2,
+        "texto": "9:55 agora não pode fazer piada em qualquer lugar? Porra chief, se decide cara 😂😂"
+      },
+      {
+        "minuto": "10:34",
+        "segundos": 634,
+        "autor": "@Begrinhu",
+        "likes": 0,
+        "texto": "10:34 O exemplo do cara 🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣😂 😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣"
+      },
+      {
+        "minuto": "10:40",
+        "segundos": 640,
+        "autor": "@WILLFANES",
+        "likes": 4,
+        "texto": "10:40 rachei de rir com esse exemplo😂"
+      },
+      {
+        "minuto": "11:00",
+        "segundos": 660,
+        "autor": "@AdrianoVeigaM",
+        "likes": 1,
+        "texto": "@11:00 A traição começa pelo desejo sexual. O que o Arthur do Val fez foi uma traição. É o mesmo que planejar todo o crime hediondo e não consumá-lo. Apesar da gravidade ser menor, continua sendo crime."
+      },
+      {
+        "minuto": "22:37",
+        "segundos": 1357,
+        "autor": "@RenanMendes-zd8hj",
+        "likes": 0,
+        "texto": "22:37 galera, clipem isso daqui, isso é muito importante. Eles realmente acreditam nessas ideias eugenistas."
+      },
+      {
+        "minuto": "27:00",
+        "segundos": 1620,
+        "autor": "@GamerGenerationBR",
+        "likes": 0,
+        "texto": "27:00 eu parei de seguir o lixo do mamae falei quando ele tava indo nas festas de pessoa em casa pow, eu lembro disso, lembro do nando moura passando pano e com essas turma, eu lembro de tudo isso, eu seguia e via todos "
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.937,
+    "h_char_mediana": 4.08,
+    "abaixo_limiar_sintetico": 7,
+    "reacao_afetiva_sem_conteudo": 3
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgzE-huvgbLk5hlEr754AaABAg",
+        "author": "@capnsop",
+        "author_id": "UCtvxV1rCQFf8BQsiiqnPhUA",
+        "text": "Ele te alimentou 😢",
+        "likes": 122,
+        "timestamp": 1790355600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz7WE7nVcYCcWswuap4AaABAg",
+        "author": "@RenanMendes-zd8hj",
+        "author_id": "UC4XbnUdmajYK5AXG1u0neZA",
+        "text": "MAS EU TE AMAMANTEI CHIFRE! SEU INGRATO!",
+        "likes": 92,
+        "timestamp": 1790355600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxHWbY8ZXXcBcPLzkZ4AaABAg",
+        "author": "@m.jsouza2782",
+        "author_id": "UCJkfsFxCsIJvbLC6qZ4mojg",
+        "text": "Esse video foi para a história do youtube quem conhece essa treta sabe.",
+        "likes": 68,
+        "timestamp": 1790355600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy_ag89CG0EaFVIMWd4AaABAg",
+        "author": "@Luis_Henriqueee",
+        "author_id": "UC_K_waGJM8W2RW6IldaNOhA",
+        "text": "Eu nunca mudei, minha palavra basta 😂😂",
+        "likes": 65,
+        "timestamp": 1790355600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyBdE_pV71CssMxb8N4AaABAg",
+        "author": "@dmasterlive3525",
+        "author_id": "UCtJoCGSZ9BZM57HKPfjdXmQ",
+        "text": "Você está certo Chief, tem que perdoar mesmo. Jesus já fez muito mais por nós,  é o mínimo que podemos fazer por ele",
+        "likes": 43,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwQEwxZh0H-oYj6CsB4AaABAg",
+        "author": "@Gabriel14931",
+        "author_id": "UCUdM7eGfOpgEo8igUE6aCPQ",
+        "text": "\"Eu nunca mudei\"",
+        "likes": 42,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxQHtJq0eErDHPLknJ4AaABAg",
+        "author": "@DonnieDarkoo",
+        "author_id": "UCMbFhy2pYsnVy5SWrH59Tjw",
+        "text": "EU TE ALIMENTEI",
+        "likes": 41,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzLbuiMV9Iol9WEMP14AaABAg",
+        "author": "@Condescendente-W",
+        "author_id": "UC1A7aCO_6pXptga_wmVcyaA",
+        "text": "Um elogio vindo do Nando moura é quase uma ofensa...",
+        "likes": 38,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzIwjCaqZTwf_a8Bb94AaABAg",
+        "author": "@zack2575",
+        "author_id": "UCI5N8ozCUCqHPyp-e2ITKvQ",
+        "text": "Opa ,tava no aguardo pra esse aí",
+        "likes": 30,
+        "timestamp": 1790355600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwmP3L5cnwmUgRmJbd4AaABAg",
+        "author": "@FabianoMS-f6r",
+        "author_id": "UCEGYK2o9kkw-fX0W0Q2ECCg",
+        "text": "Depois disso eu realmente acredito agora que ele te amamentou Chief.",
+        "likes": 25,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz0rA3UhRV_NPxUMVJ4AaABAg",
+        "author": "@tadashishizaka",
+        "author_id": "UCr5kZfJrJCf_VhwpR5Lol_g",
+        "text": "Professor Girafales defendendo seu Madruga é Nando Moura",
+        "likes": 23,
+        "timestamp": 1790362800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgysYpikbYoeODO40qh4AaABAg",
+        "author": "@inceptionize1",
+        "author_id": "UCPDWoIu1CQwE75kNi7Obgtg",
+        "text": "Estava aguardando esse react, mas não posso deixar de dizer:\n\nCumêro o pobre do Mamato 😢😢",
+        "likes": 23,
+        "timestamp": 1790362800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwiR0Eh9mKg_jqG5pp4AaABAg",
+        "author": "@alexandreschons1511",
+        "author_id": "UCnYHPnl4flJeZdTo0arKcvw",
+        "text": "Na cara não chief. Chief vs nando moura não precisa nem de explicação man, todo mundo viu…",
+        "likes": 23,
+        "timestamp": 1790355600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzCkb1ikyJXEQCco094AaABAg",
+        "author": "@ChiefTM",
+        "author_id": "UCi8_rbSEYoIT8lKNq3JsoYg",
+        "text": "ASSISTA TAMBÉM:\n\nNando Moura ESCULHAMBA Chief no 3 Irmãos, DEPOIS ELOGIA https://youtu.be/A4hujBZfJqo\n\nChief reage: EDUARDA CAMPOPIANO X 25 LGBTs https://www.youtube.com/watch?v=JvTrzJ6f-lc\n\nNando Moura tem uma \"BOMBA\" contra o MBL! https://youtu.be/i7BVevp5gMQ",
+        "likes": 19,
+        "timestamp": 1790355600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzbg3iM3s_mDknuQqR4AaABAg",
+        "author": "@wellingtonsouza7516",
+        "author_id": "UCkVTC0xzsL90NxFo-R2TeeA",
+        "text": "Legal Chief, poder ver a sua versão, porque eu já sabia por alto, mas agora entendi os detalhes. Nando Moura abandonei o canal há 6 anos. Só acompanhei no Flow, porque em meio as mentiras, ele também falou verdades do MBL.",
+        "likes": 19,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzl__rtYw7RKSKIb054AaABAg",
+        "author": "@deathstroke7744",
+        "author_id": "UCem5g3J4C0iJn_2rLvpL_9A",
+        "text": "Chief ta na total razão em não querer se aliar com o Nando, na epoca que essa treta entre dois estourou eu admito que tinha uma visão bem negativa a respeito do Chief, ate que um dia resolvi ver o lado dele e vi que o cara não era nem 1% desse monstro que o Nando, MBL e os canceladores falavam, e no fim o Nando quebrou a cara porque depois que ele brigou com o MBL, teve que finalmente aceitar que tudo que o chief já falava sobre os caras antes era realmente verdade, e o foda que o cara não teve nem a capacidade de pedir desculpas nem que fosse da boca pra fora.",
+        "likes": 18,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzE-huvgbLk5hlEr754AaABAg.AbBPkGom0YBAbBz3pr7vAb",
+        "author": "@andrewzinhoquickshot9901",
+        "author_id": "UCnNt9dzqaAgCI2pYY4P-5xA",
+        "text": "E claramente tava bem alimentado, agora por exemplo que eles tão brigados o Chief está claramente mais desnutrido, coincidência???????",
+        "likes": 16,
+        "timestamp": 1790377200,
+        "parent_id": "UgzE-huvgbLk5hlEr754AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxDVkj5fyuO0j1OVHp4AaABAg",
+        "author": "@OnçaVegana1964",
+        "author_id": "UCUC0HvHCErQ69nvgzpWzPjA",
+        "text": "3:30 o Chief é o cara, sabe destruir bem a hipocrisia deles",
+        "likes": 13,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyqOthnxt8AZ8yj0TB4AaABAg",
+        "author": "@Carlos_Poly",
+        "author_id": "UCvJcVIG-NIwR6NfqGSgEuBw",
+        "text": "Poxa Chief mas ele te alimentou 😢",
+        "likes": 12,
+        "timestamp": 1790366400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzZ1od654VViq5BnF94AaABAg",
+        "author": "@danielmacieiraborges6723",
+        "author_id": "UCU25NH4ZWwBWPSpTwNjcXWg",
+        "text": "CHIEF, NINGUEM REPAROU NISSO. VOLTA NOS 0:18 SEG. E VEJA que quando ele te elogia, por fazer um bom trabalho e diz que ele mesmo não teve a capacidade de fazer, ELE OLHA PARA O VINI que esta sentado ali e fica sério. Na realidade ele ta mandando um recado pra assessoria. VCS ( ASSESSORES) NAO TIVERAM A CAPACIDADE QUE ESSE CARA TEVE DE FAZER UM BOM TRABALHO. KKKKKK Confere lá. Ta bem claro isso. Lembra quando vc era pequeno e fazia uma bagunça na casa de alguma visita? Seu pai te dava aquela olhadinha... tipo: espera chegar lá em casa que vc vai ver o seu.",
+        "likes": 12,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwQqdxxjJXOru1nADl4AaABAg",
+        "author": "@marketingViver-h9r",
+        "author_id": "UCB6RMZ-cXtlV11GqRn76wSg",
+        "text": "Foda é que esse pessoal de podcast não sabe nem 1% das hipocrisias do NM. Já pensou se mostrassem, ao vivo, um compilado de vídeos dele mentindo e sendo hipócrita? Mentiroso do jeito que é seria capaz de dizer que era vídeo de IA.",
+        "likes": 12,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzLM4_Xij1PQeoeOLd4AaABAg",
+        "author": "@jogaveio3700",
+        "author_id": "UCdK-5u38bjxOMFlxS1YnJnQ",
+        "text": "Defendeu tipo o prof. Girafales defendendo o Seu Madruga...",
+        "likes": 12,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzpNRRe0czSPfR_epB4AaABAg",
+        "author": "@kevenfonteles3931",
+        "author_id": "UCeeMKZ4udwnM0NEl0fM6gIA",
+        "text": "eu te dei uma comida chief, eu acolhi você em meu lar",
+        "likes": 11,
+        "timestamp": 1790362800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxuxsTAdD_oLi0qS0B4AaABAg",
+        "author": "@nekoanimesoficial",
+        "author_id": "UCNRcE_nVIzDmAaQVA6Upelw",
+        "text": "A Direita é muita piada, enquanto a esquerda estão sempre juntos, a direita vive brigando entre si kkkkkkkkkkkkkk",
+        "likes": 9,
+        "timestamp": 1790355600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzFLRYixMjuBwQ-Me94AaABAg",
+        "author": "@ZK009",
+        "author_id": "UCFD1Sqb_i_RWVmrwy1RZKQg",
+        "text": "Cumero u Mamato, Chief... 😢",
+        "likes": 8,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgxDVkj5fyuO0j1OVHp4AaABAg",
+        "author": "@OnçaVegana1964",
+        "author_id": "UCUC0HvHCErQ69nvgzpWzPjA",
+        "text": "3:30 o Chief é o cara, sabe destruir bem a hipocrisia deles",
+        "likes": 13,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzZ1od654VViq5BnF94AaABAg",
+        "author": "@danielmacieiraborges6723",
+        "author_id": "UCU25NH4ZWwBWPSpTwNjcXWg",
+        "text": "CHIEF, NINGUEM REPAROU NISSO. VOLTA NOS 0:18 SEG. E VEJA que quando ele te elogia, por fazer um bom trabalho e diz que ele mesmo não teve a capacidade de fazer, ELE OLHA PARA O VINI que esta sentado ali e fica sério. Na realidade ele ta mandando um recado pra assessoria. VCS ( ASSESSORES) NAO TIVERAM A CAPACIDADE QUE ESSE CARA TEVE DE FAZER UM BOM TRABALHO. KKKKKK Confere lá. Ta bem claro isso. Lembra quando vc era pequeno e fazia uma bagunça na casa de alguma visita? Seu pai te dava aquela olhadinha... tipo: espera chegar lá em casa que vc vai ver o seu.",
+        "likes": 12,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxTPGxgJ1jn3D7xFpd4AaABAg",
+        "author": "@WILLFANES",
+        "author_id": "UCSpK8o1PxdQNu5RB5q1JJCQ",
+        "text": "10:40 rachei de rir com esse exemplo😂",
+        "likes": 4,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwiJqzn28RPChO1jOd4AaABAg",
+        "author": "@RayDt7",
+        "author_id": "UCQf0ufO7IA_agUw0k-nI6bg",
+        "text": "9:55 agora não pode fazer piada em qualquer lugar? Porra chief, se decide cara 😂😂",
+        "likes": 2,
+        "timestamp": 1790362800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyuaMcmLPlCSck-0UJ4AaABAg",
+        "author": "@RayDt7",
+        "author_id": "UCQf0ufO7IA_agUw0k-nI6bg",
+        "text": "5:31 cara o Leo disse isso pq no show dele haviam infiltrados que o denunciavam. E ele está certo, chama um qualquer de macaco na rua? Um show de humor é uma coisa. Vc fazer piada com outros exige certo decoro ou intimidade, do contrário, vc pode ser processado pela pessoa que se incomodar e tu tem que tankar! É um direito que temos. Errado ou não, isso é outra coisa.",
+        "likes": 2,
+        "timestamp": 1790362800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwxcEYCCt6YfoN5RYd4AaABAg",
+        "author": "@AdrianoVeigaM",
+        "author_id": "UCBRvhkUkVXY4TDmawENO86w",
+        "text": "@11:00 A traição começa pelo desejo sexual. O que o Arthur do Val fez foi uma traição. É o mesmo que planejar todo o crime hediondo e não consumá-lo. Apesar da gravidade ser menor, continua sendo crime.",
+        "likes": 1,
+        "timestamp": 1790395200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwf3mzn5Jw2mt1nIZh4AaABAg",
+        "author": "@popcornenglishonline9548",
+        "author_id": "UC_lKUt6Ard-sGRLAQQDRkZA",
+        "text": "4:00 Ainda está no canal e é constrangedor, assim como ele ter usado o Lito em vídeo recentes",
+        "likes": 1,
+        "timestamp": 1790370000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx09KHSYiPoP0sChBt4AaABAg",
+        "author": "@popcornenglishonline9548",
+        "author_id": "UC_lKUt6Ard-sGRLAQQDRkZA",
+        "text": "2:38 money money 🤑",
+        "likes": 1,
+        "timestamp": 1790370000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzYzKMzeT8vIiJ2ZiV4AaABAg",
+        "author": "@Begrinhu",
+        "author_id": "UC-0kl5n4yDAVMxWVB3m_mcw",
+        "text": "10:34 O exemplo do cara 🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣😂 😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣",
+        "likes": 0,
+        "timestamp": 1790427600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgytgV4X16aElbhtZRV4AaABAg",
+        "author": "@GamerGenerationBR",
+        "author_id": "UCyzD5N7rWsA2I3gd9ygb8Ew",
+        "text": "27:00 eu parei de seguir o lixo do mamae falei quando ele tava indo nas festas de pessoa em casa pow, eu lembro disso, lembro do nando moura passando pano e com essas turma, eu lembro de tudo isso, eu seguia e via todos os videos dos caras antigamente.",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzUFdM_pJe8T8zdXyx4AaABAg",
+        "author": "@RenanMendes-zd8hj",
+        "author_id": "UC4XbnUdmajYK5AXG1u0neZA",
+        "text": "22:37 galera, clipem isso daqui, isso é muito importante. Eles realmente acreditam nessas ideias eugenistas.",
+        "likes": 0,
+        "timestamp": 1790373600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxLK58m0d46PnO_Fqp4AaABAg",
+        "author": "@gustavomarques7427",
+        "author_id": "UCKsBYmCls-PIT8a6ilpvSSg",
+        "text": "3:40 puts... Lembro vagamente deste vídeo.",
+        "likes": 0,
+        "timestamp": 1790366400,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgxBYzOSnXX9ih45e_R4AaABAg",
+        "author": "@111-f7r1y",
+        "author_id": "UC_NhOw2URAA_YWeR5KEusvg",
+        "text": "parece nao é",
+        "likes": 0,
+        "timestamp": 1790428680,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugya06a7r8u5PFMMVSZ4AaABAg",
+        "author": "@julianolima5345",
+        "author_id": "UC67EFaWJrE4xIX44ra-0jKg",
+        "text": "Eu assisti esse vídeo do Nando \"defendendo\" o Chief. Inclusive foi a partir desde vídeo que eu deixei de seguir ele...\n\nO cara ficou o tempo todo dando lição de moral por fazer piada pesada, sendo que piada pesada era uma terça-feira no canal dele antes de 2018.\nO cara deveria ter reconhecido que errou, mas ele vai e dobra a aposta",
+        "likes": 0,
+        "timestamp": 1790426940,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugya06a7r8u5PFMMVSZ4AaABAg.AbD_SUWiefmAbDahQQFjxi",
+        "author": "@Felipe_Silvah",
+        "author_id": "UCgnfQL68LezWH82L4Y1Wf2g",
+        "text": "Piada pesada? Tá falando das \"piadas\" feitas pelo chief e pelo capim? Pra mim aquilo é puro racismo e apologia ao nazismo.",
+        "likes": 0,
+        "timestamp": 1790427600,
+        "parent_id": "Ugya06a7r8u5PFMMVSZ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwCIr4yOEfT_ASZSjd4AaABAg",
+        "author": "@wallacesantos8601",
+        "author_id": "UCmWhx3uOscsDIXfpF3Y4LqQ",
+        "text": "Que maluco babaca ! Detesto o Arthur , mas o cara defende que foi correto dele ser cassado , discordo . Então se for assim , o Lula deveria ser cassado tbm né seu pnc ? 🤦🏻‍♂️",
+        "likes": 0,
+        "timestamp": 1790426580,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyWgx4embFEqjTKmWV4AaABAg",
+        "author": "@RibeiroRRBP",
+        "author_id": "UCUP2p7TcuXX4wRQffcGe0ww",
+        "text": "Allan dos Santos, Ed Raposo, Ramagem. Osvaldo Eustáquio mesmo sendo um picareta é um perseguido.",
+        "likes": 0,
+        "timestamp": 1790426580,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzSShKysXnmp3ezK5F4AaABAg",
+        "author": "@minecraftgravityguy",
+        "author_id": "UCEh3w0am4QXumNGp34QAWqw",
+        "text": "Krl vc deveria ser considerado historiador a esse ponto. Trabalho FUNDAMENTAL de denunciar esses VERMES CORRUPTOS e sua corrupção q seria esquecida pq ninguém mais tem paciencia de contar a verdade mt menos registrar a realidade do passado q toda h é revisionada por esses lixos.",
+        "likes": 0,
+        "timestamp": 1790427600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgycVSPOXUMLSl7ioG54AaABAg",
+        "author": "@hueyfreeman818",
+        "author_id": "UCJqi39m72JKw4XzvRf2K7Hw",
+        "text": "Acho o Nando um cara engraçado e bom em enxergar incoerências em discursos, e é exatamente por isso que acho que você deixou barato pra ele. Não acompanho você, mas você deveria ter mais visibilidade pra mostrar esse lado mau caráter e hipócrita dele. O cara enche a boca pra sair de bom samaritano usando você. Se fosse o oposto, ele te infernizaria até hoje, não tenha dúvida.",
+        "likes": 0,
+        "timestamp": 1790427600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzYzKMzeT8vIiJ2ZiV4AaABAg",
+        "author": "@Begrinhu",
+        "author_id": "UC-0kl5n4yDAVMxWVB3m_mcw",
+        "text": "10:34 O exemplo do cara 🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣😂 😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣",
+        "likes": 0,
+        "timestamp": 1790427600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxngsTyDR_S_sB3qFh4AaABAg",
+        "author": "@EduSSR",
+        "author_id": "UCi4Geivo5TdZ_1WHvCG10dQ",
+        "text": "cérebro do nando moura derreteu faz tempo ja",
+        "likes": 0,
+        "timestamp": 1790424000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzf3K8nzpiwcySZFuZ4AaABAg.AbCxLrHHGg9AbDMBH_JCBP",
+        "author": "@Wolfgam",
+        "author_id": "UCS4q5h68LB63EjI9gnzFKGw",
+        "text": "Não, foi treta pessoal. Papo de ego mesmo",
+        "likes": 0,
+        "timestamp": 1790424000,
+        "parent_id": "Ugzf3K8nzpiwcySZFuZ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxqFgCFwoffd5vfojR4AaABAg.AbCxIwnog8tAbDcDRMaSd5",
+        "author": "@Felipe_Silvah",
+        "author_id": "UCgnfQL68LezWH82L4Y1Wf2g",
+        "text": "Vc já parou pra pesquisar o desenho e o significado dele? Com certeza não.",
+        "likes": 0,
+        "timestamp": 1790428380,
+        "parent_id": "UgxqFgCFwoffd5vfojR4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxCfBne7azHVeu2uVl4AaABAg.AbCrmEgxLDnAbDcNtXiFoN",
+        "author": "@Felipe_Silvah",
+        "author_id": "UCgnfQL68LezWH82L4Y1Wf2g",
+        "text": "Foi injusto né o cara literalmente sendo racista naqueles vídeos e o Nando tinha que defender 😂😂😂 tá certo.",
+        "likes": 0,
+        "timestamp": 1790428500,
+        "parent_id": "UgxCfBne7azHVeu2uVl4AaABAg",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgxuUFESV9NGcsit2Dt4AaABAg",
+        "author": "@jacksonmariocacheadonoguei6340",
+        "author_id": "UCsx1ElsaeAyNX1Re8GWDWVQ",
+        "text": "Verdade que o nando bloqueia comentarios nas redes e exclui no youtube?",
+        "likes": 1,
+        "timestamp": 1790377200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwQiaGioiOYDf-Ll1J4AaABAg",
+        "author": "@vitorstraliottopimentel3459",
+        "author_id": "UCjG0VJYh8gjZr425TZuSwjQ",
+        "text": "\"Eu não te tratei mal\" - O sujeito acusou o Chief de N, R e levou ao fim do canal do cara (que gerava parte do ganha-pão dele). O sujeito é narcisista e talvez seja psicopata também",
+        "likes": 1,
+        "timestamp": 1790377200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwi5L6zdeQqLN-VVId4AaABAg",
+        "author": "@Junior37916",
+        "author_id": "UCf6qD1hcfpCBDMGpPKmHNag",
+        "text": "Todo castigo para o Nando Moura e para o MBL é pouco! Quero que o Nando e o MBL continuem brigando, assim eles vão juntos para o fundo do poço",
+        "likes": 1,
+        "timestamp": 1790377200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw4-y1aJ7N-FHloJz14AaABAg",
+        "author": "@Byluzinho",
+        "author_id": "UC5Nh7abJmb77aW1uhZbfyMQ",
+        "text": "que jogo é que esta de fundo rodando?",
+        "likes": 1,
+        "timestamp": 1790377200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzctGQYCvl8Ev5FjDt4AaABAg",
+        "author": "@patriciaballesteros1736",
+        "author_id": "UCC-3SfE2tAVIAmGdbotYk6A",
+        "text": "Francamente eu acho que partidos políticos se tornaram facções, primeiro que partido não deveria governar e sim o candidato eleito pelo povo, e sabemos bem que no Brasil quem manda são os partidos,e não falo em específico MBL, pq esses muleque cogumelo chegaram a pouco tempo P causar o caos, mas já tinha outras gentalha em Brasília, um bando de urubu se apropriando só poder indevidamente! Pq são os candidatos eleitos pelo povo quem deveriam governar , e não o partido de nenhum lado? É uma máfia , falam da elite, mas o câncer do Brasil são os partidos. Deveria haver uma reforma na política e na lei P fiscaliza melhor esses partidos \" todos eles\"",
+        "likes": 1,
+        "timestamp": 1790377200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxSK7WLklz6oQthKst4AaABAg",
+        "author": "@kyssusthomas6330",
+        "author_id": "UCN4cxxGR8DjC4FzEhpOZQ2Q",
+        "text": "Talvez a porta que ele abriu tenha sido a dos fundos e você não tenha percebido, Chief — é por isso que o Nando está ferido!",
+        "likes": 1,
+        "timestamp": 1790377200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwG6c4yusgsrq_vC2d4AaABAg",
+        "author": "@NatanDiniz20",
+        "author_id": "UCMyHfKSK8QNX-Wo3lOoHqCw",
+        "text": "Eu acredito que o engaNANDO Moura além de ser um completo narcisista, ele tem também traços de psicopatia.",
+        "likes": 1,
+        "timestamp": 1790377200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyJ2R6LVwjynL4EAZd4AaABAg",
+        "author": "@osvaldompj",
+        "author_id": "UChs2k3eeex5o-zCONL1rrDg",
+        "text": "na minha visão tinha que ser caçado sim o arthur, se existe quebra de decoro é por causa de comportamentos anti-eticos, o minimo que o contribuídor pagador de imposto espera por pagar um salario de 40k é que o servidor trabalhe e seja ilibado, ai o cara tem um comportamento de pervertido sexual e ainda por cima vai se meter em uma guerra interferindo em um dos lados uma vez que o seu governo do qual ele até faz parte como funcionario, ja tinha se declarado neutro, então o minimo ali era ser caçado e perder o cargo mesmo, assim como outros tbm deveriam, mas sabemos como essa merda funciona infelizmente..",
+        "likes": 1,
+        "timestamp": 1790377200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy9onBfa8LfRwqqF294AaABAg",
+        "author": "@vitorstraliottopimentel3459",
+        "author_id": "UCjG0VJYh8gjZr425TZuSwjQ",
+        "text": "A única coisa boa disso tudo é que NM está falindo. O canal do cara tá morrendo, tá comprando view adoidado. Virou um palhaço doente, daqui a pouco vai sumir de vez.",
+        "likes": 1,
+        "timestamp": 1790377200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw4xVHMrv_WuDzNrUp4AaABAg",
+        "author": "@rhafacarvalho",
+        "author_id": "UCE1cCHRed7Rfg5N1e2M5XPA",
+        "text": "Acompanho e gosto do Nando, mas nessa você está com razão. Os argumentos foram coerentes!",
+        "likes": 1,
+        "timestamp": 1790373600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwoqaKwnsrPgXVe9_p4AaABAg",
+        "author": "@guilhermeguimaraes9960",
+        "author_id": "UC2DPwoAMiXudt8pwtein9eA",
+        "text": "Ele te amamentou chief 😢",
+        "likes": 1,
+        "timestamp": 1790373600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzmzJ_9s5MXLYLODHl4AaABAg",
+        "author": "@RANDAL33",
+        "author_id": "UCMiNBlW8VzVXp5niQ9wv-uw",
+        "text": "Ele te deu uma comida😭",
+        "likes": 1,
+        "timestamp": 1790373600,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgwQqdxxjJXOru1nADl4AaABAg",
+        "author": "@marketingViver-h9r",
+        "author_id": "UCB6RMZ-cXtlV11GqRn76wSg",
+        "text": "Foda é que esse pessoal de podcast não sabe nem 1% das hipocrisias do NM. Já pensou se mostrassem, ao vivo, um compilado de vídeos dele mentindo e sendo hipócrita? Mentiroso do jeito que é seria capaz de dizer que era vídeo de IA.",
+        "likes": 12,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxRzjx5LN3ty5xP_5B4AaABAg",
+        "author": "@Bashar-Essassani",
+        "author_id": "UCFmm07By1zjEZ_hjt50ei-Q",
+        "text": "Cara, assisti o vídeo inteiro agora e nem fazia ideia que o Nando tinha te atacado desse jeito. Ele nem parece o cristão que diz ser no canal dele, e olha que eu nem ligo pra isso de religião e essas abstrações da bíblia, mas eu acreditava que o Nando fosse mais ponderado e só acusasse alguém que ele tivesse provas concretas de algo. Ele fala tanto que o Renan Santos tem o ego inflado, mas agora vejo que ele é farinha do mesmo saco. Ele deveria ter te pedido perdão, mas isso seria o mesmo que admitir que ele errou, e o \"cristãozão virtuoso e cheio de princípios\" não quer admitir que errou, né? O ego inflado não deixa ele fazer isso. Creio que grande parte do público dele não sabe dessas coisas sobre ele, eu mesmo não fazia ideia disso. Ele praticamente militava pro MBL com essas postagens aí.",
+        "likes": 7,
+        "timestamp": 1790366400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzc9dDBaLsJtp9_Y_d4AaABAg",
+        "author": "@luizprata",
+        "author_id": "UCcZdgtz_oogPv-ZC-vzQPNA",
+        "text": "Na boa... ou você não viu o trecho inteiro que o Nando falou de você, ou você só fala coisas que engajam entre o seu público!\nO Nando disse, resumindo, que você estava no momento errado, na hora errada, com a galera errada. Foi isso que ele disse!\nAssim como você diz \"meu canal sempre foi assim...\", o Nando também sempre foi inflexível com o que ele considera erros.\nAgora tirando o Nando de questão, você acha mesmo que ia continuar monetizando no contexto que você está (e estava naquela época)? \nVocê pagou o preço... Brasil nunca teve uma questão de \"o que se faz\" e sim \"quem faz\"! O fato de achar injusto não muda o resultado.",
+        "likes": 1,
+        "timestamp": 1790391600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxUgiEP8iBsfAoSO-J4AaABAg",
+        "author": "@JosianeFarias-u4c",
+        "author_id": "UCK3VDIX3OMKT9pqDf4Mfh0g",
+        "text": "Pior q eu to gostando dos 2!!! Ele acompanho a muitos anos e vc comecei agora por causa dele!! Kkk mas, claro q apesar dos erros e acertos vcs estão lutando contra um mal muito maior!!! Continue por favor",
+        "likes": 1,
+        "timestamp": 1790377200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugya06a7r8u5PFMMVSZ4AaABAg",
+        "author": "@julianolima5345",
+        "author_id": "UC67EFaWJrE4xIX44ra-0jKg",
+        "text": "Eu assisti esse vídeo do Nando \"defendendo\" o Chief. Inclusive foi a partir desde vídeo que eu deixei de seguir ele...\n\nO cara ficou o tempo todo dando lição de moral por fazer piada pesada, sendo que piada pesada era uma terça-feira no canal dele antes de 2018.\nO cara deveria ter reconhecido que errou, mas ele vai e dobra a aposta",
+        "likes": 0,
+        "timestamp": 1790426940,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzhfxFZVTJDHwhFE-Z4AaABAg.AbCqfuU1Tc5AbDMF-jLIrt",
+        "author": "@Wolfgam",
+        "author_id": "UCS4q5h68LB63EjI9gnzFKGw",
+        "text": "O canal não é dele. Ele faz live na kick, esses canais que cortam e postam são feitos por fãs",
+        "likes": 0,
+        "timestamp": 1790424000,
+        "parent_id": "UgzhfxFZVTJDHwhFE-Z4AaABAg",
+        "is_reply": true
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@Wolfgam",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 5,
+        "emoji_puro": true,
+        "texto": "🏳️‍🌈❓"
+      },
+      {
+        "autor": "@historiasdabibliagod",
+        "likes": 0,
+        "h_char": 0.22,
+        "chars": 28,
+        "emoji_puro": false,
+        "texto": "Kkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@Savarino-r9d",
+        "likes": 0,
+        "h_char": 0.34,
+        "chars": 16,
+        "emoji_puro": false,
+        "texto": "Kkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@JUCACOO",
+        "likes": 0,
+        "h_char": 1.0,
+        "chars": 4,
+        "emoji_puro": true,
+        "texto": "1% 😂"
+      },
+      {
+        "autor": "@rafaelmoises4984",
+        "likes": 0,
+        "h_char": 1.5,
+        "chars": 4,
+        "emoji_puro": true,
+        "texto": "Oi??"
+      },
+      {
+        "autor": "@ChiefTM",
+        "likes": 3,
+        "h_char": 1.58,
+        "chars": 3,
+        "emoji_puro": false,
+        "texto": "sim"
+      },
+      {
+        "autor": "@RykeDiamond",
+        "likes": 6,
+        "h_char": 2.0,
+        "chars": 4,
+        "emoji_puro": false,
+        "texto": "Que?"
+      },
+      {
+        "autor": "@marcelobernado1637",
+        "likes": 0,
+        "h_char": 2.37,
+        "chars": 14,
+        "emoji_puro": false,
+        "texto": "Que mu e esse?"
+      },
+      {
+        "autor": "@JUCACOO",
+        "likes": 0,
+        "h_char": 2.41,
+        "chars": 9,
+        "emoji_puro": false,
+        "texto": "Rala gado"
+      },
+      {
+        "autor": "@Necronomicon-Gaming",
+        "likes": 1,
+        "h_char": 2.49,
+        "chars": 34,
+        "emoji_puro": false,
+        "texto": "Lá vem a runa anal kkkkkkkkkkkkkkk"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@ChiefTM",
+        "likes": 19,
+        "h_char": 5.53,
+        "chars": 261,
+        "emoji_puro": false,
+        "texto": "ASSISTA TAMBÉM:\n\nNando Moura ESCULHAMBA Chief no 3 Irmãos, DEPOIS ELOGIA https://youtu.be/A4hujBZfJqo\n\nChief reage: EDUARDA CAMPOPIANO X 25 LGBTs https://www.youtube.com/watch?v=JvTrzJ6f-lc\n\nNando Moura tem uma \"BOMBA\" contra o MBL! https://youtu.be/i7BVevp5gMQ"
+      },
+      {
+        "autor": "@danielmacieiraborges6723",
+        "likes": 12,
+        "h_char": 5.13,
+        "chars": 561,
+        "emoji_puro": false,
+        "texto": "CHIEF, NINGUEM REPAROU NISSO. VOLTA NOS 0:18 SEG. E VEJA que quando ele te elogia, por fazer um bom trabalho e diz que ele mesmo não teve a capacidade de fazer, ELE OLHA PARA O VINI que esta sentado ali e fica sério. Na realidade ele ta mandando um recado pra assessoria. VCS ( ASSESSORES) NAO TIVERAM A CAPACIDADE QUE ESSE CARA TEVE DE FAZER UM BOM TRABALHO. KKKKKK Confere lá. Ta bem claro isso. Lembra quando vc era pequeno e fazia uma bagunça na casa de alguma visita? Seu pai te dava aquela olhadinha... tipo: espera chegar lá em casa que vc vai ver o seu."
+      },
+      {
+        "autor": "@luciopanda1",
+        "likes": 2,
+        "h_char": 4.75,
+        "chars": 97,
+        "emoji_puro": false,
+        "texto": "Sua Régua é dois dedinhos abaixo de Nando! Basta 15 minutos de vídeo! ENTENDERAM, NYT e GADOS??!!"
+      },
+      {
+        "autor": "@karlaescopelli2428",
+        "likes": 0,
+        "h_char": 4.74,
+        "chars": 79,
+        "emoji_puro": false,
+        "texto": "Caras, DEIXA ESSA BRIGA!! Mais importante é baterem no MBL. QUE CRIANCICE CHATA"
+      },
+      {
+        "autor": "@rafaelmoises4984",
+        "likes": 4,
+        "h_char": 4.68,
+        "chars": 43,
+        "emoji_puro": false,
+        "texto": "​ @andrewzinhoquickshot9901 ACHO Q NAAAAÃO!"
+      },
+      {
+        "autor": "@sidneyjunior1420",
+        "likes": 1,
+        "h_char": 4.61,
+        "chars": 114,
+        "emoji_puro": false,
+        "texto": "Mano tbm não curto o Flavio, porém, serão 4 André Mendonça ou 4 Flávio Dino. Vou de 22 e em 2030 a gente conversa!"
+      },
+      {
+        "autor": "@NatanDiniz20",
+        "likes": 0,
+        "h_char": 4.6,
+        "chars": 806,
+        "emoji_puro": false,
+        "texto": "Os 3 principais motivos que eu acredito que o narcisista moura que apoiava o MBL de 2020 até o finalzinho de 2024 e agora ser totalmente contra o MBL são:\n\n1-Quando o narcisista moura começou brigar com o Wilker Leão em 2024 meses antes do nando brigar com o MBL,o MBL não apoiou o nando contra o Wilker ,por que na época o Wilker cogitava entrar no MBL/missão. \n\n2-O engaNANDO Moura estava sendo duramente criticado por chief e pelos bolsonaristas por passar pano e ser praticamente gado do MBL, aí o nando viu que continuar apoiando o MBL não tinha futuro aí ele rompeu com o MBL .\n\n3-Por MBL não ter expulsado o Arthur do pau no MBL, segundo o nando moura aqueles áudios vazados do Arthur falando sobre as mulheres ucranianas prejudicou o MBL por que o Arthur  é um dos 3 membros mais conhecidos do MBL."
+      },
+      {
+        "autor": "@Freidenker2",
+        "likes": 0,
+        "h_char": 4.59,
+        "chars": 79,
+        "emoji_puro": false,
+        "texto": "​ @vanillaice1267  Acessa o link na descrição, tem as páginas que o Chief atua."
+      },
+      {
+        "autor": "@darkzolomon",
+        "likes": 5,
+        "h_char": 4.59,
+        "chars": 149,
+        "emoji_puro": false,
+        "texto": "Chief falando uma parada séria, me colocou para refletir de fato. Aí eu olho o chat ao vivo \"Você que m4t0u a Mariele, Chief 😢?\" Não tankei Kskskskks"
+      },
+      {
+        "autor": "@sidneyjunior1420",
+        "likes": 0,
+        "h_char": 4.55,
+        "chars": 148,
+        "emoji_puro": false,
+        "texto": "Mano o MBL é uma seita. Acompanha o Chief e vc vai entender. Posso dizer que são piores que o PT. Pois acompanho eles desde 2016. Fuja dessa brother"
+      }
+    ]
+  }
+}

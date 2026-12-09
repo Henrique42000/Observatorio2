@@ -1,0 +1,570 @@
+{
+  "total_messages": 1441,
+  "video_id": "HTwsyd7j-vM",
+  "telemetria": {
+    "total_com_timestamp": 1441,
+    "total_sem_timestamp": 0,
+    "picos_anomalos": [
+      {
+        "minuto": "18:00",
+        "mensagens": 723,
+        "zscore": 3.15
+      }
+    ],
+    "distribuicao_horaria": [],
+    "periodo": {
+      "inicio": "2026-09-26 17:00:00",
+      "fim": "2026-09-27 03:54:00",
+      "duracao_minutos": 654
+    }
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.879,
+      "media_shannon_palavra": 3.271,
+      "media_herdans_c": 0.979,
+      "sinteticos_estimados": 22,
+      "organicos_estimados": 1263
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 1383,
+    "textos_unicos": 1377,
+    "pares_jaccard_confirmados": 55,
+    "grupos_near_dup": 23,
+    "scripts_coordenados_multi_autor": [
+      {
+        "texto_amostra": "Parabéns Lula ❤❤❤",
+        "ocorrencias": 4,
+        "autores_distintos": 4,
+        "razao_autores": 1.0,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 4
+      },
+      {
+        "texto_amostra": "Parabéns presidente Lula!",
+        "ocorrencias": 4,
+        "autores_distintos": 4,
+        "razao_autores": 1.0,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 4
+      },
+      {
+        "texto_amostra": "OBRIGADO LULA 👏👏👏",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "Vai acabar não. É só pra ganhar votos nas vésperas do dia das eleições. Lula está desesperado por vo",
+        "ocorrencias": 2,
+        "autores_distintos": 1,
+        "razao_autores": 0.5,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "O Governo  Lula regulamentou as casas de apostas em 2023  para recadar mais impostos , em setembro d",
+        "ocorrencias": 2,
+        "autores_distintos": 1,
+        "razao_autores": 0.5,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "@Gustavo-o4q6q O governo do presidente Luiz Inácio Lula da Silva destinou mais de R$ 4 bilhões em ga",
+        "ocorrencias": 3,
+        "autores_distintos": 1,
+        "razao_autores": 0.333,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 3
+      }
+    ],
+    "scripts_suspeitos": [
+      {
+        "texto_amostra": "Graças a Deus.",
+        "ocorrencias": 8,
+        "autores_distintos": 8,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 6
+      },
+      {
+        "texto_amostra": "FINALMENTE 🎉🎉🎉",
+        "ocorrencias": 5,
+        "autores_distintos": 5,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "Glória a Deus!",
+        "ocorrencias": 4,
+        "autores_distintos": 4,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "Maravilha 👍👏👏👏",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "😂😂😂😂😂 bem feito",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Faz o L kkkkk",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Até que enfim!!",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Faz o L, GLOBO LIXO",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Ainda bem❤",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Fora bets",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 1
+      },
+      {
+        "texto_amostra": "VAI TARDE !!!!",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "GLOBOLIXO!!\n🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷🇧🇷",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Parabéns.",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Depois da eleição vota tudo de novo.",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "As apostas esportivas (\"bets\") foram legalizadas no Brasil em 2018, por meio da Lei nº 13.756/2018, ",
+        "ocorrencias": 2,
+        "autores_distintos": 1,
+        "razao_autores": 0.5,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      }
+    ],
+    "ruido_filtrado": [],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 1117,
+    "autores_msg_unica": 955,
+    "top_spammers": [
+      {
+        "autor": "@showcaseSampa",
+        "total_msgs": 17,
+        "entropia_char_media": 3.994,
+        "entropia_palavra_media": 3.125,
+        "ttr_global": 0.723,
+        "single_topic_ratio": 0.176,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@dekumidoriya77",
+        "total_msgs": 12,
+        "entropia_char_media": 3.835,
+        "entropia_palavra_media": 2.887,
+        "ttr_global": 0.671,
+        "single_topic_ratio": 0.25,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@rrc4193",
+        "total_msgs": 11,
+        "entropia_char_media": 4.202,
+        "entropia_palavra_media": 3.779,
+        "ttr_global": 0.719,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@hitchcock3904",
+        "total_msgs": 10,
+        "entropia_char_media": 4.335,
+        "entropia_palavra_media": 3.694,
+        "ttr_global": 0.665,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@BrunoSoares-cw4zo",
+        "total_msgs": 8,
+        "entropia_char_media": 4.546,
+        "entropia_palavra_media": 4.968,
+        "ttr_global": 0.427,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@performance6709",
+        "total_msgs": 7,
+        "entropia_char_media": 4.473,
+        "entropia_palavra_media": 5.536,
+        "ttr_global": 0.313,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@Goncalves-i1l",
+        "total_msgs": 7,
+        "entropia_char_media": 4.138,
+        "entropia_palavra_media": 4.156,
+        "ttr_global": 0.556,
+        "single_topic_ratio": 0.143,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@carlasousa7595",
+        "total_msgs": 6,
+        "entropia_char_media": 3.901,
+        "entropia_palavra_media": 2.923,
+        "ttr_global": 0.713,
+        "single_topic_ratio": 0.5,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@thiagopintonunes5554",
+        "total_msgs": 6,
+        "entropia_char_media": 3.734,
+        "entropia_palavra_media": 3.322,
+        "ttr_global": 0.813,
+        "single_topic_ratio": 0.167,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@elianramon2013",
+        "total_msgs": 6,
+        "entropia_char_media": 4.009,
+        "entropia_palavra_media": 3.968,
+        "ttr_global": 0.754,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@Jabuticabalube",
+        "total_msgs": 6,
+        "entropia_char_media": 4.414,
+        "entropia_palavra_media": 4.292,
+        "ttr_global": 0.773,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@Carmelita-i1g",
+        "total_msgs": 6,
+        "entropia_char_media": 4.13,
+        "entropia_palavra_media": 4.46,
+        "ttr_global": 0.643,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@nereurech7463",
+        "total_msgs": 5,
+        "entropia_char_media": 3.997,
+        "entropia_palavra_media": 3.75,
+        "ttr_global": 0.677,
+        "single_topic_ratio": 0.2,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@DaviAlmeida-ep7vu",
+        "total_msgs": 5,
+        "entropia_char_media": 3.94,
+        "entropia_palavra_media": 3.244,
+        "ttr_global": 0.889,
+        "single_topic_ratio": 0.2,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@dyonemarques3774",
+        "total_msgs": 5,
+        "entropia_char_media": 4.307,
+        "entropia_palavra_media": 4.12,
+        "ttr_global": 0.689,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@GreiceHellen-i5u",
+        "total_msgs": 5,
+        "entropia_char_media": 3.725,
+        "entropia_palavra_media": 2.318,
+        "ttr_global": 0.927,
+        "single_topic_ratio": 0.4,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@mrcandido",
+        "total_msgs": 5,
+        "entropia_char_media": 4.263,
+        "entropia_palavra_media": 4.891,
+        "ttr_global": 0.355,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@jessicamaciel4946",
+        "total_msgs": 5,
+        "entropia_char_media": 4.132,
+        "entropia_palavra_media": 3.456,
+        "ttr_global": 0.746,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@BarrosYT22",
+        "total_msgs": 5,
+        "entropia_char_media": 4.013,
+        "entropia_palavra_media": 4.152,
+        "ttr_global": 0.596,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@moisesjosefurtado6085",
+        "total_msgs": 5,
+        "entropia_char_media": 4.212,
+        "entropia_palavra_media": 4.004,
+        "ttr_global": 0.733,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      }
+    ],
+    "perfis_suspeitos": [
+      {
+        "autor": "@TheGios100",
+        "total_msgs": 3,
+        "entropia_char_media": 4.023,
+        "entropia_palavra_media": 3.196,
+        "ttr_global": 0.971,
+        "single_topic_ratio": 0.0,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@soniasantos2498",
+        "total_msgs": 2,
+        "entropia_char_media": 1.83,
+        "entropia_palavra_media": 1.161,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 0.5,
+        "suspeito": true,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@aleatoriosempre01",
+        "total_msgs": 2,
+        "entropia_char_media": 4.025,
+        "entropia_palavra_media": 2.561,
+        "ttr_global": 0.929,
+        "single_topic_ratio": 0.5,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      }
+    ],
+    "contas_cadastradas_detectadas": [
+      {
+        "autor": "@gabrielbarbosa2362",
+        "author_id": "UCO3S-gaqwqahxH0NrEcUNQQ",
+        "total_msgs_aqui": 1,
+        "joined_date": "Indisponível",
+        "imc_score": 40.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@vidaderei-c2w",
+        "author_id": "UCOhopEUhwObvuY1YSN7Chtw",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 60.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@BolsonaroDeCalcinha-p1x",
+        "author_id": "UCg_YuDmzyKIsmK_3N-nDkUw",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 51.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@aleatoriosempre01",
+        "author_id": "UCsn6BVty80prRow89CY-jDQ",
+        "total_msgs_aqui": 2,
+        "joined_date": "Indisponível",
+        "imc_score": 15.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@TheGios100",
+        "author_id": "UCTy4KrzLb114JA7YNLCBhqA",
+        "total_msgs_aqui": 3,
+        "joined_date": "",
+        "imc_score": 64.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      }
+    ]
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 3.879,
+      "media_shannon_palavra": 3.271,
+      "media_herdans_c": 0.979,
+      "sinteticos_estimados": 22,
+      "organicos_estimados": 1263
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [
+      {
+        "ttp_id": "T0015",
+        "nome": "Astroturfing (Consenso Artificial)",
+        "evidencia": "6 frases quase-idênticas (J≥0.75) disparadas por ≥3 perfis distintos; 0 scripts de cópia exata multi-autor",
+        "grau_certeza": "88%",
+        "classificacao": "ALTO"
+      },
+      {
+        "ttp_id": "T0019",
+        "nome": "Influence Bots / Controlled Accounts",
+        "evidencia": "3 perfis com alto volume + baixa diversidade léxica (single-topic ratio > 70%) — padrão consistente com bots ou conta controlada",
+        "grau_certeza": "77%",
+        "classificacao": "ALTO"
+      }
+    ],
+    "total_ttps_detectados": 2
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [
+      {
+        "id": "E1",
+        "descricao": "6 frases quase-idênticas (J≥0.75) compartilhadas por até 4 autores distintos",
+        "H1": "I",
+        "H2": "I",
+        "H3": "C"
+      },
+      {
+        "id": "E3",
+        "descricao": "3 perfis com comportamento suspeito (volume alto + single-topic > 70%)",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      },
+      {
+        "id": "E4",
+        "descricao": "1 picos anômalos (Z-score máx = 3.1) em janelas de 1 minuto",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      }
+    ],
+    "inconsistencias": {
+      "H1": 3,
+      "H2": 1,
+      "H3": 0
+    },
+    "hipotese_vencedora": "H3: Operação de Influência Coordenada (CIB / Astroturfing)",
+    "confianca_pct": 89
+  }
+}

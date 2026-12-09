@@ -1,0 +1,218 @@
+{
+  "total_messages": 277,
+  "video_id": "WZnyg53Y9XA",
+  "telemetria": {
+    "total_com_timestamp": 277,
+    "total_sem_timestamp": 0,
+    "picos_anomalos": [],
+    "distribuicao_horaria": [],
+    "periodo": {
+      "inicio": "2026-09-21 21:00:00",
+      "fim": "2026-09-23 21:00:00",
+      "duracao_minutos": 2880
+    }
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 4.043,
+      "media_shannon_palavra": 3.761,
+      "media_herdans_c": 0.975,
+      "sinteticos_estimados": 2,
+      "organicos_estimados": 260
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 268,
+    "textos_unicos": 268,
+    "pares_jaccard_confirmados": 0,
+    "grupos_near_dup": 0,
+    "scripts_coordenados_multi_autor": [],
+    "scripts_suspeitos": [],
+    "ruido_filtrado": [],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 167,
+    "autores_msg_unica": 125,
+    "top_spammers": [
+      {
+        "autor": "@noturnosoturno369",
+        "total_msgs": 15,
+        "entropia_char_media": 4.316,
+        "entropia_palavra_media": 3.598,
+        "ttr_global": 0.579,
+        "single_topic_ratio": 0.067,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@flavio26br",
+        "total_msgs": 11,
+        "entropia_char_media": 4.121,
+        "entropia_palavra_media": 3.076,
+        "ttr_global": 0.641,
+        "single_topic_ratio": 0.182,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@jzargowinterhold1942",
+        "total_msgs": 10,
+        "entropia_char_media": 4.272,
+        "entropia_palavra_media": 4.094,
+        "ttr_global": 0.548,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@robbie1642",
+        "total_msgs": 9,
+        "entropia_char_media": 4.366,
+        "entropia_palavra_media": 5.28,
+        "ttr_global": 0.479,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@saooran7364",
+        "total_msgs": 8,
+        "entropia_char_media": 4.291,
+        "entropia_palavra_media": 4.936,
+        "ttr_global": 0.556,
+        "single_topic_ratio": 0.0,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@diddy_black",
+        "total_msgs": 8,
+        "entropia_char_media": 4.248,
+        "entropia_palavra_media": 4.266,
+        "ttr_global": 0.635,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@Coruja_Sistemas",
+        "total_msgs": 7,
+        "entropia_char_media": 4.237,
+        "entropia_palavra_media": 4.334,
+        "ttr_global": 0.636,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@lucaum4",
+        "total_msgs": 5,
+        "entropia_char_media": 4.471,
+        "entropia_palavra_media": 5.573,
+        "ttr_global": 0.45,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@CactosPerfumesECafé",
+        "total_msgs": 5,
+        "entropia_char_media": 4.336,
+        "entropia_palavra_media": 3.744,
+        "ttr_global": 0.611,
+        "single_topic_ratio": 0.2,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      }
+    ],
+    "perfis_suspeitos": [
+      {
+        "autor": "@noturnosoturno369",
+        "total_msgs": 15,
+        "entropia_char_media": 4.316,
+        "entropia_palavra_media": 3.598,
+        "ttr_global": 0.579,
+        "single_topic_ratio": 0.067,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      },
+      {
+        "autor": "@saooran7364",
+        "total_msgs": 8,
+        "entropia_char_media": 4.291,
+        "entropia_palavra_media": 4.936,
+        "ttr_global": 0.556,
+        "single_topic_ratio": 0.0,
+        "suspeito": true,
+        "cadastrado_dossie": true
+      }
+    ],
+    "contas_cadastradas_detectadas": [
+      {
+        "autor": "@noturnosoturno369",
+        "author_id": "UCfKoiaELp2SAPVfovgDMMzQ",
+        "total_msgs_aqui": 15,
+        "joined_date": "",
+        "imc_score": 66.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@saooran7364",
+        "author_id": "UC1Ebh_3Ox58L6oxWxBskG4w",
+        "total_msgs_aqui": 8,
+        "joined_date": "",
+        "imc_score": 52.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      }
+    ]
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 4.043,
+      "media_shannon_palavra": 3.761,
+      "media_herdans_c": 0.975,
+      "sinteticos_estimados": 2,
+      "organicos_estimados": 260
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [],
+    "total_ttps_detectados": 0
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [
+      {
+        "id": "E3",
+        "descricao": "2 perfis com comportamento suspeito (volume alto + single-topic > 70%)",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      }
+    ],
+    "inconsistencias": {
+      "H1": 1,
+      "H2": 0,
+      "H3": 0
+    },
+    "hipotese_vencedora": "H2: Militância Emocional Sem Coordenação Central",
+    "confianca_pct": null
+  }
+}

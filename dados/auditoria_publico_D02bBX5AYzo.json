@@ -1,0 +1,791 @@
+{
+  "video_id": "D02bBX5AYzo",
+  "gerado_em": "2026-11-09 03:34:00 BRT",
+  "total_comentarios": 100,
+  "autores_unicos": 86,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 100,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@anap-oli-s",
+        "comentarios": 8
+      },
+      {
+        "autor": "@ZizoMass",
+        "comentarios": 3
+      },
+      {
+        "autor": "@Matheus37",
+        "comentarios": 3
+      },
+      {
+        "autor": "@Herbert_Richards",
+        "comentarios": 2
+      },
+      {
+        "autor": "@kauanbr9957",
+        "comentarios": 2
+      },
+      {
+        "autor": "@victorbehmbayer2742",
+        "comentarios": 2
+      },
+      {
+        "autor": "@brennaobeats4923",
+        "comentarios": 1
+      },
+      {
+        "autor": "@cosmicpri",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 56,
+      "escarnio": 26,
+      "tecnico": 14,
+      "indignacao": 2,
+      "elogio": 2
+    },
+    "percentual": {
+      "neutro": 56.0,
+      "escarnio": 26.0,
+      "tecnico": 14.0,
+      "indignacao": 2.0,
+      "elogio": 2.0
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Renan Santos",
+      "mencoes": 6,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "MBL",
+      "mencoes": 5,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Urna eletrônica",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Carlos Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 14,
+    "comentarios_distintos": 10,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "00:37",
+        "segundos": 37,
+        "autor": "@anap-oli-s",
+        "likes": 0,
+        "texto": "0:37 Luide, quando se fala que não se pode confiar em homens dessa idade que não são casados e nem tem filhos, a felinada vem mugindo dizendo: \"O Bozo, o Lule, todo mundo tem família e não presta\". (é como eles falam). A"
+      },
+      {
+        "minuto": "00:38",
+        "segundos": 38,
+        "autor": "@andersondasilva1186",
+        "likes": 0,
+        "texto": "0:38 LUIDE PARA DEPUTADO! E TEM MEU VOTO!\n\nBrincadeiras à parte, essa análise poucos deputados, ou até mesmo, nenhum deles tem."
+      },
+      {
+        "minuto": "03:14",
+        "segundos": 194,
+        "autor": "@JorgeAir",
+        "likes": 0,
+        "texto": "03:14 Vc é doente. La vc pode literalmente dizer na internet \" Eu vou kill o presidente \"  aqui vc não pode dizer \"fulano parcial\" e vc ACABA PRESO.  Vai dar mais ferramentas pra eles fazerem prisões sem julgamento?"
+      },
+      {
+        "minuto": "04:06",
+        "segundos": 246,
+        "autor": "@ferdinandnedel6363",
+        "likes": 0,
+        "texto": "4:06 é literalmente um retrato da burguesia"
+      },
+      {
+        "minuto": "06:00",
+        "segundos": 360,
+        "autor": "@ZizoMass",
+        "likes": 0,
+        "texto": "6:00 galera acha que a internet de hoje é a mesma dos anos 90. \nEu cresci com uma internet sem censura, mas pra tudo você tinha que ir atrás e ter o livre arbítrio e inciativa de procurar o que você queria. \nHoje em dia "
+      },
+      {
+        "minuto": "15:30",
+        "segundos": 930,
+        "autor": "@ZizoMass",
+        "likes": 0,
+        "texto": "15:30 estadunidense não sabe geografia global porquê não tá na grade curricular deles. O mesmo vale pra história internacional. \nBasicamente eles só estudam o que é referente aos EUA. Todo resto é extracurricular."
+      },
+      {
+        "minuto": "15:30",
+        "segundos": 930,
+        "autor": "@EspiralSB",
+        "likes": 0,
+        "texto": "15:30 incrivel a china ta em 1°, 3°, 4° e 8° kkkkkkkk"
+      },
+      {
+        "minuto": "15:31",
+        "segundos": 931,
+        "autor": "@williamrobson9028",
+        "likes": 0,
+        "texto": "15:31 graças a Deus a Argentina tá na pior 🙏🏾"
+      },
+      {
+        "minuto": "21:43",
+        "segundos": 1303,
+        "autor": "@ZizoMass",
+        "likes": 0,
+        "texto": "21:43 nem o filho sabia, mas o mamãe falei sabe"
+      },
+      {
+        "minuto": "23:13",
+        "segundos": 1393,
+        "autor": "@anap-oli-s",
+        "likes": 0,
+        "texto": "23:13 pqp kkkkkkkkkkkkkk \"Coração Valente\" .😂😂😂😂😂"
+      },
+      {
+        "minuto": "23:15",
+        "segundos": 1395,
+        "autor": "@AndrywMarques",
+        "likes": 0,
+        "texto": "23:15 isso ele viu no coração valente. E historicamente é falso pq William Wallace é bem antes que o tempo da rainha"
+      },
+      {
+        "minuto": "25:50",
+        "segundos": 1550,
+        "autor": "@Herbert_Richards",
+        "likes": 0,
+        "texto": "25:50 essa foi longe de mais pprt kkkkkk"
+      },
+      {
+        "minuto": "27:51",
+        "segundos": 1671,
+        "autor": "@lucasisabelferreira",
+        "likes": 0,
+        "texto": "27:51 IAN?"
+      },
+      {
+        "minuto": "28:57",
+        "segundos": 1737,
+        "autor": "@anap-oli-s",
+        "likes": 0,
+        "texto": "28:57 POR DINHEIRO DO FUNDO PARTIDÁRIO.\nPor deputados com 23 assessores. \nPor ego. Por delírio de grandeza. Por ter uma vida sem sentido nenhum."
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.797,
+    "h_char_mediana": 4.005,
+    "abaixo_limiar_sintetico": 6,
+    "reacao_afetiva_sem_conteudo": 3
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "author": "@brennaobeats4923",
+        "text": "Essa hst do Augusto Cury tem q entrar no trailer oficial junto ao copo rosa do Tamir kkkkkk",
+        "like_count": 0,
+        "timestamp": 1788911340
+      },
+      {
+        "author": "@cosmicpri",
+        "text": "o jovem deixou de assistir orochinho e agora não entende mais ironia",
+        "like_count": 0,
+        "timestamp": 1788910320
+      },
+      {
+        "author": "@FelipeHSHS",
+        "text": "Se trataram o Cury daquele jeito então o Maurício de Sousa pode ir até para uma guerra que ela é interrompida para receber ele",
+        "like_count": 0,
+        "timestamp": 1788910260
+      },
+      {
+        "author": "@DepressivoGames",
+        "text": "O Mamãe falei apoiaria se o bolsonarista engravidasse o Janones?",
+        "like_count": 0,
+        "timestamp": 1788910260
+      },
+      {
+        "author": "@Rupestre439",
+        "text": "Falaram que tinha 3 Chinas no topo, mas na verdade tem 4. China, Macau, Hong Kong e Taiwan. 😮",
+        "like_count": 0,
+        "timestamp": 1788910080
+      },
+      {
+        "author": "@adailtonmarquesvieira8973",
+        "text": "Minha primeira redação do enem foi sobre proibição de publicidade infantil, lembro q falei até de Orkut e MSN kk",
+        "like_count": 0,
+        "timestamp": 1788910020
+      },
+      {
+        "author": "@YanaHatred",
+        "text": "Mas os políticos dos estados unidos são quase iguais os do Brasil, eu acho um milagre terem aceitado essas leis lá",
+        "like_count": 0,
+        "timestamp": 1788910020
+      },
+      {
+        "author": "@ZizoMass",
+        "text": "21:43 nem o filho sabia, mas o mamãe falei sabe",
+        "like_count": 0,
+        "timestamp": 1788909900
+      },
+      {
+        "author": "@AndeRicardo",
+        "text": "Em um país latino existia um menino comedor de chuchu importado e que, em dias desanimados, histórias da vida ele nos contava, tiradas do fundo da calçada; misturava série de ficção com fatos falsos tirados do seu botão. No final, o que ele mais esperava era ter um fundo para ele e sua rapaziada.",
+        "like_count": 0,
+        "timestamp": 1788909780
+      },
+      {
+        "author": "@amabilimg7909",
+        "text": "Muito desagradável essa sensação inédita de concordar com o Arthur.",
+        "like_count": 0,
+        "timestamp": 1788909720
+      },
+      {
+        "author": "@riquelmearaujo5282",
+        "text": "Um dia eu queria entender o porque o MBL se acha tão diferente, eles sempre fizeram essas mesmas coisas, pavanato de juliete é igual o comercial deles das eleições passadas é tudo lixo igual kkkk",
+        "like_count": 0,
+        "timestamp": 1788909660
+      },
+      {
+        "author": "@vitorliveira2106",
+        "text": "é engraçado o Mamai mamei falando coisas que ele faz",
+        "like_count": 0,
+        "timestamp": 1788909540
+      },
+      {
+        "author": "@xmind1537",
+        "text": "Até quem está viciado nas Bets queria que fosse proibido porque é muita propaganda",
+        "like_count": 0,
+        "timestamp": 1788908760
+      },
+      {
+        "author": "@Vinisom1313",
+        "text": "Gibis da turma da Mônica são infinitamente melhores que os livros do Cury",
+        "like_count": 0,
+        "timestamp": 1788908760
+      },
+      {
+        "author": "@anap-oli-s",
+        "text": "28:57 POR DINHEIRO DO FUNDO PARTIDÁRIO.\nPor deputados com 23 assessores. \nPor ego. Por delírio de grandeza. Por ter uma vida sem sentido nenhum.",
+        "like_count": 0,
+        "timestamp": 1788908700
+      },
+      {
+        "author": "@PedroLima-re6fc",
+        "text": "Top 8 do PISA tem 4 China",
+        "like_count": 0,
+        "timestamp": 1788908520
+      },
+      {
+        "author": "@Leafault",
+        "text": "Curti esse imperador mong  ol que falava \"Mêo, meu filho não consegue engravidar minha nora Mêo. O que eu vou fazer agora Mêo?\" E ele tirou isso do seriado mesmo, na história verdadeira eram 2 meninos \"príncipes\" da dinastia Song, o mais novo foi feito refém, foi mandado pro Tibet, virou monge e morreu de velhice, o segundo se jogou de um penhasco pra não ser capturado.",
+        "like_count": 1,
+        "timestamp": 1788908460
+      },
+      {
+        "author": "@Thiagorei263",
+        "text": "Eu escutando ele falando e me perguntando quem que teria registrado essa história, já que o negócio seria super secreto.",
+        "like_count": 0,
+        "timestamp": 1788910620
+      },
+      {
+        "author": "@Herbert_Richards",
+        "text": "25:50 essa foi longe de mais pprt kkkkkk",
+        "like_count": 0,
+        "timestamp": 1788908340
+      },
+      {
+        "author": "@anap-oli-s",
+        "text": "23:13 pqp kkkkkkkkkkkkkk \"Coração Valente\" .😂😂😂😂😂",
+        "like_count": 0,
+        "timestamp": 1788908280
+      },
+      {
+        "author": "@CutSkull",
+        "text": "dito isso, renan na urna.",
+        "like_count": 0,
+        "timestamp": 1788908220
+      },
+      {
+        "author": "@brunolcl2",
+        "text": "Olha que kublai Khan ele conhece por causa de ghost of tsushima kkkkkkkk",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@Herbert_Richards",
+        "text": "Todas as referências do cara são séries e filmes kkkkk",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@Matheus37",
+        "text": "Ele acha que o grupo dele é o melhor, até porque ele nao vai jogar contra o próprio time, mas todos sabemos que sao todos incapazes e nao ganham nem pra síndico de prédio; é uma seita nociva.",
+        "like_count": 1,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@anap-oli-s",
+        "text": "O vídeo do Janones ficou ruim sim. Ironia precisa de algum nível mínimo de humor. Até porque as pessoas são muito burras, ainda mais as de direita.",
+        "like_count": 0,
+        "timestamp": 1788908400
+      }
+    ],
+    "com_timestamp": [
+      {
+        "author": "@ZizoMass",
+        "text": "21:43 nem o filho sabia, mas o mamãe falei sabe",
+        "like_count": 0,
+        "timestamp": 1788909900
+      },
+      {
+        "author": "@anap-oli-s",
+        "text": "28:57 POR DINHEIRO DO FUNDO PARTIDÁRIO.\nPor deputados com 23 assessores. \nPor ego. Por delírio de grandeza. Por ter uma vida sem sentido nenhum.",
+        "like_count": 0,
+        "timestamp": 1788908700
+      },
+      {
+        "author": "@Herbert_Richards",
+        "text": "25:50 essa foi longe de mais pprt kkkkkk",
+        "like_count": 0,
+        "timestamp": 1788908340
+      },
+      {
+        "author": "@anap-oli-s",
+        "text": "23:13 pqp kkkkkkkkkkkkkk \"Coração Valente\" .😂😂😂😂😂",
+        "like_count": 0,
+        "timestamp": 1788908280
+      },
+      {
+        "author": "@ZizoMass",
+        "text": "15:30 estadunidense não sabe geografia global porquê não tá na grade curricular deles. O mesmo vale pra história internacional. \nBasicamente eles só estudam o que é referente aos EUA. Todo resto é extracurricular.",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@ZizoMass",
+        "text": "6:00 galera acha que a internet de hoje é a mesma dos anos 90. \nEu cresci com uma internet sem censura, mas pra tudo você tinha que ir atrás e ter o livre arbítrio e inciativa de procurar o que você queria. \nHoje em dia você dá um celular pra uma criança, já vem com o Facebook instalado e o app faz de tudo pra reter a atenção da criança da forma mais aditiva possível. \nO nível de manipulação atual é outro patamar. Qualquer criança cai fácil na tramóia das big tech",
+        "like_count": 1,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@ferdinandnedel6363",
+        "text": "4:06 é literalmente um retrato da burguesia",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@anap-oli-s",
+        "text": "0:37 Luide, quando se fala que não se pode confiar em homens dessa idade que não são casados e nem tem filhos, a felinada vem mugindo dizendo: \"O Bozo, o Lule, todo mundo tem família e não presta\". (é como eles falam). Acontece que a gadaiada felina não entende que: ter filho não é sinal de ter caráter, mas falando de pessoas comuns, eu sempre vou respeitar mais quem teve a coragem de assumir a responsabilidade de ter uma família. Sim, não é garantia de caráter, mas é um traço muito importante na vida da pessoa, ainda mais se estamos falando de Arthur do Pau e Renan. \nSe Renan quisesse ter a imagem um POUQUINHO melhor que fosse, era só ele parar de viver feito adolescente. Já o Arthur não importa, ele não tem relevância nenhuma mais, já acabou sua carreira política e ele já teve o merecido castigo. Pode ir embora sim. 👍✈️",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@andersondasilva1186",
+        "text": "0:38 LUIDE PARA DEPUTADO! E TEM MEU VOTO!\n\nBrincadeiras à parte, essa análise poucos deputados, ou até mesmo, nenhum deles tem.",
+        "like_count": 1,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@EspiralSB",
+        "text": "15:30 incrivel a china ta em 1°, 3°, 4° e 8° kkkkkkkk",
+        "like_count": 0,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@JorgeAir",
+        "text": "03:14 Vc é doente. La vc pode literalmente dizer na internet \" Eu vou kill o presidente \"  aqui vc não pode dizer \"fulano parcial\" e vc ACABA PRESO.  Vai dar mais ferramentas pra eles fazerem prisões sem julgamento?",
+        "like_count": 0,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@lucasisabelferreira",
+        "text": "27:51 IAN?",
+        "like_count": 0,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@AndrywMarques",
+        "text": "23:15 isso ele viu no coração valente. E historicamente é falso pq William Wallace é bem antes que o tempo da rainha",
+        "like_count": 1,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@williamrobson9028",
+        "text": "15:31 graças a Deus a Argentina tá na pior 🙏🏾",
+        "like_count": 0,
+        "timestamp": 1788901200
+      }
+    ],
+    "sem_likes": [
+      {
+        "author": "@brennaobeats4923",
+        "text": "Essa hst do Augusto Cury tem q entrar no trailer oficial junto ao copo rosa do Tamir kkkkkk",
+        "like_count": 0,
+        "timestamp": 1788911340
+      },
+      {
+        "author": "@cosmicpri",
+        "text": "o jovem deixou de assistir orochinho e agora não entende mais ironia",
+        "like_count": 0,
+        "timestamp": 1788910320
+      },
+      {
+        "author": "@FelipeHSHS",
+        "text": "Se trataram o Cury daquele jeito então o Maurício de Sousa pode ir até para uma guerra que ela é interrompida para receber ele",
+        "like_count": 0,
+        "timestamp": 1788910260
+      },
+      {
+        "author": "@DepressivoGames",
+        "text": "O Mamãe falei apoiaria se o bolsonarista engravidasse o Janones?",
+        "like_count": 0,
+        "timestamp": 1788910260
+      },
+      {
+        "author": "@Rupestre439",
+        "text": "Falaram que tinha 3 Chinas no topo, mas na verdade tem 4. China, Macau, Hong Kong e Taiwan. 😮",
+        "like_count": 0,
+        "timestamp": 1788910080
+      },
+      {
+        "author": "@adailtonmarquesvieira8973",
+        "text": "Minha primeira redação do enem foi sobre proibição de publicidade infantil, lembro q falei até de Orkut e MSN kk",
+        "like_count": 0,
+        "timestamp": 1788910020
+      },
+      {
+        "author": "@YanaHatred",
+        "text": "Mas os políticos dos estados unidos são quase iguais os do Brasil, eu acho um milagre terem aceitado essas leis lá",
+        "like_count": 0,
+        "timestamp": 1788910020
+      },
+      {
+        "author": "@ZizoMass",
+        "text": "21:43 nem o filho sabia, mas o mamãe falei sabe",
+        "like_count": 0,
+        "timestamp": 1788909900
+      },
+      {
+        "author": "@AndeRicardo",
+        "text": "Em um país latino existia um menino comedor de chuchu importado e que, em dias desanimados, histórias da vida ele nos contava, tiradas do fundo da calçada; misturava série de ficção com fatos falsos tirados do seu botão. No final, o que ele mais esperava era ter um fundo para ele e sua rapaziada.",
+        "like_count": 0,
+        "timestamp": 1788909780
+      },
+      {
+        "author": "@amabilimg7909",
+        "text": "Muito desagradável essa sensação inédita de concordar com o Arthur.",
+        "like_count": 0,
+        "timestamp": 1788909720
+      },
+      {
+        "author": "@riquelmearaujo5282",
+        "text": "Um dia eu queria entender o porque o MBL se acha tão diferente, eles sempre fizeram essas mesmas coisas, pavanato de juliete é igual o comercial deles das eleições passadas é tudo lixo igual kkkk",
+        "like_count": 0,
+        "timestamp": 1788909660
+      },
+      {
+        "author": "@vitorliveira2106",
+        "text": "é engraçado o Mamai mamei falando coisas que ele faz",
+        "like_count": 0,
+        "timestamp": 1788909540
+      }
+    ],
+    "faixa_media": [
+      {
+        "author": "@diegoguedss8252",
+        "text": "Tinha q se candidatar Luidao",
+        "like_count": 1,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@danjclaudino",
+        "text": "Coitado do Mamãe Falei 😂😂😂",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@Felp_27",
+        "text": "🔥🔥🔥",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@Eleskien_",
+        "text": "te adoro luide, mas mamae mamei NÃO DA quando ta solo a voz dele é irritante demais. Sobre controle de redes sociais tu ta CERTÍSSIMO",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@dhallesS",
+        "text": "up",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@tarcioalmeida936",
+        "text": "Todo ano esse Mano falar que vai desistir e ir embora, kkkkkkk\nPapo cansado pra kr que nem o inglês dele",
+        "like_count": 0,
+        "timestamp": 1788908400
+      },
+      {
+        "author": "@EspiralSB",
+        "text": "15:30 incrivel a china ta em 1°, 3°, 4° e 8° kkkkkkkk",
+        "like_count": 0,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@MyChannelLipe",
+        "text": "Eu até hoje nunca entendi como esse lixo humano AINDA tem espaço na mídia e nos podcasts. Sério.",
+        "like_count": 1,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@Mileke",
+        "text": "acabou a novela da casa maluca? nao aguento mais realidade",
+        "like_count": 0,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@JorgeAir",
+        "text": "03:14 Vc é doente. La vc pode literalmente dizer na internet \" Eu vou kill o presidente \"  aqui vc não pode dizer \"fulano parcial\" e vc ACABA PRESO.  Vai dar mais ferramentas pra eles fazerem prisões sem julgamento?",
+        "like_count": 0,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@lucasisabelferreira",
+        "text": "27:51 IAN?",
+        "like_count": 0,
+        "timestamp": 1788904800
+      },
+      {
+        "author": "@LuanRodrigues-hr9xn",
+        "text": "Fala isso não Arthur assim a gente vai ter q abrir o bar mais cedo hj",
+        "like_count": 0,
+        "timestamp": 1788904800
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@Felp_27",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "🔥🔥🔥"
+      },
+      {
+        "autor": "@allysondavid7484",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 11,
+        "emoji_puro": false,
+        "texto": "kkkkkkkkkkk"
+      },
+      {
+        "autor": "@anap-oli-s",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "😂😂😂"
+      },
+      {
+        "autor": "@dhallesS",
+        "likes": 0,
+        "h_char": 1.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "up"
+      },
+      {
+        "autor": "@hulkrosagames",
+        "likes": 0,
+        "h_char": 1.15,
+        "chars": 7,
+        "emoji_puro": false,
+        "texto": "Seeeeei"
+      },
+      {
+        "autor": "@gr0inhernia",
+        "likes": 0,
+        "h_char": 1.63,
+        "chars": 15,
+        "emoji_puro": false,
+        "texto": "Kkkkkkkkkk aham"
+      },
+      {
+        "autor": "@edsonramos9997",
+        "likes": 0,
+        "h_char": 2.82,
+        "chars": 92,
+        "emoji_puro": false,
+        "texto": "Liberal falando de analisar a história é de foder kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@anap-oli-s",
+        "likes": 0,
+        "h_char": 2.92,
+        "chars": 11,
+        "emoji_puro": false,
+        "texto": "Existe sim."
+      },
+      {
+        "autor": "@anap-oli-s",
+        "likes": 0,
+        "h_char": 2.95,
+        "chars": 12,
+        "emoji_puro": false,
+        "texto": "Perfeito. 👏😂"
+      },
+      {
+        "autor": "@lucasisabelferreira",
+        "likes": 0,
+        "h_char": 3.17,
+        "chars": 10,
+        "emoji_puro": false,
+        "texto": "27:51 IAN?"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@andersondasilva1186",
+        "likes": 0,
+        "h_char": 4.91,
+        "chars": 127,
+        "emoji_puro": false,
+        "texto": "0:38 LUIDE PARA DEPUTADO! E TEM MEU VOTO!\n\nBrincadeiras à parte, essa análise poucos deputados, ou até mesmo, nenhum deles tem."
+      },
+      {
+        "autor": "@anap-oli-s",
+        "likes": 0,
+        "h_char": 4.79,
+        "chars": 144,
+        "emoji_puro": false,
+        "texto": "28:57 POR DINHEIRO DO FUNDO PARTIDÁRIO.\nPor deputados com 23 assessores. \nPor ego. Por delírio de grandeza. Por ter uma vida sem sentido nenhum."
+      },
+      {
+        "autor": "@JorgeAir",
+        "likes": 0,
+        "h_char": 4.68,
+        "chars": 215,
+        "emoji_puro": false,
+        "texto": "03:14 Vc é doente. La vc pode literalmente dizer na internet \" Eu vou kill o presidente \"  aqui vc não pode dizer \"fulano parcial\" e vc ACABA PRESO.  Vai dar mais ferramentas pra eles fazerem prisões sem julgamento?"
+      },
+      {
+        "autor": "@anap-oli-s",
+        "likes": 0,
+        "h_char": 4.58,
+        "chars": 154,
+        "emoji_puro": false,
+        "texto": "Só agora ele viu que nunca vai sair de 3%? E na realidade vai ser menos que isso? \nEm UMA SEMANA o Augusto Cury chega a 11% por causa de UM debate. 🤣🤣🤣🤣🤣🤣"
+      },
+      {
+        "autor": "@anap-oli-s",
+        "likes": 0,
+        "h_char": 4.5,
+        "chars": 833,
+        "emoji_puro": false,
+        "texto": "0:37 Luide, quando se fala que não se pode confiar em homens dessa idade que não são casados e nem tem filhos, a felinada vem mugindo dizendo: \"O Bozo, o Lule, todo mundo tem família e não presta\". (é como eles falam). Acontece que a gadaiada felina não entende que: ter filho não é sinal de ter caráter, mas falando de pessoas comuns, eu sempre vou respeitar mais quem teve a coragem de assumir a responsabilidade de ter uma família. Sim, não é garantia de caráter, mas é um traço muito importante na vida da pessoa, ainda mais se estamos falando de Arthur do Pau e Renan. \nSe Renan quisesse ter a imagem um POUQUINHO melhor que fosse, era só ele parar de viver feito adolescente. Já o Arthur não importa, ele não tem relevância nenhuma mais, já acabou sua carreira política e ele já teve o merecido castigo. Pode ir embora sim. 👍✈️"
+      },
+      {
+        "autor": "@ZizoMass",
+        "likes": 0,
+        "h_char": 4.48,
+        "chars": 213,
+        "emoji_puro": false,
+        "texto": "15:30 estadunidense não sabe geografia global porquê não tá na grade curricular deles. O mesmo vale pra história internacional. \nBasicamente eles só estudam o que é referente aos EUA. Todo resto é extracurricular."
+      },
+      {
+        "autor": "@ZizoMass",
+        "likes": 0,
+        "h_char": 4.46,
+        "chars": 468,
+        "emoji_puro": false,
+        "texto": "6:00 galera acha que a internet de hoje é a mesma dos anos 90. \nEu cresci com uma internet sem censura, mas pra tudo você tinha que ir atrás e ter o livre arbítrio e inciativa de procurar o que você queria. \nHoje em dia você dá um celular pra uma criança, já vem com o Facebook instalado e o app faz de tudo pra reter a atenção da criança da forma mais aditiva possível. \nO nível de manipulação atual é outro patamar. Qualquer criança cai fácil na tramóia das big tech"
+      },
+      {
+        "autor": "@Eleskien_",
+        "likes": 0,
+        "h_char": 4.42,
+        "chars": 133,
+        "emoji_puro": false,
+        "texto": "te adoro luide, mas mamae mamei NÃO DA quando ta solo a voz dele é irritante demais. Sobre controle de redes sociais tu ta CERTÍSSIMO"
+      },
+      {
+        "autor": "@Leafault",
+        "likes": 0,
+        "h_char": 4.41,
+        "chars": 372,
+        "emoji_puro": false,
+        "texto": "Curti esse imperador mong  ol que falava \"Mêo, meu filho não consegue engravidar minha nora Mêo. O que eu vou fazer agora Mêo?\" E ele tirou isso do seriado mesmo, na história verdadeira eram 2 meninos \"príncipes\" da dinastia Song, o mais novo foi feito refém, foi mandado pro Tibet, virou monge e morreu de velhice, o segundo se jogou de um penhasco pra não ser capturado."
+      },
+      {
+        "autor": "@AndrywMarques",
+        "likes": 0,
+        "h_char": 4.4,
+        "chars": 116,
+        "emoji_puro": false,
+        "texto": "23:15 isso ele viu no coração valente. E historicamente é falso pq William Wallace é bem antes que o tempo da rainha"
+      }
+    ]
+  }
+}

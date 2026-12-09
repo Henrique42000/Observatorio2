@@ -1,0 +1,952 @@
+{
+  "video_id": "rtn3C-UVnR0",
+  "gerado_em": "2026-11-09 03:34:44 BRT",
+  "total_comentarios": 84,
+  "autores_unicos": 70,
+  "duracao_video_seg": 995,
+  "curtidas": {
+    "total_likes": 195,
+    "media": 2.32,
+    "mediana": 0.5,
+    "maximo": 29,
+    "gini": 0.7966,
+    "pct_zero_likes": 50.0,
+    "concentracao_top5_pct": 51.8,
+    "concentracao_top10_pct": 71.8,
+    "concentracao_top10pct_pct": 66.2
+  },
+  "threads": {
+    "comentarios_raiz": 47,
+    "respostas": 37,
+    "taxa_resposta_pct": 44.0,
+    "raizes_com_resposta": 24,
+    "max_respostas_em_uma_raiz": 3,
+    "top_raizes": [
+      {
+        "raiz_id": "UgxeXliiAW_Xc4PEQQV4AaABAg.AbB4Jakr_M3AbDTgtedfYL",
+        "autor_raiz": "@brunogoulart3866",
+        "respostas": 3,
+        "texto_raiz": "Meus pais são bilionários e não fez banho de sangue para se tornar bilionários. Só acho que você não tem capacidade e tem inveja. Até porque muita gente com mui"
+      },
+      {
+        "raiz_id": "Ugy6IJ5r3k_qwuwjZy54AaABAg",
+        "autor_raiz": "@gselledemello",
+        "respostas": 3,
+        "texto_raiz": "Reforma do judiciário,  legislativo e executivo"
+      },
+      {
+        "raiz_id": "UgwtlDlIuO_DWu_JjFp4AaABAg",
+        "autor_raiz": "@arrone10",
+        "respostas": 3,
+        "texto_raiz": "12:53 tá maluco? quem vai escrever essa constituição? esses políticos que estão no congresso?"
+      },
+      {
+        "raiz_id": "UgxeXliiAW_Xc4PEQQV4AaABAg",
+        "autor_raiz": "@jefreitv8020",
+        "respostas": 2,
+        "texto_raiz": "Todo bilionário ficou bilionário explorando e praticando crimes eles precisam de juizes pra n serem presos"
+      },
+      {
+        "raiz_id": "UgwQFd9E_ieorTUD8t14AaABAg",
+        "autor_raiz": "@gselledemello",
+        "respostas": 2,
+        "texto_raiz": "Petry ta precisando ver ro video do Fabio Porchat, pra aprender sobre Vorcaro"
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@BrutusOTouro",
+        "respostas": 3
+      },
+      {
+        "autor": "@puwerdll",
+        "respostas": 3
+      },
+      {
+        "autor": "@GJrrrr",
+        "respostas": 2
+      },
+      {
+        "autor": "@NoridaCastro-u3y",
+        "respostas": 1
+      },
+      {
+        "autor": "@lschilling1",
+        "respostas": 1
+      },
+      {
+        "autor": "@JoaoZonaLesteBH",
+        "respostas": 1
+      },
+      {
+        "autor": "@adrielyteixeira-i7m",
+        "respostas": 1
+      },
+      {
+        "autor": "@ygorqueiroz7222",
+        "respostas": 1
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@QuemercomoDeus",
+        "comentarios": 3
+      },
+      {
+        "autor": "@ronaldogregoImobiliairia",
+        "comentarios": 2
+      },
+      {
+        "autor": "@gselledemello",
+        "comentarios": 2
+      },
+      {
+        "autor": "@arrone10",
+        "comentarios": 2
+      },
+      {
+        "autor": "@gustavocarrilho6296",
+        "comentarios": 1
+      },
+      {
+        "autor": "@sofiamastore",
+        "comentarios": 1
+      },
+      {
+        "autor": "@balbuena_52",
+        "comentarios": 1
+      },
+      {
+        "autor": "@viniciuscanico",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 47,
+      "escarnio": 20,
+      "tecnico": 7,
+      "indignacao": 6,
+      "elogio": 4
+    },
+    "percentual": {
+      "neutro": 56.0,
+      "escarnio": 23.8,
+      "tecnico": 8.3,
+      "indignacao": 7.1,
+      "elogio": 4.8
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Banco Master",
+      "mencoes": 10,
+      "likes_acumulados": 27
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 6,
+      "likes_acumulados": 10
+    },
+    {
+      "ator": "STF",
+      "mencoes": 4,
+      "likes_acumulados": 11
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 3,
+      "likes_acumulados": 8
+    },
+    {
+      "ator": "Alexandre de Moraes",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "André Mendonça",
+      "mencoes": 2,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "Tarcísio de Freitas",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "MBL",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 4,
+    "comentarios_distintos": 4,
+    "faixas_decimais": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "00:19",
+        "segundos": 19,
+        "autor": "@gustavocarrilho6296",
+        "likes": 0,
+        "texto": "0:19 o cara falando isso no flow, q foi derrubado e massacrado pela esquerda kkkkkkkk, tem q ser muito lunatico ou mau caráter"
+      },
+      {
+        "minuto": "05:00",
+        "segundos": 300,
+        "autor": "@Scrappy_999",
+        "likes": 2,
+        "texto": "5:00 reparem o Igor coçou e conferiu 👃🏻 só de lembrar do jantar com o Vorcacu 🤣🤣"
+      },
+      {
+        "minuto": "12:30",
+        "segundos": 750,
+        "autor": "@luqmarinifalbo",
+        "likes": 6,
+        "texto": "12:30 O rodrigo é do caralho mesmo, o cara aprende com os entrevistados e evolui. Pra gente que ta acostumando com os hosts que entrevistam 100 pessoas e nao conseguem dar um passo pra frente intelectualmente, é bacana v"
+      },
+      {
+        "minuto": "12:53",
+        "segundos": 773,
+        "autor": "@arrone10",
+        "likes": 24,
+        "texto": "12:53 tá maluco? quem vai escrever essa constituição? esses políticos que estão no congresso?"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.973,
+    "h_char_mediana": 4.085,
+    "abaixo_limiar_sintetico": 3,
+    "reacao_afetiva_sem_conteudo": 0
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgxeXliiAW_Xc4PEQQV4AaABAg",
+        "author": "@jefreitv8020",
+        "author_id": "UCzh5w4oIeRZc6KjiXUbQQ7w",
+        "text": "Todo bilionário ficou bilionário explorando e praticando crimes eles precisam de juizes pra n serem presos",
+        "likes": 29,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwtlDlIuO_DWu_JjFp4AaABAg",
+        "author": "@arrone10",
+        "author_id": "UCNITbSihM4HtTzuxVAEK8-w",
+        "text": "12:53 tá maluco? quem vai escrever essa constituição? esses políticos que estão no congresso?",
+        "likes": 24,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy6IJ5r3k_qwuwjZy54AaABAg",
+        "author": "@gselledemello",
+        "author_id": "UChNP_wdF1JXu_B-gmBVa4Xg",
+        "text": "Reforma do judiciário,  legislativo e executivo",
+        "likes": 20,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwmTsBCIqtQQTR9YkF4AaABAg",
+        "author": "@PetersonAlves",
+        "author_id": "UCN6U8L2BZNU-IiFa8aoYOfw",
+        "text": "Depois que falam de regulamentar os nóia de internet fala que é censura kkkkk",
+        "likes": 16,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwQFd9E_ieorTUD8t14AaABAg",
+        "author": "@gselledemello",
+        "author_id": "UChNP_wdF1JXu_B-gmBVa4Xg",
+        "text": "Petry ta precisando ver ro video do Fabio Porchat, pra aprender sobre Vorcaro",
+        "likes": 12,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzjrr3fExtaOCENw154AaABAg",
+        "author": "@LND01199",
+        "author_id": "UCEsJwL7g-7jj9CJAcZOyqig",
+        "text": "A meta derrubou o vídeo do porchat de bate e pronto por isso esses políticos de direita dão tanta liberdade para as big techs",
+        "likes": 12,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxrK-DgSK2wJDX1a3p4AaABAg",
+        "author": "@CarlosRobertoJavera",
+        "author_id": "UCHqBDtpAWpCCiaOtwev-IGA",
+        "text": "Tenho uma teoria do pq o Vorcaro corromper os dois lados de um determinado poder.sendo político,jurídico, financeiro e etc...\nQuando ele fosse aplicar um golpe,tipo aprovar alguma medida pra ganhar dinheiro ou quando fosse pra resolver um problema,novamente precisando aprovar algo que livrasse ele,essas medidas teriam que ser votadas em suas respectivas esferas,pra aprovar,teria que ter maioria dos votos,se ele  subornar somente um lado,ele não conseguiria,então ele compra a maioria de um lado,mais obrigatoriamente, ele teria que comprar alguns do outro lado.\nPensando nessa ideia,temos que observar qual lado ele tinha maioria,pq mostra que esse lado é mais próximo dele,mostrando qual lado era mais envolvido nesse crime,não que o outro lado seja inocente.\nPelo menos é a minha teoria,vejo lógica nisso..\nAbraços...",
+        "likes": 10,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz3CNkZ-hL14OzHGOJ4AaABAg",
+        "author": "@luqmarinifalbo",
+        "author_id": "UCTT1WRbW3YHvkQIS6eYU0og",
+        "text": "12:30 O rodrigo é do caralho mesmo, o cara aprende com os entrevistados e evolui. Pra gente que ta acostumando com os hosts que entrevistam 100 pessoas e nao conseguem dar um passo pra frente intelectualmente, é bacana ver quem consegue",
+        "likes": 6,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxu7wt56o39mEbhNdd4AaABAg",
+        "author": "@felipemoura8451",
+        "author_id": "UC71R3wHIFCx0wLOqUAmZogw",
+        "text": "Oq eu acho engraçado é que o Igor esta muito incomodado com o STF mas nao cita o Flavio que era o Senador nunca. Meio seletivo a brabesa ne? kkkkkk",
+        "likes": 6,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwmTsBCIqtQQTR9YkF4AaABAg.Ab9yOO5CMidAbA38hjfOaJ",
+        "author": "@joaofrancisco5746",
+        "author_id": "UC7yyg2mYi6Qp9nEfbyfNgag",
+        "text": "É muito óbvio que tem que ter uma regulação! Mas nas mãos das pessoas erradas pode sim se tornar censura! Mas isso já acontece!",
+        "likes": 5,
+        "timestamp": 1790294400,
+        "parent_id": "UgwmTsBCIqtQQTR9YkF4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxeXliiAW_Xc4PEQQV4AaABAg.AbB4Jakr_M3AbDTgtedfYL",
+        "author": "@brunogoulart3866",
+        "author_id": "UCKEJZGCLvx0hQaS3rpkDQ2Q",
+        "text": "Meus pais são bilionários e não fez banho de sangue para se tornar bilionários. Só acho que você não tem capacidade e tem inveja. Até porque muita gente com muito menos fez banho de sangue",
+        "likes": 4,
+        "timestamp": 1790427600,
+        "parent_id": "UgxeXliiAW_Xc4PEQQV4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxeXliiAW_Xc4PEQQV4AaABAg.AbB4Jakr_M3AbETG-DTYN7",
+        "author": "@diegoramos8355",
+        "author_id": "UC-YlyiNepMFRMXfHYNIQCVg",
+        "text": " @brunogoulart3866  É sim, na terra plana!",
+        "likes": 4,
+        "timestamp": 1790460000,
+        "parent_id": "UgxeXliiAW_Xc4PEQQV4AaABAg.AbB4Jakr_M3AbDTgtedfYL",
+        "is_reply": true
+      },
+      {
+        "id": "UgwQFd9E_ieorTUD8t14AaABAg.AbAomHhg0CJAbB4svJBMi-",
+        "author": "@Variadosassuntos",
+        "author_id": "UCUglea4fp5ehDue6GC61HeA",
+        "text": "Ver de maneira  tendenciosa neh... Pq ele esqueceu da turma do planalto nesse vídeo tão especial...  Não se informe com garoto propaganda de partido...  Esse Novo Felipe Neto que o Lula arrumou ... Veja todas as informações de ambos os lados...",
+        "likes": 4,
+        "timestamp": 1790380800,
+        "parent_id": "UgwQFd9E_ieorTUD8t14AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxrtody7oLIjAXY2Bl4AaABAg",
+        "author": "@murilohumberto9",
+        "author_id": "UCkzWDMV95J1Tm6naQg951ZA",
+        "text": "pra mim tinha q regulamentar a net porém a mídia tbm, que representa interesses privados e nao publicos",
+        "likes": 4,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy6IJ5r3k_qwuwjZy54AaABAg.AbApHHcGFgtAbB1f-GBixt",
+        "author": "@MadJackkk",
+        "author_id": "UCpqKHQr2pFbpFE7V33iBUhg",
+        "text": "Lula se pronunciou a favor de uma reforma no judiciário. É muito mais facil ele aceitar abrir mão de indicar os 4 para o supremo do que o Tariflavio. Até pq essa é a última eleição da vida do Lula, então não tem nem pq ele se preocupar em continuidade.",
+        "likes": 3,
+        "timestamp": 1790380800,
+        "parent_id": "Ugy6IJ5r3k_qwuwjZy54AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzW74-4h3S161ifJi54AaABAg",
+        "author": "@franciscocouto3285",
+        "author_id": "UChrfdZKgwtE8PZcZmdFdJgA",
+        "text": "sinceramente eu nao acho nada de errado o Vorcaro falar com Flavio ou com Lula, pois o politico é o papel dele negociar, obvio que tem que investigar para ver o que esta e nao esta dentro da lei, ha o cara pegou carona no jato, qual o problema nisso se são brasileiros e estão ondo para o mesmo lugar, vc encontra famosos no aeroporto e vc nao e famoso,,O probema de fato começa quando ministro , e nem falo somente do STF tem contato, ou procurador, ai realmente esta errado..Ha o vorcaro ser socio junto com um ministro em um hotel nao tem problema nenhumm o problema começa quando o ministro nao ganha o sulficiente para ser socio daquela empresa...",
+        "likes": 2,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzrAPuk4nkEbkR5fFN4AaABAg",
+        "author": "@Scrappy_999",
+        "author_id": "UCC2LOu8ybSt4LXt46296JyQ",
+        "text": "5:00 reparem o Igor coçou e conferiu 👃🏻 só de lembrar do jantar com o Vorcacu 🤣🤣",
+        "likes": 2,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzODI3X-W0lpHEHX-Z4AaABAg",
+        "author": "@adrielyteixeira-i7m",
+        "author_id": "UCTviZyrn4FIfAWDOg379pVw",
+        "text": "Não tem como fazer nova constituição com o tipo de gente que temos na CN! As pessoas precisam aprender a votar em gente com projeto para o país e não p si mesmos ou igreja",
+        "likes": 2,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwu_fFj1iKyFAQVFR14AaABAg",
+        "author": "@ronaldogregoImobiliairia",
+        "author_id": "UCcUPVqpwQ7XA25GK8--5TVQ",
+        "text": "Nossa, Este cara não entende nada de nada? Ou ele esta fingindo ignorancia?  Muito legal ver o flow e os 3 irmãos, juntos.",
+        "likes": 2,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwtlDlIuO_DWu_JjFp4AaABAg.AbAjFeU6aDSAbAwGsZ3UCL",
+        "author": "@jonnes_13",
+        "author_id": "UCaKow1uzu76ICQ_sDXmZAHQ",
+        "text": "não é assim q funciona a criação de uma nova constituinte",
+        "likes": 2,
+        "timestamp": 1790380800,
+        "parent_id": "UgwtlDlIuO_DWu_JjFp4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwtlDlIuO_DWu_JjFp4AaABAg.AbAjFeU6aDSAbBf09TDR6E",
+        "author": "@BrutusOTouro",
+        "author_id": "UCsR4GrsepibKkwkSw0i0vzQ",
+        "text": "Aumentando Pena de Prisão pra 100 ano, tá ótimo. a não ser que tu seja de esquerda e defenda bandido só porque ele é pobre",
+        "likes": 2,
+        "timestamp": 1790380800,
+        "parent_id": "UgwtlDlIuO_DWu_JjFp4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxrK-DgSK2wJDX1a3p4AaABAg.AbAX3Nd-0mHAbEkRDU09AV",
+        "author": "@imkunothereal",
+        "author_id": "UCW6dJYsuNLgEA0eDMsS-svg",
+        "text": "não existe lado irmão, são todos da classe política, são parceiros de negócios e amigos.",
+        "likes": 2,
+        "timestamp": 1790470800,
+        "parent_id": "UgxrK-DgSK2wJDX1a3p4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyOCruzmll9H-QALH14AaABAg.AbA7YMYtVAVAbA8vYzQR-F",
+        "author": "@GJrrrr",
+        "author_id": "UCzkKWE8h4vDRQEu3HSJiMjQ",
+        "text": "Kkkk papo de esquizofrênico.",
+        "likes": 2,
+        "timestamp": 1790294400,
+        "parent_id": "UgyOCruzmll9H-QALH14AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxu7wt56o39mEbhNdd4AaABAg.AbA2qPqaos-AbA9Sg9etGv",
+        "author": "@GJrrrr",
+        "author_id": "UCzkKWE8h4vDRQEu3HSJiMjQ",
+        "text": "E tu és fiscal de discurso agora é? Kkkkkkk cada um fala o que quiser, cabe a você aceitar e discordar, não ficar fiscalizando",
+        "likes": 2,
+        "timestamp": 1790294400,
+        "parent_id": "Ugxu7wt56o39mEbhNdd4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgydW58LLXqF-lJekyp4AaABAg",
+        "author": "@edineabn",
+        "author_id": "UCfPBeCOC-00vayuo4ivqthg",
+        "text": "Caramba,  tá faltando pauta? Que papo furado de pessoas desinformadas!  Muito chato!",
+        "likes": 1,
+        "timestamp": 1790478000,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgwtlDlIuO_DWu_JjFp4AaABAg",
+        "author": "@arrone10",
+        "author_id": "UCNITbSihM4HtTzuxVAEK8-w",
+        "text": "12:53 tá maluco? quem vai escrever essa constituição? esses políticos que estão no congresso?",
+        "likes": 24,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz3CNkZ-hL14OzHGOJ4AaABAg",
+        "author": "@luqmarinifalbo",
+        "author_id": "UCTT1WRbW3YHvkQIS6eYU0og",
+        "text": "12:30 O rodrigo é do caralho mesmo, o cara aprende com os entrevistados e evolui. Pra gente que ta acostumando com os hosts que entrevistam 100 pessoas e nao conseguem dar um passo pra frente intelectualmente, é bacana ver quem consegue",
+        "likes": 6,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzrAPuk4nkEbkR5fFN4AaABAg",
+        "author": "@Scrappy_999",
+        "author_id": "UCC2LOu8ybSt4LXt46296JyQ",
+        "text": "5:00 reparem o Igor coçou e conferiu 👃🏻 só de lembrar do jantar com o Vorcacu 🤣🤣",
+        "likes": 2,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx7mJsIUWdLzlhNNKt4AaABAg",
+        "author": "@gustavocarrilho6296",
+        "author_id": "UCn4fRoH_tJGvVI3v0jUUf8A",
+        "text": "0:19 o cara falando isso no flow, q foi derrubado e massacrado pela esquerda kkkkkkkk, tem q ser muito lunatico ou mau caráter",
+        "likes": 0,
+        "timestamp": 1790488800,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "Ugx7mJsIUWdLzlhNNKt4AaABAg",
+        "author": "@gustavocarrilho6296",
+        "author_id": "UCn4fRoH_tJGvVI3v0jUUf8A",
+        "text": "0:19 o cara falando isso no flow, q foi derrubado e massacrado pela esquerda kkkkkkkk, tem q ser muito lunatico ou mau caráter",
+        "likes": 0,
+        "timestamp": 1790488800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw_LblqKhw3ArGiDsV4AaABAg",
+        "author": "@sofiamastore",
+        "author_id": "UCMbbFm_tvBaJ5u7zr7uQfaw",
+        "text": "Esse cara é um bandido!!!!",
+        "likes": 0,
+        "timestamp": 1790485200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzCG9fmyCFSAdJZBsd4AaABAg",
+        "author": "@balbuena_52",
+        "author_id": "UCjuxBR8lnkuQ49cumY3TvFQ",
+        "text": "É o problema que é o seguinte... qualquer cargo público você precisa ter estudo no mínimo segundo grau completo. Exemplo: estou sei que se lixeiro se precisa ter segundo grau completo e fazer uma prova. Mas... pra você ser político você não precisa ter estudo nenhum pode ser um caneta azul da vida, um tiririca da vida. E aí esta galera vai legislar as leis do país. Já que vai ter uma nova constituinte deveria se colocar que é obrigatório ter curso superior para ser político.",
+        "likes": 0,
+        "timestamp": 1790481600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw0dLkxlY1fD16K-FV4AaABAg",
+        "author": "@viniciuscanico",
+        "author_id": "UCn8UFonHf5azJwUwuFEMZcQ",
+        "text": "Gente do céu, Alexandre de Moraes foi colocado óleo TEMER. O Alexandre não é \"do outro lado\". Ele só está contra o Bolsonarismo pelos ataques que fizeram sobre ele.",
+        "likes": 0,
+        "timestamp": 1790481600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgydW58LLXqF-lJekyp4AaABAg.AbEzDZ0RczVAbF5da8rtbp",
+        "author": "@NoridaCastro-u3y",
+        "author_id": "UCS9tq_lj39nwtZ1YRUhtDAg",
+        "text": "Pautas não faltam, mas há  uma banalização, uma simplificação absurdas!",
+        "likes": 0,
+        "timestamp": 1790481600,
+        "parent_id": "UgydW58LLXqF-lJekyp4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwwj7xX-ibXYw4tO3d4AaABAg",
+        "author": "@antonioalfredofreitas7754",
+        "author_id": "UCZnEnfU56WtFmZo5KIzR6xA",
+        "text": "Na real, Vorcaro jogou dinheiro pela janela. Distribuiu grana para todo mundo que tinha algum poder na esperança de ser ajudado. Ou seja, gastou a toa! Ninguém ajudou, está preso e o banco liquidado.",
+        "likes": 0,
+        "timestamp": 1790474400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw62-_1L8IRMzq3dM14AaABAg",
+        "author": "@marisereis3114",
+        "author_id": "UCVvu0zLW-2NT30I2RLA5_mw",
+        "text": "Não citaram a relação entre o Flávio bolsonaro e o vorcaro e o andre Mendonça????",
+        "likes": 0,
+        "timestamp": 1790474400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyiugGY3kuZBwYgXjJ4AaABAg",
+        "author": "@jerfessonhelmer9806",
+        "author_id": "UCwrNeBCYQNIaYPtwnwJRfPg",
+        "text": "O igor é um bolsonarista! Esta saindo do armario ! Feio igor assume seu lado ! Vc ñ é  isento !",
+        "likes": 0,
+        "timestamp": 1790452800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx8ptkqHyVDLdiZ9V14AaABAg",
+        "author": "@michaelfelipe9436",
+        "author_id": "UCsEvxndrKm3zB4ix0iVK2uQ",
+        "text": "Não tenha medo de opinar, Igor. É óbvio que uma facção do judiciário perseguiu, puniu e prendeu os bolsonaristas. Imagina o que essa gangue do STF combinou para soltar o Lula e agregados e prender o maior opositor dele. Moraes é corrupto, ele fez de tudo para não deixar o julgamento ir para a primeira instância porque sabia que faltavam provas para condenar eles. O Brasil perdeu processos na Argentina, USA, Espanha e Itália(Até a Zambelli venceu), essa narrativa de golpe é a maior mentira da nossa república.(Meus votos no Bolsonaro sempre foram úteis e de segundo turno, dessa vez farei o voto útil no primeiro turno. Temos que derrubar essa quadrilha que tomou o país e a única maneira democrática é vencendo as eleições.)\n\nSobre o Tarcísio, se fosse ele o candidato, ele estaria sendo ligado ao Vorcaro e PCC. A mídia sempre vai criar uma grande narrativa contra qualquer opositor da esquerda/PT. Qualquer oposição ao PT é extrema direita, fascista, miliciana e golpista, é a mesma história desde os anos 90.",
+        "likes": 0,
+        "timestamp": 1790445600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgywJk3rlpPIImXBmdB4AaABAg",
+        "author": "@DarkJuGGler300ug",
+        "author_id": "UCosQaWqjFTaOY9NH6QqtbPg",
+        "text": "Não é se juntar e falar mal , o cara expõe um pensamento de merda tipo sim proíbam o Discord ??????? Quem que é esse cara kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk \nNao sabe nem o que aconteceu",
+        "likes": 0,
+        "timestamp": 1790442000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz0ZnPvYXE7QbMW6KZ4AaABAg",
+        "author": "@oadley",
+        "author_id": "UC8BaD1_uKnBMW8tfoOaxbjw",
+        "text": "Mds",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyzYWJU5FxQMjdbCkV4AaABAg",
+        "author": "@luisclaudiodaltro4064",
+        "author_id": "UCuN5UjaKC01JMlJoaGMh5dg",
+        "text": "Macunaima errado😢",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgxrK-DgSK2wJDX1a3p4AaABAg.AbAX3Nd-0mHAbF2A_uk-9B",
+        "author": "@CarlosRobertoJavera",
+        "author_id": "UCHqBDtpAWpCCiaOtwev-IGA",
+        "text": "Sim,sim..\nAcredito que uma boa parte são amigos...\nEssa colocação foi só pra exemplificar,.\nAli dentro,vc pode até entrar com boas intenções,mais basicamente todo a legislação,processo de licitação,votação, acordos, toda essa maquina foi construída pra triturar boas ações.",
+        "likes": 0,
+        "timestamp": 1790478000,
+        "parent_id": "UgxrK-DgSK2wJDX1a3p4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyOCruzmll9H-QALH14AaABAg",
+        "author": "@QuemercomoDeus",
+        "author_id": "UCus25kGhErAaXqA5KXEolQw",
+        "text": "Eu já falei uma vez e duas vezes sou um guerreiro de Deus. A conta chegou 😤🤔😇🙏🙏🏽🙏🏿",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzFHgvE1CHv9_HUxzt4AaABAg",
+        "author": "@QuemercomoDeus",
+        "author_id": "UCus25kGhErAaXqA5KXEolQw",
+        "text": "Não é que eu sou o cara sou Ministro eu sou todo mundo uma piada desse país eu não consigo entender como é que as pessoas não não pergunta por que não coloca todo mundo junto aí preço tem uma coisa por incrível que pareça o meu avô Aderbal Ramos da Silva meu nome é Reginaldo Ramos da Silva era banqueiro",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxrtody7oLIjAXY2Bl4AaABAg.AbA0x4rEE7mAbBfDGNQO6H",
+        "author": "@BrutusOTouro",
+        "author_id": "UCsR4GrsepibKkwkSw0i0vzQ",
+        "text": "Concordo bora regulamentar a Net",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "Ugxrtody7oLIjAXY2Bl4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwmTsBCIqtQQTR9YkF4AaABAg.Ab9yOO5CMidAbBJmTlvQ1z",
+        "author": "@ygg3951",
+        "author_id": "UC-QWeAYbEf3R4dk5g5dpQsg",
+        "text": " @puwerdll  Você ta confiando nesses políticos só de viver em sociedade, \"revolucionario\" de internet.",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "UgwmTsBCIqtQQTR9YkF4AaABAg.Ab9yOO5CMidAbB7JsjklAU",
+        "is_reply": true
+      },
+      {
+        "id": "UgwmTsBCIqtQQTR9YkF4AaABAg.Ab9yOO5CMidAbBL1Mz_jvd",
+        "author": "@puwerdll",
+        "author_id": "UCeoFnfy940WcWhSlN9nSMow",
+        "text": "​ @ygg3951  espera a regulação bem grandona que vai chegar no seu rabo kkkkk",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "UgwmTsBCIqtQQTR9YkF4AaABAg.Ab9yOO5CMidAbBJmTlvQ1z",
+        "is_reply": true
+      },
+      {
+        "id": "UgydW58LLXqF-lJekyp4AaABAg",
+        "author": "@edineabn",
+        "author_id": "UCfPBeCOC-00vayuo4ivqthg",
+        "text": "Caramba,  tá faltando pauta? Que papo furado de pessoas desinformadas!  Muito chato!",
+        "likes": 1,
+        "timestamp": 1790478000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzXbmlXQ5JVaaQ9wXV4AaABAg",
+        "author": "@costasan1k5",
+        "author_id": "UCIUI8_KtQh2xwxdSsOEQouA",
+        "text": "Esse cara é um bandidaço!",
+        "likes": 1,
+        "timestamp": 1790478000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwwj7xX-ibXYw4tO3d4AaABAg.AbEwndw4j6QAbF5YDqsqjo",
+        "author": "@lschilling1",
+        "author_id": "UC9q9IAy5Rnf7jq2nU1Fdpxg",
+        "text": "Torrou mt mais em lazer do que corrupção kkk e pode ter ctz que ele guardou muita grana pra quando for solto daqui no máximo 1 ano, e essa influencia ajuda demais no processo, ninguém quer tocar nisso... e quanto tempo tu acha que ele ganhou? A PF já sabia há muito mais tempo... se pagou demais kkk",
+        "likes": 1,
+        "timestamp": 1790481600,
+        "parent_id": "Ugwwj7xX-ibXYw4tO3d4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxsu8IukmAeeiTelyh4AaABAg",
+        "author": "@juarezigor",
+        "author_id": "UCjgoIxuXAKi7h17UTm-nf3g",
+        "text": "Boa Igão 👏🏻 levou só 4 anos pra perceber, mas tá tudo certo. Antes tarde que mais tarde",
+        "likes": 1,
+        "timestamp": 1790463600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwDSnBzNYrgrkq_v8V4AaABAg",
+        "author": "@eosfilho",
+        "author_id": "UCK40UptokmKgDjLSKeX8vHg",
+        "text": "Igor e uma luta o falar das relações de Mendonça com Master 😂😂😂 será que ele tem um lado na política 😅",
+        "likes": 1,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzBCizAuqvGSVUMQqR4AaABAg",
+        "author": "@MateusZitelli",
+        "author_id": "UCM2KJMrgFhw8o8yhhK3EmWQ",
+        "text": "O nível desse debate é tão baixo. É uma mistura de cagação de regra, senso comum e falta de informação. Reflexo claro do buraco que a gente tá. Parabéns por serem tão medíocres.",
+        "likes": 1,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@oadley",
+        "likes": 0,
+        "h_char": 1.58,
+        "chars": 3,
+        "emoji_puro": false,
+        "texto": "Mds"
+      },
+      {
+        "autor": "@adrielyteixeira-i7m",
+        "likes": 0,
+        "h_char": 1.58,
+        "chars": 3,
+        "emoji_puro": false,
+        "texto": "sim"
+      },
+      {
+        "autor": "@ygorqueiroz7222",
+        "likes": 0,
+        "h_char": 2.0,
+        "chars": 9,
+        "emoji_puro": false,
+        "texto": "Mas é 😂😂😂"
+      },
+      {
+        "autor": "@ronaldogregoImobiliairia",
+        "likes": 1,
+        "h_char": 2.89,
+        "chars": 28,
+        "emoji_puro": false,
+        "texto": "hahahahahaah,  Flow Vorccaro"
+      },
+      {
+        "autor": "@BrunoHenrique1533-p2c",
+        "likes": 0,
+        "h_char": 3.02,
+        "chars": 14,
+        "emoji_puro": false,
+        "texto": "Ele sabe viver"
+      },
+      {
+        "autor": "@sushigui2405",
+        "likes": 0,
+        "h_char": 3.12,
+        "chars": 31,
+        "emoji_puro": false,
+        "texto": "Ouuu vai come um bacommmm !!!!!"
+      },
+      {
+        "autor": "@luisclaudiodaltro4064",
+        "likes": 0,
+        "h_char": 3.24,
+        "chars": 17,
+        "emoji_puro": false,
+        "texto": "Macunaima errado😢"
+      },
+      {
+        "autor": "@joaovictorhayakawa6079",
+        "likes": 0,
+        "h_char": 3.57,
+        "chars": 34,
+        "emoji_puro": false,
+        "texto": "Bixo burro , voando o podcast todo"
+      },
+      {
+        "autor": "@matheusgomes7087",
+        "likes": 0,
+        "h_char": 3.6,
+        "chars": 55,
+        "emoji_puro": false,
+        "texto": "​@Variadosassuntoskkkkkkkkkkkkkk quase enlouquecendo ja"
+      },
+      {
+        "autor": "@silva365858",
+        "likes": 0,
+        "h_char": 3.62,
+        "chars": 27,
+        "emoji_puro": false,
+        "texto": "Esse Pedro vive aonde? Kkkk"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@JoaoZonaLesteBH",
+        "likes": 0,
+        "h_char": 4.6,
+        "chars": 175,
+        "emoji_puro": false,
+        "texto": "Isso não é um debate, é UM BATE PAPO. Você estudou até que série? Aliás, oque mais tem por aí é gente com \"ensino superior\", bebendo detergente e rezando pra pneu não é mesmo?"
+      },
+      {
+        "autor": "@michaelfelipe9436",
+        "likes": 0,
+        "h_char": 4.52,
+        "chars": 1016,
+        "emoji_puro": false,
+        "texto": "Não tenha medo de opinar, Igor. É óbvio que uma facção do judiciário perseguiu, puniu e prendeu os bolsonaristas. Imagina o que essa gangue do STF combinou para soltar o Lula e agregados e prender o maior opositor dele. Moraes é corrupto, ele fez de tudo para não deixar o julgamento ir para a primeira instância porque sabia que faltavam provas para condenar eles. O Brasil perdeu processos na Argentina, USA, Espanha e Itália(Até a Zambelli venceu), essa narrativa de golpe é a maior mentira da nossa república.(Meus votos no Bolsonaro sempre foram úteis e de segundo turno, dessa vez farei o voto útil no primeiro turno. Temos que derrubar essa quadrilha que tomou o país e a única maneira democrática é vencendo as eleições.)\n\nSobre o Tarcísio, se fosse ele o candidato, ele estaria sendo ligado ao Vorcaro e PCC. A mídia sempre vai criar uma grande narrativa contra qualquer opositor da esquerda/PT. Qualquer oposição ao PT é extrema direita, fascista, miliciana e golpista, é a mesma história desde os anos 90."
+      },
+      {
+        "autor": "@cristhianfernandes4023",
+        "likes": 0,
+        "h_char": 4.44,
+        "chars": 188,
+        "emoji_puro": false,
+        "texto": "O mais ironico é que vc ja sabe que nessa \"logica ai\" é so bandido pobre que iria se fuder. ​Duvido vc pedir a cabeca do Jorge Paulo lehman. Goy massa de manobra do caralho  @BrutusOTouro "
+      },
+      {
+        "autor": "@lschilling1",
+        "likes": 1,
+        "h_char": 4.44,
+        "chars": 299,
+        "emoji_puro": false,
+        "texto": "Torrou mt mais em lazer do que corrupção kkk e pode ter ctz que ele guardou muita grana pra quando for solto daqui no máximo 1 ano, e essa influencia ajuda demais no processo, ninguém quer tocar nisso... e quanto tempo tu acha que ele ganhou? A PF já sabia há muito mais tempo... se pagou demais kkk"
+      },
+      {
+        "autor": "@viniciuscanico",
+        "likes": 0,
+        "h_char": 4.44,
+        "chars": 164,
+        "emoji_puro": false,
+        "texto": "Gente do céu, Alexandre de Moraes foi colocado óleo TEMER. O Alexandre não é \"do outro lado\". Ele só está contra o Bolsonarismo pelos ataques que fizeram sobre ele."
+      },
+      {
+        "autor": "@DeSouzaVix",
+        "likes": 1,
+        "h_char": 4.43,
+        "chars": 102,
+        "emoji_puro": false,
+        "texto": "Usa o dinheiro público para fins particulares, como \"comer\" gente, não é ilegal?! Essa pra mim é nova."
+      },
+      {
+        "autor": "@LeviiCortes",
+        "likes": 0,
+        "h_char": 4.41,
+        "chars": 85,
+        "emoji_puro": false,
+        "texto": "​ @brunogoulart3866 as vezes você que não sabe. Qual o ramo de negocio dos seus pais?"
+      },
+      {
+        "autor": "@brunogoulart3866",
+        "likes": 4,
+        "h_char": 4.4,
+        "chars": 188,
+        "emoji_puro": false,
+        "texto": "Meus pais são bilionários e não fez banho de sangue para se tornar bilionários. Só acho que você não tem capacidade e tem inveja. Até porque muita gente com muito menos fez banho de sangue"
+      },
+      {
+        "autor": "@MateusZitelli",
+        "likes": 1,
+        "h_char": 4.4,
+        "chars": 177,
+        "emoji_puro": false,
+        "texto": "O nível desse debate é tão baixo. É uma mistura de cagação de regra, senso comum e falta de informação. Reflexo claro do buraco que a gente tá. Parabéns por serem tão medíocres."
+      },
+      {
+        "autor": "@TheNei",
+        "likes": 0,
+        "h_char": 4.38,
+        "chars": 78,
+        "emoji_puro": false,
+        "texto": "Canhota' Mamateira? Que recebe $$$ do PT pq não ganham mais vendendo ingresso!"
+      }
+    ]
+  }
+}

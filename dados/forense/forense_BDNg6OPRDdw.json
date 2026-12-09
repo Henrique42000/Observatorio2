@@ -1,0 +1,109 @@
+{
+  "total_messages": 106,
+  "video_id": "BDNg6OPRDdw",
+  "telemetria": {
+    "total_com_timestamp": 106,
+    "total_sem_timestamp": 0,
+    "picos_anomalos": [],
+    "distribuicao_horaria": [],
+    "periodo": {
+      "inicio": "2026-09-26 10:00:00",
+      "fim": "2026-09-26 18:11:00",
+      "duracao_minutos": 491
+    }
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.952,
+      "media_shannon_palavra": 3.591,
+      "media_herdans_c": 0.979,
+      "sinteticos_estimados": 0,
+      "organicos_estimados": 101
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 106,
+    "textos_unicos": 106,
+    "pares_jaccard_confirmados": 0,
+    "grupos_near_dup": 0,
+    "scripts_coordenados_multi_autor": [],
+    "scripts_suspeitos": [],
+    "ruido_filtrado": [],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 77,
+    "autores_msg_unica": 60,
+    "top_spammers": [
+      {
+        "autor": "@rafaela_camposmei",
+        "total_msgs": 6,
+        "entropia_char_media": 3.887,
+        "entropia_palavra_media": 3.917,
+        "ttr_global": 0.741,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      }
+    ],
+    "perfis_suspeitos": [],
+    "contas_cadastradas_detectadas": [
+      {
+        "autor": "@Wabi-um1xz",
+        "author_id": "UCmHnIiQwzImaLI9qq7FJtZQ",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 50.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      },
+      {
+        "autor": "@jpbrilhante5373",
+        "author_id": "UC1iwwFvYbN3U1FxO0JCykcQ",
+        "total_msgs_aqui": 1,
+        "joined_date": "",
+        "imc_score": 72.0,
+        "polo": null,
+        "status_certeza": "Militância Coordenada"
+      }
+    ]
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 3.952,
+      "media_shannon_palavra": 3.591,
+      "media_herdans_c": 0.979,
+      "sinteticos_estimados": 0,
+      "organicos_estimados": 101
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [],
+    "total_ttps_detectados": 0
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [],
+    "inconsistencias": {
+      "H1": 0,
+      "H2": 0,
+      "H3": 0
+    },
+    "hipotese_vencedora": "H1: Reação Popular Orgânica e Espontânea",
+    "confianca_pct": null
+  }
+}

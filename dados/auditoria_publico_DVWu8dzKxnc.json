@@ -1,0 +1,4776 @@
+{
+  "video_id": "DVWu8dzKxnc",
+  "gerado_em": "2026-11-09 03:34:01 BRT",
+  "total_comentarios": 10438,
+  "autores_unicos": 7389,
+  "duracao_video_seg": 1608,
+  "curtidas": {
+    "total_likes": 106561,
+    "media": 10.21,
+    "mediana": 0.0,
+    "maximo": 12000,
+    "gini": 0.9758,
+    "pct_zero_likes": 67.8,
+    "concentracao_top5_pct": 28.9,
+    "concentracao_top10_pct": 42.9,
+    "concentracao_top10pct_pct": 97.1
+  },
+  "threads": {
+    "comentarios_raiz": 7719,
+    "respostas": 2719,
+    "taxa_resposta_pct": 26.0,
+    "raizes_com_resposta": 990,
+    "max_respostas_em_uma_raiz": 198,
+    "top_raizes": [
+      {
+        "raiz_id": "UgzYcCyVaettFmh2P9d4AaABAg",
+        "autor_raiz": "@MaiconKüster",
+        "respostas": 198,
+        "texto_raiz": "é incrivel como eles se fazem"
+      },
+      {
+        "raiz_id": "UgzPVqlSd8jlSlKe-QF4AaABAg",
+        "autor_raiz": "@David-kk7ev",
+        "respostas": 56,
+        "texto_raiz": "O mamãe falei vê todas as fofocas de subcelebridades mas NUNCA vê as polêmicas que repercutem no próprio partido, muito conveniente"
+      },
+      {
+        "raiz_id": "Ugx-Y0UX3prm4bmH6oZ4AaABAg",
+        "autor_raiz": "@joaogabrielwolter4469",
+        "respostas": 42,
+        "texto_raiz": "Os caras do MBL não sabem de nada, não lembram de nada, não viram nada... Impressionante!"
+      },
+      {
+        "raiz_id": "UgwazlqsQvzCUgZpMK94AaABAg.AYNaYMp2mxNAYNh2QdtrOY",
+        "autor_raiz": "@CristianRIcardo970",
+        "respostas": 39,
+        "texto_raiz": "Beleza, qual o cargo no sistema político do Nando Moura?"
+      },
+      {
+        "raiz_id": "Ugww9gEJSFu6NxZF0VF4AaABAg",
+        "autor_raiz": "@arthurpetry77",
+        "respostas": 36,
+        "texto_raiz": "Episódio completo:\nhttps://www.youtube.com/watch?v=sZfANlH7i_k&t="
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@mrwolf3556",
+        "respostas": 52
+      },
+      {
+        "autor": "@felipearagaogonsalvesvasco9098",
+        "respostas": 43
+      },
+      {
+        "autor": "@DragonGMB",
+        "respostas": 24
+      },
+      {
+        "autor": "@ShogunOFC",
+        "respostas": 23
+      },
+      {
+        "autor": "@Garovuiffuknb",
+        "respostas": 22
+      },
+      {
+        "autor": "@GirafaCorinthianoo",
+        "respostas": 22
+      },
+      {
+        "autor": "@gabrielfigueiredo9786",
+        "respostas": 21
+      },
+      {
+        "autor": "@Bruno-gd7bx",
+        "respostas": 20
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@Estefanideoliveira5586",
+        "comentarios": 17
+      },
+      {
+        "autor": "@Caio-gc5sx",
+        "comentarios": 14
+      },
+      {
+        "autor": "@Mariananevesleal",
+        "comentarios": 12
+      },
+      {
+        "autor": "@diogenesroque3781",
+        "comentarios": 10
+      },
+      {
+        "autor": "@MarcosPaulo-gd3uz",
+        "comentarios": 8
+      },
+      {
+        "autor": "@jhowjhowfit1449",
+        "comentarios": 7
+      },
+      {
+        "autor": "@zftxbh3236",
+        "comentarios": 7
+      },
+      {
+        "autor": "@Alisson-d9p",
+        "comentarios": 7
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 6064,
+      "escarnio": 2641,
+      "elogio": 722,
+      "tecnico": 642,
+      "indignacao": 369
+    },
+    "percentual": {
+      "neutro": 58.1,
+      "escarnio": 25.3,
+      "elogio": 6.9,
+      "tecnico": 6.2,
+      "indignacao": 3.5
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 2221,
+      "likes_acumulados": 28796
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 335,
+      "likes_acumulados": 1362
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 311,
+      "likes_acumulados": 693
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 149,
+      "likes_acumulados": 124
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 24,
+      "likes_acumulados": 15
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 22,
+      "likes_acumulados": 33
+    },
+    {
+      "ator": "Carlos Bolsonaro",
+      "mencoes": 10,
+      "likes_acumulados": 5
+    },
+    {
+      "ator": "STF",
+      "mencoes": 8,
+      "likes_acumulados": 5
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 5,
+      "likes_acumulados": 6
+    },
+    {
+      "ator": "Urna eletrônica",
+      "mencoes": 5,
+      "likes_acumulados": 3
+    },
+    {
+      "ator": "Alexandre de Moraes",
+      "mencoes": 3,
+      "likes_acumulados": 3
+    },
+    {
+      "ator": "TSE",
+      "mencoes": 3,
+      "likes_acumulados": 5
+    },
+    {
+      "ator": "Donald Trump",
+      "mencoes": 2,
+      "likes_acumulados": 41
+    },
+    {
+      "ator": "Cauê Moura",
+      "mencoes": 1,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "Eduardo Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Valdemar Costa Neto",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 498,
+    "comentarios_distintos": 388,
+    "faixas_decimais": [
+      50,
+      49,
+      103,
+      14,
+      60,
+      39,
+      61,
+      60,
+      32,
+      30
+    ],
+    "citacoes": [
+      {
+        "minuto": "00:00",
+        "segundos": 0,
+        "autor": "@hatedsix",
+        "likes": 0,
+        "texto": "23:50 : Ciro Gomes deu um tapa na cara de um maluco e achei LINDO\n\n\n00:00 Mas veja bem nosso partido n tem disso de violência \n\n\n\n\nOs caras nao sao homens nem de sustentar a própria machesa"
+      },
+      {
+        "minuto": "00:00",
+        "segundos": 0,
+        "autor": "@ffelipecabral",
+        "likes": 0,
+        "texto": "23:59 - Vamos fazer igual PT e Bolsonaro, somos os corretos, é só MBL e mais nada está correto, só nos temos a solução.\n00:00 -  MBL não tem militância de atacar pessoas."
+      },
+      {
+        "minuto": "00:25",
+        "segundos": 25,
+        "autor": "@LucasSantos-gu9tr",
+        "likes": 0,
+        "texto": "VAMO REMO 0:25"
+      },
+      {
+        "minuto": "00:38",
+        "segundos": 38,
+        "autor": "@fabriciotmz2209",
+        "likes": 1,
+        "texto": "0:38 cu de areia ia tomar um paw do Nando. Dupaw arrumando argumento pra algo injustificável , e ele nunca viu NADA kkkkkkkk só ouviu falar kkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "00:40",
+        "segundos": 40,
+        "autor": "@vlahovivermelho",
+        "likes": 0,
+        "texto": "0:40 Meu instinto normal, isso é uma fêmea 😅."
+      },
+      {
+        "minuto": "00:42",
+        "segundos": 42,
+        "autor": "@luluzinho5092",
+        "likes": 83,
+        "texto": "0:42 o instinto mais primitivo"
+      },
+      {
+        "minuto": "00:44",
+        "segundos": 44,
+        "autor": "@jaozimClips",
+        "likes": 1,
+        "texto": "0:44  até parece q esse cu de Areia é bravo assim kkkkkkkkkkk ⌛"
+      },
+      {
+        "minuto": "00:47",
+        "segundos": 47,
+        "autor": "@Sr.otario",
+        "likes": 0,
+        "texto": "0:47 o cara na hora de tá pedindo voto pro Nando mouro e o cara 😂, depois q recebe críticas fica dando uma de menino da quebrada"
+      },
+      {
+        "minuto": "00:53",
+        "segundos": 53,
+        "autor": "@jeanfontoura2630",
+        "likes": 0,
+        "texto": "0:53 teu instindo mais primitivo é se encher de coxinha rapa!"
+      },
+      {
+        "minuto": "01:12",
+        "segundos": 72,
+        "autor": "@FarleyMatos",
+        "likes": 0,
+        "texto": "01:12  - Ele não chegou lá e encontrou o Nando Moura. Ele já estava lá esperando o Nando Moura, e afrontou o cara. Disse que queria ver ele falar na cara dele. O Nando nada mais fez do que falar exatamente aquilo que sem"
+      },
+      {
+        "minuto": "01:13",
+        "segundos": 73,
+        "autor": "@mfcmatheus1",
+        "likes": 0,
+        "texto": "1:13 faltou só falar que o gordo Léo foi lá, justamente, pra provocar o anão… foda ter que dizer, mas o Nando Moura foi vítima."
+      },
+      {
+        "minuto": "01:18",
+        "segundos": 78,
+        "autor": "@GustavoLimaOMestre",
+        "likes": 0,
+        "texto": "1:18 vê como ele só pula a parte que o engenheiro leo fala \"quero ver você falar isso na minha cara\". Eles precisam decidir, o Nando Moura é um desequilibrado porque xinga na cara ou um covarde porque apanha e não rebate"
+      },
+      {
+        "minuto": "01:22",
+        "segundos": 82,
+        "autor": "@nicolasmartins16",
+        "likes": 0,
+        "texto": "1:22 \"DISCULPÁH 💅\""
+      },
+      {
+        "minuto": "01:23",
+        "segundos": 83,
+        "autor": "@fmpalves5672",
+        "likes": 0,
+        "texto": "1:23 \"Desculpa, eu acho que se um cara me chama de fdp assim....\" Nessa parte vemos que o problema é tão somente o FDP, aborteiro ta tudo bem pra ele. E ele ainda confirma em 2:48."
+      },
+      {
+        "minuto": "01:24",
+        "segundos": 84,
+        "autor": "@FarleyMatos",
+        "likes": 0,
+        "texto": "01:12  - Ele não chegou lá e encontrou o Nando Moura. Ele já estava lá esperando o Nando Moura, e afrontou o cara. Disse que queria ver ele falar na cara dele. O Nando nada mais fez do que falar exatamente aquilo que sem"
+      },
+      {
+        "minuto": "01:30",
+        "segundos": 90,
+        "autor": "@barbosinha_Ce",
+        "likes": 0,
+        "texto": "O vídeo a acaba  em 1:30  Oxi! Quem fala na internet sobre politica é politico? \nPolíticos: Mandatários atuais ou candidatos que usam perfis oficiais para divulgar propostas e rebater adversários. Google."
+      },
+      {
+        "minuto": "01:31",
+        "segundos": 91,
+        "autor": "@matheusschimieguelsilva4964",
+        "likes": 0,
+        "texto": "1:31 então vai caçar um serviço sem ser político."
+      },
+      {
+        "minuto": "01:33",
+        "segundos": 93,
+        "autor": "@FarleyMatos",
+        "likes": 0,
+        "texto": "01:12  - Ele não chegou lá e encontrou o Nando Moura. Ele já estava lá esperando o Nando Moura, e afrontou o cara. Disse que queria ver ele falar na cara dele. O Nando nada mais fez do que falar exatamente aquilo que sem"
+      },
+      {
+        "minuto": "01:34",
+        "segundos": 94,
+        "autor": "@rubruxaocosta7055",
+        "likes": 1,
+        "texto": "1:34 existe uma diferença entre ser político, ser um agente político e ser um cidadão exercendo direitos políticos. Nando Moura se enquadra na terceira categoria por não pretender usar o aparato estatal, o engenheiro Leo"
+      },
+      {
+        "minuto": "01:35",
+        "segundos": 95,
+        "autor": "@wateus8764",
+        "likes": 0,
+        "texto": "1:35 essa é definitivamente uma das opinião mais BURRAS que já ouvi na vida.\n\nEntão se o cara fala de política automaticamente isso faz dele um???? Esse maluco tem merda na cabeça porra?"
+      },
+      {
+        "minuto": "01:43",
+        "segundos": 103,
+        "autor": "@rodrigofelipe2633",
+        "likes": 0,
+        "texto": "1:43 o Petry deu xeque mate na discução"
+      },
+      {
+        "minuto": "01:44",
+        "segundos": 104,
+        "autor": "@thehavocmiranda",
+        "likes": 0,
+        "texto": "1:44 So reiterando que eles falaram que Engenheiro Leo agiu certo mas NÃO RESPONDERAM se acham que a Dilma estaria certa em bater em quem xingou ela ( lembrando que falaram coisas BEM piores sobre ela ) 💁🏾"
+      },
+      {
+        "minuto": "01:45",
+        "segundos": 105,
+        "autor": "@Injorgai",
+        "likes": 0,
+        "texto": "1:45\nJá começou bem. Atingiu ambos como uma facada. O cara até se perdeu e começou a defender inimigo... olha o nível kkkkk"
+      },
+      {
+        "minuto": "01:45",
+        "segundos": 105,
+        "autor": "@marckdroid",
+        "likes": 0,
+        "texto": "1:45 fiquei pensando se o Arthur lembrou do tapa que o Ciro deu nele"
+      },
+      {
+        "minuto": "01:50",
+        "segundos": 110,
+        "autor": "@jonadabesantos6427",
+        "likes": 4,
+        "texto": "1:50 e quando o Kim chamava o Bolsonaro de vagabundo quadrilheiro ele merecia levar um tapão também?"
+      },
+      {
+        "minuto": "01:50",
+        "segundos": 110,
+        "autor": "@rainbowolf1761",
+        "likes": 1,
+        "texto": "1:50 é engraçado ele citar um tapa do Ciro Gomez ao lado do Arthur, porque se eu bem me lembro a alguns anos o Arthur foi questionar o Ciro e tomou um \"pescotapa\" e todo o mbl se posicionou de maneira certa ao falar que "
+      },
+      {
+        "minuto": "01:50",
+        "segundos": 110,
+        "autor": "@FarleyMatos",
+        "likes": 0,
+        "texto": "01:12  - Ele não chegou lá e encontrou o Nando Moura. Ele já estava lá esperando o Nando Moura, e afrontou o cara. Disse que queria ver ele falar na cara dele. O Nando nada mais fez do que falar exatamente aquilo que sem"
+      },
+      {
+        "minuto": "01:51",
+        "segundos": 111,
+        "autor": "@henriquebarra614",
+        "likes": 0,
+        "texto": "1:51 aí pra vcs não vale a tal lei Danilo Gentili né kkkkkk é brutal a hipocrisia desses caras. 😂"
+      },
+      {
+        "minuto": "01:51",
+        "segundos": 111,
+        "autor": "@GabrielAraujo-xz9je",
+        "likes": 0,
+        "texto": "1:51 Sou a favor de b4t3r em político que prometeu que não pegaria fundão eleitoral e agora pega. As vezes o cidadão deve devolver as sacanagens de políticos, ninguém tem sangue de barata né Renan?  Vamos questionar TUDO"
+      },
+      {
+        "minuto": "01:53",
+        "segundos": 113,
+        "autor": "@ookami6299",
+        "likes": 0,
+        "texto": "1:53  lembrando da mãozada do Ciro Gomes na cara"
+      },
+      {
+        "minuto": "01:53",
+        "segundos": 113,
+        "autor": "@douglasclezar3996",
+        "likes": 12,
+        "texto": "1:53 eu tinha certeza de que ele ia falar daquele vídeo em que o Ciro dá um pescotapa no Mamãe Falei, hahahaha"
+      },
+      {
+        "minuto": "01:56",
+        "segundos": 116,
+        "autor": "@kauanvictor1096",
+        "likes": 0,
+        "texto": "1:56 O ciro fez, entao ta podendo! liberou galera! ciro é o novo exemplo do MBL"
+      },
+      {
+        "minuto": "01:56",
+        "segundos": 116,
+        "autor": "@tmenn1",
+        "likes": 0,
+        "texto": "1:56  o cara cita Ciro Gomes como exemplo, o mesmo que eles criticaram quando Mamãe Falei levou um pescotapa do mesmo"
+      },
+      {
+        "minuto": "01:57",
+        "segundos": 117,
+        "autor": "@Jeanvitorps",
+        "likes": 0,
+        "texto": "1:57 - pergunta pro Mamãe Falei se ele achou que o Ciro tava certo quando ele deu um tapa na cabeça dele."
+      },
+      {
+        "minuto": "01:57",
+        "segundos": 117,
+        "autor": "@gustavocadete4298",
+        "likes": 0,
+        "texto": "1:57 o ciro inclusive deu um tapa na cara do mamãe falei,olha a carinha dele quando o cara fala sobre algo semelhante kkkkkkkkkkk"
+      },
+      {
+        "minuto": "01:58",
+        "segundos": 118,
+        "autor": "@Wasteoftime-kb1rx",
+        "likes": 1,
+        "texto": "Eu não sou de comentar em vídeos do YouTube, mas tenho que comentar sobre a fala em 01:58. É IRÔNICO DEMAISSSS, Arthur já tomou um pescotapa do Ciro Gomes exatamente por questionar e naquela época foi errado, mas por ser"
+      },
+      {
+        "minuto": "01:59",
+        "segundos": 119,
+        "autor": "@DoutorPão95",
+        "likes": 0,
+        "texto": "1:59 ótimo exemplo mamato ,o Ciro deu tapa no mamãe falei e na época todo mundo defendeu o Arthur."
+      },
+      {
+        "minuto": "02:00",
+        "segundos": 120,
+        "autor": "@YungAmane",
+        "likes": 1,
+        "texto": "Aos 2:00 eles esquecem que o mesmo Ciro Gomes ja deu um tapa na cara do MamaeFalei e teve chororo de politico batendo em cidadão quando o Arthur era aquele youtuber que ia nas ruas reclamar de politico\nHipócritas"
+      },
+      {
+        "minuto": "02:00",
+        "segundos": 120,
+        "autor": "@allandavidr7",
+        "likes": 0,
+        "texto": "2:00 ué n foi o mesmo ciro que deu um tapa no mamaefalei? (Ele chega fica de cabeça baixa) KKKKK"
+      },
+      {
+        "minuto": "02:01",
+        "segundos": 121,
+        "autor": "@BrunoHenrique-sb3kz",
+        "likes": 12,
+        "texto": "O cara que o Ciro deu o tapa, foi o proprio mamae falei 2:01"
+      },
+      {
+        "minuto": "02:02",
+        "segundos": 122,
+        "autor": "@MuriloPasha",
+        "likes": 22,
+        "texto": "2:02 qndo o Ciro Gomes deu soco no estômago do Artur Ucrânia, ele estava certo?😂😂😂"
+      },
+      {
+        "minuto": "02:05",
+        "segundos": 125,
+        "autor": "@angelocasthily",
+        "likes": 0,
+        "texto": "2:05 Taí a \"Imunidade Cidadã\" que Danilo Gentili poia vindo do MBL. Que Deus nos defenda!"
+      },
+      {
+        "minuto": "02:05",
+        "segundos": 125,
+        "autor": "@Kennedy121",
+        "likes": 15,
+        "texto": "2:05 kkkk os mesmos caras que levaram um tapa do Ciro e saíram chorando"
+      },
+      {
+        "minuto": "02:09",
+        "segundos": 129,
+        "autor": "@Edge13579",
+        "likes": 1,
+        "texto": "2:09 mas quando o Ciro deu um tapinha no mamae falei em um evento, o mamae falei saiu para se vitimizar ate o fim do mundo, quem lembra?  É tudo hipocrisia"
+      },
+      {
+        "minuto": "02:11",
+        "segundos": 131,
+        "autor": "@viniciustb9431",
+        "likes": 0,
+        "texto": "2:11 Arthur esqueceu do tapa que ele mesmo levou questionando o Ciro, ou talvez achou melhor não mencionar que ele repudiou isso na época?"
+      },
+      {
+        "minuto": "02:11",
+        "segundos": 131,
+        "autor": "@DaniloCastrosanches",
+        "likes": 0,
+        "texto": "Poxa obrigado por me dar uma solução 2:11 daqui pra frente é só tapa na cara poxa problema resolvido"
+      },
+      {
+        "minuto": "02:15",
+        "segundos": 135,
+        "autor": "@gasper2414",
+        "likes": 0,
+        "texto": "2:15 o cara ta realmente defendendo político  bater na população????? O primeiro cara que tiver um projeto de banir o mbl tem meu voto"
+      },
+      {
+        "minuto": "02:16",
+        "segundos": 136,
+        "autor": "@queissoyara",
+        "likes": 0,
+        "texto": "02:16 - o Arthur desistindo da argumentação quando o cara afirma que beleza socar alguém na rua que te chamou de qualquer coisa... E quem não faz isso tem \"sangue de barata\". E tem gente por aí que diz que \"homens são ma"
+      },
+      {
+        "minuto": "02:35",
+        "segundos": 155,
+        "autor": "@grxmwxcked",
+        "likes": 0,
+        "texto": "2:35 foi de 0 a 1945 muito rapido"
+      },
+      {
+        "minuto": "02:40",
+        "segundos": 160,
+        "autor": "@FarleyMatos",
+        "likes": 0,
+        "texto": "01:12  - Ele não chegou lá e encontrou o Nando Moura. Ele já estava lá esperando o Nando Moura, e afrontou o cara. Disse que queria ver ele falar na cara dele. O Nando nada mais fez do que falar exatamente aquilo que sem"
+      },
+      {
+        "minuto": "02:46",
+        "segundos": 166,
+        "autor": "@MAV3RICK003",
+        "likes": 0,
+        "texto": "2:46 - Eu acho engraçado (e indignante) que parece quererem colocar como o mais absurdo na treta do Nando e Léo, o Nando ter chamado o cara de ''FDP'', não de ''AB0RT3IR0''."
+      },
+      {
+        "minuto": "02:48",
+        "segundos": 168,
+        "autor": "@fmpalves5672",
+        "likes": 0,
+        "texto": "1:23 \"Desculpa, eu acho que se um cara me chama de fdp assim....\" Nessa parte vemos que o problema é tão somente o FDP, aborteiro ta tudo bem pra ele. E ele ainda confirma em 2:48."
+      },
+      {
+        "minuto": "02:56",
+        "segundos": 176,
+        "autor": "@adrianojosedasilva7675",
+        "likes": 0,
+        "texto": "2:56 os caras são muito cínicos e mentirosos, mano. Olha isso. O Eng Leo reclama o tempo todo sobre o fato de estar sendo chamado de aborteiro e que isso seria uma sentença de morte pra ele porque seria hostilizado e lin"
+      },
+      {
+        "minuto": "03:00",
+        "segundos": 180,
+        "autor": "@Ryan_Oliveira01",
+        "likes": 1,
+        "texto": "3:00 Olha a cara do Arthur sem argumentos para defender o Engenheiro Léo nesse momento kkkkkkkkkkkk\nNem sou nandete, mas esse debate/entrevista está muito bom."
+      },
+      {
+        "minuto": "03:18",
+        "segundos": 198,
+        "autor": "@Nickssola",
+        "likes": 0,
+        "texto": "3:18 - 3:23 = Peraí, então quer dizer que é possível aprender a abortar na formação de Engenharia?"
+      },
+      {
+        "minuto": "03:23",
+        "segundos": 203,
+        "autor": "@Nickssola",
+        "likes": 0,
+        "texto": "3:18 - 3:23 = Peraí, então quer dizer que é possível aprender a abortar na formação de Engenharia?"
+      },
+      {
+        "minuto": "03:23",
+        "segundos": 203,
+        "autor": "@muzenn1862",
+        "likes": 0,
+        "texto": "3:23 kkkkkkkkkkkkkk pqp"
+      },
+      {
+        "minuto": "03:32",
+        "segundos": 212,
+        "autor": "@OlirumD",
+        "likes": 0,
+        "texto": "3:32 é sempre assim (ai eu não lembro. não falei isso) ¬¬ e com os outros é falsa equivalência"
+      },
+      {
+        "minuto": "03:50",
+        "segundos": 230,
+        "autor": "@bruno-r2z",
+        "likes": 0,
+        "texto": "kkkkkkkkkkkkkk que sacode ! o vídeo ainda está com  3:50 kkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "04:00",
+        "segundos": 240,
+        "autor": "@SenhorEJesus",
+        "likes": 0,
+        "texto": "4:00 A pergunto do Petry colocou eles na parede mas veja o sorrisinho de cinismo do Renato até que o Arthur realmente viu a importância da pergunta e tentou responder de forma séria, se esses caras fossem menos infantis "
+      },
+      {
+        "minuto": "04:05",
+        "segundos": 245,
+        "autor": "@RykeDiamond",
+        "likes": 0,
+        "texto": "4:05 mano, o Arthur simplesmente usou um dos argumentos que o Álvaro Borba usou contra ele no fatídico debate kkkkkkkk inacreditável"
+      },
+      {
+        "minuto": "04:08",
+        "segundos": 248,
+        "autor": "@matheusschimieguelsilva4964",
+        "likes": 0,
+        "texto": "4:08 então o Glauber podia ter batido livremente ?"
+      },
+      {
+        "minuto": "04:10",
+        "segundos": 250,
+        "autor": "@hatedkid5808",
+        "likes": 0,
+        "texto": "4:10 cara como que é possível? nem faz tanto tempo assim que o arthur repetia que nada justificava a violência, que partir pro tapa era covardia, ele mostrava isso em todos os vídeos nas manifestações... é por isso que s"
+      },
+      {
+        "minuto": "04:15",
+        "segundos": 255,
+        "autor": "@FarleyMatos",
+        "likes": 0,
+        "texto": "01:12  - Ele não chegou lá e encontrou o Nando Moura. Ele já estava lá esperando o Nando Moura, e afrontou o cara. Disse que queria ver ele falar na cara dele. O Nando nada mais fez do que falar exatamente aquilo que sem"
+      },
+      {
+        "minuto": "04:25",
+        "segundos": 265,
+        "autor": "@ProgramadorSemTempo",
+        "likes": 0,
+        "texto": "4:25 em diante é cinema! A justificativa piora a cada minuto!"
+      },
+      {
+        "minuto": "04:27",
+        "segundos": 267,
+        "autor": "@KAIQUEMENDES1",
+        "likes": 1,
+        "texto": "4:27 \"tenho minha fé pública aqui\" tudo na base do \"confia\""
+      },
+      {
+        "minuto": "04:28",
+        "segundos": 268,
+        "autor": "@FarleyMatos",
+        "likes": 0,
+        "texto": "01:12  - Ele não chegou lá e encontrou o Nando Moura. Ele já estava lá esperando o Nando Moura, e afrontou o cara. Disse que queria ver ele falar na cara dele. O Nando nada mais fez do que falar exatamente aquilo que sem"
+      },
+      {
+        "minuto": "04:30",
+        "segundos": 270,
+        "autor": "@Caio-gc5sx",
+        "likes": 0,
+        "texto": "4:30 \"manda ai no air drop\" não mandoukkkkk. Mentiroso contumaz, como todo político."
+      },
+      {
+        "minuto": "04:30",
+        "segundos": 270,
+        "autor": "@jhoncarvalho6525",
+        "likes": 1,
+        "texto": "4:30 que fecho kkkkk"
+      },
+      {
+        "minuto": "04:30",
+        "segundos": 270,
+        "autor": "@Mariananevesleal",
+        "likes": 3,
+        "texto": "Olha isso, bixo 4:30 kkkkkk"
+      },
+      {
+        "minuto": "04:30",
+        "segundos": 270,
+        "autor": "@ryamlucas4471",
+        "likes": 0,
+        "texto": "4:30 essa questão do vídeo tem que ver com os caras lá"
+      },
+      {
+        "minuto": "04:30",
+        "segundos": 270,
+        "autor": "@rafaeloliveira8914",
+        "likes": 0,
+        "texto": "AQUI 4:30\nCadê o vídeo?"
+      },
+      {
+        "minuto": "04:31",
+        "segundos": 271,
+        "autor": "@Beogorn",
+        "likes": 0,
+        "texto": "4:31 Que ridículo cara.... Que sabonetada nojenta... Fizeram o PT passar vergonha com tanto sinismo"
+      },
+      {
+        "minuto": "04:32",
+        "segundos": 272,
+        "autor": "@adrianojosedasilva7675",
+        "likes": 0,
+        "texto": "4:32 os caras mentem demais, véi. Tem que ser muito ingênuo pra acreditar nesses caras com esse cinismo todo negando a realidade na cara de todo mundo."
+      },
+      {
+        "minuto": "04:34",
+        "segundos": 274,
+        "autor": "@tadare4480",
+        "likes": 0,
+        "texto": "4:34 é igual a teoria do dragão invisível, eu tenho um dragão que só eu sei da existência mas você deve acreditar somente na minha palavra, caso questione eu invento algo por cima."
+      },
+      {
+        "minuto": "04:34",
+        "segundos": 274,
+        "autor": "@Lundeer-",
+        "likes": 0,
+        "texto": "4:34 tem q ver com os cara lá"
+      },
+      {
+        "minuto": "04:35",
+        "segundos": 275,
+        "autor": "@filipedias7284",
+        "likes": 1,
+        "texto": "4:35 tem q ver com os cara lá"
+      },
+      {
+        "minuto": "04:35",
+        "segundos": 275,
+        "autor": "@marcelobecker",
+        "likes": 1,
+        "texto": "4:35 \"tem a minha fé pública\" os caras mentem pra caralho a toda hora... 6:49 a cara de alegria por escutar que está colocando medo... 12:07 \"pq a gente é autentico, não planeja e fala merda\" o plano é falar as merdas na"
+      },
+      {
+        "minuto": "04:35",
+        "segundos": 275,
+        "autor": "@RianeouRiandosSantosFerreira",
+        "likes": 0,
+        "texto": "4:35 O MBL vaza sem querer as piores atrocidades, mas na hora de vazar algo por livre e espontânea vontade que pode ajudar eles supostamente os caras se negam, é muita desonestidade, na moral."
+      },
+      {
+        "minuto": "04:35",
+        "segundos": 275,
+        "autor": "@rianmoreira6739",
+        "likes": 1,
+        "texto": "4:35 tem que ver com os caras lá"
+      },
+      {
+        "minuto": "04:35",
+        "segundos": 275,
+        "autor": "@Mr.Filliphy",
+        "likes": 1,
+        "texto": "4:35 kkkkkkkk"
+      },
+      {
+        "minuto": "04:38",
+        "segundos": 278,
+        "autor": "@qualityedits-f2u",
+        "likes": 1,
+        "texto": "4:38 kkkkkkkkkkk caralho esse gordão é mt cínico"
+      },
+      {
+        "minuto": "04:40",
+        "segundos": 280,
+        "autor": "@RioNorteInformatica",
+        "likes": 0,
+        "texto": "4:40 sua fé pública é zero!"
+      },
+      {
+        "minuto": "04:40",
+        "segundos": 280,
+        "autor": "@halflife4",
+        "likes": 0,
+        "texto": "4:40 parece aqueles amigos que dizem q juram de pé juntos que pegaram a 10/10, ai vc pede prova e eles falam \"minha palavra basta!\""
+      },
+      {
+        "minuto": "04:40",
+        "segundos": 280,
+        "autor": "@icarofeller",
+        "likes": 2,
+        "texto": "4:40 “tô dando a minha fé pública aqui”\n\nO cara que disse que nunca ia pegar fundão, o cara que foi na casa do Nando pedir voto e disse que queria poder olhar na cara do Nando sabendo que honrou o compromisso dele.\n\nHaha"
+      },
+      {
+        "minuto": "04:41",
+        "segundos": 281,
+        "autor": "@pettersondiniz6734",
+        "likes": 2,
+        "texto": "4:41 o cara diz que vou o vídeo do engenheiro Léo (que ele covardemente não posta). Diz pra acreditar nele. Aí ele narra o que aconteceu no vídeo e é exatamente a versão que o Nando contou 😂😂😂😂😂😂"
+      },
+      {
+        "minuto": "04:42",
+        "segundos": 282,
+        "autor": "@thiagoc.marinho",
+        "likes": 0,
+        "texto": "4:42 \"eu to te contando, é a verdade\" KKKKKKKKKKKK\nRapaz que jantada que o Petri deu nos caras."
+      },
+      {
+        "minuto": "04:43",
+        "segundos": 283,
+        "autor": "@FarleyMatos",
+        "likes": 0,
+        "texto": "01:12  - Ele não chegou lá e encontrou o Nando Moura. Ele já estava lá esperando o Nando Moura, e afrontou o cara. Disse que queria ver ele falar na cara dele. O Nando nada mais fez do que falar exatamente aquilo que sem"
+      },
+      {
+        "minuto": "04:44",
+        "segundos": 284,
+        "autor": "@DionisioTavares22",
+        "likes": 0,
+        "texto": "4:44 ai tem que ver com os cara la"
+      },
+      {
+        "minuto": "04:45",
+        "segundos": 285,
+        "autor": "@nhagss",
+        "likes": 0,
+        "texto": "4:45\n\"Eu sei como foi, o Nando que começou\"\n\"Como começou?\"\n\"Então, o Engenheiro Leo foi la e pediu para o Nando dizer na cara dele o que dizia na internet\"\nSério, os caras tentam jogar xadrez 4D sem sequer saberem jogar"
+      },
+      {
+        "minuto": "04:46",
+        "segundos": 286,
+        "autor": "@fabianolira5590",
+        "likes": 1,
+        "texto": "4:46 “minha fé pública aqui” \n\nFalou o cara que não tem fé pública nenhuma. Disse publicamente que não ia usar fundão eleitoral e agora usa."
+      },
+      {
+        "minuto": "04:46",
+        "segundos": 286,
+        "autor": "@MarcosSiqueira-o4j8x",
+        "likes": 0,
+        "texto": "O Petry acabou com toda a razão do tribufu, aqui 04:46"
+      },
+      {
+        "minuto": "04:48",
+        "segundos": 288,
+        "autor": "@_oliver6348",
+        "likes": 0,
+        "texto": "04:48 KKKKKKKKKKK O CARA PEDIU KKKKKKKKKKK"
+      },
+      {
+        "minuto": "04:52",
+        "segundos": 292,
+        "autor": "@JohnL-u9t",
+        "likes": 0,
+        "texto": "Esses caras do MBL, principalmente esse Renato Battista são MUITO cínicos. PUTA Q PARIU.\n\nÉ um nivel de se fazer de SONSO que eles devem achar que todo mundo é otario e só eles são espertos no mundo. 4:52"
+      },
+      {
+        "minuto": "05:14",
+        "segundos": 314,
+        "autor": "@eumarcosbatista",
+        "likes": 0,
+        "texto": "5:14 Bernardo é mau caráter e o Arthur sabe fazendo ele ser também, Brasil já era ."
+      },
+      {
+        "minuto": "05:16",
+        "segundos": 316,
+        "autor": "@icarosantos3621",
+        "likes": 0,
+        "texto": "5:16 o mais ironico é,  se o nando não repete na cara dele iam chamar ele de covarde . O nando responde , \" ele mereceu as consequências \" ksksksksk"
+      },
+      {
+        "minuto": "05:16",
+        "segundos": 316,
+        "autor": "@tadare4480",
+        "likes": 0,
+        "texto": "5:16 disse o homem que em pleno horário de trabalho tava no twitter xingando os outros e atualmente faz live exclusivamente xingando opositores"
+      },
+      {
+        "minuto": "05:16",
+        "segundos": 316,
+        "autor": "@No_One25d",
+        "likes": 0,
+        "texto": "5:16 - \"então não impute crime às pessoas\" ué? Mas ele não tinha dito que o problema foi chamar de filho da puta? Desde quando ser filho da puta é crime?\r\n\r\n6:20 - difamando não, tecendo críticas e narrando fatos, como o"
+      },
+      {
+        "minuto": "05:21",
+        "segundos": 321,
+        "autor": "@juniorquadros2186",
+        "likes": 1,
+        "texto": "Desculpa Petry, 5:21 não consegui assistir além daqui. É tipo discutir terra plana"
+      },
+      {
+        "minuto": "05:23",
+        "segundos": 323,
+        "autor": "@Victusszx",
+        "likes": 0,
+        "texto": "Não é possível que esses caras não são atores pagos 5:23"
+      },
+      {
+        "minuto": "05:54",
+        "segundos": 354,
+        "autor": "@joao-ys4go",
+        "likes": 0,
+        "texto": "5:54 Olha essa merda. O cara diz que o Nando é mais político que o gordo leo e que o mesmo é um cidadão comum. Me diz, gnomo da lingueta, qual é o cargo político que o Nando exerce? Quanto o Nando está mamando de dinheir"
+      },
+      {
+        "minuto": "05:54",
+        "segundos": 354,
+        "autor": "@Caio-gc5sx",
+        "likes": 19,
+        "texto": "5:54 como são cínicos"
+      },
+      {
+        "minuto": "05:55",
+        "segundos": 355,
+        "autor": "@Hikaruuz",
+        "likes": 0,
+        "texto": "5:55 Porra vai se fuder kkkkkkkkkk"
+      },
+      {
+        "minuto": "05:55",
+        "segundos": 355,
+        "autor": "@julianaangelo0305",
+        "likes": 0,
+        "texto": "5:55 NANDO É MAIS POLÍTICO QUE O ENG LÉO \nNando Moura é apenas um youtuber que COMENTA sobre política!!!! É muita canalhice!!!!\n🤣🤣🤣🤣🤣\nSOCORROOOOOO"
+      },
+      {
+        "minuto": "05:55",
+        "segundos": 355,
+        "autor": "@vitu_9403",
+        "likes": 0,
+        "texto": "5:55 ginástica do diaxokkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "05:56",
+        "segundos": 356,
+        "autor": "@Nareot36",
+        "likes": 0,
+        "texto": "5:56 foda-se???????? KKKKKKKKKK"
+      },
+      {
+        "minuto": "05:56",
+        "segundos": 356,
+        "autor": "@Samanosuke97D",
+        "likes": 0,
+        "texto": "5:56 o Nando é político realmente ele tem cargo ou já teve 😂😂😂😂😂"
+      },
+      {
+        "minuto": "05:56",
+        "segundos": 356,
+        "autor": "@Estefanideoliveira5586",
+        "likes": 1,
+        "texto": "5:56 cidadao são políticos e políticos são cidadão.\n\nPs: mamãe falei"
+      },
+      {
+        "minuto": "05:57",
+        "segundos": 357,
+        "autor": "@nelsoneder",
+        "likes": 8,
+        "texto": "5:57 FOI LITERALMENTE ISSO KKKKKKKKKKK"
+      },
+      {
+        "minuto": "05:58",
+        "segundos": 358,
+        "autor": "@M3fist0pheles",
+        "likes": 0,
+        "texto": "5:58 \"Nando é mais político que o Léo\" meu deus."
+      },
+      {
+        "minuto": "06:00",
+        "segundos": 360,
+        "autor": "@rolecarnica7715",
+        "likes": 1,
+        "texto": "6:00 só me responde, quem está saindo CANDIDATO FUCKING POLITICO ??????????????????? CARAAAAAAAAAAAAALLHOOOO"
+      },
+      {
+        "minuto": "06:00",
+        "segundos": 360,
+        "autor": "@RianeouRiandosSantosFerreira",
+        "likes": 1,
+        "texto": "6:00 O Nando Moura é oficialmente menos político do que o Léo, ele pode sim ter mais poder de influência, mas quem quer entrar no Estado é o Léo, simples assim, foi escolha dele isso, que recaia suas responsabilidades e "
+      },
+      {
+        "minuto": "06:00",
+        "segundos": 360,
+        "autor": "@melquicarvalho",
+        "likes": 77,
+        "texto": "06:00 Um cidadão comum é mais político do que o cara que tem um partido político?? 😂😂😂 Os caras são uma piada pronta"
+      },
+      {
+        "minuto": "06:00",
+        "segundos": 360,
+        "autor": "@jaozinpoggers",
+        "likes": 0,
+        "texto": "6:00 ?"
+      },
+      {
+        "minuto": "06:00",
+        "segundos": 360,
+        "autor": "@JohnL-u9t",
+        "likes": 0,
+        "texto": "6:00 então qualquer pessoa que se atreva a FALAR de politica é politico? O Nando ja se candidatou a alguma coisa? Quem que ta almejando eleição? Cargo? \n\nArthur é muito sonso!"
+      },
+      {
+        "minuto": "06:05",
+        "segundos": 365,
+        "autor": "@SamuelMoraes2006",
+        "likes": 0,
+        "texto": "De 6:05 a 6:25 o mamei falei se contradiz 2 vezes.\n1 - o Nando não é mais político que o engenheiro léo, o Nando é cidadão normal, com apenas um canal de videos no youtube.\n\n2 - o engenheiro léo que começou a briga ao af"
+      },
+      {
+        "minuto": "06:05",
+        "segundos": 365,
+        "autor": "@FarleyMatos",
+        "likes": 0,
+        "texto": "01:12  - Ele não chegou lá e encontrou o Nando Moura. Ele já estava lá esperando o Nando Moura, e afrontou o cara. Disse que queria ver ele falar na cara dele. O Nando nada mais fez do que falar exatamente aquilo que sem"
+      },
+      {
+        "minuto": "06:06",
+        "segundos": 366,
+        "autor": "@afonsopaz",
+        "likes": 0,
+        "texto": "6:06 político fazendo politicagem… cai quem quer nas mentiras deles"
+      },
+      {
+        "minuto": "06:07",
+        "segundos": 367,
+        "autor": "@albertobelo7941",
+        "likes": 1,
+        "texto": "6:07 se um cara com milhões de seguidores tomou um tapa, imagina eu que nem tenho Instagram cobrando uns caras desse? Eu que Ia ser preso por que eles que iriam apanhar ao tentar me bater."
+      },
+      {
+        "minuto": "06:07",
+        "segundos": 367,
+        "autor": "@rodrigofraga2281",
+        "likes": 0,
+        "texto": "6:07 foi justamente isso senhor Arthur Ucraniano"
+      },
+      {
+        "minuto": "06:08",
+        "segundos": 368,
+        "autor": "@VitorVillarino_13",
+        "likes": 0,
+        "texto": "6:08 Uma hora o MBL fala que o Nando é um cara irrelevante, que só fica em casa fazendo revolução via home office. Mas quando convém, ele é uma pessoa relevante e é mais político do que um candidato a deputado. Sério, nã"
+      },
+      {
+        "minuto": "06:08",
+        "segundos": 368,
+        "autor": "@35g8j1",
+        "likes": 0,
+        "texto": "6:08 um candidato a cargo de político era um cidadão comum naquele momento, contra um cara que nao concorre a cargo nenhum, mas era um político naquele momento. todo dia sai um malandro e um otário de casa, e o otário é "
+      },
+      {
+        "minuto": "06:10",
+        "segundos": 370,
+        "autor": "@JoãoLuiz-d7l",
+        "likes": 0,
+        "texto": "6:10 esse Arthur do Val é cara de pau pra caralho. \nO cidadão é o político e o canditado é o cidadão???\nNão vi em nenhum lugar o Nando Moura falando que era pré-candidato nessas eleições igual o Léo 😂😂😂😂\n\nEsses caras arg"
+      },
+      {
+        "minuto": "06:10",
+        "segundos": 370,
+        "autor": "@lavemdocorte6580",
+        "likes": 0,
+        "texto": "6:10 É engraçado, agora o Nando Moura é mais politico que o politico, digo engraçado pois praticamente todos do MBL falam que o Nando Moura é um \"revolucionário sem sair do quarto dele\" decidam ou o cara é um influente o"
+      },
+      {
+        "minuto": "06:10",
+        "segundos": 370,
+        "autor": "@icarosantos3621",
+        "likes": 0,
+        "texto": "6:10 essa logica do arthur e uma merda ksksksks"
+      },
+      {
+        "minuto": "06:10",
+        "segundos": 370,
+        "autor": "@DiogoCanonico",
+        "likes": 0,
+        "texto": "6:10 olha a atrocidade que ele tá falando..."
+      },
+      {
+        "minuto": "06:10",
+        "segundos": 370,
+        "autor": "@sppaulosergiocadeirante7974",
+        "likes": 0,
+        "texto": "6:10 \"cidadão comum Léo\" kkkkk\nNão tem como ser cidadão comum quando o rapaz é pré candidato a político, Arthur. Para de ser desonesto intelectual"
+      },
+      {
+        "minuto": "06:10",
+        "segundos": 370,
+        "autor": "@gustavoantonio1271",
+        "likes": 1,
+        "texto": "6:10 Leo na  pré candidatura, Nando faz vídeos criticando coisa e política principalmente, como o Nando é mais político do que um cara que se candidata? Mds, Arthur não fala lé com cré"
+      },
+      {
+        "minuto": "06:10",
+        "segundos": 370,
+        "autor": "@Alisson-d9p",
+        "likes": 0,
+        "texto": "6:10 Agora o engenheiro Léo é cidadão comum e o Nando Mouro é que é político kkkkkk"
+      },
+      {
+        "minuto": "06:10",
+        "segundos": 370,
+        "autor": "@Crow-it4qg",
+        "likes": 0,
+        "texto": "6:10 não sabia q o Nando tava tentando se eleger à um cargo público e o EngLeo tinha desistido de ser deputado ou sei lá o que"
+      },
+      {
+        "minuto": "06:10",
+        "segundos": 370,
+        "autor": "@paollamartins1038",
+        "likes": 0,
+        "texto": "petry to curtindo teus vídeos mas só consegui chegar até 6:10, impossível ouvir o tarado de kiev falar por tanto tempo assim"
+      },
+      {
+        "minuto": "06:11",
+        "segundos": 371,
+        "autor": "@brenob.m.6528",
+        "likes": 0,
+        "texto": "6:11 KKKKKKKK O MAIS POLÍTICO Nando, que NUNCA se candidatou, foi encontrado pelo CIDADÃO COMUM Léo KKKKKKKKKKK mano, como que pode, os caras são muito cínicos"
+      },
+      {
+        "minuto": "06:12",
+        "segundos": 372,
+        "autor": "@alexfelipe5305",
+        "likes": 0,
+        "texto": "6:12 não tem nada a ver ser mais político, o lance foi Leo é político batendo em cidadão comum."
+      },
+      {
+        "minuto": "06:12",
+        "segundos": 372,
+        "autor": "@nathansantos8218",
+        "likes": 2,
+        "texto": "06:12 \"Passou anos difamando\".. Esse gnomo é muito canalha mesmo né.. Essa bosta de partido fazendo merda e distorcendo tudo que pode, mas a verdade dita sobre esse partido é difamação??? Esse mamãe falei é um moleque de"
+      },
+      {
+        "minuto": "06:12",
+        "segundos": 372,
+        "autor": "@JuanGonzalezZzZzZz...",
+        "likes": 2,
+        "texto": "6:12 opa Mamae não. Cidadão comum é o cara que tava com a família lá e não quer cargo.\n\nQue bosta hein."
+      },
+      {
+        "minuto": "06:13",
+        "segundos": 373,
+        "autor": "@o_mateuscampos",
+        "likes": 0,
+        "texto": "Não tem como... 06:13 é quando eu desisti do vídeo. Nando Moura é um político agora e o candidato do MBL é um cidadão comum. Parabéns pra quem conseguiu ver tudo."
+      },
+      {
+        "minuto": "06:14",
+        "segundos": 374,
+        "autor": "@fera922",
+        "likes": 0,
+        "texto": "Como que ele passou anos difamando o MBL segundo ele disse em 6:14 se o Nando defendia o MBL a pouco tempo atrás"
+      },
+      {
+        "minuto": "06:14",
+        "segundos": 374,
+        "autor": "@lucasamorim9198",
+        "likes": 0,
+        "texto": "6:14 \"O POLITICO Nando Moura xingou O CIDADÃO COMUM Léo\"  pra cair nesses Papinho do MBL tem que ter um QI negativo KKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "06:14",
+        "segundos": 374,
+        "autor": "@wq4441",
+        "likes": 0,
+        "texto": "6:14 Senhores! Já tá podendo entrelaçar o significado CINISMO, CARA DE PAU, SONSO, DESENTENDIDO, DELÍRIO, CORVADIA e vários adjetivos no Dicionário de português chamando de MBL e seus Membros? Kkkkkk\nNão é possível, olha"
+      },
+      {
+        "minuto": "06:15",
+        "segundos": 375,
+        "autor": "@martinsmelo",
+        "likes": 0,
+        "texto": "6:15 \"Cidadão comum engenheiro leo\"\n17:45 \"Nando moura, que não é cidadão comum\"\n\npolítico = cidadão comum\nyoutuber que fala do politico = não é cidadão comum"
+      },
+      {
+        "minuto": "06:15",
+        "segundos": 375,
+        "autor": "@GuilhermeLeviBina",
+        "likes": 1,
+        "texto": "06:15 o Nando é mais político que o Léo? Não tenho 1 pingo de simpatia pelo Nando, mas ele é Youtuber, e o CIDADÃO COMUM LÉO É PRÉ CANDIDATO A DEPUTADO ESTADUAL"
+      },
+      {
+        "minuto": "06:16",
+        "segundos": 376,
+        "autor": "@Caio-gc5sx",
+        "likes": 0,
+        "texto": "6:16 olha o nível \"cidadao comum leo vs politico nando\" o cara é candidato, bixo"
+      },
+      {
+        "minuto": "06:18",
+        "segundos": 378,
+        "autor": "@fabricioandrade8578",
+        "likes": 1,
+        "texto": "6:18 ué, o político virou cidadão comum agora? Nem cheguei na metade e não tô entendendo nada"
+      },
+      {
+        "minuto": "06:19",
+        "segundos": 379,
+        "autor": "@brenoramos1509",
+        "likes": 1,
+        "texto": "6:19 kkkkkkkkkkkkkkkkkkkkkkkkkk 😂😂😂😂 agora o aborteiro Léo virou cidadão comum 😂😂😂😂😂😂😂😂😂 rato demais este gnominho da lingueta 😂😂😂😂 Nando Moura é político 😂😂😂😂😂😂😂😂😂😂😂😂😂😂😂 o Renato mamato até abaixa a cabeça e vai tirar r"
+      },
+      {
+        "minuto": "06:19",
+        "segundos": 379,
+        "autor": "@MR.CL0WN777",
+        "likes": 2,
+        "texto": "6:19 ele foi encontrado pelo CIDADÃO COMUM LÉO \nkkkkkkkkkkkkkkkk\ncaralh0 que patético\n1º se o eng léo fosse apenas um engenheiro ele não receberia críticas do NANDO MOURA\n2º ele é pré candidado a dep estadual, ele é POLÍ"
+      },
+      {
+        "minuto": "06:20",
+        "segundos": 380,
+        "autor": "@VicenteFelix2003",
+        "likes": 0,
+        "texto": "Kkkkk o mamãe falei trocando os papéis \"o político Nando Moura\" contra o \"cidadão comum Leo\" 6:20"
+      },
+      {
+        "minuto": "06:20",
+        "segundos": 380,
+        "autor": "@edu6424",
+        "likes": 0,
+        "texto": "6:20 sommelier de refugiada demonstrando o que fazem os engenheiros de narrativas"
+      },
+      {
+        "minuto": "06:20",
+        "segundos": 380,
+        "autor": "@No_One25d",
+        "likes": 0,
+        "texto": "5:16 - \"então não impute crime às pessoas\" ué? Mas ele não tinha dito que o problema foi chamar de filho da puta? Desde quando ser filho da puta é crime?\r\n\r\n6:20 - difamando não, tecendo críticas e narrando fatos, como o"
+      },
+      {
+        "minuto": "06:20",
+        "segundos": 380,
+        "autor": "@samjorge2822",
+        "likes": 0,
+        "texto": "A ginastica mental do arthur:\nNando moura não é cidadão, é político, inclusive mais politico que o engenheiro leo, por isso está justificado agredir. No minuto 6:20 Ele ainda finaliza dizendo que o engenheiro leo é que e"
+      },
+      {
+        "minuto": "06:22",
+        "segundos": 382,
+        "autor": "@Carl_Edward",
+        "likes": 1,
+        "texto": "6:22 mano, como a pessoa fala uma parada dessa com tanta naturalidade... O cara diz que o Léo, aquele vai sair candidato não é político, eh só um cidadão comum. Enquanto o Nando, um \"influencer\", é o político. Olha o nív"
+      },
+      {
+        "minuto": "06:24",
+        "segundos": 384,
+        "autor": "@IsmaelRDeMelo",
+        "likes": 0,
+        "texto": "6:24 kkkkkkkkkkkkkkkkkkkkk eu sempre acho que esse Arthur é o cara mais podre do partido, mas depois dessa ginástica eu tenho certeza. \n\nO cara chamou o civil de político e o político de civil pra justificar agressão pqp"
+      },
+      {
+        "minuto": "06:25",
+        "segundos": 385,
+        "autor": "@SamuelMoraes2006",
+        "likes": 0,
+        "texto": "De 6:05 a 6:25 o mamei falei se contradiz 2 vezes.\n1 - o Nando não é mais político que o engenheiro léo, o Nando é cidadão normal, com apenas um canal de videos no youtube.\n\n2 - o engenheiro léo que começou a briga ao af"
+      },
+      {
+        "minuto": "06:25",
+        "segundos": 385,
+        "autor": "@Daan_Plague",
+        "likes": 0,
+        "texto": "KKKKKKKKKKKKKKKK 6:25 na moral Artur te respeitava, isso é a maior inversão de TUDO que eu já ouvi na minha vida inteira. \nAgora um cara que sempre criticou político ( Nando) é o político, e o canditado a mamar do meu di"
+      },
+      {
+        "minuto": "06:34",
+        "segundos": 394,
+        "autor": "@leonardozignani1322",
+        "likes": 0,
+        "texto": "Engeléia Léo é candidato e Nando não é... 6:34  você é muito sínico!"
+      },
+      {
+        "minuto": "06:49",
+        "segundos": 409,
+        "autor": "@Qetuo1000",
+        "likes": 0,
+        "texto": "6:49 olha a carinha do gordo baba ovo olhando para o Arthur !!! Acho que esse está dando o bumbum para o Arthur"
+      },
+      {
+        "minuto": "06:49",
+        "segundos": 409,
+        "autor": "@marcelobecker",
+        "likes": 1,
+        "texto": "4:35 \"tem a minha fé pública\" os caras mentem pra caralho a toda hora... 6:49 a cara de alegria por escutar que está colocando medo... 12:07 \"pq a gente é autentico, não planeja e fala merda\" o plano é falar as merdas na"
+      },
+      {
+        "minuto": "06:50",
+        "segundos": 410,
+        "autor": "@Tiuwall_theWall",
+        "likes": 0,
+        "texto": "6:50 modus operantis sim pô... cês são cegos? Kkkkkk"
+      },
+      {
+        "minuto": "06:53",
+        "segundos": 413,
+        "autor": "@Areiamijada62",
+        "likes": 0,
+        "texto": "6:53 MAMÃE MAMEI VOCÊ E UM COVARDE, cara de pau fingido"
+      },
+      {
+        "minuto": "06:57",
+        "segundos": 417,
+        "autor": "@PreachCore",
+        "likes": 1,
+        "texto": "6:57 isso aqui foi sensacional hahahahahahaha, os dois ficaram com cara de bosta e falando que não sabe de nada hahahaha"
+      },
+      {
+        "minuto": "06:58",
+        "segundos": 418,
+        "autor": "@Rodrigovmoreira",
+        "likes": 0,
+        "texto": "6:58 cadê a liberdade de expressão?"
+      },
+      {
+        "minuto": "07:00",
+        "segundos": 420,
+        "autor": "@kaiohenriquelaurentinomarq8657",
+        "likes": 0,
+        "texto": "07:00 \"eu não sei o que ele falou\" mas vou defender ele."
+      },
+      {
+        "minuto": "07:00",
+        "segundos": 420,
+        "autor": "@cacatualeprosa",
+        "likes": 0,
+        "texto": "7:00 ele se fazendo de desentendido"
+      },
+      {
+        "minuto": "07:00",
+        "segundos": 420,
+        "autor": "@ArthurMonteiro007",
+        "likes": 0,
+        "texto": "7:00 ."
+      },
+      {
+        "minuto": "07:01",
+        "segundos": 421,
+        "autor": "@miqueiasalves6677",
+        "likes": 0,
+        "texto": "Petry foi acertou em todas. 7:01 realmente como eleitor eu não aprovaria uma frase como essa."
+      },
+      {
+        "minuto": "07:03",
+        "segundos": 423,
+        "autor": "@guilhermefev",
+        "likes": 2,
+        "texto": "7:03 os caras são muito cínicos pqp kkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "07:04",
+        "segundos": 424,
+        "autor": "@PolpaDaPaz",
+        "likes": 0,
+        "texto": "7:04 que ensaboada! Vcs estão junto com eles todos os dias,  o trabalho de voces inclui estar sabendo do que os membros pensam e tu diz \"eu n vi o que ele falou\" vai pra pqp ...\nMenos um membro,  o último apaga a luz."
+      },
+      {
+        "minuto": "07:07",
+        "segundos": 427,
+        "autor": "@Maxx-t1b",
+        "likes": 0,
+        "texto": "7:07 se fingiu de leigo e trocou de assunto na hora kkkkkkkk vtmnc, impossivel o cara nao ter visto esse video"
+      },
+      {
+        "minuto": "07:13",
+        "segundos": 433,
+        "autor": "@alexfelipe5305",
+        "likes": 4,
+        "texto": "7:13 Petry destruiu os cara."
+      },
+      {
+        "minuto": "07:14",
+        "segundos": 434,
+        "autor": "@GGtechsolucoes",
+        "likes": 0,
+        "texto": "7:14 😂😂😂😂😂😂😂 deu AMNÉSIA 😂😂😂😂😂😂"
+      },
+      {
+        "minuto": "07:16",
+        "segundos": 436,
+        "autor": "@faelrissi",
+        "likes": 0,
+        "texto": "MBL se auto condenou. \"Pelos seus frutos vocês os reconhecerão.  Mateus 7:16-20 NVT\""
+      },
+      {
+        "minuto": "07:16",
+        "segundos": 436,
+        "autor": "@wellnunes7246",
+        "likes": 0,
+        "texto": "7:16 Arthur é o legítimo político corno, sempre o último a saber"
+      },
+      {
+        "minuto": "07:16",
+        "segundos": 436,
+        "autor": "@FarleyMatos",
+        "likes": 0,
+        "texto": "01:12  - Ele não chegou lá e encontrou o Nando Moura. Ele já estava lá esperando o Nando Moura, e afrontou o cara. Disse que queria ver ele falar na cara dele. O Nando nada mais fez do que falar exatamente aquilo que sem"
+      },
+      {
+        "minuto": "07:20",
+        "segundos": 440,
+        "autor": "@adrianonunes6277",
+        "likes": 0,
+        "texto": "7:20 não sei o que ele falou 😂😂😂 piadista o mamae. Questionei tudo menos o mamae caguei ....."
+      },
+      {
+        "minuto": "07:20",
+        "segundos": 440,
+        "autor": "@porque1989g",
+        "likes": 0,
+        "texto": "7:20 Arthur fingindo que tava sem internet e não viu nada."
+      },
+      {
+        "minuto": "07:23",
+        "segundos": 443,
+        "autor": "@caroll1247",
+        "likes": 0,
+        "texto": "7:23 a carinha do mamato"
+      },
+      {
+        "minuto": "07:24",
+        "segundos": 444,
+        "autor": "@LucasBiase22",
+        "likes": 0,
+        "texto": "7:24 olha como esse bosta é cínico kkkkk"
+      },
+      {
+        "minuto": "07:24",
+        "segundos": 444,
+        "autor": "@werlleyjp",
+        "likes": 0,
+        "texto": "7:24 kkkkkkkkkkkk pqp olha esse cara!"
+      },
+      {
+        "minuto": "07:25",
+        "segundos": 445,
+        "autor": "@ryandinizeditor",
+        "likes": 0,
+        "texto": "Bicho, eu n sei se foi impressão, mas principalmente aos 7:25 a cara do mamato foi tao esquisita. Parecia q tava com odio das falas do Petry. Se eles n tivessem no modo politiqueiro, duvido nada se n teriam dado uma de e"
+      },
+      {
+        "minuto": "07:25",
+        "segundos": 445,
+        "autor": "@ojoaosnow",
+        "likes": 0,
+        "texto": "07:25 \"eu não sei o que ele falou\"\n\n-falei mamãe"
+      },
+      {
+        "minuto": "07:26",
+        "segundos": 446,
+        "autor": "@JohnL-u9t",
+        "likes": 1,
+        "texto": "7:26 com certeza o Arthur NÃO SABE o que o aborteiro Leo falou…\n\nCom certeza…\n\nO problema de quem se acha muito esperto é pensar que todo mundo é otario"
+      },
+      {
+        "minuto": "07:29",
+        "segundos": 449,
+        "autor": "@gabrielminhukwalter5165",
+        "likes": 1,
+        "texto": "7:29 \"se ele falou isso ele errou\"\n7:48 \"um cara falou uma coisa errada, beleza\"\n\nSão apenas erros privadossssss"
+      },
+      {
+        "minuto": "07:30",
+        "segundos": 450,
+        "autor": "@by_sync",
+        "likes": 0,
+        "texto": "7:30 \"se ele falou isso ele errou\" ainda ficam fingindo q o mbl n se auto questiona nem admitem os proprios erros\n\ndzr q parece reuniao do pcc é extremista assim como falar que talvez seria bom liberar que uma mulher gra"
+      },
+      {
+        "minuto": "07:30",
+        "segundos": 450,
+        "autor": "@pedrozimmer23",
+        "likes": 0,
+        "texto": "Desculpa petry, mas tive que parar de ver no minuto 7:30, é muito cinismo."
+      },
+      {
+        "minuto": "07:30",
+        "segundos": 450,
+        "autor": "@dariosousa7125",
+        "likes": 0,
+        "texto": "Eles nunca sabem de nada kkk 7:30😅"
+      },
+      {
+        "minuto": "07:30",
+        "segundos": 450,
+        "autor": "@markolinha",
+        "likes": 0,
+        "texto": "7:30 alguém tem que ver isso daí em kkkkkk tem que ver com os caras lá  😂😂😂😂😂"
+      },
+      {
+        "minuto": "07:30",
+        "segundos": 450,
+        "autor": "@luan.assis2020",
+        "likes": 18,
+        "texto": "7:30 Meu Deus, o Petry enrabou os caras e os fãs do MBL ainda postaram cortes."
+      },
+      {
+        "minuto": "07:30",
+        "segundos": 450,
+        "autor": "@annaclaudiasantt",
+        "likes": 0,
+        "texto": "é, mbl... quem te viu, quem te vê... 7:30 meu deus, vao saber do q vcs estao falando, então... estão ai feito dois idiotas defendendo um cara de comportamento terrivel e nem sequer sabem o que estao defendendo, poha, vir"
+      },
+      {
+        "minuto": "07:34",
+        "segundos": 454,
+        "autor": "@capivaraconcurseir4",
+        "likes": 0,
+        "texto": "7:34 kkkkkklkllkllkk saia justa maravilhosa."
+      },
+      {
+        "minuto": "07:39",
+        "segundos": 459,
+        "autor": "@weiller.videomaker",
+        "likes": 0,
+        "texto": "7:39 Olha o Mamãe Falei fingindo que não sabe que o Eng Leo falou e o Renato com sorriso cínico entendo o lance.\nEssa galera do MBL é nojenta!"
+      },
+      {
+        "minuto": "07:42",
+        "segundos": 462,
+        "autor": "@BrunoValentini92",
+        "likes": 1,
+        "texto": "7:42 ...\nParei de ver no: \"você viu isso?\".\n\nMeu pai amado, é muito cinismo.\n\nEm pensar que eu gostava desses caras."
+      },
+      {
+        "minuto": "07:48",
+        "segundos": 468,
+        "autor": "@gabrielminhukwalter5165",
+        "likes": 1,
+        "texto": "7:29 \"se ele falou isso ele errou\"\n7:48 \"um cara falou uma coisa errada, beleza\"\n\nSão apenas erros privadossssss"
+      },
+      {
+        "minuto": "07:48",
+        "segundos": 468,
+        "autor": "@FearFiles_ofc",
+        "likes": 0,
+        "texto": "7:48\n\nEsse relativismo aqui resume completamente o MBL"
+      },
+      {
+        "minuto": "07:49",
+        "segundos": 469,
+        "autor": "@Mariananevesleal",
+        "likes": 0,
+        "texto": "7:49 \"só uma fala errada\""
+      },
+      {
+        "minuto": "07:50",
+        "segundos": 470,
+        "autor": "@brenob.m.6528",
+        "likes": 0,
+        "texto": "7:50 é um cara que falou uma coisa errada?? Não! É um POLÍTICO que falou que, se tivesse poder, iria ASSASSINAR um CIDADÃO que o critica! Quando o Bolsonaro falou merda vcs falaram que foi só um cara que falou algo errad"
+      },
+      {
+        "minuto": "07:51",
+        "segundos": 471,
+        "autor": "@CristianoFF262",
+        "likes": 0,
+        "texto": "7:51 Renato gaguejando kkkkk pq viu e apoiou."
+      },
+      {
+        "minuto": "07:55",
+        "segundos": 475,
+        "autor": "@josealysson2166",
+        "likes": 1,
+        "texto": "7:55 eu não sou o metamorfando mas nesse momento deu pra sentir o verdadeiro terror nos caras😂"
+      },
+      {
+        "minuto": "08:00",
+        "segundos": 480,
+        "autor": "@Eng.EletricistaPauloHenrique",
+        "likes": 0,
+        "texto": "8:00 esse papo de \"Não sei o que ele falou\" é tudo lorota. Eles sabem sim, eles passam pano sim, eles são um bando de covarde sim."
+      },
+      {
+        "minuto": "08:00",
+        "segundos": 480,
+        "autor": "@GiovaniUO",
+        "likes": 1,
+        "texto": "8:00 os caras de fingindo de sonso não é possível"
+      },
+      {
+        "minuto": "08:01",
+        "segundos": 481,
+        "autor": "@tashima42",
+        "likes": 0,
+        "texto": "Os dois putos tentando desviar do assunto porque o Eng. Leo é tão burro que falou a parte que eles não tem coragem de falar em voz alta 8:01"
+      },
+      {
+        "minuto": "08:02",
+        "segundos": 482,
+        "autor": "@VictorHugo-ct2rf",
+        "likes": 0,
+        "texto": "8:02 PETRY TENDO QUE EXPLICAR PARA OS BANDIDOS QUE ELES SÃO BANDIDOS VAGABUNDOS!!!"
+      },
+      {
+        "minuto": "08:02",
+        "segundos": 482,
+        "autor": "@DiogoRuthes",
+        "likes": 0,
+        "texto": "8:02 \"o meu eu já tirei..\""
+      },
+      {
+        "minuto": "08:02",
+        "segundos": 482,
+        "autor": "@renatosikano",
+        "likes": 2,
+        "texto": "08:02 Arthur \"eu não ouvi --- ah não ,muita cara de pau né"
+      },
+      {
+        "minuto": "08:03",
+        "segundos": 483,
+        "autor": "@amBIULAivabou",
+        "likes": 0,
+        "texto": "8:03 isso aqui, para vcs que sao desempregados, é quando o chefe leva o estagiario para a reunião e o cliente reclama. Entenderam? Da pra ver o arthur nitidamente incomodado ahsixhsiajeixs"
+      },
+      {
+        "minuto": "08:07",
+        "segundos": 487,
+        "autor": "@BrunuAquino",
+        "likes": 15,
+        "texto": "8:07 o mundo inteiro ouviu o que o Engeleia falou, menos o Guinomo!! Sao muito dissimulados mesmo!"
+      },
+      {
+        "minuto": "08:15",
+        "segundos": 495,
+        "autor": "@rullivaan",
+        "likes": 0,
+        "texto": "O cinismo dos caras é inacreditável. Parabéns pela paciência, Petry. 8:15"
+      },
+      {
+        "minuto": "08:22",
+        "segundos": 502,
+        "autor": "@FarleyMatos",
+        "likes": 0,
+        "texto": "01:12  - Ele não chegou lá e encontrou o Nando Moura. Ele já estava lá esperando o Nando Moura, e afrontou o cara. Disse que queria ver ele falar na cara dele. O Nando nada mais fez do que falar exatamente aquilo que sem"
+      },
+      {
+        "minuto": "08:40",
+        "segundos": 520,
+        "autor": "@ElioRedSS",
+        "likes": 0,
+        "texto": "8:40, se o Nando está acusando de crime, você faz a denuncia... Cadê?"
+      },
+      {
+        "minuto": "08:40",
+        "segundos": 520,
+        "autor": "@FarleyMatos",
+        "likes": 0,
+        "texto": "01:12  - Ele não chegou lá e encontrou o Nando Moura. Ele já estava lá esperando o Nando Moura, e afrontou o cara. Disse que queria ver ele falar na cara dele. O Nando nada mais fez do que falar exatamente aquilo que sem"
+      },
+      {
+        "minuto": "09:05",
+        "segundos": 545,
+        "autor": "@No_One25d",
+        "likes": 0,
+        "texto": "5:16 - \"então não impute crime às pessoas\" ué? Mas ele não tinha dito que o problema foi chamar de filho da puta? Desde quando ser filho da puta é crime?\r\n\r\n6:20 - difamando não, tecendo críticas e narrando fatos, como o"
+      },
+      {
+        "minuto": "09:08",
+        "segundos": 548,
+        "autor": "@Gabrielhov",
+        "likes": 0,
+        "texto": "9:08 sabe da comparação com um criminoso do comando vermelho mas NÃO SABE da fala que foi dita na Live que estava presente e repetido no próprio vídeo reagindo a live"
+      },
+      {
+        "minuto": "09:10",
+        "segundos": 550,
+        "autor": "@oldrededitions8316",
+        "likes": 3,
+        "texto": "09:10 vamos supor por um momento isso, o Gordo encontro o Nando na rua, manda o Moura xingar ele, o Nando xinga, ele da um soco no queixo do Nando, ele cai e bate a nuca na quina da calçada, traumatismo craniano, Nando M"
+      },
+      {
+        "minuto": "09:13",
+        "segundos": 553,
+        "autor": "@muzenn1862",
+        "likes": 5,
+        "texto": "09:13 se fosse o Marcelo ia levar o cara pra boca de fumo"
+      },
+      {
+        "minuto": "09:46",
+        "segundos": 586,
+        "autor": "@fbuhler",
+        "likes": 1,
+        "texto": "9:46 que interpretação altamente própria e distorcida do autor deste vídeo"
+      },
+      {
+        "minuto": "09:58",
+        "segundos": 598,
+        "autor": "@Micaell-sd8hi",
+        "likes": 0,
+        "texto": "09:58 nessa aqui o Petry foi longe na comparação com o CV"
+      },
+      {
+        "minuto": "10:05",
+        "segundos": 605,
+        "autor": "@GuilhermeSantos-lz8ww",
+        "likes": 0,
+        "texto": "10:05"
+      },
+      {
+        "minuto": "10:23",
+        "segundos": 623,
+        "autor": "@annaclaudiasantt",
+        "likes": 0,
+        "texto": "é, mbl... quem te viu, quem te vê... 7:30 meu deus, vao saber do q vcs estao falando, então... estão ai feito dois idiotas defendendo um cara de comportamento terrivel e nem sequer sabem o que estao defendendo, poha, vir"
+      },
+      {
+        "minuto": "10:45",
+        "segundos": 645,
+        "autor": "@Soulfuria117",
+        "likes": 20,
+        "texto": "10:45 mas é exatamente oq tá no livro amarelo kkkkk"
+      },
+      {
+        "minuto": "10:49",
+        "segundos": 649,
+        "autor": "@gc8972b",
+        "likes": 2,
+        "texto": "10:49 esse sujeito do lado do mamãe falei é tosco demais. está mais preocupado com a câmera q com a propria coerência. quem dá cargo a um sujeito desses não tem condições de administrar nada"
+      },
+      {
+        "minuto": "10:50",
+        "segundos": 650,
+        "autor": "@mastinho6761",
+        "likes": 1,
+        "texto": "10:50 Filhos da puta, você vê como eles tentam claramente fazer o petry se sentir culpado por \"entender errado\" ALGO QUE TÁ EXTREMAMENTE CLARO NA LIVE.\n\nÉ como dizem, foda-se a intenção do autor, o importante é o que a o"
+      },
+      {
+        "minuto": "10:51",
+        "segundos": 651,
+        "autor": "@porqueissoimporta",
+        "likes": 0,
+        "texto": "em 10:51 o arthur percebeu que levou um ser senciente para o falar com eles"
+      },
+      {
+        "minuto": "10:53",
+        "segundos": 653,
+        "autor": "@waynestatic396",
+        "likes": 0,
+        "texto": "10:53 se sentiu errado? Azideia do mamato 😂😂😂😂 o cara tentando descredibilizar até o que o outro sente, só pra não admitir que ele está errado e se passou...mds olha o nível desses imundos"
+      },
+      {
+        "minuto": "10:54",
+        "segundos": 654,
+        "autor": "@virson7877",
+        "likes": 1,
+        "texto": "10:54 O famoso gaslight hahahaha"
+      },
+      {
+        "minuto": "10:54",
+        "segundos": 654,
+        "autor": "@SnufkindasilvaSilva",
+        "likes": 1,
+        "texto": "10:54 \"é que cê sentiu errado\" \nKKKKKKKKKKKK MAMATO VOCÊ É DEMAIS"
+      },
+      {
+        "minuto": "10:55",
+        "segundos": 655,
+        "autor": "@RafaYoungs",
+        "likes": 0,
+        "texto": "10:55 Todo mundo levou pra esse lado amigão"
+      },
+      {
+        "minuto": "10:55",
+        "segundos": 655,
+        "autor": "@felipegermann1",
+        "likes": 1,
+        "texto": "10:55  \"Então vc sentiu errado\" 😂😂😂 os caras querem distorcer até os sentimentos dos outros. Querem falar até o que o outro tem que sentir. 😂😂😂😂😂😂😂"
+      },
+      {
+        "minuto": "11:00",
+        "segundos": 660,
+        "autor": "@KaoruBDO",
+        "likes": 0,
+        "texto": "11:00 Arthur nesse momento tu devia ter passado o video no celular na frente dele e pedido pra ele explicar esse contexto ae. Por que como vc disse é grave."
+      },
+      {
+        "minuto": "11:00",
+        "segundos": 660,
+        "autor": "@jumutano",
+        "likes": 10,
+        "texto": "11:00 os cara fazendo escárnio com o Petry, bad vibe, os dois entenderam o que o petry falou e tava fazendo ele de doido"
+      },
+      {
+        "minuto": "11:06",
+        "segundos": 666,
+        "autor": "@depositorelatos",
+        "likes": 0,
+        "texto": "11:06 \"tava numa live publicamente, falando algo *sincero*.\n\nÉ exatamente esse o problema, amigão"
+      },
+      {
+        "minuto": "11:11",
+        "segundos": 671,
+        "autor": "@deehhhstroyer3579",
+        "likes": 0,
+        "texto": "11:11 cara fala tao bem que imita ate o manoel gomes enquanto recita"
+      },
+      {
+        "minuto": "11:12",
+        "segundos": 672,
+        "autor": "@dalvangomes9502",
+        "likes": 0,
+        "texto": "11:12 ,  O cargo dele e ser rachador."
+      },
+      {
+        "minuto": "11:17",
+        "segundos": 677,
+        "autor": "@Shai-021",
+        "likes": 2,
+        "texto": "Cara, é isso!!! 11:17 \neles precisam parar com essas justificativas. O que o eng Léo fez não está certo e ponto final. Ele só deu mais munição pro Nando falar besteiras. \nEu votaria no partido missão, confesso que depois"
+      },
+      {
+        "minuto": "11:26",
+        "segundos": 686,
+        "autor": "@Mariananevesleal",
+        "likes": 0,
+        "texto": "11:26 exatamente!!"
+      },
+      {
+        "minuto": "11:30",
+        "segundos": 690,
+        "autor": "@PedroAugustoPHS",
+        "likes": 0,
+        "texto": "11:30 O Petry deixa claro o problema, essa radicalização é a mesma que levou a morte do Charlie kirk, da mesma forma acredito que as acusações do Nando ao MBL de nachismo e eugenismo podem levar ao mesmo caminho, mas a f"
+      },
+      {
+        "minuto": "11:30",
+        "segundos": 690,
+        "autor": "@mateusmota3264",
+        "likes": 0,
+        "texto": "11:30 Você tendo que explicar pro cara que bater em alguém na rua é ruim. Detalhe, esse cara é contra a violência."
+      },
+      {
+        "minuto": "11:33",
+        "segundos": 693,
+        "autor": "@omoxila",
+        "likes": 135,
+        "texto": "11:33 \"a gente nunca incentiva isso\" literalmente o cara ficou falando que o Engenheiro devia bater mais que foi pouco kakakkakaka"
+      },
+      {
+        "minuto": "11:42",
+        "segundos": 702,
+        "autor": "@ElioRedSS",
+        "likes": 0,
+        "texto": "11:42, senso de responsabilidade? MBL? 😂"
+      },
+      {
+        "minuto": "11:54",
+        "segundos": 714,
+        "autor": "@CortesNight",
+        "likes": 1,
+        "texto": "Cara eu ri essa parte 11:54 😅😅😅😅 pq tipo, como assim esquecer o mérito 😅😅😅😅"
+      },
+      {
+        "minuto": "11:58",
+        "segundos": 718,
+        "autor": "@franciscochauque35",
+        "likes": 0,
+        "texto": "11:58 Não exagerou não, foi essa vibe mesmo que a cena passava, esses indivíduos são de uma índole bem duvidosa"
+      },
+      {
+        "minuto": "11:59",
+        "segundos": 719,
+        "autor": "@nathanlourenco268",
+        "likes": 1,
+        "texto": "11:59h - \"estou aqui no canal do Nando pedindo voto.\"\n12:00h - \"Mas o Nando é mais político que os outros pq ele pediu voto para um monte de gente\" - Mamato Golpista."
+      },
+      {
+        "minuto": "12:00",
+        "segundos": 720,
+        "autor": "@nathanlourenco268",
+        "likes": 1,
+        "texto": "11:59h - \"estou aqui no canal do Nando pedindo voto.\"\n12:00h - \"Mas o Nando é mais político que os outros pq ele pediu voto para um monte de gente\" - Mamato Golpista."
+      },
+      {
+        "minuto": "12:00",
+        "segundos": 720,
+        "autor": "@marcoalves7131",
+        "likes": 0,
+        "texto": "Nando, toma seu prato cheio para debulhar amanhã 😂😂😂 te aguardo 12:00"
+      },
+      {
+        "minuto": "12:00",
+        "segundos": 720,
+        "autor": "@G_dark12",
+        "likes": 0,
+        "texto": "12:00 exatamente por ser autêntico que é perigoso kkkkkkk mas é bom que mostra quem são de verdade, só não pode falar senão é um chororo"
+      },
+      {
+        "minuto": "12:00",
+        "segundos": 720,
+        "autor": "@FarleyMatos",
+        "likes": 0,
+        "texto": "01:12  - Ele não chegou lá e encontrou o Nando Moura. Ele já estava lá esperando o Nando Moura, e afrontou o cara. Disse que queria ver ele falar na cara dele. O Nando nada mais fez do que falar exatamente aquilo que sem"
+      },
+      {
+        "minuto": "12:00",
+        "segundos": 720,
+        "autor": "@vidainf",
+        "likes": 1,
+        "texto": "12:00 matar também é muito autêntico"
+      },
+      {
+        "minuto": "12:00",
+        "segundos": 720,
+        "autor": "@marcelo.lanfra_1",
+        "likes": 26,
+        "texto": "12:00 - \"... a gente é muito autêntico em tudo que a gente faz, eu faço live, todos os dias,  sem nenhum script\" bro vocês são assim normalmente? Isso é terrivel"
+      },
+      {
+        "minuto": "12:03",
+        "segundos": 723,
+        "autor": "@guilhermefaria05",
+        "likes": 2,
+        "texto": "Mamãe Falei é tipo: Supondo que vc seja uma padaria no interior de Xique-Xique, Bahia, na divisa do Rio, e encontre seu João, que quer fazer a revolução comunista que começará no interior do Maranhão às 12:03 de segunda-"
+      },
+      {
+        "minuto": "12:04",
+        "segundos": 724,
+        "autor": "@brunomorotrindade",
+        "likes": 1,
+        "texto": "12:04 \"Somos autênticos\" não é uma defesa convincente quando o que está sendo exposto é falta de controle emocional. De quem almeja liderar uma nação espera-se justamente a capacidade de suportar ataques, críticas e prov"
+      },
+      {
+        "minuto": "12:05",
+        "segundos": 725,
+        "autor": "@MarcioEduardo-kp7if",
+        "likes": 0,
+        "texto": "12:05 autêntico, ui ui. Não tem partido mais nazista que o nosso... ops. Autêntico... Autêntico, meu."
+      },
+      {
+        "minuto": "12:07",
+        "segundos": 727,
+        "autor": "@marcelobecker",
+        "likes": 1,
+        "texto": "4:35 \"tem a minha fé pública\" os caras mentem pra caralho a toda hora... 6:49 a cara de alegria por escutar que está colocando medo... 12:07 \"pq a gente é autentico, não planeja e fala merda\" o plano é falar as merdas na"
+      },
+      {
+        "minuto": "12:09",
+        "segundos": 729,
+        "autor": "@Qetuo1000",
+        "likes": 0,
+        "texto": "12:09 entendi eles são “autênticos criminosos” ser autêntico agora é licença para matar qualquer um. Então oruam é autêntico? Marcinho VP é autêntico? LULA é autêntico???"
+      },
+      {
+        "minuto": "12:09",
+        "segundos": 729,
+        "autor": "@higoroliveira3028",
+        "likes": 0,
+        "texto": "12:09 autêntico meus eggs o guto era aborteiro secreto, os caras usam dinheiro de doação no puteiro, o Renan disse ué vai ir para igreja pra pegar voto de cristão, o Beraldo desapareceu principal doador do MBL, engenheir"
+      },
+      {
+        "minuto": "12:12",
+        "segundos": 732,
+        "autor": "@sairojon",
+        "likes": 0,
+        "texto": "12:12 traduzindo: somos politicos irresponsáveis e inconsequentes que não raciocinamos na hora de falar"
+      },
+      {
+        "minuto": "12:12",
+        "segundos": 732,
+        "autor": "@tsuki7922",
+        "likes": 0,
+        "texto": "12:12 a gente é muito autêntico, a gente bate na cara de opositor político kkkkk"
+      },
+      {
+        "minuto": "12:12",
+        "segundos": 732,
+        "autor": "@vynkzz_",
+        "likes": 0,
+        "texto": "12:12 500 horas de contexto..."
+      },
+      {
+        "minuto": "12:13",
+        "segundos": 733,
+        "autor": "@spooky_nanda",
+        "likes": 0,
+        "texto": "12:13 isso só deixa tudo pior..."
+      },
+      {
+        "minuto": "12:13",
+        "segundos": 733,
+        "autor": "@renato_rd",
+        "likes": 3,
+        "texto": "12:13 \"não existe outro grupo político que seja tão assim: a gente é muito autêntico em tudo o que a gente faz\". Obrigado pela autenticidade. Dito isso, Lula 2026!"
+      },
+      {
+        "minuto": "12:13",
+        "segundos": 733,
+        "autor": "@Alisson-d9p",
+        "likes": 0,
+        "texto": "12:13 a gente faz ameaças, mas a gente é autêntico 👏👏👏 é o novo “a gente rouba, mas faz”. Kkkkk\n\nParece entrevista de emprego: “meu defeito é ser honesto “. O maior defeito do MBL é a honestidade! Honestidade em falas ma"
+      },
+      {
+        "minuto": "12:13",
+        "segundos": 733,
+        "autor": "@jeremiasesdras9866",
+        "likes": 0,
+        "texto": "12:13 \"a gente é muito autêntico em tudo que a gente faz\", realmente. Nem petistas e nem bolsonaristas defendem tantas barbaridades."
+      },
+      {
+        "minuto": "12:15",
+        "segundos": 735,
+        "autor": "@csdailybrazil",
+        "likes": 0,
+        "texto": "12:15 \"a gente é muito autêntico\" e é essa autenticidade que faz de vocês essa gente insuportável, hipócrita e dissimulada"
+      },
+      {
+        "minuto": "12:15",
+        "segundos": 735,
+        "autor": "@Bradockomédio",
+        "likes": 0,
+        "texto": "12:15 😅😅😅😅😅 autêntico como uma nota de 3 reais 😂😂😂😂😂😂😂😂"
+      },
+      {
+        "minuto": "12:18",
+        "segundos": 738,
+        "autor": "@helenofilho6747",
+        "likes": 1,
+        "texto": "12:18 nos somos autêntico, então vai usar a autencidade pra prender e matar quando estiver no poder? 🤨"
+      },
+      {
+        "minuto": "12:18",
+        "segundos": 738,
+        "autor": "@mdovallesilva",
+        "likes": 1,
+        "texto": "12:18 verdade nunca vi um grupo político tão autêntico, gastando dinheiro com prostitutas, o outro mandando a ex abortar a filha, o outro é aborteiro e segue a lista… de fato, muito autênticos… sem contar o tour na Europ"
+      },
+      {
+        "minuto": "12:19",
+        "segundos": 739,
+        "autor": "@isabelarodrigueshennin5744",
+        "likes": 0,
+        "texto": "12:19 não são autênticos, são irresponsáveis e sem profissionalismo. MBL não cresceu, só tem adolescente no partido."
+      },
+      {
+        "minuto": "12:20",
+        "segundos": 740,
+        "autor": "@EcubasLabelle",
+        "likes": 0,
+        "texto": "12:20 \"a gente é muito autêntico, a gente não tem script, abrimos a live e falamos\"\nBolsonaro ja fazia essa merda... E em rede nacional de vez em quando.\nOs cara só segue a famosa receita de político besta dessa nova dir"
+      },
+      {
+        "minuto": "12:20",
+        "segundos": 740,
+        "autor": "@muzenn1862",
+        "likes": 0,
+        "texto": "12:20 as vezes ?"
+      },
+      {
+        "minuto": "12:20",
+        "segundos": 740,
+        "autor": "@samuelsalvador616",
+        "likes": 0,
+        "texto": "É pq nós somos autênticos 12:20 kkkkk"
+      },
+      {
+        "minuto": "12:20",
+        "segundos": 740,
+        "autor": "@lisamaria9021",
+        "likes": 0,
+        "texto": "12:20 autenticidade???? Falta de responsabilidade... muitos militantes já falam isso em comentários, modelo bolsonarentos e lulentos..."
+      },
+      {
+        "minuto": "12:21",
+        "segundos": 741,
+        "autor": "@JoaoPaulo-goias",
+        "likes": 1,
+        "texto": "12:21 tira o pote de bala da frente do leitão mamato"
+      },
+      {
+        "minuto": "12:24",
+        "segundos": 744,
+        "autor": "@capivaraconcurseir4",
+        "likes": 0,
+        "texto": "12:24 autenticidade não é sinônimo de covardia não."
+      },
+      {
+        "minuto": "12:26",
+        "segundos": 746,
+        "autor": "@ElioRedSS",
+        "likes": 0,
+        "texto": "12:26, autenticidade virou carta branca pra fazer merd@ 😂😂😂."
+      },
+      {
+        "minuto": "12:31",
+        "segundos": 751,
+        "autor": "@junior.juuniorr",
+        "likes": 1,
+        "texto": "12:31 mas vocês são políticos irmão, vc não é mais o mamãe falei com uma câmera na sala. Vcs tem responsabilidade de um político que usa nosso dinheiro, dinheiro do povo. Se fosse assim era pro lula e Bolsonaro sair espa"
+      },
+      {
+        "minuto": "12:33",
+        "segundos": 753,
+        "autor": "@LittleAngelita",
+        "likes": 0,
+        "texto": "12:33 \"E falamos merda as vezes\", kkkkkkkkkkk, as vezes sempre. Só falam e fazem merda."
+      },
+      {
+        "minuto": "12:35",
+        "segundos": 755,
+        "autor": "@RianeouRiandosSantosFerreira",
+        "likes": 0,
+        "texto": "12:35 No Estado Novo não tinha nada dizendo na Lei que tentativa de golpe de Estado era penalizada via pena de morte, era estradição em caso de ser um estrangeiro no caso, Olga Benário Prestes foi mandada grávida para a "
+      },
+      {
+        "minuto": "12:40",
+        "segundos": 760,
+        "autor": "@PumpiKING_editor",
+        "likes": 0,
+        "texto": "12:40 e é doido, pq BOA PARTE de quem apoia o MBL e o renan são jovens! e isso FODE a cabeça deles"
+      },
+      {
+        "minuto": "12:40",
+        "segundos": 760,
+        "autor": "@Tiuwall_theWall",
+        "likes": 1,
+        "texto": "12:40 como são dissimulados mano... Tergiversa muito"
+      },
+      {
+        "minuto": "13:00",
+        "segundos": 780,
+        "autor": "@Tio_smigur",
+        "likes": 0,
+        "texto": "Cara, em defesa do diabo. Não acho que quando o Leo Faz essa defesa ele soa como um eugenista 13:00. Lidar com filhos com alguns problemas genéticos ou mentais, não é um trabalho pra todos os pais. Eu acho que pode-se ex"
+      },
+      {
+        "minuto": "13:36",
+        "segundos": 816,
+        "autor": "@Reprovadodigo",
+        "likes": 0,
+        "texto": "13:36 - Porque ele nao viu a live antes de debater? Vai falar sobre o q nao se sabe?"
+      },
+      {
+        "minuto": "13:47",
+        "segundos": 827,
+        "autor": "@FearFiles_ofc",
+        "likes": 1,
+        "texto": "13:47\nO cara é de um cinismo absurdo!\nEle fala como se tivesse sido o Nando Moura que foi atrás dele pra xingar, sendo que é o oposto, o cara que foi atrás do Nando Moura, que estava passado com a sua família, com intuit"
+      },
+      {
+        "minuto": "13:50",
+        "segundos": 830,
+        "autor": "@sppaulosergiocadeirante7974",
+        "likes": 0,
+        "texto": "13:50 o Arthur sempre pra fugir de um assunto grave fala q não viu o vídeo. Todo mundo viu o vídeo.\nE sempre usa analogia para comparar alho com bugalho"
+      },
+      {
+        "minuto": "13:53",
+        "segundos": 833,
+        "autor": "@genilsonrocha4320",
+        "likes": 0,
+        "texto": "13:53 sempre que ele se depara com um assunto que deseja escapar pela tangente,  puxa uma analogia, é um sofista nato. O assunto é claro e facil de entende não precisa de analogia nenhuma kkkk"
+      },
+      {
+        "minuto": "14:00",
+        "segundos": 840,
+        "autor": "@Roberto_M_Oliveira",
+        "likes": 0,
+        "texto": "14:00 depois daqui o Arthur cancelou a analogia pq ele se fudeu kkk"
+      },
+      {
+        "minuto": "14:32",
+        "segundos": 872,
+        "autor": "@Nareot36",
+        "likes": 1,
+        "texto": "14:32 \"o problema foi o filho da **ta\" NEM OS CARAS ACREDITAM NISSO KKKKKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "14:40",
+        "segundos": 880,
+        "autor": "@viniciusfagundes7284",
+        "likes": 0,
+        "texto": "14:40 Eu sou o último cara que vai falar pra bater no amiguinho maaaaaaasssss"
+      },
+      {
+        "minuto": "14:43",
+        "segundos": 883,
+        "autor": "@Cabelera_Gameplays",
+        "likes": 0,
+        "texto": "14:43 \n\n\"Esquece o mérito\"\n\n\n17:57\n\n\"O contexto faz parte\""
+      },
+      {
+        "minuto": "14:48",
+        "segundos": 888,
+        "autor": "@neek1310",
+        "likes": 0,
+        "texto": "14:48\nQue pora é essa?\ngnomo esta louco, mbl acha mesmo q pode sair dizendo coisas nazis ou até piores e depois é só esquecer"
+      },
+      {
+        "minuto": "14:48",
+        "segundos": 888,
+        "autor": "@arthurfpinheiro",
+        "likes": 55,
+        "texto": "14:48 \"Esquece o mérito\" (Falei, Mamãe)"
+      },
+      {
+        "minuto": "14:49",
+        "segundos": 889,
+        "autor": "@OpaFrank32",
+        "likes": 0,
+        "texto": "14:49 \"Esquece o mérito\" kkkkkk \n\nEm vez de focar no que foi dito e feito pelo Eng Leo, o cara tenta desclassificar quem o criticou. Pq é tudo que sobrou pra fazer!!\n\nÉ um sofisma da mais baixa qualidade. Mas infelizment"
+      },
+      {
+        "minuto": "14:49",
+        "segundos": 889,
+        "autor": "@jeanramos9055",
+        "likes": 0,
+        "texto": "14:49 \"esquece o mérito\" SKSKSKKSKSKSKSKSKS"
+      },
+      {
+        "minuto": "14:50",
+        "segundos": 890,
+        "autor": "@phoenixwright1192",
+        "likes": 0,
+        "texto": "14:50 ô mamãe falei,e os esquerdistas maconheiros que te batiam quando você questionava tudo. Eles estão certos também ou só pode bater nos outros se for do seu grupo politico?"
+      },
+      {
+        "minuto": "14:54",
+        "segundos": 894,
+        "autor": "@ndrssnn",
+        "likes": 1,
+        "texto": "14:54 \"Vamo falar de Cor de Camiseta\" KKKKKKK os cara tão se fazendo"
+      },
+      {
+        "minuto": "14:59",
+        "segundos": 899,
+        "autor": "@CristianoFF262",
+        "likes": 0,
+        "texto": "14:59 esquece o mérito pq? Se o engenheiro Léo foi tirar satisfação do mérito kkk🤡"
+      },
+      {
+        "minuto": "15:11",
+        "segundos": 911,
+        "autor": "@RioNorteInformatica",
+        "likes": 0,
+        "texto": "15:11 kkkkkkkkkkkkkkkkk...........comparando fezes"
+      },
+      {
+        "minuto": "15:25",
+        "segundos": 925,
+        "autor": "@Mariananevesleal",
+        "likes": 0,
+        "texto": "15:25 Aos poucos eles estão nos convencendo que o lula e o Flávio são os menos piores."
+      },
+      {
+        "minuto": "15:26",
+        "segundos": 926,
+        "autor": "@luluzinho5092",
+        "likes": 8,
+        "texto": "15:26 esse Renato é muito alienado, a cara que ele faz"
+      },
+      {
+        "minuto": "15:28",
+        "segundos": 928,
+        "autor": "@Beogorn",
+        "likes": 0,
+        "texto": "15:28 👏👏👏👏👏👏👏 É isso! Querem viver do dinheiro público e ainda acham que tem o direito de agredir o cidadão que expoe o que eles são"
+      },
+      {
+        "minuto": "15:30",
+        "segundos": 930,
+        "autor": "@wadson990",
+        "likes": 0,
+        "texto": "15:30 \"mas é filho de político\". Putz, vou encher o saco do Supla agr dps dessa então kkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "15:30",
+        "segundos": 930,
+        "autor": "@boinadores",
+        "likes": 1,
+        "texto": "15:30 Petry totalmente certo, Nando Moura NÃO é político, não vive de dinheiro público e não depende de votos pra nada. Bizarra essa colocação do Arthur, já fui seguidor do MBL e realmente acreditava neles, defendia o Ar"
+      },
+      {
+        "minuto": "15:30",
+        "segundos": 930,
+        "autor": "@wadson990",
+        "likes": 6,
+        "texto": "15:30 \"mas ele (nando) é filho de político\". Putz, vou encher o saco do Supla agr dps dessa então kkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "15:36",
+        "segundos": 936,
+        "autor": "@Estefanideoliveira5586",
+        "likes": 1,
+        "texto": "15:36 mamato golpista afirma que se você for filho de político vc automática também e politico... Entao os filhos do Neymar vão ser todos jogadores"
+      },
+      {
+        "minuto": "15:38",
+        "segundos": 938,
+        "autor": "@John_Snow13",
+        "likes": 3,
+        "texto": "Tentaram, tentaram e tentaram manipular as palavras para saírem por cima mas falharam miseravelmente.\n\nO argumento do Renato Batista aos 15:38 sobre o porque o Nando não é um cidadão comum e deve sofrer represálias como "
+      },
+      {
+        "minuto": "15:39",
+        "segundos": 939,
+        "autor": "@RobertoRadke",
+        "likes": 0,
+        "texto": "Perai, aos 15:39, o mamato diz que o Nando Moura é mais político que o Eng Leo por que o pai dele foi político? Detalhe, o pai do Nando é falecido... Sério mesmo? Até o mamae falei tenta desviar o assunto na hora..."
+      },
+      {
+        "minuto": "15:40",
+        "segundos": 940,
+        "autor": "@STXWiiiLL",
+        "likes": 0,
+        "texto": "“Ele pediu voto pra um monte de gente “ \nKkkkkkkkkkkkk cara sínico 15:40"
+      },
+      {
+        "minuto": "15:40",
+        "segundos": 940,
+        "autor": "@artilheirosoueu",
+        "likes": 0,
+        "texto": "15:40 a melhor parte kkk"
+      },
+      {
+        "minuto": "15:40",
+        "segundos": 940,
+        "autor": "@LobbyDeArquivos",
+        "likes": 1,
+        "texto": "15:40  na hora dele ir pedir voto dentro da casa do Nando Moura tava gostoso"
+      },
+      {
+        "minuto": "15:40",
+        "segundos": 940,
+        "autor": "@CristianRIcardo970",
+        "likes": 1,
+        "texto": "15:40 com certeza, até pra você (mamato) ele pediu voto 😂😂😂 é oficial, o partido com mais candidatos cínicos e patéticos desse país."
+      },
+      {
+        "minuto": "15:40",
+        "segundos": 940,
+        "autor": "@rafaeloliveira8914",
+        "likes": 0,
+        "texto": "15:40\nEsse argumento já era o suficiente. Eu não sou fã do nando, mas querer equiparar alguém que tem a vida dele, com um político que pede voto, que tem ideias que podem ser contraditórias, foi a mais. Bater em um cara "
+      },
+      {
+        "minuto": "15:41",
+        "segundos": 941,
+        "autor": "@Ismaelpfeifer94",
+        "likes": 1,
+        "texto": "15:41\n\"ele pediu voto pra um monte de político\" - Um deles foi pra ti, mamato!"
+      },
+      {
+        "minuto": "15:42",
+        "segundos": 942,
+        "autor": "@gabrielaquinocastelobranco",
+        "likes": 0,
+        "texto": "15:42 Renato: “ele pediu um monte de voto!”. Foi, inclusive pro próprio Renato"
+      },
+      {
+        "minuto": "15:43",
+        "segundos": 943,
+        "autor": "@luizfelipelima2976",
+        "likes": 0,
+        "texto": "15:43 “Ele pediu voto pra um monte de gente”. Sim, inclusive para o Renato."
+      },
+      {
+        "minuto": "15:45",
+        "segundos": 945,
+        "autor": "@ralibros7679",
+        "likes": 0,
+        "texto": "Arthur aos 15:45 fazendo a saudação"
+      },
+      {
+        "minuto": "15:53",
+        "segundos": 953,
+        "autor": "@brenob.m.6528",
+        "likes": 1,
+        "texto": "15:53 então a Virgínia é política, o Serjão dos Foguetes é político, o Igor 3k é político e qualquer outro influenciador é político 🤦🏻‍♂️ cínicos nojentos"
+      },
+      {
+        "minuto": "15:53",
+        "segundos": 953,
+        "autor": "@Riber_o",
+        "likes": 1,
+        "texto": "15:53 Aqui eles mostraram o porque mandaram tirar 51 vídeos do Nando. Estão desesperados."
+      },
+      {
+        "minuto": "15:53",
+        "segundos": 953,
+        "autor": "@wq4441",
+        "likes": 0,
+        "texto": "15:53 kkkkkkkkkkkkk ô, os caras se passam muito, é inacreditável kkkkkkkk\n\nSe for por isso, qualquer YouTube, Influenciador ou Celebridade quem tem uma área de comunicação grande é um político kkkkkkkk"
+      },
+      {
+        "minuto": "15:55",
+        "segundos": 955,
+        "autor": "@andersonreissousa5552",
+        "likes": 1,
+        "texto": "E muito simples ofensa verbal nao justifica agressao fisica, total respeito ao Petry 15:55 fica claro que os cara do mbl nao entende que a pessoa que quer ser politico nao pode se portar como a maioria,se o cara nao tem "
+      },
+      {
+        "minuto": "16:03",
+        "segundos": 963,
+        "autor": "@geanchrystian3571",
+        "likes": 0,
+        "texto": "A ginástica mental chega a ser vergonhosa 16:03"
+      },
+      {
+        "minuto": "16:11",
+        "segundos": 971,
+        "autor": "@ZeppeliFGC",
+        "likes": 2,
+        "texto": "16:11 \"cê é um jornalista gigante. Cê é um cara que tem jornais...\"\nPqp...que fase!!!"
+      },
+      {
+        "minuto": "16:15",
+        "segundos": 975,
+        "autor": "@Rodrigovmoreira",
+        "likes": 0,
+        "texto": "16:15 Petry mandou demais, os argumentos deles tão muito mimimi kkkkkk"
+      },
+      {
+        "minuto": "16:15",
+        "segundos": 975,
+        "autor": "@Samuel-vj5ys",
+        "likes": 0,
+        "texto": "\"Nando é irrelevante\" 16:15 kdkdkdkdkkd"
+      },
+      {
+        "minuto": "16:17",
+        "segundos": 977,
+        "autor": "@nelsoneder",
+        "likes": 29,
+        "texto": "16:17 Não seria o CARA que destroi sua propria vida com suas proprias afirmações eugenistas em LIVE?"
+      },
+      {
+        "minuto": "16:20",
+        "segundos": 980,
+        "autor": "@nathanalves3941",
+        "likes": 0,
+        "texto": "16:20 essa me lembra quando o Renan santos falou mal , de uma vendedora de pudim"
+      },
+      {
+        "minuto": "16:20",
+        "segundos": 980,
+        "autor": "@emanuelfazevedo",
+        "likes": 0,
+        "texto": "16:20 \"MENOR?\" O Eug Leo??? Kkkkkkk"
+      },
+      {
+        "minuto": "16:20",
+        "segundos": 980,
+        "autor": "@joeljorge10",
+        "likes": 1,
+        "texto": "16:20 um gigante da comunicação (Danilo Gentili) critica alguém de menor alcance (Maria do Rosário)… bla bla bla, no argumento do Mamãe tá certo a política mandar prender o cara… 🫤"
+      },
+      {
+        "minuto": "16:20",
+        "segundos": 980,
+        "autor": "@Alisson-d9p",
+        "likes": 0,
+        "texto": "16:20 compara Nando moura com acusações de pedofilia feitas contra a Escola Base? É sério isso?"
+      },
+      {
+        "minuto": "16:21",
+        "segundos": 981,
+        "autor": "@GlaydsonAlvesMoraes",
+        "likes": 0,
+        "texto": "16:21 igual o mamãe falei fez com o garoto que ralava pra krl no Ceasa? Dizendo que o garoto era bandido, que era pra morr... É? Igual aquele episódio?"
+      },
+      {
+        "minuto": "16:30",
+        "segundos": 990,
+        "autor": "@netking9222",
+        "likes": 1,
+        "texto": "16:30 olha a comparação do cara kkkk.\n\nForam usadas falas do próprio Eng. Leo contra ele mesmo, ninguém as criou, há não ele próprio. \nTodo um malabarismo pra fazer parecer que oq foi falado dele seja difamação, sendo qu"
+      },
+      {
+        "minuto": "16:40",
+        "segundos": 1000,
+        "autor": "@gustavoantonio1271",
+        "likes": 1,
+        "texto": "16:40 comparando a globo com o Nando kkkkkkk\nE falando que o cara tá errado em cobrar e falar o que ele acha certo e errado. E não é nem sobre a agressão, é sobre o cargo que o cara quer"
+      },
+      {
+        "minuto": "16:47",
+        "segundos": 1007,
+        "autor": "@Gabriel-uh4ek",
+        "likes": 4,
+        "texto": "16:47  igual o MBL fez e faz com exposição de arte"
+      },
+      {
+        "minuto": "17:00",
+        "segundos": 1020,
+        "autor": "@bozonaroNaCadeia",
+        "likes": 1,
+        "texto": "17:00 Pqp..... Palmas pra esse malabarismo..... O cara foi numa reportagem dos anos 90 hajajja"
+      },
+      {
+        "minuto": "17:00",
+        "segundos": 1020,
+        "autor": "@OGLDUDU",
+        "likes": 0,
+        "texto": "17:00 cara que exemplo merda, o Engenheiro Léo foi questionado literalmente por algo que saiu da boca dele de abortar fetos com doenças, aí o Chupacu de Kiev vem dar exemplo de reportes que faliu uma escola por falsa acu"
+      },
+      {
+        "minuto": "17:01",
+        "segundos": 1021,
+        "autor": "@BrunoCachorro",
+        "likes": 0,
+        "texto": "17:01 a família que era dona da escola não era rica (era uma creche de bairro), a vida deles foi destruída pela reportagem e mesmo assim o repórter fez questão de procurar eles pra pedir desculpas e desfazer o mal feito."
+      },
+      {
+        "minuto": "17:02",
+        "segundos": 1022,
+        "autor": "@Tvclipz26",
+        "likes": 239,
+        "texto": "17:02 \nFodasse que o Nando Moura é maior que o geleia, ele não representa e pede votos pra ngm…\nÉ totalmente diferente."
+      },
+      {
+        "minuto": "17:03",
+        "segundos": 1023,
+        "autor": "@Emanuel-Sampaio",
+        "likes": 0,
+        "texto": "17:03 Ninguém tem a \"vida destruída\" por ser chamado de \"Filho da puta\", se esse animal está dizendo que o Nando está destruindo a vida do Eng. Léo, o mérito foi o \"Aborteiro\", e isso foi uma auto destruição desse eugeni"
+      },
+      {
+        "minuto": "17:05",
+        "segundos": 1025,
+        "autor": "@EversonBarbosaDaSilva",
+        "likes": 0,
+        "texto": "17:05 é o mesmo argumento da Maria Rosário contra o Danilo, o tanto de seguidores."
+      },
+      {
+        "minuto": "17:05",
+        "segundos": 1025,
+        "autor": "@wanderhenrick8930",
+        "likes": 0,
+        "texto": "17:05  Então, se um cara for emboscado e agredido na frente da própria família por um político, ele merece isso só porque o político tem menos seguidores?"
+      },
+      {
+        "minuto": "17:07",
+        "segundos": 1027,
+        "autor": "@diomello1647",
+        "likes": 0,
+        "texto": "17:07 Acho q essa foi a maior mentira do MBL até agora. Poucas pessoas nesse mundo são maiores q o Eng Leo."
+      },
+      {
+        "minuto": "17:11",
+        "segundos": 1031,
+        "autor": "@Estefanideoliveira5586",
+        "likes": 1,
+        "texto": "17:11 mamãe falei afirma que Nando Moura e político enfluencer"
+      },
+      {
+        "minuto": "17:15",
+        "segundos": 1035,
+        "autor": "@00rodrigoo",
+        "likes": 1,
+        "texto": "17:15 assim como essa escola faliu, o mbl é o próximo"
+      },
+      {
+        "minuto": "17:22",
+        "segundos": 1042,
+        "autor": "@thalessantanacampoi9890",
+        "likes": 0,
+        "texto": "17:22 mamãefalei dando chilique kakskakskakskakak"
+      },
+      {
+        "minuto": "17:23",
+        "segundos": 1043,
+        "autor": "@thiagolopes7372",
+        "likes": 0,
+        "texto": "Chiliquinho 17:23"
+      },
+      {
+        "minuto": "17:25",
+        "segundos": 1045,
+        "autor": "@AlyssonBárbara",
+        "likes": 0,
+        "texto": "17:25 O Arthur tá usando uma lógica que é real. Se alguém muito maior e mais influente te ataca você fica indefeso mesmo se estiver com a razão. Mas ele tá tentando colocar o eng. Leo como um coitadinho que tá sofrendo a"
+      },
+      {
+        "minuto": "17:25",
+        "segundos": 1045,
+        "autor": "@junior.juuniorr",
+        "likes": 0,
+        "texto": "17:25 então o Bolsonaro pode espancar o Felipe Neto pq ele tem mais seguidores que o Bolsonaro??? Kkkkkkk que lógica e essa Arthur?"
+      },
+      {
+        "minuto": "17:26",
+        "segundos": 1046,
+        "autor": "@by_sync",
+        "likes": 0,
+        "texto": "7:30 \"se ele falou isso ele errou\" ainda ficam fingindo q o mbl n se auto questiona nem admitem os proprios erros\n\ndzr q parece reuniao do pcc é extremista assim como falar que talvez seria bom liberar que uma mulher gra"
+      },
+      {
+        "minuto": "17:27",
+        "segundos": 1047,
+        "autor": "@andrepierre6435",
+        "likes": 0,
+        "texto": "Mamãe falei defendendo o MBL:\n\"Vamos tirar da conta o que é certo e o que é errado\" (17:27)\nRealmente... só assim mesmo, pra defender kkkk"
+      },
+      {
+        "minuto": "17:27",
+        "segundos": 1047,
+        "autor": "@Dudaro.0",
+        "likes": 0,
+        "texto": "17:27 KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "17:28",
+        "segundos": 1048,
+        "autor": "@douglasantonio7581",
+        "likes": 0,
+        "texto": "17:28 então segundo o raciocínio do lambe cool de Kiev, a Maria do Rosario estava com razão quando processo o Danilo Gentili"
+      },
+      {
+        "minuto": "17:28",
+        "segundos": 1048,
+        "autor": "@CaricaDjdjdjdj",
+        "likes": 0,
+        "texto": "17:28 \"o tamanho de quem vai te cobrar importa\", olha o nivel desse caras completamente idiotas. a justificativa deles de  bater, ameaçar e perseguir o MOURA e porque ele é \"político\" kkkk argumento tirado no toba kk"
+      },
+      {
+        "minuto": "17:29",
+        "segundos": 1049,
+        "autor": "@jhemescaetano3300",
+        "likes": 2,
+        "texto": "17:29  \"Vamos tirar da conta o certo e o errado\" poha mais ai fica facil 😂😂😂"
+      },
+      {
+        "minuto": "17:30",
+        "segundos": 1050,
+        "autor": "@STF-FUTEBOL-CLUB",
+        "likes": 0,
+        "texto": "17:30 vamos cobrar o Nando Moura por ele ser o Nando Moura."
+      },
+      {
+        "minuto": "17:33",
+        "segundos": 1053,
+        "autor": "@RamozinBiblical",
+        "likes": 0,
+        "texto": "17:33 Que xadrez 4d, pqp"
+      },
+      {
+        "minuto": "17:37",
+        "segundos": 1057,
+        "autor": "@gentle.and.l0wly",
+        "likes": 0,
+        "texto": "17:37 vamos tira do Conta o que é certo ou é errado, kkkkkk"
+      },
+      {
+        "minuto": "17:39",
+        "segundos": 1059,
+        "autor": "@abilioneto9076",
+        "likes": 0,
+        "texto": "17:39 na cabeça do mamãe falei ninguém pode criticar uma outra pessoa e se houver crítica quando ambas partes se encontrarem é normal que haja agressão física . \nOlha o nível de pensamento desses caras, era tão fácil fal"
+      },
+      {
+        "minuto": "17:40",
+        "segundos": 1060,
+        "autor": "@akio.yara1",
+        "likes": 0,
+        "texto": "Então a Maria do Rosario poderia ter batido no Danilo Gentili... 😂 17:40"
+      },
+      {
+        "minuto": "17:40",
+        "segundos": 1060,
+        "autor": "@luan.assis2020",
+        "likes": 4,
+        "texto": "17:40 Então um grande youtuber por exemplo vai destruir a vida se ele cobrar um vereador de uma cidade pequena?"
+      },
+      {
+        "minuto": "17:41",
+        "segundos": 1061,
+        "autor": "@BaxRPG",
+        "likes": 0,
+        "texto": "17:41 esse argumento do Arthur é muito idiota... quer dizer que o político só tem que aceitar canais de mídias menores cobrando os posicionamentos dele? O bom é que o MBLixo tá se implodindo... só estão se mostrando o qu"
+      },
+      {
+        "minuto": "17:42",
+        "segundos": 1062,
+        "autor": "@matheusn.877",
+        "likes": 1,
+        "texto": "17:42 chegou uma hora que o Mamãe começou a tentar justificar o ato do Engenheiro Léo, por ele ser numericamente menor que o Nando. Como se justificasse violência kkkkkkkkk"
+      },
+      {
+        "minuto": "17:45",
+        "segundos": 1065,
+        "autor": "@adrianodiazz",
+        "likes": 0,
+        "texto": "17:45 Esse foi o máximo que eu consegui assistir, esses caras do MBL são de muito mal caráter, nem o Lula no auge da cachaça fala uma coisa dessas"
+      },
+      {
+        "minuto": "17:45",
+        "segundos": 1065,
+        "autor": "@martinsmelo",
+        "likes": 0,
+        "texto": "6:15 \"Cidadão comum engenheiro leo\"\n17:45 \"Nando moura, que não é cidadão comum\"\n\npolítico = cidadão comum\nyoutuber que fala do politico = não é cidadão comum"
+      },
+      {
+        "minuto": "17:45",
+        "segundos": 1065,
+        "autor": "@andrearaujo618",
+        "likes": 0,
+        "texto": "17:45, então Arthur no passado quando voce pegava sua camera e foi questionar o Jean Willys, o Jean Melo (em 2017 prefeito de Porto Alegre), ou quando Você questionou o challita, Você ja tinha relevancia n  canal e eles "
+      },
+      {
+        "minuto": "17:46",
+        "segundos": 1066,
+        "autor": "@Estefanideoliveira5586",
+        "likes": 1,
+        "texto": "17:46 sim ele e um YouTuber.... Edai... Agora os YouTuber são políticos \n\nUrgente mamãe falei afirma que YouTubers não são cidadãos por isso devem ser agredidos com tapa na cara"
+      },
+      {
+        "minuto": "17:55",
+        "segundos": 1075,
+        "autor": "@renatorational",
+        "likes": 2,
+        "texto": "17:55 nossa, acabou com o Arthur com essa pergunta 😂😂😂"
+      },
+      {
+        "minuto": "17:57",
+        "segundos": 1077,
+        "autor": "@jovemdinamico2142",
+        "likes": 0,
+        "texto": "17:57 \"aii, o contexto faz parte bicho\" 😂😂😂😂😂"
+      },
+      {
+        "minuto": "17:57",
+        "segundos": 1077,
+        "autor": "@Cabelera_Gameplays",
+        "likes": 0,
+        "texto": "14:43 \n\n\"Esquece o mérito\"\n\n\n17:57\n\n\"O contexto faz parte\""
+      },
+      {
+        "minuto": "17:57",
+        "segundos": 1077,
+        "autor": "@igormelo5981",
+        "likes": 0,
+        "texto": "17:57 acusa ele todos os dias de algo que ele realmente fez, que é defender o aborto de down e autismo"
+      },
+      {
+        "minuto": "17:59",
+        "segundos": 1079,
+        "autor": "@danielfernando9725",
+        "likes": 0,
+        "texto": "\"Tem que ver entender o contexto\" 17:59"
+      },
+      {
+        "minuto": "18:00",
+        "segundos": 1080,
+        "autor": "@FearFiles_ofc",
+        "likes": 1,
+        "texto": "18:00\n\n😂😂😂😂😂😂\n\nMano, o Nando Moura literalmente tem a mesma quantidade de inscritos de quando era aliado do MBL e o cara me mete essa, de que o cara \"FICOU GIGANTE\" por atacar o MBL kakakakaka"
+      },
+      {
+        "minuto": "18:20",
+        "segundos": 1100,
+        "autor": "@YagoVelosoo",
+        "likes": 0,
+        "texto": "Vamos tirar da conta o que é certo ou errado...ué? 18:20"
+      },
+      {
+        "minuto": "18:20",
+        "segundos": 1100,
+        "autor": "@Leilane-Belli",
+        "likes": 2,
+        "texto": "18:20 Achei demais o Gordines Mamacote olhando pro lado pra pedir socorro hahahahahaha 😂😂😂😂😂😂"
+      },
+      {
+        "minuto": "18:22",
+        "segundos": 1102,
+        "autor": "@autotellingnews",
+        "likes": 0,
+        "texto": "18:22 Cirúrgico"
+      },
+      {
+        "minuto": "18:23",
+        "segundos": 1103,
+        "autor": "@jhonferreiradamaia5516",
+        "likes": 0,
+        "texto": "18:23 essa parte ganhou o debate👏🏻👏🏻👏🏻 24:54 nessa também"
+      },
+      {
+        "minuto": "18:24",
+        "segundos": 1104,
+        "autor": "@adoadoleuépopetinha",
+        "likes": 0,
+        "texto": "18:24 kkkkkk aí pegou eles pelas canela fi"
+      },
+      {
+        "minuto": "18:27",
+        "segundos": 1107,
+        "autor": "@Qetuo1000",
+        "likes": 0,
+        "texto": "18:27 acho que o Arthur e o gordinho ali do lado podiam se retirar e ir chorar e transarem juntos em casa depois dessa entrevista"
+      },
+      {
+        "minuto": "18:29",
+        "segundos": 1109,
+        "autor": "@pauloh7731",
+        "likes": 1,
+        "texto": "18:29\n\"Vamos tirar da conta oq é certo e oq é errado\""
+      },
+      {
+        "minuto": "18:30",
+        "segundos": 1110,
+        "autor": "@ElioRedSS",
+        "likes": 0,
+        "texto": "18:30, equiparando a que então? Estratégia de desumanização? Ou seja, por ele ser \"maior\" ele não pode cobrar? Não pode falar? 😂😂😂"
+      },
+      {
+        "minuto": "18:40",
+        "segundos": 1120,
+        "autor": "@dragogoulartmasirevic1621",
+        "likes": 0,
+        "texto": "18:40 meu amigo, o Arthur Mole se passa demais slk, eu então estou justificado de bater em alguém com mais visibilidade que fala sobre algo que eu fiz ou não fiz, pq meu cérebro (olha a pseudo-ciência do cara) reage com "
+      },
+      {
+        "minuto": "18:43",
+        "segundos": 1123,
+        "autor": "@edwardosantos4322",
+        "likes": 0,
+        "texto": "18:43 o Nando não e um cidadão comum KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK pqp nem ele acredita no que ele falou"
+      },
+      {
+        "minuto": "18:44",
+        "segundos": 1124,
+        "autor": "@mfcmatheus1",
+        "likes": 0,
+        "texto": "18:44 então acabou a discussão, caralho!"
+      },
+      {
+        "minuto": "18:50",
+        "segundos": 1130,
+        "autor": "@DeepStateCentrist",
+        "likes": 1,
+        "texto": "18:50 o verme não sabe nem a diferença entre \"gradações\" e \"graduações\""
+      },
+      {
+        "minuto": "18:55",
+        "segundos": 1135,
+        "autor": "@teoriafractal",
+        "likes": 0,
+        "texto": "18:55 KKKKKK Nesse caso a objetividade deles vai pro KRL por conta dessas analogias imbecis. \n\nAgora vai uma pessoa comum sofrer ataques na net que a fã base deles cai matando dizendo que é mimimi e fazendo escarnio."
+      },
+      {
+        "minuto": "19:00",
+        "segundos": 1140,
+        "autor": "@spad0ni",
+        "likes": 15,
+        "texto": "19:00 Petry vc é um incrível, a forma em que você faz eles cairem na própria mentira é digno de prêmio"
+      },
+      {
+        "minuto": "19:02",
+        "segundos": 1142,
+        "autor": "@William15937",
+        "likes": 0,
+        "texto": "19:02 \nBeleza pode criticar.\nMas se me causar danos, tá liberado tapa na cara.\n19:36 \nQuem eu gosto não vai ser atacado \n\nNo final é o seguinte:\nEles vão definir a régua de até onde podem ser criticados. Se passou disso,"
+      },
+      {
+        "minuto": "19:03",
+        "segundos": 1143,
+        "autor": "@Beogorn",
+        "likes": 0,
+        "texto": "19:03 A carinha de bunda dos 2 HAHHAHAHAHAHAH Confrontar a verdade é difícil né"
+      },
+      {
+        "minuto": "19:05",
+        "segundos": 1145,
+        "autor": "@luanandradegaetti8784",
+        "likes": 1,
+        "texto": "19:05 Só uma coisa, o Nando é sim maior que engenheiro Leo em questão de influência politica, até por que os proprios posicionamentos do Eng Leo (posicionamentos de merda alias) não sao defendidos uniformemente por todos"
+      },
+      {
+        "minuto": "19:07",
+        "segundos": 1147,
+        "autor": "@RomeuViola",
+        "likes": 11,
+        "texto": "Só faltou isso: \"Imagina você ser o Pikachu e é ostilizado pelo Bulbasaur e Charmander qual você sofreria mais?\" By: Falei Mamãe 😅😂 19:07"
+      },
+      {
+        "minuto": "19:11",
+        "segundos": 1151,
+        "autor": "@LucasPereira-xx9vr",
+        "likes": 0,
+        "texto": "19:11 eles tomam uma resposta perfeita"
+      },
+      {
+        "minuto": "19:16",
+        "segundos": 1156,
+        "autor": "@rpdm2789",
+        "likes": 0,
+        "texto": "19:16 os caras do mbl tão dizendo que a militância de um indíviduo é maior que a militância de um partido ?"
+      },
+      {
+        "minuto": "19:16",
+        "segundos": 1156,
+        "autor": "@heliocardoso2449",
+        "likes": 0,
+        "texto": "19:16 Essa aqui do Petry foi épica."
+      },
+      {
+        "minuto": "19:16",
+        "segundos": 1156,
+        "autor": "@jessicacancian4804",
+        "likes": 0,
+        "texto": "Mano inacreditável, os caras passando pano pro engenheiro leo. Ótimas perguntas do petri, mas 0 argumentos dos caras, é tudo uma suposição, um exemplo e nada de resposta concreta da pergunta do petri kkkkkkkk\n\nEdit1: 19:"
+      },
+      {
+        "minuto": "19:27",
+        "segundos": 1167,
+        "autor": "@Estefanideoliveira5586",
+        "likes": 35,
+        "texto": "19:27 urgente mamãe falei afirma que tem o poder de blindar alguém de ataques de militantes do mbl, ou seja ele também tem o poder de atacar pessoas com militantes do mbl"
+      },
+      {
+        "minuto": "19:36",
+        "segundos": 1176,
+        "autor": "@alisonsilva4555",
+        "likes": 0,
+        "texto": "19:36 a todo momento o artur ergue o braço desse jeito. Já dão indicios do que eles são 😂😂😂"
+      },
+      {
+        "minuto": "19:36",
+        "segundos": 1176,
+        "autor": "@dodonpa-ray7339",
+        "likes": 0,
+        "texto": "19:36 abaixa essa mão, Arthur"
+      },
+      {
+        "minuto": "19:36",
+        "segundos": 1176,
+        "autor": "@William15937",
+        "likes": 0,
+        "texto": "19:02 \nBeleza pode criticar.\nMas se me causar danos, tá liberado tapa na cara.\n19:36 \nQuem eu gosto não vai ser atacado \n\nNo final é o seguinte:\nEles vão definir a régua de até onde podem ser criticados. Se passou disso,"
+      },
+      {
+        "minuto": "19:40",
+        "segundos": 1180,
+        "autor": "@The_Weeezard",
+        "likes": 0,
+        "texto": "19:40 começa o melhor corte que o Nando Moura poderia pedir"
+      },
+      {
+        "minuto": "19:40",
+        "segundos": 1180,
+        "autor": "@arielmachado6613",
+        "likes": 4,
+        "texto": "19:40 PQP PETRY Q LAPADA SECA KKKKKKKKKKK"
+      },
+      {
+        "minuto": "19:40",
+        "segundos": 1180,
+        "autor": "@rodrigo16638",
+        "likes": 0,
+        "texto": "19:40 kkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "19:40",
+        "segundos": 1180,
+        "autor": "@lucasfarias369",
+        "likes": 1,
+        "texto": "19:40 BRUTAL KKKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "19:40",
+        "segundos": 1180,
+        "autor": "@DiegoSilva-mx5qs",
+        "likes": 1,
+        "texto": "19:40  Petry foi generoso de falar 90% da militância. E o Artur tem coragem de falar que é 3% 😂😂😂"
+      },
+      {
+        "minuto": "19:40",
+        "segundos": 1180,
+        "autor": "@lucastavares7767",
+        "likes": 0,
+        "texto": "19:40, mamae falei é muito canalha nessa fala, quando o cara sentado ao lado dele falou mal da esposa do Nando junto com outro cara do mbl em uma live, canalhice demais 🤦‍♂️"
+      },
+      {
+        "minuto": "19:40",
+        "segundos": 1180,
+        "autor": "@luispaulopossi6759",
+        "likes": 0,
+        "texto": "19:40 O Arthur subestima a imbecilidade de um militante"
+      },
+      {
+        "minuto": "19:41",
+        "segundos": 1181,
+        "autor": "@fsxxt",
+        "likes": 2,
+        "texto": "19:41 KKKKKKKKKKKKKKKKKK petry quebrou o vid inteiro, mas aq pqp kkkkkkk rachei"
+      },
+      {
+        "minuto": "19:41",
+        "segundos": 1181,
+        "autor": "@arnaldocostabr",
+        "likes": 1,
+        "texto": "19:41 \"se vc eh meilitante do mbl e vc ataca onforp intimo de uma pessoa que critica, vc eh um imbecil\"\n\nos caras atacaram \n\n- o nando, chamando de travequeiro, \n\n- a mulher do nando, quando imitaram ela fazendo vozinha "
+      },
+      {
+        "minuto": "19:41",
+        "segundos": 1181,
+        "autor": "@joaor5602",
+        "likes": 0,
+        "texto": "19:41 😂😂😂😂😂😂😂😂"
+      },
+      {
+        "minuto": "19:42",
+        "segundos": 1182,
+        "autor": "@RodrigoCc-yx7mc",
+        "likes": 1,
+        "texto": "19:42 Marcelo brigadeiro vive no X atacando o foro íntimo das pessoas. O cara só isso no X 🤷🏻‍♂️"
+      },
+      {
+        "minuto": "19:42",
+        "segundos": 1182,
+        "autor": "@ricardopalu3580",
+        "likes": 0,
+        "texto": "19:42 \"se vc é um militante.. e ataca o foro íntimo de uma pessoa..vc é um retardado\"\n\ncomo explicar oque vcs falam da família do Nando então?"
+      },
+      {
+        "minuto": "19:45",
+        "segundos": 1185,
+        "autor": "@rainmakerdesigner",
+        "likes": 0,
+        "texto": "19:45 a cara do mandato 😂😂😂😂"
+      },
+      {
+        "minuto": "19:47",
+        "segundos": 1187,
+        "autor": "@gradient4003",
+        "likes": 1,
+        "texto": "19:47 \"Então caiu 90% da militância.\" MANO ISSO PARECEU UMA TIRADA DIRETO DE UMA NARRAÇÃO DO TODO MUNDO ODEIA O CHRIS, RACHEI PACAS!!!"
+      },
+      {
+        "minuto": "19:48",
+        "segundos": 1188,
+        "autor": "@OFFilip7",
+        "likes": 0,
+        "texto": "19:48 acabou o MBL ksksksks"
+      },
+      {
+        "minuto": "19:48",
+        "segundos": 1188,
+        "autor": "@Mordekaidebotas",
+        "likes": 1,
+        "texto": "Foi engraçado esse momento 19:48 aHUAHEUAHEUAHEUAE"
+      },
+      {
+        "minuto": "19:48",
+        "segundos": 1188,
+        "autor": "@kevin_natta",
+        "likes": 28,
+        "texto": "19:48 dei uma risada sincera nesse momento kkkkkkkkkk"
+      },
+      {
+        "minuto": "19:49",
+        "segundos": 1189,
+        "autor": "@jonathandeandrade9312",
+        "likes": 0,
+        "texto": "19:49 Mano kkkkkkkkkkkkkkk acabou com os caras"
+      },
+      {
+        "minuto": "19:49",
+        "segundos": 1189,
+        "autor": "@vitornardez",
+        "likes": 0,
+        "texto": "19:49 KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "19:50",
+        "segundos": 1190,
+        "autor": "@Qetuo1000",
+        "likes": 0,
+        "texto": "19:50 olha a carinho do gordinho pensando “ Arthur cala a boca que eu ataquei a família do Nando “ 😂😂😂😂😂"
+      },
+      {
+        "minuto": "19:56",
+        "segundos": 1196,
+        "autor": "@enzofernandescipresso4014",
+        "likes": 0,
+        "texto": "os caras gostam dos 3% 19:56"
+      },
+      {
+        "minuto": "20:00",
+        "segundos": 1200,
+        "autor": "@regotoabel",
+        "likes": 0,
+        "texto": "20:00 falar mal do mbl nas redes sociais é sobre hater até não poder mais. Os caras sem uma milícia digital."
+      },
+      {
+        "minuto": "20:00",
+        "segundos": 1200,
+        "autor": "@sixsb1742",
+        "likes": 1,
+        "texto": "20:00 engraçado nem 3% né? e aquele video do renan santos cheio de militante do mbl na rua dizendo que se a mina não fizesse algo ela iria ser estuprada? KKKKKKKKKKKKK mente que nem sente"
+      },
+      {
+        "minuto": "20:13",
+        "segundos": 1213,
+        "autor": "@Estefanideoliveira5586",
+        "likes": 1,
+        "texto": "20:13 mamãe falei afirma que Nando Moura e mais gordo que engenheiro leo"
+      },
+      {
+        "minuto": "20:18",
+        "segundos": 1218,
+        "autor": "@IarleyVasconcelos-h8q",
+        "likes": 0,
+        "texto": "20:18 como caralhos o engenheio leo e menor que o nando moura mano, o cara mentindo caralhamente,o fdp do eng leo é dinossauro na internet,o cara nunca ouviu falar de consoles e jogos brasil,"
+      },
+      {
+        "minuto": "20:18",
+        "segundos": 1218,
+        "autor": "@malphiz",
+        "likes": 0,
+        "texto": "Desculpa petri, parei em 20:18, esses cara não admite que errou e que eles estão errado nessa história, toda hora tem um “eu concordo, MAS”."
+      },
+      {
+        "minuto": "20:32",
+        "segundos": 1232,
+        "autor": "@lucashide1731",
+        "likes": 1,
+        "texto": "20:32 É só dar o sinal... já pegou os costumes mesmo kkk"
+      },
+      {
+        "minuto": "20:35",
+        "segundos": 1235,
+        "autor": "@GroomingLostAndre",
+        "likes": 1,
+        "texto": "convido vocês ao 20:35 até 20:45"
+      },
+      {
+        "minuto": "20:35",
+        "segundos": 1235,
+        "autor": "@FredericoOliveira-d8o",
+        "likes": 0,
+        "texto": "Do minuto 20:35 até 20:39 o Mamãe falei mostra o que é o MBL em um gesto"
+      },
+      {
+        "minuto": "20:36",
+        "segundos": 1236,
+        "autor": "@AfroKBT",
+        "likes": 0,
+        "texto": "20:36 Calma mamaefalei você tá muito nervoso"
+      },
+      {
+        "minuto": "20:36",
+        "segundos": 1236,
+        "autor": "@Lucascyber28",
+        "likes": 0,
+        "texto": "20:36 sabor nazismo 😅"
+      },
+      {
+        "minuto": "20:36",
+        "segundos": 1236,
+        "autor": "@Kronem725",
+        "likes": 0,
+        "texto": "20:36 abaixa essa mão kkkkk"
+      },
+      {
+        "minuto": "20:39",
+        "segundos": 1239,
+        "autor": "@matheusholyb",
+        "likes": 0,
+        "texto": "20:39 ⚫🔴🟡"
+      },
+      {
+        "minuto": "20:39",
+        "segundos": 1239,
+        "autor": "@FredericoOliveira-d8o",
+        "likes": 0,
+        "texto": "Do minuto 20:35 até 20:39 o Mamãe falei mostra o que é o MBL em um gesto"
+      },
+      {
+        "minuto": "20:39",
+        "segundos": 1239,
+        "autor": "@92William92",
+        "likes": 0,
+        "texto": "20:39 e esse bracinho suspeito ? 😂😂😂😂"
+      },
+      {
+        "minuto": "20:44",
+        "segundos": 1244,
+        "autor": "@victorpavanello3605",
+        "likes": 0,
+        "texto": "20:44 o mamãe falei fazendo sinal do nazismo :o"
+      },
+      {
+        "minuto": "20:45",
+        "segundos": 1245,
+        "autor": "@GroomingLostAndre",
+        "likes": 1,
+        "texto": "convido vocês ao 20:35 até 20:45"
+      },
+      {
+        "minuto": "20:55",
+        "segundos": 1255,
+        "autor": "@NILDOFILHON",
+        "likes": 0,
+        "texto": "20:55 isso acontece com todo mundo que é atacado do MBL"
+      },
+      {
+        "minuto": "20:59",
+        "segundos": 1259,
+        "autor": "@alexfelipe5305",
+        "likes": 0,
+        "texto": "20:59 o cara esqueceu que o mbl já fez merda com Petry e meteu a pior analogia do mundo"
+      },
+      {
+        "minuto": "21:00",
+        "segundos": 1260,
+        "autor": "@gustavomacuco",
+        "likes": 0,
+        "texto": "21:00 \"isso não vai acontecer\", mas já estava acontecendo, os dois \"defendendo\", a atitude do engenheiro kkkkkkkkk"
+      },
+      {
+        "minuto": "21:03",
+        "segundos": 1263,
+        "autor": "@Qetuo1000",
+        "likes": 0,
+        "texto": "21:03 agora o Nando Moura é relevante ???? Eles não dizem que o Nando é um irrelevante que fica dentro do quarto falando merda ????"
+      },
+      {
+        "minuto": "21:04",
+        "segundos": 1264,
+        "autor": "@sr4mad",
+        "likes": 0,
+        "texto": "21:04 O CANHÃO DO NANDO MOURA É MAIOR Q O DELE KKKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "21:05",
+        "segundos": 1265,
+        "autor": "@Estefanideoliveira5586",
+        "likes": 1,
+        "texto": "21:05 urgente mamato golpista e Petry afirmao que o \"canhão\" de Nando Moura e muito maior.\nObservação: como eles sabem disso e um mistério"
+      },
+      {
+        "minuto": "21:10",
+        "segundos": 1270,
+        "autor": "@gustavoantonio1271",
+        "likes": 1,
+        "texto": "21:10 fazendo parte de \"canhão\" eu sou inscrito do Nando mesmo não vendo todos os vídeos, posso falar com propriedade que o canhão dele não tem potencia,  kkkkkk (papo estranho) o público dele é só de crente e se tiver g"
+      },
+      {
+        "minuto": "21:10",
+        "segundos": 1270,
+        "autor": "@Kimberly-c4q6u",
+        "likes": 7,
+        "texto": "21:10  já puniram já , o mbl entrou na justiça para tirar mais de 51 vídeos do canal dele , vídeos que fazem críticas ao mbl , capaz deles fazerem você tirar até esse vídeo aí de tanto que eles apanharam 😂😂😂😂"
+      },
+      {
+        "minuto": "21:29",
+        "segundos": 1289,
+        "autor": "@Thiago_ne_Torres",
+        "likes": 0,
+        "texto": "21:29 Não é ingenuidade, é o método dos tiranos, morra negando e crie sua própria narrativa. Infelizmente o MBL se tornou isso, sínicos, sedentos por poder."
+      },
+      {
+        "minuto": "21:43",
+        "segundos": 1303,
+        "autor": "@Omnetto__",
+        "likes": 0,
+        "texto": "21:43 a turma do Nando é muito pior Petry. O pessoal do MBL preza mais por ética, pensamento crítico e educação. E o Nando?\n\nE além do mais. Que outra opção pra votar tem Petry? Isso te importa quanto? Na verdade não mui"
+      },
+      {
+        "minuto": "21:52",
+        "segundos": 1312,
+        "autor": "@muzenn1862",
+        "likes": 1,
+        "texto": "21:52 completamente diferente. O Nando não tá disputando cargos nem pedindo votos, você defender alguém pq quer que ele assuma determinado cargo/defender alguém pq gosta das opiniões da pessoa é totalmente diferente"
+      },
+      {
+        "minuto": "21:55",
+        "segundos": 1315,
+        "autor": "@c_couto",
+        "likes": 0,
+        "texto": "21:55 feições vilanescas"
+      },
+      {
+        "minuto": "22:02",
+        "segundos": 1322,
+        "autor": "@mfcmatheus1",
+        "likes": 0,
+        "texto": "22:02 impressionante como o Arthur não considera NENHUM dado da realidade, só o que vale são as abstrações dele kkkkkkk que bizarro"
+      },
+      {
+        "minuto": "22:07",
+        "segundos": 1327,
+        "autor": "@AvozDoPensar",
+        "likes": 0,
+        "texto": "22:07 sera mesmo? e as peguntas feitas em live que voces não responderam atér hj e foram completamente otarios?"
+      },
+      {
+        "minuto": "22:08",
+        "segundos": 1328,
+        "autor": "@marcelobecker",
+        "likes": 1,
+        "texto": "4:35 \"tem a minha fé pública\" os caras mentem pra caralho a toda hora... 6:49 a cara de alegria por escutar que está colocando medo... 12:07 \"pq a gente é autentico, não planeja e fala merda\" o plano é falar as merdas na"
+      },
+      {
+        "minuto": "22:10",
+        "segundos": 1330,
+        "autor": "@Ser_Ai-72",
+        "likes": 2,
+        "texto": "Cara, parabens, vc n deitou pros caras, o bizarro é eles falando na cara dura que a militância é de boas, NO MESMO DIA, a militancia tava em peso te xingando nas redes. Na proxima tu tem q ir munido, tirar print e por na"
+      },
+      {
+        "minuto": "22:10",
+        "segundos": 1330,
+        "autor": "@alexandrealencarmolina",
+        "likes": 0,
+        "texto": "22:10 eu confirmo que não cobrariam, esqueceu que no mesmo país existe lulistas e Bolsonaristas??"
+      },
+      {
+        "minuto": "22:12",
+        "segundos": 1332,
+        "autor": "@irineu3770",
+        "likes": 1,
+        "texto": "Esse vídeo é muito bom 😂😂😂\n22/06/26 22:12"
+      },
+      {
+        "minuto": "22:16",
+        "segundos": 1336,
+        "autor": "@paablo_vieira",
+        "likes": 0,
+        "texto": "22:16 \"O MBL é uma máquina de destruição de pessoas?\" \n\nSIM!"
+      },
+      {
+        "minuto": "22:40",
+        "segundos": 1360,
+        "autor": "@thiagooliveira4315",
+        "likes": 0,
+        "texto": "22:40 o desconforto TOTAL, querendo sumir dali, pois sabem quão podre é esse partido... Surgiram como salvação, porém vai ser difícil eles próprios se salvarem."
+      },
+      {
+        "minuto": "22:50",
+        "segundos": 1370,
+        "autor": "@tiozetsugamestm3262",
+        "likes": 0,
+        "texto": "22:50 Exemplo mais claro que isso é o pessoal do próprio MBL que quando saiu nem precisou o partido direcionar o ataque, os próprios militantes criaram \"fics\" da cabeça deles pra falar mal dessa galera."
+      },
+      {
+        "minuto": "22:55",
+        "segundos": 1375,
+        "autor": "@mastinho6761",
+        "likes": 1,
+        "texto": "22:55 Mano..."
+      },
+      {
+        "minuto": "23:00",
+        "segundos": 1380,
+        "autor": "@ElioRedSS",
+        "likes": 0,
+        "texto": "23:00, a diferença é enorme, os cara não se dão conta que um partido político tem dinheiro, mesmo o vereador lá no fundo da grota pode encher o gabinete de acessor pago pra atacar, um Youtuber depende dos seus inscritos "
+      },
+      {
+        "minuto": "23:00",
+        "segundos": 1380,
+        "autor": "@dragogoulartmasirevic1621",
+        "likes": 0,
+        "texto": "23:00 o Joãozinho da Democracia Cristã pede voto e promete mil e uma coisas, o nando, mesmo tendo mais visibilidade ele NÃO é um político. Se os dois me atacarem, o nando como influenciador repercute muito mais, logo eu "
+      },
+      {
+        "minuto": "23:07",
+        "segundos": 1387,
+        "autor": "@kaioanderson5676",
+        "likes": 1,
+        "texto": "Petry é o primeiro cara que vejo calar o Artur do Val no sentido \"IIIIIh rapaz e agora\" 23:07"
+      },
+      {
+        "minuto": "23:16",
+        "segundos": 1396,
+        "autor": "@Filhote24022012",
+        "likes": 0,
+        "texto": "Parece que o Petry pegou um caso isolado (do leo bater e depois falar merda na live) pra generalizar e não é bem assim... Momento em que da pra ver o petry insistindo na conversa furada que ele tenta sustentar 23:16"
+      },
+      {
+        "minuto": "23:20",
+        "segundos": 1400,
+        "autor": "@Estefanideoliveira5586",
+        "likes": 1,
+        "texto": "23:20 urgente mamãe falei e mamato golpista afirmam que Nando Moura e mais poderoso que um político cristão ou seja Nando Moura e ateu"
+      },
+      {
+        "minuto": "23:30",
+        "segundos": 1410,
+        "autor": "@PedroAugustoPHS",
+        "likes": 0,
+        "texto": "23:30 Nicolas Ferreira já foi um \"vereadorzinho\" de Minas Gerais, se o esquema do partido estiver alinhado ao vereador o partido ajuda"
+      },
+      {
+        "minuto": "23:34",
+        "segundos": 1414,
+        "autor": "@Estefanideoliveira5586",
+        "likes": 2,
+        "texto": "23:34 urgente Pedry persuade  população para tomar o poder afirmando que o país e nosso"
+      },
+      {
+        "minuto": "23:35",
+        "segundos": 1415,
+        "autor": "@orlandosbfz",
+        "likes": 0,
+        "texto": "23:35 continua sendo um político ou partido contra cidadão.  Não importa se esse cidadão é figura pública e tem influência ou não.  Patéticos! Vamos questionar tudo, menos o MBL"
+      },
+      {
+        "minuto": "23:35",
+        "segundos": 1415,
+        "autor": "@nicolasoliveira9939",
+        "likes": 0,
+        "texto": "23:35 \"entao o pais é nosso\" sim petry, se o MBL abrir hoje a virginia para presidente, com o pose do rodo pra vice, eles vencem por 80%..."
+      },
+      {
+        "minuto": "23:50",
+        "segundos": 1430,
+        "autor": "@gustavomacuco",
+        "likes": 0,
+        "texto": "23:50 Mamãe viajei tentou dar 300 exemplos, nenhum encaixou, pq o Engenheiro Léo, não é pequeno, está no MBL, tentando sair de todo jeito, mas não conseguiu sair de nenhuma, só pra os militantes do MBL mesmo kkkkk"
+      },
+      {
+        "minuto": "23:50",
+        "segundos": 1430,
+        "autor": "@hatedsix",
+        "likes": 0,
+        "texto": "23:50 : Ciro Gomes deu um tapa na cara de um maluco e achei LINDO\n\n\n00:00 Mas veja bem nosso partido n tem disso de violência \n\n\n\n\nOs caras nao sao homens nem de sustentar a própria machesa"
+      },
+      {
+        "minuto": "23:50",
+        "segundos": 1430,
+        "autor": "@Lirowxz",
+        "likes": 0,
+        "texto": "Pior é nos 23:50, o cara ta comparando um vereador de uma cidade pequena com um canditado à deputado estadual de SP KKKKKKKKKKKKKKKKKK (que é o lugar que o renan fez 10%)"
+      },
+      {
+        "minuto": "23:50",
+        "segundos": 1430,
+        "autor": "@Estefanideoliveira5586",
+        "likes": 1,
+        "texto": "23:50 mano o mamãe falei tá o podcast inteiro pegando vereador jornalista enfluencer em ums exemplos sem pé e nem cabeça só para provar um ponto que não existe"
+      },
+      {
+        "minuto": "23:51",
+        "segundos": 1431,
+        "autor": "@mfcmatheus1",
+        "likes": 0,
+        "texto": "23:51 sempre uma abstração kkkkkkk"
+      },
+      {
+        "minuto": "23:55",
+        "segundos": 1435,
+        "autor": "@andrehrocioli",
+        "likes": 0,
+        "texto": "23:55 o Arthur querendo fazer uma analogia, com um político pequeno com o Nando Moura, sendo que ele que é basicamente fundador do partido missão, está aí já enchendo o saco… claro que é perigoso mexer com partido."
+      },
+      {
+        "minuto": "23:59",
+        "segundos": 1439,
+        "autor": "@Musashi.1350",
+        "likes": 0,
+        "texto": "23:59 \n\nO cara é tão sem noção nos exemplos, que ele tá comparando o Leo (que tem canal no YouTube, tem militância e tem visibilidade), com quem não tem!\n\n\"João Cidadão\" pode não ter tanta visibilidade quanto um Nando Mo"
+      },
+      {
+        "minuto": "23:59",
+        "segundos": 1439,
+        "autor": "@ffelipecabral",
+        "likes": 0,
+        "texto": "23:59 - Vamos fazer igual PT e Bolsonaro, somos os corretos, é só MBL e mais nada está correto, só nos temos a solução.\n00:00 -  MBL não tem militância de atacar pessoas."
+      },
+      {
+        "minuto": "24:01",
+        "segundos": 1441,
+        "autor": "@alexfelipe5305",
+        "likes": 0,
+        "texto": "24:01 sim"
+      },
+      {
+        "minuto": "24:37",
+        "segundos": 1477,
+        "autor": "@LanceDeOuroTV",
+        "likes": 0,
+        "texto": "24:37 ( Vai Apanhar Sim )"
+      },
+      {
+        "minuto": "24:44",
+        "segundos": 1484,
+        "autor": "@waynestatic396",
+        "likes": 0,
+        "texto": "24:44 eles tão enchendo a poha do saco pq queriam instigar o Petry a falar que os inscritos do Nando causam um efeito mais devastador que a militância do MBL 😂😂😂😂😂 o Gnomo insistindo até as últimas com suas analogias fal"
+      },
+      {
+        "minuto": "24:45",
+        "segundos": 1485,
+        "autor": "@Estefanideoliveira5586",
+        "likes": 0,
+        "texto": "24:45 urgente Petry volta a afirmar que \"canhão\" de Nando Moura e realmente muito maior que demais"
+      },
+      {
+        "minuto": "24:54",
+        "segundos": 1494,
+        "autor": "@jhonferreiradamaia5516",
+        "likes": 0,
+        "texto": "18:23 essa parte ganhou o debate👏🏻👏🏻👏🏻 24:54 nessa também"
+      },
+      {
+        "minuto": "25:35",
+        "segundos": 1535,
+        "autor": "@aoodjean",
+        "likes": 0,
+        "texto": "25:35 aqui ele pegou no pulo😂"
+      },
+      {
+        "minuto": "25:58",
+        "segundos": 1558,
+        "autor": "@andersonneo9749",
+        "likes": 1,
+        "texto": "25:58 caraca essa ilustração do Arthur do Petri atacando uma padaria extremamente semelhante ao Mbl atacando uma mulher que faz pudim pra revender. Lembram que isso aconteceu? Ele ia usar algo que o próprio mbl pra poder"
+      },
+      {
+        "minuto": "25:58",
+        "segundos": 1558,
+        "autor": "@EstevaoGSR",
+        "likes": 0,
+        "texto": "25:58 KKKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "25:59",
+        "segundos": 1559,
+        "autor": "@Eetfukk00",
+        "likes": 0,
+        "texto": "25:59 ele fez de novo😭😭😭🔥"
+      },
+      {
+        "minuto": "26:00",
+        "segundos": 1560,
+        "autor": "@PedroAugustoPHS",
+        "likes": 0,
+        "texto": "26:00 A cara do Batista kkkkkkkkkkkkkkk\n\"pqp Arthur, padaria cara, pqp que exemplo bosta\""
+      },
+      {
+        "minuto": "26:00",
+        "segundos": 1560,
+        "autor": "@ElPsyVega",
+        "likes": 1,
+        "texto": "Estamos a 0 dias sem que um direitista mencione a lendária Padaria Hipotética em um debate 26:00"
+      },
+      {
+        "minuto": "26:00",
+        "segundos": 1560,
+        "autor": "@waynestatic396",
+        "likes": 0,
+        "texto": "26:00 perfeito mencionar a padaria, agora fala sobre a mulher que vende pudim que o Renan Santos vulgo dentinho podre escrachou falando mal do trabalho dela??? Isso vc obviamente vai falar que não viu né? Só vê o que lhe"
+      },
+      {
+        "minuto": "26:00",
+        "segundos": 1560,
+        "autor": "@renard3685",
+        "likes": 47,
+        "texto": "26:00 me lembrou uma história de uma certa vendedora de pudim...."
+      },
+      {
+        "minuto": "26:00",
+        "segundos": 1560,
+        "autor": "@caiofaznada",
+        "likes": 0,
+        "texto": "Fraquíssimos! os caras querem ganhar no \"argumento\" pelo cansaço, \"não vc não entendeu... vamo lá\".\nTosco demais! Tomem cuidado ao comentar pra não serem processados ou agredidos, pois segundo o próprio Arthur mamãe fale"
+      },
+      {
+        "minuto": "26:02",
+        "segundos": 1562,
+        "autor": "@amBIULAivabou",
+        "likes": 0,
+        "texto": "26:02 cqd: analogy is my passion."
+      },
+      {
+        "minuto": "26:03",
+        "segundos": 1563,
+        "autor": "@virson7877",
+        "likes": 0,
+        "texto": "26:03 \nAí vc é o mamãe falei.. \nVc fala mal de vendedor de curso de pudim.."
+      },
+      {
+        "minuto": "26:03",
+        "segundos": 1563,
+        "autor": "@Mehtthew",
+        "likes": 0,
+        "texto": "26:03 O fetiche que neoliberal tem com Padarias não ta escrito no papel hein, toda analogia gira entorno do padeiro, potamierd... Um panificador tem um peso pra um neoliberal como de Lenin tem pros comuna, num é possibil"
+      },
+      {
+        "minuto": "26:03",
+        "segundos": 1563,
+        "autor": "@Estefanideoliveira5586",
+        "likes": 1,
+        "texto": "26:03  urgente Petry afirma que padaria vende mortadela de feto"
+      },
+      {
+        "minuto": "26:05",
+        "segundos": 1565,
+        "autor": "@brenoramos1509",
+        "likes": 1,
+        "texto": "26:05 baixou a cabeça denovo, não guentou a vergonha 😂😂😂😂😂😂"
+      },
+      {
+        "minuto": "26:05",
+        "segundos": 1565,
+        "autor": "@Gusttavo1967",
+        "likes": 0,
+        "texto": "26:05 kkk isso foi  genial"
+      },
+      {
+        "minuto": "26:05",
+        "segundos": 1565,
+        "autor": "@WagnerAlfaro4337",
+        "likes": 0,
+        "texto": "26:05 daqui pro final tacou o foda-se e ligou o modo Petry KKKKKKKKKKKKKKKKKKKKKKKKKKK porra de padaria cara KKKKKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "26:07",
+        "segundos": 1567,
+        "autor": "@isabelramalho12",
+        "likes": 0,
+        "texto": "Pãozinho, bolos e abortinhos ? 26:07"
+      },
+      {
+        "minuto": "26:12",
+        "segundos": 1572,
+        "autor": "@Estefanideoliveira5586",
+        "likes": 1,
+        "texto": "26:12 que piada?????? Não entendi"
+      },
+      {
+        "minuto": "26:14",
+        "segundos": 1574,
+        "autor": "@JeffersonNog",
+        "likes": 0,
+        "texto": "26:14 pq liberal gosta tanto de padaria??? Eles estão comparando um partido político com uma padaria de esquina?"
+      },
+      {
+        "minuto": "26:16",
+        "segundos": 1576,
+        "autor": "@julianaangelo0305",
+        "likes": 0,
+        "texto": "26:16 🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣 🥯 🥯🥯🥖🥖🥖🥨🥨🥨🍞🍞🥯🥐🥯🥯 \nPróxima notícia:\n“Petry leva tapa na cara de Eng Leo por gordofobia”"
+      },
+      {
+        "minuto": "26:20",
+        "segundos": 1580,
+        "autor": "@matheusdesouzaferreira1180",
+        "likes": 1,
+        "texto": "26:20 Não, não é justificável."
+      },
+      {
+        "minuto": "26:20",
+        "segundos": 1580,
+        "autor": "@Estefanideoliveira5586",
+        "likes": 6,
+        "texto": "26:20 urgente Petry será processado por gordofobia igual a o Nando Moura"
+      },
+      {
+        "minuto": "26:22",
+        "segundos": 1582,
+        "autor": "@leonardorodrigues3655",
+        "likes": 0,
+        "texto": "26:22 passei mal aqui pqp KKKKKKKKKKKK"
+      },
+      {
+        "minuto": "26:31",
+        "segundos": 1591,
+        "autor": "@gmaia-asdf",
+        "likes": 0,
+        "texto": "Explicar um comportamento é diferente de justificar um comportamento 26:31.  Foi para além do \"vítimas da sociedade\", que defende que o comportamento como uma sequência de causas e efeitos, não que sejam moralmente justi"
+      },
+      {
+        "minuto": "26:47",
+        "segundos": 1607,
+        "autor": "@KleberNeme",
+        "likes": 38,
+        "texto": "26:47 minutos de pura jantada! É muita hipocrisia dos caras!"
+      },
+      {
+        "minuto": "26:48",
+        "segundos": 1608,
+        "autor": "@tattooalizando3577",
+        "likes": 0,
+        "texto": "26:48 mas o Renato acabou de falar que achou louvável o Ciro ter dado na cara de um CIDADÃO, por que chamou ele de ladrão. kkkkk5"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.97,
+    "h_char_mediana": 4.09,
+    "abaixo_limiar_sintetico": 153,
+    "reacao_afetiva_sem_conteudo": 45
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgzYcCyVaettFmh2P9d4AaABAg",
+        "author": "@MaiconKüster",
+        "author_id": "UC6cALLZLWQGilBFBB0PWAog",
+        "text": "é incrivel como eles se fazem",
+        "likes": 12000,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzAogtzvvuQeQ8ZPe54AaABAg",
+        "author": "@falaajaniel8646",
+        "author_id": "UCuah8qcQSkDcZWjKhBgbgOQ",
+        "text": "\"Vamos questionar tudo, menos o MBL \"",
+        "likes": 5400,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzPVqlSd8jlSlKe-QF4AaABAg",
+        "author": "@David-kk7ev",
+        "author_id": "UCGcYP6fyTBDRGgfacVKOOIQ",
+        "text": "O mamãe falei vê todas as fofocas de subcelebridades mas NUNCA vê as polêmicas que repercutem no próprio partido, muito conveniente",
+        "likes": 5100,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwHN7U2qWIBStmfGMd4AaABAg",
+        "author": "@WarlleiSM196",
+        "author_id": "UCwQmjPPvjtYyHn9PrUMNjBg",
+        "text": "na cara não Petry, eles tem família.",
+        "likes": 4300,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzZFXI7LHkDNB_xtv94AaABAg",
+        "author": "@hugomiranda1785",
+        "author_id": "UCgOy9VkQ7H8lP61FG3hqbHg",
+        "text": "O maior inimigo do MBL é o microfone",
+        "likes": 4000,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzbKOgULznCeWSgCZl4AaABAg",
+        "author": "@fernando0321",
+        "author_id": "UCB4Pv_kYc_iG0fz6MIu4Tyw",
+        "text": "Parabéns viu petry, conversar com esses caras tem que ter muita paciência",
+        "likes": 3600,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx-Y0UX3prm4bmH6oZ4AaABAg",
+        "author": "@joaogabrielwolter4469",
+        "author_id": "UC2ta8dxgdhLqrVpWvHhQqwQ",
+        "text": "Os caras do MBL não sabem de nada, não lembram de nada, não viram nada... Impressionante!",
+        "likes": 3300,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxYix3-OfPM8rmo6nF4AaABAg",
+        "author": "@paulovanzolin",
+        "author_id": "UCwzDiZXOZbwqnGpKLvgc31Q",
+        "text": "Esse Renato é cínico demais. Não teria essa paciência toda. Parabéns, Petry.",
+        "likes": 3000,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwRlC-eMjrvvT7VgI14AaABAg",
+        "author": "@tutucobeatz7372",
+        "author_id": "UCVsHLlLEBE3aE-BXeLRI9Rw",
+        "text": "\"Você acha certo o Candidato bater em um opositor político?\"\n\"Veja bem, tem uma padaria\"",
+        "likes": 2600,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgweDCN2uGqEOLCEmLN4AaABAg",
+        "author": "@HIRASV",
+        "author_id": "UC2oOc0UuhE8q41mj4n1WrzQ",
+        "text": "MANO KKKKKKKKKKKKKKKKKKKKKKKKKKK O PETRY FEZ OS CARAS SE CONTRADIZER AAAAAAAAAAO VIVAAAAASSSOOOOOOOOOOOOOOOOO",
+        "likes": 2400,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzeaM0RIVdNUfIar-94AaABAg",
+        "author": "@RafelLel",
+        "author_id": "UCiMaued8PealHc2FXq49lYg",
+        "text": "MBL sendo especialista em se fazer de doido pensando que você é trouxa kkkkkkkkkkkkkkkkkkkkkkk",
+        "likes": 2200,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwRQpQcT5_WTG9gZBV4AaABAg",
+        "author": "@abeljunior9519",
+        "author_id": "UC0WtBA6IUMSDja-GssZkJRg",
+        "text": "O político Nando Moura foi abordado pelo cidadão comum Eng Léo kkkkkkkkk",
+        "likes": 2000,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxzNrUC9NCxMLRNULh4AaABAg",
+        "author": "@animatube3643",
+        "author_id": "UC33tCkiKpcyK4W4P1MXLimw",
+        "text": "Que surra ! Petry sozinho quebrou as pernas do MBL.",
+        "likes": 1700,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx8TabSu8qkJhAPmb94AaABAg",
+        "author": "@wesleydecarlo-yo4qr",
+        "author_id": "UC76SNem_jwe09wsfhb9n_FQ",
+        "text": "Petry lavou a alma de muitas pessoas, meteu marcha pra cima dos caras e deixou eles sem norte kkkkkkkkkkkkk",
+        "likes": 1500,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugycunl1ORTsDPZQtmJ4AaABAg",
+        "author": "@leopereira5125",
+        "author_id": "UCF7aNipoRCJyHSn_6YLZ9qw",
+        "text": "\"Tá errado bater nas pessoas na rua, mas é que nós somos autênticos de mais\"\n kkkkkkkkkkkkkkkkk vai se fuder cara",
+        "likes": 1300,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx9xe04VxNI6GJYx114AaABAg",
+        "author": "@leandrogp1992",
+        "author_id": "UCA5Y4iK28SFXyX44cmtTbjw",
+        "text": "Rapaz... o MBL não tem mais nenhuma vergonha na cara",
+        "likes": 1100,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw1GQ2ZL7KpO-wS-314AaABAg",
+        "author": "@diegoap0687",
+        "author_id": "UCouSqttuSlSqcf47LFwgCSg",
+        "text": "Caraca, esfregou na cara e deixaram eles em saia justa, parabéns!",
+        "likes": 1100,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzulX16R-Hd9gyjv414AaABAg",
+        "author": "@EmanuelSanches-k5h",
+        "author_id": "UCdUP88-LPXbFrdgTJN9ODSg",
+        "text": "O mal do MBL é achar que podem mentir tranquilamente e ninguém vai perceber.",
+        "likes": 1000,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxQfKznxAK8bGMrGNl4AaABAg",
+        "author": "@f.torres68",
+        "author_id": "UCAJVySKtl5Li_qG9xSA6WMQ",
+        "text": "O nível de mau-caratismos é absurdo",
+        "likes": 771,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxu6hYMmwMXvMc8P1V4AaABAg",
+        "author": "@ftravalon",
+        "author_id": "UCMo1zIGZY-S_CZUP1YpkyXA",
+        "text": "O Arthur se fingindo de besta é inacreditável. O engenheiro Léo disse um monte de absurdos na live do MBL e agora nenhum deles lembra o que foi dito.",
+        "likes": 763,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgykjMf35Fybj5-JfYZ4AaABAg",
+        "author": "@Gorgonoid",
+        "author_id": "UCLfCo17TCjx7qf-JMhQioLQ",
+        "text": "Esses caras são acostumados a a lidar com amebas. Você simplesmente falou o óbvio e eles começam a mentir na cara dura.",
+        "likes": 668,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzarT5HG6bKJZfdGIh4AaABAg",
+        "author": "@pedropenna6843",
+        "author_id": "UCmGwnccVmIf4Mdy5ub6cyGA",
+        "text": "Políticos falando \"vamos tirar a questão política\" é foda.",
+        "likes": 663,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyr9UFywkEIqEN-nrR4AaABAg",
+        "author": "@assistidoryoutube",
+        "author_id": "UCVYg0PXS4gmAbTeXWFpQpHA",
+        "text": "\"Eu SoU aUtEnTiCo\" falou o político com sobrepeso, bobo e cínico..",
+        "likes": 650,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyAZRSO3tjPbZ1NpGl4AaABAg",
+        "author": "@G100bf",
+        "author_id": "UCBY6oNu7ncpCWyDEdDg6bGA",
+        "text": "Se tem MBL sendo desmascarado, tem like",
+        "likes": 644,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzQEY0BhTYtMLxy8_V4AaABAg",
+        "author": "@arthur_tavais",
+        "author_id": "UCVdxXrM6ZJ3POBBZ3oIK4dw",
+        "text": "26 minutos do Petry AMASSANDO só com argumentos, sem subir tom nem nada e os caras mentindo e agindo com um cinismo absurdo, achando que todo mundo é otário.",
+        "likes": 621,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgzA_G-wqCBaDUnfJWx4AaABAg",
+        "author": "@Tvclipz26",
+        "author_id": "UC8TTVUes1z4rZ0pG9SjF74w",
+        "text": "17:02 \nFodasse que o Nando Moura é maior que o geleia, ele não representa e pede votos pra ngm…\nÉ totalmente diferente.",
+        "likes": 239,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzcHSQbkALu4fc_ffR4AaABAg",
+        "author": "@omoxila",
+        "author_id": "UCvCCNVyd21EzepI0QI3Jmew",
+        "text": "11:33 \"a gente nunca incentiva isso\" literalmente o cara ficou falando que o Engenheiro devia bater mais que foi pouco kakakkakaka",
+        "likes": 135,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyGzGnr5A1NJI9LUg94AaABAg",
+        "author": "@luluzinho5092",
+        "author_id": "UCdeU_nzYkd6JM8JAtUQ-Chg",
+        "text": "0:42 o instinto mais primitivo",
+        "likes": 83,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwVd-2w6U4-GVIQo114AaABAg",
+        "author": "@melquicarvalho",
+        "author_id": "UCIgXe0852PJvzAuDtyNMxUw",
+        "text": "06:00 Um cidadão comum é mais político do que o cara que tem um partido político?? 😂😂😂 Os caras são uma piada pronta",
+        "likes": 77,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzq1FKY-r7YX3tpsfZ4AaABAg",
+        "author": "@arthurfpinheiro",
+        "author_id": "UCRSlhkrCBzmhUQarNtGjWSA",
+        "text": "14:48 \"Esquece o mérito\" (Falei, Mamãe)",
+        "likes": 55,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx8iIvvKhMcyOs2wLZ4AaABAg",
+        "author": "@renard3685",
+        "author_id": "UCPZCP5o74rpdlCQqp9_oJyQ",
+        "text": "26:00 me lembrou uma história de uma certa vendedora de pudim....",
+        "likes": 47,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzxLImI17XHE0tw7994AaABAg",
+        "author": "@KleberNeme",
+        "author_id": "UCevhKy3GCY-y8ROcfCDE7zg",
+        "text": "26:47 minutos de pura jantada! É muita hipocrisia dos caras!",
+        "likes": 38,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzh7CSA4cMnMoyWlhh4AaABAg",
+        "author": "@Estefanideoliveira5586",
+        "author_id": "UC9R9IcPBa2n6uXXvn1eqEUQ",
+        "text": "19:27 urgente mamãe falei afirma que tem o poder de blindar alguém de ataques de militantes do mbl, ou seja ele também tem o poder de atacar pessoas com militantes do mbl",
+        "likes": 35,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw5W-NjW7gJdxxkKgZ4AaABAg",
+        "author": "@nelsoneder",
+        "author_id": "UCyM5xi6STVHpDoYk_yJz-jA",
+        "text": "16:17 Não seria o CARA que destroi sua propria vida com suas proprias afirmações eugenistas em LIVE?",
+        "likes": 29,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwrzj5MZFC_Pk8Tc_l4AaABAg",
+        "author": "@kevin_natta",
+        "author_id": "UCHO8L9pj4hKN9HdDkXp80UQ",
+        "text": "19:48 dei uma risada sincera nesse momento kkkkkkkkkk",
+        "likes": 28,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyw4lIPJRiik6Q9Im14AaABAg",
+        "author": "@marcelo.lanfra_1",
+        "author_id": "UCpaokuuK6CzvgTdnJzHPecA",
+        "text": "12:00 - \"... a gente é muito autêntico em tudo que a gente faz, eu faço live, todos os dias,  sem nenhum script\" bro vocês são assim normalmente? Isso é terrivel",
+        "likes": 26,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzuYX_mCWQYhlBxjSZ4AaABAg",
+        "author": "@MuriloPasha",
+        "author_id": "UCp70VxXz5y9gXR4Q63a2jYg",
+        "text": "2:02 qndo o Ciro Gomes deu soco no estômago do Artur Ucrânia, ele estava certo?😂😂😂",
+        "likes": 22,
+        "timestamp": 1785369600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyUid8ZIm_XOECV2mV4AaABAg",
+        "author": "@Soulfuria117",
+        "author_id": "UClvluIEmNBpPKkBcdAKnWwA",
+        "text": "10:45 mas é exatamente oq tá no livro amarelo kkkkk",
+        "likes": 20,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgybL9q448BIp0sZqCF4AaABAg",
+        "author": "@Caio-gc5sx",
+        "author_id": "UCcGWexXsq5kSsyfAUPJ2TLw",
+        "text": "5:54 como são cínicos",
+        "likes": 19,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz_WMUkcgEpfUvBoD54AaABAg",
+        "author": "@luan.assis2020",
+        "author_id": "UCwcTWMpjfd95PR1Sdz7Exvg",
+        "text": "7:30 Meu Deus, o Petry enrabou os caras e os fãs do MBL ainda postaram cortes.",
+        "likes": 18,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy-LUcS4i3RJPWC_694AaABAg",
+        "author": "@Kennedy121",
+        "author_id": "UCwDLl1noXHn2plfzJ8VEWYg",
+        "text": "2:05 kkkk os mesmos caras que levaram um tapa do Ciro e saíram chorando",
+        "likes": 15,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz0GZEX_QS-zuw_a0h4AaABAg",
+        "author": "@spad0ni",
+        "author_id": "UCLly2tp--hJNd0tdccaEBsA",
+        "text": "19:00 Petry vc é um incrível, a forma em que você faz eles cairem na própria mentira é digno de prêmio",
+        "likes": 15,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx1BUurqzRen86mz9x4AaABAg",
+        "author": "@BrunuAquino",
+        "author_id": "UCBnognUdocZ6EDdysNfpWYQ",
+        "text": "8:07 o mundo inteiro ouviu o que o Engeleia falou, menos o Guinomo!! Sao muito dissimulados mesmo!",
+        "likes": 15,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyujuEmuMNAU4kiAKd4AaABAg",
+        "author": "@douglasclezar3996",
+        "author_id": "UCCDT8j9mnOjI6LPS2T3-mFA",
+        "text": "1:53 eu tinha certeza de que ele ia falar daquele vídeo em que o Ciro dá um pescotapa no Mamãe Falei, hahahaha",
+        "likes": 12,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyKJ_yxWQ2bzUYwvr54AaABAg",
+        "author": "@BrunoHenrique-sb3kz",
+        "author_id": "UCWU-TwlddHeK3D1jzzpj92Q",
+        "text": "O cara que o Ciro deu o tapa, foi o proprio mamae falei 2:01",
+        "likes": 12,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxhoU9UKzrWGHmDzAl4AaABAg",
+        "author": "@RomeuViola",
+        "author_id": "UCdXtBJ3r4PMbz4pd1RdNG5w",
+        "text": "Só faltou isso: \"Imagina você ser o Pikachu e é ostilizado pelo Bulbasaur e Charmander qual você sofreria mais?\" By: Falei Mamãe 😅😂 19:07",
+        "likes": 11,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy8RmRTMyANJAESOip4AaABAg",
+        "author": "@jumutano",
+        "author_id": "UCl_Fjp7SdnTnOzYNm-R8Qbg",
+        "text": "11:00 os cara fazendo escárnio com o Petry, bad vibe, os dois entenderam o que o petry falou e tava fazendo ele de doido",
+        "likes": 10,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxQBFst0aEyvClwcwp4AaABAg",
+        "author": "@nelsoneder",
+        "author_id": "UCyM5xi6STVHpDoYk_yJz-jA",
+        "text": "5:57 FOI LITERALMENTE ISSO KKKKKKKKKKK",
+        "likes": 8,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzbKOgULznCeWSgCZl4AaABAg.AYNP6PSUEhCAYNUxIMWdvi",
+        "author": "@luluzinho5092",
+        "author_id": "UCdeU_nzYkd6JM8JAtUQ-Chg",
+        "text": "15:26 esse Renato é muito alienado, a cara que ele faz",
+        "likes": 8,
+        "timestamp": 1782777600,
+        "parent_id": "UgzbKOgULznCeWSgCZl4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx_R9n4bycIAzpGovV4AaABAg",
+        "author": "@Kimberly-c4q6u",
+        "author_id": "UCXR3RauEIVUx13m2MPOVmJw",
+        "text": "21:10  já puniram já , o mbl entrou na justiça para tirar mais de 51 vídeos do canal dele , vídeos que fazem críticas ao mbl , capaz deles fazerem você tirar até esse vídeo aí de tanto que eles apanharam 😂😂😂😂",
+        "likes": 7,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "Ugww9gEJSFu6NxZF0VF4AaABAg.AYNR9TC1aAaAYP10CGsNj5",
+        "author": "@JorgeMaster",
+        "author_id": "UCIe1-T2S2Pmv5By0dc4OEwQ",
+        "text": "@ii_________-____-___________iz o cara é um CANDIDATO POLÍTICO",
+        "likes": 0,
+        "timestamp": 1782777600,
+        "parent_id": "Ugww9gEJSFu6NxZF0VF4AaABAg.AYNR9TC1aAaAYNTDbb3vVC",
+        "is_reply": true
+      },
+      {
+        "id": "Ugww9gEJSFu6NxZF0VF4AaABAg.AYNR9TC1aAaAYPAnIuxLOm",
+        "author": "@LucasGross-og1jw",
+        "author_id": "UCaf6R10RhZMGzPN7LhRUmgA",
+        "text": "​@ii_________-____-___________iz kkkkk se o cara eh pre candidato a um cargo político,entao a cobrança ja começa agora.Vai esperar o cara virar politico pra cobrar ele?😂",
+        "likes": 0,
+        "timestamp": 1782777600,
+        "parent_id": "Ugww9gEJSFu6NxZF0VF4AaABAg.AYNR9TC1aAaAYNTDbb3vVC",
+        "is_reply": true
+      },
+      {
+        "id": "Ugww9gEJSFu6NxZF0VF4AaABAg.AYNR9TC1aAaAYPGT05-NZE",
+        "author": "@lucdecker320",
+        "author_id": "UC8pe1kAhd1y7SXrxwgQWEIA",
+        "text": "​@ii_________-____-___________izparei no \" viw \" e \" mais grande \"...",
+        "likes": 0,
+        "timestamp": 1782777600,
+        "parent_id": "Ugww9gEJSFu6NxZF0VF4AaABAg.AYNR9TC1aAaAYNTDbb3vVC",
+        "is_reply": true
+      },
+      {
+        "id": "Ugww9gEJSFu6NxZF0VF4AaABAg.AYNR9TC1aAaAYPQ-hsAgkW",
+        "author": "@gusdnc",
+        "author_id": "UCVp0-6DnbtRnrjCrhabAQUg",
+        "text": "@ii_@i@ii_________-____-___________izadinhoooooos dos mblzinhoooosss perseguidos!! Se eles nao querem que critiquem/ falem deles eles podem escolher qualquer outra profissão anonima entao. Malabarismo que tu faz pra defender esse canalhas mentirosos.",
+        "likes": 0,
+        "timestamp": 1782777600,
+        "parent_id": "Ugww9gEJSFu6NxZF0VF4AaABAg.AYNR9TC1aAaAYNTDbb3vVC",
+        "is_reply": true
+      },
+      {
+        "id": "Ugww9gEJSFu6NxZF0VF4AaABAg.AYNR9TC1aAaAYNoY_1D25o",
+        "author": "@belsazargamer5204",
+        "author_id": "UCqpn3dptBsp7mLh4AvrsDTg",
+        "text": " @theviniso  O que esse Eng Léo quer é empurrar o caneco contra a linguiça.\nEssa galerinha do MBL só é mais do mesmo.",
+        "likes": 0,
+        "timestamp": 1782777600,
+        "parent_id": "Ugww9gEJSFu6NxZF0VF4AaABAg.AYNR9TC1aAaAYNYFgaqAux",
+        "is_reply": true
+      },
+      {
+        "id": "Ugww9gEJSFu6NxZF0VF4AaABAg.AYNR9TC1aAaAbAnjm3Zjuw",
+        "author": "@LUCASSOUZA-qf5uc",
+        "author_id": "UCrO6WZ6eaG_71qYBYcyFNcA",
+        "text": " @theviniso os da Cosa Nostra ou da Ndragueta né?",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "Ugww9gEJSFu6NxZF0VF4AaABAg.AYNR9TC1aAaAYNYFgaqAux",
+        "is_reply": true
+      },
+      {
+        "id": "Ugww9gEJSFu6NxZF0VF4AaABAg.AYNR9TC1aAaAZ0iTFygPnR",
+        "author": "@rogergama1810",
+        "author_id": "UC58Mvn3nDsNAeMGFWy6DrnA",
+        "text": "​ @gabrielleal796  viaja não doido",
+        "likes": 0,
+        "timestamp": 1785369600,
+        "parent_id": "Ugww9gEJSFu6NxZF0VF4AaABAg.AYNR9TC1aAaAYXtymsYLRB",
+        "is_reply": true
+      },
+      {
+        "id": "Ugww9gEJSFu6NxZF0VF4AaABAg.AYNR9TC1aAaAYNmtoNZ_-m",
+        "author": "@ze_maximo",
+        "author_id": "UCUEAeo8nybUmHWpmgrWA8sA",
+        "text": "que trolada cliquei num video do mamae falei ahahahahahahahhahaah",
+        "likes": 0,
+        "timestamp": 1782777600,
+        "parent_id": "Ugww9gEJSFu6NxZF0VF4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugww9gEJSFu6NxZF0VF4AaABAg.AYNR9TC1aAaAYOc04eo9n3",
+        "author": "@VitorPradogodoi-v6h",
+        "author_id": "UCqfNNG3JGKMasE7b0RrEb6A",
+        "text": "Cara ficou muito bom ksksksksks",
+        "likes": 0,
+        "timestamp": 1782777600,
+        "parent_id": "Ugww9gEJSFu6NxZF0VF4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugww9gEJSFu6NxZF0VF4AaABAg.AYNR9TC1aAaAYOzQZuYGDR",
+        "author": "@jamillebrielle5140",
+        "author_id": "UCRhtPfYLNp0FrUBvm3TwH6A",
+        "text": "Vou votar no Renan porque gosto do modo dele politico , e das propostas de governo , mas jamais o Engenheiro Leo irá me descer , se depender do meu voto ele nunca sera porra nenhuma",
+        "likes": 0,
+        "timestamp": 1782777600,
+        "parent_id": "Ugww9gEJSFu6NxZF0VF4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugww9gEJSFu6NxZF0VF4AaABAg.AYNR9TC1aAaAYP3VGIOy4R",
+        "author": "@jamillebrielle5140",
+        "author_id": "UCRhtPfYLNp0FrUBvm3TwH6A",
+        "text": "​ @LucasGross-og1jw  ai tu pergunta é dele ne",
+        "likes": 0,
+        "timestamp": 1782777600,
+        "parent_id": "Ugww9gEJSFu6NxZF0VF4AaABAg.AYNR9TC1aAaAYP0hb1rLtc",
+        "is_reply": true
+      },
+      {
+        "id": "Ugww9gEJSFu6NxZF0VF4AaABAg.AYNR9TC1aAaAYQcM4JLH06",
+        "author": "@JRZINN_SOUZA",
+        "author_id": "UCS07HbNPMgTZP-rW3i2caIQ",
+        "text": "​ @jamillebrielle5140  Renan tem uma semi ótica Nazi muito fofa...😊 Todo partido!!",
+        "likes": 0,
+        "timestamp": 1782777600,
+        "parent_id": "Ugww9gEJSFu6NxZF0VF4AaABAg.AYNR9TC1aAaAYOzQZuYGDR",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgyYJsAGxLFBRELXHeV4AaABAg",
+        "author": "@RenatoAvillaBarbosa",
+        "author_id": "UCWZz76QQ7t_YuuoaYLLZvqA",
+        "text": "MBL é um lixo.",
+        "likes": 0,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwgRLk0pzzzQgTcAgh4AaABAg",
+        "author": "@elaineribeirobsb",
+        "author_id": "UCYMdEwxX4Qx5JjWYfZzKWfg",
+        "text": "Filho de político hahahhahahah",
+        "likes": 0,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyeydEim_y0i2S0l9R4AaABAg",
+        "author": "@carolmarques8081",
+        "author_id": "UCFIYmLo4hAGVlpI6OREdiXQ",
+        "text": "É bom saber que a visão desses rapazes é assim, meu voto não vai para eles jamais, eu até gostava de algumas ideias, mas vi que eles defendem algo em público e fazem completamente diferente no off.",
+        "likes": 0,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxR3vS75RwJi6di4OJ4AaABAg",
+        "author": "@rafaeldiniz6906",
+        "author_id": "UC0b4DnotDksWS_KD8RFT-gw",
+        "text": "Moral da história, o mbl sempre está certo kkkkkkkk errado são os outros.",
+        "likes": 0,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyI_Fpo7kaAn9BVDQN4AaABAg",
+        "author": "@deadflesh1000",
+        "author_id": "UCNmGFNa5aKEkcF5YZgTW0Gg",
+        "text": "os cara são tão filho da puta e desonesto que eu não consegui passar dos 16 minutos, boa sorte, Petry!",
+        "likes": 0,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzDs-UmoWj77bw87VR4AaABAg",
+        "author": "@adrianoalves7741",
+        "author_id": "UCMRrkFF-YTKGnlt5Ms8RvIw",
+        "text": "Perfeito!",
+        "likes": 0,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzgrp0VgoQ1yYbvTzN4AaABAg",
+        "author": "@bryanlucas9909",
+        "author_id": "UCEk89ttl5faR5jRQT1J-cJw",
+        "text": "Mbl é fezes purissima",
+        "likes": 0,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyv1bMuPXH016yLGAp4AaABAg",
+        "author": "@lenidias4010",
+        "author_id": "UC6ksrRW_8IhROJt0HtqmY1A",
+        "text": "👏👏👏👏👏👏👏👏👏👏👏",
+        "likes": 0,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw_Uo7bVSTPefLKnOh4AaABAg",
+        "author": "@Abnel-iy7fs",
+        "author_id": "UCeLHY33AWBY0Bm3-hG6zVTA",
+        "text": "Perderam meu voto tbm",
+        "likes": 0,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgweFP67qlPDP7SFxR54AaABAg",
+        "author": "@diego_ps",
+        "author_id": "UC0EhNRA8Il0oTf8e3yd6QhA",
+        "text": "Bah que humilhação esses 2  imbecis passaram pro Petry hahahah que maravilha",
+        "likes": 0,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw6wtaxM4kZCq-Xef14AaABAg",
+        "author": "@eduardozegarrabojikianriss2059",
+        "author_id": "UCgNhuh17fPvGEkVV_3IWtyA",
+        "text": "Triste ver o que o MBL se tornou",
+        "likes": 0,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxrotKujc0GhtcVl_d4AaABAg",
+        "author": "@sarahg827",
+        "author_id": "UCUQqyNS0A5EG5GDE02CMMLg",
+        "text": "O cinismo dos caras...",
+        "likes": 0,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "Ugzb1JtzXXP67pIZhjZ4AaABAg.AYNS9heIbrwAYOF7WuEFEI",
+        "author": "@konaru2550",
+        "author_id": "UCOT8nYTRHkc43yDbRxms0jg",
+        "text": "​ @felipearagaogonsalvesvasco9098  Percebe como isso é estranho? O cara tem uma opinião bizarramente forte, e justamente o líder Mamãefalei não sabe a opinião do Pré Candidato Dep Estadual do ESTADO dele? Você não percebe como isso é uma falha bizarra? Como você acha que esses caras vão fiscalizar alguém do Espirito Santo? Roraima? Nordeste?\nIsso tudo presumindo a total verdadeira inocência cristalina do Mamãefalei não saber o que o Engeléia Leo fala de besteira na internet. A questão do tapa fica até pequena quando você compara com as falas sobre crianças com deficiência.\n\nJá percebeu que só nessa brincadeira vocês já perdem votos de pessoas que tem parentes com TEA ou qualquer coisa parecida, tudo isso porque querem abraçar o maluco do Léo no partido, pra não transparecer fraqueza de largar a mão de aliado?\nAcorda!\nNão tem como seguir nessa linha e ser honesto ao mesmo tempo",
+        "likes": 4,
+        "timestamp": 1782777600,
+        "parent_id": "Ugzb1JtzXXP67pIZhjZ4AaABAg.AYNS9heIbrwAYO7CzpHF-T",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwibo8dmKI0OD55j1x4AaABAg",
+        "author": "@RennoGui",
+        "author_id": "UC26q_oQYW_m7veON_jsxkQg",
+        "text": "Eles poderiam só falar \"o engenheiro Leo errou e não tem explicação\" mas eles estão tentando justificar um erro com outros... Engraçado que não vai ter react desse vídeo no canal do Arthur... E olha que sou \"não sei mais\" MBL",
+        "likes": 3,
+        "timestamp": 1785369600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwVHXQXZ78fkzWxNSB4AaABAg",
+        "author": "@tiago_baltazar",
+        "author_id": "UCazVGaHNgY9L34nf1E6uYUA",
+        "text": "Esses caras do mbl são ridículos, eles perderam pra eles mesmos. Se contradizem a seus discursos antigos e q levou as pessoas a acreditarem neles (fundão eleitoral, gasolina com mais etanol, vamos questionar tudo, economizar no gabinete e por aí vai. Traíram seus apoiadores a partir do momento que o anel de Sauron entrou no dedo. É uma ginástica mental enorme pra encobrir os erros deles. Votei no Kim e no Guto em 2018 e nos últimos anos eles mostraram quem realmente são, me arrependi amargamente destes votos, tanto q em 22 não votei neles.",
+        "likes": 2,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyAovRQKiNTcBU3T_J4AaABAg",
+        "author": "@Max-ql4hq",
+        "author_id": "UCXebG1Ya0JsxTTv11aJhaww",
+        "text": "engraçado que no corte deles, eles cortam completamente as falas do petry relacionadas as coisas que eles supostamente não sabiam KKKKKKKKKKK, absurdo como esses caras se fazem de sonso pra não dar explicação sobre nada, ainda colocaram como se o petry tivesse sendo desequilibrado",
+        "likes": 2,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgweDCN2uGqEOLCEmLN4AaABAg.AYNXpN2qbc_AYOfFRqfIag",
+        "author": "@victorgalleto3771",
+        "author_id": "UCo7ivbR93fEV_xoCxdKOcMw",
+        "text": "​ @rafaeloliveira2043  margem de erro num país de PL e PT deveria ser elogio.\n\nSe você liga pra isso, é um sinal claro de efeito manada que te conquista.\n\nCertamente você acredita que nikolas (virgínia do centrão) é um bom deputado.\n\nSó quem tá ligando pra margem de erro é bolsonarista vendo que é desesperador o derretimento de flavio e sua família.\n\nViver denunciando hipocrisias e não propor soluções é ser um inútil que não sai do lugar",
+        "likes": 2,
+        "timestamp": 1782777600,
+        "parent_id": "UgweDCN2uGqEOLCEmLN4AaABAg.AYNXpN2qbc_AYOFXlXm_HM",
+        "is_reply": true
+      },
+      {
+        "id": "UgzhydcN0zT9uZqzATh4AaABAg.AYNXEqUrDF8AYO_4mDsq_a",
+        "author": "@zedoasfalto5830",
+        "author_id": "UCQqF0bGz3Qu-2bKm5I9fFXQ",
+        "text": "​ @felipearagaogonsalvesvasco9098  \"Ele está errado, mas nos deixe justificar...\"\n\nIsso não é dizer que o Leo está errado. É querer se desviar de qualquer culpa antes de diminuir um erro e tentar transforma-lo num acerto.\n\n\"Mas o Nando é mais político\"\n\nNão existe isso. Político é quem se mete na política de maneira ativa, pedindo voto, se juntando com militância de partido. O Nando é um cara com um canal grande. Mr.Beast não é político, mesmo asssim, tem um dos maiores canais do mundo. Se um cara com muito poder de influência conseguiu isso por meio de um canal e bate de frente com outra pessoa que também está na vida pública mas que possui ao seu lado um partido e a máquina pública, a única forma do outro se defender é por meio da opinião pública, influência, e ele não pode simplesmente ser agredido por ser \"mais forte\" ou \"mais político\". Isso não justifica agressão. E nem venha me dizer que \"ninguém está tentando justificar\", pois dizer que o Leo está errado e depois dizer que o Nando está sujeito a isso e tentar diminuir a força do Leo pra ficar parecendo que ele é o coitado mais fraco da história só mostra o quão sofista e manipulador isso é.",
+        "likes": 2,
+        "timestamp": 1782777600,
+        "parent_id": "UgzhydcN0zT9uZqzATh4AaABAg.AYNXEqUrDF8AYOIMoNQ4xx",
+        "is_reply": true
+      },
+      {
+        "id": "UgyOwOVV1dqe5i9Zqh54AaABAg",
+        "author": "@leonluthier",
+        "author_id": "UCK-Z8W9OxKafa_JJuw5sZZA",
+        "text": "O corte tem 27 minutos e os caras em nenhum momento assumem de fato o erro. Leva a conversa para outro lado, desfoca e segue corretos. Pura soberba! Parabéns por não mudar sua linha de raciocínio.",
+        "likes": 1,
+        "timestamp": 1785369600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwNG7_FmfUilUfSyGh4AaABAg",
+        "author": "@luanandradegaetti8784",
+        "author_id": "UCN8UGYdAdjRHVnEzf8K1WMw",
+        "text": "19:05 Só uma coisa, o Nando é sim maior que engenheiro Leo em questão de influência politica, até por que os proprios posicionamentos do Eng Leo (posicionamentos de merda alias) não sao defendidos uniformemente por todos os membros do MBL, é bom deixar isso em evidencia, a fala infeliz de aborto de pessoas deficientes, creio eu, é uma visão cabeçuda dele. Então falar que se o Eng Leo atacar o Petry ele ia sofrer mais do que os 3.5milhoes de seguidores do Nando Moura com pensamentos e posicionamentos uniformemente consolidados, é OBJETIVAMENTE INCORRETO.\n\nDito isso, atitudade indefensável do Eng Leo, Nando Moura não é Santo mas foi vitima sim.\n\n\nE outra, não entrando em questão de mérito, que o Arthur também ta se passando bastante em alegar '' nao sei se ele falou isso'' e tal, sendo que ele chamou o Petry, imagino eu com consciência do video dele, que coloca as falas do Eng Leo com contexto completo, mas falar que o Arthur não sabe o que é perseguição política sendo que ele ja apanhou pra carai e nunca revidou também é meteção de loko do Petry.\n\nDito isso de novo, eu compactuo com os cabeças do MBL mas esse Renato falou merda e lhe falta maturidade e o Arthur se fez de desintendido (até pelo argumento de influência de falas infelizes com militantes dementes, que acontece sim e o Arthur negar isso é esdrúxulo), porém, ele e o Petry se conciliaram com a comparação infortunua do Petry, comparando a live (instigadora pra carai) com facções criminosas (eu entendo a analogia mas é inegavelmente extrema), mas essa conversa inteira foi um Oroboros dos inferno.\n\nEu acredito piamente que não se deve cruficar um partido inteiro por causa de 2 imbecis, mas também não vou negar que eu vi o Kim e Arthur (não sei o Renan) ou dando risada ou flexibilizando o ocorrido, o que é uma merda de ver de fato. Violência não deve ser defendida, seria muito mais eficaz o Eng Leo só gravar o Nando se passando em publico chamando ele de Abortista FDP e refutar isso, aquele velho ditado né, ''b",
+        "likes": 1,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy6NMoWGUXX2k6ZbJ94AaABAg",
+        "author": "@rezendecode",
+        "author_id": "UCiFaxbEls6vUeGF5nAvxvTg",
+        "text": "MBL é patético. Mais patético ainda é quem segue esses palhaços. Arthur disse que Eng. Léo é um cidadão comum, e o Nando é mais político que ele kkkkkkk inacreditável. Mas quem vai em podcast expor publicamente ideias eugenistas? Quem quer concorrer a cargo político e acha correto m4t4r autistas? MBL acabou. Já nasceram fadados a fracassar. O Nando só enterrou esse monte de lixo.",
+        "likes": 1,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzulX16R-Hd9gyjv414AaABAg.AYNy4cwXxvVAYUd1Y5r01F",
+        "author": "@EmanuelSanches-k5h",
+        "author_id": "UCdUP88-LPXbFrdgTJN9ODSg",
+        "text": "​ @Niko._ Não creio que são melhores e nem piores, eles são o produto da política e sociedade brasileira. \n\nPolítica brasileira e a sociedade brasileira em princípio não acredita em nada, eles são aquilo que precisam ser para angariar votos se matam isso. \n\nParadoxalmente a falta de princípio que te destrói, se MBL tivesse uma direção e ética não estaria cometendo erros um atrás do outro, porque se vc faz tudo por algo vc automaticamente não terá valores e sem valores e princípios o trono que vc alcança será de arreia.",
+        "likes": 1,
+        "timestamp": 1782777600,
+        "parent_id": "UgzulX16R-Hd9gyjv414AaABAg.AYNy4cwXxvVAYUcLTk1PZb",
+        "is_reply": true
+      },
+      {
+        "id": "UgweDCN2uGqEOLCEmLN4AaABAg.AYNXpN2qbc_AZ-NinMaS0g",
+        "author": "@pahblosmorcinski5523",
+        "author_id": "UCHKUzTWI83_5wFGhSw_UY4A",
+        "text": "​ @victorgalleto3771  Cara, eles realmente fizeram uma puta lavagem cerebral em ti kkkkkkkkkk NÃO TEM MUITO DINHEIRO?? OI?? Os caras possuem verbas diretas do governo, recebem grana de empresas, recebem grana de partidos aliados do centrão, recebem doações e vendem produtos e tu tá me dizendo que \"Não é muito dinheiro\"? \n\nCara tu tá muito alienado já! \nVocê fala de \"é raiva porque eles matam atmosfera de pessimista e derrotista\", WHAT?? kkkkkkkk Cara, a raiva surge quando eles vêm a público fazer um discurso de \"vamos mudar isso que está aí\", mas na ação política se vê justamente ações claramente contra o trabalhador, apoiam propostas da política tradicional, se envolvem com políticos do centrão e claro, o movimento só existe para FAZER DINHEIRO, pura e simplesmente...\nNão a toa o grupo é uma associação privada, justamente pq não querem ser obrigados a serem transparentes, aí o que eles fazem? falam pra base fanática que \"não tem dinheiro\", quando tem MILHÕES sendo injetados pela iniciativa privada, afinal, eles estão aí pra fazer a manutenção do sistema em que vivemos, onde se extrai cada gosta de sangue e suor do trabalhador enquanto se paga o mínimo.\n\nTu já foi ler as propostas dos caras? Lógico que não, e a indignação de quem é contra vêm justamente de ver o que eles fazem e analisar os discursos públicos e ver que eles ESTÃO ENGANANDO OTÁRIOS COMO VOCÊ! e é lógico, a galera que é fanática não vê a fundo, só ve o que eles mesmos propagam, então fica nessa bolha e acham que os caras \"são maneiros, são íntegros\", quando na verdade é um bando de $&#@ enganando as pessoas pra ganhar mais e mais dinheiro.\n\nPq tu não cobra transparência com a grana dos caras? pq não cobra prestação de contas? pq gente que nem vc acredita cegamente que os caras são firmeza, quando eles na verdade estão apenas querendo ficar cada vez mais ricos às custas de enganar os fanáticos!\n\nTu nunca se questionou o motivo de eles terem um CONTRATO DE CONFIDENCIALIDADE com os agitadores políticos d",
+        "likes": 1,
+        "timestamp": 1785369600,
+        "parent_id": "UgweDCN2uGqEOLCEmLN4AaABAg.AYNXpN2qbc_AYNcpIY1NpV",
+        "is_reply": true
+      },
+      {
+        "id": "UgyC7OlpYZ0S-4RnMW14AaABAg",
+        "author": "@leocacto0",
+        "author_id": "UCJOJgop0b0J7N0VnIoy-oCw",
+        "text": "MBL: ele falou que o eng. é abortista, isso é crime\nPetry: mas tem o vídeo dele sendo pro aborto\nMBL: ai eu já não sei\nMBL: mas ele tá errado pq ele falou que o eng. é eugenista, que absurdo\nPetry: mas tem o vídeo dele sendo pro eugenia\nMBL: ai eu já não sei\n\nse vcs nao sabem nada sobre oq alguem do proprio partido de vcs fala, pq tao defendendo ele? kkkkkkkkkkk",
+        "likes": 1,
+        "timestamp": 1782777600,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@osanasouza3777",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 7,
+        "emoji_puro": true,
+        "texto": "🎉🎉🎉🎉🎉🎉🎉"
+      },
+      {
+        "autor": "@mariab3837",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "👏👏👏"
+      },
+      {
+        "autor": "@papoboemio",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "🚮"
+      },
+      {
+        "autor": "@_mukai_",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 7,
+        "emoji_puro": true,
+        "texto": "🐯 🐯 👣 👣"
+      },
+      {
+        "autor": "@GamersInGameplay",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 24,
+        "emoji_puro": false,
+        "texto": "KKKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@wallytr1804",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 11,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂😂😂😂😂😂😂🎉"
+      },
+      {
+        "autor": "@lula-molusco-gng",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "💅💅"
+      },
+      {
+        "autor": "@gustavooliveirabr",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 4,
+        "emoji_puro": true,
+        "texto": "👏🏻👏🏻"
+      },
+      {
+        "autor": "@MegaLucas2020",
+        "likes": 1,
+        "h_char": -0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": ".."
+      },
+      {
+        "autor": "@pedrobannitz3897",
+        "likes": 1,
+        "h_char": 0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "👏🔥"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@wq4441",
+        "likes": 0,
+        "h_char": 5.23,
+        "chars": 226,
+        "emoji_puro": false,
+        "texto": "6:14 Senhores! Já tá podendo entrelaçar o significado CINISMO, CARA DE PAU, SONSO, DESENTENDIDO, DELÍRIO, CORVADIA e vários adjetivos no Dicionário de português chamando de MBL e seus Membros? Kkkkkk\nNão é possível, olha isso."
+      },
+      {
+        "autor": "@Gamervaultt",
+        "likes": 0,
+        "h_char": 5.18,
+        "chars": 470,
+        "emoji_puro": false,
+        "texto": "Um jornalista político não deixa de ser um ator político porque é jornalista, um líder sindical não deixa de ser um ator político porque não tem mandato. E para finalizar : \"UM INFLUENCER POLÍTICO NÃO DEIXA DE SER UM ATOR POLÍTICO PQ SE APRESENTA COMO MÚSICO, EMPRESÁRIO OU YOUTUBER, ACORDA PRA VIDA CARALHO!\n\nÉ a mesma coisa de falar que o castanhari é o felipe neto não são agentes políticos, deixa de ser hipócrita! Na verdade eu tenho certeza que nem disso vc sabia."
+      },
+      {
+        "autor": "@Gamervaultt",
+        "likes": 1,
+        "h_char": 5.15,
+        "chars": 615,
+        "emoji_puro": false,
+        "texto": "​ @arthurassis1044 o problema é que vcs colocam o nando como se ele fosse um cidadão comum, vcs são desonestos o próprio Arthur criticou o Léo!\n\nUm jornalista político não deixa de ser um ator político porque é jornalista, um líder sindical não deixa de ser um ator político porque não tem mandato. E para finalizar : \"UM INFLUENCER POLÍTICO NÃO DEIXA DE SER UM ATOR POLÍTICO PQ SE APRESENTA COMO MÚSICO, EMPRESÁRIO OU YOUTUBER, ACORDA PRA VIDA CARALHO!\n\nÉ a mesma coisa de falar que o castanhari é o felipe neto não são agentes políticos, deixa de ser hipócrita! Na verdade eu tenho certeza que nem disso vc sabia."
+      },
+      {
+        "autor": "@brunorocha2547",
+        "likes": 0,
+        "h_char": 5.13,
+        "chars": 811,
+        "emoji_puro": false,
+        "texto": "Mas tá difícil entender mesmo hein? Tem dois neuronios? O Nando Moura tem mais de 3 milhões de seguidores e uma grande parte segue ele cegamente. É obvio que ele vai causar muito mais dano do que um membro do mbl que nem tem tanta relevância se for pra prejudicar alguém. O CARA FALA PRA MILHÕES DE PESSOAS. O CARA FALA MAL DE UM CARA É ÓBVIO QUE A MILITÂNCIA DELE DE MILHÕES VAI CAUSAR MUITO MAIS DANOS DO QUE UM POLÍTICO QUALQUER COM POUCA RELEVÂNCIA SÓ PQ É MEMBRO DE UM PARTIDO. PORRA Petry, não precisa nem ser inteligente. Comparação burra. Tudo bem, sabemos que você não gosta do MBL. Eu também não, mas tem que usar um pouco o cérebro ao invés de falar essa asneira. \nHoje em dia tudo é vies político. O pessoal não consegue analisar um ponto de vista se for de algum partido ou pessoa que ele discorda."
+      },
+      {
+        "autor": "@GuilhermeLeviBina",
+        "likes": 1,
+        "h_char": 5.1,
+        "chars": 160,
+        "emoji_puro": false,
+        "texto": "06:15 o Nando é mais político que o Léo? Não tenho 1 pingo de simpatia pelo Nando, mas ele é Youtuber, e o CIDADÃO COMUM LÉO É PRÉ CANDIDATO A DEPUTADO ESTADUAL"
+      },
+      {
+        "autor": "@FelipeFernandes-vl5cg",
+        "likes": 2,
+        "h_char": 5.06,
+        "chars": 208,
+        "emoji_puro": false,
+        "texto": "Os caras discutem como se bater em alguém fosse razoável... Tá errado poha, independente se é político ou não. NAO É RAZOÁVEL!!! PAREM DE NORMALIZAR ISSO! não quero criar filhos em um mundo assim. ABOMINÁVEL!"
+      },
+      {
+        "autor": "@brunorafael9845",
+        "likes": 0,
+        "h_char": 5.03,
+        "chars": 277,
+        "emoji_puro": false,
+        "texto": "​ @helenararibeiroleal7175 O Arthur pelo menos respondeu diversas vezes \"EH ERRADO\", \"ESTA ESTABELECIDO QUE É ERRADO\"... Oque vcs querem é a expulsão do Eng Léo? Kkk não vai acontecer mano, o Nando Moura é um político sem mandato e mais poderoso q uns 30 parlamentares eleitos."
+      },
+      {
+        "autor": "@CaioCMoura",
+        "likes": 1,
+        "h_char": 5.03,
+        "chars": 184,
+        "emoji_puro": false,
+        "texto": "- \"esse cara me acusou, portanto, é um criminoso e merece apanhar...\" \n- Blz, irmão, bela lógica.. FOGO NOS RACISTAS ENTÃO!\n- \"Ai já é de mais, campeão. Cultura woke aqui não!  KKKKKKK"
+      },
+      {
+        "autor": "@MAV3RICK003",
+        "likes": 0,
+        "h_char": 5.03,
+        "chars": 521,
+        "emoji_puro": false,
+        "texto": "O ''TAMANHO DE QUEM VAI TE COBRAR, IMPORTA'', então vamos fazer uma ANALOGIA (como o MBL adora fazer): quer dizer que se eu fosse uma figura pública com milhões de seguidores nas redes e assistisse à um vídeo de um cara com 2 mil inscritos dando sendo DECLARADAMENTE neon4z1 e fazendo declarações absurdas seguindo o n4z1sm0, eu não posso denunciá-lo pois ele é uma figura com menor influência? Pelo amor de Deus! Esse tipo de argumento é tão ridículo que só funciona num país (não generalizando) que beira à QI 83 mesmo."
+      },
+      {
+        "autor": "@joaobarrios812",
+        "likes": 0,
+        "h_char": 5.02,
+        "chars": 266,
+        "emoji_puro": false,
+        "texto": "Na época que teve o video do Ciro Gomes que ele citou, o Arthur do Val e o MBL INTEIRO repudiaram e fizeram um trilhão de videos. INCLUSIVE TEM VIDEO DO MAMAEFALEI PROVOCANDO O CIRO COM ESSE NEGÓCIO DO TAPA. Agora vale? Agora eles admiram o tapão?\nBando de hipócrita"
+      }
+    ]
+  }
+}

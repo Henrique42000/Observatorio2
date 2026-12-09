@@ -1,0 +1,368 @@
+{
+  "video_id": "j37pcsqeCdI",
+  "gerado_em": "2026-11-09 03:34:36 BRT",
+  "total_comentarios": 5,
+  "autores_unicos": 5,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 5,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@RogerComent-c5r",
+        "comentarios": 1
+      },
+      {
+        "autor": "@M4rcos0024",
+        "comentarios": 1
+      },
+      {
+        "autor": "@Matt-vh9zr",
+        "comentarios": 1
+      },
+      {
+        "autor": "@universorafa",
+        "comentarios": 1
+      },
+      {
+        "autor": "@Vernnan20",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 4,
+      "escarnio": 1
+    },
+    "percentual": {
+      "neutro": 80.0,
+      "escarnio": 20.0
+    }
+  },
+  "atores_citados": [],
+  "timestamps": {
+    "total_citacoes": 1,
+    "comentarios_distintos": 1,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "06:19",
+        "segundos": 379,
+        "autor": "@M4rcos0024",
+        "likes": 0,
+        "texto": "6:19 aquela pisada básica no Chico linguiça 😂"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 4.298,
+    "h_char_mediana": 4.28,
+    "abaixo_limiar_sintetico": 0,
+    "reacao_afetiva_sem_conteudo": 0
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "Ugyz1G2MW1ryu2_vZ2V4AaABAg",
+        "parent": "root",
+        "text": "Em fui nas manifestações daquele período 2013/2014 fui num sábado na da direita e fui no outro sábado na da esquerda \n\nO que eu vi :\n\nO dia da direita: Famílias, pessoas com camisa da seleção e bandeira do Brasil,  começou na hora certa, terminou ma hora certa, pessoas educadas, debates sobre saúde,  educação,  e principalmente transporte público que era o tema principal a tal da passagem de graça\n\nO dia da esquerda: Parecia que era uma cracolândia , povo sujo, fedendo, maioria parecendo noia, olhos vermelhos, muita gíria,  camisas ou eram pretas ou martelo e a foyce ou força sindical ..,  Vi uma mulher dando dedada na vagina da outra e todo mundo aplaudindo..., Muita gente cheirando cocaina e fumando maconha, .Não havia debates técnicos,  somente políticos\n17h começou arrastão, saquearam  bancas de jornal, lojas, tacaram pedras em ônibus",
+        "like_count": 0,
+        "author_id": "UC9uvv3tTP21Pi3Z3lSh92sw",
+        "author": "@RogerComent-c5r",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nBiBza47xrVI22HQqbI5vVMSjOKCrypMV0wpODLhDTVe4Nl2G7EKpFmagMA2FW4bucAg=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@RogerComent-c5r",
+        "is_favorited": false,
+        "_time_text": "19 minutes ago",
+        "timestamp": 1788981060,
+        "is_pinned": false
+      },
+      {
+        "id": "UgzLvzBH0kuLTwQvtvZ4AaABAg",
+        "parent": "root",
+        "text": "6:19 aquela pisada básica no Chico linguiça 😂",
+        "like_count": 0,
+        "author_id": "UCA6E7YCjVLJfSdkikyQtN8g",
+        "author": "@M4rcos0024",
+        "author_thumbnail": "https://yt3.ggpht.com/SGrwZ79DfGnd4eEJaYD8uv64vEsLXq5CATRRonGgov4EwIzWcPR_yEtHabzuZg895HkY0C9c=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@M4rcos0024",
+        "is_favorited": false,
+        "_time_text": "20 minutes ago",
+        "timestamp": 1788981000,
+        "is_pinned": false
+      },
+      {
+        "id": "UgwZtkGyPWx8VbyI4B54AaABAg",
+        "parent": "root",
+        "text": "Caramba 3 comentários é foda, você era maior que isso pô.",
+        "like_count": 1,
+        "author_id": "UCSL3mDob0NEIVQN9H7A3iHQ",
+        "author": "@Matt-vh9zr",
+        "author_thumbnail": "https://yt3.ggpht.com/qTnFLQD2qxQAeOYpYpFeN9w4tHDPR5q8kkpEM3L43J1Tfun6XbRya55PUgLGaQLgdGRB6Gei=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@Matt-vh9zr",
+        "is_favorited": false,
+        "_time_text": "33 minutes ago",
+        "timestamp": 1788980220,
+        "is_pinned": false
+      },
+      {
+        "id": "UgwabIdPeebUx9dK5kR4AaABAg",
+        "parent": "root",
+        "text": "Votar no pai do Pablo Marçal? O Cury é um dos responsáveis pela disseminação da pseudagem que mistura picaretagem com religião além de vender programas de inteligência socioemocional caríssimos para escolas que ele tirou da cachola dele, sem evidências de eficácia. É sério mesmo, Glenda? Mudar somente pelo fato de mudar não me parece um bom argumento quando a opção é ainda pior! Fico com a impressão de que pessoas que têm essa posição de \"ah, precisa mudar\" embasam isso em uma espécie de sentimento ou fadiga do tipo \"ah, já deu esse X ai\" como se fosse um enjoo de comer a mesma comida como se não houvesse risco de consequências graves com essa \"mudança\". Ou vocês já se esqueceram dos resultados na pandemia com a recente mudança \"porque tem que mudar\", \"porque já estou de saco cheio\"?",
+        "like_count": 7,
+        "author_id": "UCrP1UGG3S6XIMNLqVje-FLg",
+        "author": "@universorafa",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_l4k6CnsM4YJC-c9-nMwytJWx4CXYReK22m__A1AAA=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@universorafa",
+        "is_favorited": false,
+        "_time_text": "37 minutes ago",
+        "timestamp": 1788979980,
+        "is_pinned": false
+      },
+      {
+        "id": "UgwJPrUobmctrcGqvmR4AaABAg",
+        "parent": "root",
+        "text": "Não é minha primeira votação, mas cacete, viu? Esse ano tá uma desgraça 💀👍",
+        "like_count": 0,
+        "author_id": "UC8TXzWjKQhkZVh_iZnlu6MQ",
+        "author": "@Vernnan20",
+        "author_thumbnail": "https://yt3.ggpht.com/oxY9DDGZNhTv1RaMX03ZqqD93MaoYnbmLOFqbu-hPC-RsV5EzbuZNPo3jztzg10LkDg41YUlsg=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@Vernnan20",
+        "is_favorited": false,
+        "_time_text": "50 minutes ago",
+        "timestamp": 1788979200,
+        "is_pinned": false
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgzLvzBH0kuLTwQvtvZ4AaABAg",
+        "parent": "root",
+        "text": "6:19 aquela pisada básica no Chico linguiça 😂",
+        "like_count": 0,
+        "author_id": "UCA6E7YCjVLJfSdkikyQtN8g",
+        "author": "@M4rcos0024",
+        "author_thumbnail": "https://yt3.ggpht.com/SGrwZ79DfGnd4eEJaYD8uv64vEsLXq5CATRRonGgov4EwIzWcPR_yEtHabzuZg895HkY0C9c=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@M4rcos0024",
+        "is_favorited": false,
+        "_time_text": "20 minutes ago",
+        "timestamp": 1788981000,
+        "is_pinned": false
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "Ugyz1G2MW1ryu2_vZ2V4AaABAg",
+        "parent": "root",
+        "text": "Em fui nas manifestações daquele período 2013/2014 fui num sábado na da direita e fui no outro sábado na da esquerda \n\nO que eu vi :\n\nO dia da direita: Famílias, pessoas com camisa da seleção e bandeira do Brasil,  começou na hora certa, terminou ma hora certa, pessoas educadas, debates sobre saúde,  educação,  e principalmente transporte público que era o tema principal a tal da passagem de graça\n\nO dia da esquerda: Parecia que era uma cracolândia , povo sujo, fedendo, maioria parecendo noia, olhos vermelhos, muita gíria,  camisas ou eram pretas ou martelo e a foyce ou força sindical ..,  Vi uma mulher dando dedada na vagina da outra e todo mundo aplaudindo..., Muita gente cheirando cocaina e fumando maconha, .Não havia debates técnicos,  somente políticos\n17h começou arrastão, saquearam  bancas de jornal, lojas, tacaram pedras em ônibus",
+        "like_count": 0,
+        "author_id": "UC9uvv3tTP21Pi3Z3lSh92sw",
+        "author": "@RogerComent-c5r",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nBiBza47xrVI22HQqbI5vVMSjOKCrypMV0wpODLhDTVe4Nl2G7EKpFmagMA2FW4bucAg=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@RogerComent-c5r",
+        "is_favorited": false,
+        "_time_text": "19 minutes ago",
+        "timestamp": 1788981060,
+        "is_pinned": false
+      },
+      {
+        "id": "UgzLvzBH0kuLTwQvtvZ4AaABAg",
+        "parent": "root",
+        "text": "6:19 aquela pisada básica no Chico linguiça 😂",
+        "like_count": 0,
+        "author_id": "UCA6E7YCjVLJfSdkikyQtN8g",
+        "author": "@M4rcos0024",
+        "author_thumbnail": "https://yt3.ggpht.com/SGrwZ79DfGnd4eEJaYD8uv64vEsLXq5CATRRonGgov4EwIzWcPR_yEtHabzuZg895HkY0C9c=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@M4rcos0024",
+        "is_favorited": false,
+        "_time_text": "20 minutes ago",
+        "timestamp": 1788981000,
+        "is_pinned": false
+      },
+      {
+        "id": "UgwZtkGyPWx8VbyI4B54AaABAg",
+        "parent": "root",
+        "text": "Caramba 3 comentários é foda, você era maior que isso pô.",
+        "like_count": 1,
+        "author_id": "UCSL3mDob0NEIVQN9H7A3iHQ",
+        "author": "@Matt-vh9zr",
+        "author_thumbnail": "https://yt3.ggpht.com/qTnFLQD2qxQAeOYpYpFeN9w4tHDPR5q8kkpEM3L43J1Tfun6XbRya55PUgLGaQLgdGRB6Gei=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@Matt-vh9zr",
+        "is_favorited": false,
+        "_time_text": "33 minutes ago",
+        "timestamp": 1788980220,
+        "is_pinned": false
+      },
+      {
+        "id": "UgwabIdPeebUx9dK5kR4AaABAg",
+        "parent": "root",
+        "text": "Votar no pai do Pablo Marçal? O Cury é um dos responsáveis pela disseminação da pseudagem que mistura picaretagem com religião além de vender programas de inteligência socioemocional caríssimos para escolas que ele tirou da cachola dele, sem evidências de eficácia. É sério mesmo, Glenda? Mudar somente pelo fato de mudar não me parece um bom argumento quando a opção é ainda pior! Fico com a impressão de que pessoas que têm essa posição de \"ah, precisa mudar\" embasam isso em uma espécie de sentimento ou fadiga do tipo \"ah, já deu esse X ai\" como se fosse um enjoo de comer a mesma comida como se não houvesse risco de consequências graves com essa \"mudança\". Ou vocês já se esqueceram dos resultados na pandemia com a recente mudança \"porque tem que mudar\", \"porque já estou de saco cheio\"?",
+        "like_count": 7,
+        "author_id": "UCrP1UGG3S6XIMNLqVje-FLg",
+        "author": "@universorafa",
+        "author_thumbnail": "https://yt3.ggpht.com/ytc/AIdro_l4k6CnsM4YJC-c9-nMwytJWx4CXYReK22m__A1AAA=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@universorafa",
+        "is_favorited": false,
+        "_time_text": "37 minutes ago",
+        "timestamp": 1788979980,
+        "is_pinned": false
+      },
+      {
+        "id": "UgwJPrUobmctrcGqvmR4AaABAg",
+        "parent": "root",
+        "text": "Não é minha primeira votação, mas cacete, viu? Esse ano tá uma desgraça 💀👍",
+        "like_count": 0,
+        "author_id": "UC8TXzWjKQhkZVh_iZnlu6MQ",
+        "author": "@Vernnan20",
+        "author_thumbnail": "https://yt3.ggpht.com/oxY9DDGZNhTv1RaMX03ZqqD93MaoYnbmLOFqbu-hPC-RsV5EzbuZNPo3jztzg10LkDg41YUlsg=s88-c-k-c0x00ffffff-no-rj",
+        "author_is_uploader": false,
+        "author_is_verified": false,
+        "author_url": "https://www.youtube.com/@Vernnan20",
+        "is_favorited": false,
+        "_time_text": "50 minutes ago",
+        "timestamp": 1788979200,
+        "is_pinned": false
+      }
+    ],
+    "faixa_media": [],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@M4rcos0024",
+        "likes": 0,
+        "h_char": 4.15,
+        "chars": 45,
+        "emoji_puro": false,
+        "texto": "6:19 aquela pisada básica no Chico linguiça 😂"
+      },
+      {
+        "autor": "@Vernnan20",
+        "likes": 0,
+        "h_char": 4.26,
+        "chars": 74,
+        "emoji_puro": false,
+        "texto": "Não é minha primeira votação, mas cacete, viu? Esse ano tá uma desgraça 💀👍"
+      },
+      {
+        "autor": "@Matt-vh9zr",
+        "likes": 0,
+        "h_char": 4.28,
+        "chars": 57,
+        "emoji_puro": false,
+        "texto": "Caramba 3 comentários é foda, você era maior que isso pô."
+      },
+      {
+        "autor": "@universorafa",
+        "likes": 0,
+        "h_char": 4.37,
+        "chars": 794,
+        "emoji_puro": false,
+        "texto": "Votar no pai do Pablo Marçal? O Cury é um dos responsáveis pela disseminação da pseudagem que mistura picaretagem com religião além de vender programas de inteligência socioemocional caríssimos para escolas que ele tirou da cachola dele, sem evidências de eficácia. É sério mesmo, Glenda? Mudar somente pelo fato de mudar não me parece um bom argumento quando a opção é ainda pior! Fico com a impressão de que pessoas que têm essa posição de \"ah, precisa mudar\" embasam isso em uma espécie de sentimento ou fadiga do tipo \"ah, já deu esse X ai\" como se fosse um enjoo de comer a mesma comida como se não houvesse risco de consequências graves com essa \"mudança\". Ou vocês já se esqueceram dos resultados na pandemia com a recente mudança \"porque tem que mudar\", \"porque já estou de saco cheio\"?"
+      },
+      {
+        "autor": "@RogerComent-c5r",
+        "likes": 0,
+        "h_char": 4.43,
+        "chars": 850,
+        "emoji_puro": false,
+        "texto": "Em fui nas manifestações daquele período 2013/2014 fui num sábado na da direita e fui no outro sábado na da esquerda \n\nO que eu vi :\n\nO dia da direita: Famílias, pessoas com camisa da seleção e bandeira do Brasil,  começou na hora certa, terminou ma hora certa, pessoas educadas, debates sobre saúde,  educação,  e principalmente transporte público que era o tema principal a tal da passagem de graça\n\nO dia da esquerda: Parecia que era uma cracolândia , povo sujo, fedendo, maioria parecendo noia, olhos vermelhos, muita gíria,  camisas ou eram pretas ou martelo e a foyce ou força sindical ..,  Vi uma mulher dando dedada na vagina da outra e todo mundo aplaudindo..., Muita gente cheirando cocaina e fumando maconha, .Não havia debates técnicos,  somente políticos\n17h começou arrastão, saquearam  bancas de jornal, lojas, tacaram pedras em ônibus"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@RogerComent-c5r",
+        "likes": 0,
+        "h_char": 4.43,
+        "chars": 850,
+        "emoji_puro": false,
+        "texto": "Em fui nas manifestações daquele período 2013/2014 fui num sábado na da direita e fui no outro sábado na da esquerda \n\nO que eu vi :\n\nO dia da direita: Famílias, pessoas com camisa da seleção e bandeira do Brasil,  começou na hora certa, terminou ma hora certa, pessoas educadas, debates sobre saúde,  educação,  e principalmente transporte público que era o tema principal a tal da passagem de graça\n\nO dia da esquerda: Parecia que era uma cracolândia , povo sujo, fedendo, maioria parecendo noia, olhos vermelhos, muita gíria,  camisas ou eram pretas ou martelo e a foyce ou força sindical ..,  Vi uma mulher dando dedada na vagina da outra e todo mundo aplaudindo..., Muita gente cheirando cocaina e fumando maconha, .Não havia debates técnicos,  somente políticos\n17h começou arrastão, saquearam  bancas de jornal, lojas, tacaram pedras em ônibus"
+      },
+      {
+        "autor": "@universorafa",
+        "likes": 0,
+        "h_char": 4.37,
+        "chars": 794,
+        "emoji_puro": false,
+        "texto": "Votar no pai do Pablo Marçal? O Cury é um dos responsáveis pela disseminação da pseudagem que mistura picaretagem com religião além de vender programas de inteligência socioemocional caríssimos para escolas que ele tirou da cachola dele, sem evidências de eficácia. É sério mesmo, Glenda? Mudar somente pelo fato de mudar não me parece um bom argumento quando a opção é ainda pior! Fico com a impressão de que pessoas que têm essa posição de \"ah, precisa mudar\" embasam isso em uma espécie de sentimento ou fadiga do tipo \"ah, já deu esse X ai\" como se fosse um enjoo de comer a mesma comida como se não houvesse risco de consequências graves com essa \"mudança\". Ou vocês já se esqueceram dos resultados na pandemia com a recente mudança \"porque tem que mudar\", \"porque já estou de saco cheio\"?"
+      },
+      {
+        "autor": "@Matt-vh9zr",
+        "likes": 0,
+        "h_char": 4.28,
+        "chars": 57,
+        "emoji_puro": false,
+        "texto": "Caramba 3 comentários é foda, você era maior que isso pô."
+      },
+      {
+        "autor": "@Vernnan20",
+        "likes": 0,
+        "h_char": 4.26,
+        "chars": 74,
+        "emoji_puro": false,
+        "texto": "Não é minha primeira votação, mas cacete, viu? Esse ano tá uma desgraça 💀👍"
+      },
+      {
+        "autor": "@M4rcos0024",
+        "likes": 0,
+        "h_char": 4.15,
+        "chars": 45,
+        "emoji_puro": false,
+        "texto": "6:19 aquela pisada básica no Chico linguiça 😂"
+      }
+    ]
+  }
+}

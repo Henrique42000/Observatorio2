@@ -1,0 +1,874 @@
+{
+  "video_id": "SLppGkp-SN4",
+  "gerado_em": "2026-11-09 03:34:20 BRT",
+  "total_comentarios": 34,
+  "autores_unicos": 29,
+  "duracao_video_seg": 502,
+  "curtidas": {
+    "total_likes": 124,
+    "media": 3.65,
+    "mediana": 1.0,
+    "maximo": 15,
+    "gini": 0.6205,
+    "pct_zero_likes": 38.2,
+    "concentracao_top5_pct": 46.0,
+    "concentracao_top10_pct": 76.6,
+    "concentracao_top10pct_pct": 29.8
+  },
+  "threads": {
+    "comentarios_raiz": 16,
+    "respostas": 18,
+    "taxa_resposta_pct": 52.9,
+    "raizes_com_resposta": 11,
+    "max_respostas_em_uma_raiz": 3,
+    "top_raizes": [
+      {
+        "raiz_id": "UgxAn5zCQ72Na5N69mJ4AaABAg",
+        "autor_raiz": "@Missaopossivel-f14",
+        "respostas": 3,
+        "texto_raiz": "Cara, só liberdade de expressão das pessoas nao concordarem com que vc fala,  mas tu nao pode censura essas pessoas!"
+      },
+      {
+        "raiz_id": "UgwIxRL9yTPwLJoddA94AaABAg",
+        "autor_raiz": "@Gabrielpgomes861",
+        "respostas": 3,
+        "texto_raiz": "Não que a militância de direita não seja suja, mas falar que a esquerda não era tão ruim é bizarro, a propria Google  e o Zuckenberg já falaram sobre a pressão "
+      },
+      {
+        "raiz_id": "UgyWZlKWx7IjOzI8ClZ4AaABAg",
+        "autor_raiz": "@DenisCavalcantiMartins",
+        "respostas": 2,
+        "texto_raiz": "Petry batendo na Esquerda? Não vem com essa que ele nunca fez isso de forma que está fazendo agora, era totalmente brando. Maluco imputa racismo no Thiago Braga"
+      },
+      {
+        "raiz_id": "UgyjxjAf2AUVq15qR0t4AaABAg.AbA-GyyJoulAbA1RZlWJ-V",
+        "autor_raiz": "@Hellzimm",
+        "respostas": 2,
+        "texto_raiz": "Isso não é inteligente, é vil.\nE para quem defende a liberdade de expressão a todo custo, beira o autoritarismo. \nLiberdade de expressão só para falar o que eu "
+      },
+      {
+        "raiz_id": "UgyjxjAf2AUVq15qR0t4AaABAg.AbA-GyyJoulAbA30SKK1Up",
+        "autor_raiz": "@elielvictorfernandes3672",
+        "respostas": 2,
+        "texto_raiz": " @Hellzimm com certeza. Grupos de esquerda nunca fizeram cancelamentos de acabar com o financeiro de várias pessoas né? O sleep giants nunca fez nada do tipo. M"
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@Hellzimm",
+        "respostas": 3
+      },
+      {
+        "autor": "@suxk...9030",
+        "respostas": 2
+      },
+      {
+        "autor": "@allanferreira7688",
+        "respostas": 2
+      },
+      {
+        "autor": "@henriquedeandrade717",
+        "respostas": 2
+      },
+      {
+        "autor": "@joaorafaeloliveira1781",
+        "respostas": 1
+      },
+      {
+        "autor": "@lucasdev18",
+        "respostas": 1
+      },
+      {
+        "autor": "@Wesley-uk1dx",
+        "respostas": 1
+      },
+      {
+        "autor": "@Lirio.dossantos",
+        "respostas": 1
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@fabianolima9668",
+        "comentarios": 1
+      },
+      {
+        "autor": "@MyForgeStudioss",
+        "comentarios": 1
+      },
+      {
+        "autor": "@alexandredemarchifernandes3937",
+        "comentarios": 1
+      },
+      {
+        "autor": "@Nonoco021",
+        "comentarios": 1
+      },
+      {
+        "autor": "@axl_swert",
+        "comentarios": 1
+      },
+      {
+        "autor": "@ElioRedSS",
+        "comentarios": 1
+      },
+      {
+        "autor": "@isaquesoares7768",
+        "comentarios": 1
+      },
+      {
+        "autor": "@gabrielbroder2161",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 22,
+      "escarnio": 6,
+      "indignacao": 5,
+      "tecnico": 1
+    },
+    "percentual": {
+      "neutro": 64.7,
+      "escarnio": 17.6,
+      "indignacao": 14.7,
+      "tecnico": 2.9
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 2,
+      "likes_acumulados": 7
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Donald Trump",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 1,
+    "comentarios_distintos": 1,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "07:14",
+        "segundos": 434,
+        "autor": "@ElioRedSS",
+        "likes": 7,
+        "texto": "7:14, os caras descobrindo agora como funciona Brasília 😂😂😂, mano imagina essa estrutura na mão de gente como o mamãe falei 😂😂😂"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.985,
+    "h_char_mediana": 4.05,
+    "abaixo_limiar_sintetico": 1,
+    "reacao_afetiva_sem_conteudo": 0
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "Ugzfpi85dHR6Jv63tP14AaABAg",
+        "author": "@joaofrancisco5746",
+        "author_id": "UC7yyg2mYi6Qp9nEfbyfNgag",
+        "text": "Concordo com o Petri!",
+        "likes": 15,
+        "timestamp": 1790308800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwIxRL9yTPwLJoddA94AaABAg",
+        "author": "@Gabrielpgomes861",
+        "author_id": "UCnxXfqt4VD2cFOcKALO2hSQ",
+        "text": "Não que a militância de direita não seja suja, mas falar que a esquerda não era tão ruim é bizarro, a propria Google  e o Zuckenberg já falaram sobre a pressão que sofriam do governo Biden para censurar conteúdos, sem falar no Monark que hoje tá pirado em parte por conta de perseguição, ambos são igualmente sujos.",
+        "likes": 11,
+        "timestamp": 1790316000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzctadbW-BIRdblwTR4AaABAg",
+        "author": "@lordlion2821",
+        "author_id": "UCFZfQMqKgwxl69Z3lrDwiAw",
+        "text": "Não foi a esquerda que fodeu com o flow no monark day?",
+        "likes": 11,
+        "timestamp": 1790316000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyWZlKWx7IjOzI8ClZ4AaABAg.AbA61ieO5-tAbA9yDfR2b6",
+        "author": "@henriquedeandrade717",
+        "author_id": "UCgRWgF3LEaDGlWhRG0LhVHg",
+        "text": "Ele não tem culpa se o pessoal da direita é um lixo . Enquanto da esquerda são no Máximo um bando chatos",
+        "likes": 10,
+        "timestamp": 1790316000,
+        "parent_id": "UgyWZlKWx7IjOzI8ClZ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyjxjAf2AUVq15qR0t4AaABAg.AbA-GyyJoulAbA1RZlWJ-V",
+        "author": "@Hellzimm",
+        "author_id": "UCvrzJZygwr6ni9kIiFAgoMw",
+        "text": "Isso não é inteligente, é vil.\nE para quem defende a liberdade de expressão a todo custo, beira o autoritarismo. \nLiberdade de expressão só para falar o que eu gosto... Se não gosto, luto para te apagar.",
+        "likes": 10,
+        "timestamp": 1790312400,
+        "parent_id": "UgyjxjAf2AUVq15qR0t4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyNXwOP2VZE77qVXyZ4AaABAg",
+        "author": "@Suzaneeeee",
+        "author_id": "UCwZj3bQ4_oTo7txezEeDXZA",
+        "text": "3 YouTubers fodaas ❤ legais",
+        "likes": 9,
+        "timestamp": 1790305200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyWZlKWx7IjOzI8ClZ4AaABAg",
+        "author": "@DenisCavalcantiMartins",
+        "author_id": "UCP2EjQ32W_7HEHFHoXAffNQ",
+        "text": "Petry batendo na Esquerda? Não vem com essa que ele nunca fez isso de forma que está fazendo agora, era totalmente brando. Maluco imputa racismo no Thiago Braga, faz título xingando geral, chegou a concordar com o Jones de apoiar toda forma de resistência a Israel que inclui atos es, tupro e fala altas mentiras e quer ficar se pagando de vítima? \n\nO tempo tá dando razão ao Tiago Carvalho.",
+        "likes": 8,
+        "timestamp": 1790312400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyefzo3HMzMbJgUDh14AaABAg",
+        "author": "@ElioRedSS",
+        "author_id": "UC8LriG5TYfEhJFzfuNHtYRg",
+        "text": "7:14, os caras descobrindo agora como funciona Brasília 😂😂😂, mano imagina essa estrutura na mão de gente como o mamãe falei 😂😂😂",
+        "likes": 7,
+        "timestamp": 1790337600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzJ0akrVn8l6dqsEhR4AaABAg",
+        "author": "@gabrielbroder2161",
+        "author_id": "UCe4fhR-gipbaNgj3TvN_q3Q",
+        "text": "\"aquele tipo de cancelamento não era nada\" Petry já esqueceu que ele e a mulher dele quase se mataram literalmente de tão pesado que foi",
+        "likes": 7,
+        "timestamp": 1790334000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyWZlKWx7IjOzI8ClZ4AaABAg.AbA61ieO5-tAbAJ3fQLPwu",
+        "author": "@suxk...9030",
+        "author_id": "UClFLFrrJiPWLYAxqUFdjYJQ",
+        "text": "Mas nem jones falou q apoia 3st*pro, como o Petry vai apoiar? É só você ver o vídeo e prestar atenção, não seja um analfabeto funcional.",
+        "likes": 7,
+        "timestamp": 1790319600,
+        "parent_id": "UgyWZlKWx7IjOzI8ClZ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxAn5zCQ72Na5N69mJ4AaABAg",
+        "author": "@Missaopossivel-f14",
+        "author_id": "UCZwk9tx9_gS5WcvpOUzzJTQ",
+        "text": "Cara, só liberdade de expressão das pessoas nao concordarem com que vc fala,  mas tu nao pode censura essas pessoas!",
+        "likes": 6,
+        "timestamp": 1790323200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxAn5zCQ72Na5N69mJ4AaABAg.AbANPJfRGATAbAa37kAaRI",
+        "author": "@lucasdev18",
+        "author_id": "UCjecp-IN64qW-LtyDyAmhaA",
+        "text": "mas quem faz isso é o MBL kkkkk",
+        "likes": 6,
+        "timestamp": 1790330400,
+        "parent_id": "UgxAn5zCQ72Na5N69mJ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzlZb5TvNcTZtms9nl4AaABAg",
+        "author": "@axl_swert",
+        "author_id": "UCewsSh_vVZvySsmttXSpWhg",
+        "text": "As oncinhas que o digam",
+        "likes": 4,
+        "timestamp": 1790337600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyjxjAf2AUVq15qR0t4AaABAg.AbA-GyyJoulAbA30SKK1Up",
+        "author": "@elielvictorfernandes3672",
+        "author_id": "UCF-Op6yQ2RtDQEpNMlKJgVw",
+        "text": " @Hellzimm com certeza. Grupos de esquerda nunca fizeram cancelamentos de acabar com o financeiro de várias pessoas né? O sleep giants nunca fez nada do tipo. Mas é isso, a galera de um grupo só vê os defeitos do opositor, mas os do seu grupo não",
+        "likes": 4,
+        "timestamp": 1790312400,
+        "parent_id": "UgyjxjAf2AUVq15qR0t4AaABAg.AbA-GyyJoulAbA1RZlWJ-V",
+        "is_reply": true
+      },
+      {
+        "id": "UgxAn5zCQ72Na5N69mJ4AaABAg.AbANPJfRGATAbAPvNkCiWK",
+        "author": "@Lirio.dossantos",
+        "author_id": "UCQ6UxFRbqHXoFrMT3qfValQ",
+        "text": "Censurar*\n\nPõem contém ironia",
+        "likes": 2,
+        "timestamp": 1790323200,
+        "parent_id": "UgxAn5zCQ72Na5N69mJ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyjxjAf2AUVq15qR0t4AaABAg",
+        "author": "@SpaceInc87",
+        "author_id": "UC2acqf-g8YtYcRt2Uns8NPQ",
+        "text": "Não é questão de ser ardiloso, a questão é que a retalhação é mais inteligente e não birrenta",
+        "likes": 2,
+        "timestamp": 1790308800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz4fUvwMS9eMM007Zp4AaABAg",
+        "author": "@isaquesoares7768",
+        "author_id": "UCtieCkbxs4iMjwdQWjkFb7g",
+        "text": "Exatamente. A direita é satânica. Se fingem de conservadores para enganar gente ignorante. E tentam a todo custo ferrar seus opositores.",
+        "likes": 1,
+        "timestamp": 1790337600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxAn5zCQ72Na5N69mJ4AaABAg.AbANPJfRGATAbAhVKDqH7v",
+        "author": "@YcaroNascimento-e8c",
+        "author_id": "UCTGYwshXGY1xDAyKCiBvVXA",
+        "text": "Vcs do mbl tem que parar de atacar todo mundo que faz uma crítica ou uma piada tá ficando muito feio pra vcs",
+        "likes": 1,
+        "timestamp": 1790334000,
+        "parent_id": "UgxAn5zCQ72Na5N69mJ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwIxRL9yTPwLJoddA94AaABAg.AbAE0H-uAEiAbAIhjtGah8",
+        "author": "@suxk...9030",
+        "author_id": "UClFLFrrJiPWLYAxqUFdjYJQ",
+        "text": "Mas agora no governo do trump estão regulando a internet, muito mais quando era na esquerda",
+        "likes": 1,
+        "timestamp": 1790319600,
+        "parent_id": "UgwIxRL9yTPwLJoddA94AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwIxRL9yTPwLJoddA94AaABAg.AbAE0H-uAEiAbAvXHUA3GV",
+        "author": "@dougsa586",
+        "author_id": "UCC0dNKwnEZlRXhxZe3efwBA",
+        "text": "ele está falando do caso dele",
+        "likes": 1,
+        "timestamp": 1790341200,
+        "parent_id": "UgwIxRL9yTPwLJoddA94AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyjxjAf2AUVq15qR0t4AaABAg.AbA-GyyJoulAbAADV-uGWS",
+        "author": "@henriquedeandrade717",
+        "author_id": "UCgRWgF3LEaDGlWhRG0LhVHg",
+        "text": " @elielvictorfernandes3672  mas a esquerda nunca defendeu liberta de expressão irrestrita. Quem faz isso é a direita",
+        "likes": 1,
+        "timestamp": 1790316000,
+        "parent_id": "UgyjxjAf2AUVq15qR0t4AaABAg.AbA-GyyJoulAbA30SKK1Up",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx1TWs273IgM8yYFql4AaABAg",
+        "author": "@fabianolima9668",
+        "author_id": "UCYVn-lGrLDdRXRhC9nyDKqA",
+        "text": "E engraçado que tudo que envolve Vorcaro e flavio rachadinha o Igor nunca sabe.",
+        "likes": 0,
+        "timestamp": 1790344800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwEnU2vC_iI3xBLrVZ4AaABAg",
+        "author": "@MyForgeStudioss",
+        "author_id": "UCkhyk7bdAGpyHChISV3o5xw",
+        "text": "o petry foi processado e já pensou em acabar com a propria vida, parou de fazer varias coisas que fazia, mas não era tão ruim, curioso",
+        "likes": 0,
+        "timestamp": 1790344800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyIlGndGdD6COwi_rd4AaABAg",
+        "author": "@alexandredemarchifernandes3937",
+        "author_id": "UCMBYpZ1Qos4df_leftK55Vg",
+        "text": "Porra Petry, vc criou um publico de direita, ai vc troca o seu discurso e acha estranho a direita te cornetar!? não estou fazendo juizo de valor, mesmo porque concordo contigo, mas é meio obvio o que ia acontecer.\n\na esquerda nao te incomodava antes pq ela nem via seus videos",
+        "likes": 0,
+        "timestamp": 1790341200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwJuXuVqEWSaxx_li94AaABAg",
+        "author": "@Nonoco021",
+        "author_id": "UCwUhRuTgpjYZ6FCAFxkwM9A",
+        "text": "Petri e um jumento q não dá conta de suas palavras ele fala de suposição",
+        "likes": 0,
+        "timestamp": 1790341200,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "Ugyefzo3HMzMbJgUDh14AaABAg",
+        "author": "@ElioRedSS",
+        "author_id": "UC8LriG5TYfEhJFzfuNHtYRg",
+        "text": "7:14, os caras descobrindo agora como funciona Brasília 😂😂😂, mano imagina essa estrutura na mão de gente como o mamãe falei 😂😂😂",
+        "likes": 7,
+        "timestamp": 1790337600,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "Ugx1TWs273IgM8yYFql4AaABAg",
+        "author": "@fabianolima9668",
+        "author_id": "UCYVn-lGrLDdRXRhC9nyDKqA",
+        "text": "E engraçado que tudo que envolve Vorcaro e flavio rachadinha o Igor nunca sabe.",
+        "likes": 0,
+        "timestamp": 1790344800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwEnU2vC_iI3xBLrVZ4AaABAg",
+        "author": "@MyForgeStudioss",
+        "author_id": "UCkhyk7bdAGpyHChISV3o5xw",
+        "text": "o petry foi processado e já pensou em acabar com a propria vida, parou de fazer varias coisas que fazia, mas não era tão ruim, curioso",
+        "likes": 0,
+        "timestamp": 1790344800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyIlGndGdD6COwi_rd4AaABAg",
+        "author": "@alexandredemarchifernandes3937",
+        "author_id": "UCMBYpZ1Qos4df_leftK55Vg",
+        "text": "Porra Petry, vc criou um publico de direita, ai vc troca o seu discurso e acha estranho a direita te cornetar!? não estou fazendo juizo de valor, mesmo porque concordo contigo, mas é meio obvio o que ia acontecer.\n\na esquerda nao te incomodava antes pq ela nem via seus videos",
+        "likes": 0,
+        "timestamp": 1790341200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwJuXuVqEWSaxx_li94AaABAg",
+        "author": "@Nonoco021",
+        "author_id": "UCwUhRuTgpjYZ6FCAFxkwM9A",
+        "text": "Petri e um jumento q não dá conta de suas palavras ele fala de suposição",
+        "likes": 0,
+        "timestamp": 1790341200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzJ0akrVn8l6dqsEhR4AaABAg.AbAjvwzNka5AbB-ZqpxDDb",
+        "author": "@joaorafaeloliveira1781",
+        "author_id": "UCwztQlBDfsb6xpPmmo7iS-w",
+        "text": "Kkkkkk tu sabe mais que o próprio Petry  e a mulher dele, essas felinas.....",
+        "likes": 0,
+        "timestamp": 1790344800,
+        "parent_id": "UgzJ0akrVn8l6dqsEhR4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxs41aBErt8oK2hf6d4AaABAg",
+        "author": "@comentsuniteis",
+        "author_id": "UCgClU-i8H0CwS5TyIOn6-Iw",
+        "text": "A diferença da militância de esquerda e da direita é que a canhota é muito burra kkkkk",
+        "likes": 0,
+        "timestamp": 1790330400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxAn5zCQ72Na5N69mJ4AaABAg.AbANPJfRGATAbAlSPMq7QB",
+        "author": "@Wesley-uk1dx",
+        "author_id": "UCCZFh1QOdji8P6uKpmMgFgg",
+        "text": "​ @lucasdev18 Nando ama fazer isso",
+        "likes": 0,
+        "timestamp": 1790334000,
+        "parent_id": "UgxAn5zCQ72Na5N69mJ4AaABAg.AbANPJfRGATAbAa37kAaRI",
+        "is_reply": true
+      },
+      {
+        "id": "UgwIxRL9yTPwLJoddA94AaABAg.AbAE0H-uAEiAbArPcXQvwb",
+        "author": "@Hellzimm",
+        "author_id": "UCvrzJZygwr6ni9kIiFAgoMw",
+        "text": "Chamar o biden de esquerda é putaria.\nValidar qualquer teoria com o argumento de bigtech ou monark, beira a insanidade",
+        "likes": 0,
+        "timestamp": 1790337600,
+        "parent_id": "UgwIxRL9yTPwLJoddA94AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzctadbW-BIRdblwTR4AaABAg.AbABLNF_FkeAbAxNCuq2wp",
+        "author": "@allanferreira7688",
+        "author_id": "UCqkCXxwMd3mBrPBLw3-sdhw",
+        "text": "Foi, mas eles gostam de fingir que não.",
+        "likes": 0,
+        "timestamp": 1790341200,
+        "parent_id": "UgzctadbW-BIRdblwTR4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyWZlKWx7IjOzI8ClZ4AaABAg.AbA61ieO5-tAbAxE7Ng2jx",
+        "author": "@allanferreira7688",
+        "author_id": "UCqkCXxwMd3mBrPBLw3-sdhw",
+        "text": "​​ @henriquedeandrade717 bando de chatos? Os caras literalmente disseram que tinha que decapitar a filha do Justus porque ela tinha uma bolsa cara, o Ian neves falou que tem q fazer golpe de estado. Vcs são muito passador de pano, isso sim. Babaca.",
+        "likes": 0,
+        "timestamp": 1790341200,
+        "parent_id": "UgyWZlKWx7IjOzI8ClZ4AaABAg.AbA61ieO5-tAbA9yDfR2b6",
+        "is_reply": true
+      },
+      {
+        "id": "UgyjxjAf2AUVq15qR0t4AaABAg.AbA-GyyJoulAbAr9qIGVhT",
+        "author": "@Hellzimm",
+        "author_id": "UCvrzJZygwr6ni9kIiFAgoMw",
+        "text": "​ @elielvictorfernandes3672  Sleeping Giants marcava as empresas nas postagens polêmicas com o intuito de desmonetizar o patrocínio. \n\nTu já vê a vilania quando se compara isso com a morte digital.\n\nÉ difícil não chamar a turma da extrema direita de fascista, por que de fato o são.",
+        "likes": 0,
+        "timestamp": 1790337600,
+        "parent_id": "UgyjxjAf2AUVq15qR0t4AaABAg.AbA-GyyJoulAbA30SKK1Up",
+        "is_reply": true
+      },
+      {
+        "id": "UgyjxjAf2AUVq15qR0t4AaABAg.AbA-GyyJoulAbACg8cGxJZ",
+        "author": "@P1tta_",
+        "author_id": "UCh08lBsHC2ffUXwNUmvHK5Q",
+        "text": " @Hellzimm  a única liberdade que esses caras promovem é a liberdade de concordar com eles, tem sido assim a tempos e só vai piorar",
+        "likes": 0,
+        "timestamp": 1790316000,
+        "parent_id": "UgyjxjAf2AUVq15qR0t4AaABAg.AbA-GyyJoulAbA1RZlWJ-V",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgyjxjAf2AUVq15qR0t4AaABAg.AbA-GyyJoulAbACg8cGxJZ",
+        "author": "@P1tta_",
+        "author_id": "UCh08lBsHC2ffUXwNUmvHK5Q",
+        "text": " @Hellzimm  a única liberdade que esses caras promovem é a liberdade de concordar com eles, tem sido assim a tempos e só vai piorar",
+        "likes": 0,
+        "timestamp": 1790316000,
+        "parent_id": "UgyjxjAf2AUVq15qR0t4AaABAg.AbA-GyyJoulAbA1RZlWJ-V",
+        "is_reply": true
+      },
+      {
+        "id": "UgyNXwOP2VZE77qVXyZ4AaABAg.Ab9qWsFaPs9AbAx7xIDp1R",
+        "author": "@AntônioMiçanga",
+        "author_id": "UCs_jwcxM5ZF4EnJXO_zxDFg",
+        "text": "Uhum kkkk",
+        "likes": 0,
+        "timestamp": 1790341200,
+        "parent_id": "UgyNXwOP2VZE77qVXyZ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz4fUvwMS9eMM007Zp4AaABAg",
+        "author": "@isaquesoares7768",
+        "author_id": "UCtieCkbxs4iMjwdQWjkFb7g",
+        "text": "Exatamente. A direita é satânica. Se fingem de conservadores para enganar gente ignorante. E tentam a todo custo ferrar seus opositores.",
+        "likes": 1,
+        "timestamp": 1790337600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxAn5zCQ72Na5N69mJ4AaABAg.AbANPJfRGATAbAhVKDqH7v",
+        "author": "@YcaroNascimento-e8c",
+        "author_id": "UCTGYwshXGY1xDAyKCiBvVXA",
+        "text": "Vcs do mbl tem que parar de atacar todo mundo que faz uma crítica ou uma piada tá ficando muito feio pra vcs",
+        "likes": 1,
+        "timestamp": 1790334000,
+        "parent_id": "UgxAn5zCQ72Na5N69mJ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwIxRL9yTPwLJoddA94AaABAg.AbAE0H-uAEiAbAIhjtGah8",
+        "author": "@suxk...9030",
+        "author_id": "UClFLFrrJiPWLYAxqUFdjYJQ",
+        "text": "Mas agora no governo do trump estão regulando a internet, muito mais quando era na esquerda",
+        "likes": 1,
+        "timestamp": 1790319600,
+        "parent_id": "UgwIxRL9yTPwLJoddA94AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwIxRL9yTPwLJoddA94AaABAg.AbAE0H-uAEiAbAvXHUA3GV",
+        "author": "@dougsa586",
+        "author_id": "UCC0dNKwnEZlRXhxZe3efwBA",
+        "text": "ele está falando do caso dele",
+        "likes": 1,
+        "timestamp": 1790341200,
+        "parent_id": "UgwIxRL9yTPwLJoddA94AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyjxjAf2AUVq15qR0t4AaABAg.AbA-GyyJoulAbAADV-uGWS",
+        "author": "@henriquedeandrade717",
+        "author_id": "UCgRWgF3LEaDGlWhRG0LhVHg",
+        "text": " @elielvictorfernandes3672  mas a esquerda nunca defendeu liberta de expressão irrestrita. Quem faz isso é a direita",
+        "likes": 1,
+        "timestamp": 1790316000,
+        "parent_id": "UgyjxjAf2AUVq15qR0t4AaABAg.AbA-GyyJoulAbA30SKK1Up",
+        "is_reply": true
+      },
+      {
+        "id": "UgxAn5zCQ72Na5N69mJ4AaABAg.AbANPJfRGATAbAPvNkCiWK",
+        "author": "@Lirio.dossantos",
+        "author_id": "UCQ6UxFRbqHXoFrMT3qfValQ",
+        "text": "Censurar*\n\nPõem contém ironia",
+        "likes": 2,
+        "timestamp": 1790323200,
+        "parent_id": "UgxAn5zCQ72Na5N69mJ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyjxjAf2AUVq15qR0t4AaABAg",
+        "author": "@SpaceInc87",
+        "author_id": "UC2acqf-g8YtYcRt2Uns8NPQ",
+        "text": "Não é questão de ser ardiloso, a questão é que a retalhação é mais inteligente e não birrenta",
+        "likes": 2,
+        "timestamp": 1790308800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzlZb5TvNcTZtms9nl4AaABAg",
+        "author": "@axl_swert",
+        "author_id": "UCewsSh_vVZvySsmttXSpWhg",
+        "text": "As oncinhas que o digam",
+        "likes": 4,
+        "timestamp": 1790337600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyjxjAf2AUVq15qR0t4AaABAg.AbA-GyyJoulAbA30SKK1Up",
+        "author": "@elielvictorfernandes3672",
+        "author_id": "UCF-Op6yQ2RtDQEpNMlKJgVw",
+        "text": " @Hellzimm com certeza. Grupos de esquerda nunca fizeram cancelamentos de acabar com o financeiro de várias pessoas né? O sleep giants nunca fez nada do tipo. Mas é isso, a galera de um grupo só vê os defeitos do opositor, mas os do seu grupo não",
+        "likes": 4,
+        "timestamp": 1790312400,
+        "parent_id": "UgyjxjAf2AUVq15qR0t4AaABAg.AbA-GyyJoulAbA1RZlWJ-V",
+        "is_reply": true
+      },
+      {
+        "id": "UgxAn5zCQ72Na5N69mJ4AaABAg",
+        "author": "@Missaopossivel-f14",
+        "author_id": "UCZwk9tx9_gS5WcvpOUzzJTQ",
+        "text": "Cara, só liberdade de expressão das pessoas nao concordarem com que vc fala,  mas tu nao pode censura essas pessoas!",
+        "likes": 6,
+        "timestamp": 1790323200,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@AntônioMiçanga",
+        "likes": 0,
+        "h_char": 2.0,
+        "chars": 9,
+        "emoji_puro": false,
+        "texto": "Uhum kkkk"
+      },
+      {
+        "autor": "@dougsa586",
+        "likes": 1,
+        "h_char": 3.23,
+        "chars": 29,
+        "emoji_puro": false,
+        "texto": "ele está falando do caso dele"
+      },
+      {
+        "autor": "@joaofrancisco5746",
+        "likes": 15,
+        "h_char": 3.3,
+        "chars": 21,
+        "emoji_puro": false,
+        "texto": "Concordo com o Petri!"
+      },
+      {
+        "autor": "@lucasdev18",
+        "likes": 6,
+        "h_char": 3.65,
+        "chars": 31,
+        "emoji_puro": false,
+        "texto": "mas quem faz isso é o MBL kkkkk"
+      },
+      {
+        "autor": "@axl_swert",
+        "likes": 4,
+        "h_char": 3.72,
+        "chars": 23,
+        "emoji_puro": false,
+        "texto": "As oncinhas que o digam"
+      },
+      {
+        "autor": "@Suzaneeeee",
+        "likes": 9,
+        "h_char": 3.75,
+        "chars": 27,
+        "emoji_puro": false,
+        "texto": "3 YouTubers fodaas ❤ legais"
+      },
+      {
+        "autor": "@Lirio.dossantos",
+        "likes": 2,
+        "h_char": 3.86,
+        "chars": 29,
+        "emoji_puro": false,
+        "texto": "Censurar*\n\nPõem contém ironia"
+      },
+      {
+        "autor": "@suxk...9030",
+        "likes": 1,
+        "h_char": 3.87,
+        "chars": 91,
+        "emoji_puro": false,
+        "texto": "Mas agora no governo do trump estão regulando a internet, muito mais quando era na esquerda"
+      },
+      {
+        "autor": "@Missaopossivel-f14",
+        "likes": 6,
+        "h_char": 3.92,
+        "chars": 116,
+        "emoji_puro": false,
+        "texto": "Cara, só liberdade de expressão das pessoas nao concordarem com que vc fala,  mas tu nao pode censura essas pessoas!"
+      },
+      {
+        "autor": "@gabrielbroder2161",
+        "likes": 7,
+        "h_char": 3.95,
+        "chars": 136,
+        "emoji_puro": false,
+        "texto": "\"aquele tipo de cancelamento não era nada\" Petry já esqueceu que ele e a mulher dele quase se mataram literalmente de tão pesado que foi"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@suxk...9030",
+        "likes": 7,
+        "h_char": 4.44,
+        "chars": 136,
+        "emoji_puro": false,
+        "texto": "Mas nem jones falou q apoia 3st*pro, como o Petry vai apoiar? É só você ver o vídeo e prestar atenção, não seja um analfabeto funcional."
+      },
+      {
+        "autor": "@DenisCavalcantiMartins",
+        "likes": 8,
+        "h_char": 4.43,
+        "chars": 391,
+        "emoji_puro": false,
+        "texto": "Petry batendo na Esquerda? Não vem com essa que ele nunca fez isso de forma que está fazendo agora, era totalmente brando. Maluco imputa racismo no Thiago Braga, faz título xingando geral, chegou a concordar com o Jones de apoiar toda forma de resistência a Israel que inclui atos es, tupro e fala altas mentiras e quer ficar se pagando de vítima? \n\nO tempo tá dando razão ao Tiago Carvalho."
+      },
+      {
+        "autor": "@Hellzimm",
+        "likes": 0,
+        "h_char": 4.42,
+        "chars": 282,
+        "emoji_puro": false,
+        "texto": "​ @elielvictorfernandes3672  Sleeping Giants marcava as empresas nas postagens polêmicas com o intuito de desmonetizar o patrocínio. \n\nTu já vê a vilania quando se compara isso com a morte digital.\n\nÉ difícil não chamar a turma da extrema direita de fascista, por que de fato o são."
+      },
+      {
+        "autor": "@Gabrielpgomes861",
+        "likes": 11,
+        "h_char": 4.39,
+        "chars": 315,
+        "emoji_puro": false,
+        "texto": "Não que a militância de direita não seja suja, mas falar que a esquerda não era tão ruim é bizarro, a propria Google  e o Zuckenberg já falaram sobre a pressão que sofriam do governo Biden para censurar conteúdos, sem falar no Monark que hoje tá pirado em parte por conta de perseguição, ambos são igualmente sujos."
+      },
+      {
+        "autor": "@allanferreira7688",
+        "likes": 0,
+        "h_char": 4.38,
+        "chars": 248,
+        "emoji_puro": false,
+        "texto": "​​ @henriquedeandrade717 bando de chatos? Os caras literalmente disseram que tinha que decapitar a filha do Justus porque ela tinha uma bolsa cara, o Ian neves falou que tem q fazer golpe de estado. Vcs são muito passador de pano, isso sim. Babaca."
+      },
+      {
+        "autor": "@elielvictorfernandes3672",
+        "likes": 4,
+        "h_char": 4.34,
+        "chars": 246,
+        "emoji_puro": false,
+        "texto": " @Hellzimm com certeza. Grupos de esquerda nunca fizeram cancelamentos de acabar com o financeiro de várias pessoas né? O sleep giants nunca fez nada do tipo. Mas é isso, a galera de um grupo só vê os defeitos do opositor, mas os do seu grupo não"
+      },
+      {
+        "autor": "@Hellzimm",
+        "likes": 10,
+        "h_char": 4.27,
+        "chars": 203,
+        "emoji_puro": false,
+        "texto": "Isso não é inteligente, é vil.\nE para quem defende a liberdade de expressão a todo custo, beira o autoritarismo. \nLiberdade de expressão só para falar o que eu gosto... Se não gosto, luto para te apagar."
+      },
+      {
+        "autor": "@henriquedeandrade717",
+        "likes": 10,
+        "h_char": 4.23,
+        "chars": 104,
+        "emoji_puro": false,
+        "texto": "Ele não tem culpa se o pessoal da direita é um lixo . Enquanto da esquerda são no Máximo um bando chatos"
+      },
+      {
+        "autor": "@henriquedeandrade717",
+        "likes": 1,
+        "h_char": 4.22,
+        "chars": 116,
+        "emoji_puro": false,
+        "texto": " @elielvictorfernandes3672  mas a esquerda nunca defendeu liberta de expressão irrestrita. Quem faz isso é a direita"
+      },
+      {
+        "autor": "@joaorafaeloliveira1781",
+        "likes": 0,
+        "h_char": 4.19,
+        "chars": 76,
+        "emoji_puro": false,
+        "texto": "Kkkkkk tu sabe mais que o próprio Petry  e a mulher dele, essas felinas....."
+      }
+    ]
+  }
+}

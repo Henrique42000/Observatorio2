@@ -1,0 +1,852 @@
+{
+  "video_id": "BkSdumwP3Xc",
+  "gerado_em": "2026-11-09 03:33:56 BRT",
+  "total_comentarios": 609,
+  "autores_unicos": 528,
+  "duracao_video_seg": 32,
+  "curtidas": {
+    "total_likes": 2897,
+    "media": 4.76,
+    "mediana": 0,
+    "maximo": 444,
+    "gini": 0.9634,
+    "pct_zero_likes": 76.5,
+    "concentracao_top5_pct": 59.9,
+    "concentracao_top10_pct": 76.2,
+    "concentracao_top10pct_pct": 96.0
+  },
+  "threads": {
+    "comentarios_raiz": 527,
+    "respostas": 82,
+    "taxa_resposta_pct": 13.5,
+    "raizes_com_resposta": 37,
+    "max_respostas_em_uma_raiz": 11,
+    "top_raizes": [
+      {
+        "raiz_id": "Ugyc5MFfKwxuZjkMkoJ4AaABAg.AbEM5j6hWXbAbETFDK8QOq",
+        "autor_raiz": "@gabrielkosiba1928",
+        "respostas": 11,
+        "texto_raiz": "Ele vai la e tu vai continuar aqui no pais com maior numero de homicidios do mundo"
+      },
+      {
+        "raiz_id": "Ugya_mAlWYCHRjdEB794AaABAg",
+        "autor_raiz": "@cesarcesar6813",
+        "respostas": 7,
+        "texto_raiz": "não precisava nem avisar, não vai fazer falta"
+      },
+      {
+        "raiz_id": "UgwaVjcWpYOAGBnMsCZ4AaABAg",
+        "autor_raiz": "@jefersonixjds1765",
+        "respostas": 6,
+        "texto_raiz": "O problema é que é capaz de Portugal deportar de volta para o Brasil. 😢\n\nForça Portugal, você aguenta! 😅"
+      },
+      {
+        "raiz_id": "Ugyc5MFfKwxuZjkMkoJ4AaABAg.AbEM5j6hWXbAbETvBwFpR8",
+        "autor_raiz": "@carloscordeiro9337",
+        "respostas": 6,
+        "texto_raiz": "​ @gabrielkosiba1928 quem é esse caipira que pensa que é importante 😂😂 nunca ouvi falar"
+      },
+      {
+        "raiz_id": "UgwOVoJGtJRxga_rg5Z4AaABAg",
+        "autor_raiz": "@denisgomes6001",
+        "respostas": 5,
+        "texto_raiz": "Cara, tanto tempo só notícias ruins, agora uma positiva para o Brasil kkk"
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@gabrielkosiba1928",
+        "respostas": 5
+      },
+      {
+        "autor": "@Vttd-v8l",
+        "respostas": 4
+      },
+      {
+        "autor": "@lucalado",
+        "respostas": 4
+      },
+      {
+        "autor": "@TheSpawnx69",
+        "respostas": 3
+      },
+      {
+        "autor": "@magomistico562",
+        "respostas": 3
+      },
+      {
+        "autor": "@carloscordeiro9337",
+        "respostas": 3
+      },
+      {
+        "autor": "@denivieiraa",
+        "respostas": 3
+      },
+      {
+        "autor": "@edivanandrade528",
+        "respostas": 2
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@regesreinaldogoncalves",
+        "comentarios": 5
+      },
+      {
+        "autor": "@MrAdrianoalmeidas",
+        "comentarios": 4
+      },
+      {
+        "autor": "@magomistico562",
+        "comentarios": 4
+      },
+      {
+        "autor": "@emilenevalentina3766",
+        "comentarios": 3
+      },
+      {
+        "autor": "@Brasil-s8r-c5p",
+        "comentarios": 3
+      },
+      {
+        "autor": "@feliciosbrilhante",
+        "comentarios": 2
+      },
+      {
+        "autor": "@leonardomendespereira6567",
+        "comentarios": 2
+      },
+      {
+        "autor": "@carlosburga573",
+        "comentarios": 2
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 471,
+      "escarnio": 87,
+      "tecnico": 29,
+      "elogio": 16,
+      "indignacao": 6
+    },
+    "percentual": {
+      "neutro": 77.3,
+      "escarnio": 14.3,
+      "tecnico": 4.8,
+      "elogio": 2.6,
+      "indignacao": 1.0
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Lula",
+      "mencoes": 22,
+      "likes_acumulados": 21
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 9,
+      "likes_acumulados": 4
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 6,
+      "likes_acumulados": 4
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 0,
+    "comentarios_distintos": 0,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": []
+  },
+  "entropia": {
+    "h_char_media": 3.543,
+    "h_char_mediana": 3.81,
+    "abaixo_limiar_sintetico": 38,
+    "reacao_afetiva_sem_conteudo": 15
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgwOVoJGtJRxga_rg5Z4AaABAg",
+        "author": "@denisgomes6001",
+        "author_id": "UCtCFrKNgG17DBD3LPHLp-4w",
+        "text": "Cara, tanto tempo só notícias ruins, agora uma positiva para o Brasil kkk",
+        "likes": 444,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugya_mAlWYCHRjdEB794AaABAg",
+        "author": "@cesarcesar6813",
+        "author_id": "UCuDLcAvBF4p0j7FpBLwqPTA",
+        "text": "não precisava nem avisar, não vai fazer falta",
+        "likes": 427,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyvbUaG51Z-iZDWDbZ4AaABAg",
+        "author": "@lissandrosanti",
+        "author_id": "UCXFY2C9eeEXd6FLvaCBROEA",
+        "text": "Já vai tarde, some e não volte mais.",
+        "likes": 374,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwaVjcWpYOAGBnMsCZ4AaABAg",
+        "author": "@jefersonixjds1765",
+        "author_id": "UCiI4Ks62f7f-WskLTuGziow",
+        "text": "O problema é que é capaz de Portugal deportar de volta para o Brasil. 😢\n\nForça Portugal, você aguenta! 😅",
+        "likes": 271,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyc5MFfKwxuZjkMkoJ4AaABAg",
+        "author": "@mariodeandrade-r9s",
+        "author_id": "UCc9-MaV36GLpYQQQhgld3kQ",
+        "text": "Amém, pode ir hoje, perca tempo não. Se você precisa prejudicar pessoas pra ganhar dinheiro, inclusive fazer pessoas tirar a própria vida é melhor mudar mesmo, tá com medo da CLT, pq não tem conteúdo, o trabalho é prejudicar trabalhador, então adeus.",
+        "likes": 219,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyok2KR9h6cSR8PV-R4AaABAg",
+        "author": "@isabelfranca_s",
+        "author_id": "UCAzsoQiNGuMi27gW13gWeOg",
+        "text": "Fez muito dinheiro às custas de pessoas, em sua maioria, ignorantes e/ou viciados em jogos de azar, agora fica fácil sair do país. Da justiça dos homens pode até escapar, mas dá do Senhor não.",
+        "likes": 137,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzOjB2crhonRRT5Wlh4AaABAg",
+        "author": "@Eudesmarqs",
+        "author_id": "UCIxXxp6XJgwRZtK_a0oFgYg",
+        "text": "Não vou nem dormir hoje. 😂",
+        "likes": 109,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyqRzhmeGfbuIShldN4AaABAg",
+        "author": "@AlexSilva-79",
+        "author_id": "UC2lbUF_CIk0pZsfYPwD5ofg",
+        "text": "Vá com Deus e não volte nunca mais.",
+        "likes": 88,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx9Cytx-2ip_c-2JtZ4AaABAg",
+        "author": "@sauloSantos-e7h",
+        "author_id": "UCLO51NOWyN_WH7ZUSL_Cijg",
+        "text": "Em um país com mais de 200 milhões de pessoas vai fazer muita falta. Triste demais.",
+        "likes": 77,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzRq7uZnS1doByGVBN4AaABAg",
+        "author": "@CanaldoAnasui",
+        "author_id": "UCCryxJdtNMtTwlFNI5HJplQ",
+        "text": "Vai embora msm, n vai fzr falta n, candidato fantoche das bets, se lascar pra lá",
+        "likes": 62,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwx7N8dTVZfDHy4AWF4AaABAg",
+        "author": "@lidhysilva2201",
+        "author_id": "UCFga-kb0ISsKD72dx1TBYPg",
+        "text": "Finalmente uma notícia boa 😂.",
+        "likes": 55,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz2dMJpQkNuCPBBLZh4AaABAg",
+        "author": "@edsonalves5234",
+        "author_id": "UCrn3lLFR8x20btq4awHXCqg",
+        "text": "Que todos Bolsonaristas ou YouTubers / mau influênciadores das Bets sigam o mesmo caminho!\nO Brasil agradece.",
+        "likes": 38,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgySiD_9Ahd_bzfJQDx4AaABAg",
+        "author": "@LeticiaDalpai",
+        "author_id": "UC9rPOebsO33NW3jtn-7S8DQ",
+        "text": "Eu sinto tanta pena de Portugal,  cada bomba que brasil joga lá",
+        "likes": 37,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw-PprwalR0Ru84Rap4AaABAg",
+        "author": "@ayrtonferreira6279",
+        "author_id": "UC6HvGH5InUnizkmBx92GoWg",
+        "text": "Alguem que diz que vai virar europeu como se fosse um lugar ou estado nação, tratando o seu próprio lugar com vira-latismo deve ir mesmo! As pessoas que fazem o Brasil ser assim de nada tem a ver com o país Brasil ao qual pertencemos. E tem que correr mesmo que se for investigado acha coisa pior",
+        "likes": 30,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw1SoJ8JN-BUNHMu2d4AaABAg",
+        "author": "@magomistico562",
+        "author_id": "UCPf0ORRmvE259aSnKLExOvA",
+        "text": "por favor que seja definitvo sem retorno , ok ?",
+        "likes": 27,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxoyl6knR9-hRRPgql4AaABAg",
+        "author": "@matheusnubile",
+        "author_id": "UCTXQzRubbxIIOxW4Poy6_qA",
+        "text": "Eu acho engraçado é que a galera acha que a Europa é uma várzea onde pode tudo, e mal sabem eles que as restrições por lá é pior que por aqui muitas vezes.",
+        "likes": 19,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyXnY2xqzGqeVryfI54AaABAg",
+        "author": "@dric872",
+        "author_id": "UCl9DnSp_V7TFmfJZ2aj046A",
+        "text": "Boa sorte! Volta não viu? O povo brasileiro vai soltar fogos de artifício em comemoração!!!",
+        "likes": 19,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyOL-5DmPsIKoVRDDl4AaABAg",
+        "author": "@Re-n3y",
+        "author_id": "UCQPz1OGgkS45npk1qA85K9Q",
+        "text": "Nunca tinha ouvido falar dele antes, mas se ele está saindo porque não vai mais poder incentivar a destruição de vidas e famílias, que vá e não volte.",
+        "likes": 17,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugya_mAlWYCHRjdEB794AaABAg.AbEM6_zjvf8AbET_3vPlmT",
+        "author": "@gabrieldasilvapinto771",
+        "author_id": "UCwlyVdreZmEBVPSgBO1Zu7Q",
+        "text": "Eu achei que essa foi uma boa notícia",
+        "likes": 17,
+        "timestamp": 1790460000,
+        "parent_id": "Ugya_mAlWYCHRjdEB794AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz-Xt4YwbEv1hB-AZV4AaABAg",
+        "author": "@Consulorestima",
+        "author_id": "UCS_N7rUkKAXboXdCovAWplw",
+        "text": "Deixar de chilique vai falta vc não vai fazer",
+        "likes": 16,
+        "timestamp": 1790456400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugya_mAlWYCHRjdEB794AaABAg.AbEM6_zjvf8AbETmIiITn6",
+        "author": "@carloscordeiro9337",
+        "author_id": "UCXGQcz4c-J5J6JoCqYHJHnQ",
+        "text": "Quem é esse nunca ouvi falar 😂😂 só ele que se acha importante",
+        "likes": 14,
+        "timestamp": 1790460000,
+        "parent_id": "Ugya_mAlWYCHRjdEB794AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzXdvgNSSXRgGmFDWZ4AaABAg",
+        "author": "@MarcelArrighi",
+        "author_id": "UCNF3tLqLDSDpEjoXSKOs9dA",
+        "text": "Para quem estava chantageando as funcionárias perderem o emprego, quem perdeu foi vc , o mundo não gira ele capota.",
+        "likes": 13,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy-MXTbnAAY2VZMdZ54AaABAg",
+        "author": "@Tales1988",
+        "author_id": "UCDulaWADdf1ILZNGVxD4Wig",
+        "text": "Vai com Deus 🙏",
+        "likes": 13,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyJB-PODACzucLKadx4AaABAg",
+        "author": "@magomistico562",
+        "author_id": "UCPf0ORRmvE259aSnKLExOvA",
+        "text": "são noticias boas demais , fico até com medo ... aproveita  e chama carlixo maia e tigrinha pra ir com voçê .",
+        "likes": 13,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzNfGpXvJlbRz9b2iB4AaABAg",
+        "author": "@nildasilva3681",
+        "author_id": "UCszb76hZ1VXPRC0vpyg8EEQ",
+        "text": "Já vai tarde 👮🏽‍♂️👨🏼‍✈️👮👮🏽‍♂️👨🏼‍✈️👮👮🏽‍♂️👮🏽‍♂️vai antes que resolvam te prender …. Quem tem 💬 tem medo ⚖️⏳👨🏼‍✈️👮👮🏽‍♂️",
+        "likes": 13,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [],
+    "sem_likes": [
+      {
+        "id": "UgyIfvbr3i0AF8MLelx4AaABAg",
+        "author": "@LaércioIndica",
+        "author_id": "UCOxRo1rm7v_aeFzH9xjimHA",
+        "text": "Vai te  embora logo some. \nBrincadeira ,  ajudou a deixar vários na miséria \nAcho é pouco que lula fez.",
+        "likes": 0,
+        "timestamp": 1790492400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzUCidJdv4IFdMfGb94AaABAg",
+        "author": "@feliciosbrilhante",
+        "author_id": "UC0R0fAV_bmxFdD7ndAnJ6Gg",
+        "text": "Em meio a tantas notícias horríveis, temos uma benção.",
+        "likes": 0,
+        "timestamp": 1790492400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyWQzhXPcfocjylODh4AaABAg",
+        "author": "@feliciosbrilhante",
+        "author_id": "UC0R0fAV_bmxFdD7ndAnJ6Gg",
+        "text": "Não se fala de outra coisa.",
+        "likes": 0,
+        "timestamp": 1790492400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx8CUScPykAtkbRrYp4AaABAg",
+        "author": "@allandias5791",
+        "author_id": "UCq47O1SGQsloxlIQH_OgcWA",
+        "text": "Que o capeta lhe carregue 😂😂😂",
+        "likes": 0,
+        "timestamp": 1790488800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzVdX-rsw_cB0mcbYN4AaABAg",
+        "author": "@celinagorettisilva569",
+        "author_id": "UC1sXaCzK0XEpN5vCfcL8X9g",
+        "text": "🤷🏻‍♀️\nO q eu faço c/ a informação?\nAlguém se importa? Pai, mãe, irmãos?",
+        "likes": 0,
+        "timestamp": 1790485200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzUvneXPcqE9XRb0gN4AaABAg",
+        "author": "@jonhjonh5021",
+        "author_id": "UC3QDb1f_KRRVKSBcQX5xuwg",
+        "text": "Cuida. Vamos chorar kkkkkk",
+        "likes": 0,
+        "timestamp": 1790481600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzJUqC4uYa3WN_jJHl4AaABAg",
+        "author": "@Dsouza-77",
+        "author_id": "UCocFj3Ar_OGfEskuXOfXbWw",
+        "text": "Vc falou a água parou 😂😂",
+        "likes": 0,
+        "timestamp": 1790478000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxNwPz4Pa2GrfCGT7J4AaABAg",
+        "author": "@polettodevaircarlos2047",
+        "author_id": "UCqvUThGiaUAdty7BEo7paxA",
+        "text": "VAI TARDE",
+        "likes": 0,
+        "timestamp": 1790478000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzR96MMCaieGirTgZB4AaABAg",
+        "author": "@marcelomonteiro375",
+        "author_id": "UCUxcwUlG6dPReylNZiBHGmQ",
+        "text": "🤣",
+        "likes": 0,
+        "timestamp": 1790478000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyfNpmpZHmVsvzxByF4AaABAg",
+        "author": "@rlc212",
+        "author_id": "UC96zOqk4BHqMeX5Q4DoecIw",
+        "text": "Se soubessemos disso, teremos feito campanha para proibir bets há muito tempo",
+        "likes": 0,
+        "timestamp": 1790478000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugydm6H_U_iO3GvaAMl4AaABAg",
+        "author": "@artu-i3r",
+        "author_id": "UCWg81omHR4ZGZjJUdo4PBQA",
+        "text": "O carma de ter apoiado bets vai te achar onde for! Não se preocupe; o universo é infinito.",
+        "likes": 0,
+        "timestamp": 1790474400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyZWrIYT_qqPRXsRvZ4AaABAg",
+        "author": "@leonardomendespereira6567",
+        "author_id": "UC97GvHhwCnEHZ5OirKNSpkQ",
+        "text": "Va logo hj vc ta demorando muito",
+        "likes": 0,
+        "timestamp": 1790474400,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgxzmxDaH0gskVj1yCt4AaABAg",
+        "author": "@cafeinabr4374",
+        "author_id": "UC5RsyTFOGLSZJoQ-spLs9jA",
+        "text": "Já fez grana\n\nTá certo, Eu faria o mesmo.",
+        "likes": 0,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx5iRDmhnOwL-_nNuR4AaABAg",
+        "author": "@sara-kauane",
+        "author_id": "UCMcdrqhOrbBA8mUGP-WJ6RA",
+        "text": "😂😂😂😂 já vai tarde",
+        "likes": 0,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzn1afCpJvhv_AQbxF4AaABAg",
+        "author": "@robrob8358",
+        "author_id": "UCNX-xdh_uhW70lvfj732dfA",
+        "text": "tchau",
+        "likes": 0,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzM17PMfXw2xRuGM1x4AaABAg",
+        "author": "@WouflanRios",
+        "author_id": "UCsQg8qG-vWz9ccQgJw0Ihtw",
+        "text": "Nossa! Como vai fazer falta 🤣",
+        "likes": 0,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzhVV9driXPIZI3nvN4AaABAg",
+        "author": "@julianaalmeida43",
+        "author_id": "UCM-qZS7pEvRsAKX8oLMg_uQ",
+        "text": "Já vai tarde...",
+        "likes": 0,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzUt4rTxmXil5Cs92x4AaABAg",
+        "author": "@ArgosZenon",
+        "author_id": "UCdHzmQMIs1UuuuxbYQs_nsw",
+        "text": "Olha, li o comentário de vocês e parece que a maioria é idiota. Ele ir pra Portugal ele só ganha pois não vai ter que responder nada legalmente se o bicho pegar pra ele, e de quebra, pode divulgar plataformas a partir de Portugal não sendo punido no Brasil pois está fora. Pensem, isso é jogada de estelionatário malandro, que foge na \"vantagem\" enquanto é tempo.",
+        "likes": 0,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxzYdMxeCuMkQnfsXZ4AaABAg",
+        "author": "@JefersonSantos-d2k",
+        "author_id": "UC2J-scqRt1RSN7bTXjhgyGA",
+        "text": "Vaza",
+        "likes": 0,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwRdj-jLjUbDyDut454AaABAg",
+        "author": "@julianavendramin3292",
+        "author_id": "UC-g2ysRE-4KVp2OV49ktjgw",
+        "text": "Vai com Jeová",
+        "likes": 0,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxgPXus7ys4JIWoY1t4AaABAg",
+        "author": "@CassyusLucas",
+        "author_id": "UCYuh-OpHo6IKg4rc5TnHEgQ",
+        "text": "\"Deixo de ser cidadao brasileiro\" um rum, na primeira crise la corre pra cá.",
+        "likes": 0,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwK8HOY0CNwi9kCKON4AaABAg",
+        "author": "@xCadux",
+        "author_id": "UCmuYELUZoZ0eS8fqNBej2Wg",
+        "text": "Já estou com saudades KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK",
+        "likes": 0,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzZafXb_Rt2W5IcLfV4AaABAg",
+        "author": "@MariaJose-lh9ki",
+        "author_id": "UCYTjJfC8hujbX077NC1It9A",
+        "text": "Não  volte nunca mais",
+        "likes": 0,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyffEuUTHr8EjdeKWh4AaABAg",
+        "author": "@alcidesalmeida1547",
+        "author_id": "UCO2-qA8gFMOzLKa91nde1_A",
+        "text": "Nossa por favor, va mesmo, espero que portugal nao o deporte!",
+        "likes": 0,
+        "timestamp": 1790460000,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@marcelomonteiro375",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "🤣"
+      },
+      {
+        "autor": "@GleismarLemos",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "👜"
+      },
+      {
+        "autor": "@TiagoSilva-hm2db",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "😂"
+      },
+      {
+        "autor": "@RdsDgjed",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "🥳🥳🥳"
+      },
+      {
+        "autor": "@mariaelzapereira6429",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "🎉🎉🎉"
+      },
+      {
+        "autor": "@eltonsalesbrito635",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "😂😂😂"
+      },
+      {
+        "autor": "@TheTiago18041992",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 20,
+        "emoji_puro": false,
+        "texto": "kkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@ligiamedeiros3088",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 25,
+        "emoji_puro": true,
+        "texto": "🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣"
+      },
+      {
+        "autor": "@LUNATICO83",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 13,
+        "emoji_puro": false,
+        "texto": "kkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@carlalacerda7811",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 14,
+        "emoji_puro": true,
+        "texto": "🤸‍♀️🎉🤸‍♂️🎉🤸🎉🍾🥂"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@4821731",
+        "likes": 0,
+        "h_char": 4.87,
+        "chars": 59,
+        "emoji_puro": false,
+        "texto": "​ @gabrielkosiba1928  VAI JUNTO COM ELE VC TAMBÉM POR FAVOR"
+      },
+      {
+        "autor": "@seducaosimples8034",
+        "likes": 6,
+        "h_char": 4.83,
+        "chars": 74,
+        "emoji_puro": false,
+        "texto": "QUANDO TIVER GUERRA RICO, que vc seja proibido de voltar pro brasil tmbm\n."
+      },
+      {
+        "autor": "@4821731",
+        "likes": 3,
+        "h_char": 4.62,
+        "chars": 88,
+        "emoji_puro": false,
+        "texto": "​ @gabrielkosiba1928  kkkkkk notícia ruim , agora ele deu a boa vai embora .JA VAI TARDE"
+      },
+      {
+        "autor": "@lucalado",
+        "likes": 0,
+        "h_char": 4.6,
+        "chars": 110,
+        "emoji_puro": false,
+        "texto": "​ @gabrielkosiba1928 e daí, o que quer dizer vom isso, violência tá em todo canto!!!\nVai embora pra Portugal 😂"
+      },
+      {
+        "autor": "@MrAdrianoalmeidas",
+        "likes": 2,
+        "h_char": 4.58,
+        "chars": 1050,
+        "emoji_puro": false,
+        "texto": "O jornal O Estado de São Paulo afirmou em editorial publicado nesta quarta-feira (23) que uma eventual vitória de Flávio Bolsonaro (PL) na eleição presidencial representaria o risco de integrantes ou pessoas ligadas às milícias alcançarem influência no mais alto nível do poder da República. O texto, intitulado “Flávio e a sombra dos milicianos”, resgata episódios da trajetória política do senador e cobra explicações sobre sua relação com personagens associados a organizações criminosas do Rio de Janeiro.\r\n\r\nNo editorial, o Estadão parte de reportagem publicada pelo próprio jornal segundo a qual, em 2023, uma assessora de Flávio negociou com Robson Calixto Fonseca, conhecido como “Peixe”, a destinação de quase R$ 200 mil em recursos de emenda parlamentar. Segundo a publicação, a negociação teria envolvido a busca por vantagens indevidas.\r\n\r\n“É extremamente preocupante, para dizer o mínimo, que um candidato à Presidência da República tenha mantido vínculo tão próximo com um criminoso de sangue até pouco tempo atrás”, afirma o editorial."
+      },
+      {
+        "autor": "@MrAdrianoalmeidas",
+        "likes": 0,
+        "h_char": 4.58,
+        "chars": 1130,
+        "emoji_puro": false,
+        "texto": "O Brasil em risco. Imaginem um bandido miliciano corrupto na presidencia do Brasil? O jornal O Estado de São Paulo afirmou em editorial publicado nesta quarta-feira (23) que uma eventual vitória de Flávio Bolsonaro (PL) na eleição presidencial representaria o risco de integrantes ou pessoas ligadas às milícias alcançarem influência no mais alto nível do poder da República. O texto, intitulado “Flávio e a sombra dos milicianos”, resgata episódios da trajetória política do senador e cobra explicações sobre sua relação com personagens associados a organizações criminosas do Rio de Janeiro.\r\nNo editorial, o Estadão parte de reportagem publicada pelo próprio jornal segundo a qual, em 2023, uma assessora de Flávio negociou com Robson Calixto Fonseca, conhecido como “Peixe”, a destinação de quase R$ 200 mil em recursos de emenda parlamentar. Segundo a publicação, a negociação teria envolvido a busca por vantagens indevidas.\r\n“É extremamente preocupante, para dizer o mínimo, que um candidato à Presidência da República tenha mantido vínculo tão próximo com um criminoso de sangue até pouco tempo atrás”, afirma o editorial."
+      },
+      {
+        "autor": "@gustavo213",
+        "likes": 0,
+        "h_char": 4.56,
+        "chars": 183,
+        "emoji_puro": false,
+        "texto": " @magomistico562  Você vota no Lula? Se vota no Lula, por óbvio, não se importa com corrupção. Se não se importa com corrupção, que diferença faz pra você se Flávio é ou não corrupto?"
+      },
+      {
+        "autor": "@denivieiraa",
+        "likes": 1,
+        "h_char": 4.55,
+        "chars": 63,
+        "emoji_puro": false,
+        "texto": "​ @gabrielkosiba1928 vai junto, não está reclamando do Brasil?😂"
+      },
+      {
+        "autor": "@ASAlmeida",
+        "likes": 0,
+        "h_char": 4.54,
+        "chars": 214,
+        "emoji_puro": false,
+        "texto": "​ @gabrielkosiba1928 E porque tu não vai também, igual aquele bolsominion que foi \"mudar\" de vida no Paraguai? Kkkkkkkkkkkkk Agora depois não pode chorar e pedir ajuda ao outros ou até ao governo, pra voltar. 😂😂😂😂😂"
+      },
+      {
+        "autor": "@linuxthebest6133",
+        "likes": 0,
+        "h_char": 4.54,
+        "chars": 220,
+        "emoji_puro": false,
+        "texto": "Quem sao os verdeiros ganhadores das Bets ??? Grandes emissoras de \r\nTV, times de futebol, politicos q ganham pra fazer lobby, e os cantores\r\nSERTANOJOS,jogadores de futebol e tipos como lamentaveis como Virginia Fonseca"
+      }
+    ]
+  }
+}

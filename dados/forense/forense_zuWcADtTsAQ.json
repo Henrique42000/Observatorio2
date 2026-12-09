@@ -1,0 +1,503 @@
+{
+  "total_messages": 2229,
+  "video_id": "zuWcADtTsAQ",
+  "telemetria": {
+    "total_com_timestamp": 2229,
+    "total_sem_timestamp": 0,
+    "picos_anomalos": [
+      {
+        "minuto": "16:00",
+        "mensagens": 926,
+        "zscore": 3.12
+      }
+    ],
+    "distribuicao_horaria": [],
+    "periodo": {
+      "inicio": "2026-09-08 15:00:00",
+      "fim": "2026-09-09 02:38:00",
+      "duracao_minutos": 698
+    }
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.91,
+      "media_shannon_palavra": 3.261,
+      "media_herdans_c": 0.98,
+      "sinteticos_estimados": 36,
+      "organicos_estimados": 2019
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 2194,
+    "textos_unicos": 2148,
+    "pares_jaccard_confirmados": 154,
+    "grupos_near_dup": 25,
+    "scripts_coordenados_multi_autor": [
+      {
+        "texto_amostra": "Alexandre de Moraes, né?",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "POVO NAS RUAS A FAVOR DE MORAES E POLICIA FEDERAL JA!",
+        "ocorrencias": 3,
+        "autores_distintos": 1,
+        "razao_autores": 0.333,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 1
+      },
+      {
+        "texto_amostra": "ANDREI PRENDEU O VORCARO E O MENDONÇA NÃO GOSTOU KKKKKKKKKKKK",
+        "ocorrencias": 2,
+        "autores_distintos": 1,
+        "razao_autores": 0.5,
+        "categoria": "SCRIPT_POLITICO",
+        "variacoes_distintas": 2
+      }
+    ],
+    "scripts_suspeitos": [
+      {
+        "texto_amostra": "Parabéns, PF!!",
+        "ocorrencias": 19,
+        "autores_distintos": 19,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 12
+      },
+      {
+        "texto_amostra": "Parabéns a PF!",
+        "ocorrencias": 6,
+        "autores_distintos": 6,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 4
+      },
+      {
+        "texto_amostra": "O choro 😢😢😢😢 é livre 😂😂😂😂",
+        "ocorrencias": 4,
+        "autores_distintos": 4,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 4
+      },
+      {
+        "texto_amostra": "👏🏼👏🏼👏🏼👏🏼👏🏼👏🏼",
+        "ocorrencias": 4,
+        "autores_distintos": 3,
+        "razao_autores": 0.75,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 4
+      },
+      {
+        "texto_amostra": "Parabéns a polícia federal 👏",
+        "ocorrencias": 4,
+        "autores_distintos": 3,
+        "razao_autores": 0.75,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "Parabéns polícia federal 👏👏👏",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 3
+      },
+      {
+        "texto_amostra": "Parabéns Mendonça",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "TODO MEU APOIO AO TRABALHO DA PF.",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 1
+      },
+      {
+        "texto_amostra": "Todo apoio e respeito à nossa Polícia Federal. 👏🏽👏🏽👏🏽🥰🥰🥰😘",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Mendonça golpista",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 1
+      },
+      {
+        "texto_amostra": "Todo meu apoio a PF.",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 1
+      },
+      {
+        "texto_amostra": "Meu apoio a PF!",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Tudo bandidos",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "GUERRA CIVIL JÁ",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 1
+      },
+      {
+        "texto_amostra": "Que saiam todos!!!",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      }
+    ],
+    "ruido_filtrado": [
+      {
+        "texto_amostra": "Kkkkkkkkkkkkkk",
+        "ocorrencias": 9,
+        "autores_distintos": 9,
+        "razao_autores": 1.0,
+        "categoria": "RUIDO_RISADA",
+        "variacoes_distintas": 9
+      }
+    ],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 1461,
+    "autores_msg_unica": 1086,
+    "top_spammers": [
+      {
+        "autor": "@ricksilva5169",
+        "total_msgs": 43,
+        "entropia_char_media": 3.094,
+        "entropia_palavra_media": 2.891,
+        "ttr_global": 0.378,
+        "single_topic_ratio": 0.186,
+        "suspeito": false
+      },
+      {
+        "autor": "@a.a-s3r",
+        "total_msgs": 24,
+        "entropia_char_media": 4.071,
+        "entropia_palavra_media": 3.658,
+        "ttr_global": 0.531,
+        "single_topic_ratio": 0.083,
+        "suspeito": false
+      },
+      {
+        "autor": "@FalaMona",
+        "total_msgs": 20,
+        "entropia_char_media": 4.261,
+        "entropia_palavra_media": 3.626,
+        "ttr_global": 0.588,
+        "single_topic_ratio": 0.2,
+        "suspeito": false
+      },
+      {
+        "autor": "@Simonebarroscunha",
+        "total_msgs": 16,
+        "entropia_char_media": 4.251,
+        "entropia_palavra_media": 4.213,
+        "ttr_global": 0.462,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@alessandro8155",
+        "total_msgs": 13,
+        "entropia_char_media": 3.862,
+        "entropia_palavra_media": 3.268,
+        "ttr_global": 0.609,
+        "single_topic_ratio": 0.231,
+        "suspeito": false
+      },
+      {
+        "autor": "@elmelima1740",
+        "total_msgs": 12,
+        "entropia_char_media": 3.951,
+        "entropia_palavra_media": 2.635,
+        "ttr_global": 0.852,
+        "single_topic_ratio": 0.25,
+        "suspeito": false
+      },
+      {
+        "autor": "@ronaldomarques4831",
+        "total_msgs": 11,
+        "entropia_char_media": 4.096,
+        "entropia_palavra_media": 2.894,
+        "ttr_global": 0.789,
+        "single_topic_ratio": 0.273,
+        "suspeito": false
+      },
+      {
+        "autor": "@marcello_souza78",
+        "total_msgs": 11,
+        "entropia_char_media": 4.02,
+        "entropia_palavra_media": 3.026,
+        "ttr_global": 0.629,
+        "single_topic_ratio": 0.273,
+        "suspeito": false
+      },
+      {
+        "autor": "@mayrawanessademelofranca6432",
+        "total_msgs": 10,
+        "entropia_char_media": 3.919,
+        "entropia_palavra_media": 2.904,
+        "ttr_global": 0.767,
+        "single_topic_ratio": 0.3,
+        "suspeito": false
+      },
+      {
+        "autor": "@Rosehair-e8b",
+        "total_msgs": 9,
+        "entropia_char_media": 3.561,
+        "entropia_palavra_media": 2.837,
+        "ttr_global": 0.713,
+        "single_topic_ratio": 0.444,
+        "suspeito": false
+      },
+      {
+        "autor": "@TratoFeitoSaoPaulo",
+        "total_msgs": 9,
+        "entropia_char_media": 4.322,
+        "entropia_palavra_media": 4.807,
+        "ttr_global": 0.088,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@givanildo128",
+        "total_msgs": 8,
+        "entropia_char_media": 3.274,
+        "entropia_palavra_media": 2.111,
+        "ttr_global": 0.857,
+        "single_topic_ratio": 0.375,
+        "suspeito": false
+      },
+      {
+        "autor": "@k38421",
+        "total_msgs": 8,
+        "entropia_char_media": 3.412,
+        "entropia_palavra_media": 2.377,
+        "ttr_global": 0.726,
+        "single_topic_ratio": 0.375,
+        "suspeito": false
+      },
+      {
+        "autor": "@HubSinger",
+        "total_msgs": 7,
+        "entropia_char_media": 4.964,
+        "entropia_palavra_media": 5.842,
+        "ttr_global": 0.124,
+        "single_topic_ratio": 0.143,
+        "suspeito": false
+      },
+      {
+        "autor": "@sandrabarboza328",
+        "total_msgs": 7,
+        "entropia_char_media": 3.302,
+        "entropia_palavra_media": 1.07,
+        "ttr_global": 0.941,
+        "single_topic_ratio": 0.857,
+        "suspeito": true
+      },
+      {
+        "autor": "@marcelbuenoferreira3224",
+        "total_msgs": 7,
+        "entropia_char_media": 3.825,
+        "entropia_palavra_media": 2.891,
+        "ttr_global": 0.848,
+        "single_topic_ratio": 0.286,
+        "suspeito": false
+      },
+      {
+        "autor": "@Ementtoz",
+        "total_msgs": 7,
+        "entropia_char_media": 3.769,
+        "entropia_palavra_media": 2.592,
+        "ttr_global": 0.694,
+        "single_topic_ratio": 0.286,
+        "suspeito": false
+      },
+      {
+        "autor": "@normandiosilva1179",
+        "total_msgs": 6,
+        "entropia_char_media": 4.29,
+        "entropia_palavra_media": 4.296,
+        "ttr_global": 0.697,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@julioferreiraguitargamepla2688",
+        "total_msgs": 6,
+        "entropia_char_media": 4.202,
+        "entropia_palavra_media": 3.919,
+        "ttr_global": 0.438,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@Paulo-vj5rl",
+        "total_msgs": 6,
+        "entropia_char_media": 3.647,
+        "entropia_palavra_media": 2.677,
+        "ttr_global": 0.773,
+        "single_topic_ratio": 0.167,
+        "suspeito": false
+      }
+    ],
+    "perfis_suspeitos": [
+      {
+        "autor": "@sandrabarboza328",
+        "total_msgs": 7,
+        "entropia_char_media": 3.302,
+        "entropia_palavra_media": 1.07,
+        "ttr_global": 0.941,
+        "single_topic_ratio": 0.857,
+        "suspeito": true
+      },
+      {
+        "autor": "@gesobernado6772",
+        "total_msgs": 4,
+        "entropia_char_media": 1.375,
+        "entropia_palavra_media": 1.373,
+        "ttr_global": 0.917,
+        "single_topic_ratio": 0.75,
+        "suspeito": true
+      },
+      {
+        "autor": "@lisandrobitencourt4611",
+        "total_msgs": 3,
+        "entropia_char_media": 1.919,
+        "entropia_palavra_media": 1.435,
+        "ttr_global": 0.885,
+        "single_topic_ratio": 0.667,
+        "suspeito": true
+      },
+      {
+        "autor": "@helloaoliveira5361",
+        "total_msgs": 2,
+        "entropia_char_media": 1.461,
+        "entropia_palavra_media": 0.5,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 1.0,
+        "suspeito": true
+      },
+      {
+        "autor": "@JoãoCosta-x2e",
+        "total_msgs": 2,
+        "entropia_char_media": 1.96,
+        "entropia_palavra_media": 1.5,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 0.5,
+        "suspeito": true
+      }
+    ]
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 3.91,
+      "media_shannon_palavra": 3.261,
+      "media_herdans_c": 0.98,
+      "sinteticos_estimados": 36,
+      "organicos_estimados": 2019
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [
+      {
+        "ttp_id": "T0015",
+        "nome": "Astroturfing (Consenso Artificial)",
+        "evidencia": "3 frases quase-idênticas (J≥0.75) disparadas por ≥3 perfis distintos; 0 scripts de cópia exata multi-autor",
+        "grau_certeza": "79%",
+        "classificacao": "ALTO"
+      },
+      {
+        "ttp_id": "T0019",
+        "nome": "Influence Bots / Controlled Accounts",
+        "evidencia": "5 perfis com alto volume + baixa diversidade léxica (single-topic ratio > 70%) — padrão consistente com bots ou conta controlada",
+        "grau_certeza": "85%",
+        "classificacao": "ALTO"
+      }
+    ],
+    "total_ttps_detectados": 2
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [
+      {
+        "id": "E1",
+        "descricao": "3 frases quase-idênticas (J≥0.75) compartilhadas por até 2 autores distintos",
+        "H1": "I",
+        "H2": "I",
+        "H3": "C"
+      },
+      {
+        "id": "E3",
+        "descricao": "5 perfis com comportamento suspeito (volume alto + single-topic > 70%)",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      },
+      {
+        "id": "E4",
+        "descricao": "1 picos anômalos (Z-score máx = 3.1) em janelas de 1 minuto",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      }
+    ],
+    "inconsistencias": {
+      "H1": 3,
+      "H2": 1,
+      "H3": 0
+    },
+    "hipotese_vencedora": "H3: Operação de Influência Coordenada (CIB / Astroturfing)",
+    "confianca_pct": 89
+  }
+}

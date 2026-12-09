@@ -1,0 +1,1138 @@
+{
+  "video_id": "LIQAdN4d8cA",
+  "gerado_em": "2026-11-09 03:34:16 BRT",
+  "total_comentarios": 322,
+  "autores_unicos": 278,
+  "duracao_video_seg": 990,
+  "curtidas": {
+    "total_likes": 2548,
+    "media": 7.91,
+    "mediana": 1.0,
+    "maximo": 473,
+    "gini": 0.8646,
+    "pct_zero_likes": 35.7,
+    "concentracao_top5_pct": 45.0,
+    "concentracao_top10_pct": 59.1,
+    "concentracao_top10pct_pct": 80.1
+  },
+  "threads": {
+    "comentarios_raiz": 245,
+    "respostas": 77,
+    "taxa_resposta_pct": 23.9,
+    "raizes_com_resposta": 48,
+    "max_respostas_em_uma_raiz": 7,
+    "top_raizes": [
+      {
+        "raiz_id": "Ugynjezs6ydQFWXcbsl4AaABAg.Ab8fiEca7h2Ab8iCCde3fN",
+        "autor_raiz": "@PaterNerd",
+        "respostas": 7,
+        "texto_raiz": "Eu estava no chat e não vi nada linchamento kkk, um ou outro Zé ruela falando merda."
+      },
+      {
+        "raiz_id": "Ugx7VuFDcv6Yo4fnpUB4AaABAg",
+        "autor_raiz": "@jpvaz2944",
+        "respostas": 7,
+        "texto_raiz": "A gasolina subiu 3% já passou   o Renan Santos nas pesquisas. Kkk"
+      },
+      {
+        "raiz_id": "UgxoX3RVcZ6sDToIkyh4AaABAg",
+        "autor_raiz": "@NandoMouraOficial",
+        "respostas": 5,
+        "texto_raiz": "Mestres do Capitalismo, edição final.\nhttps://mestresdocapitalismo.com.br/mdcefyt"
+      },
+      {
+        "raiz_id": "Ugz0s866IYZkUnwahIV4AaABAg",
+        "autor_raiz": "@BozzettoTV",
+        "respostas": 3,
+        "texto_raiz": "Valeu pelo video! Tava esquecendo de tirar a inscrição e o sininho, kkkkkkkk\nAdeus Nando, dá não cara, agora ficou impossível te defender.\nFica a vontade pra ap"
+      },
+      {
+        "raiz_id": "UgyfZLHgrcjv2Pl4nL94AaABAg",
+        "autor_raiz": "@andremarques2944",
+        "respostas": 3,
+        "texto_raiz": "Pois, é.... Sr Nando Moura, vc ficou cansado né? Agora imagine um trabalhador que tem dois empregos e as vezes dorme em torno de 4 horas por dia/noite e está na"
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@perrykkjj",
+        "respostas": 4
+      },
+      {
+        "autor": "@NandoMouraOficial",
+        "respostas": 4
+      },
+      {
+        "autor": "@AlfredoAgripinodaSilva",
+        "respostas": 3
+      },
+      {
+        "autor": "@Alex-d1f5e",
+        "respostas": 2
+      },
+      {
+        "autor": "@Soares.combryq",
+        "respostas": 2
+      },
+      {
+        "autor": "@Aberinkula9",
+        "respostas": 2
+      },
+      {
+        "autor": "@ikolaic",
+        "respostas": 2
+      },
+      {
+        "autor": "@clebinhominecraft6151",
+        "respostas": 2
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@carolinecaldeira6318",
+        "comentarios": 3
+      },
+      {
+        "autor": "@JoãoVictorFerreira-v1i",
+        "comentarios": 3
+      },
+      {
+        "autor": "@Polasbr23",
+        "comentarios": 3
+      },
+      {
+        "autor": "@Alex-d1f5e",
+        "comentarios": 2
+      },
+      {
+        "autor": "@marcelo6431",
+        "comentarios": 2
+      },
+      {
+        "autor": "@pedroferreiradasilvajr239",
+        "comentarios": 2
+      },
+      {
+        "autor": "@Agradeço-z6w9c",
+        "comentarios": 2
+      },
+      {
+        "autor": "@YagoOliveira-kh2ci",
+        "comentarios": 2
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 230,
+      "escarnio": 53,
+      "elogio": 19,
+      "tecnico": 13,
+      "indignacao": 7
+    },
+    "percentual": {
+      "neutro": 71.4,
+      "escarnio": 16.5,
+      "elogio": 5.9,
+      "tecnico": 4.0,
+      "indignacao": 2.2
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 29,
+      "likes_acumulados": 307
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 18,
+      "likes_acumulados": 756
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 6,
+      "likes_acumulados": 3
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 3,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "STF",
+      "mencoes": 2,
+      "likes_acumulados": 2
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 14,
+    "comentarios_distintos": 14,
+    "faixas_decimais": [
+      1,
+      2,
+      6,
+      0,
+      1,
+      2,
+      0,
+      0,
+      2,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "01:28",
+        "segundos": 88,
+        "autor": "@Arsverbi",
+        "likes": 53,
+        "texto": "1:28 Você costuma gravar vídeo às 6 da manhã e o homem da serra tá daquele jeito quase todo dia há 10 anos? Medo kkkkkkkk"
+      },
+      {
+        "minuto": "02:00",
+        "segundos": 120,
+        "autor": "@victordns",
+        "likes": 1,
+        "texto": "2:00 mas um assunto sério precisa de seriedade Nando, se não vc é taxado de louco. OBS: Crítica construtiva."
+      },
+      {
+        "minuto": "02:59",
+        "segundos": 179,
+        "autor": "@eulincolnhenrique",
+        "likes": 0,
+        "texto": "2:59 começa aqui."
+      },
+      {
+        "minuto": "03:23",
+        "segundos": 203,
+        "autor": "@MuriloMendes1",
+        "likes": 27,
+        "texto": "3:23 a mano hahahahahahahahahha"
+      },
+      {
+        "minuto": "03:25",
+        "segundos": 205,
+        "autor": "",
+        "likes": 0,
+        "texto": "3:25 Hahaha parece a voz do Glomer do desenho da Punky! Muito bom!"
+      },
+      {
+        "minuto": "03:25",
+        "segundos": 205,
+        "autor": "@Gusttavo1967",
+        "likes": 3,
+        "texto": "3:25 Kkk igual😂😂"
+      },
+      {
+        "minuto": "03:32",
+        "segundos": 212,
+        "autor": "@EduardoYurhk",
+        "likes": 0,
+        "texto": "O nando stitch 3:32"
+      },
+      {
+        "minuto": "03:33",
+        "segundos": 213,
+        "autor": "@mnmnm9919",
+        "likes": 1,
+        "texto": "3:33 Nando, você poderia dublar o golun tranquilamente."
+      },
+      {
+        "minuto": "03:51",
+        "segundos": 231,
+        "autor": "@gabrielleite7670",
+        "likes": 0,
+        "texto": "3:51 😅"
+      },
+      {
+        "minuto": "06:55",
+        "segundos": 415,
+        "autor": "@danieldossantos2510",
+        "likes": 1,
+        "texto": "6:55 \"Dinheiro na mão, c4lcinh4 no chão!!\"😂😂"
+      },
+      {
+        "minuto": "08:33",
+        "segundos": 513,
+        "autor": "@Drácula-j3i",
+        "likes": 0,
+        "texto": "8:33 fiquei surpreso em saber que esse cara vota no mbl."
+      },
+      {
+        "minuto": "09:29",
+        "segundos": 569,
+        "autor": "@GBP-XD",
+        "likes": 2,
+        "texto": "9:29 isso é surreal, o cara faz merda, e ainda tem a pachorra de mandar um super chat falando que varia de novo. Fico chocado com esse partido lixo que bate no peito pra falar merda e ainda ter orgulho disso."
+      },
+      {
+        "minuto": "13:26",
+        "segundos": 806,
+        "autor": "@clarachavess",
+        "likes": 4,
+        "texto": "13:26 E pensar que ainda existem muitos “Robertinhos” confortavelmente instalados na negação, porque acreditam que conhecer pessoalmente alguns personagens da política é o mesmo que conhecer a realidade por trás deles. M"
+      },
+      {
+        "minuto": "13:35",
+        "segundos": 815,
+        "autor": "@mikeoliveira3355",
+        "likes": 7,
+        "texto": "13:35 O cara veio tirar o Nando  e tomou uma invertida. Kkkkk\n\nDe fato não dá pra dizer que o Rosca grossa não se orgulha do que fez sendo que cada entrevista ele relata os fatos com tamanha satisfação de quem ganhou um "
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.732,
+    "h_char_mediana": 3.94,
+    "abaixo_limiar_sintetico": 19,
+    "reacao_afetiva_sem_conteudo": 9
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "Ugx7VuFDcv6Yo4fnpUB4AaABAg",
+        "author": "@jpvaz2944",
+        "author_id": "UCxQj4r95efGZpNy1Ey8zxnA",
+        "text": "A gasolina subiu 3% já passou   o Renan Santos nas pesquisas. Kkk",
+        "likes": 473,
+        "timestamp": 1790262120,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz_RN_41A4diykjujd4AaABAg",
+        "author": "@Fael_man",
+        "author_id": "UCVJzZOK4sUtvNhklXycfveg",
+        "text": "O MAIOR INIMIGO DO MISSÃO SE CHAMA ENVIAR ÁUDIO KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK",
+        "likes": 216,
+        "timestamp": 1790262900,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx1y1AiFSk11vu9S9F4AaABAg",
+        "author": "@clebinhominecraft6151",
+        "author_id": "UCLX-V88FxBJV6wDd8nmNAaw",
+        "text": "“eu não conheço ele, passei uma semana com o cara e nunca vi ele na vida”\n- Leão da pradaria",
+        "likes": 175,
+        "timestamp": 1790262300,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugynjezs6ydQFWXcbsl4AaABAg",
+        "author": "@facavocemesmo4270",
+        "author_id": "UClCZ7g_gVxesY3tpm9qmowg",
+        "text": "Brigadeiro saiu da live linchado pelo chat",
+        "likes": 155,
+        "timestamp": 1790262480,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyDk8GCceEUJhf9n6R4AaABAg",
+        "author": "@ricardopereira8917",
+        "author_id": "UC-FryQIawe1VhlumL4xdyeg",
+        "text": "\"O partido é melhor do que você; o partido é maior do que você.\"\n\n— Orlando da Capitinga",
+        "likes": 127,
+        "timestamp": 1790262120,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwngQadtvyj1THFx7F4AaABAg",
+        "author": "@PedroEvaristo-m7k",
+        "author_id": "UCOY8koDGArXNXl1A3Tc9u5A",
+        "text": "\"Nós, o povo censor\" - Porchat",
+        "likes": 87,
+        "timestamp": 1790262540,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxpFsnV3KuJSsHN6xZ4AaABAg",
+        "author": "@artursouzika",
+        "author_id": "UCoMpJfsH6KsBlaFgmbvs-ow",
+        "text": "Marcelo brigadeiro enviou donate e foi moído ao vivo 😂😂😂😂😂",
+        "likes": 84,
+        "timestamp": 1790263440,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzMFPd-LNg4-NaSGmt4AaABAg",
+        "author": "@WalberMauro-o1r",
+        "author_id": "UC-pCALqUrvy7soFtMWSv88Q",
+        "text": "Participação completa no Flow bateu 900 mil visualizações em menos de 12 horas, 1,1mi em menos de 24 horas, todos os cortes bombando e o povo ainda não entende o porquê das performances 😂😂😂😂😂",
+        "likes": 73,
+        "timestamp": 1790262960,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyB0VCh9ZIGhh4ptAp4AaABAg",
+        "author": "@herik9424",
+        "author_id": "UCaljnGcSOsut4jl5xXLDTIQ",
+        "text": "Nando Moura, imagine uma padaria!",
+        "likes": 63,
+        "timestamp": 1790262180,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyU1wtby9yFUg-95eR4AaABAg",
+        "author": "@Arsverbi",
+        "author_id": "UCHLynVr9YhgToolTqto5GJw",
+        "text": "1:28 Você costuma gravar vídeo às 6 da manhã e o homem da serra tá daquele jeito quase todo dia há 10 anos? Medo kkkkkkkk",
+        "likes": 53,
+        "timestamp": 1790262660,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxoX3RVcZ6sDToIkyh4AaABAg",
+        "author": "@NandoMouraOficial",
+        "author_id": "UCOOCeqi5txwviDZ4M5W9QSg",
+        "text": "Mestres do Capitalismo, edição final.\nhttps://mestresdocapitalismo.com.br/mdcefyt",
+        "likes": 44,
+        "timestamp": 1790262480,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw9j2QUx4XQvOBFJzd4AaABAg",
+        "author": "@Luiz-m7j3j",
+        "author_id": "UCHFQZNPQ3GGK0OjgR50d6xw",
+        "text": "O Nando no podpah explodiria a bolha.",
+        "likes": 42,
+        "timestamp": 1790263080,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgycJ3E1mjnhuqm-jc14AaABAg",
+        "author": "@TiagoSilva-dw3ft",
+        "author_id": "UCmrg-W59IKE1r3OHnWdqDRg",
+        "text": "Eu mal tenho tempo de acompanhar os pod casts, mas está uma saga incrível!\nApesar disso, tome cuidado, Nando. Vc sabe o nível do esgoto que tá mexendo e como eles são covardes.",
+        "likes": 42,
+        "timestamp": 1790262660,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx4DKLEPpo2mAbjt8N4AaABAg",
+        "author": "@periclesmagro4009",
+        "author_id": "UC6YMeE7vXr2AoP8AP69U4Bw",
+        "text": "A \"proteção\" das redes sociais que a Alma mais honesta do Brasil prometeu.",
+        "likes": 33,
+        "timestamp": 1790262660,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxqIRL7lxLmVHV4C7V4AaABAg",
+        "author": "@VictorAraújo-t2i",
+        "author_id": "UCpy2J_TN2_6AhJmB5gJTwSg",
+        "text": "Porchat tem tanta moral para falar do assunto quanto o Guerreiro de Kiev tem para falar de princípios e valores",
+        "likes": 33,
+        "timestamp": 1790262240,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugws62lPi9QmedzjNxt4AaABAg",
+        "author": "@patrickito9796",
+        "author_id": "UCTt0VhiwX43jK2sbFRVpakA",
+        "text": "E triste saber que um cara que criou a carreira baseada em entrar com go pro questionando os politicos em comicios /eventos , hoje nao gosta de ser cobrado da mesma forma que sempre cobrou",
+        "likes": 32,
+        "timestamp": 1790262720,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyVESD_74Mt_-RA7p54AaABAg",
+        "author": "@almeidatr40",
+        "author_id": "UCl_w3O5lfHeTU1PRKSdkCLA",
+        "text": "A frase de ontem \"fuzil é foda\" me tirou uma risada sincera kkkkkkkkkkkkkkkkkkk",
+        "likes": 31,
+        "timestamp": 1790262420,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxtOgzLHUDRdLawXHd4AaABAg",
+        "author": "@senhorhankungfu",
+        "author_id": "UCtuJGH_YlyvgJ9VYUGGeNaA",
+        "text": "\"Ou ele ou eu\"\nFina, Casca 2026",
+        "likes": 30,
+        "timestamp": 1790263260,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw4tzFLB31gf2283TR4AaABAg",
+        "author": "@JoãoVictorFerreira-v1i",
+        "author_id": "UCVvrpesME8SrEeM6YYak6Fg",
+        "text": "Gasolina subiu 2% e passou Marcelo beijinho nas pesquisas.",
+        "likes": 29,
+        "timestamp": 1790263200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwfuek3uUQISWOeZEl4AaABAg",
+        "author": "@diegosandrini5717",
+        "author_id": "UCqWYIkYNw30qVvmrFzCoFQw",
+        "text": "Lá vem o Gutão! 😅",
+        "likes": 29,
+        "timestamp": 1790262120,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwxqN8yQBra2ZiH8Mp4AaABAg",
+        "author": "@rafael_dorn35",
+        "author_id": "UCpGk2DjybNCelt5T2WxtCrQ",
+        "text": "Rosca Grossa mendigando atenção até no podcast dos outros kkk",
+        "likes": 28,
+        "timestamp": 1790262540,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxZhzuyxS2CA5a6Qad4AaABAg",
+        "author": "@MuriloMendes1",
+        "author_id": "UCFz_UorgSC0ekF7Pd4OQSxg",
+        "text": "3:23 a mano hahahahahahahahahha",
+        "likes": 27,
+        "timestamp": 1790262360,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyfZLHgrcjv2Pl4nL94AaABAg.Ab8fli89bybAb8g05uOqTA",
+        "author": "@NandoMouraOficial",
+        "author_id": "UCOOCeqi5txwviDZ4M5W9QSg",
+        "text": "Concordo.",
+        "likes": 16,
+        "timestamp": 1790262600,
+        "parent_id": "UgyfZLHgrcjv2Pl4nL94AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzjMC1QfxtOjDvAoQx4AaABAg",
+        "author": "@JoSantos-m5g",
+        "author_id": "UC9uI1V-SdISoAf8C6Z81GkQ",
+        "text": "A cada DIA tenho MAIS ORGULHO de você Nando. 👏🏽👏🏽👏🏽👏🏽",
+        "likes": 16,
+        "timestamp": 1790262180,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx7VuFDcv6Yo4fnpUB4AaABAg.Ab8f4WJYkX6Ab8hyFFZed3",
+        "author": "@nuncanemvinao394",
+        "author_id": "UCteMJawvKuLcjwDdN3nBcxw",
+        "text": "​ @padoaesthetics Certo é quem aplaude Kurtis yarvin",
+        "likes": 15,
+        "timestamp": 1790263620,
+        "parent_id": "Ugx7VuFDcv6Yo4fnpUB4AaABAg.Ab8f4WJYkX6Ab8hincx8mO",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgyU1wtby9yFUg-95eR4AaABAg",
+        "author": "@Arsverbi",
+        "author_id": "UCHLynVr9YhgToolTqto5GJw",
+        "text": "1:28 Você costuma gravar vídeo às 6 da manhã e o homem da serra tá daquele jeito quase todo dia há 10 anos? Medo kkkkkkkk",
+        "likes": 53,
+        "timestamp": 1790262660,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxZhzuyxS2CA5a6Qad4AaABAg",
+        "author": "@MuriloMendes1",
+        "author_id": "UCFz_UorgSC0ekF7Pd4OQSxg",
+        "text": "3:23 a mano hahahahahahahahahha",
+        "likes": 27,
+        "timestamp": 1790262360,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgybdbYahaerz94xBJF4AaABAg",
+        "author": "@mikeoliveira3355",
+        "author_id": "UCfHW-yZneC9MjdLvSh3NaSQ",
+        "text": "13:35 O cara veio tirar o Nando  e tomou uma invertida. Kkkkk\n\nDe fato não dá pra dizer que o Rosca grossa não se orgulha do que fez sendo que cada entrevista ele relata os fatos com tamanha satisfação de quem ganhou um cinturão do MMA.",
+        "likes": 7,
+        "timestamp": 1790263140,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyZEkyjdH_8VlnXzLR4AaABAg",
+        "author": "@clarachavess",
+        "author_id": "UCXyhaYB1R8In_9mmCLW-iyw",
+        "text": "13:26 E pensar que ainda existem muitos “Robertinhos” confortavelmente instalados na negação, porque acreditam que conhecer pessoalmente alguns personagens da política é o mesmo que conhecer a realidade por trás deles. Mesmo quando as peças começam a se encaixar e o Nando expõe aquilo que muitos preferiam não enxergar, há quem escolha preservar a própria narrativa. Afinal, para alguns, admitir que estavam errados exige muito mais coragem do que simplesmente continuar fingindo que não viram. Mas fica a pergunta: até quando a realidade precisa ser desenhada para que a negação finalmente enxergue?",
+        "likes": 4,
+        "timestamp": 1790263800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwqx_O_GdWuDkZY1-94AaABAg",
+        "author": "@Gusttavo1967",
+        "author_id": "UCDM8ahRrrGWzz2qdQa-WUaQ",
+        "text": "3:25 Kkk igual😂😂",
+        "likes": 3,
+        "timestamp": 1790262780,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgydCzxNzrPfZ6qGG1d4AaABAg",
+        "author": "@GBP-XD",
+        "author_id": "UCsrQiw7Tjo1Kz8QBoB66QRA",
+        "text": "9:29 isso é surreal, o cara faz merda, e ainda tem a pachorra de mandar um super chat falando que varia de novo. Fico chocado com esse partido lixo que bate no peito pra falar merda e ainda ter orgulho disso.",
+        "likes": 2,
+        "timestamp": 1790262840,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxt1Fk9CaugamFihcN4AaABAg",
+        "author": "@mnmnm9919",
+        "author_id": "UC9kMS3RrligG4ylmNlBfIUw",
+        "text": "3:33 Nando, você poderia dublar o golun tranquilamente.",
+        "likes": 1,
+        "timestamp": 1790263200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwOk8nwhH2Ru5Xm9l14AaABAg",
+        "author": "@danieldossantos2510",
+        "author_id": "UCq9vT_hUfSF3cMFPnDxwQQg",
+        "text": "6:55 \"Dinheiro na mão, c4lcinh4 no chão!!\"😂😂",
+        "likes": 1,
+        "timestamp": 1790263140,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzBVitsLxKRPMd4_vx4AaABAg",
+        "author": "@victordns",
+        "author_id": "UCdY0xuLpo7Z3p6RO05Y_zAQ",
+        "text": "2:00 mas um assunto sério precisa de seriedade Nando, se não vc é taxado de louco. OBS: Crítica construtiva.",
+        "likes": 1,
+        "timestamp": 1790262660,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwYniCSOvvF3PpECyd4AaABAg",
+        "author": "",
+        "author_id": "UCd7j251hUWzSwW0UWPezfTA",
+        "text": "3:25 Hahaha parece a voz do Glomer do desenho da Punky! Muito bom!",
+        "likes": 0,
+        "timestamp": 1790265000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyF-B1gSHANi40UzFZ4AaABAg",
+        "author": "@Drácula-j3i",
+        "author_id": "UCtNfdIQu4qPDzG4UwGxaliA",
+        "text": "8:33 fiquei surpreso em saber que esse cara vota no mbl.",
+        "likes": 0,
+        "timestamp": 1790264220,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzu7lTsOTetdG3FyBB4AaABAg",
+        "author": "@EduardoYurhk",
+        "author_id": "UC8HTvmsAGdj6FsRIw0fSM4Q",
+        "text": "O nando stitch 3:32",
+        "likes": 0,
+        "timestamp": 1790264100,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxE2PnoQQ39ZNbVie54AaABAg",
+        "author": "@eulincolnhenrique",
+        "author_id": "UCJSBHVyxXAO6XMnHqJa8zbg",
+        "text": "2:59 começa aqui.",
+        "likes": 0,
+        "timestamp": 1790263320,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz8yRIzPb12g7JmOVd4AaABAg",
+        "author": "@gabrielleite7670",
+        "author_id": "UCKq29bI5T9xz33jrBjJ-2LQ",
+        "text": "3:51 😅",
+        "likes": 0,
+        "timestamp": 1790262480,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgxoX3RVcZ6sDToIkyh4AaABAg.Ab8fg4u43sUAb8jWHEelKr",
+        "author": "@AlfredoAgripinodaSilva",
+        "author_id": "UCGcbtPAoyMk2LgXAaSA33nQ",
+        "text": "​ @Alex-d1f5e 😂😂😂😂😂😂 porra essa foi em 😂😂😂😂",
+        "likes": 0,
+        "timestamp": 1790264460,
+        "parent_id": "UgxoX3RVcZ6sDToIkyh4AaABAg.Ab8fg4u43sUAb8h1jy0lO_",
+        "is_reply": true
+      },
+      {
+        "id": "UgxoX3RVcZ6sDToIkyh4AaABAg.Ab8fg4u43sUAb8hynNrXOT",
+        "author": "@Soares.combryq",
+        "author_id": "UCYDwD9uOlOPU4Mgh2XD7BaA",
+        "text": "Parabéns pelo seu trabalho. E você indo pro podcast  está tendo um grande alcance 👏👏👏👏👏👏👏",
+        "likes": 0,
+        "timestamp": 1790263680,
+        "parent_id": "UgxoX3RVcZ6sDToIkyh4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxoX3RVcZ6sDToIkyh4AaABAg.Ab8fg4u43sUAb8l29FUq90",
+        "author": "@bruno_rios_1900",
+        "author_id": "UCEQ1Uso9rkm74318_F1VVdg",
+        "text": "J'Accuse + Zola  + 1898 + Dreyfus = Suposta Ironia Perversa, seria isso coincidência?",
+        "likes": 0,
+        "timestamp": 1790265221,
+        "parent_id": "UgxoX3RVcZ6sDToIkyh4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgykMwjelgBnrvaJ14V4AaABAg",
+        "author": "@feedernd",
+        "author_id": "UC8uodRLKHRErhbGCdwWMkMQ",
+        "text": "cara, não sou hater mas queria fazer uma observação. me impressionou a incapacidade do Nando de ouvir e deixar os hosts dos podcasts reagirem ao que ele estava falando. Eu não consegui terminar de assistir, pq parecia um monólogo. Inclusive seria até positivo pra \"causa\", que os hosts opinassem e comentassem em cima das exposições, pelo fato de gerar a revolta e repulsa ao que é dito pelo partido. talvez seja por isso que se sentiu tão cansado. é bom expor e mostrar, mas também é bom ouvir e explorar as reações das pessoas, caso contrário parecerá apenas loucura e descontrole.",
+        "likes": 0,
+        "timestamp": 1790265240,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyohFSfeYnjKfmh8zl4AaABAg",
+        "author": "@gustavoantoniodenadal",
+        "author_id": "UCtVxVyXCti9Xc5MK25f9QVw",
+        "text": "Esse Brigadeiro levou muita porrada e sequelou geral.",
+        "likes": 0,
+        "timestamp": 1790265240,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxB9tZQXGhvx415adV4AaABAg",
+        "author": "@GabrielSouza-gd6xt",
+        "author_id": "UC_BhIfQbKXjPNpvUTKMorHQ",
+        "text": "sai de casa nandooooo",
+        "likes": 0,
+        "timestamp": 1790265240,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzgmdYtwYSoBNaWneh4AaABAg",
+        "author": "@vhpercincula",
+        "author_id": "UCcaZ5KpxbjqKDD8ccaygfHw",
+        "text": "Essa imitação do Porchat parece o Stitch kkkk",
+        "likes": 0,
+        "timestamp": 1790265240,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwrm29b7D-gysvJqQp4AaABAg",
+        "author": "@romildolima",
+        "author_id": "UCFInP4Jk-NAPSACYRppz3zg",
+        "text": "Gostei das entrevistas!",
+        "likes": 0,
+        "timestamp": 1790265240,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy6h9MESTbMwJlYS0J4AaABAg",
+        "author": "@evertonribeiro3216",
+        "author_id": "UCLBZ1ePddYSpfD8QuaP8OWA",
+        "text": "tem que levar o Andrezinho e o Gentili 😂😂😂😂😂",
+        "likes": 0,
+        "timestamp": 1790265180,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz2o1f-gX6DEBHDrdZ4AaABAg",
+        "author": "@rodgoomes",
+        "author_id": "UCqtd6rvCnvEL-RnMRtPP_Hg",
+        "text": "Nando, mandou muito bem em mostrar esses vídeos do Brigadeiro. Mas, se tiver algum vídeo do canal dele \"Explanando\", é prato cheio para apontar a hipocrisia e o quanto ele mudou (em tese) os seus pensamentos e comportamentos de antes para hoje. Ele não é casca grossa o suficiente pra assumir que cancelou o canal pra não entregar as próprias hipocrisias e as do MBL.\n\nUm dia já fui seguidor e gostava dos conteúdos do Explanando. Hoje sinto pena e desprezo. Se transformou (ou enganava bem!) em uma pessoa suja e baixa.\n\nMas uma coisa ele realmente não mudou: defende os amigos. A diferença é que ele nunca foi seu amigo, Nando. Na hora da verdade, prevaleceu pra ele a amizade que importava - ou melhor, que refletia os seus princípios e valores. E, ao se juntar ao MBL, ficou muito claro quais são.",
+        "likes": 0,
+        "timestamp": 1790265180,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyb5e3fT1VI-vAPJVN4AaABAg",
+        "author": "@leandroalmeida6836",
+        "author_id": "UCzkwBGcxjvb7iC72uGf55Bw",
+        "text": "Parabéns Nando",
+        "likes": 0,
+        "timestamp": 1790265180,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxDe-IaS7kDs5ZRAId4AaABAg",
+        "author": "@Gabriel160th",
+        "author_id": "UCPNlmY-o6aRcn5LQ2mOktVw",
+        "text": "Marcelo beijinho ficou maluco ontem... que dó... Ele queriannnnn apenasssssss ummmmm beijuannnnnn do nando.",
+        "likes": 0,
+        "timestamp": 1790265120,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgxN03Tj17m9QOfHR4d4AaABAg",
+        "author": "@basiliooliveira4262",
+        "author_id": "UCZ3nWCgabqJPKOTGiOT9jEg",
+        "text": "Vi agora o vídeo da espectro cinza, o q o maluco do mbl fez com ela foi foda, cara é psicopata",
+        "likes": 1,
+        "timestamp": 1790263080,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxz0p7QINGS9IOxgQV4AaABAg",
+        "author": "@marcosribeiro600",
+        "author_id": "UC-cpWZ1o765Khrzefr5-p8g",
+        "text": "Nando, vc precisa falar sobre a atitude desrespeitosa do Renan Santos contra o filho do prefeito da minha cidade, aqui tá ocorrendo um burburinho danado e o prefeito já disse que vai processar o Renan, ele chamou o filho do prefeito de filho da puta e muitas outras palavras de baixo calao",
+        "likes": 1,
+        "timestamp": 1790263020,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzJHeR8gG9kzJRgQ6t4AaABAg",
+        "author": "@luisgadeia2303",
+        "author_id": "UCSBrdSQr-fXSIFvG3CmedzA",
+        "text": "Não vai ir no iron Dando Boura? Você tem que ver oque o gado bolsonarista está fazendo com o Sestaro.",
+        "likes": 1,
+        "timestamp": 1790262960,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyYjaB-S9HfsQ7vzLd4AaABAg",
+        "author": "@carlosdean9564",
+        "author_id": "UCMiSxqwVhE18EKKRfYML4Tw",
+        "text": "Em pleno campanha eleitoral se fazer uma denúncia assim certeza de ser censurado",
+        "likes": 1,
+        "timestamp": 1790262840,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz0s866IYZkUnwahIV4AaABAg",
+        "author": "@BozzettoTV",
+        "author_id": "UCmvyQLJCiYJGG-sDwiJ_jiw",
+        "text": "Valeu pelo video! Tava esquecendo de tirar a inscrição e o sininho, kkkkkkkk\nAdeus Nando, dá não cara, agora ficou impossível te defender.\nFica a vontade pra apagar o comentário aqui, não vai ser surpresa alguma.",
+        "likes": 1,
+        "timestamp": 1790262840,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzEJhe435iehyVw9gJ4AaABAg",
+        "author": "@helcioconstantino1517",
+        "author_id": "UC_RyvzIVMoGsoCiuY1uwK6Q",
+        "text": "Achei estranho foi ontem,  o flow tava da hora kkkkkk .",
+        "likes": 1,
+        "timestamp": 1790262780,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwnrGoNbldSVA0KTBB4AaABAg",
+        "author": "@1222marcio",
+        "author_id": "UCl3566w9OUfvHq0kBTpF8hQ",
+        "text": "Porchat será o nosso novo Felca?🤔",
+        "likes": 1,
+        "timestamp": 1790262780,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyU1wtby9yFUg-95eR4AaABAg.Ab8g2ms4EKVAb8jUgQ7WmT",
+        "author": "@MrJC-q5e",
+        "author_id": "UC93RUykHOUZwcYdxfR_FIDw",
+        "text": "😂😂😂",
+        "likes": 1,
+        "timestamp": 1790264460,
+        "parent_id": "UgyU1wtby9yFUg-95eR4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzBVitsLxKRPMd4_vx4AaABAg",
+        "author": "@victordns",
+        "author_id": "UCdY0xuLpo7Z3p6RO05Y_zAQ",
+        "text": "2:00 mas um assunto sério precisa de seriedade Nando, se não vc é taxado de louco. OBS: Crítica construtiva.",
+        "likes": 1,
+        "timestamp": 1790262660,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy3mEeYmKtYdTtjnal4AaABAg",
+        "author": "@alone22593",
+        "author_id": "UCsLcbzJhOw-6ruwODm1Vtxw",
+        "text": "Vai votar nulo ?",
+        "likes": 1,
+        "timestamp": 1790262600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwiyh8DBR7Yhk5_SQV4AaABAg.Ab8fwS5nH44Ab8g8yQErWl",
+        "author": "@Gabriel_Hub",
+        "author_id": "UC2_7CJuARTrwutRTmyE3m8g",
+        "text": " @pv_memess KKKKKKKKKK",
+        "likes": 1,
+        "timestamp": 1790262720,
+        "parent_id": "Ugwiyh8DBR7Yhk5_SQV4AaABAg.Ab8fwS5nH44Ab8fxVk1JXh",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyoe9tk9_pP-TNmVV94AaABAg",
+        "author": "@lsz1nplay341",
+        "author_id": "UCcsFG7lf_VhHozYdcQ7s1Sw",
+        "text": "Nando faz vídeos reagindo a youtubes reagindo aos PodQuest que vc fez , em forma de humor !",
+        "likes": 1,
+        "timestamp": 1790262600,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgxX0EJvjGNB0du1bzB4AaABAg",
+        "author": "@danielpelissari2106",
+        "author_id": "UCKkUn2EVj5mlLTV2w4LgMOA",
+        "text": "O Nando precisa de mais calma nesses podcasts. Precisa explicar melhor as coisas; está muito afobado e mandando tiro a torto e a direito. Além disso, tem que parar de ser tão ofensivo com os eleitores do Missão, pois às vezes a pessoa realmente não sabe dessas coisas. Se você já chega xingando os caras na frente de um eleitor, como aconteceu no Três Irmãos, só vai fazer o cara te achar um hater doido e desconfiar de tudo o que você está dizendo. Você acha que ele vai acreditar mais no Marcelo, que é amigo dele, ou no Nando, que parece um doido? Tem que ter calma, respeito e mostrar as infinitas coincidências que circulam ao redor do Renan. Veja a música \"The Future\" do Leonard Cohen lançada em 92. Toda essa batalha não é novidade.",
+        "likes": 7,
+        "timestamp": 1790262180,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwa-gckfitzMVoeQFh4AaABAg",
+        "author": "@MaxwellRocha-u4s",
+        "author_id": "UCbtmTColpQmj9u4UTaHiMcg",
+        "text": "Nando ,te acompanho desde de 1014 sempre você fez essas  interpretações,acho muito massa ! \nEu consigo rir e fica puto .\nAinda mais em um podcast de 3 horas ... Não mude ,por causa de meio gato pingado ,que não sabe separar as coisas",
+        "likes": 2,
+        "timestamp": 1790263560,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugycz6_vnVsfbvd2uld4AaABAg",
+        "author": "@marcosvalverde2451",
+        "author_id": "UC2BlVfwIzh-I8y2pppe0H7g",
+        "text": "Pior que o cara lá do podcast dizer que é eleitor do margem de erro é o ghost fighter passando vergonha com as mensagens imbecis que mandou. Sobre esse porchato, que se dane",
+        "likes": 1,
+        "timestamp": 1790263860,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@Mari_M.",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "🙌🙏"
+      },
+      {
+        "autor": "@BrunoValentini92",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "😮"
+      },
+      {
+        "autor": "@MrJC-q5e",
+        "likes": 1,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "😂😂😂"
+      },
+      {
+        "autor": "@submissiongrappler.3846",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 6,
+        "emoji_puro": true,
+        "texto": "😂😂😂😂😂😂"
+      },
+      {
+        "autor": "@mortiferaana",
+        "likes": 1,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "❤"
+      },
+      {
+        "autor": "@Leonardopiercez",
+        "likes": 2,
+        "h_char": 0.0,
+        "chars": 4,
+        "emoji_puro": true,
+        "texto": "🎩🎩🎩🎩"
+      },
+      {
+        "autor": "@0_Ulysses_Myers",
+        "likes": 1,
+        "h_char": -0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "👍🏻."
+      },
+      {
+        "autor": "@herlannunes9777",
+        "likes": 2,
+        "h_char": 0.65,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "Kkkkkk"
+      },
+      {
+        "autor": "@W1llJesus",
+        "likes": 0,
+        "h_char": 1.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "Up"
+      },
+      {
+        "autor": "@vhpercincula",
+        "likes": 0,
+        "h_char": 1.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "up"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@ppnt-o1q",
+        "likes": 8,
+        "h_char": 4.92,
+        "chars": 259,
+        "emoji_puro": false,
+        "texto": "Pra mim o mais bizarro do podcast ontem foi depois do Nando terminar toda a argumentação e FATOS, o cidadão que estava entrevistando soltou um \"Você ainda não conseguiu mudar meu voto....\". \n\nIRMÃO.... DEPOIS DE TUDO QUE O NANDO TROUXE O CARA FALA ISSO... PQP"
+      },
+      {
+        "autor": "@diogo_perez",
+        "likes": 1,
+        "h_char": 4.78,
+        "chars": 119,
+        "emoji_puro": false,
+        "texto": "Lembrando que não tem essa de \"não sei se vou continuar com o canal depois das eleições... 😞\", VOCÊ VAI QUERER, SIM!! 😤"
+      },
+      {
+        "autor": "@Aberinkula9",
+        "likes": 0,
+        "h_char": 4.73,
+        "chars": 405,
+        "emoji_puro": false,
+        "texto": "O grande problema é que a destruição da linguagem já está MASSIVAMENTE alastrada na sociedade como um todo. Céus, é só olhar QUALQUER CANTO das redes sociais. Bolhas petistas, bolsonaristas, Felinas e mesmo bolhas que não tem \"nada a ver\" com política. Já chegamos, em muito, de um ponto sem retorno quando a \"direita\" se juntou propositalmente à Esquerda nesse ímpeto que já havia iniciado décadas atrás."
+      },
+      {
+        "autor": "@tonymoreira876",
+        "likes": 0,
+        "h_char": 4.67,
+        "chars": 77,
+        "emoji_puro": false,
+        "texto": "Ou seja:\nO bigodinho nunca MATOU NINGUÉM, ele apenas MANDOU.\nEle é inocente!🤗"
+      },
+      {
+        "autor": "@victorrochadeoliveira2421",
+        "likes": 1,
+        "h_char": 4.63,
+        "chars": 192,
+        "emoji_puro": false,
+        "texto": "Fala, Nando! Sou o Victor Rocha, te acompanho desde 2015/2016. Te mandei um e-mail sobre um sonho que tenho há quase uma década: aprender música com você. Se puder ler, eu agradeceria muito. 🤘"
+      },
+      {
+        "autor": "@andremarques2944",
+        "likes": 13,
+        "h_char": 4.58,
+        "chars": 360,
+        "emoji_puro": false,
+        "texto": "Pois, é.... Sr Nando Moura, vc ficou cansado né? Agora imagine um trabalhador que tem dois empregos e as vezes dorme em torno de 4 horas por dia/noite e está na escala seis por um. Brabo!!! Fim da escala seis por um já!!! Ou imagine um que está na escala seis por um e depois do trabalho tem cuidar de alguém doente... Desumanos, não??? Fim da escala 6x1 já!!!"
+      },
+      {
+        "autor": "@ErickLuiz-j5q",
+        "likes": 4,
+        "h_char": 4.56,
+        "chars": 106,
+        "emoji_puro": false,
+        "texto": "\"... não mas veja bem, se você é meio algo não significa que você seja esse algo. \"\n\nArthur do SchutztaVal"
+      },
+      {
+        "autor": "@bruno_rios_1900",
+        "likes": 0,
+        "h_char": 4.55,
+        "chars": 85,
+        "emoji_puro": false,
+        "texto": "J'Accuse + Zola  + 1898 + Dreyfus = Suposta Ironia Perversa, seria isso coincidência?"
+      },
+      {
+        "autor": "@Alex-d1f5e",
+        "likes": 5,
+        "h_char": 4.54,
+        "chars": 391,
+        "emoji_puro": false,
+        "texto": "Nando, tem aquele vídeo muito bom do Dr Enéas citando Confúcio, dizendo que a destruição da moral começa com a destruição da linguagem, você deve conhecer. É exatamente isso que o Omissão e a política toda representam: ab0rt0 vira \"interrupção da gestação\", c0ação vira \"persuasão\", cr1mes viram \"erros privados\", discursos fajutos viram \"propostas\", e hip0cr1sias viram \"mudança de opinião\""
+      },
+      {
+        "autor": "@Arsverbi",
+        "likes": 53,
+        "h_char": 4.51,
+        "chars": 121,
+        "emoji_puro": false,
+        "texto": "1:28 Você costuma gravar vídeo às 6 da manhã e o homem da serra tá daquele jeito quase todo dia há 10 anos? Medo kkkkkkkk"
+      }
+    ]
+  }
+}

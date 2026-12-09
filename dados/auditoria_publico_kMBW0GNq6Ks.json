@@ -1,0 +1,830 @@
+{
+  "video_id": "kMBW0GNq6Ks",
+  "gerado_em": "2026-12-09 01:19:33 BRT",
+  "total_comentarios": 561,
+  "autores_unicos": 322,
+  "duracao_video_seg": 487,
+  "curtidas": {
+    "coletado": true,
+    "total_likes": 1861,
+    "media": 3.32,
+    "mediana": 0,
+    "maximo": 140,
+    "gini": 0.864,
+    "pct_zero_likes": 54.2,
+    "concentracao_top5_pct": 28.7,
+    "concentracao_top10_pct": 44.1,
+    "concentracao_top10pct_pct": 78.2
+  },
+  "threads": {
+    "comentarios_raiz": 263,
+    "respostas": 298,
+    "taxa_resposta_pct": 53.1,
+    "raizes_com_resposta": 75,
+    "max_respostas_em_uma_raiz": 24,
+    "top_raizes": [
+      {
+        "raiz_id": "UgxgJUVMFsoMWEQDXet4AaABAg",
+        "autor_raiz": "@CharlesDuarteak",
+        "respostas": 24,
+        "texto_raiz": "Não foi transfóbico? Vamos aguardar. Mas, se foi, mereceu e foi pouco. Racismo, homofobia e transfobia é assim que se combate!"
+      },
+      {
+        "raiz_id": "Ugw1L6pgFlizf4cJ3894AaABAg",
+        "autor_raiz": "@Justdoktor",
+        "respostas": 15,
+        "texto_raiz": "Defender violência mostra o nível irracional que o Brasil se encontra."
+      },
+      {
+        "raiz_id": "Ugw0t2f8l4aqo7iJ0XB4AaABAg",
+        "autor_raiz": "@KennedyMorae15",
+        "respostas": 14,
+        "texto_raiz": "Esse pessoal sempre fica com uns discursinho de testo pra lá, testo pra cá. Parece que a Malévola tem mais kkkkkk"
+      },
+      {
+        "raiz_id": "Ugz4zWq3QCvI-Frbv4x4AaABAg",
+        "autor_raiz": "@EME.CHR1S",
+        "respostas": 11,
+        "texto_raiz": "Mas dar tapa na cara de um homem na frente da família pode, né? \"Primeiro é tapa na cara, depois é prendeu matou\""
+      },
+      {
+        "raiz_id": "UgxXMUBLjqYUxf9_clF4AaABAg",
+        "autor_raiz": "@SamucaAntony",
+        "respostas": 11,
+        "texto_raiz": "Meu sonho é esse Paulão encontrar um loko de verdade"
+      },
+      {
+        "raiz_id": "Ugx1xZhIlLzU5djkI6B4AaABAg",
+        "autor_raiz": "@luisareis7478",
+        "respostas": 10,
+        "texto_raiz": "Sou contra agressão, mas ele tava merecendo uma coça kkkkk"
+      },
+      {
+        "raiz_id": "UgxwQBMiQpZ1Jx1oNHF4AaABAg",
+        "autor_raiz": "@chimerarj",
+        "respostas": 10,
+        "texto_raiz": "Tendo a ficar do lado da briga. Mas que ela lavou a alma de multidões ela lavou kkkkkk"
+      },
+      {
+        "raiz_id": "Ugz1gHVH6mpIBhddFuJ4AaABAg",
+        "autor_raiz": "@cayoeduardosilveira1320",
+        "respostas": 10,
+        "texto_raiz": "KKKKKKKKKKKKKKKKK. Fazia video sendo todo machão e agora tá chorando pra policia. Eng. Leo consegue perder todas"
+      },
+      {
+        "raiz_id": "Ugxu3WMNAV71vkCXb5B4AaABAg",
+        "autor_raiz": "@DanielSP96",
+        "respostas": 10,
+        "texto_raiz": "Se o Barraqueiro Léo esta triste, eu estou feliz."
+      },
+      {
+        "raiz_id": "UgxPZwP96WrkcZdAukF4AaABAg",
+        "autor_raiz": "@PauloVitorValentim-s9r",
+        "respostas": 10,
+        "texto_raiz": "Chamando um homem de mulher?🤣🤣 Eu nunca na minha vida viu fazer isso vou preso mas isso eu não faço se o cara é milionário é só colocar 80% do patrimônio em Bitcoin ponto final 🌍"
+      }
+    ]
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 419,
+      "escarnio": 110,
+      "tecnico": 18,
+      "elogio": 14
+    },
+    "percentual": {
+      "neutro": 74.7,
+      "escarnio": 19.6,
+      "tecnico": 3.2,
+      "elogio": 2.5
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Megafone / Agressão Física",
+      "mencoes": 137,
+      "likes_acumulados": 558
+    },
+    {
+      "ator": "Polícia / Justiça / Lei",
+      "mencoes": 65,
+      "likes_acumulados": 178
+    },
+    {
+      "ator": "Engenheiro Léo",
+      "mencoes": 56,
+      "likes_acumulados": 157
+    },
+    {
+      "ator": "Transfobia / Pauta Trans",
+      "mencoes": 53,
+      "likes_acumulados": 319
+    },
+    {
+      "ator": "Malévola Alves",
+      "mencoes": 40,
+      "likes_acumulados": 223
+    },
+    {
+      "ator": "Nando Moura",
+      "mencoes": 37,
+      "likes_acumulados": 196
+    },
+    {
+      "ator": "Redpill / Conservadores",
+      "mencoes": 9,
+      "likes_acumulados": 61
+    },
+    {
+      "ator": "MBL / Missão",
+      "mencoes": 4,
+      "likes_acumulados": 43
+    },
+    {
+      "ator": "RedCast / Júnior Masters",
+      "mencoes": 2,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "Esquerda / Progressistas",
+      "mencoes": 2,
+      "likes_acumulados": 3
+    },
+    {
+      "ator": "Bolsonaro / Bolsonarismo",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 3,
+    "comentarios_distintos": 3,
+    "faixas_decimais": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "02:45",
+        "segundos": 165,
+        "autor": "@alexdesousa3968",
+        "likes": 7,
+        "texto": "2:45 Chama a mãe também seu frouxo"
+      },
+      {
+        "minuto": "00:02",
+        "segundos": 2,
+        "autor": "@IsabelTeixeira-p7r",
+        "likes": 0,
+        "texto": "Se você perceber, ele começou a chamar ela no feminino depois 00:02 Logo, funciona."
+      },
+      {
+        "minuto": "01:49",
+        "segundos": 109,
+        "autor": "@davi737_8",
+        "likes": 0,
+        "texto": "1:49 supostamente o caralho irmão, vai passar pano agora???"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.86,
+    "h_char_mediana": 3.99,
+    "abaixo_limiar_sintetico": 12,
+    "reacao_afetiva_sem_conteudo": 5
+  },
+  "brigading": {
+    "aplicavel": false,
+    "resolucao_mediana_seg": 604800,
+    "minutos_distintos": 0,
+    "media_por_minuto": 0,
+    "picos_z_maior_3": [],
+    "motivo": "resolução de 604800s impede leitura por minuto nos comentários permanentes"
+  },
+  "reviravoltas_ironicas": [],
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgyPZFNtcYEZlpRXAHB4AaABAg",
+        "author": "@thepunisher7287",
+        "author_id": "UCdD8q4N5S4KB8uarl3nlEVQ",
+        "text": "NAndo Moura já tá preparando vídeo KKKKKKK",
+        "likes": 140,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugw0t2f8l4aqo7iJ0XB4AaABAg",
+        "author": "@KennedyMorae15",
+        "author_id": "UCxuE1jYpRmZchWzRqR3NGgA",
+        "text": "Esse pessoal sempre fica com uns discursinho de testo pra lá, testo pra cá. Parece que a Malévola tem mais kkkkkk",
+        "likes": 125,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugx2aQ2Ny8IUMC2C-vh4AaABAg",
+        "author": "@Orfeus2001",
+        "author_id": "UCQ0vDO3CyGOKPLGkhVkukhg",
+        "text": "Tomou porrada na cabeça e até acertou o pronome dela KKKKKKKKK diva dms",
+        "likes": 108,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzMOSy7uym2DtqWAAp4AaABAg",
+        "author": "@oliver43245",
+        "author_id": "UCWP5yTUeS49L3z6QzfdsncQ",
+        "text": "O doido encontrou um doido e meio",
+        "likes": 84,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugx1xZhIlLzU5djkI6B4AaABAg",
+        "author": "@luisareis7478",
+        "author_id": "UC2MuZzrkyawIU4t5JoO-2-A",
+        "text": "Sou contra agressão, mas ele tava merecendo uma coça kkkkk",
+        "likes": 78,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas (editado)"
+      },
+      {
+        "id": "UgxwQBMiQpZ1Jx1oNHF4AaABAg",
+        "author": "@chimerarj",
+        "author_id": "UCmqLvFB6V3DsfAq5N050ReA",
+        "text": "Tendo a ficar do lado da briga. Mas que ela lavou a alma de multidões ela lavou kkkkkk",
+        "likes": 74,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugw_25Kx1pRwoYKEsJl4AaABAg",
+        "author": "@Bauermayers",
+        "author_id": "UCqazlvNitQP3VQ3qd7bwNUg",
+        "text": "Belo e moral. Fiquei triste por ele não ter apanhado mais.",
+        "likes": 70,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugxu3WMNAV71vkCXb5B4AaABAg",
+        "author": "@DanielSP96",
+        "author_id": "UC4PQbYakDFLdwxBd11nb8hw",
+        "text": "Se o Barraqueiro Léo esta triste, eu estou feliz.",
+        "likes": 54,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugyjnv6IBzCnNuSGJ3V4AaABAg",
+        "author": "@garrrrrrys",
+        "author_id": "UCWfESQ15ce7V1nOEEvQzlBg",
+        "text": "Kkkkk achei foi pouco, esse maluco adora agredir os outros tbm",
+        "likes": 44,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxKMy2kIDpCC_bVt7R4AaABAg",
+        "author": "@korardenz",
+        "author_id": "UCTxePU_6jP6ZGSCQ9ACAKqw",
+        "text": "\"Primeiro é tapa na cara, depois é prendeu matou\"",
+        "likes": 43,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxMmzXa5Bz2nVdUW8p4AaABAg",
+        "author": "@alexdesousa3968",
+        "author_id": "UCnZua0N4gLTfBshfKat1J-w",
+        "text": "Tô do lado da Malévola, os caras do MVL não são os macho alfa do bagulho? Tomou uma megafonada na cabeça e tinha outra pessoa com o megafone na mão",
+        "likes": 41,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwdiJK9aSIWvXMV8tJ4AaABAg",
+        "author": "@durst9111",
+        "author_id": "UCR6vEF972xYAT9y6Pc68l1A",
+        "text": "Não é o Felinão do MBL",
+        "likes": 34,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxUxmJ-kbxDam7dslV4AaABAg",
+        "author": "@galdinotoon",
+        "author_id": "UChwfKlpGVVVhUSJ8IZ6V9Kg",
+        "text": "\" essa mulher tinha que ser presa \" KKKKKK meu deeus... o cara levou uma garrafada, fez um cortezinho e aí quer PRENDER a outra hsuashuahsuah",
+        "likes": 27,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugz4zWq3QCvI-Frbv4x4AaABAg",
+        "author": "@EME.CHR1S",
+        "author_id": "UC_Xl2Rk2G7omdZYZ-t2C7ag",
+        "text": "Mas dar tapa na cara de um homem na frente da família pode, né? \"Primeiro é tapa na cara, depois é prendeu matou\"",
+        "likes": 24,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxYIw6fTivoZE6FB8J4AaABAg",
+        "author": "@tina572",
+        "author_id": "UCcPzXC69UfrdnewziK6sfFg",
+        "text": "depois de apanhar começou a chamar pelo pronome certo né? cara mereceu",
+        "likes": 23,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugz1gHVH6mpIBhddFuJ4AaABAg",
+        "author": "@cayoeduardosilveira1320",
+        "author_id": "UCKUbZV6nX3HGad6btkg1ASA",
+        "text": "KKKKKKKKKKKKKKKKK. Fazia video sendo todo machão e agora tá chorando pra policia. Eng. Leo consegue perder todas",
+        "likes": 23,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxgJUVMFsoMWEQDXet4AaABAg",
+        "author": "@CharlesDuarteak",
+        "author_id": "UC8N5PyQaQboqhYTAWOHzU2Q",
+        "text": "Não foi transfóbico? Vamos aguardar. Mas, se foi, mereceu e foi pouco. Racismo, homofobia e transfobia é assim que se combate!",
+        "likes": 23,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugw0t2f8l4aqo7iJ0XB4AaABAg.AdUVe9wfnvWAdUaPiuaxuy",
+        "author": "@chimerarj",
+        "author_id": "UCmqLvFB6V3DsfAq5N050ReA",
+        "text": "Mesmo em tratamento hormonal. Como pode? Kkkkkkk",
+        "likes": 23,
+        "timestamp": 1795277567,
+        "parent_id": "Ugw0t2f8l4aqo7iJ0XB4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugxoy8Qh0fG-5Tms1lV4AaABAg",
+        "author": "@Josefa-x3c",
+        "author_id": "UCSBtmv96HaTtS8mzTxjHA6w",
+        "text": "O nível dos engenheiros hj em dia kkk",
+        "likes": 22,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugw0t2f8l4aqo7iJ0XB4AaABAg.AdUVe9wfnvWAdUsjTbBFz4",
+        "author": "@KennedyMorae15",
+        "author_id": "UCxuE1jYpRmZchWzRqR3NGgA",
+        "text": "​ @Rapha-w3v  Ué, ele mesmo invalidou ela como mulher trans. Se é homem biológico, ele poderia sair no soco, pô. Não bancou?",
+        "likes": 21,
+        "timestamp": 1795277567,
+        "parent_id": "Ugw0t2f8l4aqo7iJ0XB4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwBasAs-InOe8WyO2x4AaABAg",
+        "author": "@alexandreribeiro9048",
+        "author_id": "UCwFJKReLfUUq3UIWKnAU2VQ",
+        "text": "Não passe pano. O engenheiro esperou o contato,  o  contato veio.",
+        "likes": 20,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugw1L6pgFlizf4cJ3894AaABAg",
+        "author": "@Justdoktor",
+        "author_id": "UC3yDDl7zTUMbSHgGD0KAvUQ",
+        "text": "Defender violência mostra o nível irracional que o Brasil se encontra.",
+        "likes": 19,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxLAryjj3VFNiB_o-h4AaABAg",
+        "author": "@rogeriocanaverde4862",
+        "author_id": "UCYkC8_7ejwedy0SBIw-vKaQ",
+        "text": "Ele tem que ser preso por transfobia",
+        "likes": 19,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzP21xcO_89RBWM5UV4AaABAg",
+        "author": "@Francisco-r6c7b",
+        "author_id": "UCSZJcUJItt0o_Stve3hKILg",
+        "text": "E claro que o criminoso n vai assumir que foi transfobico",
+        "likes": 16,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugz1M24lKXo61sek9cd4AaABAg",
+        "author": "@gilvanjunior7344",
+        "author_id": "UCoX0pr8gMDGV6O7G0zeEvtA",
+        "text": "Ela tá certa,vcs querendo ou nao",
+        "likes": 16,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "Ugw4sv1uRhBdSwgyjLB4AaABAg",
+        "author": "@alexdesousa3968",
+        "author_id": "UCnZua0N4gLTfBshfKat1J-w",
+        "text": "2:45 Chama a mãe também seu frouxo",
+        "likes": 7,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzAdsf4Gj6hS9nqr_F4AaABAg",
+        "author": "@IsabelTeixeira-p7r",
+        "author_id": "UCwM7rp1k1zpSupEnuyRruDQ",
+        "text": "Se você perceber, ele começou a chamar ela no feminino depois 00:02 Logo, funciona.",
+        "likes": 0,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugy6ToZbZ3j5yELMCrZ4AaABAg",
+        "author": "@davi737_8",
+        "author_id": "UCCHnn94-dJcSP1GsHmiYOtQ",
+        "text": "1:49 supostamente o caralho irmão, vai passar pano agora???",
+        "likes": 0,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgzqlzgqREBnd_o7SmB4AaABAg",
+        "author": "@AlanRobertoKMachado",
+        "author_id": "UCdieCHLte56pEsh3btEanyA",
+        "text": "aaaaaaah vai chupar uma caixa de parafuso até virar prego",
+        "likes": 0,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyI-ThRTpHGel_gNl14AaABAg",
+        "author": "@YasminSilva-y2f6q",
+        "author_id": "UCSXjpwHmk588HoXRf4zPgfQ",
+        "text": "Quando sai o vídeo completo?",
+        "likes": 0,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxQnzRLNM_m_fdR6oJ4AaABAg",
+        "author": "@teologoandersonlima6963",
+        "author_id": "UC0YdahXh67_hOMBPufd9ZuA",
+        "text": "Essa gente é ridícula, quando falta argumentos o que sobra é baixaria.",
+        "likes": 0,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyRmKVzXIyjg5sw8LZ4AaABAg",
+        "author": "@rogeriodossantospinto7538",
+        "author_id": "UCNHrAV9vI9fld2whxjDF0rw",
+        "text": "Desumanizar seu adversário, pra justificar a própria atrocidade. A barbárie começa, quando relativizam, diminuem o agredido, pq não gostam dele. Isso mostra, que não é momento de diálogo, mas sim, momento de se isolar, de quem pensa diferente.",
+        "likes": 0,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugweah-tjsx0R1pPqud4AaABAg",
+        "author": "@luisvicentepaganinicavalar4984",
+        "author_id": "UCCWhk9ly1luTMmX6RN02RMA",
+        "text": "Como pode alguém achar ok uma pessoa bater na outra assim? Agressão é crime e precisa ser presa.",
+        "likes": 0,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwBf-EMmHRCpf_TQxZ4AaABAg",
+        "author": "@lgcampinas",
+        "author_id": "UCFJWQYPFHEm_p_EMIgS4pMw",
+        "text": "Faz isso aqui no Rio pra ela ver.\nÉ bem capaz que seja encontrada dentro de uma lata de lixo no dia seguinte.",
+        "likes": 0,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzC5Dmk8SYUDOktC094AaABAg",
+        "author": "@Aldenir-mq9xs",
+        "author_id": "UCpGiAVj7TKf_6qis_k5jo0A",
+        "text": "Remédio para doido é encontrar um mais doido ainda,eu acho é pouco 😂😂😂",
+        "likes": 0,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgylmEYuVi6CuCvvlYN4AaABAg",
+        "author": "@TheRobsantos777",
+        "author_id": "UCsd64PjoRZeHQQ96Aa8-Gaw",
+        "text": "As pessoas querem combater um crime defendendo outro. Vocês percebem que é um ciclo sem fim?",
+        "likes": 0,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzNrqSqG1B8HMCFuVN4AaABAg",
+        "author": "@gabineteconservador5088",
+        "author_id": "UCGEJ6MsiRmKVlQHbxB4REmQ",
+        "text": "Eu só acho que quando a pessoa desafia a Deus, sobra agressão e falta de respeito, se uma pessoa não pode falar que um homem é homem, estamos fritos, pois há um grupo de pessoas que praticamente está se tornando intocável no Brasil e isso é muito perigoso ....",
+        "likes": 0,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyrtKefRFh3pJncyLh4AaABAg",
+        "author": "@Marcosbagageiro",
+        "author_id": "UCLH4mGgxzE-5rz8XoEr4WlA",
+        "text": "Engraçado, quando somos nós ai ta de boa .Agora o coitadinho 😂😂😂😂",
+        "likes": 0,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugwil7NFkAs5m7J8ynN4AaABAg",
+        "author": "@pablofernandez6906",
+        "author_id": "UCZxd0k6Cx2d5TJDvNo4UKhQ",
+        "text": "\"A mulher abriu a minha cabeça\" 😂",
+        "likes": 0,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugyonvc7QMibZCfs1q54AaABAg",
+        "author": "@GhowtherJR",
+        "author_id": "UCAYow4EAXDEvG-QHkDXyE_w",
+        "text": "Eita. Então é só acertar uma porrada na cabeça que eles começaram a acertar a respeitar as pessoas? Entendi...😈",
+        "likes": 0,
+        "timestamp": 1795277567,
+        "parent_id": "root",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgwNQduwGX265lTl-_94AaABAg.AdUsD9iySXeAdUubVGLWW0",
+        "author": "@MaikonTotti",
+        "author_id": "UC4HGcZTpIAQYstWR7PHMkow",
+        "text": "Meu amigo meu canal é de humor e por acaso tem fofoca de celebridade,vc acha mesmo que vou ficar trazendo esse tipo de coisa pra k ? Eu detesto tanto Eng leo quanto malevola igualmente 😂",
+        "likes": 1,
+        "timestamp": 1795277567,
+        "parent_id": "UgwNQduwGX265lTl-_94AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxMmzXa5Bz2nVdUW8p4AaABAg.AdURD0ujiKvAdVPR_rCZPv",
+        "author": "@plaguet",
+        "author_id": "UCOOlm1Q2kzIevYsyExFBJxg",
+        "text": " @lindzin  Mas dar tapa na cara de um homem na frente da família pode, né? \"Primeiro é tapa na cara, depois é prendeu matou\"",
+        "likes": 1,
+        "timestamp": 1795277567,
+        "parent_id": "UgxMmzXa5Bz2nVdUW8p4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwBasAs-InOe8WyO2x4AaABAg.AdUUny5hxRrAdUb8FAU8C4",
+        "author": "@EmanuellyBologne",
+        "author_id": "UCKZvHYMwSZMAfCOWr67TMHg",
+        "text": "​ @ivanababy100 meu bem a gnt esta falando do podcast não do Egito! não venha passar pano jogando uma cortina de fumaça, como se oque ela fez la justificasse essa falta de respeito que ele cometeu concordo totalmente quem começou com as agressões não foi ela mas sim ele, tanto com as palavra como com a expressão corporal dele. FAZ OQUE ELE FEZ  NA RUA E VAMOS VER QUEM NAO METE A MAO NA CARA TBM.",
+        "likes": 1,
+        "timestamp": 1795277567,
+        "parent_id": "UgwBasAs-InOe8WyO2x4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwBasAs-InOe8WyO2x4AaABAg.AdUUny5hxRrAdUoxMfkgy1",
+        "author": "@sadicvicious8748",
+        "author_id": "UCEkpiAFuv59cD2pPMIEahVw",
+        "text": "então é guerra?",
+        "likes": 1,
+        "timestamp": 1795277567,
+        "parent_id": "UgwBasAs-InOe8WyO2x4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgwBasAs-InOe8WyO2x4AaABAg.AdUUny5hxRrAdUw_mPEfJ-",
+        "author": "@Gabriel2001S",
+        "author_id": "UC424_C1bMwPP6I3iQ_75mtQ",
+        "text": "exatamente, queria ver a malévola agir assim ma rua, obvio ta smp cercada de seguranca assim qlqr um​@EmanuellyBologne",
+        "likes": 1,
+        "timestamp": 1795277567,
+        "parent_id": "UgwBasAs-InOe8WyO2x4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugx-75vp1_AWWPY9kPR4AaABAg.AdWQoX1QcOMAdWXXbGkIfk",
+        "author": "@MaikonTotti",
+        "author_id": "UC4HGcZTpIAQYstWR7PHMkow",
+        "text": "Talvez nem seja lançado,mas conhecendo Júnior Chad acho que ele vai lançar sim 😂",
+        "likes": 1,
+        "timestamp": 1795277567,
+        "parent_id": "Ugx-75vp1_AWWPY9kPR4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgzWcujHWhHwieA42JF4AaABAg.AdUk52UinTWAdUu7uqNsFZ",
+        "author": "@Leon.Magnum",
+        "author_id": "UC8EfjDR5ZpBhAN1WbCopHJA",
+        "text": "Falar verdades não é crime. Chora mais.",
+        "likes": 1,
+        "timestamp": 1795277567,
+        "parent_id": "UgzWcujHWhHwieA42JF4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxLAryjj3VFNiB_o-h4AaABAg.AdUihwEjWz2AdVU5Rw9ZaX",
+        "author": "@rogeriocanaverde4862",
+        "author_id": "UCYkC8_7ejwedy0SBIw-vKaQ",
+        "text": "Prende também, prende todo mundo​ @GokuMui1204 ",
+        "likes": 1,
+        "timestamp": 1795277567,
+        "parent_id": "UgxLAryjj3VFNiB_o-h4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgypxGvezRbnYQWmbxh4AaABAg.AdUqfJvIczeAdVwnq9RnE0",
+        "author": "@ImersoConhecimento",
+        "author_id": "UCCsGDNRsh7xmJrfWMzDlPPQ",
+        "text": "Mas ela é, pelo menos no egito kkkkkkkkk, enfim eng. Leo é um hipocrita ngm gosta dele ele mereceu nesse caso, kkkkkkk",
+        "likes": 1,
+        "timestamp": 1795277567,
+        "parent_id": "UgypxGvezRbnYQWmbxh4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "Ugz3JMC5H40f9Y7yHOd4AaABAg.AdV8Ybxj4d2AdVNd5zIm9m",
+        "author": "@sliver_777",
+        "author_id": "UCLzvOYiZmnysQl-fYYw5YlA",
+        "text": "​ @rafaelcavalari5035 Mas é ele que tá querendo!",
+        "likes": 1,
+        "timestamp": 1795277567,
+        "parent_id": "Ugz3JMC5H40f9Y7yHOd4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgxAn8_F53oY_9zsviF4AaABAg.AdUmZJKvuc0AdVPNYl3QSg",
+        "author": "@plaguet",
+        "author_id": "UCOOlm1Q2kzIevYsyExFBJxg",
+        "text": "Mas dar tapa na cara de um homem na frente da família pode, né? \"Primeiro é tapa na cara, depois é prendeu matou\"",
+        "likes": 1,
+        "timestamp": 1795277567,
+        "parent_id": "UgxAn8_F53oY_9zsviF4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      },
+      {
+        "id": "UgyjlDz8GBrfZmGzpix4AaABAg.AdUM-vwenaDAdUNhe_H9MS",
+        "author": "@MaikonTotti",
+        "author_id": "UC4HGcZTpIAQYstWR7PHMkow",
+        "text": "Ta fixaaaa",
+        "likes": 1,
+        "timestamp": 1795277567,
+        "parent_id": "UgyjlDz8GBrfZmGzpix4AaABAg",
+        "tempo_relativo": "há 2 semanas"
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "author": "@MaikonTotti",
+        "h_char": 1.361,
+        "text": "Hahahahhaa"
+      },
+      {
+        "author": "@samzx9605",
+        "h_char": 1.535,
+        "text": "KKKKKKKKKKKKKKKKKKKKK JUROOOOOOOOO"
+      },
+      {
+        "author": "@plaguet",
+        "h_char": 1.77,
+        "text": "fato kkkkkkkkk"
+      },
+      {
+        "author": "@andreiamarques6964",
+        "h_char": 1.831,
+        "text": "😂😂😂😂😂 amei"
+      },
+      {
+        "author": "@22PatTorres",
+        "h_char": 1.85,
+        "text": "Ela 😂😂😂"
+      },
+      {
+        "author": "@izabellaalbuquerque1245",
+        "h_char": 2.129,
+        "text": "😂😂😂😂😂😂😂😂😂😂 acho é pouko 🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣🤣"
+      },
+      {
+        "author": "@tomoe-produtos-ivone",
+        "h_char": 2.156,
+        "text": "concordo"
+      },
+      {
+        "author": "@MaikonTotti",
+        "h_char": 2.161,
+        "text": "Ta fixaaaa"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "author": "@EmanuellyBologne",
+        "h_char": 4.972,
+        "text": "​ @joaomarcosdeassisribeiroly2771  meu bem resumindo seu comentário idiota e burro, voce quer dizer que um bulling só é bulling se alguem agredir? RACIOCÍNIO DE ANIMAL ESSE SEU VAM"
+      },
+      {
+        "author": "@antonny_alves_1990",
+        "h_char": 4.695,
+        "text": "ENGENHEIRO FRACO NÃO CALCULOU O PERCURSO DO OBJETO :face-green-smiling::face-green-smiling::face-green-smiling:"
+      },
+      {
+        "author": "@plaguet",
+        "h_char": 4.647,
+        "text": "​ @Gabriel2001S . No final o eugenista saiu chorando ligando pro PAPAI ESTADO 😂KKKKK"
+      },
+      {
+        "author": "@paulojunior5385",
+        "h_char": 4.619,
+        "text": "Se revidase provavelmente o Léo estaria detido, NÃO CONFIE NAS LEIS FREESTYLE DESSE PAÍS. Mesmo com imagens os caras vão  a favor da ideologia da Patotinha esquerdista."
+      },
+      {
+        "author": "@EmanuellyBologne",
+        "h_char": 4.6,
+        "text": "​ @ivanababy100 meu bem a gnt esta falando do podcast não do Egito! não venha passar pano jogando uma cortina de fumaça, como se oque ela fez la justificasse essa falta de respeito"
+      },
+      {
+        "author": "@plaguet",
+        "h_char": 4.586,
+        "text": " @DiegoFernandes-i2l  Ele LITERALMENTE falou isso pro Nando Moura após bate nele kkkkkk sinto muito, mas não esqueceremos disso!"
+      },
+      {
+        "author": "@Gabriel2001S",
+        "h_char": 4.584,
+        "text": "Vc já viu ela indo pra cima de alguém\" SOZINHA\"? NUNCA, tds as tretas ela ta smp com alguém com ela, seguranças... amiguinhos ... Nunca peita ninguém sozinha 😂 E so fez oq fez pq "
+      },
+      {
+        "author": "@Gabriel2001S",
+        "h_char": 4.557,
+        "text": "​Só na Internet N, na vida real tb, aliás sou GAY meu amor, eu n só do, tb como uhu ..... 🤣🙆🏻‍♂️\n HAHAHAHA de onde eu venho, a gnt resolve as coisas bem pior q a Malévola acredi"
+      }
+    ]
+  }
+}

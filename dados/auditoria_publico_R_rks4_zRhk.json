@@ -1,0 +1,1313 @@
+{
+  "video_id": "R_rks4_zRhk",
+  "gerado_em": "2026-11-09 03:34:19 BRT",
+  "total_comentarios": 414,
+  "autores_unicos": 265,
+  "duracao_video_seg": 3749,
+  "curtidas": {
+    "total_likes": 2786,
+    "media": 6.73,
+    "mediana": 1.0,
+    "maximo": 302,
+    "gini": 0.8595,
+    "pct_zero_likes": 43.2,
+    "concentracao_top5_pct": 37.9,
+    "concentracao_top10_pct": 50.6,
+    "concentracao_top10pct_pct": 78.4
+  },
+  "threads": {
+    "comentarios_raiz": 184,
+    "respostas": 230,
+    "taxa_resposta_pct": 55.6,
+    "raizes_com_resposta": 112,
+    "max_respostas_em_uma_raiz": 13,
+    "top_raizes": [
+      {
+        "raiz_id": "UgxeYzjX2WosrpOh21R4AaABAg",
+        "autor_raiz": "@fernandorezende6614",
+        "respostas": 13,
+        "texto_raiz": "Vc tem q adimitir que apesar da loucura, o nando aparenta ser  honesto intelectualmente"
+      },
+      {
+        "raiz_id": "UgwUJLedzWcarFQN7VR4AaABAg",
+        "autor_raiz": "@Vitaofiles",
+        "respostas": 9,
+        "texto_raiz": "O pior cidadão pra se comprar briga no youtube BR é o Nando Moura, ele é insuportavelmente dedicado ao negocio, muito amor ao jogo! REAL HATER & BIG GAME PLAYER"
+      },
+      {
+        "raiz_id": "Ugyimo3TnoWfDOtL60Z4AaABAg",
+        "autor_raiz": "@VictorSnake718",
+        "respostas": 7,
+        "texto_raiz": "Renan Santos colocou enchimento sim. Como ngm ridicularizou isso me espanta"
+      },
+      {
+        "raiz_id": "UgygT1isaAaLQZxuFsR4AaABAg.Ab8cu9deWjPAb8fCKK-MIZ",
+        "autor_raiz": "@MangueBeat",
+        "respostas": 7,
+        "texto_raiz": " @thiagoanalytics   Não existe direita boa!!! Direita é a representação do interesse dos poderosos, dos bilionários, historicamente ela representa o interesse d"
+      },
+      {
+        "raiz_id": "UgxFbwF_E-B2MUSzfyZ4AaABAg.Ab8wLZp_lzjAb9JYVsKpu6",
+        "autor_raiz": "@castonha",
+        "respostas": 5,
+        "texto_raiz": "​​ @viniciusschweiger8799  ô irmãozinho, c assistiu o vídeo? Ele só expõe o que descobriu. Em nenhum momento ele disse que o partido é nazista. Tudo que ele diz"
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@fefepedroza",
+        "respostas": 9
+      },
+      {
+        "autor": "@tomokochan23",
+        "respostas": 8
+      },
+      {
+        "autor": "@JosianeFarias-u4c",
+        "respostas": 6
+      },
+      {
+        "autor": "@Leon-apXut7",
+        "respostas": 6
+      },
+      {
+        "autor": "@MangueBeat",
+        "respostas": 6
+      },
+      {
+        "autor": "@ultrajerome",
+        "respostas": 5
+      },
+      {
+        "autor": "@leom8518",
+        "respostas": 5
+      },
+      {
+        "autor": "@OliverStudartStudart",
+        "respostas": 4
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@tomokochan23",
+        "comentarios": 5
+      },
+      {
+        "autor": "@malumarzagao",
+        "comentarios": 3
+      },
+      {
+        "autor": "@avictoreti1",
+        "comentarios": 3
+      },
+      {
+        "autor": "@vinniepine",
+        "comentarios": 3
+      },
+      {
+        "autor": "@Gabssss-q5v",
+        "comentarios": 2
+      },
+      {
+        "autor": "@paladinadoplaystation",
+        "comentarios": 2
+      },
+      {
+        "autor": "@filipefernandes5912",
+        "comentarios": 2
+      },
+      {
+        "autor": "@jao5545",
+        "comentarios": 2
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 272,
+      "escarnio": 91,
+      "elogio": 19,
+      "tecnico": 16,
+      "indignacao": 16
+    },
+    "percentual": {
+      "neutro": 65.7,
+      "escarnio": 22.0,
+      "elogio": 4.6,
+      "tecnico": 3.9,
+      "indignacao": 3.9
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 67,
+      "likes_acumulados": 400
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 62,
+      "likes_acumulados": 645
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 12,
+      "likes_acumulados": 58
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 11,
+      "likes_acumulados": 44
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 4,
+      "likes_acumulados": 4
+    },
+    {
+      "ator": "Donald Trump",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Tarcísio de Freitas",
+      "mencoes": 1,
+      "likes_acumulados": 4
+    },
+    {
+      "ator": "STF",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 24,
+    "comentarios_distintos": 21,
+    "faixas_decimais": [
+      5,
+      3,
+      3,
+      2,
+      1,
+      1,
+      2,
+      3,
+      1,
+      3
+    ],
+    "citacoes": [
+      {
+        "minuto": "00:34",
+        "segundos": 34,
+        "autor": "@rafaelponciano7257",
+        "likes": 0,
+        "texto": "0:34 novo felca"
+      },
+      {
+        "minuto": "02:00",
+        "segundos": 120,
+        "autor": "@mickpires",
+        "likes": 0,
+        "texto": "2:00 até rimou"
+      },
+      {
+        "minuto": "03:58",
+        "segundos": 238,
+        "autor": "@ShapedaLiberdade",
+        "likes": 0,
+        "texto": "3:58 KKKK Divo, eu amo os seus vídeos, mas só lembro de dar like quando você me faz rir, então resolvi comentar pra diminuir a minha culpa.😅"
+      },
+      {
+        "minuto": "03:58",
+        "segundos": 238,
+        "autor": "@tomokochan23",
+        "likes": 3,
+        "texto": "3:58  olhe os detalhes dos genes e QI superior!!!!"
+      },
+      {
+        "minuto": "04:10",
+        "segundos": 250,
+        "autor": "@sgtxijinpix",
+        "likes": 0,
+        "texto": "4:10 \n\nEra essa a boca quie a Glenda queria beijar e ter a bubu lambida..Corajosa a garota"
+      },
+      {
+        "minuto": "07:40",
+        "segundos": 460,
+        "autor": "@rogermenali1841",
+        "likes": 0,
+        "texto": "7:40 kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk npc do skyrim do nada"
+      },
+      {
+        "minuto": "09:54",
+        "segundos": 594,
+        "autor": "@Herbert_Richards",
+        "likes": 0,
+        "texto": "9:54 caralho, meteu o 50 cent no comício? Kkkkk"
+      },
+      {
+        "minuto": "10:33",
+        "segundos": 633,
+        "autor": "@Queiroz13x",
+        "likes": 0,
+        "texto": "Ele anda de colete a prova de bala 10:33"
+      },
+      {
+        "minuto": "12:41",
+        "segundos": 761,
+        "autor": "@tomokochan23",
+        "likes": 38,
+        "texto": "12:41 \"novíssima direita, direita alternativa\" direita da década de 20 a 45 mas com influência do 4chan"
+      },
+      {
+        "minuto": "13:20",
+        "segundos": 800,
+        "autor": "@pedrodutra7194",
+        "likes": 0,
+        "texto": "13:20 é ou não é The boyz essa porra?"
+      },
+      {
+        "minuto": "15:08",
+        "segundos": 908,
+        "autor": "@garotaenxaqueca_99",
+        "likes": 0,
+        "texto": "15:08 tem que rir da burrice, os caras são igual a árvore defendendo desmatamento pqp"
+      },
+      {
+        "minuto": "19:54",
+        "segundos": 1194,
+        "autor": "@ferdinandnedel6363",
+        "likes": 0,
+        "texto": "19:54 é  claro que escuta Wagner, a história se repete, primeiro como tragédia, depois como farsa. É o projeto  masculinista patrocinado pelo Epstein dando frutos."
+      },
+      {
+        "minuto": "22:20",
+        "segundos": 1340,
+        "autor": "@felipeverisimo",
+        "likes": 0,
+        "texto": "22:20 cara, ainda bem que o nando moura voltou e repetiu a lore, pq eu me perdi muito KKKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "28:11",
+        "segundos": 1691,
+        "autor": "@SolMBarreto",
+        "likes": 0,
+        "texto": "28:11  vim nos comentários pra ver se não tinha mais ninguém muito desconfortável com a repetição desse \"ehhh, deficientehhh, assim\" parecia que não acabava nunca, pensei que meu yt tinha bugado"
+      },
+      {
+        "minuto": "33:24",
+        "segundos": 2004,
+        "autor": "@jao5545",
+        "likes": 1,
+        "texto": "33:24 não confundir com vic fuentes vocalista do pierce the veil"
+      },
+      {
+        "minuto": "41:38",
+        "segundos": 2498,
+        "autor": "@ItstheDeni",
+        "likes": 3,
+        "texto": "41:38 - Satânico, realmente.\nE eles que tanto gostam de falar que a esquerda é satânica...."
+      },
+      {
+        "minuto": "41:53",
+        "segundos": 2513,
+        "autor": "@denermauri1867",
+        "likes": 1,
+        "texto": "Quem é esse 41:53 ?"
+      },
+      {
+        "minuto": "45:40",
+        "segundos": 2740,
+        "autor": "@NTC_TENGU",
+        "likes": 1,
+        "texto": "45:40 Gaiofeto fingindo que não gosta de centralização do poder só porque não é o partido que ele gosta kkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "46:06",
+        "segundos": 2766,
+        "autor": "@jaircunh",
+        "likes": 6,
+        "texto": "46:06 tipo aquele filme A ONDA"
+      },
+      {
+        "minuto": "47:22",
+        "segundos": 2842,
+        "autor": "@lilylips",
+        "likes": 5,
+        "texto": "47:22 a bandeira do império romano \nSOCORRO KKKKKKKKKKK"
+      },
+      {
+        "minuto": "51:48",
+        "segundos": 3108,
+        "autor": "@tomokochan23",
+        "likes": 3,
+        "texto": "51:48  esse mesmo cara disse que tem orgulho do avô que era um camisa negra do Mussolini, que ama ouvir a marcha fascista da Itália, apoia mbl e defende Eugenia, mas não pode chamar de movimento fascista 🤣."
+      },
+      {
+        "minuto": "56:23",
+        "segundos": 3383,
+        "autor": "@tomokochan23",
+        "likes": 4,
+        "texto": "56:23 ele tá achando que é um vilão fodão de anime falando isso 🤣"
+      },
+      {
+        "minuto": "56:34",
+        "segundos": 3394,
+        "autor": "@Maziero13x",
+        "likes": 19,
+        "texto": "56:34 se não próxima live não tiver um áudio com esse NÓS tá perdendo uma puta oportunidade kkkk"
+      },
+      {
+        "minuto": "59:50",
+        "segundos": 3590,
+        "autor": "@jackmatheus",
+        "likes": 0,
+        "texto": "59:50 ah n"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.981,
+    "h_char_mediana": 4.13,
+    "abaixo_limiar_sintetico": 10,
+    "reacao_afetiva_sem_conteudo": 3
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgxeYzjX2WosrpOh21R4AaABAg",
+        "author": "@fernandorezende6614",
+        "author_id": "UCCfqvcO_ZnykSMSTLNyUq0Q",
+        "text": "Vc tem q adimitir que apesar da loucura, o nando aparenta ser  honesto intelectualmente",
+        "likes": 302,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyreKMSOpMG7UsDvkd4AaABAg",
+        "author": "@bakuhhh",
+        "author_id": "UCYc-pwt21JfoBIYttU2Wu6A",
+        "text": "BREAKING NEWS: Nando Moura é encontrado com 6 tiros nas costas\n\nPC diz que se trata de possível suicídio",
+        "likes": 271,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwUJLedzWcarFQN7VR4AaABAg",
+        "author": "@Vitaofiles",
+        "author_id": "UCr4GdJ531DY3Fgz25pU5ePw",
+        "text": "O pior cidadão pra se comprar briga no youtube BR é o Nando Moura, ele é insuportavelmente dedicado ao negocio, muito amor ao jogo! REAL HATER & BIG GAME PLAYER KKKKKKKKKKKKK",
+        "likes": 191,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyimo3TnoWfDOtL60Z4AaABAg",
+        "author": "@VictorSnake718",
+        "author_id": "UCxRGRv2G-_Q15r710rqMU4A",
+        "text": "Renan Santos colocou enchimento sim. Como ngm ridicularizou isso me espanta",
+        "likes": 163,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwWdXktmqX0XyNA94l4AaABAg",
+        "author": "@Shellbmeira",
+        "author_id": "UCzyNzTuIh92OY51P4rBji7w",
+        "text": "Hahaha foi a mesma coisa que eu pensei, o Renan Santos  e o engenheiro Léo parecendo um carro amassado defendendo “melhores genes”",
+        "likes": 128,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxCNIa-DYKNPGo7kNN4AaABAg",
+        "author": "@lenadesouza",
+        "author_id": "UC5HtpG2K6ejatLQ4rWv9OpQ",
+        "text": "Por mais cômico ou absurdo que possa parecer, foi o Nando Moura quem me fez procurar saber sobre política na adolescência porque sempre fui roquista e na época ele fazia vídeos sobre guitarra e etc kkkk. Acreditei em monarquia? Sim! Acreditei em liberalismo? Sim! Graças a Deus nunca comprei a era bolsonarista dele, mas cheguei no comunismo porque precisava entender. Muito me impressiona que o Nando Moura é a mesma pessoa que ele era há 10 anos atrás. O cara continua convicto, infelizmente, do que ele acha certo e isso é uma qualidade. Ele não se vende. Pra galera que acha que ele tá fazendo isso pra vender curso, faz anos que o Nando não precisa nem mais estar na Internet. Maluco sofre ameaça de morte diariamente, vei. Discordo de absolutamente tudo que ele sonha pro país, mas estou unida a ele pelo ódio ao MBL.",
+        "likes": 82,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwOeQYFncgm3vR_iLl4AaABAg",
+        "author": "@simpleboy5131",
+        "author_id": "UCIRNFFW-Ob4QwR5UB8b3k4w",
+        "text": "Entendo quem não gosta do Nando e crítica ele, lógico, isso é direito de opinar, e está tudo bem. Mas acho importante valorizar todo trabalho que o Nando vem fazendo faz tempo contra o MBL",
+        "likes": 77,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyefng8lZ1Dzkrumlh4AaABAg",
+        "author": "@vinniepine",
+        "author_id": "UC0mOca_UnJI4n8oO_wz8tNA",
+        "text": "Renan Santos eugenista com essa lataria? olha essa fuça; olha esses dentes",
+        "likes": 72,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzxABcIknqWf0FVeEV4AaABAg",
+        "author": "@ANTON-n6g9y",
+        "author_id": "UCJjKKE3hrQ-3B5QtgDwWNkQ",
+        "text": "Uma coisa que me deixa chocado é que essa galera q tá defendendo os “valores” do bigode seriam AS PRIMEIRAS PESSOAS QUE O BIGODE PASSARIA A FACA.",
+        "likes": 64,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwMo8ZHB-92VfZLKgV4AaABAg",
+        "author": "@r0cha.lua4",
+        "author_id": "UCiSDsuFVKj3AxpZbnEOjcoQ",
+        "text": "Renan ta igual o bebum da praça é nossa",
+        "likes": 61,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz6Lorin9UQHYlWP-14AaABAg",
+        "author": "@yuribgp",
+        "author_id": "UCoAXUQr1cFAgflSx0J9QWZw",
+        "text": "\"Ele nos chama de Nazista\" não animais do MBL, a atitude de voces são atitudes de Nazistas, não precisa nem o Nando falar que voces são, voces mesmos demostram.",
+        "likes": 59,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxYy2OvYptYqArJl3R4AaABAg",
+        "author": "@taromancer",
+        "author_id": "UC75kWPhL6kJmY0k_J_oUH4w",
+        "text": "🗣\"NÓS!\"",
+        "likes": 51,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxFbwF_E-B2MUSzfyZ4AaABAg",
+        "author": "@gisellemonteiro7349",
+        "author_id": "UC68djd4sKrB1qzfPO9J-HSg",
+        "text": "Eu queria saber qual a dificuldade do Ministério público processar e prender esses caras com tantos crimes estampados nas redes sociais pra QQ um ver!",
+        "likes": 41,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxeYzjX2WosrpOh21R4AaABAg.Ab8rnW2YN7CAb8tiY9aZSg",
+        "author": "@renatogonzaga1481",
+        "author_id": "UC3li748Ufb317LgS3Xc0EGw",
+        "text": "nesse caso sim....",
+        "likes": 39,
+        "timestamp": 1790294400,
+        "parent_id": "UgxeYzjX2WosrpOh21R4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyLi3UVtqlSfpVKKpt4AaABAg",
+        "author": "@tomokochan23",
+        "author_id": "UCLwnwjRZH2h1ZioSW6js-mw",
+        "text": "12:41 \"novíssima direita, direita alternativa\" direita da década de 20 a 45 mas com influência do 4chan",
+        "likes": 38,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxeYzjX2WosrpOh21R4AaABAg.Ab8rnW2YN7CAb91u_GYh7z",
+        "author": "@Adrian-fu3ez",
+        "author_id": "UC5C2CH1wVbSoAvaUO-Q__nQ",
+        "text": "Baseado nas crenças dele, ele nunca deu um passo atrás, sempre foi o msm cara",
+        "likes": 37,
+        "timestamp": 1790294400,
+        "parent_id": "UgxeYzjX2WosrpOh21R4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz55iiKLzzHgrePgbR4AaABAg",
+        "author": "@ql1ppoth",
+        "author_id": "UC7l3xQrLXMTmET4f-gjCnsQ",
+        "text": "Uma das primeiras coisas que o Lula teria que fazer depois de reeleito é investigar e abrir o crânio do MBL e Missão no meio, antes que vire o próximo monstro de 2030...",
+        "likes": 35,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyHcQ17EvxCdQLjeZZ4AaABAg",
+        "author": "@LuckFer",
+        "author_id": "UC57Z17Da0qztGli3p2e9X6Q",
+        "text": "Pô, mas se a genética dos dentes do Renan passar, a de todo mundo passa galera! Vai ser igual prova de aula de  educação artística.",
+        "likes": 31,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzu5dv3kHnGgEwE8Vd4AaABAg",
+        "author": "@lordsmoker5587",
+        "author_id": "UCMCFj1hNesCARKiYwvujx3Q",
+        "text": "O bom do MBL é saber que na próxima eleição sequer irá existir essa militância",
+        "likes": 31,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugyimo3TnoWfDOtL60Z4AaABAg.Ab8dL03ebAqAb8iIsgdyjI",
+        "author": "@davi77_2K1",
+        "author_id": "UCg3JWXtxAHlDnqH7tQFDLew",
+        "text": "Ta parecido aquele paletó do Didi kkkkk",
+        "likes": 29,
+        "timestamp": 1790294400,
+        "parent_id": "Ugyimo3TnoWfDOtL60Z4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw7mMSHMj2ZPMMNIAZ4AaABAg",
+        "author": "@ocleidesc",
+        "author_id": "UCjwPjFPKBc3-Ux_CLswZlAQ",
+        "text": "o mando noura ser moderado e um sinal do fim dos tempos",
+        "likes": 28,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwDPR8nfZbGWYEM9gB4AaABAg",
+        "author": "@dumedusah",
+        "author_id": "UCc2QjsKXKErO4fl-w4QcKZw",
+        "text": "agora sim posso tirar minha pausa almoço",
+        "likes": 26,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgygT1isaAaLQZxuFsR4AaABAg",
+        "author": "@MangueBeat",
+        "author_id": "UCnTl1vuzpAiatro8bRYFJ8w",
+        "text": "Infelizmente o Nando Moura ainda acredita que exista uma \"direita boa\", mesmo com toda a podridão que ele teve contato ele ainda insiste em caminhar no mesmo espectro político dos neonazis.",
+        "likes": 24,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzJMAUKEXQEysR0UVZ4AaABAg.Ab8coJpXw4mAb8gdu7XBNC",
+        "author": "@LartBr",
+        "author_id": "UC9w-P4vS5aP13KgwHsoqX2w",
+        "text": "Ele tá se arriscando denunciando esse partido e você em vez de reconhecer ataca o cara? Infantilidade",
+        "likes": 24,
+        "timestamp": 1790294400,
+        "parent_id": "UgzJMAUKEXQEysR0UVZ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyzlIeb7YkfbaLJnWl4AaABAg",
+        "author": "@malumarzagao",
+        "author_id": "UCFjvTW2Yb0_sahl-vbiSd2Q",
+        "text": "A Glenda teria evitado muita coisa se tivesse reparado nos dentes do Renan kkkkk",
+        "likes": 23,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgyLi3UVtqlSfpVKKpt4AaABAg",
+        "author": "@tomokochan23",
+        "author_id": "UCLwnwjRZH2h1ZioSW6js-mw",
+        "text": "12:41 \"novíssima direita, direita alternativa\" direita da década de 20 a 45 mas com influência do 4chan",
+        "likes": 38,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyO6NMOc9wMsyrVjRd4AaABAg",
+        "author": "@Maziero13x",
+        "author_id": "UCeSUmM77NSQ8fe-dOoLi_tQ",
+        "text": "56:34 se não próxima live não tiver um áudio com esse NÓS tá perdendo uma puta oportunidade kkkk",
+        "likes": 19,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyngwCbaO_nsueIY_14AaABAg",
+        "author": "@jaircunh",
+        "author_id": "UC3tJnAIM7qS6nr6k1B-abbw",
+        "text": "46:06 tipo aquele filme A ONDA",
+        "likes": 6,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzH_5Ywsj7yEbEhMHB4AaABAg",
+        "author": "@lilylips",
+        "author_id": "UCksekb7QskIi17iJy-ANAzQ",
+        "text": "47:22 a bandeira do império romano \nSOCORRO KKKKKKKKKKK",
+        "likes": 5,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxUyrH6WDgfZTX-TVZ4AaABAg",
+        "author": "@tomokochan23",
+        "author_id": "UCLwnwjRZH2h1ZioSW6js-mw",
+        "text": "56:23 ele tá achando que é um vilão fodão de anime falando isso 🤣",
+        "likes": 4,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx-z0TBnt3k6rU4s954AaABAg",
+        "author": "@ItstheDeni",
+        "author_id": "UCA_TFQOCTiBXcTmLVSrMFCA",
+        "text": "41:38 - Satânico, realmente.\nE eles que tanto gostam de falar que a esquerda é satânica....",
+        "likes": 3,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzxc8LEEE9mQwg_sRp4AaABAg",
+        "author": "@tomokochan23",
+        "author_id": "UCLwnwjRZH2h1ZioSW6js-mw",
+        "text": "51:48  esse mesmo cara disse que tem orgulho do avô que era um camisa negra do Mussolini, que ama ouvir a marcha fascista da Itália, apoia mbl e defende Eugenia, mas não pode chamar de movimento fascista 🤣.",
+        "likes": 3,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgztB2WKndXProoyNEB4AaABAg",
+        "author": "@tomokochan23",
+        "author_id": "UCLwnwjRZH2h1ZioSW6js-mw",
+        "text": "3:58  olhe os detalhes dos genes e QI superior!!!!",
+        "likes": 3,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx7D-GMrvnemp7BGpp4AaABAg",
+        "author": "@jao5545",
+        "author_id": "UC0-2PS-semrK1bUGUN661ig",
+        "text": "33:24 não confundir com vic fuentes vocalista do pierce the veil",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxoS8ra_JEuhhU67d54AaABAg",
+        "author": "@NTC_TENGU",
+        "author_id": "UCluJn0GG8djKp1Am7TUUdTA",
+        "text": "45:40 Gaiofeto fingindo que não gosta de centralização do poder só porque não é o partido que ele gosta kkkkkkkkkkkkkkk",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyQkxeKwf2eIVbo0GV4AaABAg",
+        "author": "@denermauri1867",
+        "author_id": "UCG2AD8SDIb8fjOYAdoI6omQ",
+        "text": "Quem é esse 41:53 ?",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzeW44CW7QMw0mGusZ4AaABAg",
+        "author": "@Herbert_Richards",
+        "author_id": "UCkfnEKIGB97V7s5D3fcEAPg",
+        "text": "9:54 caralho, meteu o 50 cent no comício? Kkkkk",
+        "likes": 0,
+        "timestamp": 1790560800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwDOlUF2OEdlRm6MWB4AaABAg",
+        "author": "@ShapedaLiberdade",
+        "author_id": "UC93nm9tdXXsvJow0kIXr0Og",
+        "text": "3:58 KKKK Divo, eu amo os seus vídeos, mas só lembro de dar like quando você me faz rir, então resolvi comentar pra diminuir a minha culpa.😅",
+        "likes": 0,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwhtX0M2BCSFf00X254AaABAg",
+        "author": "@felipeverisimo",
+        "author_id": "UCoPFhEhoFVk2Ye1lx9TSlww",
+        "text": "22:20 cara, ainda bem que o nando moura voltou e repetiu a lore, pq eu me perdi muito KKKKKKKKKKKKKKKKKKKKKKKK",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwXHidWa518UmOHjCp4AaABAg",
+        "author": "@Queiroz13x",
+        "author_id": "UCk0WWe0wki-miUAQnTzy9Jg",
+        "text": "Ele anda de colete a prova de bala 10:33",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz6vy0-RrTfj3ak7Qp4AaABAg",
+        "author": "@jackmatheus",
+        "author_id": "UCIZyH7cMWdWyW48EE9St2LQ",
+        "text": "59:50 ah n",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxCAenM-_Bvy-TmPdF4AaABAg",
+        "author": "@SolMBarreto",
+        "author_id": "UCYgiqtLLXuNz9NzHOopHMjA",
+        "text": "28:11  vim nos comentários pra ver se não tinha mais ninguém muito desconfortável com a repetição desse \"ehhh, deficientehhh, assim\" parecia que não acabava nunca, pensei que meu yt tinha bugado",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwrheH26IfoEDQYm8l4AaABAg",
+        "author": "@rogermenali1841",
+        "author_id": "UC8W5hxs6LGUQMgnNhGAIkbQ",
+        "text": "7:40 kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk npc do skyrim do nada",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwL8T5JmQnf_dcz1MR4AaABAg",
+        "author": "@ferdinandnedel6363",
+        "author_id": "UCYV0bKL5oIihsOaEsNMJq7g",
+        "text": "19:54 é  claro que escuta Wagner, a história se repete, primeiro como tragédia, depois como farsa. É o projeto  masculinista patrocinado pelo Epstein dando frutos.",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzbBwR7EYalq69rPt94AaABAg",
+        "author": "@garotaenxaqueca_99",
+        "author_id": "UCntRmGcilaEM7sQrJ5mgf6Q",
+        "text": "15:08 tem que rir da burrice, os caras são igual a árvore defendendo desmatamento pqp",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwD6rif0qTgFA5keZZ4AaABAg",
+        "author": "@sgtxijinpix",
+        "author_id": "UC8tbUEp0PbJ4m0iwl2abxjQ",
+        "text": "4:10 \n\nEra essa a boca quie a Glenda queria beijar e ter a bubu lambida..Corajosa a garota",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyqQYTAG8eZito1NMd4AaABAg",
+        "author": "@pedrodutra7194",
+        "author_id": "UCuR0ag5kgBaAe_hyeRM76wA",
+        "text": "13:20 é ou não é The boyz essa porra?",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzv_A2nWKGliOZ-mtx4AaABAg",
+        "author": "@mickpires",
+        "author_id": "UCeORmhpAzTB68fTshQXUFIA",
+        "text": "2:00 até rimou",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzHzdsciBv8RUUcCHF4AaABAg",
+        "author": "@rafaelponciano7257",
+        "author_id": "UCJaQqqUuuTO2O7L1ka9hCzA",
+        "text": "0:34 novo felca",
+        "likes": 0,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgzeW44CW7QMw0mGusZ4AaABAg",
+        "author": "@Herbert_Richards",
+        "author_id": "UCkfnEKIGB97V7s5D3fcEAPg",
+        "text": "9:54 caralho, meteu o 50 cent no comício? Kkkkk",
+        "likes": 0,
+        "timestamp": 1790560800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyhWDlVib2QLnOHXgZ4AaABAg",
+        "author": "@AnaClaraAlmeidapontes",
+        "author_id": "UCgrQ5GauPSHKSBzykjO88qQ",
+        "text": "Eu não sou esquerdista nem marxista nem bolsonarista  nem nada mais PQP vou ter que concordar com você hoje história cabeiuda e vocês dos comentários que cara e partido fdp não só o partido como os militantes tu é louco eu tava vendo um vídeo sobre o exposed do nando no mbl e tinha um montão de militante podre lá 😂",
+        "likes": 0,
+        "timestamp": 1790539200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxpQz6qHhDfiUw8jmh4AaABAg",
+        "author": "@IvanFilho1111",
+        "author_id": "UCtmmhIgySSLQmuL7X6E77kQ",
+        "text": "Sei não, heim. Acho que tão tudo é se mamando nessa jacuzzi aí💦",
+        "likes": 0,
+        "timestamp": 1790535600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw5MAE0Ktb29uDwkb94AaABAg",
+        "author": "@lemat.oficial",
+        "author_id": "UChzgfTIzE9BNo7ePrIBnkIQ",
+        "text": "Karalho !!!! Isso é tão abjeto. Papo de cassação do partido e prisão destes seres abjetos .",
+        "likes": 0,
+        "timestamp": 1790467200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyJ13BE_9DBPypjdx14AaABAg.AbEBN_O8BjyAbGvTojIDI8",
+        "author": "@jpff2008",
+        "author_id": "UC_-Tqou3p6ltFdNjmNvlqww",
+        "text": "Hitler era assim também",
+        "likes": 0,
+        "timestamp": 1790542800,
+        "parent_id": "UgyJ13BE_9DBPypjdx14AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyJ13BE_9DBPypjdx14AaABAg.AbEBN_O8BjyAbGvupvZEfm",
+        "author": "@nikkinoise1",
+        "author_id": "UCUxjVfmzMwnWy2KDtqFKGUA",
+        "text": "​ @jpff2008  pois é. Era melhor se resolver na terapia, em vez de virar esse lixo de pessoa.",
+        "likes": 0,
+        "timestamp": 1790542800,
+        "parent_id": "UgyJ13BE_9DBPypjdx14AaABAg.AbEBN_O8BjyAbGvTojIDI8",
+        "is_reply": true
+      },
+      {
+        "id": "UgwX0qMWgudI03qSdgx4AaABAg",
+        "author": "@carolinezotto9227",
+        "author_id": "UCHx0FjQBchtXZMeWNShjgJQ",
+        "text": "caralho nando MOURAAAAAAAAAAAAAAAAAAAAAAAA",
+        "likes": 0,
+        "timestamp": 1790467200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwVy0wP4G-USQGa_U54AaABAg",
+        "author": "@arthurcassuli",
+        "author_id": "UCf8iawesghsOhVcgFTbuSGA",
+        "text": "Podem falar o que quiser do Nando Moura, podem discordar da ideologia do cara, mas nunca vão poder dizer que ele é intelectualmente desonesto... Acompanho esse cara desde 2013 e ele sempre foi fiel as suas convicções e nunca passou pano pra ninguém. Assim que alguém ou algo que ele defende muda, e cruza a linha do que ele acredita, ele para de defender e passa a atacar... Isso que os gados de político não entendem. O Nando Moura aprendeu com o bolsonarismo a não colocar a mão no fogo por ninguém, e ele bate em todo mundo que merece apanhar, doa a quem doer. Isso eu admiro nesse cara.",
+        "likes": 0,
+        "timestamp": 1790467200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwVy0wP4G-USQGa_U54AaABAg.AbE0zkojZSEAbE160magut",
+        "author": "@arthurcassuli",
+        "author_id": "UCf8iawesghsOhVcgFTbuSGA",
+        "text": "Além de ser implacável... Arrumar briga com esse cara é cometer suicídio político, porque ele vai achar cada merda que você fez na vida e acabar com a sua raça.",
+        "likes": 0,
+        "timestamp": 1790467200,
+        "parent_id": "UgwVy0wP4G-USQGa_U54AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgybhFpwLJhHN749P5J4AaABAg",
+        "author": "@freedinss",
+        "author_id": "UCe6aXk3lpB3YACypHU6pWQQ",
+        "text": "A barbara faz papel de barbara. E a barbara dera est**. Ele nao conseguiu inventar algo minimamente justificável. Se a barbara faz papel de barbara, entao nao muda nd ser brincadeira kkkkk",
+        "likes": 0,
+        "timestamp": 1790467200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz-Uv0-StLjXPiNSyV4AaABAg",
+        "author": "@isabelibraga6441",
+        "author_id": "UCHU_OZUKwSn9U4V-Uno_MYw",
+        "text": "Mas ele fala \"pq eles se tornaram isso\", \"viraram isso\", como se em algum momento da historia eles nao fossem (?)",
+        "likes": 0,
+        "timestamp": 1790467200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxpt7K5Wv7_nzljsSd4AaABAg.AbDZYhT0dDrAbF9LVa_hOd",
+        "author": "@VerdeDaMata",
+        "author_id": "UC2iMvUkx7NhUjcx---vWMvQ",
+        "text": "Exatamente",
+        "likes": 0,
+        "timestamp": 1790467200,
+        "parent_id": "Ugxpt7K5Wv7_nzljsSd4AaABAg",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgyQREuj9Mbq26zok-N4AaABAg",
+        "author": "@Leandro-c6u",
+        "author_id": "UCysAP07sZqhgLgDFO_xqdIA",
+        "text": "É meus amigos.. conseguiram criar um partido pior que os de esquerda e o também os partidos de direita..mais como esse país está dividido mesmo comprovado tudo isso que está no vídeo ainda vou ousar dizer \" aí isso é mentira\"",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwuJUZlmvZrPCCnQXd4AaABAg.Ab9Du7oX4FfAb9o86xa5Kn",
+        "author": "@JosianeFarias-u4c",
+        "author_id": "UCK3VDIX3OMKT9pqDf4Mfh0g",
+        "text": "Claro q não né!!! Bater Palmas e trazer pra palestrar um cara q admira hitler, diz q era divertido perseguir pessoas, que tem um pseudo engenheiro q fala q é melhor ABORTAR FETOS COM DOWN E AUTISMO pq atrapalham a vida do casal  não é nada \"comparado nazi\" né????!!!!!",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "UgwuJUZlmvZrPCCnQXd4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwuJUZlmvZrPCCnQXd4AaABAg.Ab9Du7oX4FfAb9uDQmuxjx",
+        "author": "@ultrajerome",
+        "author_id": "UCCHMYpSztUnp6UnGIR-uIvA",
+        "text": "Liga o som do vídeo",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "UgwuJUZlmvZrPCCnQXd4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxoS8ra_JEuhhU67d54AaABAg",
+        "author": "@NTC_TENGU",
+        "author_id": "UCluJn0GG8djKp1Am7TUUdTA",
+        "text": "45:40 Gaiofeto fingindo que não gosta de centralização do poder só porque não é o partido que ele gosta kkkkkkkkkkkkkkk",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyEjnR3CK9XtRGfvzt4AaABAg.Ab98WDwTKyDAb9tmcNDDHH",
+        "author": "@ultrajerome",
+        "author_id": "UCCHMYpSztUnp6UnGIR-uIvA",
+        "text": "Assistiu o vídeo no mudo?",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "UgyEjnR3CK9XtRGfvzt4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx9BtAbwziCr6SslVd4AaABAg",
+        "author": "@RoglesCamargo",
+        "author_id": "UCItRvTKT-w_9XGPTw9xKMqw",
+        "text": "Nossa é um deleite o final, cheio de cortes de como ele é bizarro",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwM4RH9wLZN3NVRQiJ4AaABAg",
+        "author": "@joelisoncarteiro",
+        "author_id": "UCK0rmrSB5m5tzKUKI8Oox2g",
+        "text": "Senti tanto ódio assistindo esses lixos. Pqp..",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwJ42czbON3QcOQfYN4AaABAg",
+        "author": "@RodrigoAparic1o",
+        "author_id": "UCiD6hD616tnZOBOVVKVD82w",
+        "text": "Techno party pra mim é rave",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwUJLedzWcarFQN7VR4AaABAg.Ab8zh0xvxMcAbGVFdf-J9E",
+        "author": "@matheusgaldino2932",
+        "author_id": "UCNh4zSD6z02m706d2n5llsw",
+        "text": "Assisto os videos do nando desde 2015 e posso afirmar com propriedade",
+        "likes": 1,
+        "timestamp": 1790528400,
+        "parent_id": "UgwUJLedzWcarFQN7VR4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgynHVjsbxiZE19Fzfx4AaABAg",
+        "author": "@lilylips",
+        "author_id": "UCksekb7QskIi17iJy-ANAzQ",
+        "text": "renan santos e mbl são uma piada! nojentos",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz9kruOa3ZcvpqUTml4AaABAg",
+        "author": "@luanamirellyss",
+        "author_id": "UC9XzTdB_XCc39n6YNdLZfMA",
+        "text": "Uma coisa que me pega muito é que não há um consenso sobre o conceito de inteligência, e essa gente usando coisas rasas como QI pra definir qualquer coisa...",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxFbwF_E-B2MUSzfyZ4AaABAg.Ab8wLZp_lzjAb93DHWX7fS",
+        "author": "@tremor_3969",
+        "author_id": "UCEUfYOit8WkTosM0WrdMUBg",
+        "text": "Porque simplesmente não são provas, somente ilações",
+        "likes": 1,
+        "timestamp": 1790294400,
+        "parent_id": "UgxFbwF_E-B2MUSzfyZ4AaABAg",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgwOeQYFncgm3vR_iLl4AaABAg.Ab8iFAHpM7ZAb9EHD_xP94",
+        "author": "@VabrinBR",
+        "author_id": "UC9GmAWhKmGInWx3m60ZXZag",
+        "text": "​ @fefepedroza  Cara vc é muito ressentido com alguma coisa para dizer algo do tipo. Realmente alguém que demonstra ter uma mente fechada, no sentido de que não sabe do que esta falando e já criou uma opinião. Dizer que ele é igual ao Pablo Marçal, é bizarro, é o mesmo de querer dizer algo do qual não tem o conhecimento sobre. O curso ao qual vc comenta, não são esquemas de pirâmide, não são esquemas de bets, não são coisas inúteis e mentirosas, todos os cursos  são de pessoas conceituadas e que de fato ensinam tudo que se propôs ensinar(economia/musica/idiomas). Não tem sentido nenhum vc querer culpar alguém por querer fazer dinheiro de maneira honesta. E em nenhum momento nem no podcast nem no vídeo ele ofertou qualquer tipo de curso. Esse é o mesmo tipo de comportamento de pessoas que tiveram seu ego ferido pq mostraram a verdade a ela e ela não consegue mais aceitar/ver a verdade, vc vai tentar encontrar desculpas em tudo que for apenas para n acreditar naquilo diante de vc. \"Tao sempre em polemicas e muitas das vezes nunca vao trazer fruto para nos, apenas a eles!\" Basta ler isso aqui e já se percebe. Denuncia contra partido com viés neona**, nao vale de nada? As denuncias contra tudo de errado no governo Bolsonaro e a família dele não tem valor? Tudo que ele mostrava contra o Lula, nao tem valor? É tudo mentira? Não tem verdades nem fatos? Me desculpe em ferir seu ego novamente então, vc está equivocado!",
+        "likes": 8,
+        "timestamp": 1790294400,
+        "parent_id": "UgwOeQYFncgm3vR_iLl4AaABAg.Ab8iFAHpM7ZAb9B0fB7oGP",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw7yimqmDlJjb2XquF4AaABAg",
+        "author": "@palestrinha",
+        "author_id": "UChyy3gl4qGbliD1xCuhu5Ww",
+        "text": "o vídeo tá terminado… gostaria de pontuar algumas coisas.\n\nquando eu comecei no comunismo, vocês SEMPRE alertaram que esse tipo de liberalismo do MBL descambava ao fascismo… o povo minimizava, relativizava, chamava vocês camaradas de histéricos… infelizmente, tivemos que ver EM CORES e AO VIVO essa merda do jeito que tá agora: ORGANIZADA NUM PARTIDO QUE PODE SER ELEITO. espero que esse movimento de levar ao MP leve a alguma coisa e esse partido DESAPAREÇA, que eles percam O DIREITO POLÍTICO de se eleger. isso é muito sério. só o fato de eles terem uma estrutura institucional que os permitam ainda propagar essas coisas é grave, tem que cortar logo antes que vire uma dor de cabeça ao país inteiro. foda-se o quanto eles vão chorar e falar de censura. isso é segurança pública.\n\ntem que fazer barulho se nada acontecer. fizeram o mesmo com o monark… qual é a dificuldade de fazer o mesmo com um partido com esse tipo de poder político? não podemos subestimar só porque o renan santos tem 3% do eleitorado. eles estão além da presidência, existem outros candidatos em outros cargos, estão nas redes, possivelmente financiados… e muitas das táticas de propagação digital deles, ao longo dos anos, foram bem sucedidas. é preciso estar atento e cobrar o estado pelo mínimo.",
+        "likes": 1,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@alinexavier8123",
+        "likes": 2,
+        "h_char": 0.0,
+        "chars": 3,
+        "emoji_puro": true,
+        "texto": "🔥🔥🔥"
+      },
+      {
+        "autor": "@RodrigoPollefrone",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 8,
+        "emoji_puro": true,
+        "texto": "❤❤❤❤❤❤❤❤"
+      },
+      {
+        "autor": "@kineo2394",
+        "likes": 5,
+        "h_char": -0.0,
+        "chars": 18,
+        "emoji_puro": false,
+        "texto": "KKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "autor": "@lucasfiorotti2414",
+        "likes": 2,
+        "h_char": -0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "?"
+      },
+      {
+        "autor": "@Namastê_omaewamo",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 20,
+        "emoji_puro": false,
+        "texto": "kkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@JosianeFarias-u4c",
+        "likes": 1,
+        "h_char": 1.25,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "Simmmm"
+      },
+      {
+        "autor": "@marinaceccatto7520",
+        "likes": 2,
+        "h_char": 1.58,
+        "chars": 3,
+        "emoji_puro": false,
+        "texto": "NÓS"
+      },
+      {
+        "autor": "@rogermenali1841",
+        "likes": 0,
+        "h_char": 1.92,
+        "chars": 77,
+        "emoji_puro": false,
+        "texto": "7:40 kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk npc do skyrim do nada"
+      },
+      {
+        "autor": "@AnavoiGqg",
+        "likes": 0,
+        "h_char": 2.0,
+        "chars": 4,
+        "emoji_puro": false,
+        "texto": "Nos?"
+      },
+      {
+        "autor": "@Luís_Santos-x8d",
+        "likes": 1,
+        "h_char": 2.0,
+        "chars": 5,
+        "emoji_puro": false,
+        "texto": "Que?😰"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@r-conceicao1",
+        "likes": 1,
+        "h_char": 5.3,
+        "chars": 441,
+        "emoji_puro": false,
+        "texto": "REPASSEM\nNo 1º turno, você não precisa votar “útil”: seu voto já é útil contra quem você rejeita, pois qualquer voto dado a outro candidato é um voto que não vai para ele. Como há várias opções, vale votar em quem você realmente prefere. No 2º turno, com poucas opções, o voto estratégico passa a fazer mais diferença.\n\nESPECIALMENTE PORQUE ESSA É A ELEIÇÃO DA REJEIÇÃO DE 50% JÁ N TEM COMO QUALQUER UM DOS DOIS GANHAREM NO PRIMEIRO TURNO!!!"
+      },
+      {
+        "autor": "@OliverStudartStudart",
+        "likes": 0,
+        "h_char": 5.18,
+        "chars": 281,
+        "emoji_puro": false,
+        "texto": "Não confunda REVOLTA com CANALHAS deste policaida PODRE  com \"loucura\", Uns dez Nando Mouras neste país de LADRÃO com CERTEZA ABSOLUTA, este vergonhos país ia pra frente\n100% Nado Moura!!!!!\nO cara MAIS LÚCIDO do youtube. Tá nem aí pra inscrito, views, e opiniões de IDIOTAS ÚTEIS!"
+      },
+      {
+        "autor": "@OliverStudartStudart",
+        "likes": 0,
+        "h_char": 4.94,
+        "chars": 160,
+        "emoji_puro": false,
+        "texto": "hehehehhehehhehe és PTista? BolsoPTista?ou feliNAZI, porque são estas 3 ESCÓRIAS que detestam o Nando Moura, porque sabem que CONTRA FATOS NÃO HÁ ARGUMENTOS!!!!"
+      },
+      {
+        "autor": "@Gabssss-q5v",
+        "likes": 0,
+        "h_char": 4.94,
+        "chars": 48,
+        "emoji_puro": false,
+        "texto": "https://youtu.be/lmqQ_MvErmE?si=4jWYKsAowKhERHwn"
+      },
+      {
+        "autor": "@lyh_s2",
+        "likes": 1,
+        "h_char": 4.89,
+        "chars": 255,
+        "emoji_puro": false,
+        "texto": "O GRUPO TELLES — tem na logo uma CRUZ DE FERRO\nA mais antiga empresa em atividade no Brasil, 180 anos sob o comando da mesma família, 5 gerações; faturamento de 1 bilhão de reais. \nFundado em 1843 no Ceará pelo imigrante português Dario Telles de Menezes."
+      },
+      {
+        "autor": "@OliverStudartStudart",
+        "likes": 0,
+        "h_char": 4.86,
+        "chars": 148,
+        "emoji_puro": false,
+        "texto": " @maikejones770   Normalmente apenas politicos PTista ou BolsoPTista ou as feliNAZIs que o detesta, porque SABEM que ele NÃO TEM TELHADO de VIDRO!!!"
+      },
+      {
+        "autor": "@ANTON-n6g9y",
+        "likes": 64,
+        "h_char": 4.83,
+        "chars": 145,
+        "emoji_puro": false,
+        "texto": "Uma coisa que me deixa chocado é que essa galera q tá defendendo os “valores” do bigode seriam AS PRIMEIRAS PESSOAS QUE O BIGODE PASSARIA A FACA."
+      },
+      {
+        "autor": "@JosianeFarias-u4c",
+        "likes": 1,
+        "h_char": 4.8,
+        "chars": 268,
+        "emoji_puro": false,
+        "texto": "Claro q não né!!! Bater Palmas e trazer pra palestrar um cara q admira hitler, diz q era divertido perseguir pessoas, que tem um pseudo engenheiro q fala q é melhor ABORTAR FETOS COM DOWN E AUTISMO pq atrapalham a vida do casal  não é nada \"comparado nazi\" né????!!!!!"
+      },
+      {
+        "autor": "@Adrian-wg8iy",
+        "likes": 0,
+        "h_char": 4.76,
+        "chars": 242,
+        "emoji_puro": false,
+        "texto": "@joa @joaodepaula489 só pesquisar cara kkkk tem Google não ? Mas eu fui pesquisar, rlx. Vi aq q ele é um tal de The Phallic Man, um extremista francês q defende ideias como expurgo de imigrantes, bem parecido com oq o Trump está fzd hj no EUA"
+      },
+      {
+        "autor": "@augustodemczuk7112",
+        "likes": 0,
+        "h_char": 4.73,
+        "chars": 345,
+        "emoji_puro": false,
+        "texto": " @jvmrchri  engraçado...até esses dias ele tava em congresso do MBL, estava pedindo voto pra Renato, Amanda, falando que o Kim era o MELHOR DEPUTADO DO PAÍS...e agora \"do nada\" o MBL é isso tudo? Estranho não? \"Descobriu\" isso tudo só agora? Para amigão...isso aí é briga de dois grupos de crianças que não querem dividir o quadradinho de areia."
+      }
+    ]
+  }
+}

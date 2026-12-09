@@ -1,0 +1,689 @@
+{
+  "video_id": "bNmq1cKiZKY",
+  "gerado_em": "2026-11-09 03:34:27 BRT",
+  "total_comentarios": 100,
+  "autores_unicos": 69,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 100,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@noturnosoturno369",
+        "comentarios": 8
+      },
+      {
+        "autor": "@edsonandrade.person",
+        "comentarios": 5
+      },
+      {
+        "autor": "@paduaalves03",
+        "comentarios": 5
+      },
+      {
+        "autor": "@fabtsouza70",
+        "comentarios": 4
+      },
+      {
+        "autor": "@anacletwilliams8315",
+        "comentarios": 3
+      },
+      {
+        "autor": "@jjcontursi",
+        "comentarios": 3
+      },
+      {
+        "autor": "@ericknet100",
+        "comentarios": 3
+      },
+      {
+        "autor": "@neudoantoniofilippini2383",
+        "comentarios": 2
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 64,
+      "tecnico": 18,
+      "escarnio": 7,
+      "indignacao": 6,
+      "elogio": 5
+    },
+    "percentual": {
+      "neutro": 64.0,
+      "tecnico": 18.0,
+      "escarnio": 7.0,
+      "indignacao": 6.0,
+      "elogio": 5.0
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "André Mendonça",
+      "mencoes": 25,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 9,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Alexandre de Moraes",
+      "mencoes": 9,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 6,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 5,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Dark Horse",
+      "mencoes": 5,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "STF",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Kássio Nunes Marques",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Tarcísio de Freitas",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Eduardo Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 0,
+    "comentarios_distintos": 0,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": []
+  },
+  "entropia": {
+    "h_char_media": 4.013,
+    "h_char_mediana": 4.155,
+    "abaixo_limiar_sintetico": 1,
+    "reacao_afetiva_sem_conteudo": 1
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "author": "@azevedo2152",
+        "author_id": "UCJwm3iLzVkL-pi7m7JM_png",
+        "text": "\"Não tem nada demais.\"",
+        "like_count": 1,
+        "timestamp": 1789272840
+      },
+      {
+        "author": "@neudoantoniofilippini2383",
+        "author_id": "UCteeclPBfQFanVsQB_jsotw",
+        "text": "Durante o governo Bolsonaro (2019–2022), o salário mínimo oscilou em média entre US$ 210 e US$ 250.\nAtualmente, no governo Lula o salário mínimo está valendo US$ 316,60.",
+        "like_count": 0,
+        "timestamp": 1789264800
+      },
+      {
+        "author": "@juceleifreita",
+        "author_id": "UC3DMzn6JvAyvZbEpdlfD29Q",
+        "text": "Ele nao seguiu ordem, ele acatou um pedido. São coisas bem DIFERENTE.",
+        "like_count": 0,
+        "timestamp": 1789264800
+      },
+      {
+        "author": "@fasttrack2003",
+        "author_id": "UC8-Oq72xUDhIP-sHhFqzVGw",
+        "text": "Sabe quem financiou o filme \"Lula filho do Brasil\"? Cerca de 18 a 21 empresas patrocinaram o projeto. Entre os nomes confirmados e divulgados na época estavam corporações como a Odebrecht (atual Novonor), Camargo Corrêa, OAS, JBS, EBX (de Eike Batista), Volkswagen e Hyundai, além do Senai e da Neoenergia.",
+        "like_count": 0,
+        "timestamp": 1789264800
+      },
+      {
+        "author": "@esobri",
+        "author_id": "UCxikYIAvEVZnL4X3dGdmpjg",
+        "text": "Essa coiote caverna eh massa!",
+        "like_count": 0,
+        "timestamp": 1789264800
+      },
+      {
+        "author": "@helentoledo1",
+        "author_id": "UCRyWljWBUUsnDXVHFxToDUw",
+        "text": "Saiu que Flávio Bolsonaro tinha a sala comercial no mesmo endereço da empresa do Careca do INSS",
+        "like_count": 1,
+        "timestamp": 1789261200
+      },
+      {
+        "author": "@edsonandrade.person",
+        "author_id": "UCL-DaRLj9CLnhDDcr5ZwAWQ",
+        "text": "Tô vendo muito pouca gente repercutindo isso. Isso aqui é escandaloso. O gado tentou associar Lulinha ao Careca do INSS por terem pego um mesmo vôo de avião em Brasília (sequer sentaram próximos), e agora se descobre que o bandido no qual eles irão votar dividia SALA com o Careca!!!! Isso mostra como o bolsonarismo é patético em um nível caricatural!",
+        "like_count": 1,
+        "timestamp": 1789264800
+      },
+      {
+        "author": "@dpretti1",
+        "author_id": "UCCQ7sTTDNYpbsPTvtVsUZmA",
+        "text": "Se isso não é lavagem de dinheiro, difícil saber o que é. Vc chuta um valor aleatório pra produção de um filme, fala que vai fazer um aporte como doador e pronto. Ah, claro, com dinheiro sendo mandado para as Bahamas, e voltando. Com um juíz que tenta atrapalhar as investigações",
+        "like_count": 1,
+        "timestamp": 1789261200
+      },
+      {
+        "author": "@joycedemellomeirelles5756",
+        "author_id": "UCC4MBBayn01-HLlvYXT7IKQ",
+        "text": "Mendonça é o vazador seletivo geral da república.",
+        "like_count": 0,
+        "timestamp": 1789261200
+      },
+      {
+        "author": "@andrecarlos691",
+        "author_id": "UCUwJcydlwg-rfr-LasJpocQ",
+        "text": "Me responde aí, quem trabalha pra bandido é...",
+        "like_count": 0,
+        "timestamp": 1789261200
+      },
+      {
+        "author": "@anacletwilliams8315",
+        "author_id": "UCPhcBXcOiK_BuIvFQPpUmQg",
+        "text": "CLTista.",
+        "like_count": 0,
+        "timestamp": 1789261200
+      },
+      {
+        "author": "@camilaroots",
+        "author_id": "UC4TVukfnW6doxBydsuiQPcg",
+        "text": "💅🏾💅🏾💅🏾",
+        "like_count": 0,
+        "timestamp": 1789261200
+      },
+      {
+        "author": "@fabtsouza70",
+        "author_id": "UCGS7T1PTTC1yPHwJq-hRcmg",
+        "text": "Se houve um pedido de diligência no caso Dark Horse e Mendonça não respondeu, ele ficaria em segredo de justiça.",
+        "like_count": 0,
+        "timestamp": 1789261200
+      },
+      {
+        "author": "@pesadeloperiferico",
+        "author_id": "UCzWywUrjaWdV-Vsf0e-NDdQ",
+        "text": "Tv Coite direto das cavernas em montanhas do Paquistão",
+        "like_count": 0,
+        "timestamp": 1789261200
+      },
+      {
+        "author": "@robertocmagalhaes",
+        "author_id": "UCGVloGorKJ6qDvEwGGV13Aw",
+        "text": "Direto da masmorra.  Dá pra ouvir o tilintar das correntes.",
+        "like_count": 0,
+        "timestamp": 1789268400
+      },
+      {
+        "author": "@viniciusgusmaos",
+        "author_id": "UCN-BvC71ePQXYEMSzvm25BQ",
+        "text": "Claro que essa bosta desse filme vai ser um fiasco de bilheteria, até pq todo mundo sabe que o roteiro é uma piada.",
+        "like_count": 1,
+        "timestamp": 1789257600
+      },
+      {
+        "author": "@fabtsouza70",
+        "author_id": "UCGS7T1PTTC1yPHwJq-hRcmg",
+        "text": "Mendonça não protelou o andamento da ação da Dark Horse. Recebida a representação,  logo pediu à PGR a manifestação. Recebida a resposta,  autorizou a abertura de inquérito em um dia",
+        "like_count": 0,
+        "timestamp": 1789257600
+      },
+      {
+        "author": "@fabtsouza70",
+        "author_id": "UCGS7T1PTTC1yPHwJq-hRcmg",
+        "text": "Se a investigação não avançou a culpa é do juiz que não pode investigar?",
+        "like_count": 0,
+        "timestamp": 1789257600
+      },
+      {
+        "author": "@fabtsouza70",
+        "author_id": "UCGS7T1PTTC1yPHwJq-hRcmg",
+        "text": "Mendonça alegou que a primeira leva de sigilo foi do que era necessário para o julgamento de Moraes.",
+        "like_count": 0,
+        "timestamp": 1789257600
+      },
+      {
+        "author": "@anibalvilelarj",
+        "author_id": "UCBvUaKJBigzFDiTEoMBMOuw",
+        "text": "Aquela cópia do celular do Vorcaro que está no gabinete do Terrivelmente Vagabundo, certamente não está LACRADO. A evidência disso foi a pressa dele em dizer que estava lacrado.",
+        "like_count": 0,
+        "timestamp": 1789257600
+      },
+      {
+        "author": "@miltonsantos5712",
+        "author_id": "UCD10rL0LzdgCSlpXWG_BBLA",
+        "text": "O que realmente importa no caso não anda, fica procurando pelo em ovo e enrolando.",
+        "like_count": 0,
+        "timestamp": 1789257600
+      },
+      {
+        "author": "@geraldocruvinel7066",
+        "author_id": "UCsu92NgIeTSVHX7iLVW9ZoA",
+        "text": "Será q quebrou de tudo mesmo?  Tenho minhas dúvidas,  André Mendonça escondeu mt coisa.",
+        "like_count": 0,
+        "timestamp": 1789257600
+      },
+      {
+        "author": "@jjcontursi",
+        "author_id": "UCOV7YHGBHtiZDTFbCpDsVYw",
+        "text": "Não podemos entrar nesse purismo  de compararmos moraes a Mendonça. Segundo juristas como Pedro Serrano até agora não há nenhuma Prova concreta de crimes de Moraes. Há apenas indícios principalmente de contatos antiéticos talvez. Mas agora enfraquecer moraes é colocar Rachadinha no Planalto. Canais ditos de esquerda, como Dcm e Opera Mundi, ja estão entrando nessa vibe de comparar moraes com Mendonça. Breno Altman inclusive disse que Moraes não é um democrata!!!! BRIZOLA ja dizia são a esquerda que a direita gosta.",
+        "like_count": 1,
+        "timestamp": 1789257600
+      },
+      {
+        "author": "@noturnosoturno369",
+        "author_id": "UCfKoiaELp2SAPVfovgDMMzQ",
+        "text": "Eu tenho plena convicção, baseado no que já foi apurado e no inquérito que está no próprio site do STF, de que o Moraes não cometeu nenhum ilícito. No relatório da PF, onde aparece o \"nome\" do Moraes, pelo teor das mensagens trocadas pelos membros da gang do Vorcaro, é sempre em tom de deboche, e a própria PF marca o nome \"Alexandre Moraes BRASÍLIA\" entre aspas, pois eles já desconfiavam não ser de fato o Moraes, mas sim, outra pessoa apelidada pelo grupo. Está no site do STF pra qualquer cidadão verificar.",
+        "like_count": 2,
+        "timestamp": 1789257600
+      },
+      {
+        "author": "@paduaalves03",
+        "author_id": "UCYiM2dKLvSlF4DgDxv-VZNA",
+        "text": "⁠cara. Nem.o próprio moraes negou q7e recebeu as mensagens e você ainda diz isso? Kkkkk. Tanto ele recebeu que o foco da defesa dele é anular o relatório da PF. Ele sabe que se o relatório for considerado válido e forem analisar o conteúdo, ele tá completamente ferrado.",
+        "like_count": 0,
+        "timestamp": 1789257600
+      }
+    ],
+    "com_timestamp": [],
+    "sem_likes": [
+      {
+        "author": "@azevedo2152",
+        "author_id": "UCJwm3iLzVkL-pi7m7JM_png",
+        "text": "\"Não tem nada demais.\"",
+        "like_count": 1,
+        "timestamp": 1789272840
+      },
+      {
+        "author": "@neudoantoniofilippini2383",
+        "author_id": "UCteeclPBfQFanVsQB_jsotw",
+        "text": "Durante o governo Bolsonaro (2019–2022), o salário mínimo oscilou em média entre US$ 210 e US$ 250.\nAtualmente, no governo Lula o salário mínimo está valendo US$ 316,60.",
+        "like_count": 0,
+        "timestamp": 1789264800
+      },
+      {
+        "author": "@juceleifreita",
+        "author_id": "UC3DMzn6JvAyvZbEpdlfD29Q",
+        "text": "Ele nao seguiu ordem, ele acatou um pedido. São coisas bem DIFERENTE.",
+        "like_count": 0,
+        "timestamp": 1789264800
+      },
+      {
+        "author": "@fasttrack2003",
+        "author_id": "UC8-Oq72xUDhIP-sHhFqzVGw",
+        "text": "Sabe quem financiou o filme \"Lula filho do Brasil\"? Cerca de 18 a 21 empresas patrocinaram o projeto. Entre os nomes confirmados e divulgados na época estavam corporações como a Odebrecht (atual Novonor), Camargo Corrêa, OAS, JBS, EBX (de Eike Batista), Volkswagen e Hyundai, além do Senai e da Neoenergia.",
+        "like_count": 0,
+        "timestamp": 1789264800
+      },
+      {
+        "author": "@esobri",
+        "author_id": "UCxikYIAvEVZnL4X3dGdmpjg",
+        "text": "Essa coiote caverna eh massa!",
+        "like_count": 0,
+        "timestamp": 1789264800
+      },
+      {
+        "author": "@helentoledo1",
+        "author_id": "UCRyWljWBUUsnDXVHFxToDUw",
+        "text": "Saiu que Flávio Bolsonaro tinha a sala comercial no mesmo endereço da empresa do Careca do INSS",
+        "like_count": 1,
+        "timestamp": 1789261200
+      },
+      {
+        "author": "@edsonandrade.person",
+        "author_id": "UCL-DaRLj9CLnhDDcr5ZwAWQ",
+        "text": "Tô vendo muito pouca gente repercutindo isso. Isso aqui é escandaloso. O gado tentou associar Lulinha ao Careca do INSS por terem pego um mesmo vôo de avião em Brasília (sequer sentaram próximos), e agora se descobre que o bandido no qual eles irão votar dividia SALA com o Careca!!!! Isso mostra como o bolsonarismo é patético em um nível caricatural!",
+        "like_count": 1,
+        "timestamp": 1789264800
+      },
+      {
+        "author": "@dpretti1",
+        "author_id": "UCCQ7sTTDNYpbsPTvtVsUZmA",
+        "text": "Se isso não é lavagem de dinheiro, difícil saber o que é. Vc chuta um valor aleatório pra produção de um filme, fala que vai fazer um aporte como doador e pronto. Ah, claro, com dinheiro sendo mandado para as Bahamas, e voltando. Com um juíz que tenta atrapalhar as investigações",
+        "like_count": 1,
+        "timestamp": 1789261200
+      },
+      {
+        "author": "@joycedemellomeirelles5756",
+        "author_id": "UCC4MBBayn01-HLlvYXT7IKQ",
+        "text": "Mendonça é o vazador seletivo geral da república.",
+        "like_count": 0,
+        "timestamp": 1789261200
+      },
+      {
+        "author": "@andrecarlos691",
+        "author_id": "UCUwJcydlwg-rfr-LasJpocQ",
+        "text": "Me responde aí, quem trabalha pra bandido é...",
+        "like_count": 0,
+        "timestamp": 1789261200
+      },
+      {
+        "author": "@anacletwilliams8315",
+        "author_id": "UCPhcBXcOiK_BuIvFQPpUmQg",
+        "text": "CLTista.",
+        "like_count": 0,
+        "timestamp": 1789261200
+      },
+      {
+        "author": "@camilaroots",
+        "author_id": "UC4TVukfnW6doxBydsuiQPcg",
+        "text": "💅🏾💅🏾💅🏾",
+        "like_count": 0,
+        "timestamp": 1789261200
+      }
+    ],
+    "faixa_media": [
+      {
+        "author": "@SanadaGamer",
+        "author_id": "UC8pEgwvDWzwsQiU3vo82NNg",
+        "text": "e o Moraes?",
+        "like_count": 0,
+        "timestamp": 1789264800
+      },
+      {
+        "author": "@manuelaleitebotelho9279",
+        "author_id": "UCGmpcvF36SAF0jxn6yNEBfw",
+        "text": "Boa noite Bruno!",
+        "like_count": 3,
+        "timestamp": 1789254000
+      },
+      {
+        "author": "@Mael0912",
+        "author_id": "UCf0EUTJfwaISNO9tOJmy6Zg",
+        "text": "COIOTE, VOCÊ ASSIM COMO TODAS AS ELEIÇÕES DESDE QUE VEJO SEU CANAL, POR QUE VOCÊ NÃO ESTA MAIS FAZENDO VÍDEOS SOBRE ELEIÇÕES EM GOVERNOS ESTADUAIS?",
+        "like_count": 1,
+        "timestamp": 1789254000
+      },
+      {
+        "author": "@lucianamunhoz9818",
+        "author_id": "UCeQ6EkY2J4vj9XY0sceLu1w",
+        "text": "Mendonça vai enrolar o Fraquim para não revelar nada do rachadinha 😅",
+        "like_count": 2,
+        "timestamp": 1789254000
+      },
+      {
+        "author": "@Rafaelsoares-n2o",
+        "author_id": "UCnPGZGxXPUlV84llCBFs0aw",
+        "text": "Eli não quer da o celular do vorcaro ali ta as bombas atômica",
+        "like_count": 2,
+        "timestamp": 1789254000
+      },
+      {
+        "author": "@matias_CamposdeJordao",
+        "author_id": "UCAI5_Y-38ZxKdj_uAbOCd5w",
+        "text": ":face-orange-tv-shape:",
+        "like_count": 0,
+        "timestamp": 1789254000
+      },
+      {
+        "author": "@Rafaelsoares-n2o",
+        "author_id": "UCnPGZGxXPUlV84llCBFs0aw",
+        "text": "Vc tá esquecendo um grande detali o celular do vorcaro",
+        "like_count": 9,
+        "timestamp": 1789254000
+      },
+      {
+        "author": "@adrielyteixeira-i7m",
+        "author_id": "UCTviZyrn4FIfAWDOg379pVw",
+        "text": "Além de terrivelmente evangélico, é terrivelmente sonso! Mendonça mau carater",
+        "like_count": 0,
+        "timestamp": 1789254000
+      },
+      {
+        "author": "@gracaamongus8544",
+        "author_id": "UCP99W3V-p4d7m-OIuI3esYA",
+        "text": "Flávio Bolsonaro ganha a eleição e a EBC compra o filme do papai para transmitir. Gol.",
+        "like_count": 0,
+        "timestamp": 1789254000
+      },
+      {
+        "author": "@brunoaraujocontrabaixo1301",
+        "author_id": "UCTjLXj4hW2rX42T4WqKIh2Q",
+        "text": "As atitudes de Joao bafo mend onça não fazem mesmo sentido, a não ser que ...",
+        "like_count": 1,
+        "timestamp": 1789254000
+      },
+      {
+        "author": "@gracaamongus8544",
+        "author_id": "UCP99W3V-p4d7m-OIuI3esYA",
+        "text": "O que estava segurando o Mendonça não era o que tinha, mas o que não tinha sido feito.",
+        "like_count": 1,
+        "timestamp": 1789254000
+      },
+      {
+        "author": "@ericknet100",
+        "author_id": "UCsupO3knm7Sw-rvr10ZpFDg",
+        "text": "Ué se não teve diligência o problema é da PF não do André, o juiz só autoriza, então acho que falar que Mendonça era parcial caiu por terra.",
+        "like_count": 3,
+        "timestamp": 1789254000
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "author": "@Jairo.Allonne",
+        "author_id": "UC77ywxV7amUwsY-7Sxfix-Q",
+        "text": "Cara, se tudo foi entregue, é hora de comparar tudo o que foi dito. Se ele disse alguma coisa que não está nos relatórios, ele mentiu e deve ser punido. Agora, na minha opinião, ele está retendo informações. Então, a Polícia Federal deve dizer tudo o que foi entregue, onde está e solicitar a devolução de tudo, por ordem do STF. O Mané Mendonça vai desobedecer o a própria corte? Se sim, que desmoralização é essa? 🤷",
+        "like_count": 8,
+        "timestamp": 1789254000
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@camilaroots",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 6,
+        "emoji_puro": true,
+        "texto": "💅🏾💅🏾💅🏾"
+      },
+      {
+        "autor": "@anacletwilliams8315",
+        "likes": 0,
+        "h_char": 2.58,
+        "chars": 7,
+        "emoji_puro": false,
+        "texto": "Vai lá."
+      },
+      {
+        "autor": "@Junior47958",
+        "likes": 0,
+        "h_char": 2.64,
+        "chars": 9,
+        "emoji_puro": false,
+        "texto": "Excelente"
+      },
+      {
+        "autor": "@SanadaGamer",
+        "likes": 0,
+        "h_char": 2.73,
+        "chars": 11,
+        "emoji_puro": false,
+        "texto": "e o Moraes?"
+      },
+      {
+        "autor": "@anacletwilliams8315",
+        "likes": 0,
+        "h_char": 2.95,
+        "chars": 10,
+        "emoji_puro": false,
+        "texto": "Muito bom!"
+      },
+      {
+        "autor": "@anacletwilliams8315",
+        "likes": 0,
+        "h_char": 3.0,
+        "chars": 8,
+        "emoji_puro": false,
+        "texto": "CLTista."
+      },
+      {
+        "autor": "@creamangel33",
+        "likes": 0,
+        "h_char": 3.11,
+        "chars": 40,
+        "emoji_puro": false,
+        "texto": "os memes do madame satan sao os melhores"
+      },
+      {
+        "autor": "@geysonlevi8062",
+        "likes": 0,
+        "h_char": 3.12,
+        "chars": 10,
+        "emoji_puro": false,
+        "texto": "Hipócritas"
+      },
+      {
+        "autor": "@edramos9337",
+        "likes": 0,
+        "h_char": 3.12,
+        "chars": 10,
+        "emoji_puro": false,
+        "texto": "BLINDONÇA!"
+      },
+      {
+        "autor": "@quelicristinadasilva8147",
+        "likes": 0,
+        "h_char": 3.14,
+        "chars": 18,
+        "emoji_puro": false,
+        "texto": "Não saiu nada novo"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@edsonandrade.person",
+        "likes": 0,
+        "h_char": 4.92,
+        "chars": 271,
+        "emoji_puro": false,
+        "texto": "HHAHAHAHAHAHHAHAHAHA meu querido, não houve diligência EXATAMENTE porque o merdonça NÃO AUTORIZOU. Em 4 meses havia mais de 18 pedidos e procedimentos da PF/PGR pendentes para uma decisão/despacho do terrivelmente canalha. Você só pode tá de palhaçada, não é possível...."
+      },
+      {
+        "autor": "@fasttrack2003",
+        "likes": 0,
+        "h_char": 4.78,
+        "chars": 306,
+        "emoji_puro": false,
+        "texto": "Sabe quem financiou o filme \"Lula filho do Brasil\"? Cerca de 18 a 21 empresas patrocinaram o projeto. Entre os nomes confirmados e divulgados na época estavam corporações como a Odebrecht (atual Novonor), Camargo Corrêa, OAS, JBS, EBX (de Eike Batista), Volkswagen e Hyundai, além do Senai e da Neoenergia."
+      },
+      {
+        "autor": "@neudoantoniofilippini2383",
+        "likes": 0,
+        "h_char": 4.71,
+        "chars": 169,
+        "emoji_puro": false,
+        "texto": "Durante o governo Bolsonaro (2019–2022), o salário mínimo oscilou em média entre US$ 210 e US$ 250.\nAtualmente, no governo Lula o salário mínimo está valendo US$ 316,60."
+      },
+      {
+        "autor": "@noturnosoturno369",
+        "likes": 0,
+        "h_char": 4.64,
+        "chars": 140,
+        "emoji_puro": false,
+        "texto": " @paduaalves03  Vc tá desatualizado. O Fachin já deu um (novo) prazo de 24h pra PF compartilhar com os ministros TODO o conteúdo do celular."
+      },
+      {
+        "autor": "@edsonandrade.person",
+        "likes": 0,
+        "h_char": 4.64,
+        "chars": 675,
+        "emoji_puro": false,
+        "texto": " @MSONeto12  A própria PF relatou isto e inclusive utilizou como justificativa para eles terem concentrado posteriormente mais atividades de inteligência no inquérito Dark Horse do Dino e não no do Medonça, pois ele não o movimentava. Não posso colocar links aqui, que a plataforma derruba, mas se você der um Google acha fácil essas informações nos maiores portais de jornalismo do país. Na mesma linha o PGR apontou que mendonça deixou de divulgar \"18 ações\" do inquérito na quebra de sigilo. Tudo indica que são 18 procedimentos de investigação parados, pois a investigação não foi a lugar algum a CONTRAGOSTO da PF e do PGR, que se manifestaram publicamente neste sentido"
+      },
+      {
+        "autor": "@noturnosoturno369",
+        "likes": 0,
+        "h_char": 4.62,
+        "chars": 193,
+        "emoji_puro": false,
+        "texto": " @paduaalves03  Vc tá desatualizado e precisa mudar suas fontes de pesquisa. O Moraes já disse que não é ele naquelas conversas. E a própria PF, EM NENHUM MOMENTO, crava que é de fato o Moraes."
+      },
+      {
+        "autor": "@edsonandrade.person",
+        "likes": 0,
+        "h_char": 4.56,
+        "chars": 167,
+        "emoji_puro": false,
+        "texto": " @Cadelaprenh4  sim, sim, queria só confirmar, pois eu ainda não tinha visto a notícia. Obrigado. Tá cada vez mais difícil pro gado justificar esse Pangaré Sombrio...."
+      },
+      {
+        "autor": "@marianaadvcriminal",
+        "likes": 0,
+        "h_char": 4.55,
+        "chars": 135,
+        "emoji_puro": false,
+        "texto": "Desde julho, a investigação de \"Dark Horse\" com o mendonça.Estamos em setembro e NUNCA teve nenhuma operação.Que relator bonzinho, não?"
+      },
+      {
+        "autor": "@noturnosoturno369",
+        "likes": 0,
+        "h_char": 4.55,
+        "chars": 512,
+        "emoji_puro": false,
+        "texto": "Eu tenho plena convicção, baseado no que já foi apurado e no inquérito que está no próprio site do STF, de que o Moraes não cometeu nenhum ilícito. No relatório da PF, onde aparece o \"nome\" do Moraes, pelo teor das mensagens trocadas pelos membros da gang do Vorcaro, é sempre em tom de deboche, e a própria PF marca o nome \"Alexandre Moraes BRASÍLIA\" entre aspas, pois eles já desconfiavam não ser de fato o Moraes, mas sim, outra pessoa apelidada pelo grupo. Está no site do STF pra qualquer cidadão verificar."
+      },
+      {
+        "autor": "@love_minus_zero",
+        "likes": 0,
+        "h_char": 4.54,
+        "chars": 144,
+        "emoji_puro": false,
+        "texto": "E a investigação da fraude do INSS? Não acha que está muito devagar? O relator também é o André Mendonça, mas dessa demora você não reclame, né?"
+      }
+    ]
+  }
+}

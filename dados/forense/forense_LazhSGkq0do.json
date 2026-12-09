@@ -1,0 +1,342 @@
+{
+  "total_messages": 1280,
+  "video_id": "LazhSGkq0do",
+  "telemetria": {
+    "total_com_timestamp": 1280,
+    "total_sem_timestamp": 0,
+    "picos_anomalos": [],
+    "distribuicao_horaria": [],
+    "periodo": {
+      "inicio": "2026-08-30 21:00:00",
+      "fim": "2026-09-08 04:00:00",
+      "duracao_minutos": 11940
+    }
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 4.011,
+      "media_shannon_palavra": 3.779,
+      "media_herdans_c": 0.974,
+      "sinteticos_estimados": 5,
+      "organicos_estimados": 1204
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 1253,
+    "textos_unicos": 1249,
+    "pares_jaccard_confirmados": 6,
+    "grupos_near_dup": 6,
+    "scripts_coordenados_multi_autor": [],
+    "scripts_suspeitos": [
+      {
+        "texto_amostra": "Qual o Instagram dele?",
+        "ocorrencias": 3,
+        "autores_distintos": 3,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Melhor podcast do Brasil!",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Qual instagram desse cara?",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "entrevista foda!",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 1
+      },
+      {
+        "texto_amostra": "Excelente entrevista, parabéns!",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Excelente entrevista.",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      },
+      {
+        "texto_amostra": "Muito bom",
+        "ocorrencias": 2,
+        "autores_distintos": 2,
+        "razao_autores": 1.0,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 1
+      },
+      {
+        "texto_amostra": " @MatheusSouzavieir  são hotéis internacionais, quem viaja pra Kiev durante uma guerra pode ter cert",
+        "ocorrencias": 2,
+        "autores_distintos": 1,
+        "razao_autores": 0.5,
+        "categoria": "SUSPEITO",
+        "variacoes_distintas": 2
+      }
+    ],
+    "ruido_filtrado": [],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 806,
+    "autores_msg_unica": 617,
+    "top_spammers": [
+      {
+        "autor": "@OraculoDeKlotho",
+        "total_msgs": 30,
+        "entropia_char_media": 4.118,
+        "entropia_palavra_media": 4.497,
+        "ttr_global": 0.385,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@darktriad7754",
+        "total_msgs": 21,
+        "entropia_char_media": 3.927,
+        "entropia_palavra_media": 3.097,
+        "ttr_global": 0.641,
+        "single_topic_ratio": 0.19,
+        "suspeito": false
+      },
+      {
+        "autor": "@fabioaraujo-li5gv",
+        "total_msgs": 18,
+        "entropia_char_media": 2.542,
+        "entropia_palavra_media": 0.661,
+        "ttr_global": 0.676,
+        "single_topic_ratio": 0.889,
+        "suspeito": true
+      },
+      {
+        "autor": "@podcast3irmaos",
+        "total_msgs": 16,
+        "entropia_char_media": 3.773,
+        "entropia_palavra_media": 3.343,
+        "ttr_global": 0.608,
+        "single_topic_ratio": 0.188,
+        "suspeito": false
+      },
+      {
+        "autor": "@MarioBorges-n9i",
+        "total_msgs": 15,
+        "entropia_char_media": 3.735,
+        "entropia_palavra_media": 2.694,
+        "ttr_global": 0.695,
+        "single_topic_ratio": 0.2,
+        "suspeito": false
+      },
+      {
+        "autor": "@MatheusSouzavieir",
+        "total_msgs": 14,
+        "entropia_char_media": 4.409,
+        "entropia_palavra_media": 5.178,
+        "ttr_global": 0.461,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@MNiimai",
+        "total_msgs": 13,
+        "entropia_char_media": 4.325,
+        "entropia_palavra_media": 4.379,
+        "ttr_global": 0.572,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@Milhafre555",
+        "total_msgs": 12,
+        "entropia_char_media": 4.101,
+        "entropia_palavra_media": 3.947,
+        "ttr_global": 0.648,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@bellthyagoo",
+        "total_msgs": 11,
+        "entropia_char_media": 3.691,
+        "entropia_palavra_media": 2.473,
+        "ttr_global": 0.773,
+        "single_topic_ratio": 0.182,
+        "suspeito": false
+      },
+      {
+        "autor": "@mateusalves9436",
+        "total_msgs": 9,
+        "entropia_char_media": 4.326,
+        "entropia_palavra_media": 5.15,
+        "ttr_global": 0.584,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@LuizGustavo-vr6if",
+        "total_msgs": 9,
+        "entropia_char_media": 4.141,
+        "entropia_palavra_media": 5.005,
+        "ttr_global": 0.47,
+        "single_topic_ratio": 0.111,
+        "suspeito": false
+      },
+      {
+        "autor": "@Luiz-ms9oh",
+        "total_msgs": 9,
+        "entropia_char_media": 4.066,
+        "entropia_palavra_media": 3.54,
+        "ttr_global": 0.67,
+        "single_topic_ratio": 0.111,
+        "suspeito": false
+      },
+      {
+        "autor": "@vitorjosebiolchi2671",
+        "total_msgs": 8,
+        "entropia_char_media": 4.347,
+        "entropia_palavra_media": 4.483,
+        "ttr_global": 0.641,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@pedepanomanco1490",
+        "total_msgs": 7,
+        "entropia_char_media": 4.018,
+        "entropia_palavra_media": 4.247,
+        "ttr_global": 0.579,
+        "single_topic_ratio": 0.143,
+        "suspeito": false
+      },
+      {
+        "autor": "@McPapiBrasil",
+        "total_msgs": 7,
+        "entropia_char_media": 4.204,
+        "entropia_palavra_media": 3.681,
+        "ttr_global": 0.808,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@saooran7364",
+        "total_msgs": 7,
+        "entropia_char_media": 4.295,
+        "entropia_palavra_media": 4.496,
+        "ttr_global": 0.623,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@RicardodeAbreu",
+        "total_msgs": 7,
+        "entropia_char_media": 4.22,
+        "entropia_palavra_media": 4.699,
+        "ttr_global": 0.55,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      },
+      {
+        "autor": "@LadoA-l7c",
+        "total_msgs": 7,
+        "entropia_char_media": 4.032,
+        "entropia_palavra_media": 4.008,
+        "ttr_global": 0.648,
+        "single_topic_ratio": 0.143,
+        "suspeito": false
+      },
+      {
+        "autor": "@josecarlosdias8937",
+        "total_msgs": 7,
+        "entropia_char_media": 3.541,
+        "entropia_palavra_media": 2.015,
+        "ttr_global": 0.875,
+        "single_topic_ratio": 0.429,
+        "suspeito": false
+      },
+      {
+        "autor": "@intuitive723",
+        "total_msgs": 6,
+        "entropia_char_media": 4.461,
+        "entropia_palavra_media": 5.71,
+        "ttr_global": 0.384,
+        "single_topic_ratio": 0.0,
+        "suspeito": false
+      }
+    ],
+    "perfis_suspeitos": [
+      {
+        "autor": "@fabioaraujo-li5gv",
+        "total_msgs": 18,
+        "entropia_char_media": 2.542,
+        "entropia_palavra_media": 0.661,
+        "ttr_global": 0.676,
+        "single_topic_ratio": 0.889,
+        "suspeito": true
+      }
+    ]
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 4.011,
+      "media_shannon_palavra": 3.779,
+      "media_herdans_c": 0.974,
+      "sinteticos_estimados": 5,
+      "organicos_estimados": 1204
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [],
+    "total_ttps_detectados": 0
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [
+      {
+        "id": "E3",
+        "descricao": "1 perfis com comportamento suspeito (volume alto + single-topic > 70%)",
+        "H1": "I",
+        "H2": "C",
+        "H3": "C"
+      }
+    ],
+    "inconsistencias": {
+      "H1": 1,
+      "H2": 0,
+      "H3": 0
+    },
+    "hipotese_vencedora": "H2: Militância Emocional Sem Coordenação Central",
+    "confianca_pct": null
+  }
+}

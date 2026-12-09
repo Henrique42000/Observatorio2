@@ -1,0 +1,752 @@
+{
+  "video_id": "35EvzgjYu3g",
+  "gerado_em": "2026-11-09 03:33:51 BRT",
+  "total_comentarios": 35,
+  "autores_unicos": 30,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 35,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@Alex-d1f5e",
+        "comentarios": 3
+      },
+      {
+        "autor": "@CanalCoruja",
+        "comentarios": 2
+      },
+      {
+        "autor": "@gloria263",
+        "comentarios": 2
+      },
+      {
+        "autor": "@pettersondiniz6734",
+        "comentarios": 2
+      },
+      {
+        "autor": "@douglasalves1487",
+        "comentarios": 1
+      },
+      {
+        "autor": "@verdadeiroirmaodogemeseduu179",
+        "comentarios": 1
+      },
+      {
+        "autor": "@luandoga",
+        "comentarios": 1
+      },
+      {
+        "autor": "@immany5562",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 16,
+      "escarnio": 9,
+      "tecnico": 5,
+      "elogio": 4,
+      "indignacao": 1
+    },
+    "percentual": {
+      "neutro": 45.7,
+      "escarnio": 25.7,
+      "tecnico": 14.3,
+      "elogio": 11.4,
+      "indignacao": 2.9
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 5,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "TSE",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 1,
+    "comentarios_distintos": 1,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "00:21",
+        "segundos": 21,
+        "autor": "@savyoaraujo96",
+        "likes": 0,
+        "texto": "0:21 é a storyline do midcard kkkk"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.895,
+    "h_char_mediana": 4.07,
+    "abaixo_limiar_sintetico": 1,
+    "reacao_afetiva_sem_conteudo": 0
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgxbdC5duD6aPabQ-kN4AaABAg",
+        "author": "@douglasalves1487",
+        "author_id": "UC3YEicz2Z-iKo8D4Lyucgqw",
+        "text": "Nessa guerra torço pela briga kkk,",
+        "timestamp": 1790171400,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgwNkfdf9Pds-PJQhol4AaABAg",
+        "author": "@verdadeiroirmaodogemeseduu179",
+        "author_id": "UCPluBn8F6zb3wNGJdHn5T1Q",
+        "text": "Ja vi alguns cortes da militância deles dizendo olha o nando moura subiu na mesa tá louco, agora pronto todas as provas aue ele mostrou foram refutadas kkkk.",
+        "timestamp": 1790171160,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgyLR62npZN5RcHSLwF4AaABAg",
+        "author": "@luandoga",
+        "author_id": "UCzep7sTN36-l2qtQdUXe_4g",
+        "text": "\"Ninguém refutou\" Nando usou todos recursos que ele repete o ano todo e sim MBL respondeu e vocês finge que não \"MBL vai censurar todos se o Nando aparecer\" não e justiça que decidiu isso Zezinho não o MBL, vocês cobra resposta aí quando respondido vocês dizem que não responderam kkkkkk qual a lógica a verdade e que vocês não estão dispostos a mudar de ideia e ouvir dois lados vocês só quer ouvir um lado só pelo ódio do MBL a espectro tem sim ligação ao Nando Moura isso e FATO.",
+        "timestamp": 1790170800,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgyxCiTbX9PqKdOjkFF4AaABAg",
+        "author": "@immany5562",
+        "author_id": "UCbApVE3f-0TBuc3aA5kgnLw",
+        "text": "TINHA QUE CANCELAR OS INTELIGENCIA QUE DA PALCO PARA MALUCOS COMO MBLS",
+        "timestamp": 1790170800,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgwZ7wgNSqqWm8M_H4B4AaABAg",
+        "author": "@Diegoodyyma",
+        "author_id": "UCxwbX0R_CGx4YUleuFt7ILQ",
+        "text": "Primeira vez que vi um podcast fazer react de outro podcast sendo que os dois foi ao vivo.\nE o vilela aceitou isso ainda, que bizarrice.",
+        "timestamp": 1790170440,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgytLJGST2sgEYma8oZ4AaABAg",
+        "author": "@LucreziaCacciatore",
+        "author_id": "UCLAMOz7pq9nBdfQgNA61CrQ",
+        "text": "Série B das eleições",
+        "timestamp": 1790169480,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgwMW7U4Qy92ltMdOL94AaABAg",
+        "author": "@ponte1537",
+        "author_id": "UCggd8pIlq8mnrym7JsGiE1Q",
+        "text": "Podcast foi muito bom. Pena ver direitista batendo no Nando com os mesmos argumentos das felinas.",
+        "timestamp": 1790169300,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgyPI46zI_V7OP-p3ol4AaABAg",
+        "author": "@sky1n0",
+        "author_id": "UCW44Go-WBJ3rbOAUI2tBJ5A",
+        "text": "YouTube bugado que não manda notificação aff",
+        "timestamp": 1790169240,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgyZ97Prwof-yJowrP94AaABAg",
+        "author": "@0KenkaBanchou0",
+        "author_id": "UCNYeeqCdo-dFL-I8SMi9XOw",
+        "text": "Essa vai entrar na história! \n1 partido político contra um YouTuber ! 😂\nNo final das contas os caras falou em lançar a bomba contra o Nando, só foi conversa para boi dormir 💤 😂",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "UgylsWOgGvI6VVxeWx14AaABAg",
+        "author": "@MR.CL0WN777",
+        "author_id": "UCIUA2NgI3GcFM3cf6thnv5g",
+        "text": "Engraçado  que na live do Vilela\nnenhum dos dois patetas responderam oque foi colocado pelo Nando no video.\na estratégia é vamos descredibilizar, vamos atacar o Mensageiro.\neles não respondem nem fundamentam merda nenhuma vc é obrigado a acreditar na palavra desses caras.",
+        "timestamp": 1790168400,
+        "like_count": 3,
+        "parent": "root"
+      },
+      {
+        "id": "UgzlFNvFm0g4OKTV8vJ4AaABAg",
+        "author": "@CanalCoruja",
+        "author_id": "UCKVwKkS-HoQJuUYG8b35gfw",
+        "text": "Tomara companheiro, seguimos.",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "UgxsV_OZm4jP3yagqcJ4AaABAg",
+        "author": "@CanalCoruja",
+        "author_id": "UCKVwKkS-HoQJuUYG8b35gfw",
+        "text": "Hoje eu tenho certeza que o MBL quer a Ditadura Militar, esses caras no poder, já falaram que são contra autistas e querem o fim do nível 1, só por que se estabeleceram na sociedade .",
+        "timestamp": 1790168400,
+        "like_count": 2,
+        "parent": "root"
+      },
+      {
+        "id": "UgzyEsNa3MYtj49OT1F4AaABAg",
+        "author": "@Alex-d1f5e",
+        "author_id": "UCg-8LQQaSUADLNlXE47YLFQ",
+        "text": "\"Comeram o Mamato. Você não ria.\"\n– Nando Moura \n\n\nDeveriamos fazer Darude - Sandstorm ser a música tema do Uc de Areia 😂😂",
+        "timestamp": 1790168400,
+        "like_count": 16,
+        "parent": "root"
+      },
+      {
+        "id": "UgzupacQ7DuEv6C4kZd4AaABAg",
+        "author": "@savyoaraujo96",
+        "author_id": "UCHhN13sD9WWd8y8oIr_MxGw",
+        "text": "0:21 é a storyline do midcard kkkk",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "UgxM-sANW11QayL-tu94AaABAg",
+        "author": "@VilMetal-k8l",
+        "author_id": "UCHKKkOKisBNlDdKQ2Bbrmtg",
+        "text": "Eles tomaram a sessão de comentários",
+        "timestamp": 1790168400,
+        "like_count": 2,
+        "parent": "root"
+      },
+      {
+        "id": "Ugz74u-YoIpIltGsNAN4AaABAg",
+        "author": "@DiogoAnderson-u3n",
+        "author_id": "UCb-PcE8wtA22PkuPWAG_aug",
+        "text": "Namoral, se vocês realmente pararem pra pensar, isso tudo só aconteceu pq o MBL teve o Nando Moura do lado deles, o Nando Moura foi atras do chief pq ele criticava o MBL, o anão levou uma comida de c# do chief e depois o proprio anão se virou contra o mbl, cinema dms",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugxxy3Kp_7wos8tbYrp4AaABAg",
+        "author": "@profetacaxa",
+        "author_id": "UCdmnT5g7LqAzLSL1m1AgQIQ",
+        "text": "tah ligado",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgxCwhCwfnO67RRV0Ld4AaABAg",
+        "author": "@jabazap",
+        "author_id": "UCq6-p4IdNJ5VRYDlTtd9feg",
+        "text": "E esse foi só o primeiro dia. Fico imaginando se isso pode escalar para algo mais sério como alguma retaliação violenta.",
+        "timestamp": 1790168400,
+        "like_count": 7,
+        "parent": "root"
+      },
+      {
+        "id": "UgzJRhunGOq0HtVxgnl4AaABAg",
+        "author": "@leandrotavares8195",
+        "author_id": "UCw15mTaRUyilSosHtxz3E3Q",
+        "text": "Ontem o Nando Moura deixou o oco no MBL, ver as felinas brabas na live foi bom d+ kkkkkkkkkkkkkkkkkk",
+        "timestamp": 1790168400,
+        "like_count": 18,
+        "parent": "root"
+      },
+      {
+        "id": "Ugwplt_q8gFOlmq8Hhd4AaABAg",
+        "author": "@oJvSilva",
+        "author_id": "UCIRB0Qj3stjPnA9NQsJmW1g",
+        "text": "Guerras Secretas das Eleições está chegando no ápice kk",
+        "timestamp": 1790168400,
+        "like_count": 2,
+        "parent": "root"
+      },
+      {
+        "id": "UgxFhR84eEkK4NIUC-94AaABAg",
+        "author": "@fagnerrodrigues9525",
+        "author_id": "UCRjl7kB39oPBaQ1b66QRh5Q",
+        "text": "Chamar os MBLoides de burro é uma ofensa ao quadrúpede, o burro tem muita serventia, já os MBLoides não servem para nada.",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugxc2dcauQTKuwbJ4n54AaABAg",
+        "author": "@sithlord753",
+        "author_id": "UCj7Bj9FcsKerrDgbY4Au_cQ",
+        "text": "Comeram o cool do Mamatooooo!!! 😂😂😂",
+        "timestamp": 1790168400,
+        "like_count": 4,
+        "parent": "root"
+      },
+      {
+        "id": "Ugxc2dcauQTKuwbJ4n54AaABAg.Ab5nOdcclnGAb5oTNbhibK",
+        "author": "@jeffweynne",
+        "author_id": "UCnN83c4ETOWXT7QbzgouRdg",
+        "text": "COOL DE AREIA",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "parent": "Ugxc2dcauQTKuwbJ4n54AaABAg"
+      },
+      {
+        "id": "UgxU4iDleKeb5UpHW8Z4AaABAg",
+        "author": "@ricardopereira8917",
+        "author_id": "UC-FryQIawe1VhlumL4xdyeg",
+        "text": "Kkk, estava cheio de bots lá nos comentários do canal do Vilela. Tinha um perfil que tinha acabado de ser criado no YouTube havia apenas 2 horas. Impressionante o nível de cinismo desses caras. Tudo aquilo que eles criticavam nos bolsonaristas, eles fazem a mesma coisa e até pior. O Arthur do Val, do canal Mamãe Falei, comentou lá nos comentários, e eu perguntei a ele quem é Emanuel. Ele simplesmente foi lá e apagou o próprio comentário no canal do Vilela. É uma piada esse pessoal.",
+        "timestamp": 1790168400,
+        "like_count": 11,
+        "parent": "root"
+      },
+      {
+        "id": "UgxU4iDleKeb5UpHW8Z4AaABAg.Ab5mhyzxgtcAb5pl3_V9UV",
+        "author": "@Alex-d1f5e",
+        "author_id": "UCg-8LQQaSUADLNlXE47YLFQ",
+        "text": "\"Quem é o Emanuel?\" é a pergunta que precisa ser feita pra todos os felinescos, o tempo todo. Vamos pressionar todos eles até responderem 😂😂😂",
+        "timestamp": 1790168400,
+        "like_count": 2,
+        "parent": "UgxU4iDleKeb5UpHW8Z4AaABAg"
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgzupacQ7DuEv6C4kZd4AaABAg",
+        "author": "@savyoaraujo96",
+        "author_id": "UCHhN13sD9WWd8y8oIr_MxGw",
+        "text": "0:21 é a storyline do midcard kkkk",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "parent": "root"
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgxbdC5duD6aPabQ-kN4AaABAg",
+        "author": "@douglasalves1487",
+        "author_id": "UC3YEicz2Z-iKo8D4Lyucgqw",
+        "text": "Nessa guerra torço pela briga kkk,",
+        "timestamp": 1790171400,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgwNkfdf9Pds-PJQhol4AaABAg",
+        "author": "@verdadeiroirmaodogemeseduu179",
+        "author_id": "UCPluBn8F6zb3wNGJdHn5T1Q",
+        "text": "Ja vi alguns cortes da militância deles dizendo olha o nando moura subiu na mesa tá louco, agora pronto todas as provas aue ele mostrou foram refutadas kkkk.",
+        "timestamp": 1790171160,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgyLR62npZN5RcHSLwF4AaABAg",
+        "author": "@luandoga",
+        "author_id": "UCzep7sTN36-l2qtQdUXe_4g",
+        "text": "\"Ninguém refutou\" Nando usou todos recursos que ele repete o ano todo e sim MBL respondeu e vocês finge que não \"MBL vai censurar todos se o Nando aparecer\" não e justiça que decidiu isso Zezinho não o MBL, vocês cobra resposta aí quando respondido vocês dizem que não responderam kkkkkk qual a lógica a verdade e que vocês não estão dispostos a mudar de ideia e ouvir dois lados vocês só quer ouvir um lado só pelo ódio do MBL a espectro tem sim ligação ao Nando Moura isso e FATO.",
+        "timestamp": 1790170800,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgyxCiTbX9PqKdOjkFF4AaABAg",
+        "author": "@immany5562",
+        "author_id": "UCbApVE3f-0TBuc3aA5kgnLw",
+        "text": "TINHA QUE CANCELAR OS INTELIGENCIA QUE DA PALCO PARA MALUCOS COMO MBLS",
+        "timestamp": 1790170800,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgwZ7wgNSqqWm8M_H4B4AaABAg",
+        "author": "@Diegoodyyma",
+        "author_id": "UCxwbX0R_CGx4YUleuFt7ILQ",
+        "text": "Primeira vez que vi um podcast fazer react de outro podcast sendo que os dois foi ao vivo.\nE o vilela aceitou isso ainda, que bizarrice.",
+        "timestamp": 1790170440,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgytLJGST2sgEYma8oZ4AaABAg",
+        "author": "@LucreziaCacciatore",
+        "author_id": "UCLAMOz7pq9nBdfQgNA61CrQ",
+        "text": "Série B das eleições",
+        "timestamp": 1790169480,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgwMW7U4Qy92ltMdOL94AaABAg",
+        "author": "@ponte1537",
+        "author_id": "UCggd8pIlq8mnrym7JsGiE1Q",
+        "text": "Podcast foi muito bom. Pena ver direitista batendo no Nando com os mesmos argumentos das felinas.",
+        "timestamp": 1790169300,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgyPI46zI_V7OP-p3ol4AaABAg",
+        "author": "@sky1n0",
+        "author_id": "UCW44Go-WBJ3rbOAUI2tBJ5A",
+        "text": "YouTube bugado que não manda notificação aff",
+        "timestamp": 1790169240,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgyZ97Prwof-yJowrP94AaABAg",
+        "author": "@0KenkaBanchou0",
+        "author_id": "UCNYeeqCdo-dFL-I8SMi9XOw",
+        "text": "Essa vai entrar na história! \n1 partido político contra um YouTuber ! 😂\nNo final das contas os caras falou em lançar a bomba contra o Nando, só foi conversa para boi dormir 💤 😂",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "UgylsWOgGvI6VVxeWx14AaABAg",
+        "author": "@MR.CL0WN777",
+        "author_id": "UCIUA2NgI3GcFM3cf6thnv5g",
+        "text": "Engraçado  que na live do Vilela\nnenhum dos dois patetas responderam oque foi colocado pelo Nando no video.\na estratégia é vamos descredibilizar, vamos atacar o Mensageiro.\neles não respondem nem fundamentam merda nenhuma vc é obrigado a acreditar na palavra desses caras.",
+        "timestamp": 1790168400,
+        "like_count": 3,
+        "parent": "root"
+      },
+      {
+        "id": "UgzlFNvFm0g4OKTV8vJ4AaABAg",
+        "author": "@CanalCoruja",
+        "author_id": "UCKVwKkS-HoQJuUYG8b35gfw",
+        "text": "Tomara companheiro, seguimos.",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "UgxsV_OZm4jP3yagqcJ4AaABAg",
+        "author": "@CanalCoruja",
+        "author_id": "UCKVwKkS-HoQJuUYG8b35gfw",
+        "text": "Hoje eu tenho certeza que o MBL quer a Ditadura Militar, esses caras no poder, já falaram que são contra autistas e querem o fim do nível 1, só por que se estabeleceram na sociedade .",
+        "timestamp": 1790168400,
+        "like_count": 2,
+        "parent": "root"
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgxsV_OZm4jP3yagqcJ4AaABAg",
+        "author": "@CanalCoruja",
+        "author_id": "UCKVwKkS-HoQJuUYG8b35gfw",
+        "text": "Hoje eu tenho certeza que o MBL quer a Ditadura Militar, esses caras no poder, já falaram que são contra autistas e querem o fim do nível 1, só por que se estabeleceram na sociedade .",
+        "timestamp": 1790168400,
+        "like_count": 2,
+        "parent": "root"
+      },
+      {
+        "id": "UgzyEsNa3MYtj49OT1F4AaABAg",
+        "author": "@Alex-d1f5e",
+        "author_id": "UCg-8LQQaSUADLNlXE47YLFQ",
+        "text": "\"Comeram o Mamato. Você não ria.\"\n– Nando Moura \n\n\nDeveriamos fazer Darude - Sandstorm ser a música tema do Uc de Areia 😂😂",
+        "timestamp": 1790168400,
+        "like_count": 16,
+        "parent": "root"
+      },
+      {
+        "id": "UgzupacQ7DuEv6C4kZd4AaABAg",
+        "author": "@savyoaraujo96",
+        "author_id": "UCHhN13sD9WWd8y8oIr_MxGw",
+        "text": "0:21 é a storyline do midcard kkkk",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "parent": "root"
+      },
+      {
+        "id": "UgxM-sANW11QayL-tu94AaABAg",
+        "author": "@VilMetal-k8l",
+        "author_id": "UCHKKkOKisBNlDdKQ2Bbrmtg",
+        "text": "Eles tomaram a sessão de comentários",
+        "timestamp": 1790168400,
+        "like_count": 2,
+        "parent": "root"
+      },
+      {
+        "id": "Ugz74u-YoIpIltGsNAN4AaABAg",
+        "author": "@DiogoAnderson-u3n",
+        "author_id": "UCb-PcE8wtA22PkuPWAG_aug",
+        "text": "Namoral, se vocês realmente pararem pra pensar, isso tudo só aconteceu pq o MBL teve o Nando Moura do lado deles, o Nando Moura foi atras do chief pq ele criticava o MBL, o anão levou uma comida de c# do chief e depois o proprio anão se virou contra o mbl, cinema dms",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugxxy3Kp_7wos8tbYrp4AaABAg",
+        "author": "@profetacaxa",
+        "author_id": "UCdmnT5g7LqAzLSL1m1AgQIQ",
+        "text": "tah ligado",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "UgxCwhCwfnO67RRV0Ld4AaABAg",
+        "author": "@jabazap",
+        "author_id": "UCq6-p4IdNJ5VRYDlTtd9feg",
+        "text": "E esse foi só o primeiro dia. Fico imaginando se isso pode escalar para algo mais sério como alguma retaliação violenta.",
+        "timestamp": 1790168400,
+        "like_count": 7,
+        "parent": "root"
+      },
+      {
+        "id": "UgzJRhunGOq0HtVxgnl4AaABAg",
+        "author": "@leandrotavares8195",
+        "author_id": "UCw15mTaRUyilSosHtxz3E3Q",
+        "text": "Ontem o Nando Moura deixou o oco no MBL, ver as felinas brabas na live foi bom d+ kkkkkkkkkkkkkkkkkk",
+        "timestamp": 1790168400,
+        "like_count": 18,
+        "parent": "root"
+      },
+      {
+        "id": "Ugwplt_q8gFOlmq8Hhd4AaABAg",
+        "author": "@oJvSilva",
+        "author_id": "UCIRB0Qj3stjPnA9NQsJmW1g",
+        "text": "Guerras Secretas das Eleições está chegando no ápice kk",
+        "timestamp": 1790168400,
+        "like_count": 2,
+        "parent": "root"
+      },
+      {
+        "id": "UgxFhR84eEkK4NIUC-94AaABAg",
+        "author": "@fagnerrodrigues9525",
+        "author_id": "UCRjl7kB39oPBaQ1b66QRh5Q",
+        "text": "Chamar os MBLoides de burro é uma ofensa ao quadrúpede, o burro tem muita serventia, já os MBLoides não servem para nada.",
+        "timestamp": 1790168400,
+        "like_count": 0,
+        "parent": "root"
+      },
+      {
+        "id": "Ugxc2dcauQTKuwbJ4n54AaABAg",
+        "author": "@sithlord753",
+        "author_id": "UCj7Bj9FcsKerrDgbY4Au_cQ",
+        "text": "Comeram o cool do Mamatooooo!!! 😂😂😂",
+        "timestamp": 1790168400,
+        "like_count": 4,
+        "parent": "root"
+      },
+      {
+        "id": "Ugxc2dcauQTKuwbJ4n54AaABAg.Ab5nOdcclnGAb5oTNbhibK",
+        "author": "@jeffweynne",
+        "author_id": "UCnN83c4ETOWXT7QbzgouRdg",
+        "text": "COOL DE AREIA",
+        "timestamp": 1790168400,
+        "like_count": 1,
+        "parent": "Ugxc2dcauQTKuwbJ4n54AaABAg"
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@Maggotsilva",
+        "likes": 0,
+        "h_char": 1.79,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "Nah..."
+      },
+      {
+        "autor": "@jeffweynne",
+        "likes": 0,
+        "h_char": 2.91,
+        "chars": 13,
+        "emoji_puro": false,
+        "texto": "COOL DE AREIA"
+      },
+      {
+        "autor": "@profetacaxa",
+        "likes": 0,
+        "h_char": 2.95,
+        "chars": 10,
+        "emoji_puro": false,
+        "texto": "tah ligado"
+      },
+      {
+        "autor": "@sithlord753",
+        "likes": 0,
+        "h_char": 3.0,
+        "chars": 35,
+        "emoji_puro": false,
+        "texto": "Comeram o cool do Mamatooooo!!! 😂😂😂"
+      },
+      {
+        "autor": "@ernanigiovanihoffmannboeir9948",
+        "likes": 0,
+        "h_char": 3.16,
+        "chars": 30,
+        "emoji_puro": false,
+        "texto": "Os caras se acham demais kkkkk"
+      },
+      {
+        "autor": "@LucreziaCacciatore",
+        "likes": 0,
+        "h_char": 3.38,
+        "chars": 20,
+        "emoji_puro": false,
+        "texto": "Série B das eleições"
+      },
+      {
+        "autor": "@VilMetal-k8l",
+        "likes": 0,
+        "h_char": 3.63,
+        "chars": 36,
+        "emoji_puro": false,
+        "texto": "Eles tomaram a sessão de comentários"
+      },
+      {
+        "autor": "@douglasalves1487",
+        "likes": 0,
+        "h_char": 3.77,
+        "chars": 34,
+        "emoji_puro": false,
+        "texto": "Nessa guerra torço pela briga kkk,"
+      },
+      {
+        "autor": "@CanalCoruja",
+        "likes": 0,
+        "h_char": 3.81,
+        "chars": 29,
+        "emoji_puro": false,
+        "texto": "Tomara companheiro, seguimos."
+      },
+      {
+        "autor": "@immany5562",
+        "likes": 0,
+        "h_char": 3.9,
+        "chars": 70,
+        "emoji_puro": false,
+        "texto": "TINHA QUE CANCELAR OS INTELIGENCIA QUE DA PALCO PARA MALUCOS COMO MBLS"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@luandoga",
+        "likes": 0,
+        "h_char": 4.48,
+        "chars": 482,
+        "emoji_puro": false,
+        "texto": "\"Ninguém refutou\" Nando usou todos recursos que ele repete o ano todo e sim MBL respondeu e vocês finge que não \"MBL vai censurar todos se o Nando aparecer\" não e justiça que decidiu isso Zezinho não o MBL, vocês cobra resposta aí quando respondido vocês dizem que não responderam kkkkkk qual a lógica a verdade e que vocês não estão dispostos a mudar de ideia e ouvir dois lados vocês só quer ouvir um lado só pelo ódio do MBL a espectro tem sim ligação ao Nando Moura isso e FATO."
+      },
+      {
+        "autor": "@ricardopereira8917",
+        "likes": 0,
+        "h_char": 4.42,
+        "chars": 486,
+        "emoji_puro": false,
+        "texto": "Kkk, estava cheio de bots lá nos comentários do canal do Vilela. Tinha um perfil que tinha acabado de ser criado no YouTube havia apenas 2 horas. Impressionante o nível de cinismo desses caras. Tudo aquilo que eles criticavam nos bolsonaristas, eles fazem a mesma coisa e até pior. O Arthur do Val, do canal Mamãe Falei, comentou lá nos comentários, e eu perguntei a ele quem é Emanuel. Ele simplesmente foi lá e apagou o próprio comentário no canal do Vilela. É uma piada esse pessoal."
+      },
+      {
+        "autor": "@ALuz-gr7jp",
+        "likes": 0,
+        "h_char": 4.4,
+        "chars": 185,
+        "emoji_puro": false,
+        "texto": "Ao contrário da \"bomba\" do MBL que na verdade foi na espectro, o Nando realmente passou cerol e carcou com força no MBL. E repercutiu bastante, mais votos perdidos pelas oncinhas kkkkkk"
+      },
+      {
+        "autor": "@pettersondiniz6734",
+        "likes": 0,
+        "h_char": 4.36,
+        "chars": 158,
+        "emoji_puro": false,
+        "texto": "​ @gloria263  desespero é o nome disso. Os caras tão usando toda a munição que tem e não causaram dano algum ao Nando. Só tenho visto os fanáticos defenderem."
+      },
+      {
+        "autor": "@CanalCoruja",
+        "likes": 0,
+        "h_char": 4.33,
+        "chars": 183,
+        "emoji_puro": false,
+        "texto": "Hoje eu tenho certeza que o MBL quer a Ditadura Militar, esses caras no poder, já falaram que são contra autistas e querem o fim do nível 1, só por que se estabeleceram na sociedade ."
+      },
+      {
+        "autor": "@Alex-d1f5e",
+        "likes": 0,
+        "h_char": 4.31,
+        "chars": 122,
+        "emoji_puro": false,
+        "texto": "\"Comeram o Mamato. Você não ria.\"\n– Nando Moura \n\n\nDeveriamos fazer Darude - Sandstorm ser a música tema do Uc de Areia 😂😂"
+      },
+      {
+        "autor": "@fagnerrodrigues9525",
+        "likes": 0,
+        "h_char": 4.28,
+        "chars": 121,
+        "emoji_puro": false,
+        "texto": "Chamar os MBLoides de burro é uma ofensa ao quadrúpede, o burro tem muita serventia, já os MBLoides não servem para nada."
+      },
+      {
+        "autor": "@DiogoAnderson-u3n",
+        "likes": 0,
+        "h_char": 4.26,
+        "chars": 267,
+        "emoji_puro": false,
+        "texto": "Namoral, se vocês realmente pararem pra pensar, isso tudo só aconteceu pq o MBL teve o Nando Moura do lado deles, o Nando Moura foi atras do chief pq ele criticava o MBL, o anão levou uma comida de c# do chief e depois o proprio anão se virou contra o mbl, cinema dms"
+      },
+      {
+        "autor": "@0KenkaBanchou0",
+        "likes": 0,
+        "h_char": 4.2,
+        "chars": 176,
+        "emoji_puro": false,
+        "texto": "Essa vai entrar na história! \n1 partido político contra um YouTuber ! 😂\nNo final das contas os caras falou em lançar a bomba contra o Nando, só foi conversa para boi dormir 💤 😂"
+      },
+      {
+        "autor": "@MR.CL0WN777",
+        "likes": 0,
+        "h_char": 4.19,
+        "chars": 272,
+        "emoji_puro": false,
+        "texto": "Engraçado  que na live do Vilela\nnenhum dos dois patetas responderam oque foi colocado pelo Nando no video.\na estratégia é vamos descredibilizar, vamos atacar o Mensageiro.\neles não respondem nem fundamentam merda nenhuma vc é obrigado a acreditar na palavra desses caras."
+      }
+    ]
+  }
+}

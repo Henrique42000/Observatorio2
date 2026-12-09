@@ -1,0 +1,2235 @@
+{
+  "video_id": "daMlcCXzDGI",
+  "gerado_em": "2026-11-09 03:34:32 BRT",
+  "total_comentarios": 5767,
+  "autores_unicos": 3910,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 44646,
+    "media": 7.74,
+    "mediana": 0,
+    "maximo": 6400,
+    "gini": 0.9482,
+    "pct_zero_likes": 54.6,
+    "concentracao_top5_pct": 31.8,
+    "concentracao_top10_pct": 43.8,
+    "concentracao_top10pct_pct": 92.5
+  },
+  "threads": {
+    "comentarios_raiz": 3558,
+    "respostas": 2209,
+    "taxa_resposta_pct": 38.3,
+    "raizes_com_resposta": 875,
+    "max_respostas_em_uma_raiz": 234,
+    "top_raizes": [
+      {
+        "raiz_id": "UgzhyLxZe5AqQfUZCHl4AaABAg",
+        "autor_raiz": "@arthurpetry77",
+        "respostas": 234,
+        "texto_raiz": "Galera, o meu canal estava bloqueado pelo YouTube por causa de falsas denúncias e eu fiquei 7 dias sem poder postar nada. Me ajude a reerguer o canal deixando u"
+      },
+      {
+        "raiz_id": "UgwLexk6luXnzz1TkiF4AaABAg.AbGQMWd_WsdAbGXw9w7-p0",
+        "autor_raiz": "@EuCaioFonseca",
+        "respostas": 40,
+        "texto_raiz": "​ @pedroklausing como que ele está mentindo se a única coisa que ele faz é mostrar os videos que os próprio integrantes do missão postam?"
+      },
+      {
+        "raiz_id": "Ugxfjz69ovL8XTh01Jd4AaABAg.AbGPitMWqznAbGU9hJxI_a",
+        "autor_raiz": "@edinaelisonleandro4943",
+        "respostas": 28,
+        "texto_raiz": "3% KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "raiz_id": "UgyS7NywMEMPXkh86VV4AaABAg.AbGKtvmAbkBAbGOeRP0e03",
+        "autor_raiz": "@Wellingthom",
+        "respostas": 27,
+        "texto_raiz": "​ @RadioLeal77 são tudo frouxos só tem barulho"
+      },
+      {
+        "raiz_id": "UgxQr_UgWvB_sA5M6cF4AaABAg",
+        "autor_raiz": "@miltonnasciment",
+        "respostas": 26,
+        "texto_raiz": "\"Tira o Phallicman, tira o Curtis Yarvin. Imagina uma padaria\""
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@kraftmorrison",
+        "respostas": 49
+      },
+      {
+        "autor": "@ruanscherrer",
+        "respostas": 33
+      },
+      {
+        "autor": "@Bananananicavlog",
+        "respostas": 26
+      },
+      {
+        "autor": "@aponi.wakona",
+        "respostas": 20
+      },
+      {
+        "autor": "@lilkayne8609",
+        "respostas": 19
+      },
+      {
+        "autor": "@brekekekex",
+        "respostas": 17
+      },
+      {
+        "autor": "@WdGDark",
+        "respostas": 15
+      },
+      {
+        "autor": "@XxSsLuPXx",
+        "respostas": 15
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@allanchyaromont7905",
+        "comentarios": 7
+      },
+      {
+        "autor": "@samuelmacedo4568",
+        "comentarios": 7
+      },
+      {
+        "autor": "@GiovanaAlmei",
+        "comentarios": 7
+      },
+      {
+        "autor": "@giovanafreitas6735",
+        "comentarios": 7
+      },
+      {
+        "autor": "@CortesNight",
+        "comentarios": 6
+      },
+      {
+        "autor": "@Freidenker2",
+        "comentarios": 6
+      },
+      {
+        "autor": "@JoãoVictorFerreira-v1i",
+        "comentarios": 6
+      },
+      {
+        "autor": "@matheuscortelettidelfino5852",
+        "comentarios": 6
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 4114,
+      "escarnio": 718,
+      "elogio": 444,
+      "tecnico": 252,
+      "indignacao": 239
+    },
+    "percentual": {
+      "neutro": 71.3,
+      "escarnio": 12.5,
+      "elogio": 7.7,
+      "tecnico": 4.4,
+      "indignacao": 4.1
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 831,
+      "likes_acumulados": 6412
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 413,
+      "likes_acumulados": 3515
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 128,
+      "likes_acumulados": 257
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 61,
+      "likes_acumulados": 156
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 34,
+      "likes_acumulados": 58
+    },
+    {
+      "ator": "TSE",
+      "mencoes": 23,
+      "likes_acumulados": 42
+    },
+    {
+      "ator": "STF",
+      "mencoes": 11,
+      "likes_acumulados": 9
+    },
+    {
+      "ator": "Cauê Moura",
+      "mencoes": 6,
+      "likes_acumulados": 3
+    },
+    {
+      "ator": "Carlos Bolsonaro",
+      "mencoes": 4,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "Globo",
+      "mencoes": 3,
+      "likes_acumulados": 4
+    },
+    {
+      "ator": "Banco Master",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Urna eletrônica",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Alexandre de Moraes",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    },
+    {
+      "ator": "Donald Trump",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Eduardo Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Valdemar Costa Neto",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 135,
+    "comentarios_distintos": 112,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "00:01",
+        "segundos": 1,
+        "autor": "@ArthurAlves-ew2qd",
+        "likes": 0,
+        "texto": "-0:01"
+      },
+      {
+        "minuto": "00:16",
+        "segundos": 16,
+        "autor": "@NatanFeitoza-c6k",
+        "likes": 0,
+        "texto": "Caralho ó os deuses mano 🙅‍♂️ 0:16"
+      },
+      {
+        "minuto": "00:25",
+        "segundos": 25,
+        "autor": "@botinhaz8",
+        "likes": 1,
+        "texto": "0:25 segundos de entrevista e o convidado já tenta expulsar o público: \"Vamos falar de coisas terríveis, tristes, melancólicas, vc vai sair daqui triste, eu vou acabar com o seu domingão\""
+      },
+      {
+        "minuto": "01:03",
+        "segundos": 63,
+        "autor": "@gc8972b",
+        "likes": 0,
+        "texto": "1:03 bolsonaro e lula têm mesma função, cada um na sua fatia de mercado"
+      },
+      {
+        "minuto": "01:10",
+        "segundos": 70,
+        "autor": "@ThiagoPinheiro-uh7rp",
+        "likes": 0,
+        "texto": "Tá com 1:10 de vídeo e o Nando tá calmo, vamo ver onde vai ser o turning point"
+      },
+      {
+        "minuto": "03:03",
+        "segundos": 183,
+        "autor": "@ederalcantara4863",
+        "likes": 0,
+        "texto": "Pelo menos até cinco você sabe contar: 03:03. Diploma de 5º ano combina perfeitamente com quem fez macaquice subindo na mesa do Flow."
+      },
+      {
+        "minuto": "03:07",
+        "segundos": 187,
+        "autor": "@zedainf",
+        "likes": 1,
+        "texto": "3:07 - 3:08?"
+      },
+      {
+        "minuto": "03:07",
+        "segundos": 187,
+        "autor": "@SirFelicio",
+        "likes": 1,
+        "texto": "3:07\n\"MAMAS\""
+      },
+      {
+        "minuto": "03:08",
+        "segundos": 188,
+        "autor": "@zedainf",
+        "likes": 1,
+        "texto": "3:07 - 3:08?"
+      },
+      {
+        "minuto": "03:24",
+        "segundos": 204,
+        "autor": "@AirtonSousaBr03",
+        "likes": 0,
+        "texto": "3:24 Só lembro do: \"Arthur desculpa, desculpa... Fiz merda, fiz merda...\" 😂😂😂"
+      },
+      {
+        "minuto": "04:20",
+        "segundos": 260,
+        "autor": "@rafaellsancos",
+        "likes": 0,
+        "texto": "​ @derreLeaL  vídeo do New York Treta chamado \"Nando Moura e sua relação com Capitão Hunter, YouTuber preso por crimes contra menores\" minuto 4:20. P.S: Não sou felina."
+      },
+      {
+        "minuto": "04:38",
+        "segundos": 278,
+        "autor": "@luizvictorsq",
+        "likes": 0,
+        "texto": "4:38  tem um ponto equivocado aqui. Nenhuma cláusula prevalece quando se torna uma denúncia legal. Portanto isso que o Nando fala, não procede. Qualquer denúncia de crime prevalece sobre acordo de não conformidade."
+      },
+      {
+        "minuto": "05:43",
+        "segundos": 343,
+        "autor": "@LordDiablo-13",
+        "likes": 0,
+        "texto": "5:43 Então o Gustavo confessou para a Glenda que ele mora na favela e que por isto o processo não chega nele?"
+      },
+      {
+        "minuto": "06:55",
+        "segundos": 415,
+        "autor": "@LeviGamerOFC",
+        "likes": 0,
+        "texto": "6:55"
+      },
+      {
+        "minuto": "06:57",
+        "segundos": 417,
+        "autor": "@vanercsilva",
+        "likes": 0,
+        "texto": "6:57 me pareceu específico demais esse exemplo..."
+      },
+      {
+        "minuto": "06:58",
+        "segundos": 418,
+        "autor": "@Index7ven",
+        "likes": 0,
+        "texto": "6:58 😂😂😂😂😂😂😂"
+      },
+      {
+        "minuto": "07:29",
+        "segundos": 449,
+        "autor": "@Qetuo1000",
+        "likes": 1,
+        "texto": "7:29 Arthur petri está com a testa brilhando ✨"
+      },
+      {
+        "minuto": "08:25",
+        "segundos": 505,
+        "autor": "@Gabriel_c-k1n",
+        "likes": 246,
+        "texto": "8:25 eu não consigo entender a resistência de algumas pessoas a aceitar a ideia de que talvez os caras que andam como nazistas, falam como nazistas, se portam como nazistas e pensam como nazistas\ntalvez\nsejam\nnazistas"
+      },
+      {
+        "minuto": "08:30",
+        "segundos": 510,
+        "autor": "@luizvictorsq",
+        "likes": 0,
+        "texto": "8:30 isso não existe. Boa parte disso que ele fala, coloca o Ben Pontes como representante do MBL.\nMas o maluco não é nada."
+      },
+      {
+        "minuto": "11:30",
+        "segundos": 690,
+        "autor": "@DlDA_GA",
+        "likes": 0,
+        "texto": "11:30 odeia tanto que são as palavras que mais saem da boca dele há uns 2 anos kkkk"
+      },
+      {
+        "minuto": "12:21",
+        "segundos": 741,
+        "autor": "@Gabriel_Hub",
+        "likes": 0,
+        "texto": "12:21 Full Stack OQUE Nando??😳😳😳😳"
+      },
+      {
+        "minuto": "12:30",
+        "segundos": 750,
+        "autor": "@GatoCatto-o3s",
+        "likes": 0,
+        "texto": "​ @gustavobelluomini691  sinto muito, eu passei por lá por volta de 12:30?\n\nHavia o palanque e uma bolha de pessoas em volta, e alguns curiosos orbitando, parei por uns minutos e as pessoas começaram a se dispersar porqu"
+      },
+      {
+        "minuto": "12:47",
+        "segundos": 767,
+        "autor": "@acaciogarcezcarneiro9579",
+        "likes": 1,
+        "texto": "12:47 isso é algo muito importante que o pessoal não entende. O naz1sm0 não é necessariamente ser contra judeus, é tu acreditar que existem diferentes raças humanas e que algumas são superiores a outras. Aí, para que a n"
+      },
+      {
+        "minuto": "13:09",
+        "segundos": 789,
+        "autor": "@Coradini_",
+        "likes": 5,
+        "texto": "13:09 titulo correto da materia \"Influenciador neonazista abre portas para o MBL nos Estados Unidos\" primeiro trecho da noticia \"Um influenciador neonazista tem trabalhado para aproximar o Missão, partido do MBL, a líder"
+      },
+      {
+        "minuto": "13:11",
+        "segundos": 791,
+        "autor": "@RobertWilson-mb9no",
+        "likes": 2,
+        "texto": "32:32 - pior que tem um video do renanplay e sheipado na liberdade e um coletor do missão aborda eles e fala que ta \"montando um partido que vai ajudar os parques\"... quem tiver interessado o nome do video é  \"OLHA COMO "
+      },
+      {
+        "minuto": "14:03",
+        "segundos": 843,
+        "autor": "@reinaldogomes8666",
+        "likes": 1,
+        "texto": "14:03 Petry é tão cínico que ele sabe que o EngaNando é a pessoa que mais repete que quem não concorda com ele é \"uma varejeira de QI 83\", mas diz que é o MBL quem fala isso dos outros"
+      },
+      {
+        "minuto": "14:37",
+        "segundos": 877,
+        "autor": "@WendelGarcia-ug6wr",
+        "likes": 1,
+        "texto": "14:37 Nando não mencione esse Mau elemento . No PODCAST do Petry é uma ofensa até da tua parte . BROW.     DEIXAR O ROSCA GROSSA/ 👻 DO BOXE. LA NO BURACO QUE AQUELE 🐭 JAMAIS DEVERIA SEQUER TER SAIDO."
+      },
+      {
+        "minuto": "15:10",
+        "segundos": 910,
+        "autor": "@dumangui",
+        "likes": 0,
+        "texto": "15:10 essa intervenção foi muito importante"
+      },
+      {
+        "minuto": "15:18",
+        "segundos": 918,
+        "autor": "@mr.jakeextueen1676",
+        "likes": 2,
+        "texto": "a não amigo, e porque aqui mesmo o contexto e diferente, tem um video no canal dele mostando videos e ele também mostrou o documento, la e prova fisica, aqui foi mais uma entrevista no caso. Esse caso do manuel e do Ian "
+      },
+      {
+        "minuto": "15:20",
+        "segundos": 920,
+        "autor": "@Christian.nogueira",
+        "likes": 2,
+        "texto": "denuncia:  relatos de integrante coagindo ex companheira a abor4r , \"suposto\" nazism0, \"suposto \"estupr0, se diziam contra o fundão eleitoral agora sugam tudo que podem do fundão eleitoral, Kim kataguri votando a favor d"
+      },
+      {
+        "minuto": "16:49",
+        "segundos": 1009,
+        "autor": "@Produttori",
+        "likes": 0,
+        "texto": "Não sou um grande hater do Partido Mijão, mas é fácil ver que esse partido vai virar pó em menos de 8 anos, os caras não conseguem se controlar e ser minimamente discretos quanto a certos assuntos.\n16:49 A AFD é o segund"
+      },
+      {
+        "minuto": "16:53",
+        "segundos": 1013,
+        "autor": "@sonictheaccursed",
+        "likes": 0,
+        "texto": "16:53 queria que o Nando Moura tivesse percebido isso ANTES de 2016, quando esse tipo de merda começou"
+      },
+      {
+        "minuto": "17:17",
+        "segundos": 1037,
+        "autor": "@JeffersonManuelMarques",
+        "likes": 0,
+        "texto": "17:17"
+      },
+      {
+        "minuto": "17:26",
+        "segundos": 1046,
+        "autor": "@AstraV55",
+        "likes": 0,
+        "texto": "17:26  Essa mentalidade não vai se criar aqui a maioria da população não é \"Branca \" supremacista como nos EUA"
+      },
+      {
+        "minuto": "19:22",
+        "segundos": 1162,
+        "autor": "@dumangui",
+        "likes": 0,
+        "texto": "19:22 mas o papo deles não é \"vamos questionar tudo\"? Não pode questionar bots no partido deles?"
+      },
+      {
+        "minuto": "19:30",
+        "segundos": 1170,
+        "autor": "@EduardoAlves-kz7zs",
+        "likes": 3,
+        "texto": "19:30 Muito importante esse ponto que o Petry cita.. a militancia do partido reflete o que o partido é. Se esses caras te atacam não é por acaso, os caras do mbl fomentam e apoiam isso em seus grupos privados e através d"
+      },
+      {
+        "minuto": "22:11",
+        "segundos": 1331,
+        "autor": "@marciokvalcante",
+        "likes": 2,
+        "texto": "22:11 Agora entendi o inicio da treta, o Arthur ousou responder o Nando Moura que entendeu como apito de cachorro, logo são n4z**tas.\nPQP pq não falou isso antes, agora posso descansar em paz!"
+      },
+      {
+        "minuto": "23:00",
+        "segundos": 1380,
+        "autor": "@davidzz6149",
+        "likes": 0,
+        "texto": "23:00"
+      },
+      {
+        "minuto": "23:19",
+        "segundos": 1399,
+        "autor": "@douglasDougletys",
+        "likes": 0,
+        "texto": "23:19 \nEu nessa aqui iria dizer .... \"Você ri porque não é com você\"\n\nMas não sabemos como está rindo a pessoa"
+      },
+      {
+        "minuto": "23:30",
+        "segundos": 1410,
+        "autor": "@vitorpontesmenezes",
+        "likes": 0,
+        "texto": "23:30, o cara se vitimizando por vídeos sobre ele, quando a anos, ele fala MBL em todos os vídeos. Incrível. +1 podcast dele comentando diversos crimes."
+      },
+      {
+        "minuto": "23:59",
+        "segundos": 1439,
+        "autor": "@JoãoVictorFerreira-v1i",
+        "likes": 0,
+        "texto": "23:59 nós não tínhamos tido relação aquele dia.\n\n00h nós tivemos relação e ela é louca."
+      },
+      {
+        "minuto": "24:55",
+        "segundos": 1495,
+        "autor": "@Z-GGZ",
+        "likes": 0,
+        "texto": "24:55 Abre o olho Petry, não tej como separar. O Nando não separa porque já viveu na pele 😢"
+      },
+      {
+        "minuto": "25:26",
+        "segundos": 1526,
+        "autor": "@israelestadoilegitimo",
+        "likes": 0,
+        "texto": "25:26 Nando Moura, poucos conservadores que sabem o que é e como opera o FASCISMO em carne viva.\nE pra quem compara o Nando Moura a um facista, precisa MUITO, mas MUITO saber o que é essa ideologia.\nNando Moura vem sofre"
+      },
+      {
+        "minuto": "25:27",
+        "segundos": 1527,
+        "autor": "@dumangui",
+        "likes": 1,
+        "texto": "25:27 deu a ideia"
+      },
+      {
+        "minuto": "26:33",
+        "segundos": 1593,
+        "autor": "@Veronica.Oliveira",
+        "likes": 0,
+        "texto": "26:33  CANSEI DE VER O RENAN NAS ANÁLISES RENAIS, INCITANDO A MILITÂNCIA A IR NOS PERFIS DE OPOSITORES XINGAR."
+      },
+      {
+        "minuto": "28:54",
+        "segundos": 1734,
+        "autor": "@luxintenebris-h2i",
+        "likes": 0,
+        "texto": "28:54😂😂😂😂😂😂😂"
+      },
+      {
+        "minuto": "28:54",
+        "segundos": 1734,
+        "autor": "@aleagentil",
+        "likes": 0,
+        "texto": "Nando Moura incorpora espíritulo de Lula e adere ao Omissão, partido das felinas: 28:54"
+      },
+      {
+        "minuto": "28:55",
+        "segundos": 1735,
+        "autor": "@gabrielmaracaipe758",
+        "likes": 0,
+        "texto": "28:55 Nando Moura deveria investir na comedia, pqp o lula do mbl meu caro gnomo KKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "28:55",
+        "segundos": 1735,
+        "autor": "@DanMaged",
+        "likes": 1,
+        "texto": "28:55 eu assistindo na maior seriedade ai ele vai e me solta a imitação do Sr. Picanha 😂"
+      },
+      {
+        "minuto": "28:55",
+        "segundos": 1735,
+        "autor": "@punisherff",
+        "likes": 0,
+        "texto": "28:55 😂😂😂"
+      },
+      {
+        "minuto": "28:55",
+        "segundos": 1735,
+        "autor": "@feijaotorpedo",
+        "likes": 2,
+        "texto": "28:55 KKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "28:56",
+        "segundos": 1736,
+        "autor": "@artwen11",
+        "likes": 0,
+        "texto": "28:56 caramba essa é a melhor imitação do lula que eu já vi"
+      },
+      {
+        "minuto": "29:00",
+        "segundos": 1740,
+        "autor": "@VegaHeHe",
+        "likes": 1,
+        "texto": "29:00 eu amo esse cara pqp"
+      },
+      {
+        "minuto": "29:05",
+        "segundos": 1745,
+        "autor": "@israelestadoilegitimo",
+        "likes": 0,
+        "texto": "29:05 KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "29:06",
+        "segundos": 1746,
+        "autor": "@luxintenebris-h2i",
+        "likes": 1,
+        "texto": "29:06 a cara do infeliz 😂😂"
+      },
+      {
+        "minuto": "29:06",
+        "segundos": 1746,
+        "autor": "@matheushenrique001",
+        "likes": 2,
+        "texto": "29:06 Isso é muito verdade. O MBL está disposto a defender (mesmo que mentindo pra atingir esse objetivo) qualquer membro que caia em polêmica.\n\nO Guto Zacarias mentindo para o eleitorado sendo, na campanha, antiab*rto e"
+      },
+      {
+        "minuto": "29:08",
+        "segundos": 1748,
+        "autor": "@paulovitor8671",
+        "likes": 0,
+        "texto": "29:08 Isso eu vejo acontecer em outro partido, não que isso diminua o que o Guto cogitou fazer. Me irrita muito essa falta de honestidade"
+      },
+      {
+        "minuto": "31:00",
+        "segundos": 1860,
+        "autor": "@lucasjesus726",
+        "likes": 5,
+        "texto": "31:00min foi exatamente assim que eu fui abordado no terminal santo amaro, quando pressionei ele o cara sumiu isso já tem uns 2 anos"
+      },
+      {
+        "minuto": "31:36",
+        "segundos": 1896,
+        "autor": "@lipexzk",
+        "likes": 3,
+        "texto": "31:36 pior que no contrato estava escrito exatamente assim. Fui um coletor, um dos mais eficientes em gestão tempo/assinatura, aparecendo por vezes no mural da nacional inclusive."
+      },
+      {
+        "minuto": "32:30",
+        "segundos": 1950,
+        "autor": "@CortesNight",
+        "likes": 1,
+        "texto": "32:30 faltou o Petry perguntar do print que o mbl mostrou no video, q mostra q o nando postou uma foto no Twitter desse manual 😒"
+      },
+      {
+        "minuto": "32:32",
+        "segundos": 1952,
+        "autor": "@RobertWilson-mb9no",
+        "likes": 2,
+        "texto": "32:32 - pior que tem um video do renanplay e sheipado na liberdade e um coletor do missão aborda eles e fala que ta \"montando um partido que vai ajudar os parques\"... quem tiver interessado o nome do video é  \"OLHA COMO "
+      },
+      {
+        "minuto": "33:01",
+        "segundos": 1981,
+        "autor": "@limaesilva645",
+        "likes": 2,
+        "texto": "33:01 fui abordado por duas coletoras com esses questionamentos, messes depois que descobri que era do MBL"
+      },
+      {
+        "minuto": "33:21",
+        "segundos": 2001,
+        "autor": "@alanzanelato",
+        "likes": 0,
+        "texto": "33:21 Em meados de 2012 eu estava no estacionamento de um supermercado aqui em campinas e fui abordado com esse tipo de questionário. Quando fui assinar, eu vi que estava escrito que era criação de partido. Não consegui "
+      },
+      {
+        "minuto": "35:00",
+        "segundos": 2100,
+        "autor": "@CortesNight",
+        "likes": 0,
+        "texto": "35:00 outros defende o REGIME DO IRÃ 😢😢"
+      },
+      {
+        "minuto": "35:12",
+        "segundos": 2112,
+        "autor": "@rlbazevedo",
+        "likes": 1,
+        "texto": "@35:12 Nando Moura já sente o bafo do TSE/PF no cangote e peida na hora de sustentar acusação de bigodismo no MBL... o Nando e seu Circo de Horrores sentiu o golpe kkkkkkk"
+      },
+      {
+        "minuto": "35:39",
+        "segundos": 2139,
+        "autor": "@giovanafreitas6735",
+        "likes": 0,
+        "texto": "35:39 o suastica é um simbolo q foi roubado so inverteram o emblema!"
+      },
+      {
+        "minuto": "35:39",
+        "segundos": 2139,
+        "autor": "@SilverAphelion",
+        "likes": 0,
+        "texto": "35 mins e até agora nada novo e chegando no 35:39 ele admite que não é nazismo KKKKKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "35:56",
+        "segundos": 2156,
+        "autor": "@arthurmorgan5064",
+        "likes": 1,
+        "texto": "35:56 Eu admito que essa me pegou kkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "35:58",
+        "segundos": 2158,
+        "autor": "@lucasclferreira",
+        "likes": 0,
+        "texto": "35:58 As bandeirinhas romanas com roupa militar, o discurso sobre coragem etc lembra muito o Mitraísmo Romano.\n\nO proprio PhallicMan falava que o partido Missão ia trazer a primeira Teocracia Mitraísta da america do sul"
+      },
+      {
+        "minuto": "35:59",
+        "segundos": 2159,
+        "autor": "@umatodefezes",
+        "likes": 2,
+        "texto": "35:59 felinismo hahahaha"
+      },
+      {
+        "minuto": "36:00",
+        "segundos": 2160,
+        "autor": "@renatogonzaga1481",
+        "likes": 2,
+        "texto": "36:00 \"felinazi\" auhuhahua...Nando Moura é o mestre dos apelidos"
+      },
+      {
+        "minuto": "36:44",
+        "segundos": 2204,
+        "autor": "@ElvisMoraes",
+        "likes": 0,
+        "texto": "Quando diz que estavam acusando o Nando de ser o cabeça da organização criminosa e que eles estariam tramando a morte do Renan... O que o puritano do Nando Moura faz?\n\nDa risada.\n36:44"
+      },
+      {
+        "minuto": "36:54",
+        "segundos": 2214,
+        "autor": "@samuelmacedo4568",
+        "likes": 1,
+        "texto": "36:54 aqui o petry foi based, based. Vamos la nando saboneta meu bem.  Que isso nando jogou o gustavo na fogueira ? o pobre judeuzinho ?"
+      },
+      {
+        "minuto": "37:15",
+        "segundos": 2235,
+        "autor": "@FabioLauer",
+        "likes": 0,
+        "texto": "37:15 kkkkkk ok"
+      },
+      {
+        "minuto": "38:00",
+        "segundos": 2280,
+        "autor": "@victorprado5697",
+        "likes": 0,
+        "texto": "38:00 mamãe falei tomou nessa kkk"
+      },
+      {
+        "minuto": "38:57",
+        "segundos": 2337,
+        "autor": "@paulovitor8671",
+        "likes": 0,
+        "texto": "Kkkk é tão bonitinho ele falando de  contexto. 38:57"
+      },
+      {
+        "minuto": "39:24",
+        "segundos": 2364,
+        "autor": "@SilverAphelion",
+        "likes": 4,
+        "texto": "39:24. Olha ai ele falando que pessoas são mais soltas e falam merda entre amigos kkkkkkkkkkkk oq justamente ele usa pra atacar o mbl. Interessante que depois ele fala como eles operam editando conversas coisa que ele fa"
+      },
+      {
+        "minuto": "39:32",
+        "segundos": 2372,
+        "autor": "@realkako",
+        "likes": 1,
+        "texto": " @marcelo.lanfra_1  Vamos lá!\n- Ele passou associando o Mbl a NaZZ esse tempo todo, agora aparece falando \"É Lógico que não é NAZZ\"\n- Ele cita tal de Lucas Tartalhone como o skinhead do MBL, e justamente se junta a esse "
+      },
+      {
+        "minuto": "39:36",
+        "segundos": 2376,
+        "autor": "@felipetavares3589",
+        "likes": 0,
+        "texto": "39:36 os únicos áudios privados e que se podem jogar palavras \"simplesmente expressao\" do valem contra o MBL? Patético"
+      },
+      {
+        "minuto": "39:37",
+        "segundos": 2377,
+        "autor": "@melchshake",
+        "likes": 1,
+        "texto": "39:37 engraçado que o argumento muda completamente quando se trata do audio do arthur KKKKKKKKKKKKKKKKKKKKKKKKK nando já adotou o gustavo como afilhado dele, jaja ele será o mais novo traidor"
+      },
+      {
+        "minuto": "39:40",
+        "segundos": 2380,
+        "autor": "@danielcavalcante9739",
+        "likes": 1,
+        "texto": "39:40 quando é um aliado do Mamando, as palavras são só uma expressãozinha, não significam nada\n\nOs gados de batalha não conseguem perceber o quão mau caráter esse cara é? kkkkkkkkkkkkkkkkk"
+      },
+      {
+        "minuto": "39:50",
+        "segundos": 2390,
+        "autor": "@Pedro.Rocha7",
+        "likes": 0,
+        "texto": "39:50 Está aqui o grande problema de você ficar taxando alguém de nazista o tempo todo, uma hora você atiça um doidinho que vai la e mata o cara achando que de fato ele é um nazista, o Nando sabe disso."
+      },
+      {
+        "minuto": "40:00",
+        "segundos": 2400,
+        "autor": "@allanchyaromont7905",
+        "likes": 0,
+        "texto": "Nando fala várias vezes em torno do minuto 40:00 que ele falava \"faça tudo dentro da lei\" e não tem nada a ver com que os amigos dele fazem (mesmo quando estes querem matar alguém).\nAlém disso, descredibiliza as provas, "
+      },
+      {
+        "minuto": "40:00",
+        "segundos": 2400,
+        "autor": "@vitorvi7149",
+        "likes": 0,
+        "texto": "40:00 Quem é o engenheiro de narrativas agora em ?\nNada a favor do MBL, mas o Nando faz a narrativa que bem convém.\nIsso me soa hipocrisia.\nMas enfim…."
+      },
+      {
+        "minuto": "40:00",
+        "segundos": 2400,
+        "autor": "@Lucas_Jonas",
+        "likes": 0,
+        "texto": "40:00 em diante, então o papel do Gustavo era fazer a mesma coisa que o professor de inglês fez? Instigar os outros pra ver o que eles falavam?\nNesse caso, O Nando defende a atuação do Gustavo enquanto condena a do profe"
+      },
+      {
+        "minuto": "40:05",
+        "segundos": 2405,
+        "autor": "@whitefoxdream",
+        "likes": 0,
+        "texto": "40:05 então podemos usar esse argumento, pra justificar o áudio do Arthur sobre as Ucrânianas?"
+      },
+      {
+        "minuto": "40:33",
+        "segundos": 2433,
+        "autor": "@capivarapeixeira-k5f",
+        "likes": 0,
+        "texto": "Aproximadamente aos 40:33 da entrevista com o Nando, Petry contextualiza o dialogo em que Gustavo Aronson e Glenda falam sobre como chegar perto do Renan. Ela fala do Decote. E ele fala sobre o ponto que chegaram de ter "
+      },
+      {
+        "minuto": "40:40",
+        "segundos": 2440,
+        "autor": "@Kairo_Dzn",
+        "likes": 1,
+        "texto": "40:40 kkkkkkkkk Ahhh vsf Nando Moura! \"A que ponto a gente chegou, falando de decote pra mat.. (engasga) matar o projeto de poder\". Bem convincente em?\n\nNão se esqueçam que o Nando manipula a própria audiência.. \"Tem que"
+      },
+      {
+        "minuto": "40:45",
+        "segundos": 2445,
+        "autor": "@EmpresaSoul",
+        "likes": 1,
+        "texto": "40:45 Nando Moura explicando o que ele mesmo faz a anos com os caras pqp kkkkkk\nEx: Brigadeiro contrabandista de joia (o cara tinha 6 anos)\nMamae falei ladrao de van ( a van era do pai de um amigo dele que eles \"roubaram"
+      },
+      {
+        "minuto": "40:47",
+        "segundos": 2447,
+        "autor": "@RodrigoZoppellaro",
+        "likes": 9,
+        "texto": "40:47 O foda é que nada que os caras mostram convence  nunca. O mano fala literalmente MAT.. e o Nando vem de malabarismo interpretando que poderia ser pra matar o projeto de poder kkkkkk\n\nEu nunca vi o Nando durar com a"
+      },
+      {
+        "minuto": "40:48",
+        "segundos": 2448,
+        "autor": "@samuelmacedo4568",
+        "likes": 1,
+        "texto": "40:48 Olha o papo do Nando : e se fosse para mat&& um projeto autoritário de poder ?  quem e o lider do missao ? entao ta liberado mat&& se eu n concordo e com base em opniao ?"
+      },
+      {
+        "minuto": "40:50",
+        "segundos": 2450,
+        "autor": "@MakiHenriques",
+        "likes": 0,
+        "texto": "40:50 PUTA QUE PARIU kkkkkkkkkkkkkkkkk Olha é de cair o cu da bunda, seria mais engraçado se eu soubesse q ninguem é maluco ao ponto de acreditar em um argumento desse"
+      },
+      {
+        "minuto": "40:54",
+        "segundos": 2454,
+        "autor": "@lucascosta441",
+        "likes": 0,
+        "texto": "40:54 Mas essa forma de ver as coisas não pode ser utilizada contra você mesmo, Nando Moura?"
+      },
+      {
+        "minuto": "40:57",
+        "segundos": 2457,
+        "autor": "@Barbeirodamissão",
+        "likes": 0,
+        "texto": "40:57 olha como ele manipula o contexto.\nPqp"
+      },
+      {
+        "minuto": "41:00",
+        "segundos": 2460,
+        "autor": "@guif409",
+        "likes": 0,
+        "texto": "41:00 que cara mau caráter VSFD KKKKKKKKKKKKKKKK"
+      },
+      {
+        "minuto": "41:00",
+        "segundos": 2460,
+        "autor": "@mallagra",
+        "likes": 1,
+        "texto": "41:00 que passada de pano do nando pqp hahaha"
+      },
+      {
+        "minuto": "41:46",
+        "segundos": 2506,
+        "autor": "@samuelmacedo4568",
+        "likes": 1,
+        "texto": "41:46  Aqui ele diz : gustavo tinha o dever de filtrar os \"\"malucos\" sendo que foi o proprio gustavo que falou em mat&& o renan, SE O FILTRO E ESSE, eu tenho medo do que passou para o nando."
+      },
+      {
+        "minuto": "42:00",
+        "segundos": 2520,
+        "autor": "@mare324",
+        "likes": 1,
+        "texto": "42:00 ter as digitais nessas situações é constragedor neh nando, usa o gustavo, se der merda e cukpa do gustavo, kkkkk, vibe sei."
+      },
+      {
+        "minuto": "43:24",
+        "segundos": 2604,
+        "autor": "@samuelmacedo4568",
+        "likes": 0,
+        "texto": "43:24 Aqui ele e posto a prova a defender o suposto trabalhador inglorio (Gustavo), o que ele faz ?   - Tem que perguntar pra ele la, nao tenho nada haver com isso daí, ta ok ? -nando moura"
+      },
+      {
+        "minuto": "45:21",
+        "segundos": 2721,
+        "autor": "@madeira-x1r",
+        "likes": 0,
+        "texto": "45:21 Uma simples observação me fez rir com a resposta desesperada do Nando: \"Quer ver meu celular?\" Petry: \"Nando, eu não tenho tempo agora pra ver tudo\"\nNando, o lobo solitário que não tem grupo mas estava no grupo diz"
+      },
+      {
+        "minuto": "46:06",
+        "segundos": 2766,
+        "autor": "@samuelmacedo4568",
+        "likes": 0,
+        "texto": "46:06  Estou sozinho?  Pobre professor de musica que e uma pessoa publica com um canal que da 300/400 mil viws por video que juntou alguns doidos que aparentemente tentaram planejar a morte do renan. Ta sozinho bb ? ownt"
+      },
+      {
+        "minuto": "46:07",
+        "segundos": 2767,
+        "autor": "@rafaelmagro3658",
+        "likes": 0,
+        "texto": "46:07 lá ele"
+      },
+      {
+        "minuto": "46:16",
+        "segundos": 2776,
+        "autor": "@Castledurden",
+        "likes": 2,
+        "texto": "PUTZ Nando, esse momento aqui voce me perdeu 46:16 estava tudo bem ate este momento de pura manipulação emocional, percebam atentamente ele zoando o amigo e derrepente ele diz que o amigo falou que pensou em se m4tar... "
+      },
+      {
+        "minuto": "46:16",
+        "segundos": 2776,
+        "autor": "@Castledurden",
+        "likes": 2,
+        "texto": "PUTZ Nando, esse momento aqui voce me perdeu 46:16 estava tudo bem ate este momento de pura manipulação emocional, percebam atentamente ele zoando o amigo e derrepente ele diz que o amigo falou que pensou em se m4tar... "
+      },
+      {
+        "minuto": "47:00",
+        "segundos": 2820,
+        "autor": "@allanchyaromont7905",
+        "likes": 0,
+        "texto": "47:00 - \"O gustavo é meu amigo? Ele só vai lá em casa me mostrar uns documentos\" kkkkkkk o cara já tá jogando o amigo na vala, pra depois dizer wue não tem nada a ver com ele, sendo que claramente é um \"parceiro de negóc"
+      },
+      {
+        "minuto": "48:23",
+        "segundos": 2903,
+        "autor": "@otaldopeu",
+        "likes": 3,
+        "texto": "48:23, cada mínima menção que ouço do Vilella na internet (aqui incluso) sinto mais nojo da persona dele. Péssimo profissional e mercenário, dá palco pra maluco sem o mínimo pudor."
+      },
+      {
+        "minuto": "48:35",
+        "segundos": 2915,
+        "autor": "@Qetuo1000",
+        "likes": 0,
+        "texto": "48:35 ihhhhh Vilella estava querendo que o Nando fosse primeiro no podcast dele. Agra Vilela está de birra com o Nando 😂😂😂😂"
+      },
+      {
+        "minuto": "48:54",
+        "segundos": 2934,
+        "autor": "@williamfalcao143",
+        "likes": 0,
+        "texto": "48:54 ele quase falou paulada 😂😂😂"
+      },
+      {
+        "minuto": "50:38",
+        "segundos": 3038,
+        "autor": "@samuelmacedo4568",
+        "likes": 0,
+        "texto": "50:38 Ele tem um irmao procurador da justiça"
+      },
+      {
+        "minuto": "51:51",
+        "segundos": 3111,
+        "autor": "@kimslash",
+        "likes": 1,
+        "texto": "51:51 \"bucholini\" me quebrou demais"
+      },
+      {
+        "minuto": "53:20",
+        "segundos": 3200,
+        "autor": "@felipelima8261",
+        "likes": 0,
+        "texto": "53:20 Melhor novela não há 😂😂😂😂😂😂"
+      },
+      {
+        "minuto": "54:07",
+        "segundos": 3247,
+        "autor": "@JamyASMR",
+        "likes": 1,
+        "texto": "54:07 sim. Eles queriam que a Glenda fosse de arrasta. A Glenda tem depressão e estava muito mal desde a saída do mbl quem acompanha as lives dela sabe disso. E no próprio vídeo eles repetem várias vezes q ela estava “ e"
+      },
+      {
+        "minuto": "54:12",
+        "segundos": 3252,
+        "autor": "@matheuscortelettidelfino5852",
+        "likes": 2,
+        "texto": "54:12 → o Áudio dela foi tirado de contexto;\n54:19 → eu não vi nada, não sei de nada, sou só um professor de música."
+      },
+      {
+        "minuto": "54:19",
+        "segundos": 3259,
+        "autor": "@matheuscortelettidelfino5852",
+        "likes": 2,
+        "texto": "54:12 → o Áudio dela foi tirado de contexto;\n54:19 → eu não vi nada, não sei de nada, sou só um professor de música."
+      },
+      {
+        "minuto": "54:51",
+        "segundos": 3291,
+        "autor": "@OrdoVector",
+        "likes": 0,
+        "texto": "54:51 é aceleracionismo militante. Mas eu vou fazer esse documentário ainda. Vocês estão MUITO por fora"
+      },
+      {
+        "minuto": "54:57",
+        "segundos": 3297,
+        "autor": "@israelestadoilegitimo",
+        "likes": 2,
+        "texto": "54:57 Caras, nao tem dificuldade, MBL é puramente Fascista, eles sabem, eles gostam e quem conhece sabe, so não vão declarar isso publicamente, pelo menos não por agr em eleição. mas dps que passar e o Renan ve o termome"
+      },
+      {
+        "minuto": "55:17",
+        "segundos": 3317,
+        "autor": "@matheuscortelettidelfino5852",
+        "likes": 2,
+        "texto": "55:17 → Petry: 'curtis yarvin se diz Judeu.... '  | Bafo Moura: 'O Gustavo discorda, ele diz que não é judeu' . Ou seja, dane-se o que a pessoa diz ser, o que importa é o que um imbecil me disse e eu quero acreditar. :fa"
+      },
+      {
+        "minuto": "55:30",
+        "segundos": 3330,
+        "autor": "@GuiSousa_2009",
+        "likes": 2,
+        "texto": "55:30 essa entrevista foi muito BASED mesmo..."
+      },
+      {
+        "minuto": "55:30",
+        "segundos": 3330,
+        "autor": "@joaofilipperr",
+        "likes": 0,
+        "texto": "55:30 O Nando Moura vê estrelinha quando ouve essa palavra"
+      },
+      {
+        "minuto": "55:30",
+        "segundos": 3330,
+        "autor": "@WandersonAloli",
+        "likes": 2,
+        "texto": "No minuto 55:30 quase morri kkkkkk\nBased, based, basedkkkkkk"
+      },
+      {
+        "minuto": "55:31",
+        "segundos": 3331,
+        "autor": "@PauloHenrique-v1b1g",
+        "likes": 0,
+        "texto": "55:31 Enquanto no cinema temos o Senhor Cinema \n✋🏽😮✋🏽\nNo YouTube, agora temos o Senhor Based \n😎👊🏽. kkkkkkk"
+      },
+      {
+        "minuto": "55:37",
+        "segundos": 3337,
+        "autor": "@hashiryazin",
+        "likes": 0,
+        "texto": "55:37🤣"
+      },
+      {
+        "minuto": "55:40",
+        "segundos": 3340,
+        "autor": "@BillGunslinger",
+        "likes": 0,
+        "texto": "Em 55:40 o Nando Moura fala em um podcast que ele tem vontade de esmurrar o Curtis Yarvin. Isso significa que ele está premeditando uma agressão, que ele é perigoso? Precisa ser investigado? Muita gente gostaria de ver o"
+      },
+      {
+        "minuto": "55:41",
+        "segundos": 3341,
+        "autor": "@arthurvinicius6835",
+        "likes": 0,
+        "texto": "55:41 \nHAHAHAHAHAHAHAHAHAHA"
+      },
+      {
+        "minuto": "55:53",
+        "segundos": 3353,
+        "autor": "@jaderZK",
+        "likes": 0,
+        "texto": "55:53 , bianca rindo kkkk"
+      },
+      {
+        "minuto": "56:35",
+        "segundos": 3395,
+        "autor": "@juniorsulas2329",
+        "likes": 0,
+        "texto": "56:35 Nando diz q não eh sobre o ponto do the falic man e o artigo da jaccuzi mas “após o áudio do Arthur, percebe-se q tem público pra tudo” e daí “o projeto de poder e mudar a linha ideológica” eles entenderam q vale a"
+      },
+      {
+        "minuto": "57:04",
+        "segundos": 3424,
+        "autor": "@amaralcoma",
+        "likes": 1,
+        "texto": "Alguém tem esse vídeo que o Nando cita nessa parte? \nEu vi esse vídeo na época nos canais deles próprios na época que ainda seguia. \n\nFoi esse vídeo que me fez deixar de apoiar o MBL e eu gostaria de compartilhar com pes"
+      },
+      {
+        "minuto": "57:31",
+        "segundos": 3451,
+        "autor": "@douglasDougletys",
+        "likes": 0,
+        "texto": "57:31 se a rede social é confiscada , e é o coletivo que está pro de trás dela , o que nos resta a dizer é.... Quem curtia as postagens com a rede do Ben pontes heim ??? Quem é Emmanuel??????"
+      },
+      {
+        "minuto": "57:50",
+        "segundos": 3470,
+        "autor": "@eitamarquinhos",
+        "likes": 0,
+        "texto": "57:50 \"Eles se tornaram aquilo que o pessoal da esquerda sempre dissem que eles eram... Talvez sempre tenham sido.\""
+      },
+      {
+        "minuto": "57:53",
+        "segundos": 3473,
+        "autor": "@tkgdfrdptrnk2017",
+        "likes": 0,
+        "texto": "57:53 - o problema dos comunista é estarmos certos cedo demais. \n\nNa hora que a gente fala tiram a gente de maluco, histérico e mimizento..."
+      },
+      {
+        "minuto": "57:53",
+        "segundos": 3473,
+        "autor": "@lucaslopesf",
+        "likes": 0,
+        "texto": "57:53 Por quê será, né? Esse projeto político sempre ficou claro pra quem conhece a história das guerras ideológicas do século XX."
+      },
+      {
+        "minuto": "57:55",
+        "segundos": 3475,
+        "autor": "@hardestever2797",
+        "likes": 0,
+        "texto": "57:55\nQ loucura né, talvez a esquerda tivesse certa😂😂😂"
+      },
+      {
+        "minuto": "58:35",
+        "segundos": 3515,
+        "autor": "@AnLiFernandes",
+        "likes": 1,
+        "texto": "58:35 é exatamente isso"
+      },
+      {
+        "minuto": "59:00",
+        "segundos": 3540,
+        "autor": "@viniciusfontes5444",
+        "likes": 3,
+        "texto": "59:00 momento em que o Nando praticamente desenha uma coisa muito importante: \"Se serve a eles tudo bem, pois tudo dentro do partido e nada fora do partido.\". Durante a segunda guerra isso acontecia! Houveram diversos Ju"
+      },
+      {
+        "minuto": "59:00",
+        "segundos": 3540,
+        "autor": "@SilverAphelion",
+        "likes": 1,
+        "texto": "Petry encurralou o Nandinho em 59:00 quando disse sobre ter colaboradores udeus,  e AGORA pela primeira vez o Nando admite extensivamente que não são nazistas. Ótimo trabalho Petry so deixar falar."
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.644,
+    "h_char_mediana": 3.97,
+    "abaixo_limiar_sintetico": 477,
+    "reacao_afetiva_sem_conteudo": 251
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgzhyLxZe5AqQfUZCHl4AaABAg",
+        "author": "@arthurpetry77",
+        "author_id": "UCEi4mIXHbqrEGsLoywqKi5g",
+        "text": "Galera, o meu canal estava bloqueado pelo YouTube por causa de falsas denúncias e eu fiquei 7 dias sem poder postar nada. Me ajude a reerguer o canal deixando um comentário e um like aqui nesse vídeo!",
+        "likes": 6400,
+        "timestamp": 1790524800,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgyLpO6qxkx6hlYcqI14AaABAg",
+        "author": "@podcast3irmaos",
+        "author_id": "UC6iiSl-DJQF5t_YttyUZX6Q",
+        "text": "Parabéns pela conversa",
+        "likes": 2200,
+        "timestamp": 1790532000,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "Ugy0HH2brlPQjdIieuh4AaABAg",
+        "author": "@alexandremiranda4017",
+        "author_id": "UCDfisdQNcquoyM1jeSAobyQ",
+        "text": "Arthur Petry é o nosso Arthur Petry brasileiro",
+        "likes": 2200,
+        "timestamp": 1790528400,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgxQr_UgWvB_sA5M6cF4AaABAg",
+        "author": "@miltonnasciment",
+        "author_id": "UC_RMO-5d-tyZRVg-E_cHKPg",
+        "text": "\"Tira o Phallicman, tira o Curtis Yarvin. Imagina uma padaria\"",
+        "likes": 2100,
+        "timestamp": 1790532000,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "Ugz9i_jTXS0GfTemznR4AaABAg",
+        "author": "@Shiyu_Joe",
+        "author_id": "UCuxfBT9PuGG9jCkoIh7tJrA",
+        "text": "Petry, ignora tudo isso e imagina uma padaria...",
+        "likes": 1300,
+        "timestamp": 1790524800,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgzqtJ4suDDk9IcqzrZ4AaABAg",
+        "author": "@Mateus.Santos.A",
+        "author_id": "UC34SQ_5meIPJkbLBOsig0Rw",
+        "text": "O Missão é um partido? Pensei que fosse uma padaria.",
+        "likes": 1200,
+        "timestamp": 1790528400,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgzRSzr5ASTJ7HcDqQ14AaABAg",
+        "author": "@tiago1998",
+        "author_id": "UCD74TTzjUy5E7Ee9gjfUA0Q",
+        "text": "é igual ver um crossover entre Batman e homem aranha",
+        "likes": 1200,
+        "timestamp": 1790521200,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgxcspkYYd1FsQQntfx4AaABAg",
+        "author": "@skywtfzz",
+        "author_id": "UCN0JXUQjKzFQGQ2WUbSB8zg",
+        "text": "Petry extraiu muito bem o que o Nando está denunciando. Parabéns!",
+        "likes": 1000,
+        "timestamp": 1790539200,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgyS7NywMEMPXkh86VV4AaABAg",
+        "author": "@Wellingthom",
+        "author_id": "UCGUz_rgvc7Ugsh1kH4he_Cg",
+        "text": "O MBL e fezes purissima , 100% de pureza",
+        "likes": 975,
+        "timestamp": 1790521200,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgzlPLphiE3Taa-Pl7Z4AaABAg",
+        "author": "@domrafael9262",
+        "author_id": "UCAZN0VcrE_ZEOfw-BruCBoA",
+        "text": "Certamente essa entrevista será  melhor que a do Flow e a dos 3 Irmãos! O Petry é um baita entrevistador. PQP!",
+        "likes": 965,
+        "timestamp": 1790524800,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgxyL1ZoWdLeEl26bhZ4AaABAg",
+        "author": "@anauzda",
+        "author_id": "UC-jyLE_dRcqqE7Qjb8XGedQ",
+        "text": "Esse foi o melhor podcast que o Nando participou, o Petry sabe conduzir a entrevista muito bem, sensacional!!!",
+        "likes": 870,
+        "timestamp": 1790542800,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgyE4QAr-kn3zzBuvxt4AaABAg",
+        "author": "@CortePoliticoBRA",
+        "author_id": "UC5HEHC2Ds5NYIVOqeHQBSXw",
+        "text": "Vou ter que assistir no 2x, pra terminar antes de cair",
+        "likes": 865,
+        "timestamp": 1790524800,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgyZSeSKisNSsiwounV4AaABAg",
+        "author": "@SwaggerjLOL",
+        "author_id": "UCgEYlOPTk0fi9rKm0cj6dVw",
+        "text": "Bizarro como a qualidade do audio do petry é absurdamente superior do que qualquer outro podcast",
+        "likes": 623,
+        "timestamp": 1790524800,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgyYNDIj119NP7UTtq14AaABAg",
+        "author": "@joaolobo.brazil",
+        "author_id": "UCZzqxnspdIPNSXKlgU-TXPw",
+        "text": "Pago a assinatura do Patreon e cada vez mais vale a pena. A entrevista foi do CARALHO. Parabéns, Petry! Valeu demais!",
+        "likes": 532,
+        "timestamp": 1790524800,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgzfQp0RVn6H6Utbtzd4AaABAg",
+        "author": "@matheuscortelettidelfino5852",
+        "author_id": "UC-_XjWnZBqcUbLEyR66MfSg",
+        "text": "Inegável, Petry se preparou MUITO MAIS que Flow e Três Irmãos. Pelo menos fez alguma pergunta que colocou o Nando em posição de explicação.",
+        "likes": 492,
+        "timestamp": 1790528400,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgwyDID4PDRwOhD-B4Z4AaABAg",
+        "author": "@Bashar-Essassani",
+        "author_id": "UCFmm07By1zjEZ_hjt50ei-Q",
+        "text": "O problema do MBL é falar as merdas, fazer as merdas, e depois não querer que seja divulgado.",
+        "likes": 456,
+        "timestamp": 1790524800,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgyOMhedgdOgTFO9ygR4AaABAg",
+        "author": "@PerfumeDeMalocaEhDinheiro",
+        "author_id": "UCbVDsL42Bz3kUAzbpWwPgaA",
+        "text": "Eu ODEIO podcast, não consigo suportar 2 horas de conversa paralela, mas ESSE VÍDEO é importante, eu vou ver inteiro AGORA",
+        "likes": 452,
+        "timestamp": 1790521200,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgwLexk6luXnzz1TkiF4AaABAg",
+        "author": "@Guftte",
+        "author_id": "UCZdqEAGThRHEPJ-_Ql4omuQ",
+        "text": "Mentir ele não mentiu.\nQuestionou político é chamado de maluco.",
+        "likes": 409,
+        "timestamp": 1790524800,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "Ugxrq_EBn6Ct8MlyHLV4AaABAg",
+        "author": "@joaoneto8266",
+        "author_id": "UCp4_C1l3xmfJzweYotTb5Lw",
+        "text": "Galera pra quem não assistiu tudo ainda é o seguinte: Tira o Nando, tira o Petry, tira o Mérito, tira o phalic Man, tira os microfones, tira as câmeras, tira o estúdio, o assunto... Ignora tudo. Agora... Imagine uma padaria!",
+        "likes": 405,
+        "timestamp": 1790532000,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgwAGFabgAnrDlhk9eF4AaABAg",
+        "author": "@lucasreis1786",
+        "author_id": "UCdTprDhgvwM9in864AMnvkg",
+        "text": "Esquece isso Nando, imagina uma padaria 🥖",
+        "likes": 391,
+        "timestamp": 1790524800,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgwRdWQInVPSYmsSIFV4AaABAg",
+        "author": "@GustavoTolentin",
+        "author_id": "UCFxTcNhgMJAxC_ORJo9Wjdg",
+        "text": "Isso é muito sério, a galera tá subestimando muito esse pessoal do Missão.",
+        "likes": 371,
+        "timestamp": 1790539200,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgwthlTKlP02-6kP_fV4AaABAg",
+        "author": "@Matheus-cz4yp",
+        "author_id": "UCWO8GaZe3COQdlacxN-e3EA",
+        "text": "Eu acho o Nando Moura muitas vezes moralista demais, mas todas essas coisas do MBL a galera tem que levar mais a sério, toda vez que o Arthur Do Val, Renato e o Renan são confrontados, nunca vi eles responderem direito essas acusações, sempre é relativizando alguma coisa pra levar quem os questina numa conversa que não faz o menor sentido",
+        "likes": 272,
+        "timestamp": 1790542800,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgwJwQhgCJw5hj_DXcJ4AaABAg",
+        "author": "@alemdasconquistas9059",
+        "author_id": "UCu5QuZ3T_EBVU-mT2Jhd2EQ",
+        "text": "Essa entrevista tinha que ter sido numa padaria",
+        "likes": 267,
+        "timestamp": 1790524800,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgwN1JgkEniTDYnxvBZ4AaABAg",
+        "author": "@douglas0rl",
+        "author_id": "UCcCPDLqxMkwZqJTMe8b0jMw",
+        "text": "MEU DEUS! ARTHUR x NANDO, era isso que eu precisava pra almoçar!",
+        "likes": 256,
+        "timestamp": 1790521200,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgyIguTnCJQ51x42PYh4AaABAg",
+        "author": "@musruiz",
+        "author_id": "UCevX_d5cKXygVqOEZN_NrQQ",
+        "text": "Eu não tinha planejado ver podcast hoje. Este, contudo, é imperdível.",
+        "likes": 251,
+        "timestamp": 1790528400,
+        "parent_id": "root",
+        "is_reply": false
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgzeAYOWb-otkVtUHAd4AaABAg",
+        "author": "@Gabriel_c-k1n",
+        "author_id": "UCTSaFoTuBx93X77FcqaTqrw",
+        "text": "8:25 eu não consigo entender a resistência de algumas pessoas a aceitar a ideia de que talvez os caras que andam como nazistas, falam como nazistas, se portam como nazistas e pensam como nazistas\ntalvez\nsejam\nnazistas",
+        "likes": 246,
+        "timestamp": 1790532000,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgzPrY1LHJ5pLyIkkSd4AaABAg",
+        "author": "@RodrigoZoppellaro",
+        "author_id": "UC9SYoQ3h4sTst68cLzufLYg",
+        "text": "40:47 O foda é que nada que os caras mostram convence  nunca. O mano fala literalmente MAT.. e o Nando vem de malabarismo interpretando que poderia ser pra matar o projeto de poder kkkkkk\n\nEu nunca vi o Nando durar com amizade de internet, absolutamente ninguém sobrou.\n\nAcho que o que mais ele continua \"\"\"amigo\"\"\" é o Fábio Lima que ele só parou de falar sobre e o canal do cara não tem opinião de nada, só música. De resto, desde 2014 não sobrou ninguém com o cara, absolutamente ninguém.\n\nEu realmente fico curioso com a galera que acompanha cegamente. \n\nVocês conhecem alguém na vida real que brigou com todas as pessoas com quem tinha proximidade nos últimos 10 anos estando na mesma classe social, financeira e hierárquica, e essa pessoa que estava certa e não os colegas e amigos que se afastaram no caminho?\n\nNa minha realidade, pelo menos, todo mundo concorda de forma unânime que essas pessoas que se isolaram é quem estavam com algum problema.\n\nA impressão que dá é que o Nando sempre vai pulando e quebrando de galho em galho. Em 2 anos vamos ver o que o ele vai tá falando do Petry, Igor e 3 irmãos. Espero que não dê muita merda pra eles, pois gosto dos 3.",
+        "likes": 9,
+        "timestamp": 1790535600,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "Ugxs6k1It8ErUXbGyox4AaABAg",
+        "author": "@Coradini_",
+        "author_id": "UCvdtVQ8VyktHXONCaBv-GfA",
+        "text": "13:09 titulo correto da materia \"Influenciador neonazista abre portas para o MBL nos Estados Unidos\" primeiro trecho da noticia \"Um influenciador neonazista tem trabalhado para aproximar o Missão, partido do MBL, a líderes da extrema-direita norte-americana.\"",
+        "likes": 5,
+        "timestamp": 1790542800,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "Ugw0LyrBwIoSslhtiTF4AaABAg",
+        "author": "@lucasjesus726",
+        "author_id": "UCo7xmofB0elEPbL69c9eVJg",
+        "text": "31:00min foi exatamente assim que eu fui abordado no terminal santo amaro, quando pressionei ele o cara sumiu isso já tem uns 2 anos",
+        "likes": 5,
+        "timestamp": 1790539200,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgyZ1TqCTjm5tcSDO494AaABAg",
+        "author": "@SilverAphelion",
+        "author_id": "UChiaf_IEmx39mr98bC6xaow",
+        "text": "39:24. Olha ai ele falando que pessoas são mais soltas e falam merda entre amigos kkkkkkkkkkkk oq justamente ele usa pra atacar o mbl. Interessante que depois ele fala como eles operam editando conversas coisa que ele faz tbm.",
+        "likes": 4,
+        "timestamp": 1790528400,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "Ugx9J37GXhknMY6UvoJ4AaABAg",
+        "author": "@viniciusfontes5444",
+        "author_id": "UCcUvUWUODplFPFB-FS0SZHA",
+        "text": "59:00 momento em que o Nando praticamente desenha uma coisa muito importante: \"Se serve a eles tudo bem, pois tudo dentro do partido e nada fora do partido.\". Durante a segunda guerra isso acontecia! Houveram diversos Judeus que lutaram pela Alemanha sem saber toda a extensão da perseguição ou acreditando que sua bravura militar os protegeria. No entanto, à medida que a guerra avançava e o Holocausto se intensificava, muitos acabaram sendo expulsos das forças armadas ou enviados para campos de trabalho forçado pelo próprio regime nazista.\nEntão não se pode deixar enganar por causa de alguns artigos se esse mesmo cara flerta com essas ideologias. Isso deveria ser óbvio, você não é o que você fala, você é o que você faz! O artigo é como falar, flertar e conviver com quem tem essas ideologias, isso é fazer e é perigoso.",
+        "likes": 3,
+        "timestamp": 1790568000,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgxaPyywpYSuhi1NLvR4AaABAg",
+        "author": "@lipexzk",
+        "author_id": "UCYQpvl8t347dygt8c0kyieA",
+        "text": "31:36 pior que no contrato estava escrito exatamente assim. Fui um coletor, um dos mais eficientes em gestão tempo/assinatura, aparecendo por vezes no mural da nacional inclusive.",
+        "likes": 3,
+        "timestamp": 1790564400,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgzvVVaBw1UmRS2lKqF4AaABAg",
+        "author": "@otaldopeu",
+        "author_id": "UCkKroXVExN_qHsu6ev6HuOA",
+        "text": "48:23, cada mínima menção que ouço do Vilella na internet (aqui incluso) sinto mais nojo da persona dele. Péssimo profissional e mercenário, dá palco pra maluco sem o mínimo pudor.",
+        "likes": 3,
+        "timestamp": 1790557200,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgwMMEE_jzWumY0xt4t4AaABAg",
+        "author": "@EduardoAlves-kz7zs",
+        "author_id": "UCaXpGmFyqHThIpnjcYBxaGg",
+        "text": "19:30 Muito importante esse ponto que o Petry cita.. a militancia do partido reflete o que o partido é. Se esses caras te atacam não é por acaso, os caras do mbl fomentam e apoiam isso em seus grupos privados e através de influenciadores, se eles realmente fossem \"bonzinhos\" colocariam sua militância na linha.. esses caras só não derramaram sangue ainda por que ficaria muito evidente, mas se caso chegarem ao poder as mascaras vão cair muito rápido!",
+        "likes": 3,
+        "timestamp": 1790542800,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgyA2VIYjJA0FOCIHMF4AaABAg.AbHrSjH0bnFAbHuTCfzCes",
+        "author": "@mr.jakeextueen1676",
+        "author_id": "UCFqvN0_yHl_2YSPhtmdIe_w",
+        "text": "a não amigo, e porque aqui mesmo o contexto e diferente, tem um video no canal dele mostando videos e ele também mostrou o documento, la e prova fisica, aqui foi mais uma entrevista no caso. Esse caso do manuel e do Ian esta sim confirmado dentro de um documento de processo pelo advogado do próprio MBL que menciona o nome de Ian e Emanuel como donos da conta de the phalic man e outra com a qual eu não consigo me recordar agora. Essa live aqui e mais um recape mesmo; Eu não vou ficar dizendo \"MBL ta errado\" ou \"Nando moura ta errado\" os fatos não dizem o que eu penso, leo falando de aborto, Arthur dizendo que vai televisiona matando uma pessoa, ta tudo em  video, e bizarro; mas e legitimo, eu vi os conteudos da epoca. Eu não preciso gostar do Nando, ele fala na raiva mesmo e muitas das vezes e oque faz ele perde um pouco de credibilidade e a comunicação rispida dele, mas o cara tem muita prova. — so dando minha opinião, mas caso tenha interesse o video do Nando dando tese a tudo e esse \r\nBOMBA - MBL e o NEONAZISMO 15:18 esse e o minuto que responde a sua pergunta logo acima que você editou; a qual responde quem e Emanuel e também oque ele é",
+        "likes": 2,
+        "timestamp": 1790575200,
+        "parent_id": "UgyA2VIYjJA0FOCIHMF4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy0tId7TfKmsosmEnZ4AaABAg",
+        "author": "@renatogonzaga1481",
+        "author_id": "UC3li748Ufb317LgS3Xc0EGw",
+        "text": "36:00 \"felinazi\" auhuhahua...Nando Moura é o mestre dos apelidos",
+        "likes": 2,
+        "timestamp": 1790564400,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgxFse4MCEHpGXJE-sV4AaABAg",
+        "author": "@RobertWilson-mb9no",
+        "author_id": "UCnRllesDXcZL1t7qQFl3hZQ",
+        "text": "32:32 - pior que tem um video do renanplay e sheipado na liberdade e um coletor do missão aborda eles e fala que ta \"montando um partido que vai ajudar os parques\"... quem tiver interessado o nome do video é  \"OLHA COMO SÃO PAULO É MARAVILHOSO\", no minuto 13:11",
+        "likes": 2,
+        "timestamp": 1790557200,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgyikATy9Wr48rVFESx4AaABAg",
+        "author": "@GuiSousa_2009",
+        "author_id": "UCpNsT2qFQiGQY-Kx482OC_A",
+        "text": "55:30 essa entrevista foi muito BASED mesmo...",
+        "likes": 2,
+        "timestamp": 1790553600,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgzH7Zm0f4PxjSszqSV4AaABAg",
+        "author": "@matheushenrique001",
+        "author_id": "UCAaVlKE0Bxfm_N4BtU9adoA",
+        "text": "29:06 Isso é muito verdade. O MBL está disposto a defender (mesmo que mentindo pra atingir esse objetivo) qualquer membro que caia em polêmica.\n\nO Guto Zacarias mentindo para o eleitorado sendo, na campanha, antiab*rto e nos bastidores martelando na cabeça da ex-namorada a induzir um aborto (o que é cr1me) e passando até a localização, todo os membros do MBL pasaram pano e inventaram contexto.\nO Costenaro gastava dinheiro de doação se divertindo no p*teiro e isso só foi exposto porque ele saiu do MBL e foi peitar o Renan na rua pra fazer corte, onde saiu da boca do próprio Renan que ele fazia isso, mas enquanto o Costenaro estava dentro do movimento nada foi exposto.\nO Bisotto chamou o Vini de m*caco ao vivo e os caras do MBL primeiro disseram que ele estava se referindo à palavra \"mona\" só que com \"o\" e depois que a repercussão tava grande disseram que ele não fazia parte do MBL.\nO Ben Pontes, nossa, esse foi protegido demais. Foi pego curtindo e tendo contato com Vick Vanilla e seus posts bigodistas e o MBL disse que era assessor curtindo na conta oficial do Ben, depois disse que o Ben curtiu sem querer e só depois que o Ben quitou por si próprio é que foram assumir que ele havia feito de fato.\n\nEnfim, o MBL se tornou um movimento de seita com elementos extremamente autocráticos onde eles fazem o que quiserem e mentem pra se livrar ou atingir seus objetivos.",
+        "likes": 2,
+        "timestamp": 1790550000,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgwVvGsqB3l_5Yy7eXd4AaABAg",
+        "author": "@israelestadoilegitimo",
+        "author_id": "UCsSjj4A2AQ38bufPuHqLt2g",
+        "text": "54:57 Caras, nao tem dificuldade, MBL é puramente Fascista, eles sabem, eles gostam e quem conhece sabe, so não vão declarar isso publicamente, pelo menos não por agr em eleição. mas dps que passar e o Renan ve o termometro do MBL perante eleição, ele vai despirocar, o partido so consegue agregar adolescente e algns jovens adultos cronicamente viciados na internet e debandados de grupos channers, ilha do bananal, panelinha do bananal, ilha da macacada, 77ch, 4chn br e qualquer outra imundice semelhante, é um partido completamente fascista, trabalhismo, soberania e discurso de odio e morte tem um nome: Facismo\nNao precisa chamar de nazista, nem quase nazi, ou parecido, é so chamar do que é, tem nome, FASCISMO. Bolsonarismo é o Facismo Cuservador inventado pela CIA, misturando evangelicos e neocons. MBL é um partido liberal e fascista, tem de tudo la, liberteen, neocon, ancap, esquerda frustrada, esquerda radical, esquerda liberal, direita cuservadora, direita moderada, catolico, ateu e muitos maçons demolays e qualquer maçonaria de jovem classe media",
+        "likes": 2,
+        "timestamp": 1790550000,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgwVsgMz7XCbTxC9qMJ4AaABAg",
+        "author": "@Castledurden",
+        "author_id": "UCFO8him8KFiQJGhNygTQOMQ",
+        "text": "PUTZ Nando, esse momento aqui voce me perdeu 46:16 estava tudo bem ate este momento de pura manipulação emocional, percebam atentamente ele zoando o amigo e derrepente ele diz que o amigo falou que pensou em se m4tar... 46:16 veja a mudança brusca de comportamento, e o principal é a falha na voz, ele trava por meio segundo antes de falar isso, eu nao sou psicólogo e nem neurocientista, mas o cerebro da uma bugada quando voce esta pensando rapido demais e precisa encaixar uma mentira na historia, o comportamento dele rindo e debochando do amigo para logo em seguida revelar essa informação pesada, foi rapido demais para ele processar a narrativa, perceba que ele esta batendo muito nesta tecla do suic1d1o para poder despertar o gatilho do Petry, e fazer ele simpatizar ainda mais com a historia dele, Nando esta certo nas acusações contra o MBL, mas ele tambem é um mestre na arte da manipulação.",
+        "likes": 2,
+        "timestamp": 1790546400,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "Ugy3NMEcID6o_egOLP94AaABAg",
+        "author": "@Christian.nogueira",
+        "author_id": "UC3m8sOh3GOGUCWHElbY-R0Q",
+        "text": "denuncia:  relatos de integrante coagindo ex companheira a abor4r , \"suposto\" nazism0, \"suposto \"estupr0, se diziam contra o fundão eleitoral agora sugam tudo que podem do fundão eleitoral, Kim kataguri votando a favor do aumento de 35% de  etanol na gasolina junto com o PT, Bem pontes curtindo posts naz1st4s enquanto no partido e sendo acoberto pelo mesmo, audio das ukranianas do Arthur, Marcelo Brigadeiro cofessando diversas vezes em videos e podcasts que levou um ladrao pra ser asass1nad0 por traficantes na boca de fumo, confessou ser ex traficante de drogas em podcast, aplaudem e seguem  Kurts Yarin (quem não conhece só pesquisar no YT e Google), Renan Santos tem postagens ofendendo severamente a igreja e dizendo em tuits \"aborta geral mulhedada e pa* no c* da igreja\",  ingegrantes do MBL chamando ViniJr de \"MONO\" ao vivo,  Renan Santos acusado de estupr0 pela própria ex namorada que foi \"supostamente\" coagida a retirar as denuncias feitas por ela na delegacia só depois de 2 meses ela retirou as denuncias.... etc etc etc etc...    Mas o lixo é o Nando Moura...  \n\n( Lembrai-vos da palavra que vos disse: Não é o servo maior do que o seu senhor. Se a mim me perseguiram, também vos perseguirão a vós; se guardaram a minha palavra, também guardarão a vossa. Joao 15:20\n\nargumentos contra os fatos: Travequeiro, Anão, guerreiro de quarto. Esqueci algum?",
+        "likes": 2,
+        "timestamp": 1790532000,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgzdqneG1LLIAHXavhB4AaABAg",
+        "author": "@marciokvalcante",
+        "author_id": "UCcygIQT0d4PvEjIpSrUR8HA",
+        "text": "22:11 Agora entendi o inicio da treta, o Arthur ousou responder o Nando Moura que entendeu como apito de cachorro, logo são n4z**tas.\nPQP pq não falou isso antes, agora posso descansar em paz!",
+        "likes": 2,
+        "timestamp": 1790532000,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "Ugxz2HRsgZ3iI9L1P-V4AaABAg",
+        "author": "@limaesilva645",
+        "author_id": "UCKzUL6yX-LE-MzjSlVXfYJw",
+        "text": "33:01 fui abordado por duas coletoras com esses questionamentos, messes depois que descobri que era do MBL",
+        "likes": 2,
+        "timestamp": 1790532000,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgyHRzse4UiSqbJrlTZ4AaABAg",
+        "author": "@umatodefezes",
+        "author_id": "UCMWfOgiswzopJ1cJM-JKd8g",
+        "text": "35:59 felinismo hahahaha",
+        "likes": 2,
+        "timestamp": 1790532000,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgwYEdxvWcP8O5Tx5aB4AaABAg",
+        "author": "@WandersonAloli",
+        "author_id": "UCnG_GkVlQTRMvpb1vGoE9Ow",
+        "text": "No minuto 55:30 quase morri kkkkkk\nBased, based, basedkkkkkk",
+        "likes": 2,
+        "timestamp": 1790532000,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "Ugwc3p5SpW86qEkYfdN4AaABAg",
+        "author": "@matheuscortelettidelfino5852",
+        "author_id": "UC-_XjWnZBqcUbLEyR66MfSg",
+        "text": "55:17 → Petry: 'curtis yarvin se diz Judeu.... '  | Bafo Moura: 'O Gustavo discorda, ele diz que não é judeu' . Ou seja, dane-se o que a pessoa diz ser, o que importa é o que um imbecil me disse e eu quero acreditar. :face-green-smiling:",
+        "likes": 2,
+        "timestamp": 1790528400,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "Ugza6kWbjvglaKMYtm54AaABAg",
+        "author": "@matheuscortelettidelfino5852",
+        "author_id": "UC-_XjWnZBqcUbLEyR66MfSg",
+        "text": "54:12 → o Áudio dela foi tirado de contexto;\n54:19 → eu não vi nada, não sei de nada, sou só um professor de música.",
+        "likes": 2,
+        "timestamp": 1790528400,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgzuI_qrPh-lAqztneB4AaABAg",
+        "author": "@feijaotorpedo",
+        "author_id": "UCteo-xaP93fCbhsccE-nM8g",
+        "text": "28:55 KKKKKKKKKKKKKKKKKKKKK",
+        "likes": 2,
+        "timestamp": 1790528400,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgwvaZI3ePj_J9WWJtl4AaABAg",
+        "author": "@danielcavalcante9739",
+        "author_id": "UCXmH0LGfx8iCJRBLXX5ZyuQ",
+        "text": "39:40 quando é um aliado do Mamando, as palavras são só uma expressãozinha, não significam nada\n\nOs gados de batalha não conseguem perceber o quão mau caráter esse cara é? kkkkkkkkkkkkkkkkk",
+        "likes": 1,
+        "timestamp": 1790564400,
+        "parent_id": "root",
+        "is_reply": false
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgzhyLxZe5AqQfUZCHl4AaABAg.AbGNxmHTrKRAbGjEWvUdfY",
+        "author": "@luizfernandolopes4502",
+        "author_id": "UCiETLE9GyZiOeBYOOYPLOFw",
+        "text": " @lpzEmo  kkkkkkkkkkkkkkkkkkkkkkkkk",
+        "likes": 0,
+        "timestamp": 1790535600,
+        "parent_id": "UgzhyLxZe5AqQfUZCHl4AaABAg.AbGNxmHTrKRAbGRJ9ZUdCG",
+        "is_reply": true
+      },
+      {
+        "id": "UgzhyLxZe5AqQfUZCHl4AaABAg.AbGNxmHTrKRAbGm1NtJD6r",
+        "author": "@micolash300",
+        "author_id": "UC9ndPuk-7fbaPaWL0Odje2g",
+        "text": "​ @joelsizano4656 prr para de passar vergonha! Não pode censurar e vem de assédio judicial",
+        "likes": 0,
+        "timestamp": 1790535600,
+        "parent_id": "UgzhyLxZe5AqQfUZCHl4AaABAg.AbGNxmHTrKRAbGRJ9ZUdCG",
+        "is_reply": true
+      },
+      {
+        "id": "UgzhyLxZe5AqQfUZCHl4AaABAg.AbGNxmHTrKRAbGoUjdJaee",
+        "author": "@joaovitorvaladao8",
+        "author_id": "UCRD8HJ8BXQFIBxe63x6XlNw",
+        "text": "​ @joelsizano4656 printei sua cara de NERDOLA",
+        "likes": 0,
+        "timestamp": 1790539200,
+        "parent_id": "UgzhyLxZe5AqQfUZCHl4AaABAg.AbGNxmHTrKRAbGRJ9ZUdCG",
+        "is_reply": true
+      },
+      {
+        "id": "UgzhyLxZe5AqQfUZCHl4AaABAg.AbGNxmHTrKRAbGq9b2P-Ni",
+        "author": "@terioe-qk6xi",
+        "author_id": "UCa4X0S-WgJVom_lkJ9KG-JA",
+        "text": "Vcs acham q ganham popularidade com esse tipo de assedio absurdo? Sério, cara, ​ @joelsizano4656 . Printando? Pqp",
+        "likes": 0,
+        "timestamp": 1790539200,
+        "parent_id": "UgzhyLxZe5AqQfUZCHl4AaABAg.AbGNxmHTrKRAbGRJ9ZUdCG",
+        "is_reply": true
+      },
+      {
+        "id": "UgzhyLxZe5AqQfUZCHl4AaABAg.AbGNxmHTrKRAbGvQHGYDzw",
+        "author": "@TheSandman0666",
+        "author_id": "UCSAhKdpxCJ7TW5NSYKYO4jQ",
+        "text": "​ @joelsizano4656 é a única galera q vem atacar o Petry no momento",
+        "likes": 0,
+        "timestamp": 1790542800,
+        "parent_id": "UgzhyLxZe5AqQfUZCHl4AaABAg.AbGNxmHTrKRAbGRJ9ZUdCG",
+        "is_reply": true
+      },
+      {
+        "id": "UgzhyLxZe5AqQfUZCHl4AaABAg.AbGNxmHTrKRAbGvyXYuzfJ",
+        "author": "@bruino7262",
+        "author_id": "UCRjj5LXE5AmptNS0MLyEirQ",
+        "text": "​ @joelsizano4656 manda pro bigode resolver",
+        "likes": 0,
+        "timestamp": 1790542800,
+        "parent_id": "UgzhyLxZe5AqQfUZCHl4AaABAg.AbGNxmHTrKRAbGRJ9ZUdCG",
+        "is_reply": true
+      },
+      {
+        "id": "UgzhyLxZe5AqQfUZCHl4AaABAg.AbGNxmHTrKRAbH4utaegzN",
+        "author": "@davicarneirodasilvalosada6018",
+        "author_id": "UCD38ByrtcX64S1rjQ7mEIxA",
+        "text": "​ @kellykill2012 o mais provável",
+        "likes": 0,
+        "timestamp": 1790546400,
+        "parent_id": "UgzhyLxZe5AqQfUZCHl4AaABAg.AbGNxmHTrKRAbGRJ9ZUdCG",
+        "is_reply": true
+      },
+      {
+        "id": "UgzhyLxZe5AqQfUZCHl4AaABAg.AbGNxmHTrKRAbGRJVnAns4",
+        "author": "@T-rex-vegano-6k",
+        "author_id": "UClNtdRMHBcZEWB4XruUYqtQ",
+        "text": "Youtube lixo!",
+        "likes": 0,
+        "timestamp": 1790524800,
+        "parent_id": "UgzhyLxZe5AqQfUZCHl4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzhyLxZe5AqQfUZCHl4AaABAg.AbGNxmHTrKRAbGRp5GB3oh",
+        "author": "@AelsonMoura",
+        "author_id": "UCWEB1Fjn9N_mRMgo6YiIIzg",
+        "text": "Petry desapareceu por 7 dias = estava na pica",
+        "likes": 0,
+        "timestamp": 1790524800,
+        "parent_id": "UgzhyLxZe5AqQfUZCHl4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzhyLxZe5AqQfUZCHl4AaABAg.AbGNxmHTrKRAbGT-6OFn_Y",
+        "author": "@rodrigocfguedes",
+        "author_id": "UCGzrZdVIUJ8G_Jz15AjCy4g",
+        "text": "Os botzinhos covardes",
+        "likes": 0,
+        "timestamp": 1790528400,
+        "parent_id": "UgzhyLxZe5AqQfUZCHl4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzhyLxZe5AqQfUZCHl4AaABAg.AbGNxmHTrKRAbGTG6xqAAb",
+        "author": "@el_patolino",
+        "author_id": "UCVTi-4NXUcFLnRaE2u1N98Q",
+        "text": "Tmj petruncio",
+        "likes": 0,
+        "timestamp": 1790528400,
+        "parent_id": "UgzhyLxZe5AqQfUZCHl4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzhyLxZe5AqQfUZCHl4AaABAg.AbGNxmHTrKRAbGXfpaxhb-",
+        "author": "@wcosteiro8690",
+        "author_id": "UCSoCddmcrgB6sQ-HrILWdlQ",
+        "text": "Coisa das oncinhas",
+        "likes": 0,
+        "timestamp": 1790528400,
+        "parent_id": "UgzhyLxZe5AqQfUZCHl4AaABAg",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgywqfW_bVcLZ7zWYk54AaABAg.AbGOOl6f-neAbGX5HuOVXu",
+        "author": "@nobrelucas9515",
+        "author_id": "UCmLb_VAY050JFNefIXKgxNQ",
+        "text": "Me fala objetivamente porque eles são nazistas?",
+        "likes": 0,
+        "timestamp": 1790528400,
+        "parent_id": "UgywqfW_bVcLZ7zWYk54AaABAg.AbGOOl6f-neAbGVkPLKnnT",
+        "is_reply": true
+      },
+      {
+        "id": "UgywqfW_bVcLZ7zWYk54AaABAg.AbGOOl6f-neAbG_JfBNs_I",
+        "author": "@EduNasaros",
+        "author_id": "UCiEX5ZHGpl8iTBEj_i4VlYA",
+        "text": " @nobrelucas9515  Nem preciso dizer. As próprias ações do partido já falam por si.",
+        "likes": 0,
+        "timestamp": 1790532000,
+        "parent_id": "UgywqfW_bVcLZ7zWYk54AaABAg.AbGOOl6f-neAbGVNT43fKc",
+        "is_reply": true
+      },
+      {
+        "id": "UgywqfW_bVcLZ7zWYk54AaABAg.AbGOOl6f-neAbGghqZhs1S",
+        "author": "@nobrelucas9515",
+        "author_id": "UCmLb_VAY050JFNefIXKgxNQ",
+        "text": " @EduNasaros  quais? tipo gastar bastante visilidade no JOTA? Guto, Amanda?",
+        "likes": 0,
+        "timestamp": 1790535600,
+        "parent_id": "UgywqfW_bVcLZ7zWYk54AaABAg.AbGOOl6f-neAbG_JfBNs_I",
+        "is_reply": true
+      },
+      {
+        "id": "UgywqfW_bVcLZ7zWYk54AaABAg.AbGOOl6f-neAbGWVcrRJAX",
+        "author": "@ikolaic",
+        "author_id": "UC51XoTZ8cFH_H7rE6nKz3DQ",
+        "text": "Aquele tempo o cancelamento estava nível hard. Agora estão todos mais calminhos, e a justiça só anda no Brasil com muita pressão polular.",
+        "likes": 0,
+        "timestamp": 1790528400,
+        "parent_id": "UgywqfW_bVcLZ7zWYk54AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgywqfW_bVcLZ7zWYk54AaABAg.AbGOOl6f-neAbGb3NNWkYc",
+        "author": "@lilkayne8609",
+        "author_id": "UC8Afx0pq4h1ZKXTh_Lg5r4Q",
+        "text": "Deve ser pq o partido não é problematico e apenas um esquizo estar fazendo denuncias sem fundamentos nenhum, teu cérebro de ervilha numa pensou nosso ne?",
+        "likes": 0,
+        "timestamp": 1790532000,
+        "parent_id": "UgywqfW_bVcLZ7zWYk54AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgxMk5BFcIwf1AeTxR94AaABAg",
+        "author": "@rafaelravazzani",
+        "author_id": "UCwouXvWKFQpTC_bJEq7Q1ew",
+        "text": "O massa é que o MBL não rebate nenhuma das acusações ou pedem desculpa das merdas que falaram e fizeram. Eles só atacam o Nando Moura 😂😂😂😂",
+        "likes": 0,
+        "timestamp": 1790524800,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "Ugzcq-qczLzByoFsaVp4AaABAg",
+        "author": "@guloso-random",
+        "author_id": "UCNUBvhS4ScbTkiAo16VgLjw",
+        "text": ".... \" vamos\n pensar em uma padaria ... ! \"",
+        "likes": 0,
+        "timestamp": 1790524800,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgxixsvmT9NJPl6dafZ4AaABAg",
+        "author": "@JoãoVictorFerreira-v1i",
+        "author_id": "UCVvrpesME8SrEeM6YYak6Fg",
+        "text": "23:59 nós não tínhamos tido relação aquele dia.\n\n00h nós tivemos relação e ela é louca.",
+        "likes": 0,
+        "timestamp": 1790524800,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgzXrNdoOJvhULxGCA94AaABAg",
+        "author": "@intransition8548",
+        "author_id": "UCPNLoECP3fMl_Ip6E4qoLZg",
+        "text": "Sera que as felinas vao derrubar esse video tbm ?",
+        "likes": 0,
+        "timestamp": 1790524800,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgwoQICBScK9t5kydkV4AaABAg",
+        "author": "@juanpatrick6018",
+        "author_id": "UCZrPj2Hwmqgkyor09scXJag",
+        "text": "Cuidado pra não se matar no meio da entrevista",
+        "likes": 0,
+        "timestamp": 1790524800,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgzV1sSctv0t42A0pbZ4AaABAg",
+        "author": "@HenriqueCamargo-rj8nt",
+        "author_id": "UCRM8EaLN1VmYH6ZT3Zlvfrg",
+        "text": "Boa",
+        "likes": 0,
+        "timestamp": 1790524800,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgwwUaYIvB4m75Nf1t94AaABAg",
+        "author": "@JhonKaleb6",
+        "author_id": "UCKnIcvEEw6S0zYCNHNouLvw",
+        "text": "Imagina o phallicman na padaria",
+        "likes": 0,
+        "timestamp": 1790524800,
+        "parent_id": "root",
+        "is_reply": false
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "Ugy4l39BQRtEb85imRt4AaABAg",
+        "author": "@victorartuzi",
+        "author_id": "UCYzEz3lFvxOnxbKJipqAVPQ",
+        "text": "Inacreditável como o Nando Moura consegue deslegitimar várias críticas sérias dele, quando ele começa com vitimismo. \n-Essa parte dele ser aliado do Toffoli sempre foi uma piada usando a mesma régua do Nando Moura. O Renato sempre deixou claro que tava usando a régua do Nando Moura pra usar isso de argumento, todo mundo sabe que ele não tem envolvimento com isso.\n-a parte que ele diz que acusam ele de ter ligação com pedófilo e ser canibal, é também usando a mesma régua dele, o pior é que de novo, o Renato deixa claro dizendo: “é óbvio que o Nando não tem envolvimento, mas vamos usar a régua dele contra ele mesmo”. Essa parte do canibalismo foi o junito que colocou o Nando na thumb e chamou ele de canibal, pq o Nando começou a fazer justamente isso no canal dele. Colocou foto da Amanda vetorazzo e escreveu “assassinato, tráfico e prostituicao”, com a Amanda na capa, daí o junito começou a fazer isso com ele.\nA parte do Orlando rindo dele que o Nando não poder ser pai está tirada de contexto, o Orlando ri, aí ele pergunta se aquilo é realmente sério, depois ele mesmo briga com os inscritos e diz que com esse tipo de coisa não tem como fazer brincadeira, é algo mto sério e acaba defendendo o Nando. \nIsso e inúmeras outras coisas que o Nando disse nesse e nos outros podcast são tiradas de contexto ou cortadas. Daí quando a pessoa tem o mínimo de senso e vai ver os dois lado, vê que o Nando cortou e acaba descredibilizando todas as outras críticas que ele tem que poderiam ser importantes",
+        "likes": 11,
+        "timestamp": 1790528400,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgxmPg3sWcq0Njt01mF4AaABAg",
+        "author": "@bezmenovv",
+        "author_id": "UCz-T-OZro6ItLT3l5mHjpHg",
+        "text": "Melhor host de podcast. Perguntas precisas, escuta ative e não interrompe.",
+        "likes": 6,
+        "timestamp": 1790564400,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgxpAYemJqlatH9B3GV4AaABAg",
+        "author": "@SamuraiZ3R0",
+        "author_id": "UC6qc5KJHxcRKLbb8WxL1_Kw",
+        "text": "E agora eu pergunto, onde o Nando Moura mentiu aí ? Pq se vcs forem procurar as informações por conta própria, vc acha, até outros canais comentando. Cara, eu discordo do Nando sobre muitas coisas porém, sobre esse partido esquisito q surgiu e procurando sobre os assuntos q o Nando aborda, eu n consigo discordar dele ! Uma pulga simples q da pra colocar atrás da orelha, como um partido q dizia q n faria uso de dinheiro público, simplesmente caga no discurso histórico e começa a usar , mas assim , usar msm... A história da caixa de papelão q Nando fala , se vcs forem procurar, bicho... É muita grana apenas para caixas de papelão! Então com duas ruas assim se cruzando, começa a ficar muita coisa estranha. Esse Renan Santos é um sujeito inofensivo, pois se trata de um lunático q deve se maturbar lendo o livro de Hitl3r, só q um sujeito desse com poder nas mãos se torna um problema gigantesco.",
+        "likes": 6,
+        "timestamp": 1790539200,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgwyDID4PDRwOhD-B4Z4AaABAg.AbGM_5ufauVAbGuCSxI7KN",
+        "author": "@szairrr",
+        "author_id": "UCOxQQe3EXepcaCjTOxSrUoA",
+        "text": "​​ @Aprimeiraeaultima Tal qual Eng. Leo falando abertamente em um podcast em \"interrompimento da gravidez\" para casos de Síndrome de Down e autismo para que existissem apenas pessoas \"mais e ficientes\" e \"felizes\". Tal qual Ben Pontes, na época ainda afiliado ao MBL, dando likes em posts supremacistas e se associando com a figura do autodeclarado nazista Vicky Vanilla. Tal qual Renan Santos adotando a estética do facismo italiano com um discursinho autoritário batido que qualquer governo facista na história da humanidade já fez. Tal qual o grande lema \"Vamos questionar tudo\" se tornando uma adaptação do mesmo lema de Mussoulini \"Tudo no estado, nada fora do estado, nada contra o estado\" após tomar o poder em 1922 apenas trocando \"Estado\" por \"Partido\".\n\nSe veste como facho, fala igual facho, se organiza igual facho, mas, segundo o seguidor do MBL, não é facho.",
+        "likes": 6,
+        "timestamp": 1790542800,
+        "parent_id": "UgwyDID4PDRwOhD-B4Z4AaABAg.AbGM_5ufauVAbGP4H9m0rU",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz_0C4buX3huJpN7vh4AaABAg.AbGkGIysh6eAbH3BT8Rl1E",
+        "author": "@ZoroEspadachim-f1k",
+        "author_id": "UCG5CmpF5HamJRtn4neDNKgA",
+        "text": "Vcs são loucos, tanto é que agora aparecem essas merdas e eles até usam vcs como desculpa: \" É igual fizeram em 2018, tudo era facismo.\" E agora tem gente não sabe se é exagero ou não graças a vcs.",
+        "likes": 5,
+        "timestamp": 1790546400,
+        "parent_id": "Ugz_0C4buX3huJpN7vh4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy4l39BQRtEb85imRt4AaABAg.AbGVL1UE3QfAbGW-rh4WN3",
+        "author": "@gabrielbatistasilvatic",
+        "author_id": "UCRPJL_9FybVgzfsDBm9e-nQ",
+        "text": "Isso sem contar os processos que o Nando perde e fica em silêncio, inclusive ele perdeu até o processo pro eng leo por incrível q pareça. Nando pode ter boas críticas, mas vc está certo isso aí tira muito crédito dele. Por isso grande parte das respostas dos adversários ele NUNCA reage na íntegra, é sempre cortado, essa do Orlando eu lembro de ver tbm",
+        "likes": 4,
+        "timestamp": 1790528400,
+        "parent_id": "Ugy4l39BQRtEb85imRt4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy_-56Cquf7C87HKXN4AaABAg",
+        "author": "@o_mateuscampos",
+        "author_id": "UCsJ77kmuF6BcK8mzn1VIl0A",
+        "text": "MBL se perdeu no personagem...\n\nTenho minhas dúvidas se tudo isso que o Nando e os gados de batalha estão fazendo serve de alguma coisa porque as felinas estão completamente cegas — ou se fazem de cegas (o mais provável). Tem áudios dos próprios membros do MBL/MISSÃO falando as maiores atrocidades imagináveis e as felinas passando pano; \"erros privados / ele se arrependeu / imagina uma pradaria\"...\n\nPara as felinas que ainda acreditam estarem seguras, pra quem ainda está pensando \"não, o MBL nunca faria nada contra mim\", lembre-se que um projeto autoritário sempre precisa de um inimigo: hoje é o Nando Moura; amanhã vai ser o Petry, Flow, e os 3 Irmãos; uma hora vai chegar em você!\n\n“Primeiro eles vieram buscar os socialistas, e eu fiquei calado — porque não era socialista. Então, vieram buscar os sindicalistas, e eu fiquei calado — porque não era sindicalista. Em seguida, vieram buscar os judeus, e eu fiquei calado — porque não era judeu. Foi então que eles vieram me buscar, e já não havia mais ninguém para me defender.\"",
+        "likes": 3,
+        "timestamp": 1790532000,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgzcWHepRz3OlXPDOKx4AaABAg",
+        "author": "@christianvaixco196",
+        "author_id": "UCaovp8khRDE0Y2AGGMqkHSA",
+        "text": "Petry, você tem que entrevistar o Elias \"Jabor\" que está em campanha como candidato no rio, pesquisa o seu canal, ele é especialista em vários assuntos/aspectos sobre a China, e explica perfeitamente porque a China é socialista e não capitalista, e também o Felipe Durante que conhece muito sobre China e inclusive mora na China, veja o seu canal, no flow deu pra perceber que você não sabe muito sobre China, ainda é manipulado pelas narrativas/propagandas e viéses distorcidos e mentirosos/falaciosos \"ocidentais\". \n\nSerá incrível pra você se informar melhor e de forma real sobre a China, vai mudar totalmente as suas percepções sobre geopolítica e manipulações de informações feitas pelo \"ocidente\" imperialista/colonizador, terrorista e ditatorial etc's.",
+        "likes": 2,
+        "timestamp": 1790568000,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgyZH6QyBnGBczxqCAZ4AaABAg.AbH5Lph4hIOAbHPNqfJXWX",
+        "author": "@viniciusdefreitas7366",
+        "author_id": "UCMe8Z4RS-plx4PONnrMV5mw",
+        "text": " @ruanscherrer  meu Deus velho tu não sabes escrever o português corretamente.\nVolta para escola por favor!\nNem ponto no final da frase tu consegues colocar.\nE só para registro há pedido de investigação sim no Ministério Público e inclusive o Nando Moura já mostrou essas denúncias no canal dele inclusive no momento em que ele sai da delegacia com a denúncia protocolada então não mente.\nAliás quanta burrice tu falastes aí!\nVocê ou qualquer pessoa jamais deve dar espaço para debater com quem você considera um criminoso!\nImagine uma pessoa que esteja envolvido com o tráfico de drogas aí você denuncia essa pessoa e então o acusado te desafia para um debate quem iria nesse debate?\nNão há debate com quem você acusa de crime não existe isso.\nApós uma pessoa verificar o cometimento de uma ilicitude seja ela um ilícito civil ou penal ou o cometimento de crime ou até mesmo um ato infracional praticado por menor o correto é levar essas informações para autoridades competentes e daí em diante será resolvido pela autoridade competente.\nLula (PT), Família Bolsonaro e membros do MBL não devem ter mais espaço algum para falar na TV a situação deles só pode ser resolvida pela Polícia e pelo Ministério Público e nada mais.",
+        "likes": 1,
+        "timestamp": 1790557200,
+        "parent_id": "UgyZH6QyBnGBczxqCAZ4AaABAg.AbH5Lph4hIOAbHM1h6Qb8W",
+        "is_reply": true
+      },
+      {
+        "id": "UgxhLDVAwxiGXBUEmSZ4AaABAg.AbGrbC9wnQQAbGwfGM5y8n",
+        "author": "@o_mateuscampos",
+        "author_id": "UCsJ77kmuF6BcK8mzn1VIl0A",
+        "text": "Apesar do Nando estar completamente surtado no podcast do Flow, acredito que lá ele conseguiu expor melhor todas as contradições e todo o discurso autoritário que o MBL está abraçando atualmente. Então minha recomendação é que você vá pra lá — e aí tenha em mente que as palhaçadas do Nando Moura durante aquele podcast foram com o intuito de chamar atenção para o problema.\n\nTem outros dois vídeos também de um cara chamado Filipe Boni com os títulos de \"Documentário: Curtis Yarvin, a Biografia de um M*rda\" e \"Nando Moura ERROU Sobre o MBL e a Doideira é Mais Absurda\". Sugiro que assista nessa ordem. Lá ele expõe quem é Curtis Yarvin (o \"intelectual\" aplaudido pelo Renan Santos e levado pro congresso do MBL) e dá uma explicada sobre o comportamento atual do MBL.\n\nSe depois desses três vídeos (ou dois, caso você não queira ver o podcast do Flow) você ainda não estiver certo que não deve apoiar o MISSÃO, então não tem mais jeito pra você. Não vou dizer que é uma cópia exata de A Onda porque faz muito tempo que assisti esse filme mas, de fato, lembra muito.",
+        "likes": 1,
+        "timestamp": 1790542800,
+        "parent_id": "UgxhLDVAwxiGXBUEmSZ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwau9dVrffwIjFsfQl4AaABAg",
+        "author": "@matsunoplays",
+        "author_id": "UCYm0uuxv-ybEQiQXhf8KThQ",
+        "text": "O Petry merece receber algum tipo de prêmio pela forma q ele entrevista as pessoas\n\nO cara já entrevistou tanta gente alterada das ideias q hoje ele recebeu um dos manos mais estressados da internet e conseguiu fazer um podcast calmo (na maior parte do tempo) cm ele\n\nDos 3 q eu vi, esse foi o local onde o Nando conseguiu expressar melhor as opiniões dele e n se embolar nos argumentos\n\nAinda acho meio merda qnd ele se altera ou acaba cortando o host, mas a forma q o Petry guia a entrevista faz isso acontecer menos. Parabéns!",
+        "likes": 0,
+        "timestamp": 1790557200,
+        "parent_id": "root",
+        "is_reply": false
+      },
+      {
+        "id": "UgzZpM5jYIHc9fbr5Yx4AaABAg.AbHC6gJ203ZAbHV8Sd3sp6",
+        "author": "@WdGDark",
+        "author_id": "UCG52nw7r5LuCnl9uD_YR0aA",
+        "text": "​​ @farmaceuticowillian não mano, meu comentário cortou kkkkkk. Eu discordo de vc pq tipo, eu acompanho o suficiente tanto grupos de direita como grupos de esquerda. É só vc pegar o livro amarelo por exemplo, vc vai ver q n tem nada lá q flerte com nada autoritário ou eugenista. O Renan fala já faz tempos e há MT tempo por exemplo sobre a falta de investimento no nordeste, o cara planeja industrializar e da uma vida digna para as pessoas de lá. Ano passado e esse ano, o cara foi em bairros extremamente pobres que nem a esquerda tradicional nem a direita tradicional pisaram pra saber como é. Vc pode n gostar dos caras e vc tem todo direito de n gostar, mas vc atribuir esses crimes aos caras eu n vou concordar CTG pq tu vê q o próprio monark se ferrou por completo com esses discursos sendo q nitidamente ele n fez de maneira maldosa, mas só por defender algo que é considerado crime na lei brasileira ele teve todas suas contas digitais suspensas. Se isso n aconteceu com qlqr um do MBL sinal que a justiça entendeu que não existe indícios do que vcs imputam aos caras.\nMas eu penso da seguinte maneira, se vc acha q eles são assim, denuncia os caras..se for provado eu vou ser o primeiro a te parabenizar pela coragem e pra te dar razão. Não tenho masculinidade ou ego frágil pra dar razão a uma pessoa educada como você em relação a isso não. Afinal, pra mim, tanto discursos n4z1 e comunistas pra mim tinham que ser crime máximo de internet. Falou de autoritarismo, extremismo e radicalismo, é banimento sem pensar duas vezes e em certos casos até prisão.",
+        "likes": 0,
+        "timestamp": 1790560800,
+        "parent_id": "UgzZpM5jYIHc9fbr5Yx4AaABAg.AbHC6gJ203ZAbHEWqYljLD",
+        "is_reply": true
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@adriel8140",
+        "likes": 3,
+        "h_char": -0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "f"
+      },
+      {
+        "autor": "@juniorcomum",
+        "likes": 2,
+        "h_char": 0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "✌️"
+      },
+      {
+        "autor": "@fellipecatalanoJP",
+        "likes": 1,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "🎉"
+      },
+      {
+        "autor": "@lipyhardy4972",
+        "likes": 1,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "❤"
+      },
+      {
+        "autor": "@manuelrabello6340",
+        "likes": 1,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "🙌"
+      },
+      {
+        "autor": "@Isaac244-i3w",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 2,
+        "emoji_puro": true,
+        "texto": "❤❤"
+      },
+      {
+        "autor": "@caioviann",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "."
+      },
+      {
+        "autor": "@eugenio.macedo",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "❤"
+      },
+      {
+        "autor": "@osanasouza3777",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 11,
+        "emoji_puro": true,
+        "texto": "🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉"
+      },
+      {
+        "autor": "@Kxvvn777",
+        "likes": 0,
+        "h_char": -0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "."
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@DionatanBauer1987",
+        "likes": 1,
+        "h_char": 5.34,
+        "chars": 2644,
+        "emoji_puro": false,
+        "texto": "*NARRADOR, voz de documentário:*\r\n\r\nEra uma vez uma geração de jovens brasileiros...\r\n\r\nEles cresceram.\r\n\r\nLargaram Felipe Neto.\r\n\r\nOlharam no espelho e disseram:\r\n\r\n— Chega! Agora somos adultos!\r\n\r\nE, para provar que finalmente pensavam por conta própria...\r\n\r\nresolveram entrar para um exército.\r\n\r\n*O EXÉRCITO DOS ZUMBIS DO MBL.*\r\n\r\nTUM! TUM! TUM! TUM!\r\n\r\nMarchando em perfeita formação.\r\n\r\n🧟 *LÍDER:*  \r\n— SOMOS CONTRA O FUNDÃO!\r\n\r\n🧟🧟🧟 *TROPA:*  \r\n— SOMOS CONTRA O FUNDÃO!\r\n\r\n🧟 *LÍDER:*  \r\n— QUEM PEGA É SAFADO!\r\n\r\n🧟🧟🧟 *TROPA:*  \r\n— QUEM PEGA É SAFADO!\r\n\r\n🧟 *LÍDER:*  \r\n— QUEM PEGA É OTÁRIO!\r\n\r\n🧟🧟🧟 *TROPA:*  \r\n— QUEM PEGA É OTÁRIO!\r\n\r\n*NARRADOR:*\r\n\r\nE assim eles marcharam.\r\n\r\nUm ano...\r\n\r\nDois anos...\r\n\r\nTrês anos...\r\n\r\nSempre repetindo.\r\n\r\n— Fundão é ruim!  \r\n— Fundão é imoral!  \r\n— Dinheiro público em campanha, jamais!\r\n\r\nTUM! TUM! TUM! TUM!\r\n\r\nAté que, certo dia...\r\n\r\no comandante levantou a mão.\r\n\r\nA tropa inteira parou.\r\n\r\nSilêncio.\r\n\r\n🧟 *COMANDANTE:*  \r\n— Atenção, soldados!\r\n\r\n— Houve uma pequena atualização no sistema.\r\n\r\nOs zumbis se entreolharam.\r\n\r\n🧟‍♂ — Atualização?\r\n\r\n🧟 *COMANDANTE:*  \r\n— Agora nós vamos usar o Fundão.\r\n\r\n*SILÊNCIO ABSOLUTO.*\r\n\r\nUm zumbi deixa o capacete cair no chão.\r\n\r\nCLONC.\r\n\r\n🧟‍♂ — Mas, comandante...\r\n\r\n🧟‍♂ — quem pegava não era safado?\r\n\r\n🧟 *COMANDANTE:*  \r\n— ERA!\r\n\r\n🧟‍♂ — E não era otário?\r\n\r\n🧟 *COMANDANTE:*  \r\n— TAMBÉM!\r\n\r\n🧟‍♂ — Então nós viramos safados e otários?\r\n\r\n🧟 *COMANDANTE:*  \r\n— NEGATIVO, SOLDADO!\r\n\r\n— Nós vamos pegar o Fundão...\r\n\r\n*PARA ACABAR COM O FUNDÃO!*\r\n\r\nOs zumbis ficam alguns segundos processando.\r\n\r\nUm olha para o outro.\r\n\r\nAté que um deles começa:\r\n\r\n🧟‍♂ — Ahhhhhhh...\r\n\r\nOutro:\r\n\r\n🧟‍♂ — Agora faz sentido!\r\n\r\nE imediatamente a tropa volta à formação.\r\n\r\nTUM! TUM! TUM! TUM!\r\n\r\n🧟 *LÍDER:*  \r\n— VAMOS PEGAR O FUNDÃO!\r\n\r\n🧟🧟🧟 *TROPA:*  \r\n— VAMOS PEGAR O FUNDÃO!\r\n\r\n🧟 *LÍDER:*  \r\n— PARA ACABAR COM O FUNDÃO!\r\n\r\n🧟🧟🧟 *TROPA:*  \r\n— PARA ACABAR COM O FUNDÃO!\r\n\r\n🧟 *LÍDER:*  \r\n— MAS CONTINUAMOS CONTRA O FUNDÃO!\r\n\r\n🧟🧟🧟 *TROPA:*  \r\n— CONTINUAMOS CONTRA O FUNDÃO!\r\n\r\n*NARRADOR:*\r\n\r\nE foi assim que os jovens que haviam entrado no exército para mostrar ao Brasil que finalmente tinham aprendido a pensar sozinhos...\r\n\r\ndescobriram uma habilidade ainda mais impressionante:\r\n\r\n*continuar marchando mesmo quando a ordem muda.*\r\n\r\nTUM! TUM! TUM! TUM!\r\n\r\n🧟🧟🧟  \r\n— SOMOS CONTRA!  \r\n— MAS VAMOS PEGAR!  \r\n— PORQUE PRECISAMOS PEGAR!  \r\n— PARA UM DIA NÃO PRECISAR MAIS PEGAR!\r\n\r\nTUM! TUM! TUM! TUM!\r\n\r\n*NARRADOR:*\r\n\r\nE ninguém saiu da formação.\r\n\r\nPorque naquele exército...\r\n\r\nquando o comandante muda de direção,\r\n\r\n*os zumbis não precisam mudar de opinião.*\r\n\r\nBasta virar junto."
+      },
+      {
+        "autor": "@takecerto.oficial",
+        "likes": 0,
+        "h_char": 5.15,
+        "chars": 107,
+        "emoji_puro": false,
+        "texto": "MBL já mandou os bots pro video? cade os cara falando em indiano? \nवामोस क्वेस्टियोनार तूदो, मेनोस ओ एमबीएल"
+      },
+      {
+        "autor": "@andrerangel3553",
+        "likes": 0,
+        "h_char": 5.09,
+        "chars": 251,
+        "emoji_puro": false,
+        "texto": "Lula é BANDIDO, mas dentro do UNIVERSO DO \"TIREI DA MINHA BUNDA\" em que vive esse rapaz. Esse aí foi tão martelado pelo SENSO COMUM, que até hoje reproduz essa falácia. NADO MOURA realmente só faz sucesso ENTRE PESSOAS SEM NÍVEL SUPERIOR. Isso é fato."
+      },
+      {
+        "autor": "@patrickraujo",
+        "likes": 3,
+        "h_char": 5.09,
+        "chars": 881,
+        "emoji_puro": false,
+        "texto": "O MBL/Missão virou tudo o que jurou combater. Quer ver a incoerência? 1) Juravam que nunca usariam dinheiro público, hoje usam o FUNDÃO ELEITORAL. 2) Renan Santos sempre desdenhou da igreja, mas se BATIZOU às vésperas da eleição pra pescar voto cristão. 3) Guto Zacarias banca o antiaborto, mas virou réu após áudios provarem que COAGIU a ex-namorada a abortar. 4) Engenheiro Léo defendeu interromper gravidez de fetos com deficiência por \"INEFICIÊNCIA\". 5) Pregavam liberdade de expressão, mas tentaram CENSURAR o Nando Moura na Justiça (e perderam). 6) Criticavam o Centrão e o voto no \"menos pior\", mas apoiaram RICARDO NUNES, o símbolo do fisiologismo. 7) O Kim Kataguiri votou a favor de BATIZAR A GASOLINA com até 32% de etanol. 8) Subiram no palanque do PT e PSOL pelo impeachment, virando o \"CAMARADA KIM\" da esquerda. Acorda, eleitor! O papel aceita tudo, a realidade não."
+      },
+      {
+        "autor": "@WendelGarcia-ug6wr",
+        "likes": 1,
+        "h_char": 5.06,
+        "chars": 199,
+        "emoji_puro": false,
+        "texto": "14:37 Nando não mencione esse Mau elemento . No PODCAST do Petry é uma ofensa até da tua parte . BROW.     DEIXAR O ROSCA GROSSA/ 👻 DO BOXE. LA NO BURACO QUE AQUELE 🐭 JAMAIS DEVERIA SEQUER TER SAIDO."
+      },
+      {
+        "autor": "@arthurhenriquems",
+        "likes": 1,
+        "h_char": 5.05,
+        "chars": 690,
+        "emoji_puro": false,
+        "texto": "Nando, na época em que era bolsonarista, jogou a irmã do Renan no debate público insinuando que ela era puta na Europa. Agora, mesmo sem conhecê-la, fica conversando com o ex-marido, pedindo documentos e deixando o seu assessor revolver o assunto (NA CABEÇA DOENTIA DELE, COMO NÃO FOI ELE QUEM MANTEVE O CONTATO DIRETO, NÃO TEM NADA A VER COM ISSO. APOSTO QUE SE TIVESSE UM BOM PROVEITO POLÍTICO ESTARIA NO CANAL DELE).\nDica: 90% da classe política comete crimes através de assessores e funcionários. Se o trabalho do Gustavo era articular com outros membros, pegar informações e depois debater e repassar para você, isso não tira sua culpa, você só está agindo através de um intermediador."
+      },
+      {
+        "autor": "@CortesNight",
+        "likes": 0,
+        "h_char": 5.02,
+        "chars": 171,
+        "emoji_puro": false,
+        "texto": "1:10:00 a pessoa pergunta no canal das felinas , quem é the phalic men???\n\nA MILITANTE: \" A CABEÇA DO MEU PAU \" 😅😅😂 quem é Emanuel \" AQUELE Q COMEU TEU ANEL\" 😅😅😅 ai é foda"
+      },
+      {
+        "autor": "@jpbrilhante5373",
+        "likes": 1,
+        "h_char": 5.02,
+        "chars": 176,
+        "emoji_puro": false,
+        "texto": "POR FAVOR! PAREM DE CHAMAR AQUELE RAPAZ ESTRANHO DE PROFESSOR! Não dá. Até que ele mostre vídeos dando aula em outras línguas que não inglês nem português, ele não é professor."
+      },
+      {
+        "autor": "@jpbrilhante5373",
+        "likes": 1,
+        "h_char": 5.02,
+        "chars": 176,
+        "emoji_puro": false,
+        "texto": "POR FAVOR! PAREM DE CHAMAR AQUELE RAPAZ ESTRANHO DE PROFESSOR! Não dá. Até que ele mostre vídeos dando aula em outras línguas que não inglês nem português, ele não é professor."
+      },
+      {
+        "autor": "@kraftmorrison",
+        "likes": 0,
+        "h_char": 5.01,
+        "chars": 79,
+        "emoji_puro": false,
+        "texto": "​ @XxSsLuPXx parabéns , Beraldo INVESTIGADO por lavagem de dinheiro na REFIT!!!"
+      }
+    ]
+  }
+}

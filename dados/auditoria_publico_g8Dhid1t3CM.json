@@ -1,0 +1,922 @@
+{
+  "video_id": "g8Dhid1t3CM",
+  "gerado_em": "2026-11-09 03:34:35 BRT",
+  "total_comentarios": 289,
+  "autores_unicos": 173,
+  "duracao_video_seg": 1778,
+  "curtidas": {
+    "total_likes": 1962,
+    "media": 6.79,
+    "mediana": 1,
+    "maximo": 272,
+    "gini": 0.8622,
+    "pct_zero_likes": 47.1,
+    "concentracao_top5_pct": 43.6,
+    "concentracao_top10_pct": 56.8,
+    "concentracao_top10pct_pct": 77.4
+  },
+  "threads": {
+    "comentarios_raiz": 97,
+    "respostas": 192,
+    "taxa_resposta_pct": 66.4,
+    "raizes_com_resposta": 78,
+    "max_respostas_em_uma_raiz": 25,
+    "top_raizes": [
+      {
+        "raiz_id": "Ugz0jSVSK2kXpw2tqm54AaABAg.AbBTMk-mjUkAbBZCeCjhZM",
+        "autor_raiz": "@Nicholas_SoPires",
+        "respostas": 25,
+        "texto_raiz": " @carloscampos7327  Então tudo tem que ser resolvido com a policia e por ai vai e ponto não é mobilizar pessoas no twitter para falar mau do cara ou qualquer ou"
+      },
+      {
+        "raiz_id": "UgypjLo5OOVtMLDk4j54AaABAg",
+        "autor_raiz": "@bgondar",
+        "respostas": 13,
+        "texto_raiz": "Gente desculpa, o Arthur não é de boa, isso é machismo puro... É de boa porque eles são homens... O pensamento de ir fazer um tur1smo sexual num país com mulher"
+      },
+      {
+        "raiz_id": "UgzYKarK-z7dwmyng9J4AaABAg.AbBMDVVmUHgAbBWSo8gCZd",
+        "autor_raiz": "@joaovitorvaladao8",
+        "respostas": 12,
+        "texto_raiz": "​ @lucasfiorotti2414  imputação de crime com PROVAS e PROVAS vindas do próprio MBL"
+      },
+      {
+        "raiz_id": "UgypjLo5OOVtMLDk4j54AaABAg.AbBTvKhvDVPAbBYRkccV_0",
+        "autor_raiz": "@carloscampos7327",
+        "respostas": 9,
+        "texto_raiz": "De onde você tirou que ele foi fazer turismo sexual. As falas são horríveis, agora imputar crime sem prova é outra coisa."
+      },
+      {
+        "raiz_id": "UgypjLo5OOVtMLDk4j54AaABAg.AbBTvKhvDVPAbBaIts4l1U",
+        "autor_raiz": "@Deimophobos",
+        "respostas": 8,
+        "texto_raiz": " @carloscampos7327  o vazamento de áudio onde ele manda pra amigos onde \"está indo, porque qualquer mulher de beira de esquina é melhor que qualquer balada no B"
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@carloscampos7327",
+        "respostas": 27
+      },
+      {
+        "autor": "@joaovitorvaladao8",
+        "respostas": 15
+      },
+      {
+        "autor": "@bgondar",
+        "respostas": 9
+      },
+      {
+        "autor": "@kita13-y2b",
+        "respostas": 5
+      },
+      {
+        "autor": "@paulagfsoares",
+        "respostas": 4
+      },
+      {
+        "autor": "@LaraLBaquil",
+        "respostas": 4
+      },
+      {
+        "autor": "@vicoturo2",
+        "respostas": 4
+      },
+      {
+        "autor": "@Aprimeiraeaultima",
+        "respostas": 3
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@LaraLBaquil",
+        "comentarios": 4
+      },
+      {
+        "autor": "@gabrielrenanruiz3443",
+        "comentarios": 2
+      },
+      {
+        "autor": "@Joyce.Mulder",
+        "comentarios": 2
+      },
+      {
+        "autor": "@kita13-y2b",
+        "comentarios": 2
+      },
+      {
+        "autor": "@ritasilva9726",
+        "comentarios": 2
+      },
+      {
+        "autor": "@harlan8061",
+        "comentarios": 2
+      },
+      {
+        "autor": "@Marcos_D_L",
+        "comentarios": 2
+      },
+      {
+        "autor": "@ohflordelicadezas3875",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 180,
+      "escarnio": 46,
+      "tecnico": 31,
+      "indignacao": 19,
+      "elogio": 13
+    },
+    "percentual": {
+      "neutro": 62.3,
+      "escarnio": 15.9,
+      "tecnico": 10.7,
+      "indignacao": 6.6,
+      "elogio": 4.5
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 53,
+      "likes_acumulados": 410
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 38,
+      "likes_acumulados": 40
+    },
+    {
+      "ator": "TSE",
+      "mencoes": 16,
+      "likes_acumulados": 30
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 4,
+      "likes_acumulados": 4
+    },
+    {
+      "ator": "Jair Bolsonaro",
+      "mencoes": 2,
+      "likes_acumulados": 4
+    },
+    {
+      "ator": "STF",
+      "mencoes": 1,
+      "likes_acumulados": 7
+    },
+    {
+      "ator": "Flávio Bolsonaro",
+      "mencoes": 1,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 1,
+    "comentarios_distintos": 1,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "09:14",
+        "segundos": 554,
+        "autor": "@d.rodrigues8095",
+        "likes": 1,
+        "texto": "9:14 quero na minha mesa hoje o Partido da Unidade Comunista Intergalatica"
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 4.063,
+    "h_char_mediana": 4.19,
+    "abaixo_limiar_sintetico": 3,
+    "reacao_afetiva_sem_conteudo": 2
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "UgypjLo5OOVtMLDk4j54AaABAg",
+        "author": "@bgondar",
+        "author_id": "UCdmhZCubuNwx0sinBvI606Q",
+        "text": "Gente desculpa, o Arthur não é de boa, isso é machismo puro... É de boa porque eles são homens... O pensamento de ir fazer um tur1smo sexual num país com mulheres vulneráveis de guerra não pode ser normalizado.",
+        "likes": 272,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwFyviDdN-tIduaZX94AaABAg",
+        "author": "@arthurfreitas1807",
+        "author_id": "UCLVP2zU9X7728g2d_IsvI7w",
+        "text": "O Rodrigão é tão bom host que parece que ele quem ta conduzindo o Podcast",
+        "likes": 180,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzYKarK-z7dwmyng9J4AaABAg",
+        "author": "@frajol444",
+        "author_id": "UC4Rz7yItTq0OVOltBw8FNVQ",
+        "text": "o igor tentando amenizar o fato do mbl estar tentando censurar o nando eh engracado kkkkkkkkkk",
+        "likes": 171,
+        "timestamp": 1790355600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz0jSVSK2kXpw2tqm54AaABAg",
+        "author": "@jeffweynne",
+        "author_id": "UCnN83c4ETOWXT7QbzgouRdg",
+        "text": "Vamos questionar tudo....\nMenos o MBL 😂",
+        "likes": 155,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzuytBYXZTFejFJcXl4AaABAg",
+        "author": "@fayradefreya",
+        "author_id": "UCiUT93i7mpKQdAq8OuvgJrg",
+        "text": "Incrível a existência dessa Reunião do Sindicato dos Podcasters de Debate",
+        "likes": 77,
+        "timestamp": 1790370000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxKahLsO_7fttVg9PV4AaABAg",
+        "author": "@dannone-ee",
+        "author_id": "UCnXToaRwkFySxDUZXQm4inw",
+        "text": "Rodrigão foi gigante de falar que ia chamar geral que já participou caso o vídeo seja derrubado",
+        "likes": 72,
+        "timestamp": 1790355600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxJ6VTPqz5X7jsXbO94AaABAg",
+        "author": "@LaraLBaquil",
+        "author_id": "UC-CHd7_b7i8-fSOPWhCIo0g",
+        "text": "\"Imagina se um comunista falasse isso abertamente \" EXATAMENTE!",
+        "likes": 69,
+        "timestamp": 1790362800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyrE_1zudvpIDX0Rd54AaABAg",
+        "author": "@meriinnk",
+        "author_id": "UC0Y6LJAvGdorxy6nenMBwsg",
+        "text": "robertinho vai ver tudo isso e ainda vai declarar voto nos cara, isso que me mata",
+        "likes": 43,
+        "timestamp": 1790362800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzYKarK-z7dwmyng9J4AaABAg.AbBMDVVmUHgAbBMfMthxL_",
+        "author": "@VictorGabriel-is3vw",
+        "author_id": "UCrJf5lo-0lH-Dx8q3RVE_EQ",
+        "text": "Foda do igor é essa passividade dele de sempre tentar amenizar a própria opinião",
+        "likes": 41,
+        "timestamp": 1790355600,
+        "parent_id": "UgzYKarK-z7dwmyng9J4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw1kEWSWJSHTEtIAZJ4AaABAg",
+        "author": "@marexmaro",
+        "author_id": "UCh6OE4VGoGNcDUlSJ-m3fuw",
+        "text": "sometimes we have to be delusional :/",
+        "likes": 35,
+        "timestamp": 1790355600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxwfp05Mzc-6zvN6sZ4AaABAg",
+        "author": "@rfeldntas5883",
+        "author_id": "UCrEX9tQ3-708eRNLw30npxA",
+        "text": "Pra mim tá claro que o Igor3k não é nenhum inocente que n tá sabendo de nd",
+        "likes": 34,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw-ugaEWz4gOsMpfK54AaABAg",
+        "author": "@matheusmelo1947",
+        "author_id": "UCpiGyrjZEVhNXVja05GiKEQ",
+        "text": "É assustador um partido político perseguir um cidadão que está questionando as atitudes dos membros desse partido.",
+        "likes": 30,
+        "timestamp": 1790373600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwE492aTRL7F40hB4d4AaABAg",
+        "author": "@luisseveriano8082",
+        "author_id": "UCwqfT4gX46LeeQeg3LPAFeQ",
+        "text": "Igor 3k virou um npc. E é um npc de jogo da Bethesda, um npc ruim. O bicho não consegue nem se expressar",
+        "likes": 30,
+        "timestamp": 1790362800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxo-B378N-F0jpSjx94AaABAg",
+        "author": "@cainn.909",
+        "author_id": "UCxpd-xpBXGFPOjQOgDcW6xg",
+        "text": "caralho o vingadores dos podcasts",
+        "likes": 28,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz0jSVSK2kXpw2tqm54AaABAg.AbBTMk-mjUkAbBYWEsuSxc",
+        "author": "@velstadtthekingsrightarm",
+        "author_id": "UCA4PCeK9VqeY8Uvxl8OxGhg",
+        "text": " @carloscampos7327  Você está ciente que está numa padaria?",
+        "likes": 27,
+        "timestamp": 1790362800,
+        "parent_id": "Ugz0jSVSK2kXpw2tqm54AaABAg.AbBTMk-mjUkAbBYEYx8RjY",
+        "is_reply": true
+      },
+      {
+        "id": "UgypjLo5OOVtMLDk4j54AaABAg.AbBTvKhvDVPAbBaIts4l1U",
+        "author": "@Deimophobos",
+        "author_id": "UCvpCfFLZFQM9kyoUyb1KxmQ",
+        "text": " @carloscampos7327  o vazamento de áudio onde ele manda pra amigos onde \"está indo, porque qualquer mulher de beira de esquina é melhor que qualquer balada no Brasil\" e tambem que falam \"são fáceis porque são pobres\" já explica muita coisa",
+        "likes": 26,
+        "timestamp": 1790362800,
+        "parent_id": "UgypjLo5OOVtMLDk4j54AaABAg.AbBTvKhvDVPAbBYRkccV_0",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz0jSVSK2kXpw2tqm54AaABAg.AbBTMk-mjUkAbBX4qhTG9t",
+        "author": "@joaovitorvaladao8",
+        "author_id": "UCRD8HJ8BXQFIBxe63x6XlNw",
+        "text": "Veja bem, imagine uma padaria...",
+        "likes": 25,
+        "timestamp": 1790359200,
+        "parent_id": "Ugz0jSVSK2kXpw2tqm54AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzb4cSLDmyCaUncLIN4AaABAg",
+        "author": "@marcos1910f",
+        "author_id": "UCi9pt-y3mATBZp6Md-WBCzQ",
+        "text": "Entrei no canal do Nando Moura, e vi que eles entraram no tse para derrubar a live do flow, e do 3 irmãos...",
+        "likes": 22,
+        "timestamp": 1790362800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzYKarK-z7dwmyng9J4AaABAg.AbBMDVVmUHgAbBQ8VQNLQv",
+        "author": "@ThWint3rBR",
+        "author_id": "UCBGtefOfS1dqvuwSlmOt_Vw",
+        "text": "​ @vicoturo2  calma ai amigo, os áudios realmente tinham esse tipo de ameaça, porém oriundos da ex membro do seu partidão aí.\nEm nenhum momento eles citaram que o Nando Moura estaria envolvido nisso...\n\nDito isso: TEMOS QUE QUESTIONAR TUDO! não é mesmo?",
+        "likes": 22,
+        "timestamp": 1790355600,
+        "parent_id": "UgzYKarK-z7dwmyng9J4AaABAg.AbBMDVVmUHgAbBOabiCiu4",
+        "is_reply": true
+      },
+      {
+        "id": "UgwFgWwZzJHnotGQxsp4AaABAg",
+        "author": "@josehenriqu3",
+        "author_id": "UCbtwKN-J3x-x9bjz549wEoA",
+        "text": "Igor tremendo para responder.",
+        "likes": 21,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxT7Wgb3-23BrgNCVZ4AaABAg",
+        "author": "@bruninnhooh",
+        "author_id": "UCkDn861ok5oHctL2BEppksA",
+        "text": "O Petry sempre é muito sensato! Ótimo corte.\n\nEstou curioso pelos próximos episódios..\n\nEm resumo, é ruim o extremismo de ambos os lados, seja de direita ou de esquerda",
+        "likes": 21,
+        "timestamp": 1790355600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgypjLo5OOVtMLDk4j54AaABAg.AbBTvKhvDVPAbBmK39OqVM",
+        "author": "@juliana_mwf",
+        "author_id": "UCKM3MEfyFx_MLB8G4ya-kxg",
+        "text": "E foi triste ouvir isso do Rodrigão, quem considero como o cara mais \"cabeça\" e consciente ali na mesa.",
+        "likes": 19,
+        "timestamp": 1790370000,
+        "parent_id": "UgypjLo5OOVtMLDk4j54AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyFWNolVo8LxOpBGkN4AaABAg",
+        "author": "@RWagner1809",
+        "author_id": "UCI9Zn0FAItcCTN91LxOiS0A",
+        "text": "Meu Deus do céu como é difícil entender o que o Igor 3K fala. Dói pqp",
+        "likes": 18,
+        "timestamp": 1790359200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzYKarK-z7dwmyng9J4AaABAg.AbBMDVVmUHgAbBOl9c38DJ",
+        "author": "@marshmilho",
+        "author_id": "UC5Ddl-BSUyCWABFI0um4aHg",
+        "text": " @VictorGabriel-is3vw  Claro, depois da cagada do Monark, até eu ficaria assim.",
+        "likes": 18,
+        "timestamp": 1790355600,
+        "parent_id": "UgzYKarK-z7dwmyng9J4AaABAg.AbBMDVVmUHgAbBMfMthxL_",
+        "is_reply": true
+      },
+      {
+        "id": "UgxuMsxEN8MdfyYfK5F4AaABAg",
+        "author": "@henriquesegatelli8583",
+        "author_id": "UCqPpTriBpQuOFNs7QwjAogg",
+        "text": "E o MBL já protocolou um pedido para tirar os episódios do Flow e 3 Irmãos do ar. O MP não está vendo isso?",
+        "likes": 17,
+        "timestamp": 1790362800,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "Ugwtk1Koup13Hu2GKL54AaABAg",
+        "author": "@d.rodrigues8095",
+        "author_id": "UCLSFeokqGX4xXrtDUlf5qfQ",
+        "text": "9:14 quero na minha mesa hoje o Partido da Unidade Comunista Intergalatica",
+        "likes": 1,
+        "timestamp": 1790370000,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgwUZP-lE_7iixbxHx14AaABAg",
+        "author": "@ohflordelicadezas3875",
+        "author_id": "UC7_l04zgMmEMVZVwbTZSBQw",
+        "text": "\"O Arthur me ensinou algo que sou muito grato\"  Tour the blond. Asqueroso.",
+        "likes": 0,
+        "timestamp": 1790427780,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgygbSGFs-A_8poPrKJ4AaABAg",
+        "author": "@Carnielbr",
+        "author_id": "UCyzEjIXO7C54YbuKHSsSREw",
+        "text": "Tchê, não tá na hora de levar o Nando e o Renan e o mamãe Kaguei em um podcast aí e deixar o pau torar?",
+        "likes": 0,
+        "timestamp": 1790424000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgynbAiPr6xjKRKy-zt4AaABAg",
+        "author": "@gabrielrenanruiz3443",
+        "author_id": "UCNFG1i7c-iegRmejvbdlWoQ",
+        "text": "Acho que o livro de cabeceira Missão foi \"O admirável mundo novo\"",
+        "likes": 0,
+        "timestamp": 1790424000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz9Z80-TbTBItxB2ox4AaABAg",
+        "author": "@bimgandaia9529",
+        "author_id": "UCPh2f3hfyPUm7OyNfj3_8YQ",
+        "text": "Cada vez mais o nando ta se mostrando  certo nessa historia, usar a justiça pra intimidar um podcast é loucura.",
+        "likes": 0,
+        "timestamp": 1790424000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyleYkYeq78-EiFWmF4AaABAg",
+        "author": "@gabrielrenanruiz3443",
+        "author_id": "UCNFG1i7c-iegRmejvbdlWoQ",
+        "text": "Olha! O tempo que trabalhei no judiciário, vi uma elite de servidores que representa grande parte da burguesia, além de alguns \"eugenistas\"...",
+        "likes": 0,
+        "timestamp": 1790424000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugx5m7bEF0q1jV1TVSx4AaABAg",
+        "author": "@lucassilva4363",
+        "author_id": "UC3gEnZTAfnL95oNQUadtpvA",
+        "text": "eles usam bots até pra gerar engajamento inorganico em rede social",
+        "likes": 0,
+        "timestamp": 1790420400,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyHuf-_tC9AUfimyuV4AaABAg",
+        "author": "@vandosantos-o-imigrante",
+        "author_id": "UC-huxayJun79XURoPtRdwhg",
+        "text": "O neuromagico falando de política 😂",
+        "likes": 0,
+        "timestamp": 1790413200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxLWJmTN0uKvzcks2B4AaABAg",
+        "author": "@vish5465",
+        "author_id": "UCJwK4WvJzbH5xaVfAowns9Q",
+        "text": "Esse bagulho de gostar do Arthur é redflag total",
+        "likes": 0,
+        "timestamp": 1790413200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgypFfc9ERBBfIepzm14AaABAg",
+        "author": "@FredAzzolini",
+        "author_id": "UC_Etappm2PUOGSDQe1xV9Fw",
+        "text": "Vocês também vão comentar sobre toda a rede de notícia falsa, manipulação e vazamento ilegal que o Nando construiu? Ou sobre o fato de terem ido atrás de um ex-marido agressor pra fuder com a família do Renan? Ou pra vocês basta ter motivo pra criticar o MBL que já é o suficiente, não importa o outro lado da história?",
+        "likes": 0,
+        "timestamp": 1790413200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyowyM_WFKXBBRj0nt4AaABAg",
+        "author": "@eurique7303",
+        "author_id": "UCXOP4nWAUoxMA8_DEkdSrFw",
+        "text": "Robertinho é um pré-fascista",
+        "likes": 0,
+        "timestamp": 1790409600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxhV5aoeJfku6bnFIZ4AaABAg",
+        "author": "@C4RL4.FR31T4S",
+        "author_id": "UCBgDMAYGoUAV6RsfxwapVuw",
+        "text": "Não gosto do Nando mas tenho que parabenizar a coragem dele denunciar esses filhotes de KKK",
+        "likes": 0,
+        "timestamp": 1790406000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyMGv8PgsGlwJkgl6F4AaABAg",
+        "author": "@AndromedaGM",
+        "author_id": "UC2oVAtww7xWHybMAEufE33w",
+        "text": "O mbl é o maior lixo que existe nessa politica",
+        "likes": 0,
+        "timestamp": 1790406000,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "UgyNvhLhEmeYm-MpSMN4AaABAg",
+        "author": "@ANDREZINHOpv",
+        "author_id": "UCja6SohMlEqoA1hEP9R5tWA",
+        "text": "A melhor forma seria se o Nando colocasse 👉eu acho👈 antes de falar tudo me mostrar já pensou 😂\nEu acho que vazou áudio do Arthur do Val desrespeitando refugiados de guerra. \nEu acho que o Engenheiro Léo foi em um podcast defender ideia eugenista. \nEu acho que o Renan Santos tem um B.O de violência sexual.",
+        "likes": 1,
+        "timestamp": 1790380800,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxxx21vxxLKfv9uBSx4AaABAg",
+        "author": "@otavio77777",
+        "author_id": "UChBq4k99habW9Br2jYNp0iw",
+        "text": "os cara tao chamando o renan de nazi meo, e coisa seria",
+        "likes": 1,
+        "timestamp": 1790377200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxugamSGB-xGF2S7Ql4AaABAg",
+        "author": "@RaulRodrigues-w7e",
+        "author_id": "UCDXxvNIRtu-COF_S33nkM_A",
+        "text": "mamae censurei!",
+        "likes": 1,
+        "timestamp": 1790377200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxEr6DIn5_1j75C7BN4AaABAg",
+        "author": "@joaocarlosmonteiro3955",
+        "author_id": "UCDE8LpOPtuEcwEfDLwINeKA",
+        "text": "Dúvida: Se uma organização criminosa monta partido, seguindo as regras democrática,  ela deixou de ser uma organização criminosa?? Ou apenas mais uma forma do crime tomar o poder?",
+        "likes": 1,
+        "timestamp": 1790377200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxyq47fOXwD6U7VtCd4AaABAg",
+        "author": "@djnevue",
+        "author_id": "UCEYlYm_ke7MVYzPzDf1J5ig",
+        "text": "UNIDADE COMUNISTA INTERGALATICA",
+        "likes": 1,
+        "timestamp": 1790373600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw2wi0oyYQW8Y9--Vl4AaABAg",
+        "author": "@Marconobresales",
+        "author_id": "UC2KQ4bM5opEA4Lx-CgG0-kA",
+        "text": "Gaiofato é meu comuna conservador favorito",
+        "likes": 1,
+        "timestamp": 1790370000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxKmOvmP8KK-S941qZ4AaABAg.AbBmsME8RBEAbC6R-iqiI6",
+        "author": "@Aprimeiraeaultima",
+        "author_id": "UCE0CuErdVmK4C-cvVLOmnDA",
+        "text": "E ainda vão dizer: 🤔você tem provas de que isso é uma cobra? \n-😌 É claro que é, todos sabemos o que é uma cobra, olhe aqui no google escrito cobra. Olha esse vídeo aqui, você não está vendo que é uma cobra?\n- 😒 Não é uma cobra, o que você está vendo está fora de contexto.\n- 🙂 Não está fora de contexto, olha todos estão vendo que é uma cobra, como pode você não está vendo isso 😅?\n - 😒 Você não tem provas, você é muito burro de acreditar no que está vendo com os seus próprios olhos! Você deve ter Qi 83 🤨!",
+        "likes": 1,
+        "timestamp": 1790380800,
+        "parent_id": "UgxKmOvmP8KK-S941qZ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgzmCp6ac1_b-zHNKpJ4AaABAg",
+        "author": "@kita13-y2b",
+        "author_id": "UCA869hG_2LMybPOkbijrwtw",
+        "text": "Robertinho tá perdido no rolê...kkk",
+        "likes": 1,
+        "timestamp": 1790370000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwiEzTPfoc1EwHCZfR4AaABAg",
+        "author": "@kita13-y2b",
+        "author_id": "UCA869hG_2LMybPOkbijrwtw",
+        "text": "oq é efeito Barbra Straizend???kkkk",
+        "likes": 1,
+        "timestamp": 1790370000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwtk1Koup13Hu2GKL54AaABAg",
+        "author": "@d.rodrigues8095",
+        "author_id": "UCLSFeokqGX4xXrtDUlf5qfQ",
+        "text": "9:14 quero na minha mesa hoje o Partido da Unidade Comunista Intergalatica",
+        "likes": 1,
+        "timestamp": 1790370000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzuytBYXZTFejFJcXl4AaABAg.AbBkLXAODgyAbCKaD67JXz",
+        "author": "@fayradefreya",
+        "author_id": "UCiUT93i7mpKQdAq8OuvgJrg",
+        "text": "​ @Cleiton_almeid  fala pra entrar no Sindicato então, ué",
+        "likes": 1,
+        "timestamp": 1790388000,
+        "parent_id": "UgzuytBYXZTFejFJcXl4AaABAg.AbBkLXAODgyAbCGbMYFSnO",
+        "is_reply": true
+      },
+      {
+        "id": "UgzuytBYXZTFejFJcXl4AaABAg.AbBkLXAODgyAbCKc64Ziym",
+        "author": "@fayradefreya",
+        "author_id": "UCiUT93i7mpKQdAq8OuvgJrg",
+        "text": "​ @pazianoto  Avisa pra Sindicalizar tbm :p",
+        "likes": 1,
+        "timestamp": 1790388000,
+        "parent_id": "UgzuytBYXZTFejFJcXl4AaABAg.AbBkLXAODgyAbC9k1ExOqt",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": [
+      {
+        "id": "UgzYKarK-z7dwmyng9J4AaABAg.AbBMDVVmUHgAbBRC7KSlW-",
+        "author": "@erivansilva-iv5",
+        "author_id": "UC5kjr0x4ZEl7E8nyLhI3fFQ",
+        "text": "​ @vicoturo2 Disso eu também não sabia, mas todos os áudios da Glenda dão a entender ( no vídeo resposta dela ) que foram situações forjadas para parecerem sérias, algo do tipo \" Você mataria o Renan se fosse para salvar sua mãe? \" Aí pega esse trecho e coloca junto com outra conversa para dar sensação de continuidade, pelo que vi até quem vazou declarou que a conversa foi editada sim ( provavelmente aconselhado pelo advogado ) só não deixou claro o quanto foi. \n\nDito isso, teve erro demais dos dois lados para eu passar pano para ela, só que tá claro que isso foi um ataque para desviar a atenção da denúncia do Nando Moura, zero empatia por ela mas apoio total a denuncia dela e do Nando contra o MBL.",
+        "likes": 2,
+        "timestamp": 1790359200,
+        "parent_id": "UgzYKarK-z7dwmyng9J4AaABAg.AbBMDVVmUHgAbBQ8VQNLQv",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz0jSVSK2kXpw2tqm54AaABAg.AbBTMk-mjUkAbBhzBxNgtf",
+        "author": "@carloscampos7327",
+        "author_id": "UCouQ7-b2eSwueuz0WncI1Uw",
+        "text": "​ @joaovitorvaladao8 Sim, suas opiniões aqui foram totalmente imparciais e sem nenhum tipo de narrativas, você claramente está esperando a decisão judicial para embasar o que você pensa. Nenhum comentário irônico ou zuando o cara ser chamado de racista. Vocês se deleitam de alguém ser chamado das piores coisas, ai quando confrontados com indícios que a própria fonte mentiu, ao invés de se retratar falam: Não, mas veja bem. Tem que aguardar a decisão judicial. Pra criticar o Nando aguarda a decisão judicial, pra zuar alguém na net de nazi.. e estrupra... basta um podcast, onde o cara NEM NA JUSTIÇA FOI PRA DENUNCIAR.",
+        "likes": 0,
+        "timestamp": 1790366400,
+        "parent_id": "Ugz0jSVSK2kXpw2tqm54AaABAg.AbBTMk-mjUkAbBZCeCjhZM",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz0jSVSK2kXpw2tqm54AaABAg.AbBTMk-mjUkAbBv_SC6nxl",
+        "author": "@joaovitorvaladao8",
+        "author_id": "UCRD8HJ8BXQFIBxe63x6XlNw",
+        "text": "​ @carloscampos7327 “É um processo amigo, a única diferença é onde são julgados”\nMentira descarada. São dois processos completamente diferentes. Um no TSE (sobre 2 publicações específicas de 2 e 3 de agosto de 2026 associando Renan Santos a Hitler) e outro na Justiça Comum (sobre 51 vídeos, pedido do MBL). Você sabe disso e finge que não sabe. Só um canalha sem vergonha na cara mistura deliberadamente os casos pra enganar os outros.\n“O Nando perdeu os dois. Tanto na justiça comum quanto no TSE.”\nVocê continua mentindo. Não é “o mesmo caso”. São objetos, pedidos e jurisdições distintas. Sua falta de inteligência é tão gritante que você não consegue ler um processo e distinguir uma coisa da outra. Ou pior: consegue e mente de propósito, o que mostra zero caráter.\n“A única diferença é que na justiça comum ele vai ter que pagar financeiramente e no TSE ele não pode propagar as notícias falsas.”\nMais uma vez você reduz tudo a uma diferença de “onde” e “consequência”, como se fosse a mesma ação. Não é. Você está distorcendo de propósito. Quem faz isso não é só burro — é desonesto.\n“Venceu, brother! Eu cansei. O que deu pra perceber é que você não sabe nada de direito.”\nVenceu o quê, seu arrombado? Você perdeu o argumento no momento em que tentou transformar dois processos distintos em “um só com lugares diferentes”. Quem não sabe nada de direito é você. Quem mente descaradamente pra defender narrativa é você. Quem não tem capacidade mínima de ler e interpretar um processo sem distorcer é você.",
+        "likes": 0,
+        "timestamp": 1790373600,
+        "parent_id": "Ugz0jSVSK2kXpw2tqm54AaABAg.AbBTMk-mjUkAbBZCeCjhZM",
+        "is_reply": true
+      }
+    ]
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@paulagfsoares",
+        "likes": 0,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "😮"
+      },
+      {
+        "autor": "@LucasSoares-mh2nz",
+        "likes": 1,
+        "h_char": 0.0,
+        "chars": 1,
+        "emoji_puro": true,
+        "texto": "😢"
+      },
+      {
+        "autor": "@AvozDoPensar",
+        "likes": 0,
+        "h_char": 1.15,
+        "chars": 8,
+        "emoji_puro": false,
+        "texto": "Né kkkkk"
+      },
+      {
+        "autor": "@MonkeyDPablo-ik7up",
+        "likes": 2,
+        "h_char": 2.25,
+        "chars": 17,
+        "emoji_puro": false,
+        "texto": "Mindinho kkkkkkkk"
+      },
+      {
+        "autor": "@sararlewin_",
+        "likes": 1,
+        "h_char": 2.32,
+        "chars": 6,
+        "emoji_puro": false,
+        "texto": "Exato😂"
+      },
+      {
+        "autor": "@LaraLBaquil",
+        "likes": 2,
+        "h_char": 2.5,
+        "chars": 9,
+        "emoji_puro": false,
+        "texto": "Calma tbm"
+      },
+      {
+        "autor": "@pazianoto",
+        "likes": 2,
+        "h_char": 2.85,
+        "chars": 13,
+        "emoji_puro": false,
+        "texto": "faltou o igao"
+      },
+      {
+        "autor": "@djohle",
+        "likes": 1,
+        "h_char": 2.85,
+        "chars": 13,
+        "emoji_puro": false,
+        "texto": "risa guda lai"
+      },
+      {
+        "autor": "@paulagfsoares",
+        "likes": 2,
+        "h_char": 2.9,
+        "chars": 18,
+        "emoji_puro": false,
+        "texto": "Ri is a gudi alai."
+      },
+      {
+        "autor": "@AKprojetos",
+        "likes": 0,
+        "h_char": 2.91,
+        "chars": 11,
+        "emoji_puro": false,
+        "texto": "Exatamente."
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@carloscampos7327",
+        "likes": 0,
+        "h_char": 5.16,
+        "chars": 265,
+        "emoji_puro": false,
+        "texto": "​ @Nicholas_SoPires  Irmão, o cara está indo em podcast FALAR QUE O CARA É NAZIS.. Quando tem DECISÃO DO TSE que diz QUE NÃO EXISTEM INDÍCIOS DISSO. O ACESSOR DO CARA tem áudio com uma ex-mbl falando em matar o Renan. Ele não pode responder? Você está de sacanagem?"
+      },
+      {
+        "autor": "@carloscampos7327",
+        "likes": 0,
+        "h_char": 5.06,
+        "chars": 313,
+        "emoji_puro": false,
+        "texto": "​ @gabrielzanoni3474 SIM, AMIGO. Mas quem levou a denúncia foi o MBL. Porque eles LEVARIAM A DENÚNCIA DE UM MEMBRO DELES para o MP? Ou você acha que se fosse um apoiador eles não saberiam? \nVamos assumir que eles são nazi, e tem páginas que divulgam isso. PORQUE CARALHOS ele iriam mandar investigar essa páginas?"
+      },
+      {
+        "autor": "@carloscampos7327",
+        "likes": 0,
+        "h_char": 4.97,
+        "chars": 198,
+        "emoji_puro": false,
+        "texto": "​ @legendaryghost_2800 Cara, você esta ignorando a realidade. Eles esta falando que o cara E NAZIS.. E ESTUPRA.. CARALHO. Onde isso é crítica política? Porque ele não leva para o ministério público?"
+      },
+      {
+        "autor": "@joaovitorvaladao8",
+        "likes": 0,
+        "h_char": 4.92,
+        "chars": 509,
+        "emoji_puro": false,
+        "texto": "​ @carloscampos7327  a decisão do TSE por si só não significa absolutamente NADA, nós estamos no Brasil e a Lei aqui é podre e vc sabe muito bem disso, não coloque a lei como parâmetro moral,  e o que o advogado do Renan colocou no inquérito não foi exatamente “@thephallicman e @hansarudolf são Emmanuel e Ian, que hoje estão junto com o MBL.” o que significa pra vc a palavra \"JUNTO\" Pra mim, parece que o advogado está admitindo que um Neonazista, fez ou faz parte do grupo, O PRÓPRIO ADVOGADO DO SENHOR 3%"
+      },
+      {
+        "autor": "@joaovitorvaladao8",
+        "likes": 0,
+        "h_char": 4.89,
+        "chars": 426,
+        "emoji_puro": false,
+        "texto": "​ @carloscampos7327  Na decisão do TSE que estamos discutindo, foram 2 vídeos. O próprio texto é explícito: a controvérsia da liminar era a remoção de duas publicações, de 2 e 3 de agosto de 2026, ambas associando Renan Santos a Hitler. Os 51 vídeos são de outro processo, na JUSTIÇA COMUM, envolvendo pedido do MBL e uma decisão liminar de primeira instância. Consegue perceber que existe diferença entre TSE e JUSTIÇA COMUM?"
+      },
+      {
+        "autor": "@carloscampos7327",
+        "likes": 0,
+        "h_char": 4.86,
+        "chars": 148,
+        "emoji_puro": false,
+        "texto": "​ @lucascarvalho1214  Ele tem foto com o Lula, Flávio Bolsonaro, José Dirceu. Tem foto do SERJAO DOS FOGUETES como o Curtis, ele é nazista por isso?"
+      },
+      {
+        "autor": "@joaovitorvaladao8",
+        "likes": 11,
+        "h_char": 4.8,
+        "chars": 82,
+        "emoji_puro": false,
+        "texto": "​ @lucasfiorotti2414  imputação de crime com PROVAS e PROVAS vindas do próprio MBL"
+      },
+      {
+        "autor": "@carloscampos7327",
+        "likes": 0,
+        "h_char": 4.76,
+        "chars": 1501,
+        "emoji_puro": false,
+        "texto": "​ @joaovitorvaladao8 VI — DISPOSITIVO\nANTE O EXPOSTO, neste processo, determina-se a remoção dos conteúdos especificamente identificados que apresentem como fato a associação de RENAN SANTOS ao nazismo, à ideologia nazista ou a Adolf Hitler, inclusive mediante fotografias, vídeos, montagens, comparações, alusões ou quaisquer outras formas de conteúdo que atribuam ao Representante vínculo, identificação, simpatia ou associação ideológica com o regime nazista ou com Adolf Hitler.\nDetermina-se, igualmente, a cessação da republicação dos referidos conteúdos, seja de forma integral ou mediante versões substancialmente equivalentes, incluindo cortes audiovisuais, memes, montagens, legendas, títulos ou outras formas de edição destinadas a reproduzir a mesma imputação.\nA presente determinação não alcança manifestações que, de forma claramente identificada como opinião, crítica, análise histórica ou debate político, discutam publicamente declarações ou acontecimentos relacionados ao Representante, desde que não apresentem como fato comprovado a existência de vínculo entre RENAN SANTOS, o nazismo ou Adolf Hitler.\nAdvirta-se que o descumprimento de ordem judicial poderá sujeitar o responsável às medidas coercitivas e sanções previstas na legislação aplicável.\n\nO único processo vinculado ao TSE e ao MP. Traga outro se tiver. Divulgado pelo próprio Arthur Rolo, advogado do Renan. Twitter dele é o nome do próprio. É APENAS UM PROCESSO DIVIDIDO EM PROCESSOS MENORES TANTO NO TSE QUANDO NO MP."
+      },
+      {
+        "autor": "@mottacamara",
+        "likes": 14,
+        "h_char": 4.76,
+        "chars": 247,
+        "emoji_puro": false,
+        "texto": " @carloscampos7327  Rapaz... O Arthur pensa a mesma coisa sobre as NOSSAS MÃES, IRMÃS, AMIGAS, etc... É assim que eles enxergam mulheres. E vou além... Ele só não fica tão feliz com as \"nossas\" mulheres, porque elas não são loiras dos olhos azuis."
+      },
+      {
+        "autor": "@joaovitorvaladao8",
+        "likes": 1,
+        "h_char": 4.74,
+        "chars": 232,
+        "emoji_puro": false,
+        "texto": "​ @carloscampos7327 cara, primeiro que você MENTIU a respeito do processo, disse que leu, mas não leu, são dois processos, um no TSE e o outro na JUSTIÇA COMUM, não são a mesma coisa, espalhar fake news é bem feio garotinho juvenil."
+      }
+    ]
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "total_messages": 195,
+  "video_id": "VMewgq_ZIiQ",
+  "telemetria": {
+    "total_com_timestamp": 195,
+    "total_sem_timestamp": 0,
+    "granularidade": {
+      "mensagens_com_timestamp": 195,
+      "resolucao_mediana_seg": 86400,
+      "pct_alinhado_a_hora": 0.0,
+      "pct_alinhado_a_dia": 0.0,
+      "buckets_distintos": 4,
+      "bucket_seg": 86400,
+      "cadencia_valida": false,
+      "motivo": "resolução temporal de 86400s → janelas de 24 h; cadência por minuto é inexistente"
+    },
+    "cadencia_valida": false,
+    "bucket_seg": 86400,
+    "picos_anomalos": [],
+    "distribuicao_horaria": [
+      {
+        "janela": "2026-11-05",
+        "unidade": "dia",
+        "mensagens": 97,
+        "pct": 49.74
+      },
+      {
+        "janela": "2026-11-06",
+        "unidade": "dia",
+        "mensagens": 65,
+        "pct": 33.33
+      },
+      {
+        "janela": "2026-11-07",
+        "unidade": "dia",
+        "mensagens": 29,
+        "pct": 14.87
+      },
+      {
+        "janela": "2026-11-08",
+        "unidade": "dia",
+        "mensagens": 4,
+        "pct": 2.05
+      }
+    ],
+    "periodo": {
+      "inicio": "2026-11-06 15:12:43",
+      "fim": "2026-11-09 02:29:13",
+      "duracao_minutos": 3556
+    },
+    "aviso": "resolução temporal de 86400s → janelas de 24 h; cadência por minuto é inexistente",
+    "mensagens_fora_do_zscore": 0
+  },
+  "entropia": {
+    "global": {
+      "media_shannon_char": 3.95,
+      "media_shannon_palavra": 3.437,
+      "media_herdans_c": 0.97,
+      "sinteticos_estimados": 0,
+      "reacao_afetiva": 2,
+      "organicos_estimados": 175
+    },
+    "clusters": {}
+  },
+  "near_duplicates": {
+    "total_textos_analisados": 185,
+    "textos_unicos": 185,
+    "pares_jaccard_confirmados": 0,
+    "grupos_near_dup": 0,
+    "total_scripts_confirmados": 0,
+    "total_scripts_suspeitos": 0,
+    "total_ruido_filtrado": 0,
+    "total_exact_scripts": 0,
+    "scripts_coordenados_multi_autor": [],
+    "scripts_suspeitos": [],
+    "ruido_filtrado": [],
+    "exact_scripts": []
+  },
+  "profiling_autores": {
+    "total_autores": 168,
+    "autores_msg_unica": 146,
+    "total_perfis_suspeitos": 0,
+    "total_top_spammers": 0,
+    "top_autores_volume": [
+      {
+        "autor": "@HenriqueRaposoHenryClaro",
+        "total_msgs": 4,
+        "entropia_char_media": 4.03,
+        "entropia_palavra_media": 2.846,
+        "ttr_global": 0.762,
+        "single_topic_ratio": 0.25,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@renatenha",
+        "total_msgs": 3,
+        "entropia_char_media": 2.885,
+        "entropia_palavra_media": 2.153,
+        "ttr_global": 0.909,
+        "single_topic_ratio": 0.333,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@nilmasilva7624",
+        "total_msgs": 3,
+        "entropia_char_media": 3.436,
+        "entropia_palavra_media": 2.326,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 0.333,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@gabrielthiego1611",
+        "total_msgs": 3,
+        "entropia_char_media": 4.494,
+        "entropia_palavra_media": 4.859,
+        "ttr_global": 0.833,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@CeresBrunorodosSantos",
+        "total_msgs": 2,
+        "entropia_char_media": 3.748,
+        "entropia_palavra_media": 3.113,
+        "ttr_global": 0.895,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@nayarsantos8984",
+        "total_msgs": 2,
+        "entropia_char_media": 4.292,
+        "entropia_palavra_media": 5.454,
+        "ttr_global": 0.723,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@RosinhaFernandes",
+        "total_msgs": 2,
+        "entropia_char_media": 4.14,
+        "entropia_palavra_media": 4.186,
+        "ttr_global": 0.864,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@kim8283",
+        "total_msgs": 2,
+        "entropia_char_media": 3.936,
+        "entropia_palavra_media": 2.5,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 0.5,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@MrsLoxxxxx",
+        "total_msgs": 2,
+        "entropia_char_media": 3.534,
+        "entropia_palavra_media": 1.953,
+        "ttr_global": 1.0,
+        "single_topic_ratio": 0.5,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      },
+      {
+        "autor": "@deboramoraes5850",
+        "total_msgs": 2,
+        "entropia_char_media": 4.204,
+        "entropia_palavra_media": 4.138,
+        "ttr_global": 0.949,
+        "single_topic_ratio": 0.0,
+        "suspeito": false,
+        "cadastrado_dossie": false
+      }
+    ],
+    "total_contas_cadastradas": 0,
+    "top_spammers": [],
+    "perfis_suspeitos": [],
+    "contas_cadastradas_detectadas": []
+  },
+  "rede_coordenacao": {
+    "frases_coordenadas": 0,
+    "autores_na_rede": 0,
+    "arestas_total": 0,
+    "atores_multi_frase": 0,
+    "top_atores_multi_frase": [],
+    "top_co_participantes": []
+  },
+  "clusters": {
+    "global": {
+      "media_shannon_char": 3.95,
+      "media_shannon_palavra": 3.437,
+      "media_herdans_c": 0.97,
+      "sinteticos_estimados": 0,
+      "reacao_afetiva": 2,
+      "organicos_estimados": 175
+    },
+    "clusters": {}
+  },
+  "disarm_ttps": {
+    "ttps": [],
+    "total_ttps_detectados": 0
+  },
+  "ach_heuer": {
+    "hipoteses": {
+      "H1": "Reação Popular Orgânica e Espontânea",
+      "H2": "Militância Emocional Sem Coordenação Central",
+      "H3": "Operação de Influência Coordenada (CIB / Astroturfing)"
+    },
+    "evidencias": [],
+    "inconsistencias": {
+      "H1": 0,
+      "H2": 0,
+      "H3": 0
+    },
+    "hipotese_vencedora": "INCONCLUSIVO — base sem evidência discriminante",
+    "hipotese_nao_conclusiva": true,
+    "confianca_pct": 0,
+    "motivo": "0 evidências: nenhum script coordenado, nenhum perfil suspeito, nenhum pico anômalo e nenhum TTP DISARM. Empate em 0 inconsistências não elege hipótese."
+  }
+}

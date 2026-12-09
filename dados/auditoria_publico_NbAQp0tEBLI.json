@@ -1,0 +1,881 @@
+{
+  "video_id": "NbAQp0tEBLI",
+  "gerado_em": "2026-11-09 03:34:17 BRT",
+  "total_comentarios": 28,
+  "autores_unicos": 23,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 114,
+    "media": 4.07,
+    "mediana": 1.0,
+    "maximo": 22,
+    "gini": 0.7256,
+    "pct_zero_likes": 39.3,
+    "concentracao_top5_pct": 74.6,
+    "concentracao_top10_pct": 93.0,
+    "concentracao_top10pct_pct": 36.8
+  },
+  "threads": {
+    "comentarios_raiz": 21,
+    "respostas": 7,
+    "taxa_resposta_pct": 25.0,
+    "raizes_com_resposta": 6,
+    "max_respostas_em_uma_raiz": 2,
+    "top_raizes": [
+      {
+        "raiz_id": "Ugxx__SEZhbKOcyX9Pp4AaABAg",
+        "autor_raiz": "@Condescendente-W",
+        "respostas": 2,
+        "texto_raiz": "Eles mentem mentem mentem mentem e as pessoas continuam acreditando..."
+      },
+      {
+        "raiz_id": "UgwzEMvE2hkobcqYHWt4AaABAg",
+        "autor_raiz": "@jonathandeoliveira7658",
+        "respostas": 1,
+        "texto_raiz": "Simplesmente ridículo... O Engeleia fala que apoia aborto e quando é confrontado, não assume e acusa os outros de crime. Agora os militantes do MBL que atacam o"
+      },
+      {
+        "raiz_id": "UgwVv-P2iHlSTBG30LV4AaABAg",
+        "autor_raiz": "@tomribeiro7519",
+        "respostas": 1,
+        "texto_raiz": "Já vi esse corte, ele acusa ela de \"tentar uma tentativa de crime!\" Como dizia Mestre Yoda, Faça ou não faça, tentativa não há! Kkkkkkk"
+      },
+      {
+        "raiz_id": "Ugy9fGE4Gpx-WU6OEqZ4AaABAg",
+        "autor_raiz": "@Sou-leigo",
+        "respostas": 1,
+        "texto_raiz": "Mano, Eng Leo é uma merda de ser humano kkkkkk"
+      },
+      {
+        "raiz_id": "Ugy9fGE4Gpx-WU6OEqZ4AaABAg.AbF0rD0s1m_AbFBapxbh6U",
+        "autor_raiz": "@Wander13",
+        "respostas": 1,
+        "texto_raiz": " @Sou-leigo  você está sendo CRIMINOSO"
+      }
+    ],
+    "top_respondedores": [
+      {
+        "autor": "@Wander13",
+        "respostas": 3
+      },
+      {
+        "autor": "@GutoSantana",
+        "respostas": 1
+      },
+      {
+        "autor": "@OlirumD",
+        "respostas": 1
+      },
+      {
+        "autor": "@rodrigomartins953",
+        "respostas": 1
+      },
+      {
+        "autor": "@Slayder77",
+        "respostas": 1
+      }
+    ],
+    "top_autores_raiz": [
+      {
+        "autor": "@OlirumD",
+        "comentarios": 3
+      },
+      {
+        "autor": "@HammerSeth",
+        "comentarios": 1
+      },
+      {
+        "autor": "@paulofaria2256",
+        "comentarios": 1
+      },
+      {
+        "autor": "@luiz997",
+        "comentarios": 1
+      },
+      {
+        "autor": "@Feniir",
+        "comentarios": 1
+      },
+      {
+        "autor": "@DiegoAraujoOficial",
+        "comentarios": 1
+      },
+      {
+        "autor": "@renanribeiro4070",
+        "comentarios": 1
+      },
+      {
+        "autor": "@enthomorf",
+        "comentarios": 1
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 16,
+      "escarnio": 8,
+      "indignacao": 2,
+      "tecnico": 2
+    },
+    "percentual": {
+      "neutro": 57.1,
+      "escarnio": 28.6,
+      "indignacao": 7.1,
+      "tecnico": 7.1
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "MBL",
+      "mencoes": 3,
+      "likes_acumulados": 8
+    },
+    {
+      "ator": "Lula",
+      "mencoes": 2,
+      "likes_acumulados": 0
+    },
+    {
+      "ator": "Renan Santos",
+      "mencoes": 1,
+      "likes_acumulados": 1
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 3,
+    "comentarios_distintos": 3,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "05:35",
+        "segundos": 335,
+        "autor": "@OlirumD",
+        "likes": 1,
+        "texto": "5:35 kkkkkkkkkkkkk olha a conversinha. o próprio engenheiro deu tapa na cara de quem vai cobrar eles"
+      },
+      {
+        "minuto": "06:36",
+        "segundos": 396,
+        "autor": "@gustavofuentes4798",
+        "likes": 18,
+        "texto": "6:36 mas nao foi a militância que começou a atacar o Zangado, foi o próprio Arthur, depois foi a galerinha do mal em peso"
+      },
+      {
+        "minuto": "16:00",
+        "segundos": 960,
+        "autor": "@Feniir",
+        "likes": 0,
+        "texto": "16:00 Eu queria ver a cara dele vendo essa parte."
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 3.914,
+    "h_char_mediana": 3.95,
+    "abaixo_limiar_sintetico": 0,
+    "reacao_afetiva_sem_conteudo": 0
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "id": "Ugxx__SEZhbKOcyX9Pp4AaABAg",
+        "author": "@Condescendente-W",
+        "author_id": "UC1A7aCO_6pXptga_wmVcyaA",
+        "text": "Eles mentem mentem mentem mentem e as pessoas continuam acreditando...",
+        "likes": 22,
+        "timestamp": 1790478000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxyM1UMea1giNKAdZd4AaABAg",
+        "author": "@Luispaulo_genio",
+        "author_id": "UCkcIob7FLbZEuIHpOuv24rQ",
+        "text": "Engenheiro Léo acha que os outros são completamente otários",
+        "likes": 20,
+        "timestamp": 1790478000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgyJ20LRDEizx94FDTh4AaABAg",
+        "author": "@gustavofuentes4798",
+        "author_id": "UCiWJGt8-7YBPrUt9YFJFXAA",
+        "text": "6:36 mas nao foi a militância que começou a atacar o Zangado, foi o próprio Arthur, depois foi a galerinha do mal em peso",
+        "likes": 18,
+        "timestamp": 1790478000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy9fGE4Gpx-WU6OEqZ4AaABAg",
+        "author": "@Sou-leigo",
+        "author_id": "UC3RVnZdihPm5fjIvDjcc0PA",
+        "text": "Mano, Eng Leo é uma merda de ser humano kkkkkk",
+        "likes": 15,
+        "timestamp": 1790478000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw1C-d6aaULwQ8QBW14AaABAg",
+        "author": "@micaelmello8886",
+        "author_id": "UCMmvn_p6HAe1t9Ln3HZdoOg",
+        "text": "A intenção principal deles não era desmoralizar a Espectro, mas sim associar o Nando a ela",
+        "likes": 10,
+        "timestamp": 1790478000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzkWvEyfArwc8PEwPx4AaABAg",
+        "author": "@danieltomazzelli7985",
+        "author_id": "UC9gtUfSYcpJPXQhShIcMOTw",
+        "text": "engeleia é absolutamente intankável",
+        "likes": 6,
+        "timestamp": 1790478000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw8gZC4IF2GgoLCDgR4AaABAg",
+        "author": "@bonus22",
+        "author_id": "UCxuCwEn3Ue876hg1tDTFY9A",
+        "text": "O bixo é brabo mesmo, antes dela entrar no partido ele já sabia de tudo.",
+        "likes": 5,
+        "timestamp": 1790478000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugw1C-d6aaULwQ8QBW14AaABAg.AbF-SSCF-baAbF17zMjwlW",
+        "author": "@Slayder77",
+        "author_id": "UCvSarx-krcZEVf8dWHyErhw",
+        "text": "Exatamente. 2 h de vídeo quase em como ele é o mestre das marionetas com menos de 2 min de áudio dele.\nE a palavra da maluquinha quando fala do MBL é tola mas quando fala algo do Nando \" viram o que ela diz? \" Ou \"a própria admite\" ...\nO Nando até pode ser o que o acusam, mas não há provas nenhumas, excepto pras felinas.",
+        "likes": 4,
+        "timestamp": 1790478000,
+        "parent_id": "Ugw1C-d6aaULwQ8QBW14AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwzEMvE2hkobcqYHWt4AaABAg",
+        "author": "@jonathandeoliveira7658",
+        "author_id": "UCmFWSlYLzef5wXe79Ds-yPw",
+        "text": "Simplesmente ridículo... O Engeleia fala que apoia aborto e quando é confrontado, não assume e acusa os outros de crime. Agora os militantes do MBL que atacam os adversários, na verdade não são do MBL, são infiltrados ou fakes para prejudicar o partido. Porra, aí fica fácil ser político.",
+        "likes": 3,
+        "timestamp": 1790481600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwx5s3n_91fVBrQnsZ4AaABAg",
+        "author": "@mariaconsuelosampaiosilva9074",
+        "author_id": "UCPe6fkud2I7wf9P8YC59caw",
+        "text": "Engeléia é ridículo! Desisto desse cara!",
+        "likes": 3,
+        "timestamp": 1790478000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwVv-P2iHlSTBG30LV4AaABAg",
+        "author": "@tomribeiro7519",
+        "author_id": "UCYcnn62NkboMYXs1KyFZ5gw",
+        "text": "Já vi esse corte, ele acusa ela de \"tentar uma tentativa de crime!\" Como dizia Mestre Yoda, Faça ou não faça, tentativa não há! Kkkkkkk",
+        "likes": 2,
+        "timestamp": 1790478000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz_JJ7rdxU3UgbyZEB4AaABAg",
+        "author": "@OlirumD",
+        "author_id": "UCcbJjuiz1BZGnIymLD1duGg",
+        "text": "que preguiça desse engenheiro só fica se elogiando :/",
+        "likes": 1,
+        "timestamp": 1790485620,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzab1C7VIAh6UApuMt4AaABAg",
+        "author": "@OlirumD",
+        "author_id": "UCcbJjuiz1BZGnIymLD1duGg",
+        "text": "esse engenheiro leo só fala asneira, que bizarro!!!!",
+        "likes": 1,
+        "timestamp": 1790485260,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzeEIlBY0uHmGyA_354AaABAg",
+        "author": "@OlirumD",
+        "author_id": "UCcbJjuiz1BZGnIymLD1duGg",
+        "text": "5:35 kkkkkkkkkkkkk olha a conversinha. o próprio engenheiro deu tapa na cara de quem vai cobrar eles",
+        "likes": 1,
+        "timestamp": 1790485200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxZRAMyzXXqe1-2oQJ4AaABAg",
+        "author": "@enthomorf",
+        "author_id": "UCQEzjp-9E-C4mNyJKpoTe3Q",
+        "text": "MBL e Missão não abrem link pra comunicação. Quem discorda deles, eles estrassagalham.",
+        "likes": 1,
+        "timestamp": 1790481600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxobAl8NjGTcHYxyQ94AaABAg",
+        "author": "@caiocesar2093",
+        "author_id": "UCvUD1PixGRhXkrQwAJfrPTA",
+        "text": "Infiltrados do 8 de janeiro",
+        "likes": 1,
+        "timestamp": 1790478000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy9fGE4Gpx-WU6OEqZ4AaABAg.AbF0rD0s1m_AbFBapxbh6U",
+        "author": "@Wander13",
+        "author_id": "UCmoID3HZdCy5y7svFz6rVEA",
+        "text": " @Sou-leigo  você está sendo CRIMINOSO",
+        "likes": 1,
+        "timestamp": 1790481600,
+        "parent_id": "Ugy9fGE4Gpx-WU6OEqZ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgyFtWQir1XzBYrjp094AaABAg",
+        "author": "@HammerSeth",
+        "author_id": "UCyVFageFcudqUxAdEGgKyyA",
+        "text": "Não esqueçam essa mulher foi uma das responsáveis pela censura da direita.",
+        "likes": 0,
+        "timestamp": 1790488140,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwydq8y6n0_Liv-iZp4AaABAg",
+        "author": "@paulofaria2256",
+        "author_id": "UChS_Vf7Yr_u3eNZ1lRaJVag",
+        "text": "kkk a culpa nunca sao deles  e incrivel parece o pt ate nisso",
+        "likes": 0,
+        "timestamp": 1790485980,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgywDiOiCejGqszIC0h4AaABAg",
+        "author": "@luiz997",
+        "author_id": "UC1aYKjLrm9wjOBdOROQgvwA",
+        "text": "ESSA MADALENE TA SO O PO DA ZORBA, HEM!",
+        "likes": 0,
+        "timestamp": 1790485380,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxrVuS1tEq_IktW7HR4AaABAg",
+        "author": "@Feniir",
+        "author_id": "UCAFAYbsA21ydbPviRfk42rw",
+        "text": "16:00 Eu queria ver a cara dele vendo essa parte.",
+        "likes": 0,
+        "timestamp": 1790485200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgznHf5cfDmMik-7KE54AaABAg",
+        "author": "@DiegoAraujoOficial",
+        "author_id": "UC4JlSgKICyEWb6gfdWGVwJw",
+        "text": "e pensar que o engenheiro ai podia ta só falando merda de ps4 até hj kkkkkkkk",
+        "likes": 0,
+        "timestamp": 1790485200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz5-wyQ629cHzf4urZ4AaABAg",
+        "author": "@renanribeiro4070",
+        "author_id": "UCoTqYiuCOPg6C7M9osK_kjw",
+        "text": "to aqui sempre por causa dos cortes mas a opnião do miorim é sempre uma merda e quanto ele resolve falar eu pulo",
+        "likes": 0,
+        "timestamp": 1790485200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwzEMvE2hkobcqYHWt4AaABAg.AbF8_tN0LuhAbFCuFfYfr8",
+        "author": "@Wander13",
+        "author_id": "UCmoID3HZdCy5y7svFz6rVEA",
+        "text": "Total delusional",
+        "likes": 0,
+        "timestamp": 1790485200,
+        "parent_id": "UgwzEMvE2hkobcqYHWt4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwVv-P2iHlSTBG30LV4AaABAg.AbF27h8-CUVAbFD40rVxPd",
+        "author": "@Wander13",
+        "author_id": "UCmoID3HZdCy5y7svFz6rVEA",
+        "text": "Qual artigo do código penal fala em tentar uma tentativa de crime kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+        "likes": 0,
+        "timestamp": 1790485200,
+        "parent_id": "UgwVv-P2iHlSTBG30LV4AaABAg",
+        "is_reply": true
+      }
+    ],
+    "com_timestamp": [
+      {
+        "id": "UgyJ20LRDEizx94FDTh4AaABAg",
+        "author": "@gustavofuentes4798",
+        "author_id": "UCiWJGt8-7YBPrUt9YFJFXAA",
+        "text": "6:36 mas nao foi a militância que começou a atacar o Zangado, foi o próprio Arthur, depois foi a galerinha do mal em peso",
+        "likes": 18,
+        "timestamp": 1790478000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzeEIlBY0uHmGyA_354AaABAg",
+        "author": "@OlirumD",
+        "author_id": "UCcbJjuiz1BZGnIymLD1duGg",
+        "text": "5:35 kkkkkkkkkkkkk olha a conversinha. o próprio engenheiro deu tapa na cara de quem vai cobrar eles",
+        "likes": 1,
+        "timestamp": 1790485200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxrVuS1tEq_IktW7HR4AaABAg",
+        "author": "@Feniir",
+        "author_id": "UCAFAYbsA21ydbPviRfk42rw",
+        "text": "16:00 Eu queria ver a cara dele vendo essa parte.",
+        "likes": 0,
+        "timestamp": 1790485200,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "sem_likes": [
+      {
+        "id": "UgyFtWQir1XzBYrjp094AaABAg",
+        "author": "@HammerSeth",
+        "author_id": "UCyVFageFcudqUxAdEGgKyyA",
+        "text": "Não esqueçam essa mulher foi uma das responsáveis pela censura da direita.",
+        "likes": 0,
+        "timestamp": 1790488140,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwydq8y6n0_Liv-iZp4AaABAg",
+        "author": "@paulofaria2256",
+        "author_id": "UChS_Vf7Yr_u3eNZ1lRaJVag",
+        "text": "kkk a culpa nunca sao deles  e incrivel parece o pt ate nisso",
+        "likes": 0,
+        "timestamp": 1790485980,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgywDiOiCejGqszIC0h4AaABAg",
+        "author": "@luiz997",
+        "author_id": "UC1aYKjLrm9wjOBdOROQgvwA",
+        "text": "ESSA MADALENE TA SO O PO DA ZORBA, HEM!",
+        "likes": 0,
+        "timestamp": 1790485380,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxrVuS1tEq_IktW7HR4AaABAg",
+        "author": "@Feniir",
+        "author_id": "UCAFAYbsA21ydbPviRfk42rw",
+        "text": "16:00 Eu queria ver a cara dele vendo essa parte.",
+        "likes": 0,
+        "timestamp": 1790485200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgznHf5cfDmMik-7KE54AaABAg",
+        "author": "@DiegoAraujoOficial",
+        "author_id": "UC4JlSgKICyEWb6gfdWGVwJw",
+        "text": "e pensar que o engenheiro ai podia ta só falando merda de ps4 até hj kkkkkkkk",
+        "likes": 0,
+        "timestamp": 1790485200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz5-wyQ629cHzf4urZ4AaABAg",
+        "author": "@renanribeiro4070",
+        "author_id": "UCoTqYiuCOPg6C7M9osK_kjw",
+        "text": "to aqui sempre por causa dos cortes mas a opnião do miorim é sempre uma merda e quanto ele resolve falar eu pulo",
+        "likes": 0,
+        "timestamp": 1790485200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwzEMvE2hkobcqYHWt4AaABAg.AbF8_tN0LuhAbFCuFfYfr8",
+        "author": "@Wander13",
+        "author_id": "UCmoID3HZdCy5y7svFz6rVEA",
+        "text": "Total delusional",
+        "likes": 0,
+        "timestamp": 1790485200,
+        "parent_id": "UgwzEMvE2hkobcqYHWt4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwVv-P2iHlSTBG30LV4AaABAg.AbF27h8-CUVAbFD40rVxPd",
+        "author": "@Wander13",
+        "author_id": "UCmoID3HZdCy5y7svFz6rVEA",
+        "text": "Qual artigo do código penal fala em tentar uma tentativa de crime kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk",
+        "likes": 0,
+        "timestamp": 1790485200,
+        "parent_id": "UgwVv-P2iHlSTBG30LV4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy9fGE4Gpx-WU6OEqZ4AaABAg.AbF0rD0s1m_AbFKJmhENDP",
+        "author": "@GutoSantana",
+        "author_id": "UCNLZGC5_9ALDTHEginwtGhA",
+        "text": " @Wander13  ?",
+        "likes": 0,
+        "timestamp": 1790485620,
+        "parent_id": "Ugy9fGE4Gpx-WU6OEqZ4AaABAg.AbF0rD0s1m_AbFBapxbh6U",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxx__SEZhbKOcyX9Pp4AaABAg.AbF0eb749mAAbFI6aJSXjm",
+        "author": "@OlirumD",
+        "author_id": "UCcbJjuiz1BZGnIymLD1duGg",
+        "text": "engeleca interrompe mais que o faustão e mente mais que o lula.",
+        "likes": 0,
+        "timestamp": 1790485200,
+        "parent_id": "Ugxx__SEZhbKOcyX9Pp4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxx__SEZhbKOcyX9Pp4AaABAg.AbF0eb749mAAbFIZlo6TrK",
+        "author": "@rodrigomartins953",
+        "author_id": "UCJD89RlICCpjcl-LaEpK8Wg",
+        "text": "@Condescendente-W só idiotas acreditam nesses lixos",
+        "likes": 0,
+        "timestamp": 1790485200,
+        "parent_id": "Ugxx__SEZhbKOcyX9Pp4AaABAg",
+        "is_reply": true
+      }
+    ],
+    "faixa_media": [
+      {
+        "id": "Ugy9fGE4Gpx-WU6OEqZ4AaABAg.AbF0rD0s1m_AbFKJmhENDP",
+        "author": "@GutoSantana",
+        "author_id": "UCNLZGC5_9ALDTHEginwtGhA",
+        "text": " @Wander13  ?",
+        "likes": 0,
+        "timestamp": 1790485620,
+        "parent_id": "Ugy9fGE4Gpx-WU6OEqZ4AaABAg.AbF0rD0s1m_AbFBapxbh6U",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxx__SEZhbKOcyX9Pp4AaABAg.AbF0eb749mAAbFI6aJSXjm",
+        "author": "@OlirumD",
+        "author_id": "UCcbJjuiz1BZGnIymLD1duGg",
+        "text": "engeleca interrompe mais que o faustão e mente mais que o lula.",
+        "likes": 0,
+        "timestamp": 1790485200,
+        "parent_id": "Ugxx__SEZhbKOcyX9Pp4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugxx__SEZhbKOcyX9Pp4AaABAg.AbF0eb749mAAbFIZlo6TrK",
+        "author": "@rodrigomartins953",
+        "author_id": "UCJD89RlICCpjcl-LaEpK8Wg",
+        "text": "@Condescendente-W só idiotas acreditam nesses lixos",
+        "likes": 0,
+        "timestamp": 1790485200,
+        "parent_id": "Ugxx__SEZhbKOcyX9Pp4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "Ugz_JJ7rdxU3UgbyZEB4AaABAg",
+        "author": "@OlirumD",
+        "author_id": "UCcbJjuiz1BZGnIymLD1duGg",
+        "text": "que preguiça desse engenheiro só fica se elogiando :/",
+        "likes": 1,
+        "timestamp": 1790485620,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugzab1C7VIAh6UApuMt4AaABAg",
+        "author": "@OlirumD",
+        "author_id": "UCcbJjuiz1BZGnIymLD1duGg",
+        "text": "esse engenheiro leo só fala asneira, que bizarro!!!!",
+        "likes": 1,
+        "timestamp": 1790485260,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgzeEIlBY0uHmGyA_354AaABAg",
+        "author": "@OlirumD",
+        "author_id": "UCcbJjuiz1BZGnIymLD1duGg",
+        "text": "5:35 kkkkkkkkkkkkk olha a conversinha. o próprio engenheiro deu tapa na cara de quem vai cobrar eles",
+        "likes": 1,
+        "timestamp": 1790485200,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxZRAMyzXXqe1-2oQJ4AaABAg",
+        "author": "@enthomorf",
+        "author_id": "UCQEzjp-9E-C4mNyJKpoTe3Q",
+        "text": "MBL e Missão não abrem link pra comunicação. Quem discorda deles, eles estrassagalham.",
+        "likes": 1,
+        "timestamp": 1790481600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgxobAl8NjGTcHYxyQ94AaABAg",
+        "author": "@caiocesar2093",
+        "author_id": "UCvUD1PixGRhXkrQwAJfrPTA",
+        "text": "Infiltrados do 8 de janeiro",
+        "likes": 1,
+        "timestamp": 1790478000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugy9fGE4Gpx-WU6OEqZ4AaABAg.AbF0rD0s1m_AbFBapxbh6U",
+        "author": "@Wander13",
+        "author_id": "UCmoID3HZdCy5y7svFz6rVEA",
+        "text": " @Sou-leigo  você está sendo CRIMINOSO",
+        "likes": 1,
+        "timestamp": 1790481600,
+        "parent_id": "Ugy9fGE4Gpx-WU6OEqZ4AaABAg",
+        "is_reply": true
+      },
+      {
+        "id": "UgwVv-P2iHlSTBG30LV4AaABAg",
+        "author": "@tomribeiro7519",
+        "author_id": "UCYcnn62NkboMYXs1KyFZ5gw",
+        "text": "Já vi esse corte, ele acusa ela de \"tentar uma tentativa de crime!\" Como dizia Mestre Yoda, Faça ou não faça, tentativa não há! Kkkkkkk",
+        "likes": 2,
+        "timestamp": 1790478000,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "UgwzEMvE2hkobcqYHWt4AaABAg",
+        "author": "@jonathandeoliveira7658",
+        "author_id": "UCmFWSlYLzef5wXe79Ds-yPw",
+        "text": "Simplesmente ridículo... O Engeleia fala que apoia aborto e quando é confrontado, não assume e acusa os outros de crime. Agora os militantes do MBL que atacam os adversários, na verdade não são do MBL, são infiltrados ou fakes para prejudicar o partido. Porra, aí fica fácil ser político.",
+        "likes": 3,
+        "timestamp": 1790481600,
+        "parent_id": "root",
+        "is_reply": true
+      },
+      {
+        "id": "Ugwx5s3n_91fVBrQnsZ4AaABAg",
+        "author": "@mariaconsuelosampaiosilva9074",
+        "author_id": "UCPe6fkud2I7wf9P8YC59caw",
+        "text": "Engeléia é ridículo! Desisto desse cara!",
+        "likes": 3,
+        "timestamp": 1790478000,
+        "parent_id": "root",
+        "is_reply": true
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@Wander13",
+        "likes": 0,
+        "h_char": 3.16,
+        "chars": 108,
+        "emoji_puro": false,
+        "texto": "Qual artigo do código penal fala em tentar uma tentativa de crime kkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@Wander13",
+        "likes": 0,
+        "h_char": 3.32,
+        "chars": 16,
+        "emoji_puro": false,
+        "texto": "Total delusional"
+      },
+      {
+        "autor": "@GutoSantana",
+        "likes": 0,
+        "h_char": 3.32,
+        "chars": 13,
+        "emoji_puro": false,
+        "texto": " @Wander13  ?"
+      },
+      {
+        "autor": "@Condescendente-W",
+        "likes": 22,
+        "h_char": 3.55,
+        "chars": 70,
+        "emoji_puro": false,
+        "texto": "Eles mentem mentem mentem mentem e as pessoas continuam acreditando..."
+      },
+      {
+        "autor": "@luiz997",
+        "likes": 0,
+        "h_char": 3.66,
+        "chars": 39,
+        "emoji_puro": false,
+        "texto": "ESSA MADALENE TA SO O PO DA ZORBA, HEM!"
+      },
+      {
+        "autor": "@danieltomazzelli7985",
+        "likes": 6,
+        "h_char": 3.66,
+        "chars": 35,
+        "emoji_puro": false,
+        "texto": "engeleia é absolutamente intankável"
+      },
+      {
+        "autor": "@caiocesar2093",
+        "likes": 1,
+        "h_char": 3.68,
+        "chars": 27,
+        "emoji_puro": false,
+        "texto": "Infiltrados do 8 de janeiro"
+      },
+      {
+        "autor": "@paulofaria2256",
+        "likes": 0,
+        "h_char": 3.73,
+        "chars": 61,
+        "emoji_puro": false,
+        "texto": "kkk a culpa nunca sao deles  e incrivel parece o pt ate nisso"
+      },
+      {
+        "autor": "@rodrigomartins953",
+        "likes": 0,
+        "h_char": 3.79,
+        "chars": 51,
+        "emoji_puro": false,
+        "texto": "@Condescendente-W só idiotas acreditam nesses lixos"
+      },
+      {
+        "autor": "@OlirumD",
+        "likes": 1,
+        "h_char": 3.81,
+        "chars": 52,
+        "emoji_puro": false,
+        "texto": "esse engenheiro leo só fala asneira, que bizarro!!!!"
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@Slayder77",
+        "likes": 4,
+        "h_char": 4.46,
+        "chars": 322,
+        "emoji_puro": false,
+        "texto": "Exatamente. 2 h de vídeo quase em como ele é o mestre das marionetas com menos de 2 min de áudio dele.\nE a palavra da maluquinha quando fala do MBL é tola mas quando fala algo do Nando \" viram o que ela diz? \" Ou \"a própria admite\" ...\nO Nando até pode ser o que o acusam, mas não há provas nenhumas, excepto pras felinas."
+      },
+      {
+        "autor": "@jonathandeoliveira7658",
+        "likes": 3,
+        "h_char": 4.44,
+        "chars": 288,
+        "emoji_puro": false,
+        "texto": "Simplesmente ridículo... O Engeleia fala que apoia aborto e quando é confrontado, não assume e acusa os outros de crime. Agora os militantes do MBL que atacam os adversários, na verdade não são do MBL, são infiltrados ou fakes para prejudicar o partido. Porra, aí fica fácil ser político."
+      },
+      {
+        "autor": "@tomribeiro7519",
+        "likes": 2,
+        "h_char": 4.39,
+        "chars": 135,
+        "emoji_puro": false,
+        "texto": "Já vi esse corte, ele acusa ela de \"tentar uma tentativa de crime!\" Como dizia Mestre Yoda, Faça ou não faça, tentativa não há! Kkkkkkk"
+      },
+      {
+        "autor": "@Wander13",
+        "likes": 1,
+        "h_char": 4.35,
+        "chars": 38,
+        "emoji_puro": false,
+        "texto": " @Sou-leigo  você está sendo CRIMINOSO"
+      },
+      {
+        "autor": "@enthomorf",
+        "likes": 1,
+        "h_char": 4.31,
+        "chars": 86,
+        "emoji_puro": false,
+        "texto": "MBL e Missão não abrem link pra comunicação. Quem discorda deles, eles estrassagalham."
+      },
+      {
+        "autor": "@gustavofuentes4798",
+        "likes": 18,
+        "h_char": 4.27,
+        "chars": 121,
+        "emoji_puro": false,
+        "texto": "6:36 mas nao foi a militância que começou a atacar o Zangado, foi o próprio Arthur, depois foi a galerinha do mal em peso"
+      },
+      {
+        "autor": "@OlirumD",
+        "likes": 1,
+        "h_char": 4.12,
+        "chars": 100,
+        "emoji_puro": false,
+        "texto": "5:35 kkkkkkkkkkkkk olha a conversinha. o próprio engenheiro deu tapa na cara de quem vai cobrar eles"
+      },
+      {
+        "autor": "@HammerSeth",
+        "likes": 0,
+        "h_char": 4.06,
+        "chars": 74,
+        "emoji_puro": false,
+        "texto": "Não esqueçam essa mulher foi uma das responsáveis pela censura da direita."
+      },
+      {
+        "autor": "@bonus22",
+        "likes": 5,
+        "h_char": 4.05,
+        "chars": 72,
+        "emoji_puro": false,
+        "texto": "O bixo é brabo mesmo, antes dela entrar no partido ele já sabia de tudo."
+      },
+      {
+        "autor": "@DiegoAraujoOficial",
+        "likes": 0,
+        "h_char": 4.03,
+        "chars": 77,
+        "emoji_puro": false,
+        "texto": "e pensar que o engenheiro ai podia ta só falando merda de ps4 até hj kkkkkkkk"
+      }
+    ]
+  }
+}

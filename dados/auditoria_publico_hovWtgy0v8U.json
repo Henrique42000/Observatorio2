@@ -1,0 +1,662 @@
+{
+  "video_id": "hovWtgy0v8U",
+  "gerado_em": "2026-11-09 03:34:35 BRT",
+  "total_comentarios": 100,
+  "autores_unicos": 79,
+  "duracao_video_seg": 0,
+  "curtidas": {
+    "total_likes": 0,
+    "media": 0,
+    "mediana": 0.0,
+    "maximo": 0,
+    "gini": 0.0,
+    "pct_zero_likes": 100.0,
+    "concentracao_top5_pct": 0,
+    "concentracao_top10_pct": 0,
+    "concentracao_top10pct_pct": 0
+  },
+  "threads": {
+    "comentarios_raiz": 100,
+    "respostas": 0,
+    "taxa_resposta_pct": 0.0,
+    "raizes_com_resposta": 0,
+    "max_respostas_em_uma_raiz": 0,
+    "top_raizes": [],
+    "top_respondedores": [],
+    "top_autores_raiz": [
+      {
+        "autor": "@foco8415",
+        "comentarios": 5
+      },
+      {
+        "autor": "@chimerarj",
+        "comentarios": 5
+      },
+      {
+        "autor": "@hyu8437",
+        "comentarios": 4
+      },
+      {
+        "autor": "@leidianeteixeira6540",
+        "comentarios": 3
+      },
+      {
+        "autor": "@josephnewt1",
+        "comentarios": 2
+      },
+      {
+        "autor": "@gustavoluizcamelodeoliveir585",
+        "comentarios": 2
+      },
+      {
+        "autor": "@dantegab2772",
+        "comentarios": 2
+      },
+      {
+        "autor": "@brendobr978",
+        "comentarios": 2
+      }
+    ],
+    "aviso": "O campo is_reply da fonte é sempre true (threads achatadas); a classificação acima usa parent_id."
+  },
+  "sentimento": {
+    "distribuicao": {
+      "neutro": 63,
+      "escarnio": 25,
+      "elogio": 6,
+      "tecnico": 3,
+      "indignacao": 3
+    },
+    "percentual": {
+      "neutro": 63.0,
+      "escarnio": 25.0,
+      "elogio": 6.0,
+      "tecnico": 3.0,
+      "indignacao": 3.0
+    }
+  },
+  "atores_citados": [
+    {
+      "ator": "Lula",
+      "mencoes": 3,
+      "likes_acumulados": 0
+    }
+  ],
+  "timestamps": {
+    "total_citacoes": 6,
+    "comentarios_distintos": 4,
+    "faixas_decimais": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "citacoes": [
+      {
+        "minuto": "06:06",
+        "segundos": 366,
+        "autor": "@mauisilva",
+        "likes": 0,
+        "texto": "6:06 a primeira aparição foi no Glauber Podcast"
+      },
+      {
+        "minuto": "08:30",
+        "segundos": 510,
+        "autor": "@foco8415",
+        "likes": 0,
+        "texto": "8:30 sobre as piadas com religião. Pelo que acompanhei até aqui, o Petry não gosta de ser rotulado, não fica confortável em permanecer no mesmo nicho por muito tempo (política, stand up, masculinista/feminista, religioso"
+      },
+      {
+        "minuto": "18:57",
+        "segundos": 1137,
+        "autor": "@rodrigohilbert4095",
+        "likes": 0,
+        "texto": "Mano kkkkkkkk Ele quis dizer que os esquerdistas odeiam os adultos que tratam crianças como crianças kkkkkk Critica a ideologia de gênero nas escolas logo cedo 18:57"
+      },
+      {
+        "minuto": "21:26",
+        "segundos": 1286,
+        "autor": "@thiorilhana",
+        "likes": 0,
+        "texto": "21:26 Gorgonoid, não sei qual sua crença e simplesmente não me importo. Entretanto, segue o questionamento: como você ouve uma sequência de frases dessas, fica quieto e simplesmente tenta traduzir ou parafrasear em eufem"
+      },
+      {
+        "minuto": "21:57",
+        "segundos": 1317,
+        "autor": "@foco8415",
+        "likes": 0,
+        "texto": "21:57 aqui é onde o Petry agiu com falta de caráter. Nos dois vídeos, ele corta a fala do 38 para dar a entender que o 38 esteja se baseando na lei para que um adulto possa \"se deitar\" com uma menor. Mas quem assiste o P"
+      },
+      {
+        "minuto": "28:45",
+        "segundos": 1725,
+        "autor": "@foco8415",
+        "likes": 0,
+        "texto": "Na história toda há muita coisa tirada de contexto: algumas por falta de conhecimento outras por falta de caráter (poder manter a narrativa)\n- Petry maquiado de palhaço fazendo piada a favor do \"bigodudo\": naquela época "
+      }
+    ]
+  },
+  "entropia": {
+    "h_char_media": 4.09,
+    "h_char_mediana": 4.14,
+    "abaixo_limiar_sintetico": 0,
+    "reacao_afetiva_sem_conteudo": 0
+  },
+  "brigading": {
+    "aplicavel": false,
+    "motivo": "sem timestamps utilizáveis"
+  },
+  "catalogo": {
+    "top_likes": [
+      {
+        "author": "@Gorgonoid",
+        "text": "Vídeo Original → youtube.com/watch?v=AVRQqdOb6xs\n✅ A melhor IA de dieta e treino sem lero-lero → gorgonoid.com/pro\n🔥Já se inscreve pra bater 900 mil aqui no canal! Deixe sua opinião nos comentários, o like e compartilhe! ❤\n✅ Suplementos, roupas, descontos → gorgonoid.com/links\n -------------- - - - - - -------------\nQuer paticipar das gravações ao vivo comigo e saber das fofocas tudo antes? Seja membro do canal!\n→ youtube.com/gorgonoid/join",
+        "like_count": 31,
+        "timestamp": 1787356800
+      },
+      {
+        "author": "@rodrigohilbert4095",
+        "text": "Mano kkkkkkkk Ele quis dizer que os esquerdistas odeiam os adultos que tratam crianças como crianças kkkkkk Critica a ideologia de gênero nas escolas logo cedo 18:57",
+        "like_count": 1,
+        "timestamp": 1787961600
+      },
+      {
+        "author": "@leloguitar",
+        "text": "Eu aqui novamente, GOrgo, pedindo que vc corriga a falta de informação no site da gfarma, não tem os ingredientes dos fármacos e suplementos, e esta informação é muito importante... nenhuma resposta até agora... vc já foi mais humilde, ou não?",
+        "like_count": 2,
+        "timestamp": 1787961600
+      },
+      {
+        "author": "@JM-hd7hm",
+        "text": "Não cara, defender o três oitao nesse caso é loucura !!! vão a merda",
+        "like_count": 0,
+        "timestamp": 1789164000
+      },
+      {
+        "author": "@hecateastral6400",
+        "text": "Nojento com tendinite de tanto passar pano",
+        "like_count": 0,
+        "timestamp": 1789149600
+      },
+      {
+        "author": "@marianedantas1547",
+        "text": "O esforço que o Gordonoid faz pra passar pano pra esse cara é inacreditável 🫠🤡",
+        "like_count": 0,
+        "timestamp": 1789120800
+      },
+      {
+        "author": "@mauisilva",
+        "text": "6:06 a primeira aparição foi no Glauber Podcast",
+        "like_count": 0,
+        "timestamp": 1789117200
+      },
+      {
+        "author": "@alexsandermattos5331",
+        "text": "Inacreditavel o Gorgonoid defender o 38... caiu muito no conceito",
+        "like_count": 1,
+        "timestamp": 1789084800
+      },
+      {
+        "author": "@tashima42",
+        "text": "Aguardando o react da resposta do Petry pra ver se ele se retrata e se afasta de defender esse tipo de imundície",
+        "like_count": 1,
+        "timestamp": 1789084800
+      },
+      {
+        "author": "@petitnicollas",
+        "text": "Tão dando espaço para um maluco",
+        "like_count": 0,
+        "timestamp": 1789084800
+      },
+      {
+        "author": "@dra8920",
+        "text": "Maluco fez um vídeo de 40 minutos pra defender pedo kkkkkkk",
+        "like_count": 2,
+        "timestamp": 1788998400
+      },
+      {
+        "author": "@Gisele.AraujoF",
+        "text": "Fui mãe aos 16 ,sem casar . Amo meu filho mas não recomendo,hoje vejo o quão eu era imatura.\nHoje meu filho tem 15 anos e eu o oriento que intimidade é para casados. E falo exatamente o que vi no vídeo \"você não tem maturidade nem condições de sustentar nem a si mesmo, muito menos mulher e filho\".",
+        "like_count": 0,
+        "timestamp": 1788998400
+      },
+      {
+        "author": "@renangarcia4416",
+        "text": "Parei de acompanhar o Petry por causa das piadas com Jesus. Eles realmente não entendem, pensam que estão atacando as igrejas picaretas que arrancam dinheiro do pobre. É a imagem que eles.",
+        "like_count": 0,
+        "timestamp": 1788998400
+      },
+      {
+        "author": "@foco8415",
+        "text": "Gorgonoid foi comentar o caso e por já conhecer o Petry, quis amenizar nas críticas. Duas semanas depois, aparece sendo mal interpretado num trecho da continuação da treta. Que merda de internet e manada de gente que não assiste o vídeo completo e tira conclusões apenas por fragmentos que o apresentador quer que você veja.",
+        "like_count": 0,
+        "timestamp": 1788912000
+      },
+      {
+        "author": "@foco8415",
+        "text": "Na história toda há muita coisa tirada de contexto: algumas por falta de conhecimento outras por falta de caráter (poder manter a narrativa)\n- Petry maquiado de palhaço fazendo piada a favor do \"bigodudo\": naquela época quem não acompanhava o Petry e caia em vídeo aleatório se assustava com as \"OPINIÕES\" dele. O problema é que em boa parte não era simplesmente uma opinião , era um \"rant\". Por isso no episódio 075 (é o vídeo ao vivo mais assistido do canal dele) ele está maquiado de palhaço. Esse trecho inicia em 28:45 desse \"075\".",
+        "like_count": 0,
+        "timestamp": 1788912000
+      },
+      {
+        "author": "@foco8415",
+        "text": "8:30 sobre as piadas com religião. Pelo que acompanhei até aqui, o Petry não gosta de ser rotulado, não fica confortável em permanecer no mesmo nicho por muito tempo (política, stand up, masculinista/feminista, religioso), é como se ele quisesse ser do contra, tanto da mídia em geral quanto dos seus próprios fãs. Digamos que se o Corinthians tivesse no auge de sua popularidade de 2010 a 2020, ele seria a favor do Palmeiras, caso o Palmeiras vivesse no seu auge de 2020 a 2030, seria a favor do Corinthians sem pestanejar. Novamente, sempre se mantendo no \"RANT\".",
+        "like_count": 0,
+        "timestamp": 1788912000
+      },
+      {
+        "author": "@foco8415",
+        "text": "21:57 aqui é onde o Petry agiu com falta de caráter. Nos dois vídeos, ele corta a fala do 38 para dar a entender que o 38 esteja se baseando na lei para que um adulto possa \"se deitar\" com uma menor. Mas quem assiste o Petry confia tanto nele que não irá ver a vídeo completo, daí começam acusar tanto o cara quanto quem tenta explicar o que realmente foi dito. O 38 nesse momento está fixado no comportamento da mulher (nesse caso, adolescente), em que na visão de mundo dele, é melhor que a mulher tenha apenas um único homem em sua vida, sendo esse um homem que possa lhe prover financeiramente tudo o que ela precise, do que uma mulher que ao longo de sua vida se \"deitará\" com vários homens \"sem futuro\" e isso prejudique seu casamento.",
+        "like_count": 0,
+        "timestamp": 1788912000
+      },
+      {
+        "author": "@foco8415",
+        "text": "Esse é um tema que não vele a pena fazer vídeos. Por mais que tenha dado bastante visualizações, trará junto muita dor de cabeça, mentiras e falas distorcidas. Assisto o Petry há um bom tempo, algumas vezes até o defendi, principalmente quando dizem que ele ficou chato após conhecer a mulher. Mas esses dois vídeos contra o 38 foram péssimos: o primeiro por tirar as falas de contexto usando a edição e o segundo por dobrar a aposta e ainda zombar do Gorgonoid que tentou amenizar a treta.\n\nPS.: Graças a esse vídeo pude ver o contexto das falas. Antes, por estar confiando totalmente no vídeo do Petry, também considerei monstruosas as falas do 38. Agora apenas não concordo, mas é a visão de mundo dele e está tudo certo.",
+        "like_count": 0,
+        "timestamp": 1788912000
+      },
+      {
+        "author": "@EliasSantos-x7x",
+        "text": "kkkk Ja começaram errado que Jesus não é Deus, bando de idiotas",
+        "like_count": 0,
+        "timestamp": 1788912000
+      },
+      {
+        "author": "@raphaelape",
+        "text": "que porra de biblia caraio, a porra do bagulho foi escrito por um monte de gente, e escrita a nao sei quantos anos atrás ai vem um bando de babaca querer usar ela agora pra ser JACK!!!",
+        "like_count": 0,
+        "timestamp": 1788912000
+      },
+      {
+        "author": "@ESC.RODRIGO.CAMPELLO",
+        "text": "piada incomodando mais do que um cara sendo jack, que doidera da porra",
+        "like_count": 2,
+        "timestamp": 1788912000
+      },
+      {
+        "author": "@Senhoradotronco",
+        "text": "Toma vergonha na cara e para de defender Jack. Você é pai de menina. Tenha responsabilidade",
+        "like_count": 3,
+        "timestamp": 1788825600
+      },
+      {
+        "author": "@Edu_426-q6r",
+        "text": "Melhor do que pagar pedágio para pedo né? Kkkk 38tão literalmente falou que acha certo uma menina de oito anos se casar com homem adulto desde que o pai aprove kkkk",
+        "like_count": 3,
+        "timestamp": 1788825600
+      },
+      {
+        "author": "@gigante_por_natureza",
+        "text": "3Oitão; \"NÃO CANCELE O PETRI\" \"SÓ PARE DE SEGUI-LO\" HÃ??",
+        "like_count": 0,
+        "timestamp": 1788825600
+      },
+      {
+        "author": "@rodrigom7686",
+        "text": "Arthur Petry só se mantem na treta. Perdeu completamente o conteúdo.",
+        "like_count": 0,
+        "timestamp": 1788825600
+      }
+    ],
+    "com_timestamp": [
+      {
+        "author": "@rodrigohilbert4095",
+        "text": "Mano kkkkkkkk Ele quis dizer que os esquerdistas odeiam os adultos que tratam crianças como crianças kkkkkk Critica a ideologia de gênero nas escolas logo cedo 18:57",
+        "like_count": 1,
+        "timestamp": 1787961600
+      },
+      {
+        "author": "@mauisilva",
+        "text": "6:06 a primeira aparição foi no Glauber Podcast",
+        "like_count": 0,
+        "timestamp": 1789117200
+      },
+      {
+        "author": "@foco8415",
+        "text": "Na história toda há muita coisa tirada de contexto: algumas por falta de conhecimento outras por falta de caráter (poder manter a narrativa)\n- Petry maquiado de palhaço fazendo piada a favor do \"bigodudo\": naquela época quem não acompanhava o Petry e caia em vídeo aleatório se assustava com as \"OPINIÕES\" dele. O problema é que em boa parte não era simplesmente uma opinião , era um \"rant\". Por isso no episódio 075 (é o vídeo ao vivo mais assistido do canal dele) ele está maquiado de palhaço. Esse trecho inicia em 28:45 desse \"075\".",
+        "like_count": 0,
+        "timestamp": 1788912000
+      },
+      {
+        "author": "@foco8415",
+        "text": "8:30 sobre as piadas com religião. Pelo que acompanhei até aqui, o Petry não gosta de ser rotulado, não fica confortável em permanecer no mesmo nicho por muito tempo (política, stand up, masculinista/feminista, religioso), é como se ele quisesse ser do contra, tanto da mídia em geral quanto dos seus próprios fãs. Digamos que se o Corinthians tivesse no auge de sua popularidade de 2010 a 2020, ele seria a favor do Palmeiras, caso o Palmeiras vivesse no seu auge de 2020 a 2030, seria a favor do Corinthians sem pestanejar. Novamente, sempre se mantendo no \"RANT\".",
+        "like_count": 0,
+        "timestamp": 1788912000
+      },
+      {
+        "author": "@foco8415",
+        "text": "21:57 aqui é onde o Petry agiu com falta de caráter. Nos dois vídeos, ele corta a fala do 38 para dar a entender que o 38 esteja se baseando na lei para que um adulto possa \"se deitar\" com uma menor. Mas quem assiste o Petry confia tanto nele que não irá ver a vídeo completo, daí começam acusar tanto o cara quanto quem tenta explicar o que realmente foi dito. O 38 nesse momento está fixado no comportamento da mulher (nesse caso, adolescente), em que na visão de mundo dele, é melhor que a mulher tenha apenas um único homem em sua vida, sendo esse um homem que possa lhe prover financeiramente tudo o que ela precise, do que uma mulher que ao longo de sua vida se \"deitará\" com vários homens \"sem futuro\" e isso prejudique seu casamento.",
+        "like_count": 0,
+        "timestamp": 1788912000
+      },
+      {
+        "author": "@thiorilhana",
+        "text": "21:26 Gorgonoid, não sei qual sua crença e simplesmente não me importo. Entretanto, segue o questionamento: como você ouve uma sequência de frases dessas, fica quieto e simplesmente tenta traduzir ou parafrasear em eufemismo na parte da legislação? Chega a ser cínico da sua parte. Cara, é absurdo! Vocês parecem que desconsideram o cenário que nós vivemos onde meninas incapazes são abusadas até pelos pais/tios Brasil afora. É so minha opinião mas não traz mais esse cara no seu canal não, ele tenta justificar essa fala absurda de \"valor máximo\" da mulher com uma base teológica desconsiderando o contexto contemporâneo quase como se retornasse ao teocentrismo. Isso não pode cara, pelo amor de Deus.",
+        "like_count": 0,
+        "timestamp": 1788739200
+      }
+    ],
+    "sem_likes": [
+      {
+        "author": "@Gorgonoid",
+        "text": "Vídeo Original → youtube.com/watch?v=AVRQqdOb6xs\n✅ A melhor IA de dieta e treino sem lero-lero → gorgonoid.com/pro\n🔥Já se inscreve pra bater 900 mil aqui no canal! Deixe sua opinião nos comentários, o like e compartilhe! ❤\n✅ Suplementos, roupas, descontos → gorgonoid.com/links\n -------------- - - - - - -------------\nQuer paticipar das gravações ao vivo comigo e saber das fofocas tudo antes? Seja membro do canal!\n→ youtube.com/gorgonoid/join",
+        "like_count": 31,
+        "timestamp": 1787356800
+      },
+      {
+        "author": "@rodrigohilbert4095",
+        "text": "Mano kkkkkkkk Ele quis dizer que os esquerdistas odeiam os adultos que tratam crianças como crianças kkkkkk Critica a ideologia de gênero nas escolas logo cedo 18:57",
+        "like_count": 1,
+        "timestamp": 1787961600
+      },
+      {
+        "author": "@leloguitar",
+        "text": "Eu aqui novamente, GOrgo, pedindo que vc corriga a falta de informação no site da gfarma, não tem os ingredientes dos fármacos e suplementos, e esta informação é muito importante... nenhuma resposta até agora... vc já foi mais humilde, ou não?",
+        "like_count": 2,
+        "timestamp": 1787961600
+      },
+      {
+        "author": "@JM-hd7hm",
+        "text": "Não cara, defender o três oitao nesse caso é loucura !!! vão a merda",
+        "like_count": 0,
+        "timestamp": 1789164000
+      },
+      {
+        "author": "@hecateastral6400",
+        "text": "Nojento com tendinite de tanto passar pano",
+        "like_count": 0,
+        "timestamp": 1789149600
+      },
+      {
+        "author": "@marianedantas1547",
+        "text": "O esforço que o Gordonoid faz pra passar pano pra esse cara é inacreditável 🫠🤡",
+        "like_count": 0,
+        "timestamp": 1789120800
+      },
+      {
+        "author": "@mauisilva",
+        "text": "6:06 a primeira aparição foi no Glauber Podcast",
+        "like_count": 0,
+        "timestamp": 1789117200
+      },
+      {
+        "author": "@alexsandermattos5331",
+        "text": "Inacreditavel o Gorgonoid defender o 38... caiu muito no conceito",
+        "like_count": 1,
+        "timestamp": 1789084800
+      },
+      {
+        "author": "@tashima42",
+        "text": "Aguardando o react da resposta do Petry pra ver se ele se retrata e se afasta de defender esse tipo de imundície",
+        "like_count": 1,
+        "timestamp": 1789084800
+      },
+      {
+        "author": "@petitnicollas",
+        "text": "Tão dando espaço para um maluco",
+        "like_count": 0,
+        "timestamp": 1789084800
+      },
+      {
+        "author": "@dra8920",
+        "text": "Maluco fez um vídeo de 40 minutos pra defender pedo kkkkkkk",
+        "like_count": 2,
+        "timestamp": 1788998400
+      },
+      {
+        "author": "@Gisele.AraujoF",
+        "text": "Fui mãe aos 16 ,sem casar . Amo meu filho mas não recomendo,hoje vejo o quão eu era imatura.\nHoje meu filho tem 15 anos e eu o oriento que intimidade é para casados. E falo exatamente o que vi no vídeo \"você não tem maturidade nem condições de sustentar nem a si mesmo, muito menos mulher e filho\".",
+        "like_count": 0,
+        "timestamp": 1788998400
+      }
+    ],
+    "faixa_media": [
+      {
+        "author": "@matheussoares7425",
+        "text": "Não sei quem é mais cara de pau, o 38tão ou o gorgo",
+        "like_count": 34,
+        "timestamp": 1788739200
+      },
+      {
+        "author": "@dantegab2772",
+        "text": "Você, por tem QI 83 e não entender o que é um argumento fictício",
+        "like_count": 1,
+        "timestamp": 1788825600
+      },
+      {
+        "author": "@brendobr978",
+        "text": " @dantegab2772 nada fictício, trêsdoentao realmente e claramente pensa e acha certo isso",
+        "like_count": 2,
+        "timestamp": 1788912000
+      },
+      {
+        "author": "@joaomendes9809",
+        "text": " @dantegab2772  kkkkkkkkkkkkkk",
+        "like_count": 0,
+        "timestamp": 1789084800
+      },
+      {
+        "author": "@jessicaprado895",
+        "text": "Em relação  a idade,expectativa de vida naquela época era de 30 a 35 anos. As pessoas se casavam ainda muito jovens pois viviam pouco. Hoje isso é algo horrível, mas na época era comum",
+        "like_count": 1,
+        "timestamp": 1788739200
+      },
+      {
+        "author": "@andrade_leo",
+        "text": "Pedofilia? Ok😇. Piada com Jesus? 😭😭😭",
+        "like_count": 7,
+        "timestamp": 1788739200
+      },
+      {
+        "author": "@mateustrevisolibezerra7578",
+        "text": "Agora que o trezoitão está defendendo Deus ele está seguro kkkk.",
+        "like_count": 1,
+        "timestamp": 1788739200
+      },
+      {
+        "author": "@gustavoluizcamelodeoliveir585",
+        "text": "Pedofilia do bem vs Pedofilia herege",
+        "like_count": 0,
+        "timestamp": 1788739200
+      },
+      {
+        "author": "@lucasdutra3419",
+        "text": "que doentes defendendo pedofilia",
+        "like_count": 43,
+        "timestamp": 1788739200
+      },
+      {
+        "author": "@luisfilipe8768",
+        "text": "em pensar que esse maluco fez engenharia, puta que pariu. hj em dia faculdade é várzea demais kkkkkkkkkkkkkkkkkkkkkkkkkkk",
+        "like_count": 0,
+        "timestamp": 1788652800
+      },
+      {
+        "author": "@observadordepassaros27",
+        "text": "inacreditavel que 99% dos comentários estão defendendo um cara que falou que homens de 35 anos DEVEM casar com crianças de 14 anos... bizarro demais",
+        "like_count": 100,
+        "timestamp": 1788652800
+      },
+      {
+        "author": "@hyu8437",
+        "text": "Em que minuto ele fala isso ?",
+        "like_count": 0,
+        "timestamp": 1788912000
+      }
+    ],
+    "criticos_ao_canal": []
+  },
+  "entropia_extremos": {
+    "menor_entropia": [
+      {
+        "autor": "@joaomendes9809",
+        "likes": 0,
+        "h_char": 2.56,
+        "chars": 30,
+        "emoji_puro": false,
+        "texto": " @dantegab2772  kkkkkkkkkkkkkk"
+      },
+      {
+        "autor": "@chimerarj",
+        "likes": 0,
+        "h_char": 3.03,
+        "chars": 13,
+        "emoji_puro": false,
+        "texto": "credo, q nojo"
+      },
+      {
+        "autor": "@victor_hide",
+        "likes": 0,
+        "h_char": 3.07,
+        "chars": 22,
+        "emoji_puro": false,
+        "texto": "passando pano pra jack"
+      },
+      {
+        "autor": "@igorleonardo6768",
+        "likes": 0,
+        "h_char": 3.2,
+        "chars": 25,
+        "emoji_puro": false,
+        "texto": "Falso moralista esse cara"
+      },
+      {
+        "autor": "@lucasdutra3419",
+        "likes": 0,
+        "h_char": 3.31,
+        "chars": 32,
+        "emoji_puro": false,
+        "texto": "que doentes defendendo pedofilia"
+      },
+      {
+        "autor": "@chimerarj",
+        "likes": 0,
+        "h_char": 3.48,
+        "chars": 34,
+        "emoji_puro": false,
+        "texto": "e não é basicamente a mesma coisa?"
+      },
+      {
+        "autor": "@hecateastral6400",
+        "likes": 0,
+        "h_char": 3.54,
+        "chars": 42,
+        "emoji_puro": false,
+        "texto": "Nojento com tendinite de tanto passar pano"
+      },
+      {
+        "autor": "@gustavoluizcamelodeoliveir585",
+        "likes": 0,
+        "h_char": 3.63,
+        "chars": 36,
+        "emoji_puro": false,
+        "texto": "Pedofilia do bem vs Pedofilia herege"
+      },
+      {
+        "autor": "@petitnicollas",
+        "likes": 0,
+        "h_char": 3.64,
+        "chars": 31,
+        "emoji_puro": false,
+        "texto": "Tão dando espaço para um maluco"
+      },
+      {
+        "autor": "@juberlau9631",
+        "likes": 0,
+        "h_char": 3.64,
+        "chars": 36,
+        "emoji_puro": false,
+        "texto": "Muito legal esse óculos de soldador."
+      }
+    ],
+    "maior_entropia": [
+      {
+        "autor": "@RamonGoncalves-vp8rl",
+        "likes": 0,
+        "h_char": 4.79,
+        "chars": 110,
+        "emoji_puro": false,
+        "texto": "​ @ADRIAN_UMK3 e o pt? E o Lula?, parabéns ,agora vai lá prender os 2, 1 por ser Jack e outro por falar merda."
+      },
+      {
+        "autor": "@RamonGoncalves-vp8rl",
+        "likes": 0,
+        "h_char": 4.74,
+        "chars": 180,
+        "emoji_puro": false,
+        "texto": "Simples de entender cara,38tão passa pano pro Jack,gordo passa pano pra 38tão, logo. GORGO PASSA PANO PRA JACK. SIMPLES, o mais bizarro é o público dele concordando com essa merda."
+      },
+      {
+        "autor": "@Gorgonoid",
+        "likes": 0,
+        "h_char": 4.72,
+        "chars": 444,
+        "emoji_puro": false,
+        "texto": "Vídeo Original → youtube.com/watch?v=AVRQqdOb6xs\n✅ A melhor IA de dieta e treino sem lero-lero → gorgonoid.com/pro\n🔥Já se inscreve pra bater 900 mil aqui no canal! Deixe sua opinião nos comentários, o like e compartilhe! ❤\n✅ Suplementos, roupas, descontos → gorgonoid.com/links\n -------------- - - - - - -------------\nQuer paticipar das gravações ao vivo comigo e saber das fofocas tudo antes? Seja membro do canal!\n→ youtube.com/gorgonoid/join"
+      },
+      {
+        "autor": "@hyu8437",
+        "likes": 0,
+        "h_char": 4.64,
+        "chars": 1519,
+        "emoji_puro": false,
+        "texto": " @helissonoliveira3807  Ele disse que apoia homem de 35 casando com menina de 14 ou apresentou premissas diferentes e você juntou tudo do jeito que quis?\nVocês não conseguem separar o lógico do emocional. Ele falou que, na visão dele, a mulher atinge o auge biológico mais cedo e que o homem só estaria apto a prover uma família mais tarde. Em nenhum momento daí surge automaticamente “logo um homem de 35 DEVE casar com uma de 14”. Essa conclusão foi você que colocou.\nE tem outra coisa que vocês ignoram: ele também estava criticando a incoerência da lei atual. Ele fala que o marco legal para relação sexual é 14, enquanto para casamento é 16, e diz que isso não faz sentido dentro da visão cristã que ele está defendendo, porque primeiro viria o casamento e depois a consumação. Inclusive a posição dele é inverter isso: casamento antes, sexo fora do casamento depois.\nEle também fala literalmente que “nunca afirmou a idade que ninguém deve casar” e diferencia isso do que ele considera ideal dentro das premissas biológicas, econômicas e cristãs que está apresentando.\nAí você pega “auge da mulher aos 14” + “homem provedor depois dos 30” e inventa um “portanto eles DEVEM casar entre si”. Não precisa desenhar não, precisa só não adicionar uma conclusão que o cara não falou.\nEsse teatrinho de “MEU DEUS, PEDOFILIA É ERRADA” não prova absolutamente nada. Sim, parabéns, pedofilia é errada. Quer um biscoito também? Agora volta pro argumento: onde exatamente ele disse que homem de 35 deve casar com menina de 14?"
+      },
+      {
+        "autor": "@foco8415",
+        "likes": 0,
+        "h_char": 4.62,
+        "chars": 536,
+        "emoji_puro": false,
+        "texto": "Na história toda há muita coisa tirada de contexto: algumas por falta de conhecimento outras por falta de caráter (poder manter a narrativa)\n- Petry maquiado de palhaço fazendo piada a favor do \"bigodudo\": naquela época quem não acompanhava o Petry e caia em vídeo aleatório se assustava com as \"OPINIÕES\" dele. O problema é que em boa parte não era simplesmente uma opinião , era um \"rant\". Por isso no episódio 075 (é o vídeo ao vivo mais assistido do canal dele) ele está maquiado de palhaço. Esse trecho inicia em 28:45 desse \"075\"."
+      },
+      {
+        "autor": "@never6326",
+        "likes": 0,
+        "h_char": 4.54,
+        "chars": 519,
+        "emoji_puro": false,
+        "texto": " @hyu8437  \"O homem na minha opinião, se você quiser obter o melhor que você pode oferecer a sociedade e a sua esposa é procurar casar no ápice do seu valor e ela no ápice do valor dela...\"\n\"A mulher está pronta no apice com 14 anos\"\n\"A idade do sexo no Brasil é 14 anos\"\nTodas frases do Renato 38.(Que eu repudio muito, muito mesmo) O homem que você estava defendendo com unhas e dentes. O interessante é que no video em nenhum momento entra a palavra PROVEDOR. Se quer defender defenda, mas de nome aos bois e assuma."
+      },
+      {
+        "autor": "@foco8415",
+        "likes": 0,
+        "h_char": 4.52,
+        "chars": 566,
+        "emoji_puro": false,
+        "texto": "8:30 sobre as piadas com religião. Pelo que acompanhei até aqui, o Petry não gosta de ser rotulado, não fica confortável em permanecer no mesmo nicho por muito tempo (política, stand up, masculinista/feminista, religioso), é como se ele quisesse ser do contra, tanto da mídia em geral quanto dos seus próprios fãs. Digamos que se o Corinthians tivesse no auge de sua popularidade de 2010 a 2020, ele seria a favor do Palmeiras, caso o Palmeiras vivesse no seu auge de 2020 a 2030, seria a favor do Corinthians sem pestanejar. Novamente, sempre se mantendo no \"RANT\"."
+      },
+      {
+        "autor": "@hyu8437",
+        "likes": 0,
+        "h_char": 4.51,
+        "chars": 817,
+        "emoji_puro": false,
+        "texto": "​ @never6326  Se ele realmente falou que os dois deveriam casar no “ápice” de cada um e depois definiu essas idades, aí beleza, eu concordo com você. Só que eu não achei essa fala no vídeo que a gente tá discutindo. Em que momento ele fala isso?\nMeu comentário pro cara de cima foi justamente porque, nesse vídeo, em nenhum momento eu vi o Renato falar que um homem de 35 deve casar com uma menina de 14.\nAgora essa de “em nenhum momento entra PROVEDOR” tá errada. Ele fala várias vezes que o homem estaria pronto mais tarde justamente porque teria que prover e proteger a família. Ele literalmente fala “homem provedor e protetor”. Isso não fui eu que inventei kkkk.\nE eu não tô defendendo o Renato com unhas e dentes não. Discordo dele em um monte de coisa. Só não gosto de atribuir ao cara coisa que ele não falou."
+      },
+      {
+        "autor": "@leidianeteixeira6540",
+        "likes": 0,
+        "h_char": 4.49,
+        "chars": 39,
+        "emoji_puro": false,
+        "texto": "​ @ADRIAN_UMK3 quanto estão te pagando?"
+      },
+      {
+        "autor": "@luizdias192",
+        "likes": 0,
+        "h_char": 4.49,
+        "chars": 237,
+        "emoji_puro": false,
+        "texto": "Olha os cara nos comentários,e o Gorgo  defendendo ideia de jack. Slc deixem suas filhas de 13, 14 anos com esses tiozao que acha normal crianças de 13, 14 anos ter relações sexuais com homens de 35+ segundo a \" biblia\". Vai se fuder vai"
+      }
+    ]
+  }
+}
